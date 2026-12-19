@@ -120,6 +120,14 @@ class SavingAndMergeTests(unittest.TestCase):
                         is_param = lambda l: "#@param" in l and not l.startswith("#")
                         self.assertFalse(is_param(a) and b.startswith("#@markdown - **") and is_param(c), f"{name}: {b}")
 
+    def test_readme_colab_links_are_commit_pinned(self):
+        readme = (Path(__file__).resolve().parents[2] / "README.md").read_text(encoding="utf-8")
+        links = re.findall(r"colab\.research\.google\.com/github/[^)]+", readme)
+        self.assertEqual(len(links), 12)
+        for link in links:
+            self.assertRegex(link, r"/blob/[0-9a-f]{40}/")
+            self.assertTrue(Path(__file__).resolve().parents[1].joinpath("notebooks/reproducible_colab", link.rsplit("/", 1)[1]).is_file(), link)
+
 
 if __name__ == "__main__":
     unittest.main()
