@@ -123,7 +123,7 @@ class SavingAndMergeTests(unittest.TestCase):
             if step == "02":
                 opts += ["--text-mode", "explore"]
             args = parser().parse_args(opts)
-            self.assertEqual((args.mode, args.storage, args.step), ("batch", "github", step))
+            self.assertEqual((args.mode, args.storage, args.step), ("standard", "local", step))
             self.assertFalse(args.once)
 
     def test_form_params_are_contiguous_within_groups(self):

@@ -12,6 +12,7 @@ from .batch_scheduler import BatchScheduler
 from .checkpoint import Checkpoint
 from .github_storage import GitHubStorage
 from .local_storage import LocalStorage
+import os
 from .execution_env import is_colab
 from .rate_limit import RateLimiter, RateLimitError
 from .standard_limit import StandardLimiter, StandardLimitError
@@ -311,8 +312,8 @@ def open_phase(*,run_id,code_commit,step,mode,model_size,resume,scope,api_budget
         elif json.loads(guard)!=marker:
             raise RuntimeError("旧ローカルrunのwriterが存在します。別run IDを使用してください")
     elif storage_mode=="sqlite-git-v1":
-        if is_colab():
-            raise RuntimeError("SQLite方式には永続ディスクが必要です。Colabでは --storage github を使用")
+        if is_colab() and not os.environ.get("THESIS_STATE_DIR"):
+            raise RuntimeError("SQLite方式には永続ディスクが必要です。ColabではGoogle Driveなど永続フォルダを THESIS_STATE_DIR に指定してください（通常の即時API実行はこの方式）")
         print("ローカル保存を復元・GitHub同期状態を確認中",flush=True)
         storage=LocalStorage(root/"storage"/safe_id(run_id),s["repository"],github_token,limiter,run_id,branch=s["branch"],takeover=takeover)
         raw_manifest=storage.read_bytes(storage.manifest_path,missing_ok=True)
