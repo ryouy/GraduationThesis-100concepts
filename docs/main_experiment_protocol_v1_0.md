@@ -86,7 +86,7 @@
 | 推論・Hidden State | Hugging Face Transformers、PyTorch、Google Colab GPU（実際のGPUはログ） |
 | Probe | StandardScaler＋LogisticRegression（学習器・C値・層・seedは独立学習時に凍結） |
 | 回答生成設定 | do_sample=True、temperature=0.7、top_p=0.9、max_new_tokens=128、5回、seed=101/211/307/401/503 |
-| 保存 | GitHub `ryouy/GraduationThesis`、CSV/JSON/Markdown、実験manifest、SHA-256 |
+| 保存 | GitHub `ryouy/GraduationThesis-100concepts`（旧38ペア実験は `ryouy/GraduationThesis`）、CSV/JSON/Markdown、実験manifest、SHA-256 |
 | 大規模処理 | 中断再開可能なチャンク実行とGitHubへのチェックポイント |
 
 モデル・埋め込みのrevisionは既存パイロットとの継続性を優先する。**ライブラリ版、チャットテンプレート、GPU、モデル/トークナイザのrevision、実験コードのコミット、刺激/Probe/プロンプトのハッシュを本実験開始前に保存する。** GPU予算は未測定なので実行可能時間の確約はしない。

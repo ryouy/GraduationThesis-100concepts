@@ -23,7 +23,7 @@ from pathlib import Path
 
 import requests
 
-REPO = "ryouy/GraduationThesis"
+REPO = "ryouy/GraduationThesis-100concepts"
 # Upper bound of explorable X/Y pairs: categories x pairs_per_category (experiment.json = 5 x 20).
 MAX_PAIRS = 100
 BRANCH = "main"

@@ -1,0 +1,84 @@
+"""Static checks for notebooks/reproducible_colab (no Colab, GPU or network needed)."""
+import ast
+import json
+import re
+import unittest
+from pathlib import Path
+
+NOTEBOOKS = sorted((Path(__file__).resolve().parents[1] / "notebooks" / "reproducible_colab").glob("*.ipynb"))
+NUMBERS = re.compile(r"(?<![0-9a-zA-Z.])(38|1900|9500|912|3648)(?![0-9a-zA-Z])")
+OLD_REPO = re.compile(r"ryouy/GraduationThesis(?!-100concepts)")
+OLD_RUN = re.compile(
+    r"v0100-(?:bg-main-001|cpu04-bdb\w+|phase05-colab-0ec\w+|cue06-local-dbf\w+|"
+    r"cue07-override-freeze-20261218|cue065-round01-001|phase05-confirm-repro-001)"
+    r"|v011-0[89]-main-20261218|v011-1[0-2]-\w+-20261(?:218|219)")
+PAID_SWITCH = re.compile(
+    r"^(RUN_NOW|ALLOW_PAID|ALLOW_GITHUB_WRITE|PUBLISH|RUN_AI|USE_GOOGLE_DRIVE|PERSIST_DEMO_TO_DRIVE|"
+    r"execute|save|publish|execute_api|persist_cache|formal_execute|formal_save|test)$")
+
+
+def cells(nb):
+    return [("".join(c["source"]), c["cell_type"]) for c in nb["cells"]]
+
+
+class ReproducibleNotebookTests(unittest.TestCase):
+    @classmethod
+    def setUpClass(cls):
+        cls.books = {p.name: json.loads(p.read_text(encoding="utf-8")) for p in NOTEBOOKS}
+
+    def test_twelve_notebooks(self):
+        self.assertEqual([n[:2] for n in self.books], [f"{i:02d}" for i in range(1, 13)])
+
+    def test_code_cells_compile(self):
+        for name, nb in self.books.items():
+            for i, (src, kind) in enumerate(cells(nb)):
+                if kind == "code":
+                    code = "\n".join("pass" if l.lstrip().startswith(("!", "%")) else l for l in src.splitlines())
+                    try:
+                        ast.parse(code)
+                    except SyntaxError as exc:  # pragma: no cover - message only
+                        self.fail(f"{name} cell {i}: {exc}")
+
+    def test_settings_are_colab_forms_not_hand_edited_literals(self):
+        for name, nb in self.books.items():
+            forms = [s for s, k in cells(nb) if k == "code" and "#@param" in s]
+            self.assertTrue(forms, name)
+            for src in forms:
+                for line in src.splitlines():
+                    m = re.match(r"^(\w+)\s*=\s*(True|False)\b", line)
+                    if m and PAID_SWITCH.match(m.group(1)):
+                        self.assertIn("#@param", line, f"{name}: {m.group(1)} must be a form field")
+
+    def test_paid_and_write_switches_default_off(self):
+        for name, nb in self.books.items():
+            for src, kind in cells(nb):
+                if kind != "code":
+                    continue
+                for line in src.splitlines():
+                    m = re.match(r"^(\w+)\s*=\s*True\s*#@param", line)
+                    if m:
+                        self.assertNotRegex(m.group(1), PAID_SWITCH, f"{name}: {m.group(1)} defaults to ON")
+
+    def test_no_legacy_repository_runs_or_fixed_counts(self):
+        for name, nb in self.books.items():
+            for i, (src, kind) in enumerate(cells(nb)):
+                if kind == "code":
+                    for line in src.replace(",", "").splitlines():
+                        if line.strip().startswith("#"):
+                            continue
+                        self.assertIsNone(NUMBERS.search(line), f"{name} cell {i}: fixed count in {line.strip()[:90]!r}")
+                    if not (name.startswith("03_") and 'SOURCE_RUN_02!="v0100-bg-main-001"' in src):
+                        self.assertIsNone(OLD_RUN.search(src), f"{name} cell {i}: legacy run id")
+                if name.startswith("11_") and kind == "code":
+                    continue  # reads the historical v4 pilot from the original public repository on purpose
+                if not (name.startswith(("01_", "02_")) and kind == "markdown"):
+                    self.assertIsNone(OLD_REPO.search(src), f"{name} cell {i}: original repository")
+
+    def test_code_pins_are_resolved(self):
+        for name, nb in self.books.items():
+            for src, _ in cells(nb):
+                self.assertNotIn("@@", src, name)
+
+
+if __name__ == "__main__":
+    unittest.main()
