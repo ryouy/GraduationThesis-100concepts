@@ -91,6 +91,10 @@ class ReproducibleNotebookTests(unittest.TestCase):
 
 
 class SavingAndMergeTests(unittest.TestCase):
+    @classmethod
+    def setUpClass(cls):
+        cls.books = {p.name: json.loads(p.read_text(encoding="utf-8")) for p in NOTEBOOKS}
+
     def test_12_can_save_results_to_github_in_batches(self):
         nb = json.loads((NOTEBOOKS[0].parent / "12_statistical_analysis.ipynb").read_text(encoding="utf-8"))
         text = "\n".join("".join(c["source"]) for c in nb["cells"] if c["cell_type"] == "code")
@@ -102,8 +106,19 @@ class SavingAndMergeTests(unittest.TestCase):
     def test_01_02_are_merged_with_a_step_selector(self):
         nb = json.loads((NOTEBOOKS[0].parent / "01_02_concept_and_probe_texts.ipynb").read_text(encoding="utf-8"))
         text = "\n".join("".join(c["source"]) for c in nb["cells"] if c["cell_type"] == "code")
-        self.assertIn('STEP = "01 概念候補・X/Y順位" #@param ["01', text)
-        self.assertIn('"--step",STEP_ID', text)
+        self.assertIn('STEP = "01→02 続けて実行" #@param ["01→02 続けて実行"', text)
+        self.assertIn("for step_id in STEPS:", text)
+        self.assertNotIn('"--once"', text)
+
+    def test_form_params_are_contiguous_within_groups(self):
+        # A #@markdown line between two fields forces a new row in Colab; descriptions go above the field group.
+        for name, nb in self.books.items():
+            for src, kind in cells(nb):
+                if kind == "code" and 'display-mode: "form"' in src and "#@param" in src:
+                    lines = src.splitlines()
+                    for a, b, c in zip(lines, lines[1:], lines[2:]):
+                        is_param = lambda l: "#@param" in l and not l.startswith("#")
+                        self.assertFalse(is_param(a) and b.startswith("#@markdown - **") and is_param(c), f"{name}: {b}")
 
 
 if __name__ == "__main__":
