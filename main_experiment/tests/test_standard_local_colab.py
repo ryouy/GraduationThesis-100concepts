@@ -36,7 +36,7 @@ class StandardLocalColabTests(unittest.TestCase):
             git("-C", str(work), "push", "-q", str(bare), "main")
             env = {"COLAB_RELEASE_TAG": "x", "THESIS_STATE_DIR": str(tmp / "state")}
             select_config_profile("v0100")
-            kwargs = dict(run_id="v0100-colab-c100-001", code_commit="a" * 40, step="01_concept_candidates",
+            kwargs = dict(run_id="v0100-colab-c100-002", code_commit="a" * 40, step="01_concept_candidates",
                           mode="standard", model_size="0.5B", resume=None,
                           scope={"categories": [["c01", "x", 20]], "target_concepts": 25}, api_budget=5,
                           max_active_batches=10, queue_limit=200000, external_tokens=40000, confirmed_idle=True,
@@ -53,7 +53,7 @@ class StandardLocalColabTests(unittest.TestCase):
                 self.assertTrue(p.cp.storage.sync(force=True))
                 self.assertEqual(p.cp.storage.pending_count(), 0)
             files = git("-C", str(bare), "ls-tree", "-r", "--name-only", "main", text=True)
-            self.assertIn("main_experiment/runs/v0100-colab-c100-001/checkpoints/api-job-1-0003/job.json", files)
+            self.assertIn("main_experiment/runs/v0100-colab-c100-002/checkpoints/api-job-1-0003/job.json", files)
 
     def test_colab_without_persistent_state_dir_is_still_refused(self):
         from main_experiment.common import phase1_runtime as R
