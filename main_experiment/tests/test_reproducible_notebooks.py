@@ -110,6 +110,22 @@ class SavingAndMergeTests(unittest.TestCase):
         self.assertIn("for step_id in STEPS:", text)
         self.assertNotIn('"--once"', text)
 
+    def test_01_02_notebook_cli_options_are_accepted_by_the_pinned_parser(self):
+        import sys
+        sys.path.insert(0, str(Path(__file__).resolve().parents[2]))
+        from main_experiment.run_v0100_phase1 import parser
+        nb = json.loads((NOTEBOOKS[0].parent / "01_02_concept_and_probe_texts.ipynb").read_text(encoding="utf-8"))
+        text = "\n".join("".join(c["source"]) for c in nb["cells"] if c["cell_type"] == "code")
+        block = re.search(r"opts=\[(.*?)\]\n\s+if step_id", text, re.S).group(1)
+        for step in ("01", "02"):
+            env = {"step_id": step, "RUN_ID": "v0100-colab-c100-001", "BUDGET": 5}
+            opts = eval("[" + block + "]", env)
+            if step == "02":
+                opts += ["--text-mode", "explore"]
+            args = parser().parse_args(opts)
+            self.assertEqual((args.mode, args.storage, args.step), ("standard", "github", step))
+            self.assertFalse(args.once)
+
     def test_form_params_are_contiguous_within_groups(self):
         # A #@markdown line between two fields forces a new row in Colab; descriptions go above the field group.
         for name, nb in self.books.items():

@@ -17,7 +17,7 @@ def parser():
     p.add_argument("--run-id",default="v0100-preparation-001")
     p.add_argument("--paid",action="store_true",help="明示的なAPI使用許可")
     p.add_argument("--budget",type=float,default=None)
-    p.add_argument("--mode",choices=["background","batch"],default="batch",help="旧CLI既定はBatch。新版ローカルNotebookは明示的にbackground")
+    p.add_argument("--mode",choices=["background","batch","standard","auto"],default="batch",help="既定はBatch。Colab再現版Notebookは通常同期API(standard)をGitHub保存で使う")
     p.add_argument("--main",action="store_true",help="正式データ準備を直接開始（研究者承認済み方針）")
     p.add_argument("--reviewed",action="store_true",help="別runの統合試験（1～2ペア、保存・復元・料金・枠）レビュー済み")
     p.add_argument("--integration-test",action="store_true",help="別runで2 X、予算最大1 USD、品質監査は省略しない")
