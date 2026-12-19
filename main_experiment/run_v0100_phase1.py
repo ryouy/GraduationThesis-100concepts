@@ -30,7 +30,7 @@ def parser():
     p.add_argument("--storage",choices=["local","github"],default="local")
     p.add_argument("--confirm-single-writer",action="store_true",help="他の実験writerを停止済み")
     p.add_argument("--resilience-upgrade",action="store_true",help="正式02専用の承認済み耐障害性コード更新")
-    p.add_argument("--takeover",action="store_true",help="前端末が完全停止したことを確認し、GitHubから正式02を引き継ぐ")
+    p.add_argument("--takeover",action="store_true",help="前の実行（端末・Colabランタイム）が完全停止したことを確認し、GitHubへpush済みの状態から引き継ぐ。Colab再現版(v0100-colab-*)は即時APIで利用可")
     p.add_argument("--legacy-source-synced",action="store_true",help="旧版の場合だけ、前端末の全SQLite保存がGitHubと一致すると確認済み")
     p.add_argument("--allow-transport-upgrade",action="store_true")
     p.add_argument("--m013-approval",choices=["M013"],help="MASTER承認済み統合試験のみの一回限り移行")
@@ -52,7 +52,9 @@ def parser():
 
 def main(argv=None):
     a=parser().parse_args(argv)
-    if a.resilience_upgrade or a.takeover or a.legacy_source_synced:
+    colab_resume=bool(a.takeover and a.run_id.startswith("v0100-colab-") and a.storage=="local" and a.confirm_single_writer
+                      and not a.resilience_upgrade and not a.legacy_source_synced and a.mode in {"standard","auto"})
+    if a.resilience_upgrade or a.legacy_source_synced or (a.takeover and not colab_resume):
         if (not a.resilience_upgrade or not a.main or a.integration_test or a.run_id!="v0100-bg-main-001" or
                 a.step!="02" or a.mode!="background" or a.storage!="local" or not a.confirm_single_writer or
                 a.budget!=20 or (a.legacy_source_synced and not a.takeover)):

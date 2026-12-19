@@ -121,7 +121,8 @@ class LocalStorageTests(unittest.TestCase):
         with self.assertRaises(RuntimeError): m.submit("job")
         self.assertEqual(api.standard_calls,1)
         self.assertEqual(m.jobs["job"]["status"],"submitting")
-        self.assertTrue(d.sync(force=True))
+        # 送信意図は送信前に必ずGitHubへpush済み（ローカル状態を失っても二重送信しない）。
+        self.assertEqual(d.pending_count(),0)
     def test_sync_is_deferred_until_interval_or_forced(self):
         s=self.open();s.claim();c=self.cp(s)
         c.save("data","01_concept_candidates",{"data.json":b"{}"})

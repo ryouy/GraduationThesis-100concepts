@@ -266,7 +266,10 @@ def open_phase(*,run_id,code_commit,step,mode,model_size,resume,scope,api_budget
     from .production_resilience import (RUN as RES_RUN, OLD as RES_OLD, CAPACITY_OLD as RES_CAPACITY_OLD,
                                         CAPACITY_APPROVAL, STEP as RES_STEP, upgraded, verify_code,
                                         verify_capacity_code, migrate as migrate_resilience)
-    if resilience_upgrade or takeover or legacy_source_synced:
+    # Colab再現版の新規run(v0100-colab-*)は、ローカル状態を失っても直前にGitHubへpush済みの状態から再開できる。
+    colab_resume=bool(takeover and run_id.startswith("v0100-colab-") and storage_mode=="sqlite-git-v1" and
+                      confirm_single_writer and not resilience_upgrade and not legacy_source_synced and mode in {"standard","auto"})
+    if resilience_upgrade or legacy_source_synced or (takeover and not colab_resume):
         if (not resilience_upgrade or run_id!=RES_RUN or step!=RES_STEP or mode!="background" or
                 run_mode!="main" or storage_mode!="sqlite-git-v1" or not confirm_single_writer or
                 resume is not True or api_budget!=20 or allow_transport_upgrade or saved_only or
@@ -312,8 +315,8 @@ def open_phase(*,run_id,code_commit,step,mode,model_size,resume,scope,api_budget
         elif json.loads(guard)!=marker:
             raise RuntimeError("旧ローカルrunのwriterが存在します。別run IDを使用してください")
     elif storage_mode=="sqlite-git-v1":
-        if is_colab() and not os.environ.get("THESIS_STATE_DIR"):
-            raise RuntimeError("SQLite方式には永続ディスクが必要です。ColabではGoogle Driveなど永続フォルダを THESIS_STATE_DIR に指定してください（通常の即時API実行はこの方式）")
+        if is_colab() and mode not in {"standard","auto"}:
+            raise RuntimeError("Colabでのローカル保存は即時API(standard)のみ。Batch/BackgroundはGitHub直接保存(--storage github)を使用")
         print("ローカル保存を復元・GitHub同期状態を確認中",flush=True)
         storage=LocalStorage(root/"storage"/safe_id(run_id),s["repository"],github_token,limiter,run_id,branch=s["branch"],takeover=takeover)
         raw_manifest=storage.read_bytes(storage.manifest_path,missing_ok=True)
@@ -331,7 +334,7 @@ def open_phase(*,run_id,code_commit,step,mode,model_size,resume,scope,api_budget
         verify_code(code_commit)
         if capacity_migration or any(e.get("approval")==CAPACITY_APPROVAL for e in stored.get("transport_history",[])):
             verify_capacity_code(code_commit)
-    if takeover and not upgraded(stored) and not legacy_source_synced:
+    if takeover and not colab_resume and not upgraded(stored) and not legacy_source_synced:
         raise RuntimeError("旧版は送信がGitHub未同期の可能性があります。前端末で新版を開始するか、前端末の全保存を確認してから引き継いでください")
     if is_m019_migrated(stored) and not saved_only and m020_execution_approval is None:
         raise RuntimeError("M019 migrated run requires saved-only recovery")
