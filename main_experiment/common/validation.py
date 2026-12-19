@@ -34,6 +34,22 @@ def select_config_profile(profile):
 def config_directory():
     return ROOT / ("config_v0100" if _CONFIG_PROFILE == "v0100" else "config")
 
+def concept_scale(experiment=None):
+    """Concept counts derived from experiment.json (single source of truth).
+
+    initial_x_per_category: X concepts processed per category (rank 1..N).
+    pairs_per_category: stop after this many explorable X/Y pairs per category.
+    Defaults reproduce the original 50-X / 38-pair experiment.
+    """
+    e = experiment if experiment is not None else config("experiment")
+    categories = len(e["categories"])
+    initial = e.get("initial_x_per_category", 10)
+    pairs = e.get("pairs_per_category", 8)
+    return {"categories": categories, "initial_x_per_category": initial,
+            "x_total": categories * initial, "pairs_per_category": pairs,
+            "max_pairs": categories * pairs,
+            "selected_per_category": e.get("target_per_category", 5)}
+
 def config(name):
     return json.loads((config_directory() / (safe_id(name) + ".json")).read_text(encoding="utf-8"))
 

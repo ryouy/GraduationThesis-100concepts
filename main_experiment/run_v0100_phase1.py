@@ -2,7 +2,7 @@
 import argparse
 import subprocess
 from pathlib import Path
-from .common.validation import config, ROOT, select_config_profile
+from .common.validation import config, ROOT, select_config_profile, concept_scale
 select_config_profile("v0100")
 from .common.execution_env import state_directory,get_secrets,single_writer
 from .common.rate_limit import prepare_github_session
@@ -21,7 +21,7 @@ def parser():
     p.add_argument("--main",action="store_true",help="正式データ準備を直接開始（研究者承認済み方針）")
     p.add_argument("--reviewed",action="store_true",help="別runの統合試験（1～2ペア、保存・復元・料金・枠）レビュー済み")
     p.add_argument("--integration-test",action="store_true",help="別runで2 X、予算最大1 USD、品質監査は省略しない")
-    p.add_argument("--max-items",type=int,default=50)
+    p.add_argument("--max-items",type=int,default=None,help="初期X総数。省略時と必須一致値はexperiment.jsonの カテゴリ数×initial_x_per_category")
     p.add_argument("--max-active",type=int,default=10)
     p.add_argument("--account-queue-limit",type=int,default=200000)
     p.add_argument("--external-tokens",type=int,default=40000)
@@ -57,8 +57,10 @@ def main(argv=None):
                 a.step!="02" or a.mode!="background" or a.storage!="local" or not a.confirm_single_writer or
                 a.budget!=20 or (a.legacy_source_synced and not a.takeover)):
             raise ValueError("正式02・20 USD・単一writer確認付きのみの耐障害性更新/引継ぎ")
-    if not a.run_id.startswith("v0100-") or a.max_items!=50 or a.text_mode!="explore" or a.allow_transport_upgrade:
-        raise ValueError("v0100 new run, 50 initial X, exploration only; no migration")
+    scale=concept_scale()
+    if a.max_items is None: a.max_items=scale["x_total"]
+    if not a.run_id.startswith("v0100-") or a.max_items!=scale["x_total"] or a.text_mode!="explore" or a.allow_transport_upgrade:
+        raise ValueError(f"v0100 new run, {scale['x_total']} initial X (config), exploration only; no migration")
     if a.m013_approval and (not a.integration_test or a.run_id!="v0100-bg-integration-001" or a.step!="01" or a.mode!="background" or a.storage!="local" or not a.confirm_single_writer):
         raise ValueError("M013承認対象外")
     if a.m014_approval and (not a.integration_test or a.run_id!="v0100-bg-integration-001" or a.step!="02" or a.mode!="background" or a.storage!="local" or not a.confirm_single_writer or a.m013_approval):

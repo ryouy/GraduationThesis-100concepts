@@ -24,6 +24,8 @@ from pathlib import Path
 import requests
 
 REPO = "ryouy/GraduationThesis"
+# Upper bound of explorable X/Y pairs: categories x pairs_per_category (experiment.json = 5 x 20).
+MAX_PAIRS = 100
 BRANCH = "main"
 SOURCE_RUN = "v0100-phase05-colab-0ec6e7f9a0f508f7ede8ff4e"
 SOURCE_COMMIT = "ce3fc4f5fe3dd7735cc2ed2e710bda6aff0ce17d"
@@ -381,9 +383,9 @@ def load_handoff(github):
     data = json.loads(raw)
     pairs = data.get("targets", [])
     if (data.get("protocol") != "0.100" or data.get("formal_adopted") is not False or
-            data.get("source_run") != "v0100-bg-main-001" or
-            data.get("cpu_commit") != "5dfb2d16c1b6914d1a75d852de986c6e8d5ae883" or
-            len(pairs) != 38 or len({p["pair_id"] for p in pairs}) != 38 or
+            not isinstance(data.get("source_run"), str) or not data["source_run"].startswith("v0100-") or
+            not re.fullmatch(r"[0-9a-f]{40}", str(data.get("cpu_commit", ""))) or
+            not 1 <= len(pairs) <= MAX_PAIRS or len({p["pair_id"] for p in pairs}) != len(pairs) or
             data.get("missing_probes") != []):
         raise ValueError("05 Cue引き継ぎ契約不一致")
     for p in pairs:
@@ -597,7 +599,7 @@ def run(*, github_token, api_key=None, state_dir,
     pairs = all_pairs
     if pair_limit is not None:
         if type(pair_limit) is not int or not 1 <= pair_limit <= len(all_pairs):
-            raise ValueError("pair_limit must be 1..38")
+            raise ValueError(f"pair_limit must be 1..{len(all_pairs)}")
         pairs = all_pairs[:pair_limit]
     run_id = source_run_id(model)
     root = "main_experiment/runs/" + run_id

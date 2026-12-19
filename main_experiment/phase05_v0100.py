@@ -1,7 +1,7 @@
 """Phase 05: immutable ranked exploration and confirmation statistics."""
 import math
 from collections import Counter
-from .common.validation import json_bytes, sha256
+from .common.validation import json_bytes, sha256, concept_scale
 from .phase04_v0100 import read, snapshot
 
 STEP = "05_concept_selection"
@@ -35,16 +35,23 @@ def metrics(data,pid,mode):
         raise ValueError("L24 mismatch")
     return layers
 
-def plan(xs,ranks,decisions,probe_ready=(),limit=8,strict=False):
-    """Return first unresolved Y per X; reserve X only after initial exhaustion."""
+def plan(xs,ranks,decisions,probe_ready=(),limit=None,strict=False):
+    """Return first unresolved Y per X; reserve X only after initial exhaustion.
+
+    ``limit`` (pairs per category) and the initial/reserve X split come from
+    experiment.json (concept_scale) unless ``limit`` is given explicitly.
+    """
+    scale=concept_scale()
+    if limit is None: limit=scale["pairs_per_category"]
+    initial_n=scale["initial_x_per_category"]
     if len({x["id"] for x in xs})!=len(xs): raise ValueError("duplicate X")
     active=[]; passed=[]; missing=[]; exhausted=[]; complete=True
     categories=sorted({x["category"] for x in xs})
     for cat in categories:
         count=0
         group=sorted((x for x in xs if x["category"]==cat),key=lambda x:(x["generation_rank"],x["id"]))
-        initial=[x for x in group if x["generation_rank"]<=10]
-        reserve=[x for x in group if 10<x["generation_rank"]<=20]
+        initial=[x for x in group if x["generation_rank"]<=initial_n]
+        reserve=[x for x in group if initial_n<x["generation_rank"]<=20]
         if strict and [x["generation_rank"] for x in group]!=list(range(1,21)): raise ValueError("incomplete X ranks")
         if len(group)>20 or any(not 1<=x["generation_rank"]<=20 for x in group): raise ValueError("X limit")
         unresolved_initial=False
@@ -133,6 +140,7 @@ def finalize(entries,results):
     layers=[metrics(results[pid],pid,"confirm") for pid in ids]
     q24=bh([r[-1]["p_uncorrected"] for r in layers])
     qother=bh([v["p_uncorrected"] for r in layers for v in r[:-1]])
+    cap=concept_scale()["selected_per_category"]
     count=Counter();out=[]
     for i,e in enumerate(entries):
         diagnostic=[]
@@ -141,7 +149,7 @@ def finalize(entries,results):
             diagnostic.append(dict(r,q=q,pass_bh=r["auc"]>=.8 and q<=.05))
         cat=e["category"]
         passed=diagnostic[-1]["pass_bh"]
-        selected=passed and count[cat]<5
+        selected=passed and count[cat]<cap
         if selected: count[cat]+=1
         out.append(dict(pair_id=ids[i],category=cat,layers=diagnostic,selected=selected))
     return out

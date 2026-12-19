@@ -58,3 +58,44 @@ class Phase05Tests(unittest.TestCase):
         validate_cue_slots(cue)
         with self.assertRaises(ValueError): validate_cue_slots(dict(cue,human_audit=audits[:-1]))
         with self.assertRaises(ValueError): validate_cue_slots(dict(cue,rows=rows[:-1]+[rows[0]]))
+
+
+class ConceptScaleTests(unittest.TestCase):
+    """100-concept configuration (5 categories x 20) flows from experiment.json."""
+    def setUp(self):
+        from main_experiment.common import validation
+        self.validation=validation
+        self.previous=validation._CONFIG_PROFILE
+        self.addCleanup(validation.select_config_profile,self.previous)
+
+    def test_profiles(self):
+        # Missing keys fall back to the original 50-X / 8-pairs-per-category / 5-selected design.
+        original=self.validation.concept_scale({"categories":list("abcde")})
+        self.assertEqual((original["x_total"],original["max_pairs"],original["selected_per_category"]),(50,40,5))
+        self.validation.select_config_profile("v0100")
+        scale=self.validation.concept_scale()
+        self.assertEqual(scale["categories"],5)
+        self.assertEqual((scale["x_total"],scale["max_pairs"],scale["selected_per_category"]),(100,100,20))
+
+    def test_plan_uses_all_twenty_x_and_twenty_pairs_per_category(self):
+        self.validation.select_config_profile("v0100")
+        cats=[f"cat{i}" for i in range(5)]
+        xs=[dict(id=f"c{c:02}-{n:02}",category=cats[c],generation_rank=n,excluded_reasons=[]) for c in range(5) for n in range(1,21)]
+        ranks={a["id"]:rank(a) for a in xs}
+        # Every first Y passes: 20 pairs per category (=100) and no X is held back as reserve.
+        decisions={a["id"]+"-01":dict(pair_id=a["id"]+"-01",decision="pass",probe_pass=True,cue_pass=True) for a in xs}
+        state=plan(xs,ranks,decisions)
+        self.assertEqual(len(state["passed"]),100)
+        self.assertTrue(state["complete"])
+        self.assertEqual(state["active"],[])
+        # Legacy defaults still stop at 8 pairs per category.
+        self.validation.select_config_profile("legacy")
+        self.assertEqual(len(plan(xs,ranks,decisions)["passed"]),40)
+
+    def test_finalize_cap_follows_config(self):
+        entries=[dict(pair_id=f"p{i:02}",category="cat") for i in range(25)]
+        results={e["pair_id"]:result(e["pair_id"],.001,.9) for e in entries}
+        self.validation.select_config_profile("legacy")
+        self.assertEqual(sum(r["selected"] for r in finalize(entries,results)),5)
+        self.validation.select_config_profile("v0100")
+        self.assertEqual(sum(r["selected"] for r in finalize(entries,results)),20)
