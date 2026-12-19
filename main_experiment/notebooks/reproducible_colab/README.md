@@ -9,8 +9,7 @@
 
 | 工程 | ノートブック | 環境 | 受け取る値（設定フォーム） | 次へ渡す値 |
 |---|---|---|---|---|
-| 01 | [概念候補・X/Y順位](01_concept_candidates.ipynb) | CPU+API | `RUN_ID`（01/02で共通） | `RUN_ID` |
-| 02 | [Probe説明文](02_probe_text_generation.ipynb) | CPU+API | 01と同じ `RUN_ID` | `RUN_ID` |
+| 01・02 | [概念候補・Probe説明文](01_02_concept_and_probe_texts.ipynb) | CPU+API | `STEP`（01→02の順に切替）、`RUN_ID`（共通） | `RUN_ID` |
 | 03 | [Hidden State](03_probe_hidden_states.ipynb) | GPU | `SOURCE_RUN_02` | GPU run / commit |
 | 04 | [Probe学習](04_probe_training.ipynb) | CPU | `SOURCE_RUN_02`、`GPU_RUN`、`GPU_COMMIT` | CPU run / commit |
 | 05a | [概念選定・06への引継ぎ](05a_concept_handoff.ipynb) | CPU | `CPU_RUN`、`CPU_COMMIT` | 05のrun / commit / handoff key / SHA256 |
@@ -21,7 +20,7 @@
 | 09 | [Probe / Logit Lens](09_probe_logit_lens.ipynb) | GPU | `source08`、`probe_run`（04のCPU run） | `run_id` |
 | 10 | [回答生成](10_response_generation.ipynb) | GPU | `source08`、`source09` | `run_id` |
 | 11 | [回答評価](11_response_evaluation.ipynb) | CPU+API | `source10`、`source07` | `run_id` |
-| 12 | [統計解析](12_statistical_analysis.ipynb) | CPU | `source09`、`source10` | 図表・CSV |
+| 12 | [統計解析](12_statistical_analysis.ipynb) | CPU | `source09`、`source10`、（保存時）`save_to_github` | 図表・CSV（GitHubの `main_experiment/runs/<analysis_id>/` に保存可） |
 
 **実行順は 01 → 02 → 03 → 04 → 05a → 06 → 07 → 05b → 08 → … → 12 です。** 05bは07の凍結結果が必要なため、05aと分けています。各ノートブックは1回の実行で完結します。
 

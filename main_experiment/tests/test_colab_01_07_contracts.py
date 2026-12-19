@@ -12,8 +12,8 @@ from unittest.mock import patch
 ROOT = Path(__file__).resolve().parents[2]
 NOTEBOOK_ROOT = ROOT / "main_experiment/notebooks/reproducible_colab"
 FILENAMES = {
-    "01": "01_concept_candidates.ipynb",
-    "02": "02_probe_text_generation.ipynb",
+    "01": "01_02_concept_and_probe_texts.ipynb",
+    "02": "01_02_concept_and_probe_texts.ipynb",
     "03": "03_probe_hidden_states.ipynb",
     "04": "04_probe_training.ipynb",
     "05": "05b_concept_confirmation.ipynb",

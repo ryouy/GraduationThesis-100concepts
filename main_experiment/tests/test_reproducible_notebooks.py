@@ -28,7 +28,7 @@ class ReproducibleNotebookTests(unittest.TestCase):
 
     def test_twelve_steps_with_05_split(self):
         names = [n.split("_")[0] for n in self.books]
-        self.assertEqual(names, ["01", "02", "03", "04", "05a", "05b"] + [f"{i:02d}" for i in range(6, 13)])
+        self.assertEqual(names, ["01", "03", "04", "05a", "05b"] + [f"{i:02d}" for i in range(6, 13)])
 
     def test_code_cells_compile(self):
         for name, nb in self.books.items():
@@ -79,6 +79,22 @@ class ReproducibleNotebookTests(unittest.TestCase):
         for name, nb in self.books.items():
             for src, _ in cells(nb):
                 self.assertNotIn("@@", src, name)
+
+
+class SavingAndMergeTests(unittest.TestCase):
+    def test_12_can_save_results_to_github_in_batches(self):
+        nb = json.loads((NOTEBOOKS[0].parent / "12_statistical_analysis.ipynb").read_text(encoding="utf-8"))
+        text = "\n".join("".join(c["source"]) for c in nb["cells"] if c["cell_type"] == "code")
+        self.assertRegex(text, r"(?m)^save_to_github = False #@param")
+        self.assertIn("commit_batch(", text)
+        self.assertIn("RateLimiter(", text)
+        self.assertIn("SAVE_MANIFEST.json", text)
+
+    def test_01_02_are_merged_with_a_step_selector(self):
+        nb = json.loads((NOTEBOOKS[0].parent / "01_02_concept_and_probe_texts.ipynb").read_text(encoding="utf-8"))
+        text = "\n".join("".join(c["source"]) for c in nb["cells"] if c["cell_type"] == "code")
+        self.assertIn('STEP = "01 概念候補・X/Y順位" #@param ["01', text)
+        self.assertIn('"--step",STEP_ID', text)
 
 
 if __name__ == "__main__":
