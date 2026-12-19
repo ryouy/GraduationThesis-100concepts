@@ -30,6 +30,15 @@ class ReproducibleNotebookTests(unittest.TestCase):
         names = [n.split("_")[0] for n in self.books]
         self.assertEqual(names, ["01", "03", "04", "05a", "05b"] + [f"{i:02d}" for i in range(6, 13)])
 
+    def test_param_lines_have_no_trailing_comment(self):
+        # Colab only renders a checkbox/dropdown when #@param ends the line; a trailing "# note" turns it into a plain text box.
+        bad = re.compile(r"#@param\s*(\{[^\n]*?\}|\[[^\n]*?\])\s*#")
+        for name, nb in self.books.items():
+            for src, kind in cells(nb):
+                if kind == "code":
+                    for line in src.splitlines():
+                        self.assertIsNone(bad.search(line), f"{name}: {line}")
+
     def test_code_cells_compile(self):
         for name, nb in self.books.items():
             for i, (src, kind) in enumerate(cells(nb)):
