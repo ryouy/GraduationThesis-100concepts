@@ -16,7 +16,8 @@ FILENAMES = {
     "02": "02_probe_text_generation.ipynb",
     "03": "03_probe_hidden_states.ipynb",
     "04": "04_probe_training.ipynb",
-    "05": "05_concept_selection.ipynb",
+    "05": "05b_concept_confirmation.ipynb",
+    "05a": "05a_concept_handoff.ipynb",
     "06": "06_cue_generation_export.ipynb",
     "07": "07_cue_selection.ipynb",
 }
@@ -30,7 +31,7 @@ class CanonicalNotebookTests(unittest.TestCase):
         return data
 
     def test_all_seven_have_parseable_code_and_explanation(self):
-        self.assertEqual(len(FILENAMES), 7)
+        self.assertEqual(len(FILENAMES), 8)
         for phase in FILENAMES:
             with self.subTest(phase=phase):
                 nb = self.notebook(phase)

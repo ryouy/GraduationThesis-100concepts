@@ -26,8 +26,9 @@ class ReproducibleNotebookTests(unittest.TestCase):
     def setUpClass(cls):
         cls.books = {p.name: json.loads(p.read_text(encoding="utf-8")) for p in NOTEBOOKS}
 
-    def test_twelve_notebooks(self):
-        self.assertEqual([n[:2] for n in self.books], [f"{i:02d}" for i in range(1, 13)])
+    def test_twelve_steps_with_05_split(self):
+        names = [n.split("_")[0] for n in self.books]
+        self.assertEqual(names, ["01", "02", "03", "04", "05a", "05b"] + [f"{i:02d}" for i in range(6, 13)])
 
     def test_code_cells_compile(self):
         for name, nb in self.books.items():

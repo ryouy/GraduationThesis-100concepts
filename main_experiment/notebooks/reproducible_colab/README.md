@@ -13,16 +13,17 @@
 | 02 | [Probe説明文](02_probe_text_generation.ipynb) | CPU+API | 01と同じ `RUN_ID` | `RUN_ID` |
 | 03 | [Hidden State](03_probe_hidden_states.ipynb) | GPU | `SOURCE_RUN_02` | GPU run / commit |
 | 04 | [Probe学習](04_probe_training.ipynb) | CPU | `SOURCE_RUN_02`、`GPU_RUN`、`GPU_COMMIT` | CPU run / commit |
-| 05 | [概念選定＋独立確認](05_concept_selection.ipynb) | CPU+GPU+API | `CPU_RUN`、`CPU_COMMIT`、（後半）`SEVEN_RUN` | 05のrun / commit / handoff key / SHA256 |
+| 05a | [概念選定・06への引継ぎ](05a_concept_handoff.ipynb) | CPU | `CPU_RUN`、`CPU_COMMIT` | 05のrun / commit / handoff key / SHA256 |
 | 06 | [Cue生成・エクスポート](06_cue_generation_export.ipynb) | CPU+API | `SOURCE_RUN_05`、`SOURCE_COMMIT_05`、`SOURCE_KEY_05`、`SOURCE_SHA256_05` | `EXPORT_RUN` |
 | 07 | [Cue選定](07_cue_selection.ipynb) | CPU | `SOURCE_RUN`（06の `EXPORT_RUN`） | `OUTPUT_RUN` |
+| 05b | [独立確認・BH補正・正式採択](05b_concept_confirmation.ipynb) | CPU+GPU+API | `CPU_RUN`、`CPU_COMMIT`、`SEVEN_RUN`（07の `OUTPUT_RUN`） | 採択ペア（08以降へ） |
 | 08 | [本実験Hidden State](08_main_hidden_states.ipynb) | GPU | `source_run`（07の `OUTPUT_RUN`） | `run_id` |
 | 09 | [Probe / Logit Lens](09_probe_logit_lens.ipynb) | GPU | `source08`、`probe_run`（04のCPU run） | `run_id` |
 | 10 | [回答生成](10_response_generation.ipynb) | GPU | `source08`、`source09` | `run_id` |
 | 11 | [回答評価](11_response_evaluation.ipynb) | CPU+API | `source10`、`source07` | `run_id` |
 | 12 | [統計解析](12_statistical_analysis.ipynb) | CPU | `source09`、`source10` | 図表・CSV |
 
-**05は2回実行します。** 05は工程上、先に04の探索結果を06へ渡すため07より前に1度実行します。この時点では07の凍結成果がないため、05後半の必須チェックで停止するのが正常です。06→07の完了後に、同じ05を再実行します（保存済みの前半を再利用して後半へ進みます）。
+**実行順は 01 → 02 → 03 → 04 → 05a → 06 → 07 → 05b → 08 → … → 12 です。** 05bは07の凍結結果が必要なため、05aと分けています。各ノートブックは1回の実行で完結します。
 
 ## 設定フォーム
 
