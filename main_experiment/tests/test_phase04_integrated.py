@@ -44,6 +44,16 @@ class MockRemote:
         aid=len(self.assets)+1;self.assets[aid]=data
         return dict(kind="release",tag=tag,name=sha256(data)+"-"+name,asset_id=aid,bytes=len(data),sha256=sha256(data))
     def download_asset(self,aid): return self.assets[aid]
+    def download_artifact(self,artifact):
+        # Mirrors GitHubStorage.download_artifact: legacy assets or ZIP members.
+        raw=self.download_asset(artifact["asset_id"])
+        if "member" not in artifact:
+            return raw
+        import io,zipfile
+        if (len(raw)!=artifact["archive_bytes"] or sha256(raw)!=artifact["archive_sha256"]):
+            raise ValueError("release archive SHA256 mismatch")
+        with zipfile.ZipFile(io.BytesIO(raw)) as z:
+            return z.read(artifact["member"])
     def statistics(self): return {}
 
 class TestIntegrated(unittest.TestCase):
@@ -144,12 +154,13 @@ class TestIntegrated(unittest.TestCase):
         with patch.object(cpu,"fit_layer",side_effect=interrupt):
             with self.assertRaises(KeyboardInterrupt):
                 self.go("explore","04 only")
-        self.assertTrue(any(phase=="04" and event["status"]=="stopped" and event["saved"]==24 for phase,event in self.events))
+        self.assertTrue(any(phase=="04" and event["status"]=="stopped" and event["saved"]==0 for phase,event in self.events))
+        # CPU results are committed in batches: an interruption before the flush saves nothing.
         stale=self.storage.head()
         self.reopen()
         with patch.object(cpu,"fit_layer",wraps=cpu.fit_layer) as fit:
             result=self.go("explore","resume",gpu_factory=lambda:self.fail("duplicate GPU load"))
-            self.assertEqual(fit.call_count,24)
+            self.assertEqual(fit.call_count,48)
         self.assertEqual(len(result["results"]),2)
         with self.assertRaises(HeadConflict):
             self.storage.commit_batch({},expected_head=stale,message="stale writer")

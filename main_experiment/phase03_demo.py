@@ -83,6 +83,16 @@ class DemoStorage:
         row=self.db.execute("SELECT data FROM assets WHERE id=?",(aid,)).fetchone()
         if row is None: raise FileNotFoundError(aid)
         return row[0]
+    def download_artifact(self,artifact):
+        # Mirrors GitHubStorage.download_artifact: legacy assets or ZIP members.
+        raw=self.download_asset(artifact["asset_id"])
+        if "member" not in artifact:
+            return raw
+        import io,zipfile
+        if (len(raw)!=artifact["archive_bytes"] or sha256(raw)!=artifact["archive_sha256"]):
+            raise ValueError("release archive SHA256 mismatch")
+        with zipfile.ZipFile(io.BytesIO(raw)) as z:
+            return z.read(artifact["member"])
     def statistics(self):
         return {"local_only":True,"assets":self.db.execute("SELECT count(*) FROM assets").fetchone()[0]}
 

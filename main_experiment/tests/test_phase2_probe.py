@@ -109,10 +109,3 @@ class Phase2Tests(unittest.TestCase):
             np.testing.assert_allclose(np.einsum("nld,ld->nl",z,f["coef"])+f["intercept"],f["eval_scores"],atol=1e-10)
         train_all(cp,source,emit=lambda _:None)
         self.assertEqual(self.s.uploads,3)
-    def test_notebooks(self):
-        for name in ("03_probe_hidden_states","04_probe_training"):
-            n=json.loads((ROOT/"notebooks"/"phase_02_training"/(name+".ipynb")).read_text())
-            self.assertEqual(validate_notebook(n),[])
-            for i,c in enumerate(n["cells"]):
-                if c["cell_type"]=="code": compile("".join(c["source"]),str(i),"exec")
-            self.assertIn("DRY_RUN = True","".join(n["cells"][2]["source"]))

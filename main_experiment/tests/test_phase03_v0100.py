@@ -13,6 +13,15 @@ class MemoryCheckpoint:
     def __init__(self):
         self.storage=MemoryStorage();self.head="synthetic";self.manifest={"run_id":"synthetic","chunks":{}}
         self.fail=False
+    def save_batch(self,chunks,**_):
+        # Same all-or-nothing contract as Checkpoint.save_batch for these in-memory doubles.
+        snapshot=({k:dict(v) for k,v in self.manifest["chunks"].items()},dict(self.storage.files),dict(self.storage.assets))
+        try:
+            for c in chunks:
+                self.save(c["chunk_id"],c["step_id"],c.get("artifacts",{}),c.get("releases",{}),c.get("units",0))
+        except Exception:
+            self.manifest["chunks"],self.storage.files,self.storage.assets=snapshot
+            raise
     def save(self,key,step,artifacts,releases,units):
         if self.fail: raise OSError("synthetic failure")
         refs=[]

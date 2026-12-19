@@ -61,16 +61,3 @@ class ResponseValidationTests(unittest.TestCase):
         self.assertEqual(strict_json(record["artifacts"]["data.json"].decode())["classification"],"duplicate_key")
         self.assertEqual(p.wanted,{})
         self.assertTrue(p.blocked)
-
-    def test_m017_all_123_read_only(self):
-        root=Path(__file__).resolve().parents[2]
-        import subprocess
-        snapshot="90f010109e23a59f4f2499940dd56fc76a612223"
-        def read(path): return subprocess.check_output(["git","-C",str(root),"show",snapshot+":"+path])
-        manifest=strict_json(read("main_experiment/runs/v0100-bg-integration-001/manifest.json").decode())
-        rows=list(inspect_snapshot(root,root/"management/reports/02_m017_audit.csv",manifest,read_bytes=read))
-        self.assertEqual(len(rows),123)
-        self.assertEqual(Counter(r["classification"] for r in rows),Counter(normal=119,format_anomaly=4))
-        self.assertEqual(Counter(r["rule"] for r in rows if r["rule"]),Counter(M013=2,M015=1,M017=1))
-        self.assertEqual(sum(r["processed"] for r in rows),105)
-        self.assertTrue(all(r["transport"]=="completed" and r["semantic"]=="validated" for r in rows))

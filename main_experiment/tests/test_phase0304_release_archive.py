@@ -52,6 +52,12 @@ class MemoryStorage:
         return sha256(self.files[artifact["path"]]) == artifact["sha256"]
 
 class ArchiveTests(unittest.TestCase):
+    def setUp(self):
+        # The config profile is process-global; do not depend on import order of other test modules.
+        import main_experiment.common.validation as validation
+        previous = validation._CONFIG_PROFILE
+        select_config_profile("v0100")
+        self.addCleanup(select_config_profile, previous)
     def test_many_chunks_one_upload(self):
         storage = MemoryStorage()
         with patch("main_experiment.common.checkpoint.progress_files",return_value={}):

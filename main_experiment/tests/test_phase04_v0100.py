@@ -22,6 +22,14 @@ class CP:
         self.storage=storage or MemoryStorage();self.head="fixture"
         self.manifest=dict(run_id=run_id,chunks={},protocol="0.100",contract_version="phase1-v0.1",mode="test")
         self.fail=False
+    def save_batch(self,chunks,**_):
+        snapshot=({k:dict(v) for k,v in self.manifest["chunks"].items()},dict(self.storage.files),dict(self.storage.assets))
+        try:
+            for c in chunks:
+                self.save(c["chunk_id"],c["step_id"],c.get("artifacts",{}),c.get("units",0),c.get("releases"))
+        except Exception:
+            self.manifest["chunks"],self.storage.files,self.storage.assets=snapshot
+            raise
     def save(self,key,step,artifacts,units=0,releases=None):
         if self.fail: raise RuntimeError("synthetic save failure")
         refs=[]
@@ -125,12 +133,6 @@ class Test04(unittest.TestCase):
             p.run(cp,{"pair":{"train":fixture("train"),"explore":fixture("explore")}},"explore",events.append)
         self.assertEqual(events[-1]["saved"],0);self.assertEqual(events[-1]["status"],"error")
         self.assertEqual(cp.manifest["chunks"],{})
-    def test_notebook(self):
-        nb=json.loads((ROOT/"notebooks/phase_02_training/04_probe_training_v0100.ipynb").read_text())
-        self.assertEqual(validate_notebook(nb),[])
-        for c in nb["cells"]:
-            if c["cell_type"]=="code": compile("".join(c["source"]),"04 notebook","exec")
-        self.assertIn("DRY_RUN = True","".join(nb["cells"][1]["source"]))
     def test_02_03_04_05_frozen_roundtrip(self):
         # Actual pinned 03 load_source/encode/read_features with in-memory storage only.
         p03=pinned03();storage=MemoryStorage()

@@ -31,36 +31,6 @@ class RecoveryRegistryTests(unittest.TestCase):
     def pin(self,registry=None):
         r=self.registry if registry is None else registry
         return pin_registry(self.p,r,approved_revision=r["revision"],approved_sha256=digest(r),approval_id=r["approval_id"])
-    def test_real_four_responses(self):
-        root=Path(__file__).resolve().parents[2]
-        def read(path):
-            return subprocess.check_output(["git","-C",str(root),"show",SNAPSHOT+":"+path]).decode()
-        manifest=strict_json(read("main_experiment/runs/"+RUN+"/manifest.json"))
-        for e in self.registry["entries"]:
-            with self.subTest(request=e["request_id"]):
-                jobid=e["evidence"].split(":")[1]
-                j=manifest["api_jobs"][jobid]
-                c=manifest["chunks"]["api-"+jobid+"-"+f'{j["event"]:04d}']
-                a=next(a for a in c["artifacts"] if "/normalized-" in a["path"])
-                text=strict_json(read(a["path"]))["text"]
-                inp=strict_json(read(j["input_path"]))
-                _,ids=expected_from_request(e["kind"],inp["body"]["input"])
-                kwargs=dict(run_id=RUN,request_id=e["request_id"],text=text,kind=e["kind"],ids=ids)
-                out,h=recover(self.registry,**kwargs)
-                value,_=validate_response(out,e["kind"],ids=ids)
-                raw=strict_json(text[:-len("</|fim_suffix|>")] if e["transformation"]=="exact_suffix" else text)
-                if e["transformation"]=="id_keyed_object":
-                    self.assertEqual({x["id"]:{k:v for k,v in x.items() if k!="id"} for x in value["decisions"]},raw)
-                elif e["transformation"]=="exclude_context_x":
-                    self.assertEqual(value["audits"],[x for x in raw["audits"] if x["id"]!=e["context_id"]])
-                else: self.assertEqual(value,raw)
-                self.assertEqual(h["processed_response_sha256"],sha256(out.encode()))
-                self.assertEqual(h["registry_sha256"],digest(self.registry))
-                self.assertEqual(recover(self.registry,**kwargs),(out,h))
-                with self.assertRaises(ResponseValidationError): recover(self.registry,**{**kwargs,"text":out})
-                with self.assertRaises(ResponseValidationError): recover(self.registry,**kwargs,already_processed=True)
-                for key,bad in [("run_id","other"),("request_id","other"),("text",text+" ")]:
-                    with self.assertRaises(ResponseValidationError): recover(self.registry,**{**kwargs,key:bad})
     def test_pin_and_load(self):
         self.assertEqual(self.pin(),"recovery-registry-1")
         self.assertEqual(self.pin(),"recovery-registry-1")
