@@ -121,7 +121,7 @@ class LocalStorage:
             # Preserve the actual GitHub HTTP status and operation. Never print tokens.
             status=getattr(exc,"status",None)
             detail=(f" HTTP {status}" if status is not None else "")
-            raise SyncError("GitHub API保存に失敗（"+type(exc).__name__+detail+"）。ローカルの未同期データを保持") from None
+            raise SyncError("GitHub API保存に失敗（"+type(exc).__name__+detail+"）。"+(str(exc) if status is not None else "通信結果の確定が必要")+"。ローカルの未同期データを保持") from None
         with self.db:
             self._set("api_commits",int(self._get("api_commits","0"))+1)
 
