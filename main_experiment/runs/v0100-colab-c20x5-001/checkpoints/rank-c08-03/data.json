@@ -1,0 +1,675 @@
+{
+  "models": {
+    "api": {
+      "model": "gpt-6-luna",
+      "reasoning_effort": "medium",
+      "temperature": null
+    },
+    "embedding": {
+      "id": "sentence-transformers/all-mpnet-base-v2",
+      "revision": "e8c3b32edf5434bc2275fc9bab85f82640a19130"
+    },
+    "models": {
+      "0.5B": {
+        "hidden_size": 896,
+        "id": "Qwen/Qwen2.5-0.5B-Instruct",
+        "layers": 24,
+        "revision": "7ae557604adf67be50417f59c2c2f167def9a775"
+      },
+      "1.5B": {
+        "id": "Qwen/Qwen2.5-1.5B-Instruct",
+        "revision": null
+      },
+      "3B": {
+        "id": "Qwen/Qwen2.5-3B-Instruct",
+        "revision": null
+      },
+      "7B": {
+        "id": "Qwen/Qwen2.5-7B-Instruct",
+        "revision": null
+      }
+    },
+    "primary": "0.5B"
+  },
+  "x": {
+    "aliases": [],
+    "ambiguity": "Moderate; also names a color.",
+    "audit": {
+      "id": "c08-03",
+      "missing_aliases": [],
+      "reason": "Orange is a very familiar English noun. The definition clearly and accurately identifies the citrus fruit; its color sense is a separate, well-known meaning.",
+      "verdict": "pass"
+    },
+    "category": "果物",
+    "clarity": "Clear in a fruit context.",
+    "concreteness": "High; a tangible fruit.",
+    "definition": "A round citrus fruit with juicy segments and a thick rind.",
+    "excluded_reasons": [],
+    "familiarity": "Very familiar worldwide.",
+    "generation_rank": 3,
+    "id": "c08-03",
+    "name": "orange",
+    "pos": "noun"
+  },
+  "y_candidates": [
+    {
+      "aliases": [],
+      "ambiguity": "Low; also used for a defective product.",
+      "audit": {
+        "id": "c08-03-y-01",
+        "missing_aliases": [],
+        "reason": "“Lemon” is a familiar noun, and the definition clearly and accurately describes the fruit. The defective-product sense is secondary; it is neither a synonym nor a direct hypernym or hyponym of orange.",
+        "verdict": "pass"
+      },
+      "category": "果物",
+      "clarity": "Clear in a fruit context.",
+      "concreteness": "High; a tangible fruit.",
+      "definition": "A yellow citrus fruit with a sour, juicy interior and a fragrant rind.",
+      "dxy": 0.1508147120475769,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Very familiar worldwide.",
+      "generation_rank": 1,
+      "id": "c08-03-y-01",
+      "name": "lemon",
+      "pair_id": "c08-03-01",
+      "pos": "noun",
+      "rank": 14,
+      "token_diff": 1,
+      "x_id": "c08-03",
+      "x_tokens": 1,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Low; mainly names the fruit.",
+      "audit": {
+        "id": "c08-03-y-02",
+        "missing_aliases": [],
+        "reason": "“Grapefruit” is a familiar noun, and the definition clearly describes its typical tart, sometimes bitter fruit. It is not a synonym nor a direct hypernym or hyponym of orange.",
+        "verdict": "pass"
+      },
+      "category": "果物",
+      "clarity": "Clear and specific.",
+      "concreteness": "High; a tangible fruit.",
+      "definition": "A large citrus fruit with juicy segments and a tart, sometimes bitter flavor.",
+      "dxy": 0.1152191162109375,
+      "eligible": false,
+      "excluded_reasons": [
+        "token_difference"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "Widely familiar.",
+      "generation_rank": 2,
+      "id": "c08-03-y-02",
+      "name": "grapefruit",
+      "pair_id": "c08-03-02",
+      "pos": "noun",
+      "rank": null,
+      "token_diff": 2,
+      "x_id": "c08-03",
+      "x_tokens": 1,
+      "y_tokens": 3
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Moderate; also names a color and a building material.",
+      "audit": {
+        "id": "c08-03-y-03",
+        "missing_aliases": [],
+        "reason": "“Lime” is a familiar noun, and the definition clearly describes a common lime. The color and building-material senses do not make the fruit definition unclear; it is not a synonym nor a direct hypernym or hyponym of orange.",
+        "verdict": "pass"
+      },
+      "category": "果物",
+      "clarity": "Clear in a fruit context.",
+      "concreteness": "High; a tangible fruit.",
+      "definition": "A small green citrus fruit with a sour, juicy interior.",
+      "dxy": 0.147333025932312,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": true,
+      "familiarity": "Very familiar worldwide.",
+      "generation_rank": 3,
+      "id": "c08-03-y-03",
+      "name": "lime",
+      "pair_id": "c08-03-03",
+      "pos": "noun",
+      "rank": 5,
+      "token_diff": 0,
+      "x_id": "c08-03",
+      "x_tokens": 1,
+      "y_tokens": 1
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Moderate; also names a technology company.",
+      "audit": {
+        "id": "c08-03-y-04",
+        "missing_aliases": [],
+        "reason": "“Apple” is a very familiar noun, and the definition clearly and accurately identifies the fruit. It is not a synonym nor a direct hypernym or hyponym of orange.",
+        "verdict": "pass"
+      },
+      "category": "果物",
+      "clarity": "Clear in a food context.",
+      "concreteness": "High; a tangible fruit.",
+      "definition": "A crisp, round fruit that grows on trees and has a core containing seeds.",
+      "dxy": 0.3102419376373291,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": true,
+      "familiarity": "Very familiar worldwide.",
+      "generation_rank": 4,
+      "id": "c08-03-y-04",
+      "name": "apple",
+      "pair_id": "c08-03-04",
+      "pos": "noun",
+      "rank": 2,
+      "token_diff": 0,
+      "x_id": "c08-03",
+      "x_tokens": 1,
+      "y_tokens": 1
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Low; mainly names the fruit.",
+      "audit": {
+        "id": "c08-03-y-05",
+        "missing_aliases": [],
+        "reason": "“Banana” is a very familiar noun, and the definition clearly describes the fruit. It is not a synonym nor a direct hypernym or hyponym of orange.",
+        "verdict": "pass"
+      },
+      "category": "果物",
+      "clarity": "Clear and specific.",
+      "concreteness": "High; a tangible fruit.",
+      "definition": "A long, curved fruit with soft flesh and a peel that is usually yellow when ripe.",
+      "dxy": 0.27022647857666016,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": true,
+      "familiarity": "Very familiar worldwide.",
+      "generation_rank": 5,
+      "id": "c08-03-y-05",
+      "name": "banana",
+      "pair_id": "c08-03-05",
+      "pos": "noun",
+      "rank": 3,
+      "token_diff": 0,
+      "x_id": "c08-03",
+      "x_tokens": 1,
+      "y_tokens": 1
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Moderate; also names a pale pinkish color.",
+      "audit": {
+        "id": "c08-03-y-06",
+        "missing_aliases": [],
+        "reason": "“Peach” is a familiar noun, and the definition clearly and accurately describes the fruit. Its color sense is secondary and does not obscure the definition; it is not a synonym nor a direct hypernym or hyponym of orange.",
+        "verdict": "pass"
+      },
+      "category": "果物",
+      "clarity": "Clear in a fruit context.",
+      "concreteness": "High; a tangible fruit.",
+      "definition": "A soft, round fruit with fuzzy skin and a large central stone.",
+      "dxy": 0.27711033821105957,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Very familiar.",
+      "generation_rank": 6,
+      "id": "c08-03-y-06",
+      "name": "peach",
+      "pair_id": "c08-03-06",
+      "pos": "noun",
+      "rank": 10,
+      "token_diff": 1,
+      "x_id": "c08-03",
+      "x_tokens": 1,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Low; mainly names the fruit.",
+      "audit": {
+        "id": "c08-03-y-07",
+        "missing_aliases": [],
+        "reason": "“Pear” is a familiar noun, and the definition clearly describes a typical pear. It is not a synonym nor a direct hypernym or hyponym of orange.",
+        "verdict": "pass"
+      },
+      "category": "果物",
+      "clarity": "Clear and specific.",
+      "concreteness": "High; a tangible fruit.",
+      "definition": "A sweet fruit with a narrow top, rounded base, and edible skin.",
+      "dxy": 0.208532452583313,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": true,
+      "familiarity": "Very familiar.",
+      "generation_rank": 7,
+      "id": "c08-03-y-07",
+      "name": "pear",
+      "pair_id": "c08-03-07",
+      "pos": "noun",
+      "rank": 4,
+      "token_diff": 0,
+      "x_id": "c08-03",
+      "x_tokens": 1,
+      "y_tokens": 1
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Low; mainly names the fruit.",
+      "audit": {
+        "id": "c08-03-y-08",
+        "missing_aliases": [],
+        "reason": "“Mango” is a familiar noun, and the definition clearly and accurately describes the fruit. It is not a synonym nor a direct hypernym or hyponym of orange.",
+        "verdict": "pass"
+      },
+      "category": "果物",
+      "clarity": "Clear and specific.",
+      "concreteness": "High; a tangible fruit.",
+      "definition": "A tropical fruit with sweet flesh surrounding a large flat stone.",
+      "dxy": 0.32439911365509033,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Very familiar worldwide.",
+      "generation_rank": 8,
+      "id": "c08-03-y-08",
+      "name": "mango",
+      "pair_id": "c08-03-08",
+      "pos": "noun",
+      "rank": 7,
+      "token_diff": 1,
+      "x_id": "c08-03",
+      "x_tokens": 1,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [
+        "ananas"
+      ],
+      "ambiguity": "Low; mainly names the fruit.",
+      "audit": {
+        "id": "c08-03-y-09",
+        "missing_aliases": [
+          "ananas"
+        ],
+        "reason": "“Pineapple” is a familiar noun, and the definition clearly and accurately describes the fruit. “Ananas” is an English alternate name; the concept is not a synonym nor a direct hypernym or hyponym of orange.",
+        "verdict": "pass"
+      },
+      "category": "果物",
+      "clarity": "Clear and specific.",
+      "concreteness": "High; a tangible fruit.",
+      "definition": "A tropical fruit with a tough patterned rind, spiky leaves, and sweet yellow flesh.",
+      "dxy": 0.21997380256652832,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Very familiar worldwide.",
+      "generation_rank": 9,
+      "id": "c08-03-y-09",
+      "name": "pineapple",
+      "pair_id": "c08-03-09",
+      "pos": "noun",
+      "rank": 13,
+      "token_diff": 1,
+      "x_id": "c08-03",
+      "x_tokens": 1,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Low; mainly names the fruit.",
+      "audit": {
+        "id": "c08-03-y-10",
+        "missing_aliases": [],
+        "reason": "“Strawberry” is a very familiar noun, and the definition clearly identifies the familiar fruit. It is not a synonym nor a direct hypernym or hyponym of orange.",
+        "verdict": "pass"
+      },
+      "category": "果物",
+      "clarity": "Clear and specific.",
+      "concreteness": "High; a tangible fruit.",
+      "definition": "A small red fruit with tiny seeds on its surface and a leafy top.",
+      "dxy": 0.327083945274353,
+      "eligible": false,
+      "excluded_reasons": [
+        "token_difference"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "Very familiar worldwide.",
+      "generation_rank": 10,
+      "id": "c08-03-y-10",
+      "name": "strawberry",
+      "pair_id": "c08-03-10",
+      "pos": "noun",
+      "rank": null,
+      "token_diff": 2,
+      "x_id": "c08-03",
+      "x_tokens": 1,
+      "y_tokens": 3
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Low; mainly names the fruit.",
+      "audit": {
+        "id": "c08-03-y-11",
+        "missing_aliases": [],
+        "reason": "“Watermelon” is a very familiar noun, and the definition clearly and accurately describes the fruit. It is not a synonym nor a direct hypernym or hyponym of orange.",
+        "verdict": "pass"
+      },
+      "category": "果物",
+      "clarity": "Clear and specific.",
+      "concreteness": "High; a tangible fruit.",
+      "definition": "A large, juicy fruit with a thick green rind and usually red flesh.",
+      "dxy": 0.22494369745254517,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Very familiar worldwide.",
+      "generation_rank": 11,
+      "id": "c08-03-y-11",
+      "name": "watermelon",
+      "pair_id": "c08-03-11",
+      "pos": "noun",
+      "rank": 12,
+      "token_diff": 1,
+      "x_id": "c08-03",
+      "x_tokens": 1,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Low; mainly names the fruit.",
+      "audit": {
+        "id": "c08-03-y-12",
+        "missing_aliases": [],
+        "reason": "“Coconut” is a familiar noun, and the definition clearly identifies the familiar fruit and its typical interior. It is not a synonym nor a direct hypernym or hyponym of orange.",
+        "verdict": "pass"
+      },
+      "category": "果物",
+      "clarity": "Clear and specific.",
+      "concreteness": "High; a tangible fruit.",
+      "definition": "A large tropical fruit with a hard shell, white flesh, and clear liquid inside.",
+      "dxy": 0.22978609800338745,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Very familiar worldwide.",
+      "generation_rank": 12,
+      "id": "c08-03-y-12",
+      "name": "coconut",
+      "pair_id": "c08-03-12",
+      "pos": "noun",
+      "rank": 11,
+      "token_diff": 1,
+      "x_id": "c08-03",
+      "x_tokens": 1,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [
+        "Chinese gooseberry",
+        "kiwi"
+      ],
+      "ambiguity": "Moderate; kiwi can also mean a bird or a person from New Zealand.",
+      "audit": {
+        "id": "c08-03-y-13",
+        "missing_aliases": [
+          "Chinese gooseberry"
+        ],
+        "reason": "“Kiwifruit” is a familiar noun, and the definition clearly and accurately describes the fruit. “Kiwi” is already listed as an alias; “Chinese gooseberry” is another English alternate name. It is not a synonym nor a direct hypernym or hyponym of orange.",
+        "verdict": "pass"
+      },
+      "category": "果物",
+      "clarity": "Clear and specific.",
+      "concreteness": "High; a tangible fruit.",
+      "definition": "A small oval fruit with fuzzy brown skin and bright green flesh dotted with tiny seeds.",
+      "dxy": 0.25907009840011597,
+      "eligible": false,
+      "excluded_reasons": [
+        "token_difference"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "Widely familiar.",
+      "generation_rank": 13,
+      "id": "c08-03-y-13",
+      "name": "kiwifruit",
+      "pair_id": "c08-03-13",
+      "pos": "noun",
+      "rank": null,
+      "token_diff": 3,
+      "x_id": "c08-03",
+      "x_tokens": 1,
+      "y_tokens": 4
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Low; mainly names the fruit.",
+      "audit": {
+        "id": "c08-03-y-14",
+        "missing_aliases": [],
+        "reason": "“Pomegranate” is a familiar noun, and the definition clearly describes the fruit and its many seeds. It is not a synonym nor a direct hypernym or hyponym of orange.",
+        "verdict": "pass"
+      },
+      "category": "果物",
+      "clarity": "Clear and specific.",
+      "concreteness": "High; a tangible fruit.",
+      "definition": "A round fruit with a tough rind and many juicy seeds inside.",
+      "dxy": 0.18039566278457642,
+      "eligible": false,
+      "excluded_reasons": [
+        "token_difference"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "Widely familiar.",
+      "generation_rank": 14,
+      "id": "c08-03-y-14",
+      "name": "pomegranate",
+      "pair_id": "c08-03-14",
+      "pos": "noun",
+      "rank": null,
+      "token_diff": 3,
+      "x_id": "c08-03",
+      "x_tokens": 1,
+      "y_tokens": 4
+    },
+    {
+      "aliases": [
+        "alligator pear"
+      ],
+      "ambiguity": "Low; mainly names the fruit.",
+      "audit": {
+        "id": "c08-03-y-15",
+        "missing_aliases": [
+          "alligator pear"
+        ],
+        "reason": "“Avocado” is a familiar noun, and the definition clearly describes the fruit. “Alligator pear” is an alternate name; the concept is not a synonym nor a direct hypernym or hyponym of orange.",
+        "verdict": "pass"
+      },
+      "category": "果物",
+      "clarity": "Clear in a food context.",
+      "concreteness": "High; a tangible fruit.",
+      "definition": "A pear-shaped fruit with creamy green flesh and a large central pit.",
+      "dxy": 0.30135178565979004,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Very familiar worldwide.",
+      "generation_rank": 15,
+      "id": "c08-03-y-15",
+      "name": "avocado",
+      "pair_id": "c08-03-15",
+      "pos": "noun",
+      "rank": 9,
+      "token_diff": 1,
+      "x_id": "c08-03",
+      "x_tokens": 1,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [
+        "papaw",
+        "pawpaw"
+      ],
+      "ambiguity": "Low; mainly names the fruit.",
+      "audit": {
+        "id": "c08-03-y-16",
+        "missing_aliases": [
+          "pawpaw",
+          "papaw"
+        ],
+        "reason": "“Papaya” is a familiar noun, and the definition clearly and accurately describes the fruit. “Pawpaw” and “papaw” are regional English alternate names; it is not a synonym nor a direct hypernym or hyponym of orange.",
+        "verdict": "pass"
+      },
+      "category": "果物",
+      "clarity": "Clear and specific.",
+      "concreteness": "High; a tangible fruit.",
+      "definition": "A tropical fruit with soft orange flesh and a central cluster of black seeds.",
+      "dxy": 0.28169262409210205,
+      "eligible": false,
+      "excluded_reasons": [
+        "token_difference"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "Widely familiar.",
+      "generation_rank": 16,
+      "id": "c08-03-y-16",
+      "name": "papaya",
+      "pair_id": "c08-03-16",
+      "pos": "noun",
+      "rank": null,
+      "token_diff": 2,
+      "x_id": "c08-03",
+      "x_tokens": 1,
+      "y_tokens": 3
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Low; mainly names the fruit.",
+      "audit": {
+        "id": "c08-03-y-17",
+        "missing_aliases": [],
+        "reason": "“Grape” is a very familiar noun, and the definition clearly and accurately describes the fruit. It is not a synonym nor a direct hypernym or hyponym of orange.",
+        "verdict": "pass"
+      },
+      "category": "果物",
+      "clarity": "Clear and specific.",
+      "concreteness": "High; a tangible fruit.",
+      "definition": "A small round fruit that grows in clusters on a vine.",
+      "dxy": 0.3154642581939697,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Very familiar worldwide.",
+      "generation_rank": 17,
+      "id": "c08-03-y-17",
+      "name": "grape",
+      "pair_id": "c08-03-17",
+      "pos": "noun",
+      "rank": 8,
+      "token_diff": 1,
+      "x_id": "c08-03",
+      "x_tokens": 1,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Low; mainly names the vegetable.",
+      "audit": {
+        "id": "c08-03-y-18",
+        "missing_aliases": [],
+        "reason": "“Carrot” is a very familiar noun, and the definition clearly and accurately describes the edible root. It is not a synonym nor a direct hypernym or hyponym of orange.",
+        "verdict": "pass"
+      },
+      "category": "果物",
+      "clarity": "Clear and specific.",
+      "concreteness": "High; a tangible food.",
+      "definition": "A tapered edible root that is commonly orange and has a crisp texture.",
+      "dxy": 0.36398792266845703,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Very familiar worldwide.",
+      "generation_rank": 18,
+      "id": "c08-03-y-18",
+      "name": "carrot",
+      "pair_id": "c08-03-18",
+      "pos": "noun",
+      "rank": 6,
+      "token_diff": 1,
+      "x_id": "c08-03",
+      "x_tokens": 1,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Low; mainly names the squash.",
+      "audit": {
+        "id": "c08-03-y-19",
+        "missing_aliases": [],
+        "reason": "“Pumpkin” is a familiar noun, and the definition clearly and accurately describes the squash. It is not a synonym nor a direct hypernym or hyponym of orange.",
+        "verdict": "pass"
+      },
+      "category": "果物",
+      "clarity": "Clear and specific.",
+      "concreteness": "High; a tangible food.",
+      "definition": "A large round orange squash with firm flesh and seeds inside.",
+      "dxy": 0.37375950813293457,
+      "eligible": false,
+      "excluded_reasons": [
+        "token_difference"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "Very familiar.",
+      "generation_rank": 19,
+      "id": "c08-03-y-19",
+      "name": "pumpkin",
+      "pair_id": "c08-03-19",
+      "pos": "noun",
+      "rank": null,
+      "token_diff": 2,
+      "x_id": "c08-03",
+      "x_tokens": 1,
+      "y_tokens": 3
+    },
+    {
+      "aliases": [
+        "pylon",
+        "road cone",
+        "safety cone"
+      ],
+      "ambiguity": "Low; mainly names a road-safety object.",
+      "audit": {
+        "id": "c08-03-y-20",
+        "missing_aliases": [
+          "road cone",
+          "safety cone",
+          "pylon"
+        ],
+        "reason": "“Traffic cone” is a familiar noun, and the definition clearly describes the road-safety object. “Road cone,” “safety cone,” and, regionally, “pylon” are alternate names. It is unrelated to orange as a fruit.",
+        "verdict": "pass"
+      },
+      "category": "果物",
+      "clarity": "Clear and specific.",
+      "concreteness": "High; a tangible object.",
+      "definition": "A bright-colored cone-shaped marker used to guide or restrict road traffic.",
+      "dxy": 0.7666059732437134,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": true,
+      "familiarity": "Very familiar.",
+      "generation_rank": 20,
+      "id": "c08-03-y-20",
+      "name": "traffic cone",
+      "pair_id": "c08-03-20",
+      "pos": "noun",
+      "rank": 1,
+      "token_diff": 1,
+      "x_id": "c08-03",
+      "x_tokens": 1,
+      "y_tokens": 2
+    }
+  ]
+}

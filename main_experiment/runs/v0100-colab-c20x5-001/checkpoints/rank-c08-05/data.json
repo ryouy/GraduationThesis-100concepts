@@ -1,0 +1,664 @@
+{
+  "models": {
+    "api": {
+      "model": "gpt-6-luna",
+      "reasoning_effort": "medium",
+      "temperature": null
+    },
+    "embedding": {
+      "id": "sentence-transformers/all-mpnet-base-v2",
+      "revision": "e8c3b32edf5434bc2275fc9bab85f82640a19130"
+    },
+    "models": {
+      "0.5B": {
+        "hidden_size": 896,
+        "id": "Qwen/Qwen2.5-0.5B-Instruct",
+        "layers": 24,
+        "revision": "7ae557604adf67be50417f59c2c2f167def9a775"
+      },
+      "1.5B": {
+        "id": "Qwen/Qwen2.5-1.5B-Instruct",
+        "revision": null
+      },
+      "3B": {
+        "id": "Qwen/Qwen2.5-3B-Instruct",
+        "revision": null
+      },
+      "7B": {
+        "id": "Qwen/Qwen2.5-7B-Instruct",
+        "revision": null
+      }
+    },
+    "primary": "0.5B"
+  },
+  "x": {
+    "aliases": [],
+    "ambiguity": "Low; usually names the fruit.",
+    "audit": {
+      "id": "c08-05",
+      "missing_aliases": [],
+      "reason": "Strawberry is a familiar English noun. The definition clearly describes the familiar fruit; the red color and externally visible seeds are typical, though not universal.",
+      "verdict": "pass"
+    },
+    "category": "果物",
+    "clarity": "Very clear fruit meaning.",
+    "concreteness": "High; a tangible fruit.",
+    "definition": "A small red fruit with tiny seeds on its outer surface.",
+    "excluded_reasons": [],
+    "familiarity": "Very familiar.",
+    "generation_rank": 5,
+    "id": "c08-05",
+    "name": "strawberry",
+    "pos": "noun"
+  },
+  "y_candidates": [
+    {
+      "aliases": [],
+      "ambiguity": "Low; usually names the berry.",
+      "audit": {
+        "id": "c08-05-y-01",
+        "missing_aliases": [],
+        "reason": "The definition is clear and broadly accurate for the familiar noun raspberry. It has the same part of speech as strawberry and is neither a synonym, alias, nor direct hypernym or hyponym of it.",
+        "verdict": "pass"
+      },
+      "category": "果物",
+      "clarity": "Clear fruit meaning.",
+      "concreteness": "High; a tangible fruit.",
+      "definition": "A small, soft berry made up of many tiny round sections.",
+      "dxy": 0.3417041301727295,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": true,
+      "familiarity": "Very familiar.",
+      "generation_rank": 1,
+      "id": "c08-05-y-01",
+      "name": "raspberry",
+      "pair_id": "c08-05-01",
+      "pos": "noun",
+      "rank": 1,
+      "token_diff": 0,
+      "x_id": "c08-05",
+      "x_tokens": 3,
+      "y_tokens": 3
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Low; usually names the fruit.",
+      "audit": {
+        "id": "c08-05-y-02",
+        "missing_aliases": [],
+        "reason": "The definition clearly describes the familiar noun blueberry. It has the same part of speech as strawberry and is neither a synonym, alias, nor direct hypernym or hyponym of it.",
+        "verdict": "pass"
+      },
+      "category": "果物",
+      "clarity": "Clear fruit meaning.",
+      "concreteness": "High; a tangible fruit.",
+      "definition": "A small round blue-purple berry that grows on a shrub.",
+      "dxy": 0.4564000368118286,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": true,
+      "familiarity": "Very familiar.",
+      "generation_rank": 2,
+      "id": "c08-05-y-02",
+      "name": "blueberry",
+      "pair_id": "c08-05-02",
+      "pos": "noun",
+      "rank": 4,
+      "token_diff": 1,
+      "x_id": "c08-05",
+      "x_tokens": 3,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Low; commonly names the fruit.",
+      "audit": {
+        "id": "c08-05-y-03",
+        "missing_aliases": [],
+        "reason": "The definition is clear and broadly accurate for the familiar noun blackberry. It has the same part of speech as strawberry and is neither a synonym, alias, nor direct hypernym or hyponym of it.",
+        "verdict": "pass"
+      },
+      "category": "果物",
+      "clarity": "Clear fruit meaning.",
+      "concreteness": "High; a tangible fruit.",
+      "definition": "A dark edible berry formed from many small rounded sections.",
+      "dxy": 0.3783789277076721,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Very familiar.",
+      "generation_rank": 3,
+      "id": "c08-05-y-03",
+      "name": "blackberry",
+      "pair_id": "c08-05-03",
+      "pos": "noun",
+      "rank": 7,
+      "token_diff": 1,
+      "x_id": "c08-05",
+      "x_tokens": 3,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Low; commonly names the fruit.",
+      "audit": {
+        "id": "c08-05-y-04",
+        "missing_aliases": [],
+        "reason": "The definition clearly describes the familiar noun cherry. It has the same part of speech as strawberry and is neither a synonym, alias, nor direct hypernym or hyponym of it.",
+        "verdict": "pass"
+      },
+      "category": "果物",
+      "clarity": "Clear fruit meaning.",
+      "concreteness": "High; a tangible fruit.",
+      "definition": "A small round fruit with a single hard stone inside.",
+      "dxy": 0.24196338653564453,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Very familiar.",
+      "generation_rank": 4,
+      "id": "c08-05-y-04",
+      "name": "cherry",
+      "pair_id": "c08-05-04",
+      "pos": "noun",
+      "rank": 11,
+      "token_diff": 1,
+      "x_id": "c08-05",
+      "x_tokens": 3,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Low; usually names the fruit.",
+      "audit": {
+        "id": "c08-05-y-05",
+        "missing_aliases": [],
+        "reason": "The definition is clear and broadly accurate for the familiar noun grape. It has the same part of speech as strawberry and is neither a synonym, alias, nor direct hypernym or hyponym of it.",
+        "verdict": "pass"
+      },
+      "category": "果物",
+      "clarity": "Clear fruit meaning.",
+      "concreteness": "High; a tangible fruit.",
+      "definition": "A small juicy fruit that grows in clusters on a vine.",
+      "dxy": 0.2383708357810974,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Very familiar.",
+      "generation_rank": 5,
+      "id": "c08-05-y-05",
+      "name": "grape",
+      "pair_id": "c08-05-05",
+      "pos": "noun",
+      "rank": 12,
+      "token_diff": 1,
+      "x_id": "c08-05",
+      "x_tokens": 3,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Low; usually names the fruit.",
+      "audit": {
+        "id": "c08-05-y-06",
+        "missing_aliases": [],
+        "reason": "The definition clearly describes the familiar noun peach. It has the same part of speech as strawberry and is neither a synonym, alias, nor direct hypernym or hyponym of it.",
+        "verdict": "pass"
+      },
+      "category": "果物",
+      "clarity": "Clear fruit meaning.",
+      "concreteness": "High; a tangible fruit.",
+      "definition": "A round fruit with fuzzy skin and a large stone.",
+      "dxy": 0.2755613327026367,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Very familiar.",
+      "generation_rank": 6,
+      "id": "c08-05-y-06",
+      "name": "peach",
+      "pair_id": "c08-05-06",
+      "pos": "noun",
+      "rank": 9,
+      "token_diff": 1,
+      "x_id": "c08-05",
+      "x_tokens": 3,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Low; usually names the fruit.",
+      "audit": {
+        "id": "c08-05-y-07",
+        "missing_aliases": [],
+        "reason": "The definition is clear and broadly accurate for the familiar noun apple. It has the same part of speech as strawberry and is neither a synonym, alias, nor direct hypernym or hyponym of it.",
+        "verdict": "pass"
+      },
+      "category": "果物",
+      "clarity": "Clear fruit meaning.",
+      "concreteness": "High; a tangible fruit.",
+      "definition": "A round fruit with crisp flesh and a central core of seeds.",
+      "dxy": 0.18497824668884277,
+      "eligible": false,
+      "excluded_reasons": [
+        "token_difference"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "Extremely familiar.",
+      "generation_rank": 7,
+      "id": "c08-05-y-07",
+      "name": "apple",
+      "pair_id": "c08-05-07",
+      "pos": "noun",
+      "rank": null,
+      "token_diff": 2,
+      "x_id": "c08-05",
+      "x_tokens": 3,
+      "y_tokens": 1
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Moderate; it can also name a color.",
+      "audit": {
+        "id": "c08-05-y-08",
+        "missing_aliases": [],
+        "reason": "The definition clearly identifies the fruit sense of the familiar noun orange; the word's color sense is a manageable ambiguity. It has the same part of speech as strawberry and is neither a synonym, alias, nor direct hypernym or hyponym of it.",
+        "verdict": "pass"
+      },
+      "category": "果物",
+      "clarity": "The fruit meaning is clear in context.",
+      "concreteness": "High; a tangible fruit.",
+      "definition": "A round citrus fruit with a thick peel and juicy segments.",
+      "dxy": 0.34010589122772217,
+      "eligible": false,
+      "excluded_reasons": [
+        "token_difference"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "Extremely familiar.",
+      "generation_rank": 8,
+      "id": "c08-05-y-08",
+      "name": "orange",
+      "pair_id": "c08-05-08",
+      "pos": "noun",
+      "rank": null,
+      "token_diff": 2,
+      "x_id": "c08-05",
+      "x_tokens": 3,
+      "y_tokens": 1
+    },
+    {
+      "aliases": [
+        "water melon"
+      ],
+      "ambiguity": "Low; usually names the fruit.",
+      "audit": {
+        "id": "c08-05-y-09",
+        "missing_aliases": [
+          "water melon"
+        ],
+        "reason": "The definition is clear and broadly accurate for the familiar noun watermelon. It has the same part of speech as strawberry and is neither a synonym, alias, nor direct hypernym or hyponym of it.",
+        "verdict": "pass"
+      },
+      "category": "果物",
+      "clarity": "Clear fruit meaning.",
+      "concreteness": "High; a tangible fruit.",
+      "definition": "A large, round fruit with green skin and sweet watery flesh.",
+      "dxy": 0.2625221014022827,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Very familiar.",
+      "generation_rank": 9,
+      "id": "c08-05-y-09",
+      "name": "watermelon",
+      "pair_id": "c08-05-09",
+      "pos": "noun",
+      "rank": 10,
+      "token_diff": 1,
+      "x_id": "c08-05",
+      "x_tokens": 3,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [
+        "ananas"
+      ],
+      "ambiguity": "Low; usually names the fruit.",
+      "audit": {
+        "id": "c08-05-y-10",
+        "missing_aliases": [
+          "ananas"
+        ],
+        "reason": "The definition clearly describes the familiar noun pineapple. It has the same part of speech as strawberry and is neither a synonym, alias, nor direct hypernym or hyponym of it.",
+        "verdict": "pass"
+      },
+      "category": "果物",
+      "clarity": "Clear fruit meaning.",
+      "concreteness": "High; a tangible fruit.",
+      "definition": "A large tropical fruit with a rough outer skin and juicy yellow flesh.",
+      "dxy": 0.3107736110687256,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Very familiar.",
+      "generation_rank": 10,
+      "id": "c08-05-y-10",
+      "name": "pineapple",
+      "pair_id": "c08-05-10",
+      "pos": "noun",
+      "rank": 8,
+      "token_diff": 1,
+      "x_id": "c08-05",
+      "x_tokens": 3,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Low; usually names the fruit.",
+      "audit": {
+        "id": "c08-05-y-11",
+        "missing_aliases": [],
+        "reason": "The definition is clear and broadly accurate for the familiar noun pear, though shape varies among varieties. It has the same part of speech as strawberry and is neither a synonym, alias, nor direct hypernym or hyponym of it.",
+        "verdict": "pass"
+      },
+      "category": "果物",
+      "clarity": "Clear fruit meaning.",
+      "concreteness": "High; a tangible fruit.",
+      "definition": "A sweet fruit that is usually wider at the bottom than at the top.",
+      "dxy": 0.383161723613739,
+      "eligible": false,
+      "excluded_reasons": [
+        "token_difference"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "Very familiar.",
+      "generation_rank": 11,
+      "id": "c08-05-y-11",
+      "name": "pear",
+      "pair_id": "c08-05-11",
+      "pos": "noun",
+      "rank": null,
+      "token_diff": 2,
+      "x_id": "c08-05",
+      "x_tokens": 3,
+      "y_tokens": 1
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Low; usually names the fruit.",
+      "audit": {
+        "id": "c08-05-y-12",
+        "missing_aliases": [],
+        "reason": "The definition clearly describes the familiar noun lemon. It has the same part of speech as strawberry and is neither a synonym, alias, nor direct hypernym or hyponym of it.",
+        "verdict": "pass"
+      },
+      "category": "果物",
+      "clarity": "Clear fruit meaning.",
+      "concreteness": "High; a tangible fruit.",
+      "definition": "A yellow citrus fruit with sour juice and fragrant peel.",
+      "dxy": 0.4597401022911072,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": true,
+      "familiarity": "Very familiar.",
+      "generation_rank": 12,
+      "id": "c08-05-y-12",
+      "name": "lemon",
+      "pair_id": "c08-05-12",
+      "pos": "noun",
+      "rank": 3,
+      "token_diff": 1,
+      "x_id": "c08-05",
+      "x_tokens": 3,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Low; usually names the food.",
+      "audit": {
+        "id": "c08-05-y-13",
+        "missing_aliases": [],
+        "reason": "The definition clearly describes the familiar noun tomato and notes its common culinary use as a vegetable. It has the same part of speech as strawberry and is neither a synonym, alias, nor direct hypernym or hyponym of it.",
+        "verdict": "pass"
+      },
+      "category": "果物",
+      "clarity": "Clear everyday meaning.",
+      "concreteness": "High; a tangible food.",
+      "definition": "A soft, juicy edible fruit that is commonly used as a vegetable.",
+      "dxy": 0.4302835464477539,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": true,
+      "familiarity": "Extremely familiar.",
+      "generation_rank": 13,
+      "id": "c08-05-y-13",
+      "name": "tomato",
+      "pair_id": "c08-05-13",
+      "pos": "noun",
+      "rank": 5,
+      "token_diff": 1,
+      "x_id": "c08-05",
+      "x_tokens": 3,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [
+        "cuke"
+      ],
+      "ambiguity": "Low; usually names the vegetable.",
+      "audit": {
+        "id": "c08-05-y-14",
+        "missing_aliases": [
+          "cuke"
+        ],
+        "reason": "The definition clearly describes the familiar noun cucumber. It has the same part of speech as strawberry and is neither a synonym, alias, nor direct hypernym or hyponym of it.",
+        "verdict": "pass"
+      },
+      "category": "果物",
+      "clarity": "Clear vegetable meaning.",
+      "concreteness": "High; a tangible food.",
+      "definition": "A long green vegetable with crisp, watery flesh.",
+      "dxy": 0.48268771171569824,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": true,
+      "familiarity": "Very familiar.",
+      "generation_rank": 14,
+      "id": "c08-05-y-14",
+      "name": "cucumber",
+      "pair_id": "c08-05-14",
+      "pos": "noun",
+      "rank": 2,
+      "token_diff": 1,
+      "x_id": "c08-05",
+      "x_tokens": 3,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Low; usually names the vegetable.",
+      "audit": {
+        "id": "c08-05-y-15",
+        "missing_aliases": [],
+        "reason": "The definition clearly describes the familiar noun carrot. It has the same part of speech as strawberry and is neither a synonym, alias, nor direct hypernym or hyponym of it.",
+        "verdict": "pass"
+      },
+      "category": "果物",
+      "clarity": "Clear vegetable meaning.",
+      "concreteness": "High; a tangible food.",
+      "definition": "A long orange root vegetable with a crisp texture.",
+      "dxy": 0.42113006114959717,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Extremely familiar.",
+      "generation_rank": 15,
+      "id": "c08-05-y-15",
+      "name": "carrot",
+      "pair_id": "c08-05-15",
+      "pos": "noun",
+      "rank": 6,
+      "token_diff": 1,
+      "x_id": "c08-05",
+      "x_tokens": 3,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Low; the plant-related meaning is common.",
+      "audit": {
+        "id": "c08-05-y-16",
+        "missing_aliases": [],
+        "reason": "The definition is clear for the familiar noun seed, though not every seed successfully grows into a plant. It has the same part of speech as strawberry and is neither a synonym, alias, nor direct hypernym or hyponym of it.",
+        "verdict": "pass"
+      },
+      "category": "果物",
+      "clarity": "Clear plant-related meaning.",
+      "concreteness": "High; a tangible object.",
+      "definition": "A small structure from which a new plant can grow.",
+      "dxy": 0.547370433807373,
+      "eligible": false,
+      "excluded_reasons": [
+        "token_difference"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "Very familiar.",
+      "generation_rank": 16,
+      "id": "c08-05-y-16",
+      "name": "seed",
+      "pair_id": "c08-05-16",
+      "pos": "noun",
+      "rank": null,
+      "token_diff": 2,
+      "x_id": "c08-05",
+      "x_tokens": 3,
+      "y_tokens": 1
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Moderate; it can also be a name or a form of a verb.",
+      "audit": {
+        "id": "c08-05-y-17",
+        "missing_aliases": [],
+        "reason": "The definition clearly describes the familiar flowering-shrub sense of rose; the word has other common senses, as noted. It has the same part of speech as strawberry and is neither a synonym, alias, nor direct hypernym or hyponym of it.",
+        "verdict": "pass"
+      },
+      "category": "果物",
+      "clarity": "The flower meaning is clear in context.",
+      "concreteness": "High; a tangible plant.",
+      "definition": "A flowering shrub known for its fragrant blooms and prickly stems.",
+      "dxy": 0.6348096132278442,
+      "eligible": false,
+      "excluded_reasons": [
+        "token_difference"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "Very familiar.",
+      "generation_rank": 17,
+      "id": "c08-05-y-17",
+      "name": "rose",
+      "pair_id": "c08-05-17",
+      "pos": "noun",
+      "rank": null,
+      "token_diff": 2,
+      "x_id": "c08-05",
+      "x_tokens": 3,
+      "y_tokens": 1
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Low; the plant meaning is common.",
+      "audit": {
+        "id": "c08-05-y-18",
+        "missing_aliases": [],
+        "reason": "The definition is clear and broadly accurate for the familiar noun leaf. It has the same part of speech as strawberry and is neither a synonym, alias, nor direct hypernym or hyponym of it.",
+        "verdict": "pass"
+      },
+      "category": "果物",
+      "clarity": "Clear plant-related meaning.",
+      "concreteness": "High; a tangible plant part.",
+      "definition": "A flat part of a plant that usually captures sunlight for growth.",
+      "dxy": 0.6061704754829407,
+      "eligible": false,
+      "excluded_reasons": [
+        "token_difference"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "Extremely familiar.",
+      "generation_rank": 18,
+      "id": "c08-05-y-18",
+      "name": "leaf",
+      "pair_id": "c08-05-18",
+      "pos": "noun",
+      "rank": null,
+      "token_diff": 2,
+      "x_id": "c08-05",
+      "x_tokens": 3,
+      "y_tokens": 1
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Moderate; it can also mean a difficult situation.",
+      "audit": {
+        "id": "c08-05-y-19",
+        "missing_aliases": [],
+        "reason": "The definition clearly describes the familiar food sense of jam; the other common sense is a manageable ambiguity. It has the same part of speech as strawberry and is neither a synonym, alias, nor direct hypernym or hyponym of it.",
+        "verdict": "pass"
+      },
+      "category": "果物",
+      "clarity": "The food meaning is clear in context.",
+      "concreteness": "High; a tangible food.",
+      "definition": "A thick sweet spread made by cooking fruit with sugar.",
+      "dxy": 0.5227090120315552,
+      "eligible": false,
+      "excluded_reasons": [
+        "token_difference"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "Very familiar.",
+      "generation_rank": 19,
+      "id": "c08-05-y-19",
+      "name": "jam",
+      "pair_id": "c08-05-19",
+      "pos": "noun",
+      "rank": null,
+      "token_diff": 2,
+      "x_id": "c08-05",
+      "x_tokens": 3,
+      "y_tokens": 1
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Low; usually names the baked dish.",
+      "audit": {
+        "id": "c08-05-y-20",
+        "missing_aliases": [],
+        "reason": "The definition is clear and accurate for the familiar baked-dish sense of pie. It has the same part of speech as strawberry and is neither a synonym, alias, nor direct hypernym or hyponym of it.",
+        "verdict": "pass"
+      },
+      "category": "果物",
+      "clarity": "Clear food meaning.",
+      "concreteness": "High; a tangible food.",
+      "definition": "A baked dish consisting of a filling enclosed in pastry.",
+      "dxy": 0.6892791390419006,
+      "eligible": false,
+      "excluded_reasons": [
+        "token_difference"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "Extremely familiar.",
+      "generation_rank": 20,
+      "id": "c08-05-y-20",
+      "name": "pie",
+      "pair_id": "c08-05-20",
+      "pos": "noun",
+      "rank": null,
+      "token_diff": 2,
+      "x_id": "c08-05",
+      "x_tokens": 3,
+      "y_tokens": 1
+    }
+  ]
+}
