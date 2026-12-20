@@ -13,14 +13,14 @@ def norm(s):
     return " ".join(re.findall(r"[a-z0-9]+",unicodedata.normalize("NFKC",s).lower()))
 
 def scope_plan(max_items,target_concepts):
-    if target_concepts!=100 or not isinstance(max_items,int) or not 1<=max_items<=200:
-        raise ValueError("本実験目標100、初期候補最大200")
     cats=config("experiment")["categories"]
-    if max_items==200:
-        return [(f"c{i:02d}",cat,20) for i,cat in enumerate(cats,1)]
-    # 技術試験ではカテゴリーをまたいで先頭から1件ずつ均等配分。
-    return [(f"c{i:02d}",cat,max_items//10+(i<=max_items%10)) for i,cat in enumerate(cats,1)
-            if max_items//10+(i<=max_items%10)>0]
+    configured=config("experiment").get("initial_x_per_category", 10)
+    max_allowed=len(cats)*configured
+    if target_concepts!=config("experiment")["target_concepts"] or not isinstance(max_items,int) or not 1<=max_items<=max_allowed:
+        raise ValueError(f"初期X候補数は1〜{max_allowed}、採択目標は設定のtarget_conceptsに一致する必要があります")
+    # カテゴリ数に依存せず、全カテゴリへ均等に分配する。
+    return [(f"c{i:02d}",cat,max_items//len(cats)+(i<=max_items%len(cats))) for i,cat in enumerate(cats,1)
+            if max_items//len(cats)+(i<=max_items%len(cats))>0]
 
 def candidate_prompt(category,n,x=None):
     spec=("Return exactly "+str(n)+" distinct common English concepts belonging to "+category+
