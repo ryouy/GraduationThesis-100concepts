@@ -78,7 +78,7 @@ def main(argv=None):
             raise ValueError("M019 saved-only approval mismatch")
         if a.saved_only:
             a.once=True
-    scope={"categories":[[f"c{i:02d}",cat,20] for i,cat in enumerate(config("experiment")["categories"],1)],"target_concepts":25}
+    scope={"categories":[[f"c{i:02d}",cat,scale["initial_x_per_category"]] for i,cat in enumerate(config("experiment")["categories"],1)],"target_concepts":config("experiment")["target_concepts"]}
     if a.main and a.integration_test:
         raise ValueError("正式準備と試験モードは併用不可")
     if a.integration_test:
