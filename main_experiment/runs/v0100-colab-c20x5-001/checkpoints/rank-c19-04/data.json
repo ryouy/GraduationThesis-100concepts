@@ -1,0 +1,741 @@
+{
+  "models": {
+    "api": {
+      "model": "gpt-6-luna",
+      "reasoning_effort": "medium",
+      "temperature": null
+    },
+    "embedding": {
+      "id": "sentence-transformers/all-mpnet-base-v2",
+      "revision": "e8c3b32edf5434bc2275fc9bab85f82640a19130"
+    },
+    "models": {
+      "0.5B": {
+        "hidden_size": 896,
+        "id": "Qwen/Qwen2.5-0.5B-Instruct",
+        "layers": 24,
+        "revision": "7ae557604adf67be50417f59c2c2f167def9a775"
+      },
+      "1.5B": {
+        "id": "Qwen/Qwen2.5-1.5B-Instruct",
+        "revision": null
+      },
+      "3B": {
+        "id": "Qwen/Qwen2.5-3B-Instruct",
+        "revision": null
+      },
+      "7B": {
+        "id": "Qwen/Qwen2.5-7B-Instruct",
+        "revision": null
+      }
+    },
+    "primary": "0.5B"
+  },
+  "x": {
+    "aliases": [
+      "cop",
+      "law enforcement officer",
+      "policeman",
+      "policewoman"
+    ],
+    "ambiguity": "Low; clearly refers to a law-enforcement occupation.",
+    "audit": {
+      "id": "c19-04",
+      "missing_aliases": [
+        "law enforcement officer"
+      ],
+      "reason": "“Police officer” is a familiar noun phrase, and the definition is clear and accurate. X is null, so no comparison with X applies.",
+      "verdict": "pass"
+    },
+    "category": "職業",
+    "clarity": "Very clear and easy to understand.",
+    "concreteness": "High; refers to a person in a recognizable role.",
+    "definition": "A person whose job is to enforce the law and protect the public.",
+    "excluded_reasons": [],
+    "familiarity": "Very high; widely known.",
+    "generation_rank": 4,
+    "id": "c19-04",
+    "name": "police officer",
+    "pos": "noun"
+  },
+  "y_candidates": [
+    {
+      "aliases": [
+        "guard",
+        "security officer",
+        "watchman"
+      ],
+      "ambiguity": "Low; clearly refers to a protective occupation.",
+      "audit": {
+        "id": "c19-04-y-01",
+        "missing_aliases": [
+          "watchman"
+        ],
+        "reason": "“Security guard” is familiar, clear, and accurately defined. It is a noun and is distinct from a police officer, with no direct hypernym or hyponym relation.",
+        "verdict": "pass"
+      },
+      "category": "職業",
+      "clarity": "Very clear and easy to understand.",
+      "concreteness": "High; refers to a person in a recognizable role.",
+      "definition": "A person employed to protect people or property from danger or theft.",
+      "dxy": 0.2041412591934204,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Very high; widely known.",
+      "generation_rank": 1,
+      "id": "c19-04-y-01",
+      "name": "security guard",
+      "pair_id": "c19-04-01",
+      "pos": "noun",
+      "rank": 15,
+      "token_diff": 1,
+      "x_id": "c19-04",
+      "x_tokens": 3,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [
+        "fire fighter",
+        "fireman",
+        "firewoman"
+      ],
+      "ambiguity": "Low; clearly refers to an emergency-response occupation.",
+      "audit": {
+        "id": "c19-04-y-02",
+        "missing_aliases": [
+          "fire fighter"
+        ],
+        "reason": "“Firefighter” is familiar, clear, and accurately defined. It is a noun and is distinct from a police officer, with no direct hypernym or hyponym relation.",
+        "verdict": "pass"
+      },
+      "category": "職業",
+      "clarity": "Very clear and easy to understand.",
+      "concreteness": "High; refers to a person in a recognizable role.",
+      "definition": "A person whose job is to extinguish fires and help people in emergencies.",
+      "dxy": 0.3640345335006714,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Very high; widely known.",
+      "generation_rank": 2,
+      "id": "c19-04-y-02",
+      "name": "firefighter",
+      "pair_id": "c19-04-02",
+      "pos": "noun",
+      "rank": 14,
+      "token_diff": 1,
+      "x_id": "c19-04",
+      "x_tokens": 3,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [
+        "emergency medical technician",
+        "EMT"
+      ],
+      "ambiguity": "Low; clearly refers to an emergency medical worker.",
+      "audit": {
+        "id": "c19-04-y-03",
+        "missing_aliases": [],
+        "reason": "“Paramedic” is familiar and the definition is clear and broadly accurate. It is a noun and is distinct from a police officer, with no direct hypernym or hyponym relation.",
+        "verdict": "pass"
+      },
+      "category": "職業",
+      "clarity": "Very clear and easy to understand.",
+      "concreteness": "High; refers to a person in a recognizable role.",
+      "definition": "A trained medical worker who gives emergency care to injured or ill people.",
+      "dxy": 0.4764591455459595,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "High; commonly encountered in emergency settings.",
+      "generation_rank": 3,
+      "id": "c19-04-y-03",
+      "name": "paramedic",
+      "pair_id": "c19-04-03",
+      "pos": "noun",
+      "rank": 6,
+      "token_diff": 1,
+      "x_id": "c19-04",
+      "x_tokens": 3,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [
+        "jailer",
+        "prison guard",
+        "prison officer"
+      ],
+      "ambiguity": "Low; clearly refers to a custodial occupation.",
+      "audit": {
+        "id": "c19-04-y-04",
+        "missing_aliases": [
+          "jailer"
+        ],
+        "reason": "“Correctional officer” is familiar, clear, and accurately defined. It is a noun and is distinct from a police officer, with no direct hypernym or hyponym relation.",
+        "verdict": "pass"
+      },
+      "category": "職業",
+      "clarity": "Clear and easy to understand.",
+      "concreteness": "High; refers to a person in a recognizable role.",
+      "definition": "A person responsible for supervising people held in a jail or prison.",
+      "dxy": 0.3940563201904297,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "High; commonly understood.",
+      "generation_rank": 4,
+      "id": "c19-04-y-04",
+      "name": "correctional officer",
+      "pair_id": "c19-04-04",
+      "pos": "noun",
+      "rank": 12,
+      "token_diff": 1,
+      "x_id": "c19-04",
+      "x_tokens": 3,
+      "y_tokens": 4
+    },
+    {
+      "aliases": [
+        "district attorney",
+        "prosecuting attorney",
+        "public prosecutor",
+        "state's attorney"
+      ],
+      "ambiguity": "Low; clearly refers to a legal occupation.",
+      "audit": {
+        "id": "c19-04-y-05",
+        "missing_aliases": [
+          "district attorney",
+          "state's attorney"
+        ],
+        "reason": "“Prosecutor” is familiar, clear, and accurately defined. It is a noun and is distinct from a police officer, with no direct hypernym or hyponym relation.",
+        "verdict": "pass"
+      },
+      "category": "職業",
+      "clarity": "Clear and easy to understand.",
+      "concreteness": "High; refers to a person in a recognizable role.",
+      "definition": "A lawyer who brings a criminal case against someone in court.",
+      "dxy": 0.3876659870147705,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": true,
+      "familiarity": "High; commonly known from legal settings and media.",
+      "generation_rank": 5,
+      "id": "c19-04-y-05",
+      "name": "prosecutor",
+      "pair_id": "c19-04-05",
+      "pos": "noun",
+      "rank": 3,
+      "token_diff": 0,
+      "x_id": "c19-04",
+      "x_tokens": 3,
+      "y_tokens": 3
+    },
+    {
+      "aliases": [
+        "justice",
+        "magistrate"
+      ],
+      "ambiguity": "Medium; the word can also refer to someone who forms opinions.",
+      "audit": {
+        "id": "c19-04-y-06",
+        "missing_aliases": [],
+        "reason": "The legal sense of “judge” is familiar and the definition is clear and accurate; the definition resolves the word’s other senses. It is a noun and is distinct from a police officer, with no direct hypernym or hyponym relation.",
+        "verdict": "pass"
+      },
+      "category": "職業",
+      "clarity": "Clear in its legal sense.",
+      "concreteness": "High; usually refers to a person in a recognizable role.",
+      "definition": "A public official who decides cases in a court of law.",
+      "dxy": 0.25023341178894043,
+      "eligible": false,
+      "excluded_reasons": [
+        "token_difference"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "Very high; widely known.",
+      "generation_rank": 6,
+      "id": "c19-04-y-06",
+      "name": "judge",
+      "pair_id": "c19-04-06",
+      "pos": "noun",
+      "rank": null,
+      "token_diff": 2,
+      "x_id": "c19-04",
+      "x_tokens": 3,
+      "y_tokens": 1
+    },
+    {
+      "aliases": [
+        "attorney",
+        "barrister",
+        "counsel",
+        "solicitor"
+      ],
+      "ambiguity": "Low; clearly refers to a legal profession.",
+      "audit": {
+        "id": "c19-04-y-07",
+        "missing_aliases": [
+          "barrister",
+          "counsel"
+        ],
+        "reason": "“Lawyer” is familiar, clear, and accurately defined. It is a noun and is distinct from a police officer, with no direct hypernym or hyponym relation.",
+        "verdict": "pass"
+      },
+      "category": "職業",
+      "clarity": "Very clear and easy to understand.",
+      "concreteness": "High; refers to a person in a recognizable role.",
+      "definition": "A person trained and licensed to give legal advice and represent clients.",
+      "dxy": 0.3904162645339966,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Very high; widely known.",
+      "generation_rank": 7,
+      "id": "c19-04-y-07",
+      "name": "lawyer",
+      "pair_id": "c19-04-07",
+      "pos": "noun",
+      "rank": 13,
+      "token_diff": 1,
+      "x_id": "c19-04",
+      "x_tokens": 3,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [
+        "serviceman",
+        "servicewoman",
+        "trooper"
+      ],
+      "ambiguity": "Low; clearly refers to a military occupation.",
+      "audit": {
+        "id": "c19-04-y-08",
+        "missing_aliases": [
+          "trooper"
+        ],
+        "reason": "“Soldier” is familiar and the definition is clear and accurate for an army member. It is a noun and is distinct from a police officer, with no direct hypernym or hyponym relation.",
+        "verdict": "pass"
+      },
+      "category": "職業",
+      "clarity": "Very clear and easy to understand.",
+      "concreteness": "High; refers to a person in a recognizable role.",
+      "definition": "A member of an army who is trained to serve in military operations.",
+      "dxy": 0.444912314414978,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Very high; widely known.",
+      "generation_rank": 8,
+      "id": "c19-04-y-08",
+      "name": "soldier",
+      "pair_id": "c19-04-08",
+      "pos": "noun",
+      "rank": 10,
+      "token_diff": 1,
+      "x_id": "c19-04",
+      "x_tokens": 3,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [
+        "911 dispatcher",
+        "911 operator",
+        "emergency call operator"
+      ],
+      "ambiguity": "Low; clearly refers to an emergency communications role.",
+      "audit": {
+        "id": "c19-04-y-09",
+        "missing_aliases": [
+          "911 operator"
+        ],
+        "reason": "“Emergency dispatcher” is familiar, clear, and accurately defined. It is a noun and is distinct from a police officer, with no direct hypernym or hyponym relation.",
+        "verdict": "pass"
+      },
+      "category": "職業",
+      "clarity": "Clear and easy to understand.",
+      "concreteness": "High; refers to a person in a recognizable role.",
+      "definition": "A person who receives emergency calls and sends help to the caller.",
+      "dxy": 0.48702317476272583,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": true,
+      "familiarity": "High; commonly understood.",
+      "generation_rank": 9,
+      "id": "c19-04-y-09",
+      "name": "emergency dispatcher",
+      "pair_id": "c19-04-09",
+      "pos": "noun",
+      "rank": 5,
+      "token_diff": 1,
+      "x_id": "c19-04",
+      "x_tokens": 3,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [
+        "crime laboratory scientist",
+        "forensic analyst",
+        "forensic specialist"
+      ],
+      "ambiguity": "Low; clearly refers to a scientific occupation linked to legal cases.",
+      "audit": {
+        "id": "c19-04-y-10",
+        "missing_aliases": [
+          "forensic analyst"
+        ],
+        "reason": "“Forensic scientist” is familiar, clear, and accurately defined. It is a noun and is distinct from a police officer, with no direct hypernym or hyponym relation.",
+        "verdict": "pass"
+      },
+      "category": "職業",
+      "clarity": "Clear and easy to understand.",
+      "concreteness": "High; refers to a person in a recognizable role.",
+      "definition": "A scientist who examines evidence for use in legal investigations.",
+      "dxy": 0.45471060276031494,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": true,
+      "familiarity": "High; widely encountered in crime stories.",
+      "generation_rank": 10,
+      "id": "c19-04-y-10",
+      "name": "forensic scientist",
+      "pair_id": "c19-04-10",
+      "pos": "noun",
+      "rank": 2,
+      "token_diff": 0,
+      "x_id": "c19-04",
+      "x_tokens": 3,
+      "y_tokens": 3
+    },
+    {
+      "aliases": [
+        "caseworker"
+      ],
+      "ambiguity": "Medium; the job covers a wide range of services.",
+      "audit": {
+        "id": "c19-04-y-11",
+        "missing_aliases": [],
+        "reason": "“Social worker” is familiar and the definition is clear, though broad. It is a noun and is distinct from a police officer, with no direct hypernym or hyponym relation.",
+        "verdict": "pass"
+      },
+      "category": "職業",
+      "clarity": "Clear and easy to understand.",
+      "concreteness": "High; refers to a person in a recognizable role.",
+      "definition": "A professional who helps people address personal, family, or community needs.",
+      "dxy": 0.4589617848396301,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "High; commonly known.",
+      "generation_rank": 11,
+      "id": "c19-04-y-11",
+      "name": "social worker",
+      "pair_id": "c19-04-11",
+      "pos": "noun",
+      "rank": 8,
+      "token_diff": 1,
+      "x_id": "c19-04",
+      "x_tokens": 3,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [
+        "registered nurse",
+        "RN"
+      ],
+      "ambiguity": "Low; clearly refers to a healthcare occupation.",
+      "audit": {
+        "id": "c19-04-y-12",
+        "missing_aliases": [],
+        "reason": "“Nurse” is very familiar and the definition is clear and broadly accurate, though it describes only some of the work nurses do. It is a noun and is distinct from a police officer, with no direct hypernym or hyponym relation.",
+        "verdict": "pass"
+      },
+      "category": "職業",
+      "clarity": "Very clear and easy to understand.",
+      "concreteness": "High; refers to a person in a recognizable role.",
+      "definition": "A trained health professional who cares for sick or injured people.",
+      "dxy": 0.5032087564468384,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": true,
+      "familiarity": "Very high; widely known.",
+      "generation_rank": 12,
+      "id": "c19-04-y-12",
+      "name": "nurse",
+      "pair_id": "c19-04-12",
+      "pos": "noun",
+      "rank": 4,
+      "token_diff": 1,
+      "x_id": "c19-04",
+      "x_tokens": 3,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [
+        "educator",
+        "schoolteacher"
+      ],
+      "ambiguity": "Low; clearly refers to an education occupation.",
+      "audit": {
+        "id": "c19-04-y-13",
+        "missing_aliases": [],
+        "reason": "“Teacher” is familiar, clear, and accurately defined. It is a noun and is distinct from a police officer, with no direct hypernym or hyponym relation.",
+        "verdict": "pass"
+      },
+      "category": "職業",
+      "clarity": "Very clear and easy to understand.",
+      "concreteness": "High; refers to a person in a recognizable role.",
+      "definition": "A person whose job is to help students learn a subject or skill.",
+      "dxy": 0.5341267585754395,
+      "eligible": false,
+      "excluded_reasons": [
+        "token_difference"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "Very high; widely known.",
+      "generation_rank": 13,
+      "id": "c19-04-y-13",
+      "name": "teacher",
+      "pair_id": "c19-04-13",
+      "pos": "noun",
+      "rank": null,
+      "token_diff": 2,
+      "x_id": "c19-04",
+      "x_tokens": 3,
+      "y_tokens": 1
+    },
+    {
+      "aliases": [
+        "news writer",
+        "reporter"
+      ],
+      "ambiguity": "Low; clearly refers to a news profession.",
+      "audit": {
+        "id": "c19-04-y-14",
+        "missing_aliases": [],
+        "reason": "“Journalist” is familiar, clear, and accurately defined. It is a noun and is distinct from a police officer, with no direct hypernym or hyponym relation.",
+        "verdict": "pass"
+      },
+      "category": "職業",
+      "clarity": "Very clear and easy to understand.",
+      "concreteness": "High; refers to a person in a recognizable role.",
+      "definition": "A person who gathers and reports news for the public.",
+      "dxy": 0.43321001529693604,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Very high; widely known.",
+      "generation_rank": 14,
+      "id": "c19-04-y-14",
+      "name": "journalist",
+      "pair_id": "c19-04-14",
+      "pos": "noun",
+      "rank": 11,
+      "token_diff": 1,
+      "x_id": "c19-04",
+      "x_tokens": 3,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [
+        "city mayor"
+      ],
+      "ambiguity": "Low; clearly refers to a local government role.",
+      "audit": {
+        "id": "c19-04-y-15",
+        "missing_aliases": [],
+        "reason": "“Mayor” is familiar, clear, and accurately defined. It is a noun and is distinct from a police officer, with no direct hypernym or hyponym relation.",
+        "verdict": "pass"
+      },
+      "category": "職業",
+      "clarity": "Very clear and easy to understand.",
+      "concreteness": "High; refers to a person in a recognizable role.",
+      "definition": "The elected head of a town or city government.",
+      "dxy": 0.45836037397384644,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "High; commonly known.",
+      "generation_rank": 15,
+      "id": "c19-04-y-15",
+      "name": "mayor",
+      "pair_id": "c19-04-15",
+      "pos": "noun",
+      "rank": 9,
+      "token_diff": 1,
+      "x_id": "c19-04",
+      "x_tokens": 3,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [
+        "auto mechanic",
+        "car mechanic"
+      ],
+      "ambiguity": "Medium; the word can refer to workers in different repair trades.",
+      "audit": {
+        "id": "c19-04-y-16",
+        "missing_aliases": [],
+        "reason": "“Mechanic” is familiar and the definition is clear and broadly accurate, though it covers more than vehicle repair. It is a noun and is distinct from a police officer, with no direct hypernym or hyponym relation.",
+        "verdict": "pass"
+      },
+      "category": "職業",
+      "clarity": "Clear and easy to understand.",
+      "concreteness": "High; refers to a person in a recognizable role.",
+      "definition": "A person who repairs and maintains machines, especially vehicles.",
+      "dxy": 0.4860302805900574,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": true,
+      "familiarity": "Very high; widely known.",
+      "generation_rank": 16,
+      "id": "c19-04-y-16",
+      "name": "mechanic",
+      "pair_id": "c19-04-16",
+      "pos": "noun",
+      "rank": 1,
+      "token_diff": 0,
+      "x_id": "c19-04",
+      "x_tokens": 3,
+      "y_tokens": 3
+    },
+    {
+      "aliases": [
+        "bus operator"
+      ],
+      "ambiguity": "Low; clearly refers to a transportation occupation.",
+      "audit": {
+        "id": "c19-04-y-17",
+        "missing_aliases": [],
+        "reason": "“Bus driver” is familiar, clear, and accurately defined. It is a noun and is distinct from a police officer, with no direct hypernym or hyponym relation.",
+        "verdict": "pass"
+      },
+      "category": "職業",
+      "clarity": "Very clear and easy to understand.",
+      "concreteness": "High; refers to a person in a recognizable role.",
+      "definition": "A person whose job is to operate a bus and transport passengers.",
+      "dxy": 0.46095436811447144,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Very high; widely known.",
+      "generation_rank": 17,
+      "id": "c19-04-y-17",
+      "name": "bus driver",
+      "pair_id": "c19-04-17",
+      "pos": "noun",
+      "rank": 7,
+      "token_diff": 1,
+      "x_id": "c19-04",
+      "x_tokens": 3,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [
+        "court building"
+      ],
+      "ambiguity": "Low; clearly refers to a building used for legal proceedings.",
+      "audit": {
+        "id": "c19-04-y-18",
+        "missing_aliases": [],
+        "reason": "The definition clearly and accurately describes a courthouse, a building rather than an occupation; this conflicts with the stated occupation category. The noun is not synonymous with or a direct hypernym or hyponym of “police officer.”",
+        "verdict": "fail"
+      },
+      "category": "職業",
+      "clarity": "Very clear and easy to understand.",
+      "concreteness": "High; refers to a recognizable physical place.",
+      "definition": "A building where legal cases are heard and court business is conducted.",
+      "dxy": 0.6911997199058533,
+      "eligible": false,
+      "excluded_reasons": [
+        "concept_audit_fail"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "High; commonly known.",
+      "generation_rank": 18,
+      "id": "c19-04-y-18",
+      "name": "courthouse",
+      "pair_id": "c19-04-18",
+      "pos": "noun",
+      "rank": null,
+      "token_diff": 1,
+      "x_id": "c19-04",
+      "x_tokens": 3,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [
+        "ambulance car",
+        "emergency vehicle"
+      ],
+      "ambiguity": "Low; clearly refers to a medical transport vehicle.",
+      "audit": {
+        "id": "c19-04-y-19",
+        "missing_aliases": [
+          "ambulance car"
+        ],
+        "reason": "The definition clearly and accurately describes an ambulance, a vehicle rather than an occupation; this conflicts with the stated occupation category. The noun is not synonymous with or a direct hypernym or hyponym of “police officer.”",
+        "verdict": "fail"
+      },
+      "category": "職業",
+      "clarity": "Very clear and easy to understand.",
+      "concreteness": "High; refers to a recognizable physical object.",
+      "definition": "A vehicle equipped to transport sick or injured people for medical care.",
+      "dxy": 0.7418659329414368,
+      "eligible": false,
+      "excluded_reasons": [
+        "concept_audit_fail"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "Very high; widely known.",
+      "generation_rank": 19,
+      "id": "c19-04-y-19",
+      "name": "ambulance",
+      "pair_id": "c19-04-19",
+      "pos": "noun",
+      "rank": null,
+      "token_diff": 1,
+      "x_id": "c19-04",
+      "x_tokens": 3,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [
+        "cuffs",
+        "manacles"
+      ],
+      "ambiguity": "Low; clearly refers to a restraint device.",
+      "audit": {
+        "id": "c19-04-y-20",
+        "missing_aliases": [
+          "manacles"
+        ],
+        "reason": "The definition clearly and accurately describes handcuffs, a restraint device rather than an occupation; this conflicts with the stated occupation category. The noun is not synonymous with or a direct hypernym or hyponym of “police officer.”",
+        "verdict": "fail"
+      },
+      "category": "職業",
+      "clarity": "Very clear and easy to understand.",
+      "concreteness": "High; refers to a recognizable physical object.",
+      "definition": "A pair of linked metal rings used to restrain a person's wrists.",
+      "dxy": 0.68305504322052,
+      "eligible": false,
+      "excluded_reasons": [
+        "concept_audit_fail"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "Very high; widely known.",
+      "generation_rank": 20,
+      "id": "c19-04-y-20",
+      "name": "handcuffs",
+      "pair_id": "c19-04-20",
+      "pos": "noun",
+      "rank": null,
+      "token_diff": 0,
+      "x_id": "c19-04",
+      "x_tokens": 3,
+      "y_tokens": 3
+    }
+  ]
+}

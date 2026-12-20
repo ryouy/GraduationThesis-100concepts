@@ -1,0 +1,708 @@
+{
+  "models": {
+    "api": {
+      "model": "gpt-6-luna",
+      "reasoning_effort": "medium",
+      "temperature": null
+    },
+    "embedding": {
+      "id": "sentence-transformers/all-mpnet-base-v2",
+      "revision": "e8c3b32edf5434bc2275fc9bab85f82640a19130"
+    },
+    "models": {
+      "0.5B": {
+        "hidden_size": 896,
+        "id": "Qwen/Qwen2.5-0.5B-Instruct",
+        "layers": 24,
+        "revision": "7ae557604adf67be50417f59c2c2f167def9a775"
+      },
+      "1.5B": {
+        "id": "Qwen/Qwen2.5-1.5B-Instruct",
+        "revision": null
+      },
+      "3B": {
+        "id": "Qwen/Qwen2.5-3B-Instruct",
+        "revision": null
+      },
+      "7B": {
+        "id": "Qwen/Qwen2.5-7B-Instruct",
+        "revision": null
+      }
+    },
+    "primary": "0.5B"
+  },
+  "x": {
+    "aliases": [
+      "educator",
+      "instructor",
+      "schoolteacher"
+    ],
+    "ambiguity": "Low; clearly refers to an occupation.",
+    "audit": {
+      "id": "c19-01",
+      "missing_aliases": [
+        "instructor"
+      ],
+      "reason": "“Teacher” is a familiar noun, and the definition is clear and accurate for the common occupational sense. X is null, so no comparison with X applies.",
+      "verdict": "pass"
+    },
+    "category": "職業",
+    "clarity": "Very clear and easy to understand.",
+    "concreteness": "High; refers to a person in a recognizable role.",
+    "definition": "A person whose job is to teach students.",
+    "excluded_reasons": [],
+    "familiarity": "Very high; widely known.",
+    "generation_rank": 1,
+    "id": "c19-01",
+    "name": "teacher",
+    "pos": "noun"
+  },
+  "y_candidates": [
+    {
+      "aliases": [
+        "learner",
+        "pupil"
+      ],
+      "ambiguity": "Low; clearly refers to a learner.",
+      "audit": {
+        "id": "c19-01-y-01",
+        "missing_aliases": [],
+        "reason": "“Student” is a familiar noun, and the definition clearly describes someone studying at an educational institution. It is accurate and distinct from “teacher”; neither is a synonym or direct hypernym or hyponym of the other.",
+        "verdict": "pass"
+      },
+      "category": "職業",
+      "clarity": "Very clear and easy to understand.",
+      "concreteness": "High; refers to a recognizable person.",
+      "definition": "A person who is studying at a school or other educational institution.",
+      "dxy": 0.30027925968170166,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Very high; widely known.",
+      "generation_rank": 1,
+      "id": "c19-01-y-01",
+      "name": "student",
+      "pair_id": "c19-01-01",
+      "pos": "noun",
+      "rank": 6,
+      "token_diff": 0,
+      "x_id": "c19-01",
+      "x_tokens": 1,
+      "y_tokens": 1
+    },
+    {
+      "aliases": [
+        "headmaster",
+        "headmistress",
+        "headteacher",
+        "school head"
+      ],
+      "ambiguity": "Low; clearly refers to a school leader.",
+      "audit": {
+        "id": "c19-01-y-02",
+        "missing_aliases": [
+          "headmaster",
+          "headmistress"
+        ],
+        "reason": "“School principal” is a familiar noun, and the definition clearly and accurately describes a school leader. It is distinct from “teacher” and is not a direct hypernym or hyponym of it.",
+        "verdict": "pass"
+      },
+      "category": "職業",
+      "clarity": "Very clear and easy to understand.",
+      "concreteness": "High; refers to a recognizable person in a role.",
+      "definition": "The person who leads and manages a school.",
+      "dxy": 0.25968652963638306,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "High; commonly known.",
+      "generation_rank": 2,
+      "id": "c19-01-y-02",
+      "name": "school principal",
+      "pair_id": "c19-01-02",
+      "pos": "noun",
+      "rank": 17,
+      "token_diff": 1,
+      "x_id": "c19-01",
+      "x_tokens": 1,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [
+        "library worker"
+      ],
+      "ambiguity": "Low; clearly refers to a library occupation.",
+      "audit": {
+        "id": "c19-01-y-03",
+        "missing_aliases": [],
+        "reason": "“Librarian” is a familiar noun, and the definition is clear and broadly accurate for the occupation. It is distinct from “teacher” and is not a direct hypernym or hyponym of it.",
+        "verdict": "pass"
+      },
+      "category": "職業",
+      "clarity": "Very clear and easy to understand.",
+      "concreteness": "High; refers to a recognizable person in a role.",
+      "definition": "A person who manages a library and helps people find information.",
+      "dxy": 0.40020596981048584,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "High; commonly known.",
+      "generation_rank": 3,
+      "id": "c19-01-y-03",
+      "name": "librarian",
+      "pair_id": "c19-01-03",
+      "pos": "noun",
+      "rank": 14,
+      "token_diff": 1,
+      "x_id": "c19-01",
+      "x_tokens": 1,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [
+        "sports coach",
+        "trainer"
+      ],
+      "ambiguity": "Low; clearly refers to a training role.",
+      "audit": {
+        "id": "c19-01-y-04",
+        "missing_aliases": [
+          "trainer"
+        ],
+        "reason": "“Coach” is a familiar noun; the definition clearly specifies the sports sense and accurately describes the role. A coach may teach skills, but is not a synonym or direct hypernym or hyponym of “teacher.”",
+        "verdict": "pass"
+      },
+      "category": "職業",
+      "clarity": "Very clear and easy to understand.",
+      "concreteness": "High; refers to a recognizable person in a role.",
+      "definition": "A person who trains and guides a team or individual in a sport.",
+      "dxy": 0.49668776988983154,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": true,
+      "familiarity": "Very high; widely known.",
+      "generation_rank": 4,
+      "id": "c19-01-y-04",
+      "name": "coach",
+      "pair_id": "c19-01-04",
+      "pos": "noun",
+      "rank": 3,
+      "token_diff": 0,
+      "x_id": "c19-01",
+      "x_tokens": 1,
+      "y_tokens": 1
+    },
+    {
+      "aliases": [
+        "guidance counselor",
+        "school guidance counselor"
+      ],
+      "ambiguity": "Low; clearly refers to a student-support role.",
+      "audit": {
+        "id": "c19-01-y-05",
+        "missing_aliases": [
+          "school guidance counselor"
+        ],
+        "reason": "“School counselor” is a familiar noun, and the definition clearly and accurately describes a student-support role. It is distinct from “teacher” and is not a direct hypernym or hyponym of it.",
+        "verdict": "pass"
+      },
+      "category": "職業",
+      "clarity": "Clear and easy to understand.",
+      "concreteness": "High; refers to a recognizable person in a role.",
+      "definition": "A school worker who supports students with academic and personal concerns.",
+      "dxy": 0.30625057220458984,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "High; commonly known.",
+      "generation_rank": 5,
+      "id": "c19-01-y-05",
+      "name": "school counselor",
+      "pair_id": "c19-01-05",
+      "pos": "noun",
+      "rank": 16,
+      "token_diff": 1,
+      "x_id": "c19-01",
+      "x_tokens": 1,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [
+        "school health nurse"
+      ],
+      "ambiguity": "Low; clearly refers to a health-care role in a school.",
+      "audit": {
+        "id": "c19-01-y-06",
+        "missing_aliases": [
+          "school health nurse"
+        ],
+        "reason": "“School nurse” is a familiar noun, and the definition clearly and accurately describes the role. It is distinct from “teacher” and is not a direct hypernym or hyponym of it.",
+        "verdict": "pass"
+      },
+      "category": "職業",
+      "clarity": "Very clear and easy to understand.",
+      "concreteness": "High; refers to a recognizable person in a role.",
+      "definition": "A nurse who provides health care to students and staff at a school.",
+      "dxy": 0.38027238845825195,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "High; commonly known.",
+      "generation_rank": 6,
+      "id": "c19-01-y-06",
+      "name": "school nurse",
+      "pair_id": "c19-01-06",
+      "pos": "noun",
+      "rank": 15,
+      "token_diff": 1,
+      "x_id": "c19-01",
+      "x_tokens": 1,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [
+        "medical doctor",
+        "physician"
+      ],
+      "ambiguity": "Low; commonly refers to a medical professional.",
+      "audit": {
+        "id": "c19-01-y-07",
+        "missing_aliases": [
+          "medical doctor"
+        ],
+        "reason": "“Doctor” is a very familiar noun, and the definition clearly describes the medical sense. It is accurate and distinct from “teacher”; the listed alias “physician” is appropriate.",
+        "verdict": "pass"
+      },
+      "category": "職業",
+      "clarity": "Very clear and easy to understand.",
+      "concreteness": "High; refers to a recognizable person in a role.",
+      "definition": "A person trained and licensed to diagnose and treat illness.",
+      "dxy": 0.47279953956604004,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": true,
+      "familiarity": "Very high; widely known.",
+      "generation_rank": 7,
+      "id": "c19-01-y-07",
+      "name": "doctor",
+      "pair_id": "c19-01-07",
+      "pos": "noun",
+      "rank": 5,
+      "token_diff": 0,
+      "x_id": "c19-01",
+      "x_tokens": 1,
+      "y_tokens": 1
+    },
+    {
+      "aliases": [
+        "cook",
+        "professional cook"
+      ],
+      "ambiguity": "Low; clearly refers to a food-service occupation.",
+      "audit": {
+        "id": "c19-01-y-08",
+        "missing_aliases": [
+          "cook"
+        ],
+        "reason": "“Chef” is a very familiar noun, and the definition clearly and accurately describes the occupation. It is distinct from “teacher” and is not a direct hypernym or hyponym of it.",
+        "verdict": "pass"
+      },
+      "category": "職業",
+      "clarity": "Very clear and easy to understand.",
+      "concreteness": "High; refers to a recognizable person in a role.",
+      "definition": "A professional cook who prepares food, often in a restaurant.",
+      "dxy": 0.47427940368652344,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": true,
+      "familiarity": "Very high; widely known.",
+      "generation_rank": 8,
+      "id": "c19-01-y-08",
+      "name": "chef",
+      "pair_id": "c19-01-08",
+      "pos": "noun",
+      "rank": 4,
+      "token_diff": 0,
+      "x_id": "c19-01",
+      "x_tokens": 1,
+      "y_tokens": 1
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Low; clearly refers to a building-design occupation.",
+      "audit": {
+        "id": "c19-01-y-09",
+        "missing_aliases": [],
+        "reason": "“Architect” is a familiar noun, and the definition clearly and accurately describes the building-design occupation. It is distinct from “teacher” and is not a direct hypernym or hyponym of it.",
+        "verdict": "pass"
+      },
+      "category": "職業",
+      "clarity": "Very clear and easy to understand.",
+      "concreteness": "High; refers to a recognizable person in a role.",
+      "definition": "A person who designs buildings and plans how they will be constructed.",
+      "dxy": 0.5205885171890259,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "High; commonly known.",
+      "generation_rank": 9,
+      "id": "c19-01-y-09",
+      "name": "architect",
+      "pair_id": "c19-01-09",
+      "pos": "noun",
+      "rank": 11,
+      "token_diff": 1,
+      "x_id": "c19-01",
+      "x_tokens": 1,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [
+        "agricultural worker"
+      ],
+      "ambiguity": "Low; clearly refers to an agricultural occupation.",
+      "audit": {
+        "id": "c19-01-y-10",
+        "missing_aliases": [],
+        "reason": "“Farmer” is a very familiar noun, and the definition clearly and accurately describes the occupation. It is distinct from “teacher” and is not a direct hypernym or hyponym of it.",
+        "verdict": "pass"
+      },
+      "category": "職業",
+      "clarity": "Very clear and easy to understand.",
+      "concreteness": "High; refers to a recognizable person in a role.",
+      "definition": "A person who grows crops or raises animals for food and other products.",
+      "dxy": 0.5578862428665161,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Very high; widely known.",
+      "generation_rank": 10,
+      "id": "c19-01-y-10",
+      "name": "farmer",
+      "pair_id": "c19-01-10",
+      "pos": "noun",
+      "rank": 8,
+      "token_diff": 1,
+      "x_id": "c19-01",
+      "x_tokens": 1,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Low; clearly refers to someone involved in music.",
+      "audit": {
+        "id": "c19-01-y-11",
+        "missing_aliases": [],
+        "reason": "“Musician” is a very familiar noun, and the definition is clear and accurate for someone who performs or composes music. It is distinct from “teacher” and is not a direct hypernym or hyponym of it.",
+        "verdict": "pass"
+      },
+      "category": "職業",
+      "clarity": "Very clear and easy to understand.",
+      "concreteness": "High; refers to a recognizable person.",
+      "definition": "A person who plays, sings, or writes music.",
+      "dxy": 0.4947836399078369,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Very high; widely known.",
+      "generation_rank": 11,
+      "id": "c19-01-y-11",
+      "name": "musician",
+      "pair_id": "c19-01-11",
+      "pos": "noun",
+      "rank": 13,
+      "token_diff": 1,
+      "x_id": "c19-01",
+      "x_tokens": 1,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [
+        "reporter"
+      ],
+      "ambiguity": "Low; clearly refers to a news profession.",
+      "audit": {
+        "id": "c19-01-y-12",
+        "missing_aliases": [],
+        "reason": "“Journalist” is a very familiar noun, and the definition clearly and accurately describes the news profession. The listed alias “reporter” is appropriate; the concept is distinct from “teacher.”",
+        "verdict": "pass"
+      },
+      "category": "職業",
+      "clarity": "Very clear and easy to understand.",
+      "concreteness": "High; refers to a recognizable person in a role.",
+      "definition": "A person who gathers and reports news for the public.",
+      "dxy": 0.552967369556427,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Very high; widely known.",
+      "generation_rank": 12,
+      "id": "c19-01-y-12",
+      "name": "journalist",
+      "pair_id": "c19-01-12",
+      "pos": "noun",
+      "rank": 9,
+      "token_diff": 1,
+      "x_id": "c19-01",
+      "x_tokens": 1,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Medium; the word can also mean someone who evaluates.",
+      "audit": {
+        "id": "c19-01-y-13",
+        "missing_aliases": [],
+        "reason": "“Judge” is a familiar noun with other senses, but the definition clearly identifies the legal sense and is accurate. It is distinct from “teacher” and is not a direct hypernym or hyponym of it.",
+        "verdict": "pass"
+      },
+      "category": "職業",
+      "clarity": "Clear in its legal sense.",
+      "concreteness": "High; refers to a recognizable person in a role.",
+      "definition": "A public official who makes decisions in legal cases.",
+      "dxy": 0.5250948071479797,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": true,
+      "familiarity": "Very high; widely known.",
+      "generation_rank": 13,
+      "id": "c19-01-y-13",
+      "name": "judge",
+      "pair_id": "c19-01-13",
+      "pos": "noun",
+      "rank": 2,
+      "token_diff": 0,
+      "x_id": "c19-01",
+      "x_tokens": 1,
+      "y_tokens": 1
+    },
+    {
+      "aliases": [
+        "repair technician"
+      ],
+      "ambiguity": "Low; clearly refers to a repair occupation.",
+      "audit": {
+        "id": "c19-01-y-14",
+        "missing_aliases": [],
+        "reason": "“Mechanic” is a very familiar noun, and the definition clearly and accurately describes the repair occupation. It is distinct from “teacher”; the listed alias “repair technician” is appropriate.",
+        "verdict": "pass"
+      },
+      "category": "職業",
+      "clarity": "Very clear and easy to understand.",
+      "concreteness": "High; refers to a recognizable person in a role.",
+      "definition": "A person who repairs and maintains machines or vehicles.",
+      "dxy": 0.5507410168647766,
+      "eligible": false,
+      "excluded_reasons": [
+        "token_difference"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "Very high; widely known.",
+      "generation_rank": 14,
+      "id": "c19-01-y-14",
+      "name": "mechanic",
+      "pair_id": "c19-01-14",
+      "pos": "noun",
+      "rank": null,
+      "token_diff": 2,
+      "x_id": "c19-01",
+      "x_tokens": 1,
+      "y_tokens": 3
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Low; clearly refers to a research profession.",
+      "audit": {
+        "id": "c19-01-y-15",
+        "missing_aliases": [],
+        "reason": "“Scientist” is a very familiar noun, and the definition clearly describes scientific study of the natural world. It is accurate for the stated sense and distinct from “teacher.”",
+        "verdict": "pass"
+      },
+      "category": "職業",
+      "clarity": "Very clear and easy to understand.",
+      "concreteness": "High; refers to a recognizable person.",
+      "definition": "A person who studies the natural world through observation and experiments.",
+      "dxy": 0.4950794577598572,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Very high; widely known.",
+      "generation_rank": 15,
+      "id": "c19-01-y-15",
+      "name": "scientist",
+      "pair_id": "c19-01-15",
+      "pos": "noun",
+      "rank": 12,
+      "token_diff": 1,
+      "x_id": "c19-01",
+      "x_tokens": 1,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Medium; the word covers several technical fields.",
+      "audit": {
+        "id": "c19-01-y-16",
+        "missing_aliases": [],
+        "reason": "“Engineer” is a familiar noun and the definition is understandable, but it may be too narrow or imprecise: it does not clearly cover several engineering fields, and building alone does not distinguish an engineer from other workers. It is distinct from “teacher” and is not a direct hypernym or hyponym of it.",
+        "verdict": "uncertain"
+      },
+      "category": "職業",
+      "clarity": "Clear and easy to understand.",
+      "concreteness": "High; refers to a recognizable person in a role.",
+      "definition": "A person who designs or builds machines, structures, or systems.",
+      "dxy": 0.571153998374939,
+      "eligible": false,
+      "excluded_reasons": [
+        "concept_audit_uncertain"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "Very high; widely known.",
+      "generation_rank": 16,
+      "id": "c19-01-y-16",
+      "name": "engineer",
+      "pair_id": "c19-01-16",
+      "pos": "noun",
+      "rank": null,
+      "token_diff": 1,
+      "x_id": "c19-01",
+      "x_tokens": 1,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [
+        "fire fighter",
+        "fireman",
+        "firewoman"
+      ],
+      "ambiguity": "Low; clearly refers to an emergency-service occupation.",
+      "audit": {
+        "id": "c19-01-y-17",
+        "missing_aliases": [
+          "fire fighter"
+        ],
+        "reason": "“Firefighter” is a very familiar noun, and the definition clearly and accurately describes the emergency-service role. The listed gendered alternatives are appropriate; it is distinct from “teacher.”",
+        "verdict": "pass"
+      },
+      "category": "職業",
+      "clarity": "Very clear and easy to understand.",
+      "concreteness": "High; refers to a recognizable person in a role.",
+      "definition": "A person whose job is to put out fires and help during emergencies.",
+      "dxy": 0.5461593270301819,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Very high; widely known.",
+      "generation_rank": 17,
+      "id": "c19-01-y-17",
+      "name": "firefighter",
+      "pair_id": "c19-01-17",
+      "pos": "noun",
+      "rank": 10,
+      "token_diff": 1,
+      "x_id": "c19-01",
+      "x_tokens": 1,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [
+        "checkout operator"
+      ],
+      "ambiguity": "Low; clearly refers to a customer-service occupation.",
+      "audit": {
+        "id": "c19-01-y-18",
+        "missing_aliases": [
+          "checkout operator"
+        ],
+        "reason": "“Cashier” is a very familiar noun, and the definition clearly and accurately describes the customer-service role. It is distinct from “teacher” and is not a direct hypernym or hyponym of it.",
+        "verdict": "pass"
+      },
+      "category": "職業",
+      "clarity": "Very clear and easy to understand.",
+      "concreteness": "High; refers to a recognizable person in a role.",
+      "definition": "A person who receives payments from customers in a shop or business.",
+      "dxy": 0.5832360982894897,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Very high; widely known.",
+      "generation_rank": 18,
+      "id": "c19-01-y-18",
+      "name": "cashier",
+      "pair_id": "c19-01-18",
+      "pos": "noun",
+      "rank": 7,
+      "token_diff": 1,
+      "x_id": "c19-01",
+      "x_tokens": 1,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [
+        "aircraft pilot"
+      ],
+      "ambiguity": "Medium; the word can also refer to a test or trial.",
+      "audit": {
+        "id": "c19-01-y-19",
+        "missing_aliases": [],
+        "reason": "“Pilot” is a very familiar noun with other senses, but the definition clearly identifies the aviation sense and is accurate. The listed alias “aircraft pilot” is appropriate; it is distinct from “teacher.”",
+        "verdict": "pass"
+      },
+      "category": "職業",
+      "clarity": "Clear in its aviation sense.",
+      "concreteness": "High; refers to a recognizable person in a role.",
+      "definition": "A person trained to fly an aircraft.",
+      "dxy": 0.6295664310455322,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": true,
+      "familiarity": "Very high; widely known.",
+      "generation_rank": 19,
+      "id": "c19-01-y-19",
+      "name": "pilot",
+      "pair_id": "c19-01-19",
+      "pos": "noun",
+      "rank": 1,
+      "token_diff": 1,
+      "x_id": "c19-01",
+      "x_tokens": 1,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [
+        "joiner",
+        "woodworker"
+      ],
+      "ambiguity": "Low; clearly refers to a skilled trade.",
+      "audit": {
+        "id": "c19-01-y-20",
+        "missing_aliases": [
+          "joiner"
+        ],
+        "reason": "“Carpenter” is a familiar noun, and the definition clearly and accurately describes the woodworking trade. It is distinct from “teacher”; the listed alias “woodworker” is appropriate.",
+        "verdict": "pass"
+      },
+      "category": "職業",
+      "clarity": "Very clear and easy to understand.",
+      "concreteness": "High; refers to a recognizable person in a role.",
+      "definition": "A person who builds or repairs things made of wood.",
+      "dxy": 0.5492721199989319,
+      "eligible": false,
+      "excluded_reasons": [
+        "token_difference"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "High; commonly known.",
+      "generation_rank": 20,
+      "id": "c19-01-y-20",
+      "name": "carpenter",
+      "pair_id": "c19-01-20",
+      "pos": "noun",
+      "rank": null,
+      "token_diff": 2,
+      "x_id": "c19-01",
+      "x_tokens": 1,
+      "y_tokens": 3
+    }
+  ]
+}
