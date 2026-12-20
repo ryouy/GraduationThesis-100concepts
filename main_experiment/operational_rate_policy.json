@@ -1,8 +1,8 @@
 {
-  "policy_version": "colab-standard-rate-v2",
+  "policy_version": "colab-standard-rate-v3",
   "applies_to": "standard_api_only",
-  "rpm": 100,
-  "rpd": 10000,
-  "tpm": 600000,
-  "notes": "Operator-provided safety envelope, not a claim of OpenAI account quotas. A 429 is recorded as explicit rejection and stops for reconciliation. Original pinned research config/API budget is unchanged. Preserve rolling ledger and request provenance."
+  "rpm": 1000,
+  "rpd": 100000,
+  "tpm": 6000000,
+  "notes": "User-selected throughput ceilings, not verified account limits. Original frozen research config, API budget, rolling ledger, and fail-closed 429 behavior remain in force. Changes are append-only in checkpoint policy records."
 }
