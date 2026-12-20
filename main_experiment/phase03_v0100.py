@@ -271,9 +271,11 @@ def run(cp,groups,source,env,extract,emit,*,batch_size=16,oom_type=MemoryError,c
         p.show("stopped" if isinstance(exc,KeyboardInterrupt) else "error",error=type(exc).__name__)
         raise
 
-def prepare_production(storage, mode, code_commit, config_sha256, *, source_ref=None):
+def prepare_production(storage, mode, code_commit, config_sha256, *, source_ref=None, source_run=None):
     """Only the current official 02 run; never writes into it."""
-    source_run="v0100-bg-main-001"
+    source_run=source_run or "v0100-bg-main-001"
+    if not source_run.startswith("v0100-") or "/" in source_run:
+        raise ValueError("Invalid source_run for formal phase03")
     ref=source_ref or storage.head()
     groups,digest=load_source(storage,source_run,ref,mode,verify_csv=True)
     source_manifest=json.loads(storage.read_bytes("main_experiment/runs/"+source_run+"/manifest.json",ref=ref))
