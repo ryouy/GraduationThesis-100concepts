@@ -1,3 +1,13 @@
+### 01新run：GitHub初期同期の堅牢化（2026-12-20）
+
+- 対象：`v0100-colab-parallel-fresh-20261220-002`。Hugging Faceの埋め込みモデルDL後、`LocalStorage._api_publish` で `SyncError: GitHubError` が発生。**GitHub上には `writer.json` だけが存在し、`manifest.json` は未公開**。初回writer登録は成功、後続の初期同期が失敗したことを確認。OpenAIへの新規有料リクエストが実際に送信されたという証拠はない。
+- 旧runで使用した`github_storage.py`のGitHub blobは固定版と同一。今回は保存側の巨大ツリー取得負荷が問題になりうる。検証時、リポジトリ全体の再帰Git treeレスポンスは**20,200件・約6.54MB**。GitHub APIの実際の失敗HTTPコードは従来の例外ラップで隠れており**確定できない**。したがって過負荷は確認済みのリスクであって、今回の失敗の断定原因ではない。
+- **修正1**：GitHubへcommitしたツリー全体を毎回再帰取得していた検証を、**追加・変更対象のGit pathだけを非再帰の階層ごとに検証**する方式に変更。共有階層の取得はキャッシュ、各最終blob SHAは照合する。実GitHubの既存 `writer.json` を用いた階層SHAテストPASS。
+- **修正2**：GitHub secondary rate limitの明示的HTTP403（通常の認可拒否403とは区別）と429では、既存レート帳簿に待機を記録してから再試行。未知のネットワーク送信・課金APIは自動再送しない。GitHub API保存失敗では **HTTPステータスと失敗したREST操作**をトークンを漏らさず表示する。
+- **修正3**：新runでGitHubに `writer.json` のみ残った場合を検出し、ローカル `state.sqlite3` が残っていればその未同期ログを優先。ローカルがない場合も他writerが完全停止済みなら `--takeover` でwriterを明示的に引き継ぐ。従来の誤った`manifest.json`存在判定を`state.sqlite3`存在判定に変更。run IDは変えない。
+- **修正4**：01.ipynb実行の有料処理前に、展開した全Pythonモジュールの`compile()`静的構文チェックを追加。
+- 他のColabを止め、**同じ `RUN_ID=v0100-colab-parallel-fresh-20261220-002`** の最新版01を先頭から再実行する。既存ローカルSQLiteを削除せず、GitHub未同期データを保全する。ソース修正・読み取りテストは完了したが、Colab GitHub実書込みの再検証は未完了。
+
 ### 01：前run放棄・新規run開始（2026-12-20）
 
 - 旧run `v0100-colab-par10-20261220-001` は**再開しない**。GitHub保存済み成果物は削除せず参照用に保全。
