@@ -1916,6 +1916,27 @@
       "step_id": "01_concept_candidates",
       "units": 0
     },
+    "recovery-audit-c09-duplicate-aliases": {
+      "artifacts": [
+        {
+          "bytes": 719,
+          "git_blob_sha": "9d0f29b68d2948fce93961b1a934add7fbe21c27",
+          "kind": "git",
+          "path": "main_experiment/runs/v0100-colab-c20x5-001/checkpoints/recovery-audit-c09-duplicate-aliases/data.json",
+          "sha256": "3201cac9caff4adab239cfa06ecc795e5afd1266a0b7d27adf2c3d95e1fa8f23"
+        },
+        {
+          "bytes": 3195,
+          "git_blob_sha": "198f319136e976d4afa5678d711b91d543a9927f",
+          "kind": "git",
+          "path": "main_experiment/runs/v0100-colab-c20x5-001/checkpoints/recovery-audit-c09-duplicate-aliases/normalized_response.json",
+          "sha256": "98d0174c843a4528f0a0136b7be849a4f366522fb9d728d9916efe66c92a87fe"
+        }
+      ],
+      "saved_at": "2026-12-20T06:19:54.438031+00:00",
+      "step_id": "01_concept_candidates",
+      "units": 0
+    },
     "transport-policy-0001": {
       "artifacts": [
         {
@@ -2265,6 +2286,20 @@
       "saved_at": "2026-12-20T06:01:44.434872+00:00",
       "step_id": "01_concept_candidates",
       "units": 0
+    },
+    "xraw-c09": {
+      "artifacts": [
+        {
+          "bytes": 4467,
+          "git_blob_sha": "0e5d91fc54613de7f31b3d5495421185abc58a8a",
+          "kind": "git",
+          "path": "main_experiment/runs/v0100-colab-c20x5-001/checkpoints/xraw-c09/data.json",
+          "sha256": "0a2e36e4816034e72697d4360b3936ac04a26ceebab1f3f6f7b827179f7b1405"
+        }
+      ],
+      "saved_at": "2026-12-20T06:19:54.438131+00:00",
+      "step_id": "01_concept_candidates",
+      "units": 0
     }
   },
   "code_commit": "91e69f6bb7087a9ec87af1a9cc37fd953020c9e1",
@@ -2299,18 +2334,18 @@
       "bootstrap_until_epoch": 0.0,
       "limit": 500,
       "normal_limit": 450,
-      "normal_remaining": 436,
-      "remaining": 486,
+      "normal_remaining": 443,
+      "remaining": 493,
       "server_blocked_until_epoch": 0.0,
-      "used_last_hour": 14
+      "used_last_hour": 7
     },
     "local_storage": {
-      "api_commits": 2,
-      "native_git_fetches": 5,
+      "api_commits": 1,
+      "native_git_fetches": 3,
       "native_git_pushes": 0,
-      "pending_files": 144,
+      "pending_files": 0,
       "rest_calls": 0,
-      "synced_batches": 2
+      "synced_batches": 1
     }
   },
   "mode": "main",
@@ -2452,5 +2487,5 @@
   "transport_policy": {
     "01_concept_candidates": "standard"
   },
-  "updated_at": "2026-12-20T06:02:05.672810+00:00"
+  "updated_at": "2026-12-20T06:19:54.438201+00:00"
 }
