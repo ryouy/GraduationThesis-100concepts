@@ -71,17 +71,37 @@ class GitHubStorage:
                                                 timeout=(15,180), allow_redirects=False, **kwargs)
             except requests.RequestException as exc:
                 if not safe or attempt == self.retries:
-                    raise GitHubError(0, method) from None
+                    raise GitHubError(0, method + " " + urlsplit(url).path) from None
                 time.sleep(min(2**attempt, 60))
                 continue
             self.limiter.observe(response.headers)
             if response.status_code in expected:
                 return response
             transient = response.status_code in {429,500,502,503,504}
-            if response.status_code == 403 and ("Retry-After" in response.headers or response.headers.get("X-RateLimit-Remaining") == "0"):
+            # GitHub can indicate a secondary rate limit as HTTP 403 without
+            # Retry-After / Remaining: 0. Distinguish it from a permissions 403.
+            try:
+                server_message = str(response.json().get("message", "")).lower()
+            except (ValueError, AttributeError, TypeError):
+                server_message = ""
+            secondary = response.status_code == 403 and any(
+                hint in server_message for hint in
+                ("secondary rate limit", "abuse detection", "abuse rate limit"))
+            if response.status_code == 403 and (
+                    "Retry-After" in response.headers
+                    or response.headers.get("X-RateLimit-Remaining") == "0"
+                    or secondary):
                 transient = True
+                if secondary and not response.headers.get("Retry-After"):
+                    # Persist a conservative cooldown in the existing limiter.
+                    self.limiter.observe({"Retry-After": "60"})
+            # Explicit rate-limit rejections did not accept the mutation.
+            # The rate-limited request can be retried after the wait without
+            # retrying a transport-ambiguous POST/PATCH.
+            if transient and response.status_code in (403, 429):
+                safe = True
             if not safe or not transient or attempt == self.retries:
-                raise GitHubError(response.status_code, method)
+                raise GitHubError(response.status_code, method + " " + urlsplit(url).path)
             # 枠が停止中なら次のacquireで安全に停止する。
             time.sleep(min(2**attempt,60))
         raise AssertionError("unreachable")
@@ -223,38 +243,34 @@ class GitHubStorage:
         tree=self._request("POST","/git/trees",reserve=reserve,expected=(201,),retry_safe=True,
                            json={"base_tree":parent["tree"]["sha"],"tree":entries}).json()["sha"]
         # 公開する前に実際のtreeが期待したblobを指すか照合する。
-        verified=self.get_json("/git/trees/"+tree+"?recursive=1",reserve=reserve)
-        if verified.get("truncated"):
-            # 再帰ツリーはGitHub APIの件数/サイズ上限で切り詰められる。
-            # その場合は非再帰ツリーで保存対象のパスだけを辿り、全blobを照合する。
-            # 非再帰応答も切り詰められた場合は必ず停止する。
-            tree_cache = {}
-            def children(tree_sha):
-                if tree_sha not in tree_cache:
-                    result = self.get_json("/git/trees/" + tree_sha, reserve=reserve)
-                    if result.get("truncated"):
-                        raise RuntimeError("Git treeの非再帰照合も不完全")
-                    tree_cache[tree_sha] = {
-                        item["path"]: item for item in result["tree"]
-                    }
-                return tree_cache[tree_sha]
-            for name, digest in expected.items():
-                current = tree
-                parts = name.split("/")
-                for part in parts[:-1]:
-                    entry = children(current).get(part)
-                    if not entry or entry["type"] != "tree":
-                        raise RuntimeError("保存treeのディレクトリが不一致: " + name)
-                    current = entry["sha"]
-                entry = children(current).get(parts[-1])
-                if not entry or entry["type"] != "blob" or entry["sha"] != digest:
-                    raise RuntimeError("保存treeのblob SHA不一致: " + name)
-            # 全体のblob辞書は取得できていないので後続キャッシュへ流用しない。
-            actual_blobs = None
-        else:
-            actual_blobs = {x["path"]: x["sha"] for x in verified["tree"] if x["type"] == "blob"}
-            if any(actual_blobs.get(name) != digest for name, digest in expected.items()):
-                raise RuntimeError("保存treeのblob SHA不一致")
+        # Verify only newly written paths. A full recursive GET on this repo
+        # currently produces ~6.5 MB / ~20,000 entries per commit; repeatedly
+        # downloading it can trigger API secondary limits and transient failures.
+        # Walk non-recursive subtrees and cache shared directory responses.
+        # Each path still receives an end-to-end Git blob SHA check.
+        tree_cache = {}
+        def children(tree_sha):
+            if tree_sha not in tree_cache:
+                result = self.get_json("/git/trees/" + tree_sha, reserve=reserve)
+                if result.get("truncated"):
+                    raise RuntimeError("Git treeの非再帰照合が不完全")
+                tree_cache[tree_sha] = {
+                    item["path"]: item for item in result["tree"]
+                }
+            return tree_cache[tree_sha]
+        for name, digest in expected.items():
+            current = tree
+            parts = name.split("/")
+            for part in parts[:-1]:
+                entry = children(current).get(part)
+                if not entry or entry["type"] != "tree":
+                    raise RuntimeError("保存treeのディレクトリが不一致: " + name)
+                current = entry["sha"]
+            entry = children(current).get(parts[-1])
+            if not entry or entry["type"] != "blob" or entry["sha"] != digest:
+                raise RuntimeError("保存treeのblob SHA不一致: " + name)
+        # There is intentionally no global recursive-tree cache here.
+        actual_blobs = None
         commit = self._request("POST","/git/commits",reserve=reserve,expected=(201,),
                                json={"message":message,"tree":tree,"parents":[actual]}).json()["sha"]
         try:
