@@ -1,3 +1,10 @@
+### 01：並列数をフォームから設定（2026-12-20）
+
+- `01.ipynb` 冒頭の実験設定フォームに `PARALLEL_WORKERS` スライダーを追加。**10〜50** の整数を指定でき、初期値は10。
+- 工程01（概念生成・AI監査）、工程02（Probe説明文生成・AI監査）のStandard API通信に共通適用。`main_experiment/common/colab_parallel_standard.py` の `install(..., workers=PARALLEL_WORKERS)` で設定し、各サイクルで最大設定数のリクエストを投入する。
+- 送信intent・料金・RPM/RPD/TPM枠・結果記録・GitHub同期は引き続き単一writerで順次実行。OpenAIネットワーク呼び出しだけ並列化。API側の実レート制限は別途有効。
+- 変更後は設定セル、検証セル以降を順番に実行。稼働中の同一runに上書き実行しない。運用設定の変更であり、固定研究パラメータは変更しない。**Colab上での実送信テストは未実施**。
+
 ### 01（新規10件並列run）: Probe品質監査応答の末尾マーカー限定除去（2026-12-20）
 
 - Run `v0100-colab-par10-20261220-001` における `pt-explore-c01-01-16-r0-explore-X-structure-audit` は、保存済み原応答SHA-256 `ec980b7108753d7eb6dd2e09d6f3b3b276b48ddddc23660c71b66a3d8b026674` の末尾に余分な `</|im_end|>` があり `json_syntax: Extra data` で停止。工程01は完了、工程02は48文生成。
