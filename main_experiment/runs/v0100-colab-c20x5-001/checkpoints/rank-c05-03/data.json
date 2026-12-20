@@ -1,0 +1,731 @@
+{
+  "models": {
+    "api": {
+      "model": "gpt-6-luna",
+      "reasoning_effort": "medium",
+      "temperature": null
+    },
+    "embedding": {
+      "id": "sentence-transformers/all-mpnet-base-v2",
+      "revision": "e8c3b32edf5434bc2275fc9bab85f82640a19130"
+    },
+    "models": {
+      "0.5B": {
+        "hidden_size": 896,
+        "id": "Qwen/Qwen2.5-0.5B-Instruct",
+        "layers": 24,
+        "revision": "7ae557604adf67be50417f59c2c2f167def9a775"
+      },
+      "1.5B": {
+        "id": "Qwen/Qwen2.5-1.5B-Instruct",
+        "revision": null
+      },
+      "3B": {
+        "id": "Qwen/Qwen2.5-3B-Instruct",
+        "revision": null
+      },
+      "7B": {
+        "id": "Qwen/Qwen2.5-7B-Instruct",
+        "revision": null
+      }
+    },
+    "primary": "0.5B"
+  },
+  "x": {
+    "aliases": [
+      "bloom",
+      "blossom"
+    ],
+    "ambiguity": "Low",
+    "audit": {
+      "id": "c05-03",
+      "missing_aliases": [
+        "blossom"
+      ],
+      "reason": "Flower is a familiar noun, but flowers need not be colorful, and seeds develop after fertilization rather than being produced by every flower as stated. “Blossom” is an obvious alternate name. X is null, so no pairwise check applies.",
+      "verdict": "fail"
+    },
+    "category": "植物",
+    "clarity": "Very clear",
+    "concreteness": "High",
+    "definition": "The colorful part of a plant that produces seeds.",
+    "excluded_reasons": [
+      "concept_audit_fail"
+    ],
+    "familiarity": "Very familiar",
+    "generation_rank": 3,
+    "id": "c05-03",
+    "name": "flower",
+    "pos": "noun"
+  },
+  "y_candidates": [
+    {
+      "aliases": [],
+      "ambiguity": "Low",
+      "audit": {
+        "id": "c05-03-y-01",
+        "missing_aliases": [],
+        "reason": "A familiar noun with a clear, broadly accurate definition. It is a plant part, not a synonym or direct hypernym or hyponym of flower.",
+        "verdict": "pass"
+      },
+      "category": "植物",
+      "clarity": "A clearly identifiable plant part.",
+      "concreteness": "High",
+      "definition": "A flat part of a plant that grows from a stem or branch.",
+      "dxy": 0.4139847755432129,
+      "eligible": false,
+      "excluded_reasons": [
+        "X_ineligible"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "Very familiar",
+      "generation_rank": 1,
+      "id": "c05-03-y-01",
+      "name": "leaf",
+      "pair_id": "c05-03-01",
+      "pos": "noun",
+      "rank": null,
+      "token_diff": 0,
+      "x_id": "c05-03",
+      "x_tokens": 1,
+      "y_tokens": 1
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Low",
+      "audit": {
+        "id": "c05-03-y-02",
+        "missing_aliases": [],
+        "reason": "A familiar noun with a clear, accurate general definition. It is not a synonym or direct hypernym or hyponym of flower.",
+        "verdict": "pass"
+      },
+      "category": "植物",
+      "clarity": "A distinct plant part with a clear function.",
+      "concreteness": "High",
+      "definition": "The part of a plant that usually grows underground and takes in water.",
+      "dxy": 0.37412476539611816,
+      "eligible": false,
+      "excluded_reasons": [
+        "X_ineligible"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "Very familiar",
+      "generation_rank": 2,
+      "id": "c05-03-y-02",
+      "name": "root",
+      "pair_id": "c05-03-02",
+      "pos": "noun",
+      "rank": null,
+      "token_diff": 0,
+      "x_id": "c05-03",
+      "x_tokens": 1,
+      "y_tokens": 1
+    },
+    {
+      "aliases": [
+        "stalk"
+      ],
+      "ambiguity": "Low",
+      "audit": {
+        "id": "c05-03-y-03",
+        "missing_aliases": [
+          "stalk"
+        ],
+        "reason": "A familiar noun with a clear, broadly accurate definition. It is not a synonym or direct hypernym or hyponym of flower.",
+        "verdict": "pass"
+      },
+      "category": "植物",
+      "clarity": "A plainly identifiable plant structure.",
+      "concreteness": "High",
+      "definition": "The main part of a plant that supports its leaves and carries water.",
+      "dxy": 0.3781181573867798,
+      "eligible": false,
+      "excluded_reasons": [
+        "X_ineligible"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "Very familiar",
+      "generation_rank": 3,
+      "id": "c05-03-y-03",
+      "name": "stem",
+      "pair_id": "c05-03-03",
+      "pos": "noun",
+      "rank": null,
+      "token_diff": 0,
+      "x_id": "c05-03",
+      "x_tokens": 1,
+      "y_tokens": 1
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Low",
+      "audit": {
+        "id": "c05-03-y-04",
+        "missing_aliases": [],
+        "reason": "A familiar noun with a clear, broadly accurate definition. A fruit develops from a flower but is not a synonym or direct hypernym or hyponym of flower.",
+        "verdict": "pass"
+      },
+      "category": "植物",
+      "clarity": "A familiar plant product with a clear identity.",
+      "concreteness": "High",
+      "definition": "The part of a plant that develops from a flower and contains seeds.",
+      "dxy": 0.15834015607833862,
+      "eligible": false,
+      "excluded_reasons": [
+        "X_ineligible"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "Very familiar",
+      "generation_rank": 4,
+      "id": "c05-03-y-04",
+      "name": "fruit",
+      "pair_id": "c05-03-04",
+      "pos": "noun",
+      "rank": null,
+      "token_diff": 0,
+      "x_id": "c05-03",
+      "x_tokens": 1,
+      "y_tokens": 1
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Low",
+      "audit": {
+        "id": "c05-03-y-05",
+        "missing_aliases": [],
+        "reason": "A familiar noun with a clear, accurate general definition. It is not a synonym or direct hypernym or hyponym of flower.",
+        "verdict": "pass"
+      },
+      "category": "植物",
+      "clarity": "A clearly identifiable object in plant reproduction.",
+      "concreteness": "High",
+      "definition": "A small part of a plant that can grow into a new plant.",
+      "dxy": 0.2941814661026001,
+      "eligible": false,
+      "excluded_reasons": [
+        "X_ineligible"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "Very familiar",
+      "generation_rank": 5,
+      "id": "c05-03-y-05",
+      "name": "seed",
+      "pair_id": "c05-03-05",
+      "pos": "noun",
+      "rank": null,
+      "token_diff": 0,
+      "x_id": "c05-03",
+      "x_tokens": 1,
+      "y_tokens": 1
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Low",
+      "audit": {
+        "id": "c05-03-y-06",
+        "missing_aliases": [],
+        "reason": "The definition is clear, but pollen does not fertilize seeds; it carries the male reproductive cells involved in fertilizing ovules, before seeds form. It is a noun and is not a synonym or direct hypernym or hyponym of flower.",
+        "verdict": "fail"
+      },
+      "category": "植物",
+      "clarity": "A distinct substance associated with plant reproduction.",
+      "concreteness": "High",
+      "definition": "A fine powder produced by plants that helps fertilize their seeds.",
+      "dxy": 0.3738883137702942,
+      "eligible": false,
+      "excluded_reasons": [
+        "concept_audit_fail",
+        "X_ineligible"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "Familiar",
+      "generation_rank": 6,
+      "id": "c05-03-y-06",
+      "name": "pollen",
+      "pair_id": "c05-03-06",
+      "pos": "noun",
+      "rank": null,
+      "token_diff": 1,
+      "x_id": "c05-03",
+      "x_tokens": 1,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Low",
+      "audit": {
+        "id": "c05-03-y-07",
+        "missing_aliases": [],
+        "reason": "A very familiar noun with a clear, broadly accurate definition. It is not a synonym or direct hypernym or hyponym of flower.",
+        "verdict": "pass"
+      },
+      "category": "植物",
+      "clarity": "A large, easily recognized living thing.",
+      "concreteness": "High",
+      "definition": "A large plant with a woody trunk and branches.",
+      "dxy": 0.5957676768302917,
+      "eligible": false,
+      "excluded_reasons": [
+        "X_ineligible"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "Very familiar",
+      "generation_rank": 7,
+      "id": "c05-03-y-07",
+      "name": "tree",
+      "pair_id": "c05-03-07",
+      "pos": "noun",
+      "rank": null,
+      "token_diff": 0,
+      "x_id": "c05-03",
+      "x_tokens": 1,
+      "y_tokens": 1
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Low",
+      "audit": {
+        "id": "c05-03-y-08",
+        "missing_aliases": [],
+        "reason": "A familiar noun with a clear, broadly accurate definition. It is not a synonym or direct hypernym or hyponym of flower.",
+        "verdict": "pass"
+      },
+      "category": "植物",
+      "clarity": "A common and easily recognized kind of plant.",
+      "concreteness": "High",
+      "definition": "A plant with narrow leaves that often grows in lawns and fields.",
+      "dxy": 0.4299716353416443,
+      "eligible": false,
+      "excluded_reasons": [
+        "X_ineligible"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "Very familiar",
+      "generation_rank": 8,
+      "id": "c05-03-y-08",
+      "name": "grass",
+      "pair_id": "c05-03-08",
+      "pos": "noun",
+      "rank": null,
+      "token_diff": 0,
+      "x_id": "c05-03",
+      "x_tokens": 1,
+      "y_tokens": 1
+    },
+    {
+      "aliases": [
+        "toadstool"
+      ],
+      "ambiguity": "Low",
+      "audit": {
+        "id": "c05-03-y-09",
+        "missing_aliases": [
+          "toadstool"
+        ],
+        "reason": "A familiar noun with a clear, broadly accurate definition of the visible spore-producing structure. It is not a synonym or direct hypernym or hyponym of flower.",
+        "verdict": "pass"
+      },
+      "category": "植物",
+      "clarity": "A familiar organism with a distinct shape.",
+      "concreteness": "High",
+      "definition": "The visible part of a fungus that produces spores.",
+      "dxy": 0.3543424606323242,
+      "eligible": false,
+      "excluded_reasons": [
+        "X_ineligible",
+        "token_difference"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "Very familiar",
+      "generation_rank": 9,
+      "id": "c05-03-y-09",
+      "name": "mushroom",
+      "pair_id": "c05-03-09",
+      "pos": "noun",
+      "rank": null,
+      "token_diff": 2,
+      "x_id": "c05-03",
+      "x_tokens": 1,
+      "y_tokens": 3
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Low",
+      "audit": {
+        "id": "c05-03-y-10",
+        "missing_aliases": [],
+        "reason": "A very familiar noun with a clear, accurate general definition. It is not a synonym or direct hypernym or hyponym of flower.",
+        "verdict": "pass"
+      },
+      "category": "植物",
+      "clarity": "A recognizable place used for growing plants.",
+      "concreteness": "High",
+      "definition": "A piece of land where people grow plants.",
+      "dxy": 0.4334608316421509,
+      "eligible": false,
+      "excluded_reasons": [
+        "X_ineligible"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "Very familiar",
+      "generation_rank": 10,
+      "id": "c05-03-y-10",
+      "name": "garden",
+      "pair_id": "c05-03-10",
+      "pos": "noun",
+      "rank": null,
+      "token_diff": 1,
+      "x_id": "c05-03",
+      "x_tokens": 1,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [
+        "bunch of flowers",
+        "posy"
+      ],
+      "ambiguity": "Low",
+      "audit": {
+        "id": "c05-03-y-11",
+        "missing_aliases": [
+          "posy",
+          "bunch of flowers"
+        ],
+        "reason": "A familiar noun with a clear, accurate definition. A bouquet contains flowers but is not a synonym or direct hypernym or hyponym of flower.",
+        "verdict": "pass"
+      },
+      "category": "植物",
+      "clarity": "A clearly recognizable arranged group of flowers.",
+      "concreteness": "High",
+      "definition": "A group of cut flowers arranged together.",
+      "dxy": 0.687217116355896,
+      "eligible": false,
+      "excluded_reasons": [
+        "X_ineligible",
+        "token_difference"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "Familiar",
+      "generation_rank": 11,
+      "id": "c05-03-y-11",
+      "name": "bouquet",
+      "pair_id": "c05-03-11",
+      "pos": "noun",
+      "rank": null,
+      "token_diff": 2,
+      "x_id": "c05-03",
+      "x_tokens": 1,
+      "y_tokens": 3
+    },
+    {
+      "aliases": [
+        "flower vase"
+      ],
+      "ambiguity": "Low",
+      "audit": {
+        "id": "c05-03-y-12",
+        "missing_aliases": [
+          "flower vase"
+        ],
+        "reason": "A very familiar noun with a clear, broadly accurate definition. It is not a synonym or direct hypernym or hyponym of flower.",
+        "verdict": "pass"
+      },
+      "category": "植物",
+      "clarity": "A familiar household container with a clear shape.",
+      "concreteness": "High",
+      "definition": "A container used for holding flowers or displaying decorations.",
+      "dxy": 0.5414671897888184,
+      "eligible": false,
+      "excluded_reasons": [
+        "X_ineligible"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "Very familiar",
+      "generation_rank": 12,
+      "id": "c05-03-y-12",
+      "name": "vase",
+      "pair_id": "c05-03-12",
+      "pos": "noun",
+      "rank": null,
+      "token_diff": 1,
+      "x_id": "c05-03",
+      "x_tokens": 1,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Low",
+      "audit": {
+        "id": "c05-03-y-13",
+        "missing_aliases": [],
+        "reason": "A very familiar noun with a clear, broadly accurate definition. It is not a synonym or direct hypernym or hyponym of flower.",
+        "verdict": "pass"
+      },
+      "category": "植物",
+      "clarity": "A familiar insect often seen around plants.",
+      "concreteness": "High",
+      "definition": "A flying insect that feeds on nectar and can pollinate plants.",
+      "dxy": 0.5405112504959106,
+      "eligible": false,
+      "excluded_reasons": [
+        "X_ineligible"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "Very familiar",
+      "generation_rank": 13,
+      "id": "c05-03-y-13",
+      "name": "bee",
+      "pair_id": "c05-03-13",
+      "pos": "noun",
+      "rank": null,
+      "token_diff": 0,
+      "x_id": "c05-03",
+      "x_tokens": 1,
+      "y_tokens": 1
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Low",
+      "audit": {
+        "id": "c05-03-y-14",
+        "missing_aliases": [],
+        "reason": "The definition is clear, but it overgeneralizes: butterflies are not all large or brightly colored. It is a noun and is not a synonym or direct hypernym or hyponym of flower.",
+        "verdict": "fail"
+      },
+      "category": "植物",
+      "clarity": "A distinctive and easily recognized insect.",
+      "concreteness": "High",
+      "definition": "An insect with large colorful wings that flies during the day.",
+      "dxy": 0.7582967281341553,
+      "eligible": false,
+      "excluded_reasons": [
+        "concept_audit_fail",
+        "X_ineligible",
+        "token_difference"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "Very familiar",
+      "generation_rank": 14,
+      "id": "c05-03-y-14",
+      "name": "butterfly",
+      "pair_id": "c05-03-14",
+      "pos": "noun",
+      "rank": null,
+      "token_diff": 2,
+      "x_id": "c05-03",
+      "x_tokens": 1,
+      "y_tokens": 3
+    },
+    {
+      "aliases": [
+        "sunshine"
+      ],
+      "ambiguity": "Low",
+      "audit": {
+        "id": "c05-03-y-15",
+        "missing_aliases": [
+          "sunshine"
+        ],
+        "reason": "A very familiar noun with a clear, accurate definition. It is not a synonym or direct hypernym or hyponym of flower.",
+        "verdict": "pass"
+      },
+      "category": "植物",
+      "clarity": "A familiar natural phenomenon that can be seen and felt.",
+      "concreteness": "Medium",
+      "definition": "The light that comes from the sun.",
+      "dxy": 0.6161931157112122,
+      "eligible": false,
+      "excluded_reasons": [
+        "X_ineligible"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "Very familiar",
+      "generation_rank": 15,
+      "id": "c05-03-y-15",
+      "name": "sunlight",
+      "pair_id": "c05-03-15",
+      "pos": "noun",
+      "rank": null,
+      "token_diff": 1,
+      "x_id": "c05-03",
+      "x_tokens": 1,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [
+        "rainfall"
+      ],
+      "ambiguity": "Low",
+      "audit": {
+        "id": "c05-03-y-16",
+        "missing_aliases": [
+          "rainfall"
+        ],
+        "reason": "A very familiar noun with a clear, accurate definition. It is not a synonym or direct hypernym or hyponym of flower.",
+        "verdict": "pass"
+      },
+      "category": "植物",
+      "clarity": "A common weather event with a clear meaning.",
+      "concreteness": "High",
+      "definition": "Water that falls from clouds in drops.",
+      "dxy": 0.7398868799209595,
+      "eligible": false,
+      "excluded_reasons": [
+        "X_ineligible"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "Very familiar",
+      "generation_rank": 16,
+      "id": "c05-03-y-16",
+      "name": "rain",
+      "pair_id": "c05-03-16",
+      "pos": "noun",
+      "rank": null,
+      "token_diff": 0,
+      "x_id": "c05-03",
+      "x_tokens": 1,
+      "y_tokens": 1
+    },
+    {
+      "aliases": [
+        "dirt",
+        "earth"
+      ],
+      "ambiguity": "Low",
+      "audit": {
+        "id": "c05-03-y-17",
+        "missing_aliases": [
+          "earth",
+          "dirt"
+        ],
+        "reason": "A very familiar noun with a clear, broadly accurate definition. It is not a synonym or direct hypernym or hyponym of flower.",
+        "verdict": "pass"
+      },
+      "category": "植物",
+      "clarity": "A recognizable natural material that supports plant growth.",
+      "concreteness": "High",
+      "definition": "The loose upper layer of earth in which plants grow.",
+      "dxy": 0.4438915252685547,
+      "eligible": false,
+      "excluded_reasons": [
+        "X_ineligible"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "Very familiar",
+      "generation_rank": 17,
+      "id": "c05-03-y-17",
+      "name": "soil",
+      "pair_id": "c05-03-17",
+      "pos": "noun",
+      "rank": null,
+      "token_diff": 1,
+      "x_id": "c05-03",
+      "x_tokens": 1,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Low",
+      "audit": {
+        "id": "c05-03-y-18",
+        "missing_aliases": [],
+        "reason": "A very familiar noun with a clear, broadly accurate definition. It is not a synonym or direct hypernym or hyponym of flower.",
+        "verdict": "pass"
+      },
+      "category": "植物",
+      "clarity": "A familiar food with a clear source and appearance.",
+      "concreteness": "High",
+      "definition": "A sweet substance made by bees from the nectar of flowers.",
+      "dxy": 0.517815113067627,
+      "eligible": false,
+      "excluded_reasons": [
+        "X_ineligible"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "Very familiar",
+      "generation_rank": 18,
+      "id": "c05-03-y-18",
+      "name": "honey",
+      "pair_id": "c05-03-18",
+      "pos": "noun",
+      "rank": null,
+      "token_diff": 1,
+      "x_id": "c05-03",
+      "x_tokens": 1,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [
+        "fragrance",
+        "scent"
+      ],
+      "ambiguity": "Medium",
+      "audit": {
+        "id": "c05-03-y-19",
+        "missing_aliases": [
+          "fragrance",
+          "scent"
+        ],
+        "reason": "A very familiar noun with a clear definition of a valid sense of perfume, though the word can refer both to a scent and to a scented product. It is not a synonym or direct hypernym or hyponym of flower.",
+        "verdict": "pass"
+      },
+      "category": "植物",
+      "clarity": "A familiar scent or scented product.",
+      "concreteness": "Medium",
+      "definition": "A pleasant smell, especially one made from fragrant oils.",
+      "dxy": 0.6583082675933838,
+      "eligible": false,
+      "excluded_reasons": [
+        "X_ineligible"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "Very familiar",
+      "generation_rank": 19,
+      "id": "c05-03-y-19",
+      "name": "perfume",
+      "pair_id": "c05-03-19",
+      "pos": "noun",
+      "rank": null,
+      "token_diff": 1,
+      "x_id": "c05-03",
+      "x_tokens": 1,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [
+        "watering pot"
+      ],
+      "ambiguity": "Low",
+      "audit": {
+        "id": "c05-03-y-20",
+        "missing_aliases": [
+          "watering pot"
+        ],
+        "reason": "A familiar noun with a clear, accurate definition. It is not a synonym or direct hypernym or hyponym of flower.",
+        "verdict": "pass"
+      },
+      "category": "植物",
+      "clarity": "A recognizable gardening tool with a clear purpose.",
+      "concreteness": "High",
+      "definition": "A container with a spout used for pouring water onto plants.",
+      "dxy": 0.5296558141708374,
+      "eligible": false,
+      "excluded_reasons": [
+        "X_ineligible",
+        "token_difference"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "Familiar",
+      "generation_rank": 20,
+      "id": "c05-03-y-20",
+      "name": "watering can",
+      "pair_id": "c05-03-20",
+      "pos": "noun",
+      "rank": null,
+      "token_diff": 2,
+      "x_id": "c05-03",
+      "x_tokens": 1,
+      "y_tokens": 3
+    }
+  ]
+}

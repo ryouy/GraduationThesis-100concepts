@@ -1,0 +1,671 @@
+{
+  "models": {
+    "api": {
+      "model": "gpt-6-luna",
+      "reasoning_effort": "medium",
+      "temperature": null
+    },
+    "embedding": {
+      "id": "sentence-transformers/all-mpnet-base-v2",
+      "revision": "e8c3b32edf5434bc2275fc9bab85f82640a19130"
+    },
+    "models": {
+      "0.5B": {
+        "hidden_size": 896,
+        "id": "Qwen/Qwen2.5-0.5B-Instruct",
+        "layers": 24,
+        "revision": "7ae557604adf67be50417f59c2c2f167def9a775"
+      },
+      "1.5B": {
+        "id": "Qwen/Qwen2.5-1.5B-Instruct",
+        "revision": null
+      },
+      "3B": {
+        "id": "Qwen/Qwen2.5-3B-Instruct",
+        "revision": null
+      },
+      "7B": {
+        "id": "Qwen/Qwen2.5-7B-Instruct",
+        "revision": null
+      }
+    },
+    "primary": "0.5B"
+  },
+  "x": {
+    "aliases": [],
+    "ambiguity": "Low",
+    "audit": {
+      "id": "c05-05",
+      "missing_aliases": [],
+      "reason": "Leaf is a very familiar noun, and the definition is clear; “usually” accommodates leaves that do not fit the typical flat shape or location. X is null, so no pairwise check applies.",
+      "verdict": "pass"
+    },
+    "category": "植物",
+    "clarity": "Very clear",
+    "concreteness": "High",
+    "definition": "A flat part of a plant that usually grows from a stem or branch.",
+    "excluded_reasons": [],
+    "familiarity": "Very familiar",
+    "generation_rank": 5,
+    "id": "c05-05",
+    "name": "leaf",
+    "pos": "noun"
+  },
+  "y_candidates": [
+    {
+      "aliases": [
+        "stalk"
+      ],
+      "ambiguity": "Low",
+      "audit": {
+        "id": "c05-05-y-01",
+        "missing_aliases": [
+          "stalk"
+        ],
+        "reason": "“Stem” is a familiar noun, and the definition is clear and broadly accurate. It is not a synonym, alias, or direct hypernym or hyponym of “leaf.”",
+        "verdict": "pass"
+      },
+      "category": "植物",
+      "clarity": "Very clear",
+      "concreteness": "High",
+      "definition": "The main part of a plant that supports its leaves and flowers.",
+      "dxy": 0.31062406301498413,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Very familiar",
+      "generation_rank": 1,
+      "id": "c05-05-y-01",
+      "name": "stem",
+      "pair_id": "c05-05-01",
+      "pos": "noun",
+      "rank": 11,
+      "token_diff": 0,
+      "x_id": "c05-05",
+      "x_tokens": 1,
+      "y_tokens": 1
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Low",
+      "audit": {
+        "id": "c05-05-y-02",
+        "missing_aliases": [],
+        "reason": "“Root” is a familiar noun, and the definition is clear and broadly accurate. It is not a synonym, alias, or direct hypernym or hyponym of “leaf.”",
+        "verdict": "pass"
+      },
+      "category": "植物",
+      "clarity": "Very clear",
+      "concreteness": "High",
+      "definition": "The part of a plant that usually grows underground and takes in water.",
+      "dxy": 0.28937530517578125,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Very familiar",
+      "generation_rank": 2,
+      "id": "c05-05-y-02",
+      "name": "root",
+      "pair_id": "c05-05-02",
+      "pos": "noun",
+      "rank": 13,
+      "token_diff": 0,
+      "x_id": "c05-05",
+      "x_tokens": 1,
+      "y_tokens": 1
+    },
+    {
+      "aliases": [
+        "bloom",
+        "blossom"
+      ],
+      "ambiguity": "Low",
+      "audit": {
+        "id": "c05-05-y-03",
+        "missing_aliases": [
+          "blossom"
+        ],
+        "reason": "“Flower” is a familiar noun, and the definition is clear and broadly accurate. It is not a synonym, alias, or direct hypernym or hyponym of “leaf.”",
+        "verdict": "pass"
+      },
+      "category": "植物",
+      "clarity": "Very clear",
+      "concreteness": "High",
+      "definition": "The part of a plant that produces seeds and is often colorful.",
+      "dxy": 0.34279465675354004,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Very familiar",
+      "generation_rank": 3,
+      "id": "c05-05-y-03",
+      "name": "flower",
+      "pair_id": "c05-05-03",
+      "pos": "noun",
+      "rank": 10,
+      "token_diff": 0,
+      "x_id": "c05-05",
+      "x_tokens": 1,
+      "y_tokens": 1
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Low",
+      "audit": {
+        "id": "c05-05-y-04",
+        "missing_aliases": [],
+        "reason": "“Fruit” is a familiar noun, and the definition is clear and broadly accurate as a general description. It is not a synonym, alias, or direct hypernym or hyponym of “leaf.”",
+        "verdict": "pass"
+      },
+      "category": "植物",
+      "clarity": "Very clear",
+      "concreteness": "High",
+      "definition": "The part of a plant that contains seeds and can often be eaten.",
+      "dxy": 0.29477357864379883,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Very familiar",
+      "generation_rank": 4,
+      "id": "c05-05-y-04",
+      "name": "fruit",
+      "pair_id": "c05-05-04",
+      "pos": "noun",
+      "rank": 12,
+      "token_diff": 0,
+      "x_id": "c05-05",
+      "x_tokens": 1,
+      "y_tokens": 1
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Low",
+      "audit": {
+        "id": "c05-05-y-05",
+        "missing_aliases": [],
+        "reason": "“Seed” is a familiar noun, and the definition is clear and accurate as a general description. It is not a synonym, alias, or direct hypernym or hyponym of “leaf.”",
+        "verdict": "pass"
+      },
+      "category": "植物",
+      "clarity": "Very clear",
+      "concreteness": "High",
+      "definition": "A small part of a plant from which a new plant can grow.",
+      "dxy": 0.2321234941482544,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Very familiar",
+      "generation_rank": 5,
+      "id": "c05-05-y-05",
+      "name": "seed",
+      "pair_id": "c05-05-05",
+      "pos": "noun",
+      "rank": 15,
+      "token_diff": 0,
+      "x_id": "c05-05",
+      "x_tokens": 1,
+      "y_tokens": 1
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Medium",
+      "audit": {
+        "id": "c05-05-y-06",
+        "missing_aliases": [],
+        "reason": "“Bark” is a familiar noun; the definition clearly selects its tree-covering sense despite the word’s other meanings. It is accurate and not a synonym, alias, or direct hypernym or hyponym of “leaf.”",
+        "verdict": "pass"
+      },
+      "category": "植物",
+      "clarity": "Clear",
+      "concreteness": "High",
+      "definition": "The tough outer covering of the trunk and branches of a tree.",
+      "dxy": 0.45566725730895996,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Very familiar",
+      "generation_rank": 6,
+      "id": "c05-05-y-06",
+      "name": "bark",
+      "pair_id": "c05-05-06",
+      "pos": "noun",
+      "rank": 17,
+      "token_diff": 1,
+      "x_id": "c05-05",
+      "x_tokens": 1,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [
+        "branchlet"
+      ],
+      "ambiguity": "Low",
+      "audit": {
+        "id": "c05-05-y-07",
+        "missing_aliases": [
+          "branchlet"
+        ],
+        "reason": "“Twig” is a familiar noun, and the definition is clear and accurate. It is not a synonym, alias, or direct hypernym or hyponym of “leaf.”",
+        "verdict": "pass"
+      },
+      "category": "植物",
+      "clarity": "Very clear",
+      "concreteness": "High",
+      "definition": "A small, thin branch of a tree or bush.",
+      "dxy": 0.3430476188659668,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Very familiar",
+      "generation_rank": 7,
+      "id": "c05-05-y-07",
+      "name": "twig",
+      "pair_id": "c05-05-07",
+      "pos": "noun",
+      "rank": 9,
+      "token_diff": 0,
+      "x_id": "c05-05",
+      "x_tokens": 1,
+      "y_tokens": 1
+    },
+    {
+      "aliases": [
+        "bole",
+        "tree trunk"
+      ],
+      "ambiguity": "Medium",
+      "audit": {
+        "id": "c05-05-y-08",
+        "missing_aliases": [
+          "tree trunk"
+        ],
+        "reason": "“Trunk” is a familiar noun; the definition clearly selects its tree sense and is accurate. It is not a synonym, alias, or direct hypernym or hyponym of “leaf.”",
+        "verdict": "pass"
+      },
+      "category": "植物",
+      "clarity": "Clear",
+      "concreteness": "High",
+      "definition": "The thick main stem of a tree.",
+      "dxy": 0.3928564786911011,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Very familiar",
+      "generation_rank": 8,
+      "id": "c05-05-y-08",
+      "name": "trunk",
+      "pair_id": "c05-05-08",
+      "pos": "noun",
+      "rank": 19,
+      "token_diff": 1,
+      "x_id": "c05-05",
+      "x_tokens": 1,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Low",
+      "audit": {
+        "id": "c05-05-y-09",
+        "missing_aliases": [],
+        "reason": "“Bud” is a familiar noun, and the definition is clear and broadly accurate, though buds can also develop into shoots. It is not a synonym, alias, or direct hypernym or hyponym of “leaf.”",
+        "verdict": "pass"
+      },
+      "category": "植物",
+      "clarity": "Very clear",
+      "concreteness": "High",
+      "definition": "A small undeveloped growth on a plant that can become a leaf or flower.",
+      "dxy": 0.2527526617050171,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Very familiar",
+      "generation_rank": 9,
+      "id": "c05-05-y-09",
+      "name": "bud",
+      "pair_id": "c05-05-09",
+      "pos": "noun",
+      "rank": 14,
+      "token_diff": 0,
+      "x_id": "c05-05",
+      "x_tokens": 1,
+      "y_tokens": 1
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Low",
+      "audit": {
+        "id": "c05-05-y-10",
+        "missing_aliases": [],
+        "reason": "“Petal” is a familiar noun, and the definition is clear and accurate. It is not a synonym, alias, or direct hypernym or hyponym of “leaf.”",
+        "verdict": "pass"
+      },
+      "category": "植物",
+      "clarity": "Very clear",
+      "concreteness": "High",
+      "definition": "One of the usually colorful parts that form a flower.",
+      "dxy": 0.3723253011703491,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Very familiar",
+      "generation_rank": 10,
+      "id": "c05-05-y-10",
+      "name": "petal",
+      "pair_id": "c05-05-10",
+      "pos": "noun",
+      "rank": 20,
+      "token_diff": 1,
+      "x_id": "c05-05",
+      "x_tokens": 1,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Low",
+      "audit": {
+        "id": "c05-05-y-11",
+        "missing_aliases": [],
+        "reason": "“Feather” is a familiar noun, and the definition is clear and accurate. It is not a synonym, alias, or direct hypernym or hyponym of “leaf.”",
+        "verdict": "pass"
+      },
+      "category": "植物",
+      "clarity": "Very clear",
+      "concreteness": "High",
+      "definition": "One of the light structures that cover a bird's body.",
+      "dxy": 0.590053141117096,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Very familiar",
+      "generation_rank": 11,
+      "id": "c05-05-y-11",
+      "name": "feather",
+      "pair_id": "c05-05-11",
+      "pos": "noun",
+      "rank": 16,
+      "token_diff": 1,
+      "x_id": "c05-05",
+      "x_tokens": 1,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Medium",
+      "audit": {
+        "id": "c05-05-y-12",
+        "missing_aliases": [],
+        "reason": "“Wing” is a familiar noun, and the definition clearly identifies a bird wing. It is accurate and not a synonym, alias, or direct hypernym or hyponym of “leaf.”",
+        "verdict": "pass"
+      },
+      "category": "植物",
+      "clarity": "Clear",
+      "concreteness": "High",
+      "definition": "A part of a bird's body that it uses to fly.",
+      "dxy": 0.5499078631401062,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Very familiar",
+      "generation_rank": 12,
+      "id": "c05-05-y-12",
+      "name": "wing",
+      "pair_id": "c05-05-12",
+      "pos": "noun",
+      "rank": 7,
+      "token_diff": 0,
+      "x_id": "c05-05",
+      "x_tokens": 1,
+      "y_tokens": 1
+    },
+    {
+      "aliases": [
+        "pane",
+        "window glass"
+      ],
+      "ambiguity": "Low",
+      "audit": {
+        "id": "c05-05-y-13",
+        "missing_aliases": [
+          "window glass"
+        ],
+        "reason": "“Windowpane” is a familiar noun, and the definition is clear and accurate. It is not a synonym, alias, or direct hypernym or hyponym of “leaf.”",
+        "verdict": "pass"
+      },
+      "category": "植物",
+      "clarity": "Very clear",
+      "concreteness": "High",
+      "definition": "A flat piece of glass set into a window.",
+      "dxy": 0.639769434928894,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Familiar",
+      "generation_rank": 13,
+      "id": "c05-05-y-13",
+      "name": "windowpane",
+      "pair_id": "c05-05-13",
+      "pos": "noun",
+      "rank": 6,
+      "token_diff": 1,
+      "x_id": "c05-05",
+      "x_tokens": 1,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [
+        "dish"
+      ],
+      "ambiguity": "Medium",
+      "audit": {
+        "id": "c05-05-y-14",
+        "missing_aliases": [
+          "dish"
+        ],
+        "reason": "“Plate” is a very familiar noun, and the definition is clear and accurate. It is not a synonym, alias, or direct hypernym or hyponym of “leaf.”",
+        "verdict": "pass"
+      },
+      "category": "植物",
+      "clarity": "Clear",
+      "concreteness": "High",
+      "definition": "A flat dish on which food is served.",
+      "dxy": 0.4841544032096863,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Very familiar",
+      "generation_rank": 14,
+      "id": "c05-05-y-14",
+      "name": "plate",
+      "pair_id": "c05-05-14",
+      "pos": "noun",
+      "rank": 8,
+      "token_diff": 0,
+      "x_id": "c05-05",
+      "x_tokens": 1,
+      "y_tokens": 1
+    },
+    {
+      "aliases": [
+        "banner"
+      ],
+      "ambiguity": "Low",
+      "audit": {
+        "id": "c05-05-y-15",
+        "missing_aliases": [
+          "banner"
+        ],
+        "reason": "“Flag” is a very familiar noun, and the definition is clear and accurate for the usual cloth flag. It is not a synonym, alias, or direct hypernym or hyponym of “leaf.”",
+        "verdict": "pass"
+      },
+      "category": "植物",
+      "clarity": "Very clear",
+      "concreteness": "High",
+      "definition": "A piece of cloth with a design that represents a country or group.",
+      "dxy": 0.7443505525588989,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": true,
+      "familiarity": "Very familiar",
+      "generation_rank": 15,
+      "id": "c05-05-y-15",
+      "name": "flag",
+      "pair_id": "c05-05-15",
+      "pos": "noun",
+      "rank": 1,
+      "token_diff": 0,
+      "x_id": "c05-05",
+      "x_tokens": 1,
+      "y_tokens": 1
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Medium",
+      "audit": {
+        "id": "c05-05-y-16",
+        "missing_aliases": [],
+        "reason": "“Cloud” is a very familiar noun, and the definition is clear and broadly accurate. It is not a synonym, alias, or direct hypernym or hyponym of “leaf.”",
+        "verdict": "pass"
+      },
+      "category": "植物",
+      "clarity": "Clear",
+      "concreteness": "High",
+      "definition": "A visible mass of tiny water drops or ice crystals in the sky.",
+      "dxy": 0.6410160064697266,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": true,
+      "familiarity": "Very familiar",
+      "generation_rank": 16,
+      "id": "c05-05-y-16",
+      "name": "cloud",
+      "pair_id": "c05-05-16",
+      "pos": "noun",
+      "rank": 2,
+      "token_diff": 0,
+      "x_id": "c05-05",
+      "x_tokens": 1,
+      "y_tokens": 1
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Low",
+      "audit": {
+        "id": "c05-05-y-17",
+        "missing_aliases": [],
+        "reason": "“Sail” is a familiar noun, and the definition is clear and accurate. It is not a synonym, alias, or direct hypernym or hyponym of “leaf.”",
+        "verdict": "pass"
+      },
+      "category": "植物",
+      "clarity": "Very clear",
+      "concreteness": "High",
+      "definition": "A large piece of cloth that catches the wind to move a boat.",
+      "dxy": 0.7011893391609192,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": true,
+      "familiarity": "Familiar",
+      "generation_rank": 17,
+      "id": "c05-05-y-17",
+      "name": "sail",
+      "pair_id": "c05-05-17",
+      "pos": "noun",
+      "rank": 5,
+      "token_diff": 1,
+      "x_id": "c05-05",
+      "x_tokens": 1,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Medium",
+      "audit": {
+        "id": "c05-05-y-18",
+        "missing_aliases": [],
+        "reason": "“Shell” is a very familiar noun; the definition clearly selects its protective animal-covering sense and is broadly accurate. It is not a synonym, alias, or direct hypernym or hyponym of “leaf.”",
+        "verdict": "pass"
+      },
+      "category": "植物",
+      "clarity": "Clear",
+      "concreteness": "High",
+      "definition": "A hard outer covering that protects the body of some animals.",
+      "dxy": 0.6187454462051392,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": true,
+      "familiarity": "Very familiar",
+      "generation_rank": 18,
+      "id": "c05-05-y-18",
+      "name": "shell",
+      "pair_id": "c05-05-18",
+      "pos": "noun",
+      "rank": 3,
+      "token_diff": 0,
+      "x_id": "c05-05",
+      "x_tokens": 1,
+      "y_tokens": 1
+    },
+    {
+      "aliases": [
+        "roofing tile"
+      ],
+      "ambiguity": "Low",
+      "audit": {
+        "id": "c05-05-y-19",
+        "missing_aliases": [
+          "roofing tile"
+        ],
+        "reason": "“Roof tile” is a familiar noun, and the definition is clear and accurate. It is not a synonym, alias, or direct hypernym or hyponym of “leaf.”",
+        "verdict": "pass"
+      },
+      "category": "植物",
+      "clarity": "Very clear",
+      "concreteness": "High",
+      "definition": "A flat piece of material used to cover part of a roof.",
+      "dxy": 0.41649913787841797,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Familiar",
+      "generation_rank": 19,
+      "id": "c05-05-y-19",
+      "name": "roof tile",
+      "pair_id": "c05-05-19",
+      "pos": "noun",
+      "rank": 18,
+      "token_diff": 1,
+      "x_id": "c05-05",
+      "x_tokens": 1,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Low",
+      "audit": {
+        "id": "c05-05-y-20",
+        "missing_aliases": [],
+        "reason": "“Coin” is a very familiar noun, and the definition is clear and accurate. It is not a synonym, alias, or direct hypernym or hyponym of “leaf.”",
+        "verdict": "pass"
+      },
+      "category": "植物",
+      "clarity": "Very clear",
+      "concreteness": "High",
+      "definition": "A small, flat piece of metal used as money.",
+      "dxy": 0.6102877855300903,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": true,
+      "familiarity": "Very familiar",
+      "generation_rank": 20,
+      "id": "c05-05-y-20",
+      "name": "coin",
+      "pair_id": "c05-05-20",
+      "pos": "noun",
+      "rank": 4,
+      "token_diff": 0,
+      "x_id": "c05-05",
+      "x_tokens": 1,
+      "y_tokens": 1
+    }
+  ]
+}

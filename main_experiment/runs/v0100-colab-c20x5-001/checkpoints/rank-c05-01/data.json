@@ -1,0 +1,666 @@
+{
+  "models": {
+    "api": {
+      "model": "gpt-6-luna",
+      "reasoning_effort": "medium",
+      "temperature": null
+    },
+    "embedding": {
+      "id": "sentence-transformers/all-mpnet-base-v2",
+      "revision": "e8c3b32edf5434bc2275fc9bab85f82640a19130"
+    },
+    "models": {
+      "0.5B": {
+        "hidden_size": 896,
+        "id": "Qwen/Qwen2.5-0.5B-Instruct",
+        "layers": 24,
+        "revision": "7ae557604adf67be50417f59c2c2f167def9a775"
+      },
+      "1.5B": {
+        "id": "Qwen/Qwen2.5-1.5B-Instruct",
+        "revision": null
+      },
+      "3B": {
+        "id": "Qwen/Qwen2.5-3B-Instruct",
+        "revision": null
+      },
+      "7B": {
+        "id": "Qwen/Qwen2.5-7B-Instruct",
+        "revision": null
+      }
+    },
+    "primary": "0.5B"
+  },
+  "x": {
+    "aliases": [],
+    "ambiguity": "Low",
+    "audit": {
+      "id": "c05-01",
+      "missing_aliases": [],
+      "reason": "Plant is a familiar noun, and the definition is a clear broad description; “usually” allows for plants that do not grow in soil. X is null, so no pairwise check applies.",
+      "verdict": "pass"
+    },
+    "category": "植物",
+    "clarity": "Clear and broad",
+    "concreteness": "High",
+    "definition": "A living thing that usually grows in soil and makes its own food from light.",
+    "excluded_reasons": [],
+    "familiarity": "Very familiar",
+    "generation_rank": 1,
+    "id": "c05-01",
+    "name": "plant",
+    "pos": "noun"
+  },
+  "y_candidates": [
+    {
+      "aliases": [],
+      "ambiguity": "Low",
+      "audit": {
+        "id": "c05-01-y-01",
+        "missing_aliases": [],
+        "reason": "Animal is a very familiar noun, and the definition is clear and broadly accurate; animals generally obtain food from other organisms and are capable of movement. It is not synonymous with, nor a direct taxonomic parent or child of, plant.",
+        "verdict": "pass"
+      },
+      "category": "植物",
+      "clarity": "Clear and broad",
+      "concreteness": "High",
+      "definition": "A living thing that can move and must get food from other organisms.",
+      "dxy": 0.18525326251983643,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Very familiar",
+      "generation_rank": 1,
+      "id": "c05-01-y-01",
+      "name": "animal",
+      "pair_id": "c05-01-01",
+      "pos": "noun",
+      "rank": 9,
+      "token_diff": 0,
+      "x_id": "c05-01",
+      "x_tokens": 1,
+      "y_tokens": 1
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Low",
+      "audit": {
+        "id": "c05-01-y-02",
+        "missing_aliases": [],
+        "reason": "Fungus is a familiar noun, and the definition is clear and broadly accurate for the kingdom; it is not synonymous with, nor a direct taxonomic parent or child of, plant.",
+        "verdict": "pass"
+      },
+      "category": "植物",
+      "clarity": "Clear and specific",
+      "concreteness": "Medium",
+      "definition": "An organism that absorbs nutrients from organic matter and is neither a plant nor an animal.",
+      "dxy": 0.2897321581840515,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Familiar",
+      "generation_rank": 2,
+      "id": "c05-01-y-02",
+      "name": "fungus",
+      "pair_id": "c05-01-02",
+      "pos": "noun",
+      "rank": 15,
+      "token_diff": 1,
+      "x_id": "c05-01",
+      "x_tokens": 1,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Low",
+      "audit": {
+        "id": "c05-01-y-03",
+        "missing_aliases": [],
+        "reason": "Bacterium is a familiar noun, and the definition is clear and accurate as a general description; it is not synonymous with, nor a direct taxonomic parent or child of, plant.",
+        "verdict": "pass"
+      },
+      "category": "植物",
+      "clarity": "Clear and specific",
+      "concreteness": "Medium",
+      "definition": "A microscopic single-celled organism without a cell nucleus.",
+      "dxy": 0.5397703051567078,
+      "eligible": false,
+      "excluded_reasons": [
+        "token_difference"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "Familiar",
+      "generation_rank": 3,
+      "id": "c05-01-y-03",
+      "name": "bacterium",
+      "pair_id": "c05-01-03",
+      "pos": "noun",
+      "rank": null,
+      "token_diff": 2,
+      "x_id": "c05-01",
+      "x_tokens": 1,
+      "y_tokens": 3
+    },
+    {
+      "aliases": [
+        "dirt"
+      ],
+      "ambiguity": "Low",
+      "audit": {
+        "id": "c05-01-y-04",
+        "missing_aliases": [],
+        "reason": "Soil is a very familiar noun, and the definition is clear and accurate. The supplied alias “dirt” is obvious; soil is not synonymous with, nor a direct taxonomic parent or child of, plant.",
+        "verdict": "pass"
+      },
+      "category": "植物",
+      "clarity": "Clear and specific",
+      "concreteness": "High",
+      "definition": "The loose upper layer of earth in which many plants grow.",
+      "dxy": 0.3904777765274048,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Very familiar",
+      "generation_rank": 4,
+      "id": "c05-01-y-04",
+      "name": "soil",
+      "pair_id": "c05-01-04",
+      "pos": "noun",
+      "rank": 12,
+      "token_diff": 1,
+      "x_id": "c05-01",
+      "x_tokens": 1,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [
+        "sunshine"
+      ],
+      "ambiguity": "Low",
+      "audit": {
+        "id": "c05-01-y-05",
+        "missing_aliases": [
+          "sunshine"
+        ],
+        "reason": "Sunlight is a very familiar noun, and the definition is clear and accurate; it is not synonymous with, nor a direct taxonomic parent or child of, plant.",
+        "verdict": "pass"
+      },
+      "category": "植物",
+      "clarity": "Clear and concise",
+      "concreteness": "High",
+      "definition": "The light that comes from the sun.",
+      "dxy": 0.5419543981552124,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Very familiar",
+      "generation_rank": 5,
+      "id": "c05-01-y-05",
+      "name": "sunlight",
+      "pair_id": "c05-01-05",
+      "pos": "noun",
+      "rank": 10,
+      "token_diff": 1,
+      "x_id": "c05-01",
+      "x_tokens": 1,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Low",
+      "audit": {
+        "id": "c05-01-y-06",
+        "missing_aliases": [],
+        "reason": "Leaf is a very familiar noun and the definition is clear, but calling it flat may exclude some narrow or needle-shaped leaves. It is a plant part, not a direct taxonomic parent or child of plant.",
+        "verdict": "uncertain"
+      },
+      "category": "植物",
+      "clarity": "Clear and specific",
+      "concreteness": "High",
+      "definition": "A flat plant part that captures light and exchanges gases.",
+      "dxy": 0.5272536277770996,
+      "eligible": false,
+      "excluded_reasons": [
+        "concept_audit_uncertain"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "Very familiar",
+      "generation_rank": 6,
+      "id": "c05-01-y-06",
+      "name": "leaf",
+      "pair_id": "c05-01-06",
+      "pos": "noun",
+      "rank": null,
+      "token_diff": 0,
+      "x_id": "c05-01",
+      "x_tokens": 1,
+      "y_tokens": 1
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Medium",
+      "audit": {
+        "id": "c05-01-y-07",
+        "missing_aliases": [],
+        "reason": "Root is a very familiar noun, and the definition is clear in its plant context; “usually” allows for roots that grow aboveground. It is a plant part, not a direct taxonomic parent or child of plant.",
+        "verdict": "pass"
+      },
+      "category": "植物",
+      "clarity": "Clear in context",
+      "concreteness": "High",
+      "definition": "The part of a plant that usually grows underground and takes in water.",
+      "dxy": 0.3446100354194641,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Very familiar",
+      "generation_rank": 7,
+      "id": "c05-01-y-07",
+      "name": "root",
+      "pair_id": "c05-01-07",
+      "pos": "noun",
+      "rank": 8,
+      "token_diff": 0,
+      "x_id": "c05-01",
+      "x_tokens": 1,
+      "y_tokens": 1
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Low",
+      "audit": {
+        "id": "c05-01-y-08",
+        "missing_aliases": [],
+        "reason": "Seed is a very familiar noun, and the definition is clear and broadly accurate. It is not synonymous with, nor a direct taxonomic parent or child of, plant.",
+        "verdict": "pass"
+      },
+      "category": "植物",
+      "clarity": "Clear and specific",
+      "concreteness": "High",
+      "definition": "A plant structure that can grow into a new plant.",
+      "dxy": 0.3942453861236572,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Very familiar",
+      "generation_rank": 8,
+      "id": "c05-01-y-08",
+      "name": "seed",
+      "pair_id": "c05-01-08",
+      "pos": "noun",
+      "rank": 7,
+      "token_diff": 0,
+      "x_id": "c05-01",
+      "x_tokens": 1,
+      "y_tokens": 1
+    },
+    {
+      "aliases": [
+        "blossom"
+      ],
+      "ambiguity": "Low",
+      "audit": {
+        "id": "c05-01-y-09",
+        "missing_aliases": [],
+        "reason": "Flower is a very familiar noun, and the definition is clear and broadly accurate. The supplied alias “blossom” is obvious; a flower is a plant part, not a direct taxonomic parent or child of plant.",
+        "verdict": "pass"
+      },
+      "category": "植物",
+      "clarity": "Clear and specific",
+      "concreteness": "High",
+      "definition": "The part of a flowering plant that produces seeds.",
+      "dxy": 0.39496469497680664,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Very familiar",
+      "generation_rank": 9,
+      "id": "c05-01-y-09",
+      "name": "flower",
+      "pair_id": "c05-01-09",
+      "pos": "noun",
+      "rank": 6,
+      "token_diff": 0,
+      "x_id": "c05-01",
+      "x_tokens": 1,
+      "y_tokens": 1
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Low",
+      "audit": {
+        "id": "c05-01-y-10",
+        "missing_aliases": [],
+        "reason": "Mushroom is a very familiar noun, but the umbrella-shaped description is narrower than the varied forms of fungal fruiting bodies commonly called mushrooms. It is not synonymous with, nor a direct taxonomic parent or child of, plant.",
+        "verdict": "uncertain"
+      },
+      "category": "植物",
+      "clarity": "Clear and specific",
+      "concreteness": "High",
+      "definition": "The umbrella-shaped reproductive structure of some fungi.",
+      "dxy": 0.7783254384994507,
+      "eligible": false,
+      "excluded_reasons": [
+        "concept_audit_uncertain",
+        "token_difference"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "Very familiar",
+      "generation_rank": 10,
+      "id": "c05-01-y-10",
+      "name": "mushroom",
+      "pair_id": "c05-01-10",
+      "pos": "noun",
+      "rank": null,
+      "token_diff": 2,
+      "x_id": "c05-01",
+      "x_tokens": 1,
+      "y_tokens": 3
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Low",
+      "audit": {
+        "id": "c05-01-y-11",
+        "missing_aliases": [],
+        "reason": "Garden is a very familiar noun, and the definition is clear and broadly accurate, though gardens can also be containers or indoor spaces. It is not synonymous with, nor a direct taxonomic parent or child of, plant.",
+        "verdict": "pass"
+      },
+      "category": "植物",
+      "clarity": "Clear and specific",
+      "concreteness": "High",
+      "definition": "A piece of land where flowers, vegetables, or other plants are grown.",
+      "dxy": 0.3633311986923218,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Very familiar",
+      "generation_rank": 11,
+      "id": "c05-01-y-11",
+      "name": "garden",
+      "pair_id": "c05-01-11",
+      "pos": "noun",
+      "rank": 13,
+      "token_diff": 1,
+      "x_id": "c05-01",
+      "x_tokens": 1,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [
+        "woods"
+      ],
+      "ambiguity": "Low",
+      "audit": {
+        "id": "c05-01-y-12",
+        "missing_aliases": [],
+        "reason": "Forest is a very familiar noun, and the definition is clear and accurate. The supplied alias “woods” is obvious; it is not synonymous with, nor a direct taxonomic parent or child of, plant.",
+        "verdict": "pass"
+      },
+      "category": "植物",
+      "clarity": "Clear and specific",
+      "concreteness": "High",
+      "definition": "A large area of land covered mainly with trees.",
+      "dxy": 0.6853126287460327,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": true,
+      "familiarity": "Very familiar",
+      "generation_rank": 12,
+      "id": "c05-01-y-12",
+      "name": "forest",
+      "pair_id": "c05-01-12",
+      "pos": "noun",
+      "rank": 1,
+      "token_diff": 0,
+      "x_id": "c05-01",
+      "x_tokens": 1,
+      "y_tokens": 1
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Low",
+      "audit": {
+        "id": "c05-01-y-13",
+        "missing_aliases": [],
+        "reason": "Photosynthesis is a familiar noun, and the definition is clear and accurate as a general description of the common process. It is not synonymous with, nor a direct taxonomic parent or child of, plant.",
+        "verdict": "pass"
+      },
+      "category": "植物",
+      "clarity": "Clear and technical",
+      "concreteness": "Low",
+      "definition": "The process by which some organisms use light to make food from carbon dioxide and water.",
+      "dxy": 0.30559587478637695,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Familiar",
+      "generation_rank": 13,
+      "id": "c05-01-y-13",
+      "name": "photosynthesis",
+      "pair_id": "c05-01-13",
+      "pos": "noun",
+      "rank": 14,
+      "token_diff": 1,
+      "x_id": "c05-01",
+      "x_tokens": 1,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Low",
+      "audit": {
+        "id": "c05-01-y-14",
+        "missing_aliases": [],
+        "reason": "Chlorophyll is a familiar noun, and the definition is clear and accurate for the green light-absorbing pigment found in many plants. It is not synonymous with, nor a direct taxonomic parent or child of, plant.",
+        "verdict": "pass"
+      },
+      "category": "植物",
+      "clarity": "Clear and specific",
+      "concreteness": "Medium",
+      "definition": "The green substance in many plants that absorbs light for photosynthesis.",
+      "dxy": 0.3732970952987671,
+      "eligible": false,
+      "excluded_reasons": [
+        "token_difference"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "Familiar",
+      "generation_rank": 14,
+      "id": "c05-01-y-14",
+      "name": "chlorophyll",
+      "pair_id": "c05-01-14",
+      "pos": "noun",
+      "rank": null,
+      "token_diff": 2,
+      "x_id": "c05-01",
+      "x_tokens": 1,
+      "y_tokens": 3
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Low",
+      "audit": {
+        "id": "c05-01-y-15",
+        "missing_aliases": [],
+        "reason": "Water is a very familiar noun, and the definition is clear and broadly accurate for ordinary liquid water. It is not synonymous with, nor a direct taxonomic parent or child of, plant.",
+        "verdict": "pass"
+      },
+      "category": "植物",
+      "clarity": "Clear and broad",
+      "concreteness": "High",
+      "definition": "A clear liquid made of hydrogen and oxygen that is essential for life.",
+      "dxy": 0.5493098497390747,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": true,
+      "familiarity": "Very familiar",
+      "generation_rank": 15,
+      "id": "c05-01-y-15",
+      "name": "water",
+      "pair_id": "c05-01-15",
+      "pos": "noun",
+      "rank": 5,
+      "token_diff": 0,
+      "x_id": "c05-01",
+      "x_tokens": 1,
+      "y_tokens": 1
+    },
+    {
+      "aliases": [
+        "CO2"
+      ],
+      "ambiguity": "Low",
+      "audit": {
+        "id": "c05-01-y-16",
+        "missing_aliases": [],
+        "reason": "Carbon dioxide is a familiar noun, and the definition is clear and accurate. The supplied alias “CO2” is obvious; it is not synonymous with, nor a direct taxonomic parent or child of, plant.",
+        "verdict": "pass"
+      },
+      "category": "植物",
+      "clarity": "Clear and specific",
+      "concreteness": "Medium",
+      "definition": "A colorless gas made of carbon and oxygen that plants use in photosynthesis.",
+      "dxy": 0.4148411750793457,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Familiar",
+      "generation_rank": 16,
+      "id": "c05-01-y-16",
+      "name": "carbon dioxide",
+      "pair_id": "c05-01-16",
+      "pos": "noun",
+      "rank": 11,
+      "token_diff": 1,
+      "x_id": "c05-01",
+      "x_tokens": 1,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [
+        "stone"
+      ],
+      "ambiguity": "Medium",
+      "audit": {
+        "id": "c05-01-y-17",
+        "missing_aliases": [],
+        "reason": "Rock is a very familiar noun, and the definition is clear, but defining rocks only as masses made of minerals may exclude some rocks containing mineraloids or organic material. The supplied alias “stone” is obvious; rock is not synonymous with, nor a direct taxonomic parent or child of, plant.",
+        "verdict": "uncertain"
+      },
+      "category": "植物",
+      "clarity": "Clear in context",
+      "concreteness": "High",
+      "definition": "A naturally occurring solid mass made of minerals.",
+      "dxy": 0.4780169725418091,
+      "eligible": false,
+      "excluded_reasons": [
+        "concept_audit_uncertain"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "Very familiar",
+      "generation_rank": 17,
+      "id": "c05-01-y-17",
+      "name": "rock",
+      "pair_id": "c05-01-17",
+      "pos": "noun",
+      "rank": null,
+      "token_diff": 0,
+      "x_id": "c05-01",
+      "x_tokens": 1,
+      "y_tokens": 1
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Low",
+      "audit": {
+        "id": "c05-01-y-18",
+        "missing_aliases": [],
+        "reason": "Cloud is a very familiar noun, and the definition is clear and accurate. It is not synonymous with, nor a direct taxonomic parent or child of, plant.",
+        "verdict": "pass"
+      },
+      "category": "植物",
+      "clarity": "Clear and specific",
+      "concreteness": "High",
+      "definition": "A visible mass of tiny water droplets or ice crystals in the sky.",
+      "dxy": 0.6209746599197388,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": true,
+      "familiarity": "Very familiar",
+      "generation_rank": 18,
+      "id": "c05-01-y-18",
+      "name": "cloud",
+      "pair_id": "c05-01-18",
+      "pos": "noun",
+      "rank": 2,
+      "token_diff": 0,
+      "x_id": "c05-01",
+      "x_tokens": 1,
+      "y_tokens": 1
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Low",
+      "audit": {
+        "id": "c05-01-y-19",
+        "missing_aliases": [],
+        "reason": "Bird is a very familiar noun, and the definition is clear and accurate. It is not synonymous with, nor a direct taxonomic parent or child of, plant.",
+        "verdict": "pass"
+      },
+      "category": "植物",
+      "clarity": "Clear and specific",
+      "concreteness": "High",
+      "definition": "A warm-blooded animal with feathers, wings, and a beak.",
+      "dxy": 0.5674769878387451,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": true,
+      "familiarity": "Very familiar",
+      "generation_rank": 19,
+      "id": "c05-01-y-19",
+      "name": "bird",
+      "pair_id": "c05-01-19",
+      "pos": "noun",
+      "rank": 4,
+      "token_diff": 0,
+      "x_id": "c05-01",
+      "x_tokens": 1,
+      "y_tokens": 1
+    },
+    {
+      "aliases": [
+        "bike",
+        "cycle"
+      ],
+      "ambiguity": "Low",
+      "audit": {
+        "id": "c05-01-y-20",
+        "missing_aliases": [
+          "cycle"
+        ],
+        "reason": "Bicycle is a very familiar noun, and the definition is clear and accurate. The supplied alias “bike” is obvious; it is not synonymous with, nor a direct taxonomic parent or child of, plant.",
+        "verdict": "pass"
+      },
+      "category": "植物",
+      "clarity": "Clear and specific",
+      "concreteness": "High",
+      "definition": "A vehicle with two wheels that a rider moves by turning pedals.",
+      "dxy": 0.8250566124916077,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": true,
+      "familiarity": "Very familiar",
+      "generation_rank": 20,
+      "id": "c05-01-y-20",
+      "name": "bicycle",
+      "pair_id": "c05-01-20",
+      "pos": "noun",
+      "rank": 3,
+      "token_diff": 1,
+      "x_id": "c05-01",
+      "x_tokens": 1,
+      "y_tokens": 2
+    }
+  ]
+}

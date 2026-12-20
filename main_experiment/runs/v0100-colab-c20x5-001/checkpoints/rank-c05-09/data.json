@@ -1,0 +1,688 @@
+{
+  "models": {
+    "api": {
+      "model": "gpt-6-luna",
+      "reasoning_effort": "medium",
+      "temperature": null
+    },
+    "embedding": {
+      "id": "sentence-transformers/all-mpnet-base-v2",
+      "revision": "e8c3b32edf5434bc2275fc9bab85f82640a19130"
+    },
+    "models": {
+      "0.5B": {
+        "hidden_size": 896,
+        "id": "Qwen/Qwen2.5-0.5B-Instruct",
+        "layers": 24,
+        "revision": "7ae557604adf67be50417f59c2c2f167def9a775"
+      },
+      "1.5B": {
+        "id": "Qwen/Qwen2.5-1.5B-Instruct",
+        "revision": null
+      },
+      "3B": {
+        "id": "Qwen/Qwen2.5-3B-Instruct",
+        "revision": null
+      },
+      "7B": {
+        "id": "Qwen/Qwen2.5-7B-Instruct",
+        "revision": null
+      }
+    },
+    "primary": "0.5B"
+  },
+  "x": {
+    "aliases": [],
+    "ambiguity": "Low",
+    "audit": {
+      "id": "c05-09",
+      "missing_aliases": [],
+      "reason": "Fern is a familiar noun, but ferns vary substantially in size and leaf division, so “large divided leaves” is too restrictive as a defining description. X is null, so no pairwise check applies.",
+      "verdict": "fail"
+    },
+    "category": "植物",
+    "clarity": "Clear",
+    "concreteness": "High",
+    "definition": "A plant with large divided leaves that reproduces by spores.",
+    "excluded_reasons": [
+      "concept_audit_fail"
+    ],
+    "familiarity": "Somewhat familiar",
+    "generation_rank": 9,
+    "id": "c05-09",
+    "name": "fern",
+    "pos": "noun"
+  },
+  "y_candidates": [
+    {
+      "aliases": [],
+      "ambiguity": "Low",
+      "audit": {
+        "id": "c05-09-y-01",
+        "missing_aliases": [],
+        "reason": "Moss is a familiar noun, and the definition is clear and broadly accurate. It is neither synonymous with fern nor a direct hypernym or hyponym of fern.",
+        "verdict": "pass"
+      },
+      "category": "植物",
+      "clarity": "A clear, specific name for a small plant.",
+      "concreteness": "High",
+      "definition": "A small, soft plant that often grows in damp places.",
+      "dxy": 0.40228521823883057,
+      "eligible": false,
+      "excluded_reasons": [
+        "X_ineligible"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "Familiar",
+      "generation_rank": 1,
+      "id": "c05-09-y-01",
+      "name": "moss",
+      "pair_id": "c05-09-01",
+      "pos": "noun",
+      "rank": null,
+      "token_diff": 1,
+      "x_id": "c05-09",
+      "x_tokens": 1,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [
+        "pine tree"
+      ],
+      "ambiguity": "Low",
+      "audit": {
+        "id": "c05-09-y-02",
+        "missing_aliases": [],
+        "reason": "Pine is a familiar noun, and the definition is clear and accurate. It is neither synonymous with fern nor a direct hypernym or hyponym of fern; “pine tree” is already listed.",
+        "verdict": "pass"
+      },
+      "category": "植物",
+      "clarity": "A clear name for a recognizable kind of tree.",
+      "concreteness": "High",
+      "definition": "An evergreen tree with needle-shaped leaves and cones.",
+      "dxy": 0.6609224081039429,
+      "eligible": false,
+      "excluded_reasons": [
+        "X_ineligible"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "Familiar",
+      "generation_rank": 2,
+      "id": "c05-09-y-02",
+      "name": "pine",
+      "pair_id": "c05-09-02",
+      "pos": "noun",
+      "rank": null,
+      "token_diff": 0,
+      "x_id": "c05-09",
+      "x_tokens": 1,
+      "y_tokens": 1
+    },
+    {
+      "aliases": [
+        "oak tree"
+      ],
+      "ambiguity": "Low",
+      "audit": {
+        "id": "c05-09-y-03",
+        "missing_aliases": [],
+        "reason": "Oak is a familiar noun, and the definition is clear and accurate. It is neither synonymous with fern nor a direct hypernym or hyponym of fern; “oak tree” is already listed.",
+        "verdict": "pass"
+      },
+      "category": "植物",
+      "clarity": "A clear name for a common tree.",
+      "concreteness": "High",
+      "definition": "A large tree that produces acorns.",
+      "dxy": 0.5790854692459106,
+      "eligible": false,
+      "excluded_reasons": [
+        "X_ineligible"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "Familiar",
+      "generation_rank": 3,
+      "id": "c05-09-y-03",
+      "name": "oak",
+      "pair_id": "c05-09-03",
+      "pos": "noun",
+      "rank": null,
+      "token_diff": 1,
+      "x_id": "c05-09",
+      "x_tokens": 1,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Low",
+      "audit": {
+        "id": "c05-09-y-04",
+        "missing_aliases": [],
+        "reason": "Cactus is a familiar noun, and the definition is clear and broadly accurate. It is neither synonymous with fern nor a direct hypernym or hyponym of fern.",
+        "verdict": "pass"
+      },
+      "category": "植物",
+      "clarity": "A clear name for a distinctive kind of plant.",
+      "concreteness": "High",
+      "definition": "A plant that stores water and often has spines.",
+      "dxy": 0.42996788024902344,
+      "eligible": false,
+      "excluded_reasons": [
+        "X_ineligible"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "Familiar",
+      "generation_rank": 4,
+      "id": "c05-09-y-04",
+      "name": "cactus",
+      "pair_id": "c05-09-04",
+      "pos": "noun",
+      "rank": null,
+      "token_diff": 1,
+      "x_id": "c05-09",
+      "x_tokens": 1,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Low",
+      "audit": {
+        "id": "c05-09-y-05",
+        "missing_aliases": [],
+        "reason": "Sunflower is a familiar noun, and the definition is clear and broadly accurate. It is neither synonymous with fern nor a direct hypernym or hyponym of fern.",
+        "verdict": "pass"
+      },
+      "category": "植物",
+      "clarity": "A clear name for a recognizable flowering plant.",
+      "concreteness": "High",
+      "definition": "A tall plant with a large flower head and edible seeds.",
+      "dxy": 0.45811760425567627,
+      "eligible": false,
+      "excluded_reasons": [
+        "X_ineligible"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "Familiar",
+      "generation_rank": 5,
+      "id": "c05-09-y-05",
+      "name": "sunflower",
+      "pair_id": "c05-09-05",
+      "pos": "noun",
+      "rank": null,
+      "token_diff": 1,
+      "x_id": "c05-09",
+      "x_tokens": 1,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Low",
+      "audit": {
+        "id": "c05-09-y-06",
+        "missing_aliases": [],
+        "reason": "Bamboo is a familiar noun, and the definition is clear and broadly accurate. It is neither synonymous with fern nor a direct hypernym or hyponym of fern.",
+        "verdict": "pass"
+      },
+      "category": "植物",
+      "clarity": "A clear name for a distinctive plant.",
+      "concreteness": "High",
+      "definition": "A tall grass with hard, hollow stems.",
+      "dxy": 0.6083937287330627,
+      "eligible": false,
+      "excluded_reasons": [
+        "X_ineligible"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "Familiar",
+      "generation_rank": 6,
+      "id": "c05-09-y-06",
+      "name": "bamboo",
+      "pair_id": "c05-09-06",
+      "pos": "noun",
+      "rank": null,
+      "token_diff": 1,
+      "x_id": "c05-09",
+      "x_tokens": 1,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Low",
+      "audit": {
+        "id": "c05-09-y-07",
+        "missing_aliases": [],
+        "reason": "Ivy is a familiar noun, and the definition is clear and broadly accurate. It is neither synonymous with fern nor a direct hypernym or hyponym of fern.",
+        "verdict": "pass"
+      },
+      "category": "植物",
+      "clarity": "A clear name for a common climbing plant.",
+      "concreteness": "High",
+      "definition": "A climbing plant with evergreen leaves.",
+      "dxy": 0.5640119314193726,
+      "eligible": false,
+      "excluded_reasons": [
+        "X_ineligible"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "Familiar",
+      "generation_rank": 7,
+      "id": "c05-09-y-07",
+      "name": "ivy",
+      "pair_id": "c05-09-07",
+      "pos": "noun",
+      "rank": null,
+      "token_diff": 0,
+      "x_id": "c05-09",
+      "x_tokens": 1,
+      "y_tokens": 1
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Low",
+      "audit": {
+        "id": "c05-09-y-08",
+        "missing_aliases": [],
+        "reason": "Orchid is a familiar noun, and the definition is clear and broadly accurate. It is neither synonymous with fern nor a direct hypernym or hyponym of fern.",
+        "verdict": "pass"
+      },
+      "category": "植物",
+      "clarity": "A clear name for a well-known type of flower.",
+      "concreteness": "High",
+      "definition": "A flowering plant known for its unusual blooms.",
+      "dxy": 0.38993650674819946,
+      "eligible": false,
+      "excluded_reasons": [
+        "X_ineligible"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "Familiar",
+      "generation_rank": 8,
+      "id": "c05-09-y-08",
+      "name": "orchid",
+      "pair_id": "c05-09-08",
+      "pos": "noun",
+      "rank": null,
+      "token_diff": 1,
+      "x_id": "c05-09",
+      "x_tokens": 1,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Low",
+      "audit": {
+        "id": "c05-09-y-09",
+        "missing_aliases": [],
+        "reason": "Mushroom is a familiar noun, and the definition accurately describes the visible spore-producing part of certain fungi. It is neither synonymous with fern nor a direct hypernym or hyponym of fern.",
+        "verdict": "pass"
+      },
+      "category": "植物",
+      "clarity": "A clear name for a familiar fungus.",
+      "concreteness": "High",
+      "definition": "The visible spore-producing part of certain fungi.",
+      "dxy": 0.42718762159347534,
+      "eligible": false,
+      "excluded_reasons": [
+        "X_ineligible",
+        "token_difference"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "Familiar",
+      "generation_rank": 9,
+      "id": "c05-09-y-09",
+      "name": "mushroom",
+      "pair_id": "c05-09-09",
+      "pos": "noun",
+      "rank": null,
+      "token_diff": 2,
+      "x_id": "c05-09",
+      "x_tokens": 1,
+      "y_tokens": 3
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Low",
+      "audit": {
+        "id": "c05-09-y-10",
+        "missing_aliases": [],
+        "reason": "Lichen is a noun, but the definition is too broad: a lichen involves a fungus and a photosynthetic partner, typically an alga or cyanobacterium, not just any bacterium. It is neither synonymous with fern nor a direct hypernym or hyponym of fern.",
+        "verdict": "fail"
+      },
+      "category": "植物",
+      "clarity": "A specific name for a visible growth on surfaces.",
+      "concreteness": "High",
+      "definition": "A growth formed by a fungus living together with an alga or bacterium.",
+      "dxy": 0.3568095564842224,
+      "eligible": false,
+      "excluded_reasons": [
+        "concept_audit_fail",
+        "X_ineligible"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "Somewhat familiar",
+      "generation_rank": 10,
+      "id": "c05-09-y-10",
+      "name": "lichen",
+      "pair_id": "c05-09-10",
+      "pos": "noun",
+      "rank": null,
+      "token_diff": 0,
+      "x_id": "c05-09",
+      "x_tokens": 1,
+      "y_tokens": 1
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Low",
+      "audit": {
+        "id": "c05-09-y-11",
+        "missing_aliases": [],
+        "reason": "Seaweed is a familiar noun, and the definition is clear and broadly accurate. It is neither synonymous with fern nor a direct hypernym or hyponym of fern.",
+        "verdict": "pass"
+      },
+      "category": "植物",
+      "clarity": "A clear name for marine algae.",
+      "concreteness": "High",
+      "definition": "A large alga that grows in the sea.",
+      "dxy": 0.4163607358932495,
+      "eligible": false,
+      "excluded_reasons": [
+        "X_ineligible",
+        "token_difference"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "Familiar",
+      "generation_rank": 11,
+      "id": "c05-09-y-11",
+      "name": "seaweed",
+      "pair_id": "c05-09-11",
+      "pos": "noun",
+      "rank": null,
+      "token_diff": 2,
+      "x_id": "c05-09",
+      "x_tokens": 1,
+      "y_tokens": 3
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Low",
+      "audit": {
+        "id": "c05-09-y-12",
+        "missing_aliases": [],
+        "reason": "Grass is a familiar noun, and the definition is clear and broadly accurate. It is neither synonymous with fern nor a direct hypernym or hyponym of fern.",
+        "verdict": "pass"
+      },
+      "category": "植物",
+      "clarity": "A clear name for a widespread kind of plant.",
+      "concreteness": "High",
+      "definition": "A narrow-leaved plant that commonly forms lawns and meadows.",
+      "dxy": 0.44852060079574585,
+      "eligible": false,
+      "excluded_reasons": [
+        "X_ineligible"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "Familiar",
+      "generation_rank": 12,
+      "id": "c05-09-y-12",
+      "name": "grass",
+      "pair_id": "c05-09-12",
+      "pos": "noun",
+      "rank": null,
+      "token_diff": 0,
+      "x_id": "c05-09",
+      "x_tokens": 1,
+      "y_tokens": 1
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Low",
+      "audit": {
+        "id": "c05-09-y-13",
+        "missing_aliases": [],
+        "reason": "Butterfly is a familiar noun, and the definition is clear and accurate as a broad description. It is neither synonymous with fern nor a direct hypernym or hyponym of fern.",
+        "verdict": "pass"
+      },
+      "category": "植物",
+      "clarity": "A clear name for a recognizable insect.",
+      "concreteness": "High",
+      "definition": "An insect with large, often colorful wings.",
+      "dxy": 0.5933566093444824,
+      "eligible": false,
+      "excluded_reasons": [
+        "X_ineligible",
+        "token_difference"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "Familiar",
+      "generation_rank": 13,
+      "id": "c05-09-y-13",
+      "name": "butterfly",
+      "pair_id": "c05-09-13",
+      "pos": "noun",
+      "rank": null,
+      "token_diff": 2,
+      "x_id": "c05-09",
+      "x_tokens": 1,
+      "y_tokens": 3
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Low",
+      "audit": {
+        "id": "c05-09-y-14",
+        "missing_aliases": [],
+        "reason": "Snail is a familiar noun, and the definition is clear and broadly accurate. It is neither synonymous with fern nor a direct hypernym or hyponym of fern.",
+        "verdict": "pass"
+      },
+      "category": "植物",
+      "clarity": "A clear name for a small shelled animal.",
+      "concreteness": "High",
+      "definition": "A slow-moving animal with a soft body and usually a spiral shell.",
+      "dxy": 0.659109890460968,
+      "eligible": false,
+      "excluded_reasons": [
+        "X_ineligible"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "Familiar",
+      "generation_rank": 14,
+      "id": "c05-09-y-14",
+      "name": "snail",
+      "pair_id": "c05-09-14",
+      "pos": "noun",
+      "rank": null,
+      "token_diff": 1,
+      "x_id": "c05-09",
+      "x_tokens": 1,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Low",
+      "audit": {
+        "id": "c05-09-y-15",
+        "missing_aliases": [],
+        "reason": "Feather is a familiar noun, and the definition is clear and broadly accurate. It is neither synonymous with fern nor a direct hypernym or hyponym of fern.",
+        "verdict": "pass"
+      },
+      "category": "植物",
+      "clarity": "A clear name for a common part of a bird.",
+      "concreteness": "High",
+      "definition": "One of the light structures that cover a bird's body.",
+      "dxy": 0.6467407941818237,
+      "eligible": false,
+      "excluded_reasons": [
+        "X_ineligible"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "Familiar",
+      "generation_rank": 15,
+      "id": "c05-09-y-15",
+      "name": "feather",
+      "pair_id": "c05-09-15",
+      "pos": "noun",
+      "rank": null,
+      "token_diff": 1,
+      "x_id": "c05-09",
+      "x_tokens": 1,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Low",
+      "audit": {
+        "id": "c05-09-y-16",
+        "missing_aliases": [],
+        "reason": "Umbrella is a familiar noun, but the definition incorrectly makes folding essential; many umbrellas are not folding. It is neither synonymous with fern nor a direct hypernym or hyponym of fern.",
+        "verdict": "fail"
+      },
+      "category": "植物",
+      "clarity": "A clear name for a common protective object.",
+      "concreteness": "High",
+      "definition": "A folding device used for protection from rain or sun.",
+      "dxy": 0.6697651743888855,
+      "eligible": false,
+      "excluded_reasons": [
+        "concept_audit_fail",
+        "X_ineligible"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "Familiar",
+      "generation_rank": 16,
+      "id": "c05-09-y-16",
+      "name": "umbrella",
+      "pair_id": "c05-09-16",
+      "pos": "noun",
+      "rank": null,
+      "token_diff": 1,
+      "x_id": "c05-09",
+      "x_tokens": 1,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Low",
+      "audit": {
+        "id": "c05-09-y-17",
+        "missing_aliases": [],
+        "reason": "Comb is a familiar noun, and the definition is clear and accurate. It is neither synonymous with fern nor a direct hypernym or hyponym of fern.",
+        "verdict": "pass"
+      },
+      "category": "植物",
+      "clarity": "A clear name for a common grooming tool.",
+      "concreteness": "High",
+      "definition": "A toothed tool used to arrange or smooth hair.",
+      "dxy": 0.6738475561141968,
+      "eligible": false,
+      "excluded_reasons": [
+        "X_ineligible"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "Familiar",
+      "generation_rank": 17,
+      "id": "c05-09-y-17",
+      "name": "comb",
+      "pair_id": "c05-09-17",
+      "pos": "noun",
+      "rank": null,
+      "token_diff": 0,
+      "x_id": "c05-09",
+      "x_tokens": 1,
+      "y_tokens": 1
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Low",
+      "audit": {
+        "id": "c05-09-y-18",
+        "missing_aliases": [],
+        "reason": "Ladder is a familiar noun, but the definition incorrectly makes portability essential; many ladders are fixed in place. It is neither synonymous with fern nor a direct hypernym or hyponym of fern.",
+        "verdict": "fail"
+      },
+      "category": "植物",
+      "clarity": "A clear name for a familiar climbing aid.",
+      "concreteness": "High",
+      "definition": "A portable structure with rungs used for climbing.",
+      "dxy": 0.8061649799346924,
+      "eligible": false,
+      "excluded_reasons": [
+        "concept_audit_fail",
+        "X_ineligible"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "Familiar",
+      "generation_rank": 18,
+      "id": "c05-09-y-18",
+      "name": "ladder",
+      "pair_id": "c05-09-18",
+      "pos": "noun",
+      "rank": null,
+      "token_diff": 1,
+      "x_id": "c05-09",
+      "x_tokens": 1,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Low",
+      "audit": {
+        "id": "c05-09-y-19",
+        "missing_aliases": [],
+        "reason": "Fossil is a familiar noun, and the definition is clear and accurate. It is neither synonymous with fern nor a direct hypernym or hyponym of fern.",
+        "verdict": "pass"
+      },
+      "category": "植物",
+      "clarity": "A clear name for evidence of ancient life.",
+      "concreteness": "High",
+      "definition": "The preserved remains or traces of an ancient organism.",
+      "dxy": 0.5857582688331604,
+      "eligible": false,
+      "excluded_reasons": [
+        "X_ineligible"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "Familiar",
+      "generation_rank": 19,
+      "id": "c05-09-y-19",
+      "name": "fossil",
+      "pair_id": "c05-09-19",
+      "pos": "noun",
+      "rank": null,
+      "token_diff": 1,
+      "x_id": "c05-09",
+      "x_tokens": 1,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Low",
+      "audit": {
+        "id": "c05-09-y-20",
+        "missing_aliases": [],
+        "reason": "River is a familiar noun, and the definition is clear and broadly accurate. It is neither synonymous with fern nor a direct hypernym or hyponym of fern.",
+        "verdict": "pass"
+      },
+      "category": "植物",
+      "clarity": "A clear name for a natural body of flowing water.",
+      "concreteness": "High",
+      "definition": "A large natural stream of flowing water.",
+      "dxy": 0.7654458284378052,
+      "eligible": false,
+      "excluded_reasons": [
+        "X_ineligible"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "Familiar",
+      "generation_rank": 20,
+      "id": "c05-09-y-20",
+      "name": "river",
+      "pair_id": "c05-09-20",
+      "pos": "noun",
+      "rank": null,
+      "token_diff": 0,
+      "x_id": "c05-09",
+      "x_tokens": 1,
+      "y_tokens": 1
+    }
+  ]
+}
