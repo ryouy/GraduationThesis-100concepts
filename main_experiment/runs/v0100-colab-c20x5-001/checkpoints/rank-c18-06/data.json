@@ -1,0 +1,684 @@
+{
+  "models": {
+    "api": {
+      "model": "gpt-6-luna",
+      "reasoning_effort": "medium",
+      "temperature": null
+    },
+    "embedding": {
+      "id": "sentence-transformers/all-mpnet-base-v2",
+      "revision": "e8c3b32edf5434bc2275fc9bab85f82640a19130"
+    },
+    "models": {
+      "0.5B": {
+        "hidden_size": 896,
+        "id": "Qwen/Qwen2.5-0.5B-Instruct",
+        "layers": 24,
+        "revision": "7ae557604adf67be50417f59c2c2f167def9a775"
+      },
+      "1.5B": {
+        "id": "Qwen/Qwen2.5-1.5B-Instruct",
+        "revision": null
+      },
+      "3B": {
+        "id": "Qwen/Qwen2.5-3B-Instruct",
+        "revision": null
+      },
+      "7B": {
+        "id": "Qwen/Qwen2.5-7B-Instruct",
+        "revision": null
+      }
+    },
+    "primary": "0.5B"
+  },
+  "x": {
+    "aliases": [
+      "island universe"
+    ],
+    "ambiguity": "Low in astronomy; also used in some proper names.",
+    "audit": {
+      "id": "c18-06",
+      "missing_aliases": [
+        "island universe"
+      ],
+      "reason": "The definition clearly and accurately describes a galaxy at a general level. The noun is familiar and appropriate.",
+      "verdict": "pass"
+    },
+    "category": "天体",
+    "clarity": "Clear in an astronomy context.",
+    "concreteness": "Concrete as a system, though too distant to see in detail.",
+    "definition": "A galaxy is a vast system of stars, gas, and dust held together by gravity.",
+    "excluded_reasons": [],
+    "familiarity": "Very familiar.",
+    "generation_rank": 6,
+    "id": "c18-06",
+    "name": "galaxy",
+    "pos": "noun"
+  },
+  "y_candidates": [
+    {
+      "aliases": [],
+      "ambiguity": "Usually refers to an astronomical cloud.",
+      "audit": {
+        "id": "c18-06-y-01",
+        "missing_aliases": [],
+        "reason": "Nebula is a familiar noun, and the definition is clear and broadly accurate in ordinary astronomy usage. It is distinct from a galaxy, not a synonym or direct hypernym or hyponym.",
+        "verdict": "pass"
+      },
+      "category": "天体",
+      "clarity": "Clear in an astronomy context.",
+      "concreteness": "A physical object, though often seen only through instruments.",
+      "definition": "A nebula is a cloud of gas and dust in space.",
+      "dxy": 0.3340519070625305,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Fairly familiar.",
+      "generation_rank": 1,
+      "id": "c18-06-y-01",
+      "name": "nebula",
+      "pair_id": "c18-06-01",
+      "pos": "noun",
+      "rank": 18,
+      "token_diff": 1,
+      "x_id": "c18-06",
+      "x_tokens": 2,
+      "y_tokens": 3
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Can also refer to a famous performer or a star-shaped symbol.",
+      "audit": {
+        "id": "c18-06-y-02",
+        "missing_aliases": [],
+        "reason": "Star is a very familiar noun, and the definition is clear and broadly accurate. Its non-astronomical meanings do not obscure the intended concept; it is distinct from a galaxy.",
+        "verdict": "pass"
+      },
+      "category": "天体",
+      "clarity": "Clear in an astronomy context.",
+      "concreteness": "A physical object, though distant.",
+      "definition": "A star is a luminous sphere of plasma held together by gravity.",
+      "dxy": 0.35356760025024414,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Very familiar.",
+      "generation_rank": 2,
+      "id": "c18-06-y-02",
+      "name": "star",
+      "pair_id": "c18-06-02",
+      "pos": "noun",
+      "rank": 17,
+      "token_diff": 1,
+      "x_id": "c18-06",
+      "x_tokens": 2,
+      "y_tokens": 1
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Usually clear in an astronomy context.",
+      "audit": {
+        "id": "c18-06-y-03",
+        "missing_aliases": [],
+        "reason": "Planet is a familiar noun, and the definition is clear and broadly accurate as a general astronomy definition. It is distinct from a galaxy.",
+        "verdict": "pass"
+      },
+      "category": "天体",
+      "clarity": "Clear in an astronomy context.",
+      "concreteness": "A physical object, though often distant.",
+      "definition": "A planet is a large, nearly round body that orbits a star.",
+      "dxy": 0.49232661724090576,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Very familiar.",
+      "generation_rank": 3,
+      "id": "c18-06-y-03",
+      "name": "planet",
+      "pair_id": "c18-06-03",
+      "pos": "noun",
+      "rank": 15,
+      "token_diff": 1,
+      "x_id": "c18-06",
+      "x_tokens": 2,
+      "y_tokens": 1
+    },
+    {
+      "aliases": [
+        "natural satellite"
+      ],
+      "ambiguity": "Can refer specifically to Earth's Moon.",
+      "audit": {
+        "id": "c18-06-y-04",
+        "missing_aliases": [],
+        "reason": "Moon is a familiar noun, and the definition is clear and broadly accurate for natural satellites. The supplied alias “natural satellite” is appropriate; the concept is distinct from a galaxy.",
+        "verdict": "pass"
+      },
+      "category": "天体",
+      "clarity": "Clear in an astronomy context.",
+      "concreteness": "A physical object, though often distant.",
+      "definition": "A moon is a natural body that orbits a planet or another larger body.",
+      "dxy": 0.5960237383842468,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Very familiar.",
+      "generation_rank": 4,
+      "id": "c18-06-y-04",
+      "name": "moon",
+      "pair_id": "c18-06-04",
+      "pos": "noun",
+      "rank": 12,
+      "token_diff": 1,
+      "x_id": "c18-06",
+      "x_tokens": 2,
+      "y_tokens": 1
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Usually refers to an astronomical object.",
+      "audit": {
+        "id": "c18-06-y-05",
+        "missing_aliases": [],
+        "reason": "Comet is a familiar noun, and the definition is clear and broadly accurate, though a tail develops under heating near a star rather than simply by proximity alone. It is distinct from a galaxy.",
+        "verdict": "pass"
+      },
+      "category": "天体",
+      "clarity": "Clear in an astronomy context.",
+      "concreteness": "A physical object, though often seen only from afar.",
+      "definition": "A comet is an icy body that develops a glowing tail when it approaches a star.",
+      "dxy": 0.620000958442688,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": true,
+      "familiarity": "Familiar.",
+      "generation_rank": 5,
+      "id": "c18-06-y-05",
+      "name": "comet",
+      "pair_id": "c18-06-05",
+      "pos": "noun",
+      "rank": 1,
+      "token_diff": 0,
+      "x_id": "c18-06",
+      "x_tokens": 2,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [
+        "minor planet"
+      ],
+      "ambiguity": "Usually refers to an astronomical object.",
+      "audit": {
+        "id": "c18-06-y-06",
+        "missing_aliases": [
+          "minor planet"
+        ],
+        "reason": "Asteroid is a familiar noun, and the definition is clear and broadly accurate as a simplified description. It is distinct from a galaxy.",
+        "verdict": "pass"
+      },
+      "category": "天体",
+      "clarity": "Clear in an astronomy context.",
+      "concreteness": "A physical object, though often too small to see unaided.",
+      "definition": "An asteroid is a small rocky body that orbits a star.",
+      "dxy": 0.532538890838623,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Familiar.",
+      "generation_rank": 6,
+      "id": "c18-06-y-06",
+      "name": "asteroid",
+      "pair_id": "c18-06-06",
+      "pos": "noun",
+      "rank": 8,
+      "token_diff": 0,
+      "x_id": "c18-06",
+      "x_tokens": 2,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Can be used figuratively for something that consumes resources.",
+      "audit": {
+        "id": "c18-06-y-07",
+        "missing_aliases": [],
+        "reason": "Black hole is a familiar noun phrase, and the definition clearly describes the event-horizon concept in simplified terms. It is distinct from a galaxy.",
+        "verdict": "pass"
+      },
+      "category": "天体",
+      "clarity": "Clear in an astronomy context.",
+      "concreteness": "A physical phenomenon inferred from its effects.",
+      "definition": "A black hole is a region of space whose gravity prevents anything from escaping beyond its boundary.",
+      "dxy": 0.4890597462654114,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Very familiar.",
+      "generation_rank": 7,
+      "id": "c18-06-y-07",
+      "name": "black hole",
+      "pair_id": "c18-06-07",
+      "pos": "noun",
+      "rank": 9,
+      "token_diff": 0,
+      "x_id": "c18-06",
+      "x_tokens": 2,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [
+        "quasi-stellar object"
+      ],
+      "ambiguity": "Usually refers to an astronomical object.",
+      "audit": {
+        "id": "c18-06-y-08",
+        "missing_aliases": [
+          "quasi-stellar object"
+        ],
+        "reason": "Quasar is a recognizable astronomical noun, and the definition is clear and broadly accurate. It is distinct from a galaxy, though it is a bright active nucleus within one.",
+        "verdict": "pass"
+      },
+      "category": "天体",
+      "clarity": "Clear in an astronomy context.",
+      "concreteness": "A distant astronomical source observed through instruments.",
+      "definition": "A quasar is an extremely bright active nucleus of a distant galaxy.",
+      "dxy": 0.41667425632476807,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Somewhat familiar.",
+      "generation_rank": 8,
+      "id": "c18-06-y-08",
+      "name": "quasar",
+      "pair_id": "c18-06-08",
+      "pos": "noun",
+      "rank": 10,
+      "token_diff": 0,
+      "x_id": "c18-06",
+      "x_tokens": 2,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Usually refers to an astronomical event.",
+      "audit": {
+        "id": "c18-06-y-09",
+        "missing_aliases": [],
+        "reason": "Supernova is a familiar noun, and the definition is clear and broadly accurate as a general description of the stellar explosion. It is distinct from a galaxy.",
+        "verdict": "pass"
+      },
+      "category": "天体",
+      "clarity": "Clear in an astronomy context.",
+      "concreteness": "A physical event observed across vast distances.",
+      "definition": "A supernova is the explosive death of a star that briefly produces an immense amount of light.",
+      "dxy": 0.588356077671051,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Familiar.",
+      "generation_rank": 9,
+      "id": "c18-06-y-09",
+      "name": "supernova",
+      "pair_id": "c18-06-09",
+      "pos": "noun",
+      "rank": 13,
+      "token_diff": 1,
+      "x_id": "c18-06",
+      "x_tokens": 2,
+      "y_tokens": 3
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Can also refer to a group of related things.",
+      "audit": {
+        "id": "c18-06-y-10",
+        "missing_aliases": [],
+        "reason": "Constellation is a familiar noun, and the definition matches the common meaning of a named star pattern, though technical astronomy also uses it for a defined region of the sky. It is distinct from a galaxy.",
+        "verdict": "pass"
+      },
+      "category": "天体",
+      "clarity": "Clear in an astronomy context.",
+      "concreteness": "A pattern perceived in the sky rather than a physical system.",
+      "definition": "A constellation is a named pattern of stars seen in the sky.",
+      "dxy": 0.6077629327774048,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": true,
+      "familiarity": "Very familiar.",
+      "generation_rank": 10,
+      "id": "c18-06-y-10",
+      "name": "constellation",
+      "pair_id": "c18-06-10",
+      "pos": "noun",
+      "rank": 2,
+      "token_diff": 0,
+      "x_id": "c18-06",
+      "x_tokens": 2,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [
+        "planetary system"
+      ],
+      "ambiguity": "Can refer specifically to our own planetary system.",
+      "audit": {
+        "id": "c18-06-y-11",
+        "missing_aliases": [],
+        "reason": "Solar system is a familiar noun phrase, but the definition describes a generic planetary system around any star. A solar system specifically refers to the Sun and the bodies bound to it; “planetary system” is a broader term.",
+        "verdict": "fail"
+      },
+      "category": "天体",
+      "clarity": "Clear in an astronomy context.",
+      "concreteness": "A physical system of celestial bodies.",
+      "definition": "A solar system is a star and the celestial bodies bound to it by gravity.",
+      "dxy": 0.37033212184906006,
+      "eligible": false,
+      "excluded_reasons": [
+        "concept_audit_fail"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "Very familiar.",
+      "generation_rank": 11,
+      "id": "c18-06-y-11",
+      "name": "solar system",
+      "pair_id": "c18-06-11",
+      "pos": "noun",
+      "rank": null,
+      "token_diff": 1,
+      "x_id": "c18-06",
+      "x_tokens": 2,
+      "y_tokens": 3
+    },
+    {
+      "aliases": [
+        "stellar cluster"
+      ],
+      "ambiguity": "Usually refers to a group of stars in space.",
+      "audit": {
+        "id": "c18-06-y-12",
+        "missing_aliases": [
+          "stellar cluster"
+        ],
+        "reason": "Star cluster is a clear noun phrase, and the definition is broadly accurate for a gravitationally associated group of stars. It is distinct from a galaxy.",
+        "verdict": "pass"
+      },
+      "category": "天体",
+      "clarity": "Clear in an astronomy context.",
+      "concreteness": "A physical system, though distant.",
+      "definition": "A star cluster is a group of stars held together by gravity.",
+      "dxy": 0.35323643684387207,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Somewhat familiar.",
+      "generation_rank": 12,
+      "id": "c18-06-y-12",
+      "name": "star cluster",
+      "pair_id": "c18-06-12",
+      "pos": "noun",
+      "rank": 11,
+      "token_diff": 0,
+      "x_id": "c18-06",
+      "x_tokens": 2,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [
+        "ISM"
+      ],
+      "ambiguity": "Usually has a specific astronomical meaning.",
+      "audit": {
+        "id": "c18-06-y-13",
+        "missing_aliases": [
+          "ISM"
+        ],
+        "reason": "Interstellar medium is a clear but specialized noun phrase. The definition is broadly accurate, though the medium also includes components beyond gas and dust; it is distinct from a galaxy.",
+        "verdict": "pass"
+      },
+      "category": "天体",
+      "clarity": "Clear with basic astronomy context.",
+      "concreteness": "Diffuse physical matter spread through space.",
+      "definition": "The interstellar medium is the gas and dust that fills the space between stars.",
+      "dxy": 0.4358954429626465,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Unfamiliar to many people.",
+      "generation_rank": 13,
+      "id": "c18-06-y-13",
+      "name": "interstellar medium",
+      "pair_id": "c18-06-13",
+      "pos": "noun",
+      "rank": 16,
+      "token_diff": 1,
+      "x_id": "c18-06",
+      "x_tokens": 2,
+      "y_tokens": 3
+    },
+    {
+      "aliases": [
+        "CMB",
+        "CMB radiation",
+        "cosmic background radiation"
+      ],
+      "ambiguity": "Usually refers to a specific cosmological signal.",
+      "audit": {
+        "id": "c18-06-y-14",
+        "missing_aliases": [
+          "cosmic background radiation",
+          "CMB radiation"
+        ],
+        "reason": "Cosmic microwave background is a clear noun phrase, and the definition is accurate as a concise description of the radiation. It is distinct from a galaxy.",
+        "verdict": "pass"
+      },
+      "category": "天体",
+      "clarity": "Clear in a cosmology context.",
+      "concreteness": "Radiation detected across the sky.",
+      "definition": "The cosmic microwave background is faint radiation left over from the early universe.",
+      "dxy": 0.6793321967124939,
+      "eligible": false,
+      "excluded_reasons": [
+        "token_difference"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "Somewhat unfamiliar.",
+      "generation_rank": 14,
+      "id": "c18-06-y-14",
+      "name": "cosmic microwave background",
+      "pair_id": "c18-06-14",
+      "pos": "noun",
+      "rank": null,
+      "token_diff": 2,
+      "x_id": "c18-06",
+      "x_tokens": 2,
+      "y_tokens": 4
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Can refer to different kinds of observing instruments.",
+      "audit": {
+        "id": "c18-06-y-15",
+        "missing_aliases": [],
+        "reason": "Telescope is a very familiar noun, and the definition is clear and broadly accurate for modern telescopes. It is distinct from a galaxy.",
+        "verdict": "pass"
+      },
+      "category": "天体",
+      "clarity": "Clear in an astronomy context.",
+      "concreteness": "A tangible instrument.",
+      "definition": "A telescope is an instrument that collects light or other radiation from distant objects.",
+      "dxy": 0.5727789402008057,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Very familiar.",
+      "generation_rank": 15,
+      "id": "c18-06-y-15",
+      "name": "telescope",
+      "pair_id": "c18-06-15",
+      "pos": "noun",
+      "rank": 7,
+      "token_diff": 0,
+      "x_id": "c18-06",
+      "x_tokens": 2,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [
+        "orbital path"
+      ],
+      "ambiguity": "Can also mean a sphere of influence or activity.",
+      "audit": {
+        "id": "c18-06-y-16",
+        "missing_aliases": [
+          "orbital path"
+        ],
+        "reason": "Orbit is a familiar noun, and the definition clearly describes the common gravitational sense, with the usual simplification that the path is often described relative to another body. It is distinct from a galaxy.",
+        "verdict": "pass"
+      },
+      "category": "天体",
+      "clarity": "Clear in an astronomy context.",
+      "concreteness": "An abstract path describing physical motion.",
+      "definition": "An orbit is the path one object follows around another under gravity.",
+      "dxy": 0.6236881017684937,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Very familiar.",
+      "generation_rank": 16,
+      "id": "c18-06-y-16",
+      "name": "orbit",
+      "pair_id": "c18-06-16",
+      "pos": "noun",
+      "rank": 6,
+      "token_diff": 1,
+      "x_id": "c18-06",
+      "x_tokens": 2,
+      "y_tokens": 1
+    },
+    {
+      "aliases": [
+        "gravitation",
+        "gravitational force"
+      ],
+      "ambiguity": "Can also mean seriousness or importance.",
+      "audit": {
+        "id": "c18-06-y-17",
+        "missing_aliases": [
+          "gravitation"
+        ],
+        "reason": "Gravity is a very familiar noun, and the definition is clear and accurate in the standard introductory-physics sense. It is distinct from a galaxy.",
+        "verdict": "pass"
+      },
+      "category": "天体",
+      "clarity": "Clear in a physics context.",
+      "concreteness": "A physical interaction understood through its effects.",
+      "definition": "Gravity is the force of attraction between objects with mass.",
+      "dxy": 0.5035108327865601,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Very familiar.",
+      "generation_rank": 17,
+      "id": "c18-06-y-17",
+      "name": "gravity",
+      "pair_id": "c18-06-17",
+      "pos": "noun",
+      "rank": 14,
+      "token_diff": 1,
+      "x_id": "c18-06",
+      "x_tokens": 2,
+      "y_tokens": 1
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Usually has a precise meaning in science.",
+      "audit": {
+        "id": "c18-06-y-18",
+        "missing_aliases": [],
+        "reason": "Atom is a very familiar noun, and the definition is clear and accurate for the smallest unit retaining an element’s chemical properties. It is distinct from a galaxy.",
+        "verdict": "pass"
+      },
+      "category": "天体",
+      "clarity": "Clear in a science context.",
+      "concreteness": "A physical entity too small to see directly.",
+      "definition": "An atom is the smallest unit of an element that retains its chemical properties.",
+      "dxy": 0.7021985650062561,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": true,
+      "familiarity": "Very familiar.",
+      "generation_rank": 18,
+      "id": "c18-06-y-18",
+      "name": "atom",
+      "pair_id": "c18-06-18",
+      "pos": "noun",
+      "rank": 5,
+      "token_diff": 1,
+      "x_id": "c18-06",
+      "x_tokens": 2,
+      "y_tokens": 1
+    },
+    {
+      "aliases": [
+        "ecological system"
+      ],
+      "ambiguity": "Can refer to natural or human-made systems.",
+      "audit": {
+        "id": "c18-06-y-19",
+        "missing_aliases": [
+          "ecological system"
+        ],
+        "reason": "Ecosystem is a very familiar noun, and the definition is clear and broadly accurate. Its category label does not affect the definition; it is distinct from a galaxy.",
+        "verdict": "pass"
+      },
+      "category": "天体",
+      "clarity": "Clear in a biology context.",
+      "concreteness": "A real system composed of organisms and their surroundings.",
+      "definition": "An ecosystem is a community of organisms interacting with one another and their environment.",
+      "dxy": 0.7104696035385132,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": true,
+      "familiarity": "Very familiar.",
+      "generation_rank": 19,
+      "id": "c18-06-y-19",
+      "name": "ecosystem",
+      "pair_id": "c18-06-19",
+      "pos": "noun",
+      "rank": 4,
+      "token_diff": 1,
+      "x_id": "c18-06",
+      "x_tokens": 2,
+      "y_tokens": 3
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Legal definitions vary between places.",
+      "audit": {
+        "id": "c18-06-y-20",
+        "missing_aliases": [],
+        "reason": "City is a very familiar noun, and the definition is clear as a general description, though legal definitions vary. It is distinct from a galaxy.",
+        "verdict": "pass"
+      },
+      "category": "天体",
+      "clarity": "Clear in everyday use.",
+      "concreteness": "A tangible human settlement.",
+      "definition": "A city is a large and densely populated human settlement.",
+      "dxy": 0.7805228233337402,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": true,
+      "familiarity": "Very familiar.",
+      "generation_rank": 20,
+      "id": "c18-06-y-20",
+      "name": "city",
+      "pair_id": "c18-06-20",
+      "pos": "noun",
+      "rank": 3,
+      "token_diff": 1,
+      "x_id": "c18-06",
+      "x_tokens": 2,
+      "y_tokens": 1
+    }
+  ]
+}

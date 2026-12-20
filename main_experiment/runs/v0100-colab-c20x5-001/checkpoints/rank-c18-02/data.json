@@ -1,0 +1,725 @@
+{
+  "models": {
+    "api": {
+      "model": "gpt-6-luna",
+      "reasoning_effort": "medium",
+      "temperature": null
+    },
+    "embedding": {
+      "id": "sentence-transformers/all-mpnet-base-v2",
+      "revision": "e8c3b32edf5434bc2275fc9bab85f82640a19130"
+    },
+    "models": {
+      "0.5B": {
+        "hidden_size": 896,
+        "id": "Qwen/Qwen2.5-0.5B-Instruct",
+        "layers": 24,
+        "revision": "7ae557604adf67be50417f59c2c2f167def9a775"
+      },
+      "1.5B": {
+        "id": "Qwen/Qwen2.5-1.5B-Instruct",
+        "revision": null
+      },
+      "3B": {
+        "id": "Qwen/Qwen2.5-3B-Instruct",
+        "revision": null
+      },
+      "7B": {
+        "id": "Qwen/Qwen2.5-7B-Instruct",
+        "revision": null
+      }
+    },
+    "primary": "0.5B"
+  },
+  "x": {
+    "aliases": [
+      "Terra",
+      "the world"
+    ],
+    "ambiguity": "Low; usually refers to our home planet.",
+    "audit": {
+      "id": "c18-02",
+      "missing_aliases": [
+        "Terra"
+      ],
+      "reason": "The definition is clear and accurate, and Earth is a familiar proper noun. Terra is also used as an English alternative name.",
+      "verdict": "pass"
+    },
+    "category": "天体",
+    "clarity": "Very clear and specific.",
+    "concreteness": "Highly concrete and directly observable.",
+    "definition": "Earth is the planet on which humans live.",
+    "excluded_reasons": [],
+    "familiarity": "Extremely familiar.",
+    "generation_rank": 2,
+    "id": "c18-02",
+    "name": "Earth",
+    "pos": "proper noun"
+  },
+  "y_candidates": [
+    {
+      "aliases": [
+        "Luna"
+      ],
+      "ambiguity": "Low; usually refers to Earth's natural satellite.",
+      "audit": {
+        "id": "c18-02-y-01",
+        "missing_aliases": [],
+        "reason": "The definition is clear and accurate, and Moon is an extremely familiar proper noun. It is neither synonymous with nor a direct hypernym or hyponym of Earth.",
+        "verdict": "pass"
+      },
+      "category": "天体",
+      "clarity": "Clear and specific.",
+      "concreteness": "Highly concrete and observable.",
+      "definition": "The Moon is the natural satellite that orbits Earth.",
+      "dxy": 0.4877232313156128,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": true,
+      "familiarity": "Extremely familiar.",
+      "generation_rank": 1,
+      "id": "c18-02-y-01",
+      "name": "Moon",
+      "pair_id": "c18-02-01",
+      "pos": "proper noun",
+      "rank": 4,
+      "token_diff": 0,
+      "x_id": "c18-02",
+      "x_tokens": 1,
+      "y_tokens": 1
+    },
+    {
+      "aliases": [
+        "the Red Planet"
+      ],
+      "ambiguity": "Low; usually refers to the planet.",
+      "audit": {
+        "id": "c18-02-y-02",
+        "missing_aliases": [
+          "the Red Planet"
+        ],
+        "reason": "The definition is clear and accurate, and Mars is an extremely familiar proper noun. It is neither synonymous with nor a direct hypernym or hyponym of Earth.",
+        "verdict": "pass"
+      },
+      "category": "天体",
+      "clarity": "Clear and specific.",
+      "concreteness": "Concrete, though usually observed from afar.",
+      "definition": "Mars is the fourth planet from the Sun.",
+      "dxy": 0.5918370485305786,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": true,
+      "familiarity": "Extremely familiar.",
+      "generation_rank": 2,
+      "id": "c18-02-y-02",
+      "name": "Mars",
+      "pair_id": "c18-02-02",
+      "pos": "proper noun",
+      "rank": 5,
+      "token_diff": 1,
+      "x_id": "c18-02",
+      "x_tokens": 1,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [
+        "the Evening Star",
+        "the Morning Star"
+      ],
+      "ambiguity": "Low; usually refers to the planet.",
+      "audit": {
+        "id": "c18-02-y-03",
+        "missing_aliases": [
+          "the Morning Star",
+          "the Evening Star"
+        ],
+        "reason": "The definition is clear and accurate, and Venus is a very familiar proper noun. It is neither synonymous with nor a direct hypernym or hyponym of Earth.",
+        "verdict": "pass"
+      },
+      "category": "天体",
+      "clarity": "Clear and specific.",
+      "concreteness": "Concrete, though usually observed from afar.",
+      "definition": "Venus is the second planet from the Sun.",
+      "dxy": 0.6090189218521118,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": true,
+      "familiarity": "Very familiar.",
+      "generation_rank": 3,
+      "id": "c18-02-y-03",
+      "name": "Venus",
+      "pair_id": "c18-02-03",
+      "pos": "proper noun",
+      "rank": 2,
+      "token_diff": 1,
+      "x_id": "c18-02",
+      "x_tokens": 1,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [
+        "Jove"
+      ],
+      "ambiguity": "Low; usually refers to the planet.",
+      "audit": {
+        "id": "c18-02-y-04",
+        "missing_aliases": [
+          "Jove"
+        ],
+        "reason": "The definition is clear and accurate, and Jupiter is a very familiar proper noun. It is neither synonymous with nor a direct hypernym or hyponym of Earth.",
+        "verdict": "pass"
+      },
+      "category": "天体",
+      "clarity": "Clear and specific.",
+      "concreteness": "Concrete, though usually observed from afar.",
+      "definition": "Jupiter is the largest planet in the Solar System.",
+      "dxy": 0.6164432168006897,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": true,
+      "familiarity": "Very familiar.",
+      "generation_rank": 4,
+      "id": "c18-02-y-04",
+      "name": "Jupiter",
+      "pair_id": "c18-02-04",
+      "pos": "proper noun",
+      "rank": 1,
+      "token_diff": 1,
+      "x_id": "c18-02",
+      "x_tokens": 1,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [
+        "Sol"
+      ],
+      "ambiguity": "Low; usually refers to Earth's star.",
+      "audit": {
+        "id": "c18-02-y-05",
+        "missing_aliases": [],
+        "reason": "The definition is clear and accurate, and Sun is an extremely familiar proper noun. It is neither synonymous with nor a direct hypernym or hyponym of Earth.",
+        "verdict": "pass"
+      },
+      "category": "天体",
+      "clarity": "Clear and specific.",
+      "concreteness": "Highly concrete and directly observable.",
+      "definition": "The Sun is the star at the center of the Solar System.",
+      "dxy": 0.5542783737182617,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": true,
+      "familiarity": "Extremely familiar.",
+      "generation_rank": 5,
+      "id": "c18-02-y-05",
+      "name": "Sun",
+      "pair_id": "c18-02-05",
+      "pos": "proper noun",
+      "rank": 3,
+      "token_diff": 0,
+      "x_id": "c18-02",
+      "x_tokens": 1,
+      "y_tokens": 1
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Low; usually refers to our planetary system.",
+      "audit": {
+        "id": "c18-02-y-06",
+        "missing_aliases": [],
+        "reason": "The definition is clear and broadly accurate, and Solar System is a very familiar proper noun. It is neither synonymous with nor a direct hypernym or hyponym of Earth.",
+        "verdict": "pass"
+      },
+      "category": "天体",
+      "clarity": "Clear and specific.",
+      "concreteness": "Concrete, though much of it is observed remotely.",
+      "definition": "The Solar System is the Sun and the objects that orbit it.",
+      "dxy": 0.5040907263755798,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Very familiar.",
+      "generation_rank": 6,
+      "id": "c18-02-y-06",
+      "name": "Solar System",
+      "pair_id": "c18-02-06",
+      "pos": "proper noun",
+      "rank": 6,
+      "token_diff": 1,
+      "x_id": "c18-02",
+      "x_tokens": 1,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [
+        "Milky Way Galaxy",
+        "the Galaxy"
+      ],
+      "ambiguity": "Low; usually refers to our galaxy.",
+      "audit": {
+        "id": "c18-02-y-07",
+        "missing_aliases": [
+          "Milky Way Galaxy"
+        ],
+        "reason": "The definition is clear and accurate, and Milky Way is a very familiar proper noun. It is neither synonymous with nor a direct hypernym or hyponym of Earth.",
+        "verdict": "pass"
+      },
+      "category": "天体",
+      "clarity": "Clear and specific.",
+      "concreteness": "Concrete, though observed from within.",
+      "definition": "The Milky Way is the galaxy that contains the Solar System.",
+      "dxy": 0.6758906841278076,
+      "eligible": false,
+      "excluded_reasons": [
+        "token_difference"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "Very familiar.",
+      "generation_rank": 7,
+      "id": "c18-02-y-07",
+      "name": "Milky Way",
+      "pair_id": "c18-02-07",
+      "pos": "proper noun",
+      "rank": null,
+      "token_diff": 2,
+      "x_id": "c18-02",
+      "x_tokens": 1,
+      "y_tokens": 3
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Low; refers to a large body of salt water.",
+      "audit": {
+        "id": "c18-02-y-08",
+        "missing_aliases": [],
+        "reason": "The definition is clear and broadly accurate, and ocean is familiar, but it is a common noun rather than the same part of speech as Earth.",
+        "verdict": "fail"
+      },
+      "category": "天体",
+      "clarity": "Clear and specific.",
+      "concreteness": "Highly concrete and directly observable.",
+      "definition": "An ocean is a vast body of salt water.",
+      "dxy": 0.6636855006217957,
+      "eligible": false,
+      "excluded_reasons": [
+        "concept_audit_fail",
+        "part_of_speech"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "Extremely familiar.",
+      "generation_rank": 8,
+      "id": "c18-02-y-08",
+      "name": "ocean",
+      "pair_id": "c18-02-08",
+      "pos": "common noun",
+      "rank": null,
+      "token_diff": 1,
+      "x_id": "c18-02",
+      "x_tokens": 1,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Moderate; continent boundaries vary by convention.",
+      "audit": {
+        "id": "c18-02-y-09",
+        "missing_aliases": [],
+        "reason": "The definition is clear, though continent boundaries depend on convention, and continent is familiar. It is a common noun rather than the same part of speech as Earth.",
+        "verdict": "fail"
+      },
+      "category": "天体",
+      "clarity": "Clear, with some variation in classification.",
+      "concreteness": "Highly concrete and observable.",
+      "definition": "A continent is one of Earth's large continuous landmasses.",
+      "dxy": 0.5426013469696045,
+      "eligible": false,
+      "excluded_reasons": [
+        "concept_audit_fail",
+        "part_of_speech"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "Extremely familiar.",
+      "generation_rank": 9,
+      "id": "c18-02-y-09",
+      "name": "continent",
+      "pair_id": "c18-02-09",
+      "pos": "common noun",
+      "rank": null,
+      "token_diff": 0,
+      "x_id": "c18-02",
+      "x_tokens": 1,
+      "y_tokens": 1
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Moderate; it can refer to the gas layer of different bodies.",
+      "audit": {
+        "id": "c18-02-y-10",
+        "missing_aliases": [],
+        "reason": "The definition is clear and accurate, and atmosphere is familiar, but it is a common noun rather than the same part of speech as Earth.",
+        "verdict": "fail"
+      },
+      "category": "天体",
+      "clarity": "Clear and specific.",
+      "concreteness": "Not directly visible as a whole, but physically real.",
+      "definition": "An atmosphere is a layer of gases surrounding a celestial body.",
+      "dxy": 0.616026759147644,
+      "eligible": false,
+      "excluded_reasons": [
+        "concept_audit_fail",
+        "part_of_speech",
+        "token_difference"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "Very familiar.",
+      "generation_rank": 10,
+      "id": "c18-02-y-10",
+      "name": "atmosphere",
+      "pair_id": "c18-02-10",
+      "pos": "common noun",
+      "rank": null,
+      "token_diff": 2,
+      "x_id": "c18-02",
+      "x_tokens": 1,
+      "y_tokens": 3
+    },
+    {
+      "aliases": [
+        "ecosphere"
+      ],
+      "ambiguity": "Low; usually refers to Earth's life-supporting regions.",
+      "audit": {
+        "id": "c18-02-y-11",
+        "missing_aliases": [
+          "ecosphere"
+        ],
+        "reason": "The definition is clear and broadly accurate, and biosphere is reasonably familiar, but it is a common noun rather than the same part of speech as Earth.",
+        "verdict": "fail"
+      },
+      "category": "天体",
+      "clarity": "Clear and specific.",
+      "concreteness": "Physically real but spread across many environments.",
+      "definition": "The biosphere is the part of Earth where life exists.",
+      "dxy": 0.43376827239990234,
+      "eligible": false,
+      "excluded_reasons": [
+        "concept_audit_fail",
+        "part_of_speech"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "Moderately familiar.",
+      "generation_rank": 11,
+      "id": "c18-02-y-11",
+      "name": "biosphere",
+      "pair_id": "c18-02-11",
+      "pos": "common noun",
+      "rank": null,
+      "token_diff": 1,
+      "x_id": "c18-02",
+      "x_tokens": 1,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Low; usually refers to Earth's equator.",
+      "audit": {
+        "id": "c18-02-y-12",
+        "missing_aliases": [],
+        "reason": "The definition is clear and accurate, and equator is familiar, but it is a common noun rather than the same part of speech as Earth.",
+        "verdict": "fail"
+      },
+      "category": "天体",
+      "clarity": "Clear and specific.",
+      "concreteness": "An abstract line associated with a concrete location.",
+      "definition": "The equator is the imaginary line around Earth midway between its poles.",
+      "dxy": 0.5664404630661011,
+      "eligible": false,
+      "excluded_reasons": [
+        "concept_audit_fail",
+        "part_of_speech"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "Very familiar.",
+      "generation_rank": 12,
+      "id": "c18-02-y-12",
+      "name": "equator",
+      "pair_id": "c18-02-12",
+      "pos": "common noun",
+      "rank": null,
+      "token_diff": 1,
+      "x_id": "c18-02",
+      "x_tokens": 1,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [
+        "gravitation"
+      ],
+      "ambiguity": "Low in scientific use.",
+      "audit": {
+        "id": "c18-02-y-13",
+        "missing_aliases": [
+          "gravitation"
+        ],
+        "reason": "The definition is clear and familiar as a general explanation, though it gives the classical description of gravity. Gravity is a common noun rather than the same part of speech as Earth.",
+        "verdict": "fail"
+      },
+      "category": "天体",
+      "clarity": "Clear and specific.",
+      "concreteness": "Not directly visible, but its effects are observable.",
+      "definition": "Gravity is the force of attraction between masses.",
+      "dxy": 0.7266035676002502,
+      "eligible": false,
+      "excluded_reasons": [
+        "concept_audit_fail",
+        "part_of_speech"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "Extremely familiar.",
+      "generation_rank": 13,
+      "id": "c18-02-y-13",
+      "name": "gravity",
+      "pair_id": "c18-02-13",
+      "pos": "common noun",
+      "rank": null,
+      "token_diff": 0,
+      "x_id": "c18-02",
+      "x_tokens": 1,
+      "y_tokens": 1
+    },
+    {
+      "aliases": [
+        "H2O"
+      ],
+      "ambiguity": "Low in ordinary use.",
+      "audit": {
+        "id": "c18-02-y-14",
+        "missing_aliases": [
+          "H2O"
+        ],
+        "reason": "Water is extremely familiar, but the definition is too narrow: water also occurs as a solid or gas, and transparency is not essential to the concept. Water is a common noun rather than the same part of speech as Earth.",
+        "verdict": "fail"
+      },
+      "category": "天体",
+      "clarity": "Clear and specific.",
+      "concreteness": "Highly concrete and directly observable.",
+      "definition": "Water is a transparent liquid made of hydrogen and oxygen.",
+      "dxy": 0.787467360496521,
+      "eligible": false,
+      "excluded_reasons": [
+        "concept_audit_fail",
+        "part_of_speech"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "Extremely familiar.",
+      "generation_rank": 14,
+      "id": "c18-02-y-14",
+      "name": "water",
+      "pair_id": "c18-02-14",
+      "pos": "common noun",
+      "rank": null,
+      "token_diff": 0,
+      "x_id": "c18-02",
+      "x_tokens": 1,
+      "y_tokens": 1
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Moderate; definitions vary across scientific and everyday contexts.",
+      "audit": {
+        "id": "c18-02-y-15",
+        "missing_aliases": [],
+        "reason": "The definition is a clear, broad description of life, and the concept is extremely familiar. Life is a common noun rather than the same part of speech as Earth.",
+        "verdict": "fail"
+      },
+      "category": "天体",
+      "clarity": "Clear, though the concept has broad scope.",
+      "concreteness": "Observable through living organisms, though abstract as a condition.",
+      "definition": "Life is the condition that distinguishes living organisms from nonliving matter.",
+      "dxy": 0.598074734210968,
+      "eligible": false,
+      "excluded_reasons": [
+        "concept_audit_fail",
+        "part_of_speech"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "Extremely familiar.",
+      "generation_rank": 15,
+      "id": "c18-02-y-15",
+      "name": "life",
+      "pair_id": "c18-02-15",
+      "pos": "common noun",
+      "rank": null,
+      "token_diff": 0,
+      "x_id": "c18-02",
+      "x_tokens": 1,
+      "y_tokens": 1
+    },
+    {
+      "aliases": [
+        "humankind",
+        "the human race"
+      ],
+      "ambiguity": "Low; usually refers to all human beings.",
+      "audit": {
+        "id": "c18-02-y-16",
+        "missing_aliases": [],
+        "reason": "The definition is clear and accurate, and humanity is extremely familiar. It is a common noun rather than the same part of speech as Earth.",
+        "verdict": "fail"
+      },
+      "category": "天体",
+      "clarity": "Clear and specific.",
+      "concreteness": "Made up of concrete people but considered collectively.",
+      "definition": "Humanity is the human race considered as a whole.",
+      "dxy": 0.43271780014038086,
+      "eligible": false,
+      "excluded_reasons": [
+        "concept_audit_fail",
+        "part_of_speech"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "Extremely familiar.",
+      "generation_rank": 16,
+      "id": "c18-02-y-16",
+      "name": "humanity",
+      "pair_id": "c18-02-16",
+      "pos": "common noun",
+      "rank": null,
+      "token_diff": 1,
+      "x_id": "c18-02",
+      "x_tokens": 1,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Moderate; no single height threshold defines one.",
+      "audit": {
+        "id": "c18-02-y-17",
+        "missing_aliases": [],
+        "reason": "The definition is clear, though the boundary of what counts as a mountain is flexible, and mountain is extremely familiar. It is a common noun rather than the same part of speech as Earth.",
+        "verdict": "fail"
+      },
+      "category": "天体",
+      "clarity": "Clear, with flexible boundaries.",
+      "concreteness": "Highly concrete and observable.",
+      "definition": "A mountain is a large natural elevation of Earth's surface.",
+      "dxy": 0.6391638517379761,
+      "eligible": false,
+      "excluded_reasons": [
+        "concept_audit_fail",
+        "part_of_speech"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "Extremely familiar.",
+      "generation_rank": 17,
+      "id": "c18-02-y-17",
+      "name": "mountain",
+      "pair_id": "c18-02-17",
+      "pos": "common noun",
+      "rank": null,
+      "token_diff": 1,
+      "x_id": "c18-02",
+      "x_tokens": 1,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Moderate; deserts can be hot or cold.",
+      "audit": {
+        "id": "c18-02-y-18",
+        "missing_aliases": [],
+        "reason": "The definition is clear and accurate, and desert is very familiar. It is a common noun rather than the same part of speech as Earth.",
+        "verdict": "fail"
+      },
+      "category": "天体",
+      "clarity": "Clear and specific.",
+      "concreteness": "Highly concrete and observable.",
+      "definition": "A desert is a region that receives very little precipitation.",
+      "dxy": 0.8611081838607788,
+      "eligible": false,
+      "excluded_reasons": [
+        "concept_audit_fail",
+        "part_of_speech"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "Very familiar.",
+      "generation_rank": 18,
+      "id": "c18-02-y-18",
+      "name": "desert",
+      "pair_id": "c18-02-18",
+      "pos": "common noun",
+      "rank": null,
+      "token_diff": 1,
+      "x_id": "c18-02",
+      "x_tokens": 1,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [
+        "the Antarctic",
+        "the Antarctic continent"
+      ],
+      "ambiguity": "Low; usually refers to the southern polar continent.",
+      "audit": {
+        "id": "c18-02-y-19",
+        "missing_aliases": [
+          "the Antarctic continent"
+        ],
+        "reason": "The definition is clear and accurate, and Antarctica is a very familiar proper noun. It is neither synonymous with nor a direct hypernym or hyponym of Earth.",
+        "verdict": "pass"
+      },
+      "category": "天体",
+      "clarity": "Clear and specific.",
+      "concreteness": "Highly concrete and observable.",
+      "definition": "Antarctica is the continent surrounding the South Pole.",
+      "dxy": 0.6142035722732544,
+      "eligible": false,
+      "excluded_reasons": [
+        "token_difference"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "Very familiar.",
+      "generation_rank": 19,
+      "id": "c18-02-y-19",
+      "name": "Antarctica",
+      "pair_id": "c18-02-19",
+      "pos": "proper noun",
+      "rank": null,
+      "token_diff": 2,
+      "x_id": "c18-02",
+      "x_tokens": 1,
+      "y_tokens": 3
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Low; refers to a geological vent or landform.",
+      "audit": {
+        "id": "c18-02-y-20",
+        "missing_aliases": [],
+        "reason": "The definition is clear and broadly accurate, and volcano is very familiar. It is a common noun rather than the same part of speech as Earth.",
+        "verdict": "fail"
+      },
+      "category": "天体",
+      "clarity": "Clear and specific.",
+      "concreteness": "Highly concrete and observable.",
+      "definition": "A volcano is an opening in Earth's crust through which molten rock and gases can escape.",
+      "dxy": 0.7256166338920593,
+      "eligible": false,
+      "excluded_reasons": [
+        "concept_audit_fail",
+        "part_of_speech"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "Very familiar.",
+      "generation_rank": 20,
+      "id": "c18-02-y-20",
+      "name": "volcano",
+      "pair_id": "c18-02-20",
+      "pos": "common noun",
+      "rank": null,
+      "token_diff": 1,
+      "x_id": "c18-02",
+      "x_tokens": 1,
+      "y_tokens": 2
+    }
+  ]
+}

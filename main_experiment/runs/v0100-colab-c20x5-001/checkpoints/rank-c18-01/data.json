@@ -1,0 +1,736 @@
+{
+  "models": {
+    "api": {
+      "model": "gpt-6-luna",
+      "reasoning_effort": "medium",
+      "temperature": null
+    },
+    "embedding": {
+      "id": "sentence-transformers/all-mpnet-base-v2",
+      "revision": "e8c3b32edf5434bc2275fc9bab85f82640a19130"
+    },
+    "models": {
+      "0.5B": {
+        "hidden_size": 896,
+        "id": "Qwen/Qwen2.5-0.5B-Instruct",
+        "layers": 24,
+        "revision": "7ae557604adf67be50417f59c2c2f167def9a775"
+      },
+      "1.5B": {
+        "id": "Qwen/Qwen2.5-1.5B-Instruct",
+        "revision": null
+      },
+      "3B": {
+        "id": "Qwen/Qwen2.5-3B-Instruct",
+        "revision": null
+      },
+      "7B": {
+        "id": "Qwen/Qwen2.5-7B-Instruct",
+        "revision": null
+      }
+    },
+    "primary": "0.5B"
+  },
+  "x": {
+    "aliases": [
+      "Sol"
+    ],
+    "ambiguity": "Low; usually refers to our solar system’s star.",
+    "audit": {
+      "id": "c18-01",
+      "missing_aliases": [],
+      "reason": "The definition is clear and accurate, and Sun is a familiar proper noun. The supplied alias Sol is an established alternative name.",
+      "verdict": "pass"
+    },
+    "category": "天体",
+    "clarity": "Very clear and specific.",
+    "concreteness": "Highly concrete and directly observable.",
+    "definition": "The Sun is the star at the center of our solar system.",
+    "excluded_reasons": [],
+    "familiarity": "Extremely familiar.",
+    "generation_rank": 1,
+    "id": "c18-01",
+    "name": "Sun",
+    "pos": "proper noun"
+  },
+  "y_candidates": [
+    {
+      "aliases": [
+        "Earth's Moon",
+        "Luna"
+      ],
+      "ambiguity": "Low; usually refers to Earth's natural satellite.",
+      "audit": {
+        "id": "c18-01-y-01",
+        "missing_aliases": [
+          "Earth's Moon"
+        ],
+        "reason": "Moon is extremely familiar, and the definition is clear and accurate. It is a proper noun like X and is neither a synonym, alias, nor direct hypernym or hyponym of Sun.",
+        "verdict": "pass"
+      },
+      "category": "天体",
+      "clarity": "Very clear and specific.",
+      "concreteness": "Highly concrete and directly observable.",
+      "definition": "The Moon is the natural satellite that orbits Earth.",
+      "dxy": 0.545445442199707,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": true,
+      "familiarity": "Extremely familiar.",
+      "generation_rank": 1,
+      "id": "c18-01-y-01",
+      "name": "Moon",
+      "pair_id": "c18-01-01",
+      "pos": "proper noun",
+      "rank": 2,
+      "token_diff": 0,
+      "x_id": "c18-01",
+      "x_tokens": 1,
+      "y_tokens": 1
+    },
+    {
+      "aliases": [
+        "Terra",
+        "the world"
+      ],
+      "ambiguity": "Low; usually refers to our planet.",
+      "audit": {
+        "id": "c18-01-y-02",
+        "missing_aliases": [
+          "Terra"
+        ],
+        "reason": "Earth is extremely familiar, and the definition is clear and accurate. It is a proper noun like X and is neither a synonym, alias, nor direct hypernym or hyponym of Sun.",
+        "verdict": "pass"
+      },
+      "category": "天体",
+      "clarity": "Very clear and specific.",
+      "concreteness": "Highly concrete and directly observable.",
+      "definition": "Earth is the planet on which humans live.",
+      "dxy": 0.5136551260948181,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": true,
+      "familiarity": "Extremely familiar.",
+      "generation_rank": 2,
+      "id": "c18-01-y-02",
+      "name": "Earth",
+      "pair_id": "c18-01-02",
+      "pos": "proper noun",
+      "rank": 3,
+      "token_diff": 0,
+      "x_id": "c18-01",
+      "x_tokens": 1,
+      "y_tokens": 1
+    },
+    {
+      "aliases": [
+        "Red Planet"
+      ],
+      "ambiguity": "Low; usually refers to the planet.",
+      "audit": {
+        "id": "c18-01-y-03",
+        "missing_aliases": [
+          "Red Planet"
+        ],
+        "reason": "Mars is extremely familiar, and the definition is clear and accurate. It is a proper noun like X and is neither a synonym, alias, nor direct hypernym or hyponym of Sun.",
+        "verdict": "pass"
+      },
+      "category": "天体",
+      "clarity": "Very clear and specific.",
+      "concreteness": "Concrete and observable through telescopes.",
+      "definition": "Mars is the planet that is fourth from the Sun.",
+      "dxy": 0.506237268447876,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": true,
+      "familiarity": "Extremely familiar.",
+      "generation_rank": 3,
+      "id": "c18-01-y-03",
+      "name": "Mars",
+      "pair_id": "c18-01-03",
+      "pos": "proper noun",
+      "rank": 5,
+      "token_diff": 1,
+      "x_id": "c18-01",
+      "x_tokens": 1,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [
+        "Jove"
+      ],
+      "ambiguity": "Low; usually refers to the planet.",
+      "audit": {
+        "id": "c18-01-y-04",
+        "missing_aliases": [
+          "Jove"
+        ],
+        "reason": "Jupiter is very familiar, and the definition is clear and accurate. It is a proper noun like X and is neither a synonym, alias, nor direct hypernym or hyponym of Sun.",
+        "verdict": "pass"
+      },
+      "category": "天体",
+      "clarity": "Very clear and specific.",
+      "concreteness": "Concrete and observable through telescopes.",
+      "definition": "Jupiter is the largest planet in the solar system.",
+      "dxy": 0.5402145981788635,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": true,
+      "familiarity": "Very familiar.",
+      "generation_rank": 4,
+      "id": "c18-01-y-04",
+      "name": "Jupiter",
+      "pair_id": "c18-01-04",
+      "pos": "proper noun",
+      "rank": 4,
+      "token_diff": 1,
+      "x_id": "c18-01",
+      "x_tokens": 1,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [
+        "Evening Star",
+        "Morning Star"
+      ],
+      "ambiguity": "Low; usually refers to the planet.",
+      "audit": {
+        "id": "c18-01-y-05",
+        "missing_aliases": [
+          "Morning Star",
+          "Evening Star"
+        ],
+        "reason": "Venus is very familiar, and the definition is clear and accurate. It is a proper noun like X and is neither a synonym, alias, nor direct hypernym or hyponym of Sun.",
+        "verdict": "pass"
+      },
+      "category": "天体",
+      "clarity": "Very clear and specific.",
+      "concreteness": "Concrete and visible in the sky.",
+      "definition": "Venus is the planet that is second from the Sun.",
+      "dxy": 0.48639941215515137,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Very familiar.",
+      "generation_rank": 5,
+      "id": "c18-01-y-05",
+      "name": "Venus",
+      "pair_id": "c18-01-05",
+      "pos": "proper noun",
+      "rank": 6,
+      "token_diff": 1,
+      "x_id": "c18-01",
+      "x_tokens": 1,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [
+        "Ringed Planet"
+      ],
+      "ambiguity": "Low; usually refers to the planet.",
+      "audit": {
+        "id": "c18-01-y-06",
+        "missing_aliases": [
+          "Ringed Planet"
+        ],
+        "reason": "Saturn is very familiar, and the definition is clear and accurate. It is a proper noun like X and is neither a synonym, alias, nor direct hypernym or hyponym of Sun.",
+        "verdict": "pass"
+      },
+      "category": "天体",
+      "clarity": "Very clear and specific.",
+      "concreteness": "Concrete and observable through telescopes.",
+      "definition": "Saturn is a planet known for its prominent rings.",
+      "dxy": 0.6395658254623413,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": true,
+      "familiarity": "Very familiar.",
+      "generation_rank": 6,
+      "id": "c18-01-y-06",
+      "name": "Saturn",
+      "pair_id": "c18-01-06",
+      "pos": "proper noun",
+      "rank": 1,
+      "token_diff": 1,
+      "x_id": "c18-01",
+      "x_tokens": 1,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [
+        "North Star",
+        "Pole Star"
+      ],
+      "ambiguity": "Low; commonly known as the North Star.",
+      "audit": {
+        "id": "c18-01-y-07",
+        "missing_aliases": [],
+        "reason": "Polaris is familiar, and the definition is clear and specific; the supplied aliases are established names. It is a proper noun like X and is neither a synonym, alias, nor direct hypernym or hyponym of Sun.",
+        "verdict": "pass"
+      },
+      "category": "天体",
+      "clarity": "Clear and specific.",
+      "concreteness": "Concrete and visible in the night sky.",
+      "definition": "Polaris is the bright star nearest the north celestial pole.",
+      "dxy": 0.5328423976898193,
+      "eligible": false,
+      "excluded_reasons": [
+        "token_difference"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "Familiar.",
+      "generation_rank": 7,
+      "id": "c18-01-y-07",
+      "name": "Polaris",
+      "pair_id": "c18-01-07",
+      "pos": "proper noun",
+      "rank": null,
+      "token_diff": 2,
+      "x_id": "c18-01",
+      "x_tokens": 1,
+      "y_tokens": 3
+    },
+    {
+      "aliases": [
+        "1P/Halley",
+        "Comet Halley"
+      ],
+      "ambiguity": "Low; refers to a specific periodic comet.",
+      "audit": {
+        "id": "c18-01-y-08",
+        "missing_aliases": [
+          "1P/Halley"
+        ],
+        "reason": "Halley's Comet is familiar, and the definition is clear and accurate. It is a proper noun like X and is neither a synonym, alias, nor direct hypernym or hyponym of Sun.",
+        "verdict": "pass"
+      },
+      "category": "天体",
+      "clarity": "Clear and specific.",
+      "concreteness": "Concrete and observable during its appearances.",
+      "definition": "Halley's Comet is a comet that returns to Earth's vicinity about every seventy-six years.",
+      "dxy": 0.691004753112793,
+      "eligible": false,
+      "excluded_reasons": [
+        "token_difference"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "Familiar.",
+      "generation_rank": 8,
+      "id": "c18-01-y-08",
+      "name": "Halley's Comet",
+      "pair_id": "c18-01-08",
+      "pos": "proper noun",
+      "rank": null,
+      "token_diff": 3,
+      "x_id": "c18-01",
+      "x_tokens": 1,
+      "y_tokens": 4
+    },
+    {
+      "aliases": [
+        "Milky Way Galaxy"
+      ],
+      "ambiguity": "Low; usually refers to our galaxy.",
+      "audit": {
+        "id": "c18-01-y-09",
+        "missing_aliases": [
+          "Milky Way Galaxy"
+        ],
+        "reason": "The Milky Way is very familiar, and the definition is clear and accurate. It is a proper noun like X and is neither a synonym, alias, nor direct hypernym or hyponym of Sun.",
+        "verdict": "pass"
+      },
+      "category": "天体",
+      "clarity": "Very clear and specific.",
+      "concreteness": "Concrete, though visible only as a distant band of light.",
+      "definition": "The Milky Way is the galaxy that contains our solar system.",
+      "dxy": 0.4578261971473694,
+      "eligible": false,
+      "excluded_reasons": [
+        "token_difference"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "Very familiar.",
+      "generation_rank": 9,
+      "id": "c18-01-y-09",
+      "name": "Milky Way",
+      "pair_id": "c18-01-09",
+      "pos": "proper noun",
+      "rank": null,
+      "token_diff": 2,
+      "x_id": "c18-01",
+      "x_tokens": 1,
+      "y_tokens": 3
+    },
+    {
+      "aliases": [
+        "M42",
+        "Messier 42"
+      ],
+      "ambiguity": "Low; refers to a specific nebula in Orion.",
+      "audit": {
+        "id": "c18-01-y-10",
+        "missing_aliases": [
+          "M42",
+          "Messier 42"
+        ],
+        "reason": "The Orion Nebula is somewhat familiar; its definition is clear and accurate. It is a proper noun like X and is neither a synonym, alias, nor direct hypernym or hyponym of Sun.",
+        "verdict": "pass"
+      },
+      "category": "天体",
+      "clarity": "Clear and specific.",
+      "concreteness": "Concrete and observable through telescopes.",
+      "definition": "The Orion Nebula is a cloud of gas and dust where stars are forming.",
+      "dxy": 0.5761795043945312,
+      "eligible": false,
+      "excluded_reasons": [
+        "token_difference"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "Somewhat familiar.",
+      "generation_rank": 10,
+      "id": "c18-01-y-10",
+      "name": "Orion Nebula",
+      "pair_id": "c18-01-10",
+      "pos": "proper noun",
+      "rank": null,
+      "token_diff": 3,
+      "x_id": "c18-01",
+      "x_tokens": 1,
+      "y_tokens": 4
+    },
+    {
+      "aliases": [
+        "minor planet",
+        "planetoid"
+      ],
+      "ambiguity": "Low; refers to a type of small rocky body in space.",
+      "audit": {
+        "id": "c18-01-y-11",
+        "missing_aliases": [
+          "minor planet",
+          "planetoid"
+        ],
+        "reason": "The definition is clear and broadly accurate, but asteroid is a common noun, not a proper noun like X.",
+        "verdict": "fail"
+      },
+      "category": "天体",
+      "clarity": "Very clear and specific.",
+      "concreteness": "Concrete, though usually observed through instruments.",
+      "definition": "An asteroid is a small rocky body that orbits the Sun.",
+      "dxy": 0.4951150417327881,
+      "eligible": false,
+      "excluded_reasons": [
+        "concept_audit_fail",
+        "part_of_speech"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "Very familiar.",
+      "generation_rank": 11,
+      "id": "c18-01-y-11",
+      "name": "asteroid",
+      "pair_id": "c18-01-11",
+      "pos": "common noun",
+      "rank": null,
+      "token_diff": 1,
+      "x_id": "c18-01",
+      "x_tokens": 1,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Low; usually refers to an icy object in space.",
+      "audit": {
+        "id": "c18-01-y-12",
+        "missing_aliases": [],
+        "reason": "The definition is clear and broadly accurate, but comet is a common noun, not a proper noun like X.",
+        "verdict": "fail"
+      },
+      "category": "天体",
+      "clarity": "Clear and specific.",
+      "concreteness": "Concrete, though not always directly visible.",
+      "definition": "A comet is an icy body that travels around the Sun and can form a glowing tail.",
+      "dxy": 0.5423395037651062,
+      "eligible": false,
+      "excluded_reasons": [
+        "concept_audit_fail",
+        "part_of_speech"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "Very familiar.",
+      "generation_rank": 12,
+      "id": "c18-01-y-12",
+      "name": "comet",
+      "pair_id": "c18-01-12",
+      "pos": "common noun",
+      "rank": null,
+      "token_diff": 1,
+      "x_id": "c18-01",
+      "x_tokens": 1,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Low; refers to a well-defined class of astronomical bodies.",
+      "audit": {
+        "id": "c18-01-y-13",
+        "missing_aliases": [],
+        "reason": "Planet is extremely familiar, but it is a common noun, not a proper noun like X. The definition is also broad enough to include some bodies that are not classified as planets under standard astronomical criteria.",
+        "verdict": "fail"
+      },
+      "category": "天体",
+      "clarity": "Very clear and specific.",
+      "concreteness": "Concrete and observable.",
+      "definition": "A planet is a large rounded body that orbits a star.",
+      "dxy": 0.44326120615005493,
+      "eligible": false,
+      "excluded_reasons": [
+        "concept_audit_fail",
+        "part_of_speech"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "Extremely familiar.",
+      "generation_rank": 13,
+      "id": "c18-01-y-13",
+      "name": "planet",
+      "pair_id": "c18-01-13",
+      "pos": "common noun",
+      "rank": null,
+      "token_diff": 0,
+      "x_id": "c18-01",
+      "x_tokens": 1,
+      "y_tokens": 1
+    },
+    {
+      "aliases": [
+        "scope"
+      ],
+      "ambiguity": "Low; usually refers to an optical viewing instrument.",
+      "audit": {
+        "id": "c18-01-y-14",
+        "missing_aliases": [
+          "scope"
+        ],
+        "reason": "Telescope is very familiar, but it is a common noun, not a proper noun like X. The definition is oversimplified: telescopes gather or magnify light from distant objects rather than literally making them closer.",
+        "verdict": "fail"
+      },
+      "category": "天体",
+      "clarity": "Very clear and specific.",
+      "concreteness": "Highly concrete and directly observable.",
+      "definition": "A telescope is an instrument that makes distant objects appear closer.",
+      "dxy": 0.6006988883018494,
+      "eligible": false,
+      "excluded_reasons": [
+        "concept_audit_fail",
+        "part_of_speech"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "Very familiar.",
+      "generation_rank": 14,
+      "id": "c18-01-y-14",
+      "name": "telescope",
+      "pair_id": "c18-01-14",
+      "pos": "common noun",
+      "rank": null,
+      "token_diff": 1,
+      "x_id": "c18-01",
+      "x_tokens": 1,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Low; usually refers to the colored arc seen in the sky.",
+      "audit": {
+        "id": "c18-01-y-15",
+        "missing_aliases": [],
+        "reason": "Rainbow is extremely familiar and the definition is clear, but it is a common noun, not a proper noun like X.",
+        "verdict": "fail"
+      },
+      "category": "天体",
+      "clarity": "Very clear and specific.",
+      "concreteness": "Directly observable but fleeting.",
+      "definition": "A rainbow is an arc of colors formed when light is refracted and reflected in water droplets.",
+      "dxy": 0.7902311086654663,
+      "eligible": false,
+      "excluded_reasons": [
+        "concept_audit_fail",
+        "part_of_speech"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "Extremely familiar.",
+      "generation_rank": 15,
+      "id": "c18-01-y-15",
+      "name": "rainbow",
+      "pair_id": "c18-01-15",
+      "pos": "common noun",
+      "rank": null,
+      "token_diff": 1,
+      "x_id": "c18-01",
+      "x_tokens": 1,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Low; usually refers to a mass in the atmosphere.",
+      "audit": {
+        "id": "c18-01-y-16",
+        "missing_aliases": [],
+        "reason": "Cloud is extremely familiar and the definition is clear and accurate, but it is a common noun, not a proper noun like X.",
+        "verdict": "fail"
+      },
+      "category": "天体",
+      "clarity": "Very clear and specific.",
+      "concreteness": "Highly concrete and directly observable.",
+      "definition": "A cloud is a visible mass of tiny water droplets or ice crystals in the sky.",
+      "dxy": 0.6707251667976379,
+      "eligible": false,
+      "excluded_reasons": [
+        "concept_audit_fail",
+        "part_of_speech"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "Extremely familiar.",
+      "generation_rank": 16,
+      "id": "c18-01-y-16",
+      "name": "cloud",
+      "pair_id": "c18-01-16",
+      "pos": "common noun",
+      "rank": null,
+      "token_diff": 0,
+      "x_id": "c18-01",
+      "x_tokens": 1,
+      "y_tokens": 1
+    },
+    {
+      "aliases": [
+        "sea"
+      ],
+      "ambiguity": "Low; refers to one of Earth's large bodies of salt water.",
+      "audit": {
+        "id": "c18-01-y-17",
+        "missing_aliases": [
+          "sea"
+        ],
+        "reason": "Ocean is extremely familiar and the definition is clear and broadly accurate, but it is a common noun, not a proper noun like X.",
+        "verdict": "fail"
+      },
+      "category": "天体",
+      "clarity": "Very clear and specific.",
+      "concreteness": "Highly concrete and directly observable.",
+      "definition": "An ocean is a vast body of salt water covering much of Earth's surface.",
+      "dxy": 0.6979310512542725,
+      "eligible": false,
+      "excluded_reasons": [
+        "concept_audit_fail",
+        "part_of_speech"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "Extremely familiar.",
+      "generation_rank": 17,
+      "id": "c18-01-y-17",
+      "name": "ocean",
+      "pair_id": "c18-01-17",
+      "pos": "common noun",
+      "rank": null,
+      "token_diff": 1,
+      "x_id": "c18-01",
+      "x_tokens": 1,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Low; usually refers to a prominent landform.",
+      "audit": {
+        "id": "c18-01-y-18",
+        "missing_aliases": [],
+        "reason": "Mountain is extremely familiar and the definition is clear and broadly accurate, but it is a common noun, not a proper noun like X.",
+        "verdict": "fail"
+      },
+      "category": "天体",
+      "clarity": "Very clear and specific.",
+      "concreteness": "Highly concrete and directly observable.",
+      "definition": "A mountain is a large natural elevation of Earth's surface.",
+      "dxy": 0.7737143039703369,
+      "eligible": false,
+      "excluded_reasons": [
+        "concept_audit_fail",
+        "part_of_speech"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "Extremely familiar.",
+      "generation_rank": 18,
+      "id": "c18-01-y-18",
+      "name": "mountain",
+      "pair_id": "c18-01-18",
+      "pos": "common noun",
+      "rank": null,
+      "token_diff": 1,
+      "x_id": "c18-01",
+      "x_tokens": 1,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Low; refers to a geological opening or landform.",
+      "audit": {
+        "id": "c18-01-y-19",
+        "missing_aliases": [],
+        "reason": "Volcano is very familiar and the definition is clear and broadly accurate, but it is a common noun, not a proper noun like X.",
+        "verdict": "fail"
+      },
+      "category": "天体",
+      "clarity": "Clear and specific.",
+      "concreteness": "Highly concrete and directly observable.",
+      "definition": "A volcano is an opening in Earth's crust through which molten rock and gases can escape.",
+      "dxy": 0.7514444589614868,
+      "eligible": false,
+      "excluded_reasons": [
+        "concept_audit_fail",
+        "part_of_speech"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "Very familiar.",
+      "generation_rank": 19,
+      "id": "c18-01-y-19",
+      "name": "volcano",
+      "pair_id": "c18-01-19",
+      "pos": "common noun",
+      "rank": null,
+      "token_diff": 1,
+      "x_id": "c18-01",
+      "x_tokens": 1,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Low; usually refers to a wax light with a wick.",
+      "audit": {
+        "id": "c18-01-y-20",
+        "missing_aliases": [],
+        "reason": "Candle is extremely familiar, but it is a common noun, not a proper noun like X. The definition is overly narrow because candles need not be cylindrical.",
+        "verdict": "fail"
+      },
+      "category": "天体",
+      "clarity": "Very clear and specific.",
+      "concreteness": "Highly concrete and directly observable.",
+      "definition": "A candle is a cylinder of wax with a wick that burns to provide light.",
+      "dxy": 0.7293694019317627,
+      "eligible": false,
+      "excluded_reasons": [
+        "concept_audit_fail",
+        "part_of_speech"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "Extremely familiar.",
+      "generation_rank": 20,
+      "id": "c18-01-y-20",
+      "name": "candle",
+      "pair_id": "c18-01-20",
+      "pos": "common noun",
+      "rank": null,
+      "token_diff": 1,
+      "x_id": "c18-01",
+      "x_tokens": 1,
+      "y_tokens": 2
+    }
+  ]
+}
