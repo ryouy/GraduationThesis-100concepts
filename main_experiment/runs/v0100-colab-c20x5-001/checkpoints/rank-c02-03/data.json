@@ -1,0 +1,710 @@
+{
+  "models": {
+    "api": {
+      "model": "gpt-6-luna",
+      "reasoning_effort": "medium",
+      "temperature": null
+    },
+    "embedding": {
+      "id": "sentence-transformers/all-mpnet-base-v2",
+      "revision": "e8c3b32edf5434bc2275fc9bab85f82640a19130"
+    },
+    "models": {
+      "0.5B": {
+        "hidden_size": 896,
+        "id": "Qwen/Qwen2.5-0.5B-Instruct",
+        "layers": 24,
+        "revision": "7ae557604adf67be50417f59c2c2f167def9a775"
+      },
+      "1.5B": {
+        "id": "Qwen/Qwen2.5-1.5B-Instruct",
+        "revision": null
+      },
+      "3B": {
+        "id": "Qwen/Qwen2.5-3B-Instruct",
+        "revision": null
+      },
+      "7B": {
+        "id": "Qwen/Qwen2.5-7B-Instruct",
+        "revision": null
+      }
+    },
+    "primary": "0.5B"
+  },
+  "x": {
+    "aliases": [],
+    "ambiguity": "Low; clearly refers to a marine mammal.",
+    "audit": {
+      "id": "c02-03",
+      "missing_aliases": [],
+      "reason": "Dolphin is a familiar noun, but the definition overgeneralizes: not all dolphins have a long snout. The intended animal is otherwise clear.",
+      "verdict": "fail"
+    },
+    "category": "海洋動物",
+    "clarity": "Very clear.",
+    "concreteness": "High; a visible animal.",
+    "definition": "A dolphin is an intelligent marine mammal with a streamlined body and a long snout.",
+    "excluded_reasons": [
+      "concept_audit_fail"
+    ],
+    "familiarity": "Very familiar.",
+    "generation_rank": 3,
+    "id": "c02-03",
+    "name": "dolphin",
+    "pos": "noun"
+  },
+  "y_candidates": [
+    {
+      "aliases": [],
+      "ambiguity": "Low; clearly refers to a marine mammal.",
+      "audit": {
+        "id": "c02-03-y-01",
+        "missing_aliases": [],
+        "reason": "Porpoise is a familiar noun, and the definition accurately describes it. It is a separate kind of cetacean, not a synonym, alias, or direct hypernym or hyponym of dolphin.",
+        "verdict": "pass"
+      },
+      "category": "海洋動物",
+      "clarity": "Clear.",
+      "concreteness": "High; a visible animal.",
+      "definition": "A porpoise is a small marine mammal with a rounded snout and a sturdy body.",
+      "dxy": 0.39982783794403076,
+      "eligible": false,
+      "excluded_reasons": [
+        "X_ineligible"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "Familiar to many people.",
+      "generation_rank": 1,
+      "id": "c02-03-y-01",
+      "name": "porpoise",
+      "pair_id": "c02-03-01",
+      "pos": "noun",
+      "rank": null,
+      "token_diff": 0,
+      "x_id": "c02-03",
+      "x_tokens": 3,
+      "y_tokens": 3
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Low; clearly refers to a fish.",
+      "audit": {
+        "id": "c02-03-y-02",
+        "missing_aliases": [],
+        "reason": "Shark is a very familiar noun, but the definition wrongly implies sharks are large; some species are quite small. It is not a synonym, alias, or direct hypernym or hyponym of dolphin.",
+        "verdict": "fail"
+      },
+      "category": "海洋動物",
+      "clarity": "Very clear.",
+      "concreteness": "High; a visible animal.",
+      "definition": "A shark is a large fish with a cartilaginous skeleton and rows of sharp teeth.",
+      "dxy": 0.4973260164260864,
+      "eligible": false,
+      "excluded_reasons": [
+        "concept_audit_fail",
+        "X_ineligible"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "Very familiar.",
+      "generation_rank": 2,
+      "id": "c02-03-y-02",
+      "name": "shark",
+      "pair_id": "c02-03-02",
+      "pos": "noun",
+      "rank": null,
+      "token_diff": 1,
+      "x_id": "c02-03",
+      "x_tokens": 3,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Moderate; it can also refer to a closure or official mark.",
+      "audit": {
+        "id": "c02-03-y-03",
+        "missing_aliases": [],
+        "reason": "Seal is a familiar noun. The definition is clear and broadly accurate for seals; its other common senses are readily resolved by the animal context. It is not a synonym, alias, or direct hypernym or hyponym of dolphin.",
+        "verdict": "pass"
+      },
+      "category": "海洋動物",
+      "clarity": "Clear in an animal context.",
+      "concreteness": "High; a visible animal.",
+      "definition": "A seal is a marine mammal with flippers and a thick layer of blubber.",
+      "dxy": 0.3765028715133667,
+      "eligible": false,
+      "excluded_reasons": [
+        "X_ineligible"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "Very familiar.",
+      "generation_rank": 3,
+      "id": "c02-03-y-03",
+      "name": "seal",
+      "pair_id": "c02-03-03",
+      "pos": "noun",
+      "rank": null,
+      "token_diff": 1,
+      "x_id": "c02-03",
+      "x_tokens": 3,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Low; clearly refers to a marine mammal.",
+      "audit": {
+        "id": "c02-03-y-04",
+        "missing_aliases": [],
+        "reason": "Sea lion is a familiar noun, and the definition accurately identifies a sea lion by its external ear flaps and flippers. It is not a synonym, alias, or direct hypernym or hyponym of dolphin.",
+        "verdict": "pass"
+      },
+      "category": "海洋動物",
+      "clarity": "Clear.",
+      "concreteness": "High; a visible animal.",
+      "definition": "A sea lion is a marine mammal with external ear flaps and strong flippers.",
+      "dxy": 0.4588301181793213,
+      "eligible": false,
+      "excluded_reasons": [
+        "X_ineligible"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "Familiar to many people.",
+      "generation_rank": 4,
+      "id": "c02-03-y-04",
+      "name": "sea lion",
+      "pair_id": "c02-03-04",
+      "pos": "noun",
+      "rank": null,
+      "token_diff": 1,
+      "x_id": "c02-03",
+      "x_tokens": 3,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [
+        "sea cow"
+      ],
+      "ambiguity": "Low; clearly refers to an aquatic animal.",
+      "audit": {
+        "id": "c02-03-y-05",
+        "missing_aliases": [
+          "sea cow"
+        ],
+        "reason": "Manatee is a recognizable noun, and the definition is clear and accurate. It is not a synonym, alias, or direct hypernym or hyponym of dolphin.",
+        "verdict": "pass"
+      },
+      "category": "海洋動物",
+      "clarity": "Clear.",
+      "concreteness": "High; a visible animal.",
+      "definition": "A manatee is a large, slow-moving aquatic mammal that eats plants.",
+      "dxy": 0.5578835010528564,
+      "eligible": false,
+      "excluded_reasons": [
+        "X_ineligible"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "Somewhat familiar.",
+      "generation_rank": 5,
+      "id": "c02-03-y-05",
+      "name": "manatee",
+      "pair_id": "c02-03-05",
+      "pos": "noun",
+      "rank": null,
+      "token_diff": 1,
+      "x_id": "c02-03",
+      "x_tokens": 3,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [
+        "marine turtle"
+      ],
+      "ambiguity": "Low; clearly refers to a marine reptile.",
+      "audit": {
+        "id": "c02-03-y-06",
+        "missing_aliases": [
+          "marine turtle"
+        ],
+        "reason": "Sea turtle is a familiar noun, and the definition is clear and accurate. It is not a synonym, alias, or direct hypernym or hyponym of dolphin.",
+        "verdict": "pass"
+      },
+      "category": "海洋動物",
+      "clarity": "Very clear.",
+      "concreteness": "High; a visible animal.",
+      "definition": "A sea turtle is a marine reptile with a shell and flippers.",
+      "dxy": 0.46963953971862793,
+      "eligible": false,
+      "excluded_reasons": [
+        "X_ineligible"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "Very familiar.",
+      "generation_rank": 6,
+      "id": "c02-03-y-06",
+      "name": "sea turtle",
+      "pair_id": "c02-03-06",
+      "pos": "noun",
+      "rank": null,
+      "token_diff": 1,
+      "x_id": "c02-03",
+      "x_tokens": 3,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Low; clearly refers to a bird.",
+      "audit": {
+        "id": "c02-03-y-07",
+        "missing_aliases": [],
+        "reason": "Penguin is a very familiar noun, and the definition accurately describes this flightless seabird. It is not a synonym, alias, or direct hypernym or hyponym of dolphin.",
+        "verdict": "pass"
+      },
+      "category": "海洋動物",
+      "clarity": "Very clear.",
+      "concreteness": "High; a visible animal.",
+      "definition": "A penguin is a flightless seabird that swims using its wings as flippers.",
+      "dxy": 0.5274025201797485,
+      "eligible": false,
+      "excluded_reasons": [
+        "X_ineligible"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "Very familiar.",
+      "generation_rank": 7,
+      "id": "c02-03-y-07",
+      "name": "penguin",
+      "pair_id": "c02-03-07",
+      "pos": "noun",
+      "rank": null,
+      "token_diff": 1,
+      "x_id": "c02-03",
+      "x_tokens": 3,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Low; clearly refers to a sea animal.",
+      "audit": {
+        "id": "c02-03-y-08",
+        "missing_aliases": [],
+        "reason": "Octopus is a very familiar noun, and the definition accurately describes its eight arms and soft body. It is not a synonym, alias, or direct hypernym or hyponym of dolphin.",
+        "verdict": "pass"
+      },
+      "category": "海洋動物",
+      "clarity": "Very clear.",
+      "concreteness": "High; a visible animal.",
+      "definition": "An octopus is a sea animal with eight arms and a soft body.",
+      "dxy": 0.4755284786224365,
+      "eligible": false,
+      "excluded_reasons": [
+        "X_ineligible"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "Very familiar.",
+      "generation_rank": 8,
+      "id": "c02-03-y-08",
+      "name": "octopus",
+      "pair_id": "c02-03-08",
+      "pos": "noun",
+      "rank": null,
+      "token_diff": 1,
+      "x_id": "c02-03",
+      "x_tokens": 3,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Low; clearly refers to a sea animal.",
+      "audit": {
+        "id": "c02-03-y-09",
+        "missing_aliases": [],
+        "reason": "Squid is a familiar noun, and the definition is clear and broadly accurate. It is not a synonym, alias, or direct hypernym or hyponym of dolphin.",
+        "verdict": "pass"
+      },
+      "category": "海洋動物",
+      "clarity": "Clear.",
+      "concreteness": "High; a visible animal.",
+      "definition": "A squid is a sea animal with a long body, large eyes, and several arms.",
+      "dxy": 0.4656416177749634,
+      "eligible": false,
+      "excluded_reasons": [
+        "X_ineligible"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "Familiar to many people.",
+      "generation_rank": 9,
+      "id": "c02-03-y-09",
+      "name": "squid",
+      "pair_id": "c02-03-09",
+      "pos": "noun",
+      "rank": null,
+      "token_diff": 1,
+      "x_id": "c02-03",
+      "x_tokens": 3,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [
+        "jelly",
+        "sea jelly"
+      ],
+      "ambiguity": "Low; clearly refers to a sea animal.",
+      "audit": {
+        "id": "c02-03-y-10",
+        "missing_aliases": [
+          "sea jelly"
+        ],
+        "reason": "Jellyfish is a very familiar noun, and the definition is clear and broadly accurate. It is not a synonym, alias, or direct hypernym or hyponym of dolphin.",
+        "verdict": "pass"
+      },
+      "category": "海洋動物",
+      "clarity": "Very clear.",
+      "concreteness": "High; a visible animal.",
+      "definition": "A jellyfish is a soft-bodied sea animal with tentacles that may sting.",
+      "dxy": 0.5611875057220459,
+      "eligible": false,
+      "excluded_reasons": [
+        "X_ineligible"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "Very familiar.",
+      "generation_rank": 10,
+      "id": "c02-03-y-10",
+      "name": "jellyfish",
+      "pair_id": "c02-03-10",
+      "pos": "noun",
+      "rank": null,
+      "token_diff": 0,
+      "x_id": "c02-03",
+      "x_tokens": 3,
+      "y_tokens": 3
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Moderate; it can also refer to a person or a mechanical device.",
+      "audit": {
+        "id": "c02-03-y-11",
+        "missing_aliases": [],
+        "reason": "Crab is a very familiar noun, and the definition gives a clear, broadly accurate description. Its other senses are readily resolved by the animal context. It is not a synonym, alias, or direct hypernym or hyponym of dolphin.",
+        "verdict": "pass"
+      },
+      "category": "海洋動物",
+      "clarity": "Clear in an animal context.",
+      "concreteness": "High; a visible animal.",
+      "definition": "A crab is a crustacean with a broad shell, two claws, and ten legs.",
+      "dxy": 0.6598259806632996,
+      "eligible": false,
+      "excluded_reasons": [
+        "X_ineligible"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "Very familiar.",
+      "generation_rank": 11,
+      "id": "c02-03-y-11",
+      "name": "crab",
+      "pair_id": "c02-03-11",
+      "pos": "noun",
+      "rank": null,
+      "token_diff": 1,
+      "x_id": "c02-03",
+      "x_tokens": 3,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Moderate; it can also name a pinkish color.",
+      "audit": {
+        "id": "c02-03-y-12",
+        "missing_aliases": [],
+        "reason": "Salmon is a very familiar noun, and the definition accurately describes the migratory pattern common to salmon. Its color sense is distinct and does not make the animal definition unclear. It is not a synonym, alias, or direct hypernym or hyponym of dolphin.",
+        "verdict": "pass"
+      },
+      "category": "海洋動物",
+      "clarity": "Clear in an animal context.",
+      "concreteness": "High; a visible animal.",
+      "definition": "A salmon is a large fish that often migrates from the sea to freshwater to spawn.",
+      "dxy": 0.6532283425331116,
+      "eligible": false,
+      "excluded_reasons": [
+        "X_ineligible"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "Very familiar.",
+      "generation_rank": 12,
+      "id": "c02-03-y-12",
+      "name": "salmon",
+      "pair_id": "c02-03-12",
+      "pos": "noun",
+      "rank": null,
+      "token_diff": 1,
+      "x_id": "c02-03",
+      "x_tokens": 3,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [
+        "sea horse"
+      ],
+      "ambiguity": "Low; clearly refers to a fish.",
+      "audit": {
+        "id": "c02-03-y-13",
+        "missing_aliases": [
+          "sea horse"
+        ],
+        "reason": "Seahorse is a familiar noun, and the definition accurately describes its shape and curled tail. It is not a synonym, alias, or direct hypernym or hyponym of dolphin.",
+        "verdict": "pass"
+      },
+      "category": "海洋動物",
+      "clarity": "Very clear.",
+      "concreteness": "High; a visible animal.",
+      "definition": "A seahorse is a small fish with an upright body and a curled tail.",
+      "dxy": 0.5230655074119568,
+      "eligible": false,
+      "excluded_reasons": [
+        "X_ineligible"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "Familiar to many people.",
+      "generation_rank": 13,
+      "id": "c02-03-y-13",
+      "name": "seahorse",
+      "pair_id": "c02-03-13",
+      "pos": "noun",
+      "rank": null,
+      "token_diff": 0,
+      "x_id": "c02-03",
+      "x_tokens": 3,
+      "y_tokens": 3
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Moderate; it can also refer to sports equipment.",
+      "audit": {
+        "id": "c02-03-y-14",
+        "missing_aliases": [],
+        "reason": "Bat is a very familiar noun, and the definition accurately describes its wings. Its other senses are distinct and do not make the animal definition unclear. It is not a synonym, alias, or direct hypernym or hyponym of dolphin.",
+        "verdict": "pass"
+      },
+      "category": "海洋動物",
+      "clarity": "Clear in an animal context.",
+      "concreteness": "High; a visible animal.",
+      "definition": "A bat is a flying mammal with wings formed from skin stretched over long fingers.",
+      "dxy": 0.6332743167877197,
+      "eligible": false,
+      "excluded_reasons": [
+        "X_ineligible",
+        "token_difference"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "Very familiar.",
+      "generation_rank": 14,
+      "id": "c02-03-y-14",
+      "name": "bat",
+      "pair_id": "c02-03-14",
+      "pos": "noun",
+      "rank": null,
+      "token_diff": 2,
+      "x_id": "c02-03",
+      "x_tokens": 3,
+      "y_tokens": 1
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Low; clearly refers to an animal.",
+      "audit": {
+        "id": "c02-03-y-15",
+        "missing_aliases": [],
+        "reason": "Elephant is a very familiar noun, but the definition wrongly implies that elephants generally have long tusks; many, including many female elephants, do not. It is not a synonym, alias, or direct hypernym or hyponym of dolphin.",
+        "verdict": "fail"
+      },
+      "category": "海洋動物",
+      "clarity": "Very clear.",
+      "concreteness": "High; a visible animal.",
+      "definition": "An elephant is a very large mammal with a trunk and long tusks.",
+      "dxy": 0.5147346258163452,
+      "eligible": false,
+      "excluded_reasons": [
+        "concept_audit_fail",
+        "X_ineligible"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "Very familiar.",
+      "generation_rank": 15,
+      "id": "c02-03-y-15",
+      "name": "elephant",
+      "pair_id": "c02-03-15",
+      "pos": "noun",
+      "rank": null,
+      "token_diff": 1,
+      "x_id": "c02-03",
+      "x_tokens": 3,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Low; clearly refers to an animal.",
+      "audit": {
+        "id": "c02-03-y-16",
+        "missing_aliases": [],
+        "reason": "Dog is an extremely familiar noun, and the definition is clear and accurate. It is not a synonym, alias, or direct hypernym or hyponym of dolphin.",
+        "verdict": "pass"
+      },
+      "category": "海洋動物",
+      "clarity": "Very clear.",
+      "concreteness": "High; a visible animal.",
+      "definition": "A dog is a domesticated mammal often kept as a companion or working animal.",
+      "dxy": 0.5993384122848511,
+      "eligible": false,
+      "excluded_reasons": [
+        "X_ineligible",
+        "token_difference"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "Extremely familiar.",
+      "generation_rank": 16,
+      "id": "c02-03-y-16",
+      "name": "dog",
+      "pair_id": "c02-03-16",
+      "pos": "noun",
+      "rank": null,
+      "token_diff": 2,
+      "x_id": "c02-03",
+      "x_tokens": 3,
+      "y_tokens": 1
+    },
+    {
+      "aliases": [
+        "hippo"
+      ],
+      "ambiguity": "Low; clearly refers to an animal.",
+      "audit": {
+        "id": "c02-03-y-17",
+        "missing_aliases": [],
+        "reason": "Hippopotamus is a very familiar noun, and the definition is clear and accurate. The supplied alias hippo is an obvious alternate name. It is not a synonym, alias, or direct hypernym or hyponym of dolphin.",
+        "verdict": "pass"
+      },
+      "category": "海洋動物",
+      "clarity": "Very clear.",
+      "concreteness": "High; a visible animal.",
+      "definition": "A hippopotamus is a large African mammal that spends much of its time in water.",
+      "dxy": 0.5235927104949951,
+      "eligible": false,
+      "excluded_reasons": [
+        "X_ineligible"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "Very familiar.",
+      "generation_rank": 17,
+      "id": "c02-03-y-17",
+      "name": "hippopotamus",
+      "pair_id": "c02-03-17",
+      "pos": "noun",
+      "rank": null,
+      "token_diff": 1,
+      "x_id": "c02-03",
+      "x_tokens": 3,
+      "y_tokens": 4
+    },
+    {
+      "aliases": [
+        "sub"
+      ],
+      "ambiguity": "Low; clearly refers to an underwater vessel.",
+      "audit": {
+        "id": "c02-03-y-18",
+        "missing_aliases": [
+          "sub"
+        ],
+        "reason": "Submarine is a very familiar noun, and the definition is accurate. It is not a synonym, alias, or direct hypernym or hyponym of dolphin.",
+        "verdict": "pass"
+      },
+      "category": "海洋動物",
+      "clarity": "Very clear.",
+      "concreteness": "High; a physical object.",
+      "definition": "A submarine is a vessel designed to travel underwater.",
+      "dxy": 0.5698907375335693,
+      "eligible": false,
+      "excluded_reasons": [
+        "X_ineligible"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "Very familiar.",
+      "generation_rank": 18,
+      "id": "c02-03-y-18",
+      "name": "submarine",
+      "pair_id": "c02-03-18",
+      "pos": "noun",
+      "rank": null,
+      "token_diff": 1,
+      "x_id": "c02-03",
+      "x_tokens": 3,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Low; clearly refers to a type of boat.",
+      "audit": {
+        "id": "c02-03-y-19",
+        "missing_aliases": [],
+        "reason": "Canoe is a very familiar noun, and the definition is clear and accurate. It is not a synonym, alias, or direct hypernym or hyponym of dolphin.",
+        "verdict": "pass"
+      },
+      "category": "海洋動物",
+      "clarity": "Very clear.",
+      "concreteness": "High; a physical object.",
+      "definition": "A canoe is a narrow, lightweight boat propelled with a paddle.",
+      "dxy": 0.6988109350204468,
+      "eligible": false,
+      "excluded_reasons": [
+        "X_ineligible"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "Very familiar.",
+      "generation_rank": 19,
+      "id": "c02-03-y-19",
+      "name": "canoe",
+      "pair_id": "c02-03-19",
+      "pos": "noun",
+      "rank": null,
+      "token_diff": 1,
+      "x_id": "c02-03",
+      "x_tokens": 3,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [
+        "aeroplane",
+        "plane"
+      ],
+      "ambiguity": "Low; clearly refers to a flying vehicle.",
+      "audit": {
+        "id": "c02-03-y-20",
+        "missing_aliases": [
+          "plane"
+        ],
+        "reason": "Airplane is an extremely familiar noun, and the definition is clear and accurate. The supplied alias aeroplane is an obvious alternate name. It is not a synonym, alias, or direct hypernym or hyponym of dolphin.",
+        "verdict": "pass"
+      },
+      "category": "海洋動物",
+      "clarity": "Very clear.",
+      "concreteness": "High; a physical object.",
+      "definition": "An airplane is a powered vehicle with fixed wings that flies through the air.",
+      "dxy": 0.7956835031509399,
+      "eligible": false,
+      "excluded_reasons": [
+        "X_ineligible"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "Extremely familiar.",
+      "generation_rank": 20,
+      "id": "c02-03-y-20",
+      "name": "airplane",
+      "pair_id": "c02-03-20",
+      "pos": "noun",
+      "rank": null,
+      "token_diff": 1,
+      "x_id": "c02-03",
+      "x_tokens": 3,
+      "y_tokens": 2
+    }
+  ]
+}
