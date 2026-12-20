@@ -1,0 +1,737 @@
+{
+  "models": {
+    "api": {
+      "model": "gpt-6-luna",
+      "reasoning_effort": "medium",
+      "temperature": null
+    },
+    "embedding": {
+      "id": "sentence-transformers/all-mpnet-base-v2",
+      "revision": "e8c3b32edf5434bc2275fc9bab85f82640a19130"
+    },
+    "models": {
+      "0.5B": {
+        "hidden_size": 896,
+        "id": "Qwen/Qwen2.5-0.5B-Instruct",
+        "layers": 24,
+        "revision": "7ae557604adf67be50417f59c2c2f167def9a775"
+      },
+      "1.5B": {
+        "id": "Qwen/Qwen2.5-1.5B-Instruct",
+        "revision": null
+      },
+      "3B": {
+        "id": "Qwen/Qwen2.5-3B-Instruct",
+        "revision": null
+      },
+      "7B": {
+        "id": "Qwen/Qwen2.5-7B-Instruct",
+        "revision": null
+      }
+    },
+    "primary": "0.5B"
+  },
+  "x": {
+    "aliases": [
+      "television set",
+      "telly",
+      "TV"
+    ],
+    "ambiguity": "Low; commonly refers to the viewing device.",
+    "audit": {
+      "id": "c16-03",
+      "missing_aliases": [
+        "telly"
+      ],
+      "reason": "The definition is clear and accurate for the device sense; “TV” and “television set” are standard alternate names. The noun part of speech is correct.",
+      "verdict": "pass"
+    },
+    "category": "電子機器",
+    "clarity": "Clear and widely understood.",
+    "concreteness": "A concrete household device.",
+    "definition": "A television is an electronic device that displays video and plays sound.",
+    "excluded_reasons": [],
+    "familiarity": "Very familiar to most people.",
+    "generation_rank": 3,
+    "id": "c16-03",
+    "name": "television",
+    "pos": "noun"
+  },
+  "y_candidates": [
+    {
+      "aliases": [
+        "radio set",
+        "wireless"
+      ],
+      "ambiguity": "Low; commonly refers to an audio receiver.",
+      "audit": {
+        "id": "c16-03-y-01",
+        "missing_aliases": [
+          "wireless",
+          "radio set"
+        ],
+        "reason": "The definition is clear and accurate for the audio-receiver sense. The noun part of speech matches X, and this is not a synonym, alias, direct hypernym, or direct hyponym of X.",
+        "verdict": "pass"
+      },
+      "category": "電子機器",
+      "clarity": "Clear and widely understood.",
+      "concreteness": "A tangible electronic device.",
+      "definition": "A radio is a device that receives and plays audio broadcasts.",
+      "dxy": 0.4566599130630493,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Very familiar to most people.",
+      "generation_rank": 1,
+      "id": "c16-03-y-01",
+      "name": "radio",
+      "pair_id": "c16-03-01",
+      "pos": "noun",
+      "rank": 19,
+      "token_diff": 1,
+      "x_id": "c16-03",
+      "x_tokens": 2,
+      "y_tokens": 1
+    },
+    {
+      "aliases": [
+        "computer screen",
+        "display",
+        "monitor",
+        "screen"
+      ],
+      "ambiguity": "Low; commonly refers to a computer display.",
+      "audit": {
+        "id": "c16-03-y-02",
+        "missing_aliases": [
+          "display",
+          "screen"
+        ],
+        "reason": "The definition is clear and accurate. The noun part of speech matches X, and this is not a synonym, alias, direct hypernym, or direct hyponym of X.",
+        "verdict": "pass"
+      },
+      "category": "電子機器",
+      "clarity": "Clear and widely understood.",
+      "concreteness": "A tangible electronic device.",
+      "definition": "A computer monitor is a screen that displays visual output from a computer.",
+      "dxy": 0.4330053925514221,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Very familiar to most people.",
+      "generation_rank": 2,
+      "id": "c16-03-y-02",
+      "name": "computer monitor",
+      "pair_id": "c16-03-02",
+      "pos": "noun",
+      "rank": 13,
+      "token_diff": 0,
+      "x_id": "c16-03",
+      "x_tokens": 2,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [
+        "beamer",
+        "video projector"
+      ],
+      "ambiguity": "Moderate; the word can refer to several kinds of projectors.",
+      "audit": {
+        "id": "c16-03-y-03",
+        "missing_aliases": [
+          "beamer"
+        ],
+        "reason": "The definition is clear and accurate for the image-projecting device sense. The noun part of speech matches X, and this is not a synonym, alias, direct hypernym, or direct hyponym of X.",
+        "verdict": "pass"
+      },
+      "category": "電子機器",
+      "clarity": "Clear in an audiovisual context.",
+      "concreteness": "A tangible electronic device.",
+      "definition": "A projector is a device that casts images onto a surface.",
+      "dxy": 0.5426042675971985,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Familiar to many people.",
+      "generation_rank": 3,
+      "id": "c16-03-y-03",
+      "name": "projector",
+      "pair_id": "c16-03-03",
+      "pos": "noun",
+      "rank": 11,
+      "token_diff": 0,
+      "x_id": "c16-03",
+      "x_tokens": 2,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [
+        "loudspeaker",
+        "sound speaker"
+      ],
+      "ambiguity": "Moderate; it can also mean a person who speaks.",
+      "audit": {
+        "id": "c16-03-y-04",
+        "missing_aliases": [
+          "sound speaker"
+        ],
+        "reason": "The definition is clear and accurate for the audio-device sense. The noun part of speech matches X, and this is not a synonym, alias, direct hypernym, or direct hyponym of X.",
+        "verdict": "pass"
+      },
+      "category": "電子機器",
+      "clarity": "Clear when referring to audio equipment.",
+      "concreteness": "A tangible audio device.",
+      "definition": "A speaker is a device that converts electrical signals into sound.",
+      "dxy": 0.45241689682006836,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Very familiar to most people.",
+      "generation_rank": 4,
+      "id": "c16-03-y-04",
+      "name": "speaker",
+      "pair_id": "c16-03-04",
+      "pos": "noun",
+      "rank": 20,
+      "token_diff": 1,
+      "x_id": "c16-03",
+      "x_tokens": 2,
+      "y_tokens": 1
+    },
+    {
+      "aliases": [
+        "clicker",
+        "remote"
+      ],
+      "ambiguity": "Low; commonly refers to an electronic controller.",
+      "audit": {
+        "id": "c16-03-y-05",
+        "missing_aliases": [
+          "clicker"
+        ],
+        "reason": "The definition is clear and accurate. The noun part of speech matches X, and this is not a synonym, alias, direct hypernym, or direct hyponym of X.",
+        "verdict": "pass"
+      },
+      "category": "電子機器",
+      "clarity": "Clear and widely understood.",
+      "concreteness": "A tangible handheld device.",
+      "definition": "A remote control is a handheld device used to operate equipment from a distance.",
+      "dxy": 0.5872485637664795,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Very familiar to most people.",
+      "generation_rank": 5,
+      "id": "c16-03-y-05",
+      "name": "remote control",
+      "pair_id": "c16-03-05",
+      "pos": "noun",
+      "rank": 10,
+      "token_diff": 0,
+      "x_id": "c16-03",
+      "x_tokens": 2,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [
+        "game console",
+        "gaming console"
+      ],
+      "ambiguity": "Low; commonly refers to a gaming device.",
+      "audit": {
+        "id": "c16-03-y-06",
+        "missing_aliases": [
+          "gaming console"
+        ],
+        "reason": "The definition is clear and accurate. The noun part of speech matches X, and this is not a synonym, alias, direct hypernym, or direct hyponym of X.",
+        "verdict": "pass"
+      },
+      "category": "電子機器",
+      "clarity": "Clear and widely understood.",
+      "concreteness": "A tangible electronic device.",
+      "definition": "A video game console is an electronic device designed to play video games.",
+      "dxy": 0.4908621907234192,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Very familiar to many people.",
+      "generation_rank": 6,
+      "id": "c16-03-y-06",
+      "name": "video game console",
+      "pair_id": "c16-03-06",
+      "pos": "noun",
+      "rank": 18,
+      "token_diff": 1,
+      "x_id": "c16-03",
+      "x_tokens": 2,
+      "y_tokens": 3
+    },
+    {
+      "aliases": [
+        "DVD deck"
+      ],
+      "ambiguity": "Low; commonly refers to a disc-playing device.",
+      "audit": {
+        "id": "c16-03-y-07",
+        "missing_aliases": [],
+        "reason": "The definition is clear and accurate. The noun part of speech matches X, and this is not a synonym, alias, direct hypernym, or direct hyponym of X.",
+        "verdict": "pass"
+      },
+      "category": "電子機器",
+      "clarity": "Clear and widely understood.",
+      "concreteness": "A tangible electronic device.",
+      "definition": "A DVD player is a device that reads and plays video discs.",
+      "dxy": 0.44885343313217163,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Familiar to most people.",
+      "generation_rank": 7,
+      "id": "c16-03-y-07",
+      "name": "DVD player",
+      "pair_id": "c16-03-07",
+      "pos": "noun",
+      "rank": 12,
+      "token_diff": 0,
+      "x_id": "c16-03",
+      "x_tokens": 2,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [
+        "tablet computer"
+      ],
+      "ambiguity": "Moderate; the word can also refer to a pill or a slab.",
+      "audit": {
+        "id": "c16-03-y-08",
+        "missing_aliases": [],
+        "reason": "The definition is clear and accurate for the computing sense. The noun part of speech matches X, and this is not a synonym, alias, direct hypernym, or direct hyponym of X.",
+        "verdict": "pass"
+      },
+      "category": "電子機器",
+      "clarity": "Clear when referring to computing.",
+      "concreteness": "A tangible portable device.",
+      "definition": "A tablet is a portable computer with a touchscreen interface.",
+      "dxy": 0.5904183387756348,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Very familiar to most people.",
+      "generation_rank": 8,
+      "id": "c16-03-y-08",
+      "name": "tablet",
+      "pair_id": "c16-03-08",
+      "pos": "noun",
+      "rank": 14,
+      "token_diff": 1,
+      "x_id": "c16-03",
+      "x_tokens": 2,
+      "y_tokens": 1
+    },
+    {
+      "aliases": [
+        "cell phone",
+        "mobile phone",
+        "smart phone"
+      ],
+      "ambiguity": "Low; commonly refers to an advanced mobile phone.",
+      "audit": {
+        "id": "c16-03-y-09",
+        "missing_aliases": [
+          "mobile phone",
+          "cell phone"
+        ],
+        "reason": "The definition is clear and accurate. The noun part of speech matches X, and this is not a synonym, alias, direct hypernym, or direct hyponym of X.",
+        "verdict": "pass"
+      },
+      "category": "電子機器",
+      "clarity": "Clear and widely understood.",
+      "concreteness": "A tangible handheld device.",
+      "definition": "A smartphone is a mobile phone that runs applications and connects to the internet.",
+      "dxy": 0.5898141264915466,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Very familiar to most people.",
+      "generation_rank": 9,
+      "id": "c16-03-y-09",
+      "name": "smartphone",
+      "pair_id": "c16-03-09",
+      "pos": "noun",
+      "rank": 9,
+      "token_diff": 0,
+      "x_id": "c16-03",
+      "x_tokens": 2,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [
+        "digital camera",
+        "photo camera"
+      ],
+      "ambiguity": "Low; commonly refers to an image-recording device.",
+      "audit": {
+        "id": "c16-03-y-10",
+        "missing_aliases": [
+          "digital camera"
+        ],
+        "reason": "The definition is clear and accurate. The noun part of speech matches X, and this is not a synonym, alias, direct hypernym, or direct hyponym of X.",
+        "verdict": "pass"
+      },
+      "category": "電子機器",
+      "clarity": "Clear and widely understood.",
+      "concreteness": "A tangible device.",
+      "definition": "A camera is a device that records photographs or video.",
+      "dxy": 0.5427268743515015,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Very familiar to most people.",
+      "generation_rank": 10,
+      "id": "c16-03-y-10",
+      "name": "camera",
+      "pair_id": "c16-03-10",
+      "pos": "noun",
+      "rank": 17,
+      "token_diff": 1,
+      "x_id": "c16-03",
+      "x_tokens": 2,
+      "y_tokens": 1
+    },
+    {
+      "aliases": [
+        "router",
+        "Wi-Fi router",
+        "wireless router"
+      ],
+      "ambiguity": "Low; commonly refers to a home networking device.",
+      "audit": {
+        "id": "c16-03-y-11",
+        "missing_aliases": [
+          "router"
+        ],
+        "reason": "The definition is clear and accurate for a router connecting a local network with the internet. The noun part of speech matches X, and this is not a synonym, alias, direct hypernym, or direct hyponym of X.",
+        "verdict": "pass"
+      },
+      "category": "電子機器",
+      "clarity": "Clear and widely understood.",
+      "concreteness": "A tangible electronic device.",
+      "definition": "An internet router is a device that directs data between a local network and the internet.",
+      "dxy": 0.6556180715560913,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": true,
+      "familiarity": "Familiar to many people.",
+      "generation_rank": 11,
+      "id": "c16-03-y-11",
+      "name": "internet router",
+      "pair_id": "c16-03-11",
+      "pos": "noun",
+      "rank": 3,
+      "token_diff": 0,
+      "x_id": "c16-03",
+      "x_tokens": 2,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [
+        "timekeeper",
+        "timepiece"
+      ],
+      "ambiguity": "Low; commonly refers to an instrument for telling time.",
+      "audit": {
+        "id": "c16-03-y-12",
+        "missing_aliases": [
+          "timekeeper"
+        ],
+        "reason": "The definition is clear and accurate. The noun part of speech matches X, and this is not a synonym, alias, direct hypernym, or direct hyponym of X.",
+        "verdict": "pass"
+      },
+      "category": "電子機器",
+      "clarity": "Clear and widely understood.",
+      "concreteness": "A tangible household object.",
+      "definition": "A clock is a device that shows or measures the time of day.",
+      "dxy": 0.6911696195602417,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": true,
+      "familiarity": "Very familiar to most people.",
+      "generation_rank": 12,
+      "id": "c16-03-y-12",
+      "name": "clock",
+      "pair_id": "c16-03-12",
+      "pos": "noun",
+      "rank": 5,
+      "token_diff": 1,
+      "x_id": "c16-03",
+      "x_tokens": 2,
+      "y_tokens": 1
+    },
+    {
+      "aliases": [
+        "hi-fi",
+        "sound system",
+        "stereo system"
+      ],
+      "ambiguity": "Moderate; it can refer to a system or to stereophonic sound.",
+      "audit": {
+        "id": "c16-03-y-13",
+        "missing_aliases": [
+          "hi-fi",
+          "sound system"
+        ],
+        "reason": "The definition is clear and accurate for an audio system. The noun part of speech matches X, and this is not a synonym, alias, direct hypernym, or direct hyponym of X.",
+        "verdict": "pass"
+      },
+      "category": "電子機器",
+      "clarity": "Clear when referring to audio equipment.",
+      "concreteness": "A tangible audio system.",
+      "definition": "A stereo is an audio system that plays sound through multiple channels.",
+      "dxy": 0.5915126800537109,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Familiar to most people.",
+      "generation_rank": 13,
+      "id": "c16-03-y-13",
+      "name": "stereo",
+      "pair_id": "c16-03-13",
+      "pos": "noun",
+      "rank": 8,
+      "token_diff": 0,
+      "x_id": "c16-03",
+      "x_tokens": 2,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [
+        "fridge"
+      ],
+      "ambiguity": "Low; commonly refers to a household cooling appliance.",
+      "audit": {
+        "id": "c16-03-y-14",
+        "missing_aliases": [],
+        "reason": "The definition is clear and accurate. The noun part of speech matches X, and this is not a synonym, alias, direct hypernym, or direct hyponym of X.",
+        "verdict": "pass"
+      },
+      "category": "電子機器",
+      "clarity": "Clear and widely understood.",
+      "concreteness": "A tangible household appliance.",
+      "definition": "A refrigerator is an appliance that keeps food cold.",
+      "dxy": 0.6063529253005981,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Very familiar to most people.",
+      "generation_rank": 14,
+      "id": "c16-03-y-14",
+      "name": "refrigerator",
+      "pair_id": "c16-03-14",
+      "pos": "noun",
+      "rank": 7,
+      "token_diff": 1,
+      "x_id": "c16-03",
+      "x_tokens": 2,
+      "y_tokens": 3
+    },
+    {
+      "aliases": [
+        "microwave"
+      ],
+      "ambiguity": "Low; commonly refers to a kitchen appliance.",
+      "audit": {
+        "id": "c16-03-y-15",
+        "missing_aliases": [],
+        "reason": "The definition is clear and accurate. The noun part of speech matches X, and this is not a synonym, alias, direct hypernym, or direct hyponym of X.",
+        "verdict": "pass"
+      },
+      "category": "電子機器",
+      "clarity": "Clear and widely understood.",
+      "concreteness": "A tangible household appliance.",
+      "definition": "A microwave oven is an appliance that heats food using microwave energy.",
+      "dxy": 0.5650984048843384,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Very familiar to most people.",
+      "generation_rank": 15,
+      "id": "c16-03-y-15",
+      "name": "microwave oven",
+      "pair_id": "c16-03-15",
+      "pos": "noun",
+      "rank": 16,
+      "token_diff": 1,
+      "x_id": "c16-03",
+      "x_tokens": 2,
+      "y_tokens": 3
+    },
+    {
+      "aliases": [
+        "clothes washer",
+        "washer"
+      ],
+      "ambiguity": "Low; commonly refers to a clothes-cleaning appliance.",
+      "audit": {
+        "id": "c16-03-y-16",
+        "missing_aliases": [
+          "clothes washer"
+        ],
+        "reason": "The definition is clear and accurate. The noun part of speech matches X, and this is not a synonym, alias, direct hypernym, or direct hyponym of X.",
+        "verdict": "pass"
+      },
+      "category": "電子機器",
+      "clarity": "Clear and widely understood.",
+      "concreteness": "A tangible household appliance.",
+      "definition": "A washing machine is an appliance that cleans clothes with water and detergent.",
+      "dxy": 0.6601014137268066,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": true,
+      "familiarity": "Very familiar to most people.",
+      "generation_rank": 16,
+      "id": "c16-03-y-16",
+      "name": "washing machine",
+      "pair_id": "c16-03-16",
+      "pos": "noun",
+      "rank": 2,
+      "token_diff": 0,
+      "x_id": "c16-03",
+      "x_tokens": 2,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [
+        "light",
+        "light fixture"
+      ],
+      "ambiguity": "Moderate; it can refer to different kinds of light sources.",
+      "audit": {
+        "id": "c16-03-y-17",
+        "missing_aliases": [
+          "light fixture"
+        ],
+        "reason": "The definition is clear and accurate for the light-producing device sense. The noun part of speech matches X, and this is not a synonym, alias, direct hypernym, or direct hyponym of X.",
+        "verdict": "pass"
+      },
+      "category": "電子機器",
+      "clarity": "Clear and widely understood.",
+      "concreteness": "A tangible household object.",
+      "definition": "A lamp is a device that produces light.",
+      "dxy": 0.5697766542434692,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Very familiar to most people.",
+      "generation_rank": 17,
+      "id": "c16-03-y-17",
+      "name": "lamp",
+      "pair_id": "c16-03-17",
+      "pos": "noun",
+      "rank": 15,
+      "token_diff": 1,
+      "x_id": "c16-03",
+      "x_tokens": 2,
+      "y_tokens": 1
+    },
+    {
+      "aliases": [
+        "volume"
+      ],
+      "ambiguity": "Moderate; the word can also refer to a digital work or a record of information.",
+      "audit": {
+        "id": "c16-03-y-18",
+        "missing_aliases": [
+          "volume"
+        ],
+        "reason": "The definition is clear and accurate for a physical book. The noun part of speech matches X, and this is not a synonym, alias, direct hypernym, or direct hyponym of X.",
+        "verdict": "pass"
+      },
+      "category": "電子機器",
+      "clarity": "Clear in its printed-work sense.",
+      "concreteness": "A tangible reading object.",
+      "definition": "A book is a written or printed work bound in pages.",
+      "dxy": 0.7133220434188843,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": true,
+      "familiarity": "Very familiar to most people.",
+      "generation_rank": 18,
+      "id": "c16-03-y-18",
+      "name": "book",
+      "pair_id": "c16-03-18",
+      "pos": "noun",
+      "rank": 4,
+      "token_diff": 1,
+      "x_id": "c16-03",
+      "x_tokens": 2,
+      "y_tokens": 1
+    },
+    {
+      "aliases": [
+        "paper"
+      ],
+      "ambiguity": "Low; commonly refers to a news publication.",
+      "audit": {
+        "id": "c16-03-y-19",
+        "missing_aliases": [
+          "paper"
+        ],
+        "reason": "The definition is clear and accurate. The noun part of speech matches X, and this is not a synonym, alias, direct hypernym, or direct hyponym of X.",
+        "verdict": "pass"
+      },
+      "category": "電子機器",
+      "clarity": "Clear and widely understood.",
+      "concreteness": "Usually a tangible printed publication.",
+      "definition": "A newspaper is a publication that reports news and other current information.",
+      "dxy": 0.6818503737449646,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Very familiar to most people.",
+      "generation_rank": 19,
+      "id": "c16-03-y-19",
+      "name": "newspaper",
+      "pair_id": "c16-03-19",
+      "pos": "noun",
+      "rank": 6,
+      "token_diff": 1,
+      "x_id": "c16-03",
+      "x_tokens": 2,
+      "y_tokens": 3
+    },
+    {
+      "aliases": [
+        "bike",
+        "cycle"
+      ],
+      "ambiguity": "Moderate; “bike” can also refer to a motorcycle.",
+      "audit": {
+        "id": "c16-03-y-20",
+        "missing_aliases": [
+          "cycle"
+        ],
+        "reason": "The definition is clear and accurate. The noun part of speech matches X, and this is not a synonym, alias, direct hypernym, or direct hyponym of X.",
+        "verdict": "pass"
+      },
+      "category": "電子機器",
+      "clarity": "Clear when referring to a pedal-powered vehicle.",
+      "concreteness": "A tangible vehicle.",
+      "definition": "A bicycle is a two-wheeled vehicle propelled by pedals.",
+      "dxy": 0.7569980025291443,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": true,
+      "familiarity": "Very familiar to most people.",
+      "generation_rank": 20,
+      "id": "c16-03-y-20",
+      "name": "bicycle",
+      "pair_id": "c16-03-20",
+      "pos": "noun",
+      "rank": 1,
+      "token_diff": 0,
+      "x_id": "c16-03",
+      "x_tokens": 2,
+      "y_tokens": 2
+    }
+  ]
+}

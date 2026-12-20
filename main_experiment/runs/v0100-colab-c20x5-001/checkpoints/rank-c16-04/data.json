@@ -1,0 +1,706 @@
+{
+  "models": {
+    "api": {
+      "model": "gpt-6-luna",
+      "reasoning_effort": "medium",
+      "temperature": null
+    },
+    "embedding": {
+      "id": "sentence-transformers/all-mpnet-base-v2",
+      "revision": "e8c3b32edf5434bc2275fc9bab85f82640a19130"
+    },
+    "models": {
+      "0.5B": {
+        "hidden_size": 896,
+        "id": "Qwen/Qwen2.5-0.5B-Instruct",
+        "layers": 24,
+        "revision": "7ae557604adf67be50417f59c2c2f167def9a775"
+      },
+      "1.5B": {
+        "id": "Qwen/Qwen2.5-1.5B-Instruct",
+        "revision": null
+      },
+      "3B": {
+        "id": "Qwen/Qwen2.5-3B-Instruct",
+        "revision": null
+      },
+      "7B": {
+        "id": "Qwen/Qwen2.5-7B-Instruct",
+        "revision": null
+      }
+    },
+    "primary": "0.5B"
+  },
+  "x": {
+    "aliases": [
+      "radio receiver",
+      "radio set"
+    ],
+    "ambiguity": "Medium; the word can also refer to broadcasting.",
+    "audit": {
+      "id": "c16-04",
+      "missing_aliases": [
+        "radio set"
+      ],
+      "reason": "The definition accurately describes a radio receiver, and the noun part of speech is correct. The stated ambiguity with broadcasting is real but does not make the device definition unclear.",
+      "verdict": "pass"
+    },
+    "category": "電子機器",
+    "clarity": "Clear in the context of electronic devices.",
+    "concreteness": "A concrete physical device.",
+    "definition": "A radio is an electronic device that receives audio broadcasts.",
+    "excluded_reasons": [],
+    "familiarity": "Familiar to most people.",
+    "generation_rank": 4,
+    "id": "c16-04",
+    "name": "radio",
+    "pos": "noun"
+  },
+  "y_candidates": [
+    {
+      "aliases": [
+        "television set",
+        "telly",
+        "TV"
+      ],
+      "ambiguity": "Low; commonly refers to the display device.",
+      "audit": {
+        "id": "c16-04-y-01",
+        "missing_aliases": [
+          "telly"
+        ],
+        "reason": "A familiar noun; the definition clearly and accurately describes a television. It is not a synonym, alias, direct hypernym, or direct hyponym of radio.",
+        "verdict": "pass"
+      },
+      "category": "電子機器",
+      "clarity": "Clear in the context of household electronics.",
+      "concreteness": "A concrete electronic device.",
+      "definition": "A television is an electronic device that displays moving images and plays sound.",
+      "dxy": 0.4465424418449402,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Familiar to most people.",
+      "generation_rank": 1,
+      "id": "c16-04-y-01",
+      "name": "television",
+      "pair_id": "c16-04-01",
+      "pos": "noun",
+      "rank": 14,
+      "token_diff": 1,
+      "x_id": "c16-04",
+      "x_tokens": 1,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [
+        "speaker"
+      ],
+      "ambiguity": "Medium; can also refer to a person who gives a speech.",
+      "audit": {
+        "id": "c16-04-y-02",
+        "missing_aliases": [],
+        "reason": "A familiar noun; the definition clearly describes a loudspeaker. It is not a synonym, alias, direct hypernym, or direct hyponym of radio.",
+        "verdict": "pass"
+      },
+      "category": "電子機器",
+      "clarity": "Clear in the context of audio equipment.",
+      "concreteness": "A concrete audio device.",
+      "definition": "A loudspeaker is a device that converts electrical signals into audible sound.",
+      "dxy": 0.520431399345398,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Familiar to most people.",
+      "generation_rank": 2,
+      "id": "c16-04-y-02",
+      "name": "loudspeaker",
+      "pair_id": "c16-04-02",
+      "pos": "noun",
+      "rank": 11,
+      "token_diff": 1,
+      "x_id": "c16-04",
+      "x_tokens": 1,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [
+        "earphones"
+      ],
+      "ambiguity": "Low; usually refers to personal audio equipment.",
+      "audit": {
+        "id": "c16-04-y-03",
+        "missing_aliases": [],
+        "reason": "A familiar plural noun; the definition clearly describes headphones, though earphones can refer more narrowly to in-ear types. It is not a synonym, alias, direct hypernym, or direct hyponym of radio.",
+        "verdict": "pass"
+      },
+      "category": "電子機器",
+      "clarity": "Clear in the context of personal electronics.",
+      "concreteness": "A concrete wearable audio device.",
+      "definition": "Headphones are a pair of small speakers worn over or inside the ears.",
+      "dxy": 0.5875427722930908,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Familiar to most people.",
+      "generation_rank": 3,
+      "id": "c16-04-y-03",
+      "name": "headphones",
+      "pair_id": "c16-04-03",
+      "pos": "noun",
+      "rank": 9,
+      "token_diff": 1,
+      "x_id": "c16-04",
+      "x_tokens": 1,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [
+        "mic",
+        "mike"
+      ],
+      "ambiguity": "Low; usually refers to an audio input device.",
+      "audit": {
+        "id": "c16-04-y-04",
+        "missing_aliases": [
+          "mike"
+        ],
+        "reason": "A familiar noun; the definition clearly and accurately describes a microphone. It is not a synonym, alias, direct hypernym, or direct hyponym of radio.",
+        "verdict": "pass"
+      },
+      "category": "電子機器",
+      "clarity": "Clear in the context of sound recording.",
+      "concreteness": "A concrete audio device.",
+      "definition": "A microphone is a device that converts sound into an electrical signal.",
+      "dxy": 0.46685802936553955,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Familiar to most people.",
+      "generation_rank": 4,
+      "id": "c16-04-y-04",
+      "name": "microphone",
+      "pair_id": "c16-04-04",
+      "pos": "noun",
+      "rank": 13,
+      "token_diff": 1,
+      "x_id": "c16-04",
+      "x_tokens": 1,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [
+        "aerial"
+      ],
+      "ambiguity": "Medium; it can also refer to an animal's sensory appendage.",
+      "audit": {
+        "id": "c16-04-y-05",
+        "missing_aliases": [],
+        "reason": "A familiar noun; the definition accurately describes an antenna, and the stated ambiguity does not obscure the device sense. It is not a synonym, alias, direct hypernym, or direct hyponym of radio.",
+        "verdict": "pass"
+      },
+      "category": "電子機器",
+      "clarity": "Clear in the context of communications technology.",
+      "concreteness": "A concrete structure or device component.",
+      "definition": "An antenna is a structure that transmits or receives electromagnetic signals.",
+      "dxy": 0.42341887950897217,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Familiar to many people.",
+      "generation_rank": 5,
+      "id": "c16-04-y-05",
+      "name": "antenna",
+      "pair_id": "c16-04-05",
+      "pos": "noun",
+      "rank": 15,
+      "token_diff": 1,
+      "x_id": "c16-04",
+      "x_tokens": 1,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [
+        "timepiece"
+      ],
+      "ambiguity": "Low; commonly refers to a timekeeping instrument.",
+      "audit": {
+        "id": "c16-04-y-06",
+        "missing_aliases": [
+          "timepiece"
+        ],
+        "reason": "A familiar noun; the definition clearly describes a clock. It is not a synonym, alias, direct hypernym, or direct hyponym of radio.",
+        "verdict": "pass"
+      },
+      "category": "電子機器",
+      "clarity": "Clear in the context of everyday objects.",
+      "concreteness": "A concrete instrument.",
+      "definition": "A clock is an instrument that measures and displays the time.",
+      "dxy": 0.7073081731796265,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": true,
+      "familiarity": "Familiar to most people.",
+      "generation_rank": 6,
+      "id": "c16-04-y-06",
+      "name": "clock",
+      "pair_id": "c16-04-06",
+      "pos": "noun",
+      "rank": 1,
+      "token_diff": 0,
+      "x_id": "c16-04",
+      "x_tokens": 1,
+      "y_tokens": 1
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Low; commonly refers to an image-recording device.",
+      "audit": {
+        "id": "c16-04-y-07",
+        "missing_aliases": [],
+        "reason": "A familiar noun; the definition clearly and accurately describes a camera. It is not a synonym, alias, direct hypernym, or direct hyponym of radio.",
+        "verdict": "pass"
+      },
+      "category": "電子機器",
+      "clarity": "Clear in the context of imaging equipment.",
+      "concreteness": "A concrete electronic or optical device.",
+      "definition": "A camera is a device that records images as photographs or video.",
+      "dxy": 0.6769956946372986,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": true,
+      "familiarity": "Familiar to most people.",
+      "generation_rank": 7,
+      "id": "c16-04-y-07",
+      "name": "camera",
+      "pair_id": "c16-04-07",
+      "pos": "noun",
+      "rank": 2,
+      "token_diff": 0,
+      "x_id": "c16-04",
+      "x_tokens": 1,
+      "y_tokens": 1
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Low; usually refers to an information-processing machine.",
+      "audit": {
+        "id": "c16-04-y-08",
+        "missing_aliases": [],
+        "reason": "A familiar noun; the definition gives a clear, broadly accurate description of a computer. It is not a synonym, alias, direct hypernym, or direct hyponym of radio.",
+        "verdict": "pass"
+      },
+      "category": "電子機器",
+      "clarity": "Clear in the context of digital technology.",
+      "concreteness": "A concrete electronic device.",
+      "definition": "A computer is an electronic machine that processes and stores information.",
+      "dxy": 0.6143286228179932,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": true,
+      "familiarity": "Familiar to most people.",
+      "generation_rank": 8,
+      "id": "c16-04-y-08",
+      "name": "computer",
+      "pair_id": "c16-04-08",
+      "pos": "noun",
+      "rank": 5,
+      "token_diff": 0,
+      "x_id": "c16-04",
+      "x_tokens": 1,
+      "y_tokens": 1
+    },
+    {
+      "aliases": [
+        "cell phone",
+        "mobile phone",
+        "smart phone"
+      ],
+      "ambiguity": "Low; commonly refers to an internet-capable mobile phone.",
+      "audit": {
+        "id": "c16-04-y-09",
+        "missing_aliases": [
+          "cell phone",
+          "mobile phone"
+        ],
+        "reason": "A familiar noun; the definition clearly identifies a smartphone, although running software alone is not distinctive of smartphones. It is not a synonym, alias, direct hypernym, or direct hyponym of radio.",
+        "verdict": "pass"
+      },
+      "category": "電子機器",
+      "clarity": "Clear in the context of mobile technology.",
+      "concreteness": "A concrete electronic device.",
+      "definition": "A smartphone is a mobile phone that runs software and connects to the internet.",
+      "dxy": 0.5086272954940796,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Familiar to most people.",
+      "generation_rank": 9,
+      "id": "c16-04-y-09",
+      "name": "smartphone",
+      "pair_id": "c16-04-09",
+      "pos": "noun",
+      "rank": 12,
+      "token_diff": 1,
+      "x_id": "c16-04",
+      "x_tokens": 1,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [
+        "tablet computer"
+      ],
+      "ambiguity": "Medium; it can also refer to a medicinal pill or a writing surface.",
+      "audit": {
+        "id": "c16-04-y-10",
+        "missing_aliases": [],
+        "reason": "A familiar noun; the definition clearly describes the computing-device sense of tablet. It is not a synonym, alias, direct hypernym, or direct hyponym of radio.",
+        "verdict": "pass"
+      },
+      "category": "電子機器",
+      "clarity": "Clear in the context of computing devices.",
+      "concreteness": "A concrete electronic device.",
+      "definition": "A tablet is a portable computer with a touchscreen and a flat, handheld design.",
+      "dxy": 0.6534109115600586,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": true,
+      "familiarity": "Familiar to most people.",
+      "generation_rank": 10,
+      "id": "c16-04-y-10",
+      "name": "tablet",
+      "pair_id": "c16-04-10",
+      "pos": "noun",
+      "rank": 4,
+      "token_diff": 0,
+      "x_id": "c16-04",
+      "x_tokens": 1,
+      "y_tokens": 1
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Low; commonly refers to a computer output device.",
+      "audit": {
+        "id": "c16-04-y-11",
+        "missing_aliases": [],
+        "reason": "A familiar noun; the definition clearly and accurately describes a printer. It is not a synonym, alias, direct hypernym, or direct hyponym of radio.",
+        "verdict": "pass"
+      },
+      "category": "電子機器",
+      "clarity": "Clear in the context of office equipment.",
+      "concreteness": "A concrete electronic device.",
+      "definition": "A printer is a device that produces a physical copy of digital text or images.",
+      "dxy": 0.6571518182754517,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": true,
+      "familiarity": "Familiar to most people.",
+      "generation_rank": 11,
+      "id": "c16-04-y-11",
+      "name": "printer",
+      "pair_id": "c16-04-11",
+      "pos": "noun",
+      "rank": 3,
+      "token_diff": 0,
+      "x_id": "c16-04",
+      "x_tokens": 1,
+      "y_tokens": 1
+    },
+    {
+      "aliases": [
+        "microwave"
+      ],
+      "ambiguity": "Medium; “microwave” can also refer to the radiation itself.",
+      "audit": {
+        "id": "c16-04-y-12",
+        "missing_aliases": [],
+        "reason": "A familiar noun; the definition clearly and accurately describes a microwave oven, and the stated ambiguity is manageable in context. It is not a synonym, alias, direct hypernym, or direct hyponym of radio.",
+        "verdict": "pass"
+      },
+      "category": "電子機器",
+      "clarity": "Clear in the context of kitchen appliances.",
+      "concreteness": "A concrete household appliance.",
+      "definition": "A microwave oven is an appliance that heats food using microwave radiation.",
+      "dxy": 0.5619244575500488,
+      "eligible": false,
+      "excluded_reasons": [
+        "token_difference"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "Familiar to most people.",
+      "generation_rank": 12,
+      "id": "c16-04-y-12",
+      "name": "microwave oven",
+      "pair_id": "c16-04-12",
+      "pos": "noun",
+      "rank": null,
+      "token_diff": 2,
+      "x_id": "c16-04",
+      "x_tokens": 1,
+      "y_tokens": 3
+    },
+    {
+      "aliases": [
+        "fridge"
+      ],
+      "ambiguity": "Low; commonly refers to a food-cooling appliance.",
+      "audit": {
+        "id": "c16-04-y-13",
+        "missing_aliases": [],
+        "reason": "A familiar noun; the definition clearly and accurately describes a refrigerator. It is not a synonym, alias, direct hypernym, or direct hyponym of radio.",
+        "verdict": "pass"
+      },
+      "category": "電子機器",
+      "clarity": "Clear in the context of kitchen appliances.",
+      "concreteness": "A concrete household appliance.",
+      "definition": "A refrigerator is an appliance that keeps food cool to slow spoilage.",
+      "dxy": 0.7516258955001831,
+      "eligible": false,
+      "excluded_reasons": [
+        "token_difference"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "Familiar to most people.",
+      "generation_rank": 13,
+      "id": "c16-04-y-13",
+      "name": "refrigerator",
+      "pair_id": "c16-04-13",
+      "pos": "noun",
+      "rank": null,
+      "token_diff": 2,
+      "x_id": "c16-04",
+      "x_tokens": 1,
+      "y_tokens": 3
+    },
+    {
+      "aliases": [
+        "fan"
+      ],
+      "ambiguity": "Medium; “fan” can also mean an enthusiastic admirer.",
+      "audit": {
+        "id": "c16-04-y-14",
+        "missing_aliases": [],
+        "reason": "A familiar noun; the definition clearly and accurately describes an electric fan, and the stated ambiguity is manageable in context. It is not a synonym, alias, direct hypernym, or direct hyponym of radio.",
+        "verdict": "pass"
+      },
+      "category": "電子機器",
+      "clarity": "Clear in the context of household devices.",
+      "concreteness": "A concrete electrical device.",
+      "definition": "An electric fan is a device that moves air using rotating blades.",
+      "dxy": 0.6734025478363037,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Familiar to most people.",
+      "generation_rank": 14,
+      "id": "c16-04-y-14",
+      "name": "electric fan",
+      "pair_id": "c16-04-14",
+      "pos": "noun",
+      "rank": 7,
+      "token_diff": 1,
+      "x_id": "c16-04",
+      "x_tokens": 1,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [
+        "torch"
+      ],
+      "ambiguity": "Medium; “torch” has different meanings in some regions.",
+      "audit": {
+        "id": "c16-04-y-15",
+        "missing_aliases": [],
+        "reason": "A familiar noun; the definition clearly describes a flashlight, with torch as a regional alternate name. It is not a synonym, alias, direct hypernym, or direct hyponym of radio.",
+        "verdict": "pass"
+      },
+      "category": "電子機器",
+      "clarity": "Clear in the context of portable lighting.",
+      "concreteness": "A concrete portable device.",
+      "definition": "A flashlight is a portable battery-powered device that produces a beam of light.",
+      "dxy": 0.6880812048912048,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Familiar to most people.",
+      "generation_rank": 15,
+      "id": "c16-04-y-15",
+      "name": "flashlight",
+      "pair_id": "c16-04-15",
+      "pos": "noun",
+      "rank": 6,
+      "token_diff": 1,
+      "x_id": "c16-04",
+      "x_tokens": 1,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [
+        "binocs",
+        "field glasses"
+      ],
+      "ambiguity": "Low; usually refers to a two-lens viewing instrument.",
+      "audit": {
+        "id": "c16-04-y-16",
+        "missing_aliases": [
+          "binocs"
+        ],
+        "reason": "A familiar plural noun, but the definition has a number-agreement error: “Binoculars are an optical instrument.” It is otherwise clear and describes a concept distinct from radio.",
+        "verdict": "fail"
+      },
+      "category": "電子機器",
+      "clarity": "Clear in the context of optical equipment.",
+      "concreteness": "A concrete optical instrument.",
+      "definition": "Binoculars are an optical instrument with two lenses for viewing distant objects.",
+      "dxy": 0.7373900413513184,
+      "eligible": false,
+      "excluded_reasons": [
+        "concept_audit_fail",
+        "token_difference"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "Familiar to many people.",
+      "generation_rank": 16,
+      "id": "c16-04-y-16",
+      "name": "binoculars",
+      "pair_id": "c16-04-16",
+      "pos": "noun",
+      "rank": null,
+      "token_diff": 2,
+      "x_id": "c16-04",
+      "x_tokens": 1,
+      "y_tokens": 3
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Low; commonly refers to a temperature-measuring instrument.",
+      "audit": {
+        "id": "c16-04-y-17",
+        "missing_aliases": [],
+        "reason": "A familiar noun; the definition clearly and accurately describes a thermometer. It is not a synonym, alias, direct hypernym, or direct hyponym of radio.",
+        "verdict": "pass"
+      },
+      "category": "電子機器",
+      "clarity": "Clear in the context of measurement tools.",
+      "concreteness": "A concrete measuring instrument.",
+      "definition": "A thermometer is an instrument that measures temperature.",
+      "dxy": 0.7563966512680054,
+      "eligible": false,
+      "excluded_reasons": [
+        "token_difference"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "Familiar to most people.",
+      "generation_rank": 17,
+      "id": "c16-04-y-17",
+      "name": "thermometer",
+      "pair_id": "c16-04-17",
+      "pos": "noun",
+      "rank": null,
+      "token_diff": 2,
+      "x_id": "c16-04",
+      "x_tokens": 1,
+      "y_tokens": 3
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Low; commonly refers to a household signaling device.",
+      "audit": {
+        "id": "c16-04-y-18",
+        "missing_aliases": [],
+        "reason": "A familiar noun; the definition clearly describes a doorbell. It is not a synonym, alias, direct hypernym, or direct hyponym of radio.",
+        "verdict": "pass"
+      },
+      "category": "電子機器",
+      "clarity": "Clear in the context of home fixtures.",
+      "concreteness": "A concrete household device.",
+      "definition": "A doorbell is a device that signals a visitor's arrival at a door.",
+      "dxy": 0.6526058316230774,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Familiar to most people.",
+      "generation_rank": 18,
+      "id": "c16-04-y-18",
+      "name": "doorbell",
+      "pair_id": "c16-04-18",
+      "pos": "noun",
+      "rank": 8,
+      "token_diff": 1,
+      "x_id": "c16-04",
+      "x_tokens": 1,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [
+        "gramophone",
+        "phonograph",
+        "turntable"
+      ],
+      "ambiguity": "Low; commonly refers to a vinyl-disc playback device.",
+      "audit": {
+        "id": "c16-04-y-19",
+        "missing_aliases": [
+          "phonograph",
+          "gramophone"
+        ],
+        "reason": "A familiar noun; the definition clearly and accurately describes a record player. It is not a synonym, alias, direct hypernym, or direct hyponym of radio.",
+        "verdict": "pass"
+      },
+      "category": "電子機器",
+      "clarity": "Clear in the context of music playback equipment.",
+      "concreteness": "A concrete audio device.",
+      "definition": "A record player is a device that plays sound from a grooved vinyl disc.",
+      "dxy": 0.5454757809638977,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Familiar to many people.",
+      "generation_rank": 19,
+      "id": "c16-04-y-19",
+      "name": "record player",
+      "pair_id": "c16-04-19",
+      "pos": "noun",
+      "rank": 10,
+      "token_diff": 1,
+      "x_id": "c16-04",
+      "x_tokens": 1,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [
+        "paper"
+      ],
+      "ambiguity": "Low; commonly refers to a news publication.",
+      "audit": {
+        "id": "c16-04-y-20",
+        "missing_aliases": [
+          "paper"
+        ],
+        "reason": "A familiar noun; the definition clearly and accurately describes a newspaper. It is not a synonym, alias, direct hypernym, or direct hyponym of radio.",
+        "verdict": "pass"
+      },
+      "category": "電子機器",
+      "clarity": "Clear in the context of news media.",
+      "concreteness": "A tangible printed publication or a digital publication.",
+      "definition": "A newspaper is a regularly published print or digital publication containing news and articles.",
+      "dxy": 0.5634446144104004,
+      "eligible": false,
+      "excluded_reasons": [
+        "token_difference"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "Familiar to most people.",
+      "generation_rank": 20,
+      "id": "c16-04-y-20",
+      "name": "newspaper",
+      "pair_id": "c16-04-20",
+      "pos": "noun",
+      "rank": null,
+      "token_diff": 2,
+      "x_id": "c16-04",
+      "x_tokens": 1,
+      "y_tokens": 3
+    }
+  ]
+}

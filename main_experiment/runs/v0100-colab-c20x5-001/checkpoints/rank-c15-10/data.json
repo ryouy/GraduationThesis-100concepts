@@ -1,0 +1,707 @@
+{
+  "models": {
+    "api": {
+      "model": "gpt-6-luna",
+      "reasoning_effort": "medium",
+      "temperature": null
+    },
+    "embedding": {
+      "id": "sentence-transformers/all-mpnet-base-v2",
+      "revision": "e8c3b32edf5434bc2275fc9bab85f82640a19130"
+    },
+    "models": {
+      "0.5B": {
+        "hidden_size": 896,
+        "id": "Qwen/Qwen2.5-0.5B-Instruct",
+        "layers": 24,
+        "revision": "7ae557604adf67be50417f59c2c2f167def9a775"
+      },
+      "1.5B": {
+        "id": "Qwen/Qwen2.5-1.5B-Instruct",
+        "revision": null
+      },
+      "3B": {
+        "id": "Qwen/Qwen2.5-3B-Instruct",
+        "revision": null
+      },
+      "7B": {
+        "id": "Qwen/Qwen2.5-7B-Instruct",
+        "revision": null
+      }
+    },
+    "primary": "0.5B"
+  },
+  "x": {
+    "aliases": [
+      "running machine"
+    ],
+    "ambiguity": "Low; a recognizable exercise machine.",
+    "audit": {
+      "id": "c15-10",
+      "missing_aliases": [
+        "running machine"
+      ],
+      "reason": "A familiar noun with a clear, accurate definition; “running machine” is also used as an alternate name.",
+      "verdict": "pass"
+    },
+    "category": "スポーツ用品",
+    "clarity": "Very clear.",
+    "concreteness": "Very high; a tangible object.",
+    "definition": "A treadmill is an exercise machine with a moving belt for walking or running in place.",
+    "excluded_reasons": [],
+    "familiarity": "Familiar.",
+    "generation_rank": 10,
+    "id": "c15-10",
+    "name": "treadmill",
+    "pos": "noun"
+  },
+  "y_candidates": [
+    {
+      "aliases": [
+        "exercise bike",
+        "stationary bike"
+      ],
+      "ambiguity": "Low; a recognizable exercise machine.",
+      "audit": {
+        "id": "c15-10-y-01",
+        "missing_aliases": [],
+        "reason": "A familiar noun with a clear, accurate definition. The listed aliases are standard; no direct synonym or taxonomic relation to the contextual concept.",
+        "verdict": "pass"
+      },
+      "category": "スポーツ用品",
+      "clarity": "Very clear.",
+      "concreteness": "Very high; a tangible object.",
+      "definition": "A stationary bicycle is an exercise machine with pedals that lets a person cycle indoors.",
+      "dxy": 0.5360981225967407,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Familiar.",
+      "generation_rank": 1,
+      "id": "c15-10-y-01",
+      "name": "stationary bicycle",
+      "pair_id": "c15-10-01",
+      "pos": "noun",
+      "rank": 11,
+      "token_diff": 0,
+      "x_id": "c15-10",
+      "x_tokens": 3,
+      "y_tokens": 3
+    },
+    {
+      "aliases": [
+        "cross-trainer",
+        "elliptical",
+        "elliptical machine"
+      ],
+      "ambiguity": "Low; a recognizable exercise machine.",
+      "audit": {
+        "id": "c15-10-y-02",
+        "missing_aliases": [
+          "elliptical"
+        ],
+        "reason": "A familiar noun with a clear, accurate definition. It is distinct from the contextual concept.",
+        "verdict": "pass"
+      },
+      "category": "スポーツ用品",
+      "clarity": "Very clear.",
+      "concreteness": "Very high; a tangible object.",
+      "definition": "An elliptical trainer is an exercise machine with foot pedals that move in an oval path.",
+      "dxy": 0.36344194412231445,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Familiar.",
+      "generation_rank": 2,
+      "id": "c15-10-y-02",
+      "name": "elliptical trainer",
+      "pair_id": "c15-10-02",
+      "pos": "noun",
+      "rank": 20,
+      "token_diff": 1,
+      "x_id": "c15-10",
+      "x_tokens": 3,
+      "y_tokens": 4
+    },
+    {
+      "aliases": [
+        "indoor rower",
+        "rower"
+      ],
+      "ambiguity": "Low; a recognizable exercise machine.",
+      "audit": {
+        "id": "c15-10-y-03",
+        "missing_aliases": [
+          "rower"
+        ],
+        "reason": "A familiar noun with a clear, accurate definition and no significant ambiguity. It is distinct from the contextual concept.",
+        "verdict": "pass"
+      },
+      "category": "スポーツ用品",
+      "clarity": "Very clear.",
+      "concreteness": "Very high; a tangible object.",
+      "definition": "A rowing machine is an exercise machine that simulates the motion of rowing a boat.",
+      "dxy": 0.4624122381210327,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Familiar.",
+      "generation_rank": 3,
+      "id": "c15-10-y-03",
+      "name": "rowing machine",
+      "pair_id": "c15-10-03",
+      "pos": "noun",
+      "rank": 19,
+      "token_diff": 1,
+      "x_id": "c15-10",
+      "x_tokens": 3,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [
+        "stair-stepper",
+        "step machine",
+        "stepper"
+      ],
+      "ambiguity": "Low; a recognizable exercise machine.",
+      "audit": {
+        "id": "c15-10-y-04",
+        "missing_aliases": [
+          "stepper"
+        ],
+        "reason": "A familiar noun with a clear, accurate definition. The listed aliases are suitable; it is distinct from the contextual concept.",
+        "verdict": "pass"
+      },
+      "category": "スポーツ用品",
+      "clarity": "Very clear.",
+      "concreteness": "Very high; a tangible object.",
+      "definition": "A stair climber is an exercise machine with steps or pedals that simulate climbing stairs.",
+      "dxy": 0.5490447878837585,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Familiar.",
+      "generation_rank": 4,
+      "id": "c15-10-y-04",
+      "name": "stair climber",
+      "pair_id": "c15-10-04",
+      "pos": "noun",
+      "rank": 18,
+      "token_diff": 1,
+      "x_id": "c15-10",
+      "x_tokens": 3,
+      "y_tokens": 4
+    },
+    {
+      "aliases": [
+        "skipping rope"
+      ],
+      "ambiguity": "Low; a familiar piece of exercise equipment.",
+      "audit": {
+        "id": "c15-10-y-05",
+        "missing_aliases": [],
+        "reason": "A very familiar noun with a clear, accurate definition. The listed alias is standard; it is distinct from the contextual concept.",
+        "verdict": "pass"
+      },
+      "category": "スポーツ用品",
+      "clarity": "Very clear.",
+      "concreteness": "Very high; a tangible object.",
+      "definition": "A jump rope is a cord with handles that a person swings while jumping over it.",
+      "dxy": 0.7611364126205444,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": true,
+      "familiarity": "Very familiar.",
+      "generation_rank": 5,
+      "id": "c15-10-y-05",
+      "name": "jump rope",
+      "pair_id": "c15-10-05",
+      "pos": "noun",
+      "rank": 5,
+      "token_diff": 1,
+      "x_id": "c15-10",
+      "x_tokens": 3,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [
+        "running sneaker",
+        "running trainer"
+      ],
+      "ambiguity": "Low; a familiar type of footwear.",
+      "audit": {
+        "id": "c15-10-y-06",
+        "missing_aliases": [],
+        "reason": "A very familiar noun with a clear, accurate definition. The listed alternatives are suitable; it is distinct from the contextual concept.",
+        "verdict": "pass"
+      },
+      "category": "スポーツ用品",
+      "clarity": "Very clear.",
+      "concreteness": "Very high; a tangible object.",
+      "definition": "A running shoe is a lightweight shoe designed for running.",
+      "dxy": 0.5961596965789795,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Very familiar.",
+      "generation_rank": 6,
+      "id": "c15-10-y-06",
+      "name": "running shoe",
+      "pair_id": "c15-10-06",
+      "pos": "noun",
+      "rank": 14,
+      "token_diff": 1,
+      "x_id": "c15-10",
+      "x_tokens": 3,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [
+        "stop clock"
+      ],
+      "ambiguity": "Low; a familiar timekeeping device.",
+      "audit": {
+        "id": "c15-10-y-07",
+        "missing_aliases": [],
+        "reason": "A very familiar noun with a clear, accurate definition. The listed alias is recognizable; it is distinct from the contextual concept.",
+        "verdict": "pass"
+      },
+      "category": "スポーツ用品",
+      "clarity": "Very clear.",
+      "concreteness": "Very high; a tangible object.",
+      "definition": "A stopwatch is a handheld device used to measure elapsed time.",
+      "dxy": 0.6535933017730713,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Very familiar.",
+      "generation_rank": 7,
+      "id": "c15-10-y-07",
+      "name": "stopwatch",
+      "pair_id": "c15-10-07",
+      "pos": "noun",
+      "rank": 8,
+      "token_diff": 1,
+      "x_id": "c15-10",
+      "x_tokens": 3,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [
+        "heart monitor",
+        "pulse monitor"
+      ],
+      "ambiguity": "Low; a recognizable monitoring device.",
+      "audit": {
+        "id": "c15-10-y-08",
+        "missing_aliases": [
+          "heart monitor"
+        ],
+        "reason": "A familiar noun with a clear definition; measuring a person's heartbeat aptly describes measuring their heart rate. It is distinct from the contextual concept.",
+        "verdict": "pass"
+      },
+      "category": "スポーツ用品",
+      "clarity": "Very clear.",
+      "concreteness": "High; a physical device.",
+      "definition": "A heart-rate monitor is a device that measures a person's heartbeat.",
+      "dxy": 0.6612845659255981,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": true,
+      "familiarity": "Familiar.",
+      "generation_rank": 8,
+      "id": "c15-10-y-08",
+      "name": "heart-rate monitor",
+      "pair_id": "c15-10-08",
+      "pos": "noun",
+      "rank": 2,
+      "token_diff": 0,
+      "x_id": "c15-10",
+      "x_tokens": 3,
+      "y_tokens": 3
+    },
+    {
+      "aliases": [
+        "exercise mat"
+      ],
+      "ambiguity": "Low; a familiar exercise accessory.",
+      "audit": {
+        "id": "c15-10-y-09",
+        "missing_aliases": [],
+        "reason": "A very familiar noun with a clear, accurate definition. The listed alias is suitable; it is distinct from the contextual concept.",
+        "verdict": "pass"
+      },
+      "category": "スポーツ用品",
+      "clarity": "Very clear.",
+      "concreteness": "Very high; a tangible object.",
+      "definition": "A yoga mat is a cushioned mat used for exercise and stretching on the floor.",
+      "dxy": 0.6177629232406616,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": true,
+      "familiarity": "Very familiar.",
+      "generation_rank": 9,
+      "id": "c15-10-y-09",
+      "name": "yoga mat",
+      "pair_id": "c15-10-09",
+      "pos": "noun",
+      "rank": 4,
+      "token_diff": 0,
+      "x_id": "c15-10",
+      "x_tokens": 3,
+      "y_tokens": 3
+    },
+    {
+      "aliases": [
+        "hand weight"
+      ],
+      "ambiguity": "Low; a familiar piece of exercise equipment.",
+      "audit": {
+        "id": "c15-10-y-10",
+        "missing_aliases": [
+          "hand weight"
+        ],
+        "reason": "A very familiar noun with a clear, accurate definition. It is distinct from the contextual concept.",
+        "verdict": "pass"
+      },
+      "category": "スポーツ用品",
+      "clarity": "Very clear.",
+      "concreteness": "Very high; a tangible object.",
+      "definition": "A dumbbell is a short bar with a weight at each end, held in one hand for exercise.",
+      "dxy": 0.6425418257713318,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": true,
+      "familiarity": "Very familiar.",
+      "generation_rank": 10,
+      "id": "c15-10-y-10",
+      "name": "dumbbell",
+      "pair_id": "c15-10-10",
+      "pos": "noun",
+      "rank": 3,
+      "token_diff": 0,
+      "x_id": "c15-10",
+      "x_tokens": 3,
+      "y_tokens": 3
+    },
+    {
+      "aliases": [
+        "weightlifting bar"
+      ],
+      "ambiguity": "Low; a familiar piece of weight-training equipment.",
+      "audit": {
+        "id": "c15-10-y-11",
+        "missing_aliases": [
+          "weightlifting bar"
+        ],
+        "reason": "A familiar noun with a clear, accurate definition. It is distinct from the contextual concept.",
+        "verdict": "pass"
+      },
+      "category": "スポーツ用品",
+      "clarity": "Very clear.",
+      "concreteness": "Very high; a tangible object.",
+      "definition": "A barbell is a long bar with weights attached at both ends for strength training.",
+      "dxy": 0.6236908435821533,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Familiar.",
+      "generation_rank": 11,
+      "id": "c15-10-y-11",
+      "name": "barbell",
+      "pair_id": "c15-10-11",
+      "pos": "noun",
+      "rank": 10,
+      "token_diff": 1,
+      "x_id": "c15-10",
+      "x_tokens": 3,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [
+        "fitness ball",
+        "stability ball",
+        "Swiss ball"
+      ],
+      "ambiguity": "Low; a recognizable exercise accessory.",
+      "audit": {
+        "id": "c15-10-y-12",
+        "missing_aliases": [
+          "Swiss ball"
+        ],
+        "reason": "A familiar noun with a clear, accurate definition. The listed aliases are standard; it is distinct from the contextual concept.",
+        "verdict": "pass"
+      },
+      "category": "スポーツ用品",
+      "clarity": "Very clear.",
+      "concreteness": "Very high; a tangible object.",
+      "definition": "An exercise ball is a large inflatable ball used for fitness exercises.",
+      "dxy": 0.599878191947937,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Familiar.",
+      "generation_rank": 12,
+      "id": "c15-10-y-12",
+      "name": "exercise ball",
+      "pair_id": "c15-10-12",
+      "pos": "noun",
+      "rank": 13,
+      "token_diff": 1,
+      "x_id": "c15-10",
+      "x_tokens": 3,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [
+        "conveyor"
+      ],
+      "ambiguity": "Low; a recognizable mechanical system.",
+      "audit": {
+        "id": "c15-10-y-13",
+        "missing_aliases": [],
+        "reason": "A familiar noun with a clear, accurate definition and no relevant ambiguity. It is distinct from the contextual concept.",
+        "verdict": "pass"
+      },
+      "category": "スポーツ用品",
+      "clarity": "Very clear.",
+      "concreteness": "Very high; a tangible object.",
+      "definition": "A conveyor belt is a moving belt that carries objects from one place to another.",
+      "dxy": 0.4101675748825073,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Familiar.",
+      "generation_rank": 13,
+      "id": "c15-10-y-13",
+      "name": "conveyor belt",
+      "pair_id": "c15-10-13",
+      "pos": "noun",
+      "rank": 12,
+      "token_diff": 0,
+      "x_id": "c15-10",
+      "x_tokens": 3,
+      "y_tokens": 3
+    },
+    {
+      "aliases": [
+        "moving staircase"
+      ],
+      "ambiguity": "Low; a familiar building fixture.",
+      "audit": {
+        "id": "c15-10-y-14",
+        "missing_aliases": [
+          "moving staircase"
+        ],
+        "reason": "A very familiar noun with a clear, accurate definition. It is distinct from the contextual concept.",
+        "verdict": "pass"
+      },
+      "category": "スポーツ用品",
+      "clarity": "Very clear.",
+      "concreteness": "Very high; a tangible structure.",
+      "definition": "An escalator is a moving staircase that carries people between floors.",
+      "dxy": 0.5923593044281006,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Very familiar.",
+      "generation_rank": 14,
+      "id": "c15-10-y-14",
+      "name": "escalator",
+      "pair_id": "c15-10-14",
+      "pos": "noun",
+      "rank": 15,
+      "token_diff": 1,
+      "x_id": "c15-10",
+      "x_tokens": 3,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [
+        "athletics track"
+      ],
+      "ambiguity": "Low; a recognizable sports facility.",
+      "audit": {
+        "id": "c15-10-y-15",
+        "missing_aliases": [],
+        "reason": "A familiar noun with a clear, accurate definition. The listed alias is suitable; it is distinct from the contextual concept.",
+        "verdict": "pass"
+      },
+      "category": "スポーツ用品",
+      "clarity": "Very clear.",
+      "concreteness": "High; a physical place.",
+      "definition": "A running track is a marked course designed for running races and training.",
+      "dxy": 0.5842481255531311,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Familiar.",
+      "generation_rank": 15,
+      "id": "c15-10-y-15",
+      "name": "running track",
+      "pair_id": "c15-10-15",
+      "pos": "noun",
+      "rank": 16,
+      "token_diff": 1,
+      "x_id": "c15-10",
+      "x_tokens": 3,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Low; a well-known sporting event.",
+      "audit": {
+        "id": "c15-10-y-16",
+        "missing_aliases": [],
+        "reason": "A very familiar noun with an accurate, clear definition of the standard race distance. It is distinct from the contextual concept.",
+        "verdict": "pass"
+      },
+      "category": "スポーツ用品",
+      "clarity": "Very clear.",
+      "concreteness": "Moderate; an event rather than an object.",
+      "definition": "A marathon is a long-distance running race covering 26 miles and 385 yards.",
+      "dxy": 0.7385653257369995,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Very familiar.",
+      "generation_rank": 16,
+      "id": "c15-10-y-16",
+      "name": "marathon",
+      "pair_id": "c15-10-16",
+      "pos": "noun",
+      "rank": 7,
+      "token_diff": 1,
+      "x_id": "c15-10",
+      "x_tokens": 3,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [
+        "pool"
+      ],
+      "ambiguity": "Low; a familiar recreational facility.",
+      "audit": {
+        "id": "c15-10-y-17",
+        "missing_aliases": [],
+        "reason": "A very familiar noun with a clear, accurate definition. The listed alias is standard; it is distinct from the contextual concept.",
+        "verdict": "pass"
+      },
+      "category": "スポーツ用品",
+      "clarity": "Very clear.",
+      "concreteness": "Very high; a tangible place.",
+      "definition": "A swimming pool is a large container of water used for swimming.",
+      "dxy": 0.7810976505279541,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": true,
+      "familiarity": "Very familiar.",
+      "generation_rank": 17,
+      "id": "c15-10-y-17",
+      "name": "swimming pool",
+      "pair_id": "c15-10-17",
+      "pos": "noun",
+      "rank": 1,
+      "token_diff": 0,
+      "x_id": "c15-10",
+      "x_tokens": 3,
+      "y_tokens": 3
+    },
+    {
+      "aliases": [
+        "bike"
+      ],
+      "ambiguity": "Low; a familiar vehicle.",
+      "audit": {
+        "id": "c15-10-y-18",
+        "missing_aliases": [],
+        "reason": "A very familiar noun with a clear, accurate definition. The listed alias is standard; it is distinct from the contextual concept.",
+        "verdict": "pass"
+      },
+      "category": "スポーツ用品",
+      "clarity": "Very clear.",
+      "concreteness": "Very high; a tangible object.",
+      "definition": "A bicycle is a two-wheeled vehicle propelled by pedals.",
+      "dxy": 0.7415868043899536,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Very familiar.",
+      "generation_rank": 18,
+      "id": "c15-10-y-18",
+      "name": "bicycle",
+      "pair_id": "c15-10-18",
+      "pos": "noun",
+      "rank": 6,
+      "token_diff": 1,
+      "x_id": "c15-10",
+      "x_tokens": 3,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [
+        "laundry machine",
+        "washer"
+      ],
+      "ambiguity": "Low; a familiar household appliance.",
+      "audit": {
+        "id": "c15-10-y-19",
+        "missing_aliases": [
+          "laundry machine"
+        ],
+        "reason": "A very familiar noun with a clear, accurate definition. The listed alias is standard; it is distinct from the contextual concept.",
+        "verdict": "pass"
+      },
+      "category": "スポーツ用品",
+      "clarity": "Very clear.",
+      "concreteness": "Very high; a tangible object.",
+      "definition": "A washing machine is a household appliance that cleans clothes with water and detergent.",
+      "dxy": 0.5672034621238708,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Very familiar.",
+      "generation_rank": 19,
+      "id": "c15-10-y-19",
+      "name": "washing machine",
+      "pair_id": "c15-10-19",
+      "pos": "noun",
+      "rank": 17,
+      "token_diff": 1,
+      "x_id": "c15-10",
+      "x_tokens": 3,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [
+        "lift"
+      ],
+      "ambiguity": "Low; a familiar building fixture.",
+      "audit": {
+        "id": "c15-10-y-20",
+        "missing_aliases": [],
+        "reason": "A very familiar noun with a clear, accurate definition. The listed alias is standard; it is distinct from the contextual concept.",
+        "verdict": "pass"
+      },
+      "category": "スポーツ用品",
+      "clarity": "Very clear.",
+      "concreteness": "Very high; a tangible structure.",
+      "definition": "An elevator is a powered platform or compartment that carries people between floors.",
+      "dxy": 0.6466609239578247,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Very familiar.",
+      "generation_rank": 20,
+      "id": "c15-10-y-20",
+      "name": "elevator",
+      "pair_id": "c15-10-20",
+      "pos": "noun",
+      "rank": 9,
+      "token_diff": 1,
+      "x_id": "c15-10",
+      "x_tokens": 3,
+      "y_tokens": 2
+    }
+  ]
+}

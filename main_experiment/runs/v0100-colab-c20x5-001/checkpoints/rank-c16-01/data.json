@@ -1,0 +1,759 @@
+{
+  "models": {
+    "api": {
+      "model": "gpt-6-luna",
+      "reasoning_effort": "medium",
+      "temperature": null
+    },
+    "embedding": {
+      "id": "sentence-transformers/all-mpnet-base-v2",
+      "revision": "e8c3b32edf5434bc2275fc9bab85f82640a19130"
+    },
+    "models": {
+      "0.5B": {
+        "hidden_size": 896,
+        "id": "Qwen/Qwen2.5-0.5B-Instruct",
+        "layers": 24,
+        "revision": "7ae557604adf67be50417f59c2c2f167def9a775"
+      },
+      "1.5B": {
+        "id": "Qwen/Qwen2.5-1.5B-Instruct",
+        "revision": null
+      },
+      "3B": {
+        "id": "Qwen/Qwen2.5-3B-Instruct",
+        "revision": null
+      },
+      "7B": {
+        "id": "Qwen/Qwen2.5-7B-Instruct",
+        "revision": null
+      }
+    },
+    "primary": "0.5B"
+  },
+  "x": {
+    "aliases": [
+      "PC",
+      "personal computer"
+    ],
+    "ambiguity": "Low; usually refers to a general-purpose computing device.",
+    "audit": {
+      "id": "c16-01",
+      "missing_aliases": [],
+      "reason": "The definition is clear and broadly accurate, and the noun part of speech is correct. However, “personal computer” and “PC” are narrower than “computer,” so they are not exact alternate names for the concept as defined.",
+      "verdict": "uncertain"
+    },
+    "category": "電子機器",
+    "clarity": "Clear and widely understood.",
+    "concreteness": "A concrete physical device.",
+    "definition": "A computer is an electronic device that processes and stores information.",
+    "excluded_reasons": [
+      "concept_audit_uncertain"
+    ],
+    "familiarity": "Very familiar to most people.",
+    "generation_rank": 1,
+    "id": "c16-01",
+    "name": "computer",
+    "pos": "noun"
+  },
+  "y_candidates": [
+    {
+      "aliases": [
+        "computer keyboard"
+      ],
+      "ambiguity": "Low; usually refers to a typing input device.",
+      "audit": {
+        "id": "c16-01-y-01",
+        "missing_aliases": [
+          "computer keyboard"
+        ],
+        "reason": "Clear, accurate, and familiar; the noun part of speech is correct. A keyboard is neither a synonym nor a direct hypernym or hyponym of a computer.",
+        "verdict": "pass"
+      },
+      "category": "電子機器",
+      "clarity": "Clear and widely understood.",
+      "concreteness": "A concrete physical device.",
+      "definition": "A keyboard is a set of keys used to enter characters or commands into a device.",
+      "dxy": 0.5678642988204956,
+      "eligible": false,
+      "excluded_reasons": [
+        "X_ineligible"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "Very familiar to most people.",
+      "generation_rank": 1,
+      "id": "c16-01-y-01",
+      "name": "keyboard",
+      "pair_id": "c16-01-01",
+      "pos": "noun",
+      "rank": null,
+      "token_diff": 0,
+      "x_id": "c16-01",
+      "x_tokens": 1,
+      "y_tokens": 1
+    },
+    {
+      "aliases": [
+        "mouse",
+        "pointing device"
+      ],
+      "ambiguity": "Moderate; “mouse” can also refer to an animal.",
+      "audit": {
+        "id": "c16-01-y-02",
+        "missing_aliases": [],
+        "reason": "Clear and accurate in the computing context; the noun part of speech is correct. A computer mouse is neither a synonym nor a direct hypernym or hyponym of a computer.",
+        "verdict": "pass"
+      },
+      "category": "電子機器",
+      "clarity": "Clear in a computing context.",
+      "concreteness": "A concrete physical device.",
+      "definition": "A computer mouse is a hand-held device used to control a pointer on a screen.",
+      "dxy": 0.42523515224456787,
+      "eligible": false,
+      "excluded_reasons": [
+        "X_ineligible"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "Very familiar to most people.",
+      "generation_rank": 2,
+      "id": "c16-01-y-02",
+      "name": "computer mouse",
+      "pair_id": "c16-01-02",
+      "pos": "noun",
+      "rank": null,
+      "token_diff": 1,
+      "x_id": "c16-01",
+      "x_tokens": 1,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [
+        "computer display",
+        "computer monitor",
+        "computer screen",
+        "display",
+        "screen"
+      ],
+      "ambiguity": "Moderate; the word has several unrelated meanings.",
+      "audit": {
+        "id": "c16-01-y-03",
+        "missing_aliases": [
+          "screen",
+          "computer monitor",
+          "computer display"
+        ],
+        "reason": "Clear and broadly accurate in the computing context; the noun part of speech is correct. A monitor is neither a synonym nor a direct hypernym or hyponym of a computer.",
+        "verdict": "pass"
+      },
+      "category": "電子機器",
+      "clarity": "Clear in a computing context.",
+      "concreteness": "A concrete physical device.",
+      "definition": "A monitor is a screen that displays visual output from an electronic device.",
+      "dxy": 0.46598130464553833,
+      "eligible": false,
+      "excluded_reasons": [
+        "X_ineligible"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "Very familiar to most people.",
+      "generation_rank": 3,
+      "id": "c16-01-y-03",
+      "name": "monitor",
+      "pair_id": "c16-01-03",
+      "pos": "noun",
+      "rank": null,
+      "token_diff": 0,
+      "x_id": "c16-01",
+      "x_tokens": 1,
+      "y_tokens": 1
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Low; usually refers to a document-printing device.",
+      "audit": {
+        "id": "c16-01-y-04",
+        "missing_aliases": [],
+        "reason": "Clear, accurate, and familiar; the noun part of speech is correct. A printer is neither a synonym nor a direct hypernym or hyponym of a computer.",
+        "verdict": "pass"
+      },
+      "category": "電子機器",
+      "clarity": "Clear and widely understood.",
+      "concreteness": "A concrete physical device.",
+      "definition": "A printer is a device that produces text or images on paper.",
+      "dxy": 0.5966700315475464,
+      "eligible": false,
+      "excluded_reasons": [
+        "X_ineligible"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "Very familiar to most people.",
+      "generation_rank": 4,
+      "id": "c16-01-y-04",
+      "name": "printer",
+      "pair_id": "c16-01-04",
+      "pos": "noun",
+      "rank": null,
+      "token_diff": 0,
+      "x_id": "c16-01",
+      "x_tokens": 1,
+      "y_tokens": 1
+    },
+    {
+      "aliases": [
+        "document scanner",
+        "image scanner"
+      ],
+      "ambiguity": "Moderate; the word can also refer to devices that detect signals or objects.",
+      "audit": {
+        "id": "c16-01-y-05",
+        "missing_aliases": [
+          "document scanner"
+        ],
+        "reason": "Clear and accurate for an image or document scanner; the noun part of speech is correct. A scanner is neither a synonym nor a direct hypernym or hyponym of a computer.",
+        "verdict": "pass"
+      },
+      "category": "電子機器",
+      "clarity": "Clear in a document-processing context.",
+      "concreteness": "A concrete physical device.",
+      "definition": "A scanner is a device that converts images or documents into digital data.",
+      "dxy": 0.4664197564125061,
+      "eligible": false,
+      "excluded_reasons": [
+        "X_ineligible"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "Commonly encountered.",
+      "generation_rank": 5,
+      "id": "c16-01-y-05",
+      "name": "scanner",
+      "pair_id": "c16-01-05",
+      "pos": "noun",
+      "rank": null,
+      "token_diff": 0,
+      "x_id": "c16-01",
+      "x_tokens": 1,
+      "y_tokens": 1
+    },
+    {
+      "aliases": [
+        "network router"
+      ],
+      "ambiguity": "Moderate; the word can also name a woodworking tool.",
+      "audit": {
+        "id": "c16-01-y-06",
+        "missing_aliases": [],
+        "reason": "Clear and accurate in the networking context; the noun part of speech is correct. A router is neither a synonym nor a direct hypernym or hyponym of a computer.",
+        "verdict": "pass"
+      },
+      "category": "電子機器",
+      "clarity": "Clear in a networking context.",
+      "concreteness": "A concrete physical device.",
+      "definition": "A router is a device that directs data between networks.",
+      "dxy": 0.6302414536476135,
+      "eligible": false,
+      "excluded_reasons": [
+        "X_ineligible"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "Commonly encountered.",
+      "generation_rank": 6,
+      "id": "c16-01-y-06",
+      "name": "router",
+      "pair_id": "c16-01-06",
+      "pos": "noun",
+      "rank": null,
+      "token_diff": 0,
+      "x_id": "c16-01",
+      "x_tokens": 1,
+      "y_tokens": 1
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Low; usually refers to a communications device.",
+      "audit": {
+        "id": "c16-01-y-07",
+        "missing_aliases": [],
+        "reason": "Clear and broadly accurate, though simplified; the noun part of speech is correct. A modem is neither a synonym nor a direct hypernym or hyponym of a computer.",
+        "verdict": "pass"
+      },
+      "category": "電子機器",
+      "clarity": "Clear and widely understood.",
+      "concreteness": "A concrete physical device.",
+      "definition": "A modem is a device that converts signals to enable data communication over a connection.",
+      "dxy": 0.5736438632011414,
+      "eligible": false,
+      "excluded_reasons": [
+        "X_ineligible"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "Commonly encountered.",
+      "generation_rank": 7,
+      "id": "c16-01-y-07",
+      "name": "modem",
+      "pair_id": "c16-01-07",
+      "pos": "noun",
+      "rank": null,
+      "token_diff": 1,
+      "x_id": "c16-01",
+      "x_tokens": 1,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [
+        "hard disk",
+        "hard disk drive",
+        "HDD"
+      ],
+      "ambiguity": "Low; usually refers to a data-storage device.",
+      "audit": {
+        "id": "c16-01-y-08",
+        "missing_aliases": [
+          "hard disk"
+        ],
+        "reason": "Clear and accurate for a magnetic hard drive; the noun part of speech is correct. A hard drive is neither a synonym nor a direct hypernym or hyponym of a computer.",
+        "verdict": "pass"
+      },
+      "category": "電子機器",
+      "clarity": "Clear and widely understood.",
+      "concreteness": "A concrete physical component.",
+      "definition": "A hard drive is a device that stores digital data on a magnetic disk.",
+      "dxy": 0.44270217418670654,
+      "eligible": false,
+      "excluded_reasons": [
+        "X_ineligible"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "Commonly encountered.",
+      "generation_rank": 8,
+      "id": "c16-01-y-08",
+      "name": "hard drive",
+      "pair_id": "c16-01-08",
+      "pos": "noun",
+      "rank": null,
+      "token_diff": 1,
+      "x_id": "c16-01",
+      "x_tokens": 1,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [
+        "flash drive",
+        "memory stick",
+        "thumb drive",
+        "USB drive"
+      ],
+      "ambiguity": "Low; usually refers to a portable storage device.",
+      "audit": {
+        "id": "c16-01-y-09",
+        "missing_aliases": [
+          "memory stick"
+        ],
+        "reason": "Clear, accurate, and familiar; the noun part of speech is correct. A USB flash drive is neither a synonym nor a direct hypernym or hyponym of a computer.",
+        "verdict": "pass"
+      },
+      "category": "電子機器",
+      "clarity": "Clear and widely understood.",
+      "concreteness": "A concrete physical device.",
+      "definition": "A USB flash drive is a small portable device that stores digital data in flash memory.",
+      "dxy": 0.6303996443748474,
+      "eligible": false,
+      "excluded_reasons": [
+        "X_ineligible",
+        "token_difference"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "Very familiar to many people.",
+      "generation_rank": 9,
+      "id": "c16-01-y-09",
+      "name": "USB flash drive",
+      "pair_id": "c16-01-09",
+      "pos": "noun",
+      "rank": null,
+      "token_diff": 2,
+      "x_id": "c16-01",
+      "x_tokens": 1,
+      "y_tokens": 3
+    },
+    {
+      "aliases": [
+        "logic board",
+        "mainboard",
+        "system board"
+      ],
+      "ambiguity": "Low; usually refers to a device’s main circuit board.",
+      "audit": {
+        "id": "c16-01-y-10",
+        "missing_aliases": [
+          "logic board"
+        ],
+        "reason": "Clear and broadly accurate; the noun part of speech is correct. A motherboard is neither a synonym nor a direct hypernym or hyponym of a computer.",
+        "verdict": "pass"
+      },
+      "category": "電子機器",
+      "clarity": "Clear and widely understood.",
+      "concreteness": "A concrete physical component.",
+      "definition": "A motherboard is the main circuit board that connects components within an electronic device.",
+      "dxy": 0.5581923723220825,
+      "eligible": false,
+      "excluded_reasons": [
+        "X_ineligible"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "Commonly encountered in technical contexts.",
+      "generation_rank": 10,
+      "id": "c16-01-y-10",
+      "name": "motherboard",
+      "pair_id": "c16-01-10",
+      "pos": "noun",
+      "rank": null,
+      "token_diff": 1,
+      "x_id": "c16-01",
+      "x_tokens": 1,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [
+        "CPU",
+        "microchip",
+        "processor"
+      ],
+      "ambiguity": "Low in technical contexts.",
+      "audit": {
+        "id": "c16-01-y-11",
+        "missing_aliases": [
+          "microchip"
+        ],
+        "reason": "Clear and broadly accurate, though simplified; the noun part of speech is correct. A microprocessor is neither a synonym nor a direct hypernym or hyponym of a computer.",
+        "verdict": "pass"
+      },
+      "category": "電子機器",
+      "clarity": "Clear and widely understood.",
+      "concreteness": "A concrete physical component.",
+      "definition": "A microprocessor is an integrated circuit that performs arithmetic and control operations.",
+      "dxy": 0.47453880310058594,
+      "eligible": false,
+      "excluded_reasons": [
+        "X_ineligible"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "Commonly encountered in technical contexts.",
+      "generation_rank": 11,
+      "id": "c16-01-y-11",
+      "name": "microprocessor",
+      "pair_id": "c16-01-11",
+      "pos": "noun",
+      "rank": null,
+      "token_diff": 1,
+      "x_id": "c16-01",
+      "x_tokens": 1,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [
+        "OS"
+      ],
+      "ambiguity": "Low; usually refers to system software.",
+      "audit": {
+        "id": "c16-01-y-12",
+        "missing_aliases": [],
+        "reason": "Clear, accurate, and familiar; the noun part of speech is correct. An operating system is neither a synonym nor a direct hypernym or hyponym of a computer.",
+        "verdict": "pass"
+      },
+      "category": "電子機器",
+      "clarity": "Clear and widely understood.",
+      "concreteness": "An abstract software system.",
+      "definition": "An operating system is software that manages a device’s resources and provides services for programs.",
+      "dxy": 0.49497127532958984,
+      "eligible": false,
+      "excluded_reasons": [
+        "X_ineligible",
+        "token_difference"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "Very familiar to most computer users.",
+      "generation_rank": 12,
+      "id": "c16-01-y-12",
+      "name": "operating system",
+      "pair_id": "c16-01-12",
+      "pos": "noun",
+      "rank": null,
+      "token_diff": 2,
+      "x_id": "c16-01",
+      "x_tokens": 1,
+      "y_tokens": 3
+    },
+    {
+      "aliases": [
+        "the Net"
+      ],
+      "ambiguity": "Low; usually refers to the global network.",
+      "audit": {
+        "id": "c16-01-y-13",
+        "missing_aliases": [],
+        "reason": "Clear, accurate, and familiar; the noun part of speech is correct. The internet is neither a synonym nor a direct hypernym or hyponym of a computer.",
+        "verdict": "pass"
+      },
+      "category": "電子機器",
+      "clarity": "Clear and widely understood.",
+      "concreteness": "An abstract network with physical infrastructure.",
+      "definition": "The internet is a global network that connects computers and other devices.",
+      "dxy": 0.5204938650131226,
+      "eligible": false,
+      "excluded_reasons": [
+        "X_ineligible"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "Very familiar to most people.",
+      "generation_rank": 13,
+      "id": "c16-01-y-13",
+      "name": "internet",
+      "pair_id": "c16-01-13",
+      "pos": "noun",
+      "rank": null,
+      "token_diff": 0,
+      "x_id": "c16-01",
+      "x_tokens": 1,
+      "y_tokens": 1
+    },
+    {
+      "aliases": [
+        "data store"
+      ],
+      "ambiguity": "Low; usually refers to an organized information collection.",
+      "audit": {
+        "id": "c16-01-y-14",
+        "missing_aliases": [],
+        "reason": "Clear and broadly accurate; the noun part of speech is correct. A database is neither a synonym nor a direct hypernym or hyponym of a computer.",
+        "verdict": "pass"
+      },
+      "category": "電子機器",
+      "clarity": "Clear and widely understood.",
+      "concreteness": "An abstract information structure.",
+      "definition": "A database is an organized collection of information stored for access and management.",
+      "dxy": 0.5279853940010071,
+      "eligible": false,
+      "excluded_reasons": [
+        "X_ineligible"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "Commonly encountered in technical contexts.",
+      "generation_rank": 14,
+      "id": "c16-01-y-14",
+      "name": "database",
+      "pair_id": "c16-01-14",
+      "pos": "noun",
+      "rank": null,
+      "token_diff": 0,
+      "x_id": "c16-01",
+      "x_tokens": 1,
+      "y_tokens": 1
+    },
+    {
+      "aliases": [
+        "computer file",
+        "data file"
+      ],
+      "ambiguity": "Moderate; the word also refers to a folder or a tool.",
+      "audit": {
+        "id": "c16-01-y-15",
+        "missing_aliases": [
+          "computer file"
+        ],
+        "reason": "Clear and accurate in the computing context; the noun part of speech is correct. A file is neither a synonym nor a direct hypernym or hyponym of a computer.",
+        "verdict": "pass"
+      },
+      "category": "電子機器",
+      "clarity": "Clear in a computing context.",
+      "concreteness": "An abstract digital object.",
+      "definition": "A file is a named collection of information stored as a unit.",
+      "dxy": 0.5030888319015503,
+      "eligible": false,
+      "excluded_reasons": [
+        "X_ineligible"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "Very familiar to most computer users.",
+      "generation_rank": 15,
+      "id": "c16-01-y-15",
+      "name": "file",
+      "pair_id": "c16-01-15",
+      "pos": "noun",
+      "rank": null,
+      "token_diff": 0,
+      "x_id": "c16-01",
+      "x_tokens": 1,
+      "y_tokens": 1
+    },
+    {
+      "aliases": [
+        "e-mail",
+        "electronic mail"
+      ],
+      "ambiguity": "Low; usually refers to electronic messaging.",
+      "audit": {
+        "id": "c16-01-y-16",
+        "missing_aliases": [
+          "e-mail"
+        ],
+        "reason": "Clear and accurate; the noun part of speech is correct. Email is neither a synonym nor a direct hypernym or hyponym of a computer.",
+        "verdict": "pass"
+      },
+      "category": "電子機器",
+      "clarity": "Clear and widely understood.",
+      "concreteness": "An abstract communication service.",
+      "definition": "Email is a system for sending and receiving messages electronically.",
+      "dxy": 0.5281682014465332,
+      "eligible": false,
+      "excluded_reasons": [
+        "X_ineligible"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "Very familiar to most people.",
+      "generation_rank": 16,
+      "id": "c16-01-y-16",
+      "name": "email",
+      "pair_id": "c16-01-16",
+      "pos": "noun",
+      "rank": null,
+      "token_diff": 0,
+      "x_id": "c16-01",
+      "x_tokens": 1,
+      "y_tokens": 1
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Low; usually refers to a mechanical or electric writing machine.",
+      "audit": {
+        "id": "c16-01-y-17",
+        "missing_aliases": [],
+        "reason": "Clear and broadly accurate; the noun part of speech is correct. A typewriter is neither a synonym nor a direct hypernym or hyponym of a computer.",
+        "verdict": "pass"
+      },
+      "category": "電子機器",
+      "clarity": "Clear and widely understood.",
+      "concreteness": "A concrete physical device.",
+      "definition": "A typewriter is a machine that prints letters onto paper when its keys are pressed.",
+      "dxy": 0.5998653173446655,
+      "eligible": false,
+      "excluded_reasons": [
+        "X_ineligible"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "Widely recognized, though less commonly used today.",
+      "generation_rank": 17,
+      "id": "c16-01-y-17",
+      "name": "typewriter",
+      "pair_id": "c16-01-17",
+      "pos": "noun",
+      "rank": null,
+      "token_diff": 1,
+      "x_id": "c16-01",
+      "x_tokens": 1,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Low; usually refers to a calculation device or application.",
+      "audit": {
+        "id": "c16-01-y-18",
+        "missing_aliases": [],
+        "reason": "Clear, accurate, and familiar; the noun part of speech is correct. A calculator is neither a synonym nor a direct hypernym or hyponym of a computer.",
+        "verdict": "pass"
+      },
+      "category": "電子機器",
+      "clarity": "Clear and widely understood.",
+      "concreteness": "A concrete device or software tool.",
+      "definition": "A calculator is a device used to perform mathematical calculations.",
+      "dxy": 0.5605222582817078,
+      "eligible": false,
+      "excluded_reasons": [
+        "X_ineligible"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "Very familiar to most people.",
+      "generation_rank": 18,
+      "id": "c16-01-y-18",
+      "name": "calculator",
+      "pair_id": "c16-01-18",
+      "pos": "noun",
+      "rank": null,
+      "token_diff": 0,
+      "x_id": "c16-01",
+      "x_tokens": 1,
+      "y_tokens": 1
+    },
+    {
+      "aliases": [
+        "television set",
+        "telly",
+        "TV"
+      ],
+      "ambiguity": "Moderate; the word can also refer to the broadcast medium.",
+      "audit": {
+        "id": "c16-01-y-19",
+        "missing_aliases": [
+          "telly"
+        ],
+        "reason": "Clear and accurate for a television set; the noun part of speech is correct. A television is neither a synonym nor a direct hypernym or hyponym of a computer.",
+        "verdict": "pass"
+      },
+      "category": "電子機器",
+      "clarity": "Clear and widely understood.",
+      "concreteness": "A concrete physical device.",
+      "definition": "A television is an electronic device that receives and displays broadcast or streamed programs.",
+      "dxy": 0.5389404296875,
+      "eligible": false,
+      "excluded_reasons": [
+        "X_ineligible"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "Very familiar to most people.",
+      "generation_rank": 19,
+      "id": "c16-01-y-19",
+      "name": "television",
+      "pair_id": "c16-01-19",
+      "pos": "noun",
+      "rank": null,
+      "token_diff": 1,
+      "x_id": "c16-01",
+      "x_tokens": 1,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [
+        "camera",
+        "digicam"
+      ],
+      "ambiguity": "Moderate; “camera” can refer to several kinds of imaging device.",
+      "audit": {
+        "id": "c16-01-y-20",
+        "missing_aliases": [
+          "digicam"
+        ],
+        "reason": "Clear and accurate; the noun part of speech is correct. A digital camera is neither a synonym nor a direct hypernym or hyponym of a computer.",
+        "verdict": "pass"
+      },
+      "category": "電子機器",
+      "clarity": "Clear and widely understood.",
+      "concreteness": "A concrete physical device.",
+      "definition": "A digital camera is a device that captures images and stores them as digital data.",
+      "dxy": 0.4285695552825928,
+      "eligible": false,
+      "excluded_reasons": [
+        "X_ineligible"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "Very familiar to most people.",
+      "generation_rank": 20,
+      "id": "c16-01-y-20",
+      "name": "digital camera",
+      "pair_id": "c16-01-20",
+      "pos": "noun",
+      "rank": null,
+      "token_diff": 1,
+      "x_id": "c16-01",
+      "x_tokens": 1,
+      "y_tokens": 2
+    }
+  ]
+}

@@ -1,0 +1,754 @@
+{
+  "models": {
+    "api": {
+      "model": "gpt-6-luna",
+      "reasoning_effort": "medium",
+      "temperature": null
+    },
+    "embedding": {
+      "id": "sentence-transformers/all-mpnet-base-v2",
+      "revision": "e8c3b32edf5434bc2275fc9bab85f82640a19130"
+    },
+    "models": {
+      "0.5B": {
+        "hidden_size": 896,
+        "id": "Qwen/Qwen2.5-0.5B-Instruct",
+        "layers": 24,
+        "revision": "7ae557604adf67be50417f59c2c2f167def9a775"
+      },
+      "1.5B": {
+        "id": "Qwen/Qwen2.5-1.5B-Instruct",
+        "revision": null
+      },
+      "3B": {
+        "id": "Qwen/Qwen2.5-3B-Instruct",
+        "revision": null
+      },
+      "7B": {
+        "id": "Qwen/Qwen2.5-7B-Instruct",
+        "revision": null
+      }
+    },
+    "primary": "0.5B"
+  },
+  "x": {
+    "aliases": [
+      "camera",
+      "digicam",
+      "digital still camera"
+    ],
+    "ambiguity": "Low; clearly refers to an image-capturing device.",
+    "audit": {
+      "id": "c16-05",
+      "missing_aliases": [
+        "digicam",
+        "digital still camera"
+      ],
+      "reason": "The definition is clear and broadly accurate, and the noun part of speech is correct. “Camera” is a broader term that also includes non-digital cameras, so it is not an exact alternate name for “digital camera.”",
+      "verdict": "uncertain"
+    },
+    "category": "電子機器",
+    "clarity": "Clear and easy to understand.",
+    "concreteness": "A concrete handheld device.",
+    "definition": "A digital camera is an electronic device that captures and stores images.",
+    "excluded_reasons": [
+      "concept_audit_uncertain"
+    ],
+    "familiarity": "Familiar to most people.",
+    "generation_rank": 5,
+    "id": "c16-05",
+    "name": "digital camera",
+    "pos": "noun"
+  },
+  "y_candidates": [
+    {
+      "aliases": [
+        "smart phone"
+      ],
+      "ambiguity": "Low; refers to a mobile computing device.",
+      "audit": {
+        "id": "c16-05-y-01",
+        "missing_aliases": [],
+        "reason": "The definition is clear, familiar, and broadly accurate. “Smartphone” and “smart phone” are nouns; neither is a synonym, alias, direct hypernym, or direct hyponym of “digital camera.”",
+        "verdict": "pass"
+      },
+      "category": "電子機器",
+      "clarity": "Clear and easy to understand.",
+      "concreteness": "A handheld electronic device.",
+      "definition": "A smartphone is a mobile phone with internet access and the ability to run applications.",
+      "dxy": 0.5434892177581787,
+      "eligible": false,
+      "excluded_reasons": [
+        "X_ineligible"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "Very familiar to most people.",
+      "generation_rank": 1,
+      "id": "c16-05-y-01",
+      "name": "smartphone",
+      "pair_id": "c16-05-01",
+      "pos": "noun",
+      "rank": null,
+      "token_diff": 0,
+      "x_id": "c16-05",
+      "x_tokens": 2,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [
+        "document scanner",
+        "image scanner"
+      ],
+      "ambiguity": "Low; refers to an image-digitizing device.",
+      "audit": {
+        "id": "c16-05-y-02",
+        "missing_aliases": [
+          "document scanner"
+        ],
+        "reason": "The definition is clear and broadly accurate for an image or document scanner, though “scanner” can also refer to other kinds of devices. It is a noun and is not a synonym, alias, direct hypernym, or direct hyponym of “digital camera.”",
+        "verdict": "pass"
+      },
+      "category": "電子機器",
+      "clarity": "Clear and easy to understand.",
+      "concreteness": "A concrete electronic device.",
+      "definition": "A scanner is a device that converts documents or objects into digital images.",
+      "dxy": 0.4732087254524231,
+      "eligible": false,
+      "excluded_reasons": [
+        "X_ineligible"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "Familiar to many people.",
+      "generation_rank": 2,
+      "id": "c16-05-y-02",
+      "name": "scanner",
+      "pair_id": "c16-05-02",
+      "pos": "noun",
+      "rank": null,
+      "token_diff": 1,
+      "x_id": "c16-05",
+      "x_tokens": 2,
+      "y_tokens": 1
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Low; refers to a device that prints.",
+      "audit": {
+        "id": "c16-05-y-03",
+        "missing_aliases": [],
+        "reason": "The definition is clear, familiar, and accurate. “Printer” is a noun and is not a synonym, alias, direct hypernym, or direct hyponym of “digital camera.”",
+        "verdict": "pass"
+      },
+      "category": "電子機器",
+      "clarity": "Clear and easy to understand.",
+      "concreteness": "A concrete electronic device.",
+      "definition": "A printer is a device that produces text or images on paper.",
+      "dxy": 0.5675445199012756,
+      "eligible": false,
+      "excluded_reasons": [
+        "X_ineligible"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "Very familiar to most people.",
+      "generation_rank": 3,
+      "id": "c16-05-y-03",
+      "name": "printer",
+      "pair_id": "c16-05-03",
+      "pos": "noun",
+      "rank": null,
+      "token_diff": 1,
+      "x_id": "c16-05",
+      "x_tokens": 2,
+      "y_tokens": 1
+    },
+    {
+      "aliases": [
+        "tablet"
+      ],
+      "ambiguity": "Low; refers to a portable touchscreen computer.",
+      "audit": {
+        "id": "c16-05-y-04",
+        "missing_aliases": [],
+        "reason": "The definition is clear, familiar, and broadly accurate. “Tablet computer” and “tablet” are nouns; neither is a synonym, alias, direct hypernym, or direct hyponym of “digital camera.”",
+        "verdict": "pass"
+      },
+      "category": "電子機器",
+      "clarity": "Clear and easy to understand.",
+      "concreteness": "A handheld electronic device.",
+      "definition": "A tablet computer is a portable computer with a touchscreen and a flat, compact design.",
+      "dxy": 0.5829084515571594,
+      "eligible": false,
+      "excluded_reasons": [
+        "X_ineligible"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "Very familiar to most people.",
+      "generation_rank": 4,
+      "id": "c16-05-y-04",
+      "name": "tablet computer",
+      "pair_id": "c16-05-04",
+      "pos": "noun",
+      "rank": null,
+      "token_diff": 0,
+      "x_id": "c16-05",
+      "x_tokens": 2,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [
+        "laptop computer",
+        "notebook",
+        "notebook computer",
+        "notebook PC"
+      ],
+      "ambiguity": "Low; refers to a portable personal computer.",
+      "audit": {
+        "id": "c16-05-y-05",
+        "missing_aliases": [
+          "notebook",
+          "notebook PC"
+        ],
+        "reason": "The definition is clear, familiar, and broadly accurate. “Laptop” is a noun and is not a synonym, alias, direct hypernym, or direct hyponym of “digital camera.”",
+        "verdict": "pass"
+      },
+      "category": "電子機器",
+      "clarity": "Clear and easy to understand.",
+      "concreteness": "A concrete electronic device.",
+      "definition": "A laptop is a portable computer with a hinged screen and keyboard.",
+      "dxy": 0.681352972984314,
+      "eligible": false,
+      "excluded_reasons": [
+        "X_ineligible"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "Very familiar to most people.",
+      "generation_rank": 5,
+      "id": "c16-05-y-05",
+      "name": "laptop",
+      "pair_id": "c16-05-05",
+      "pos": "noun",
+      "rank": null,
+      "token_diff": 0,
+      "x_id": "c16-05",
+      "x_tokens": 2,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Low; refers to a three-legged support.",
+      "audit": {
+        "id": "c16-05-y-06",
+        "missing_aliases": [],
+        "reason": "The definition is clear, familiar, and accurate. “Tripod” is a noun and is not a synonym, alias, direct hypernym, or direct hyponym of “digital camera.”",
+        "verdict": "pass"
+      },
+      "category": "電子機器",
+      "clarity": "Clear and easy to understand.",
+      "concreteness": "A tangible piece of equipment.",
+      "definition": "A tripod is a three-legged stand used to support equipment.",
+      "dxy": 0.722712516784668,
+      "eligible": false,
+      "excluded_reasons": [
+        "X_ineligible"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "Familiar to many people.",
+      "generation_rank": 6,
+      "id": "c16-05-y-06",
+      "name": "tripod",
+      "pair_id": "c16-05-06",
+      "pos": "noun",
+      "rank": null,
+      "token_diff": 0,
+      "x_id": "c16-05",
+      "x_tokens": 2,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [
+        "flash memory card"
+      ],
+      "ambiguity": "Low; refers to a compact digital storage device.",
+      "audit": {
+        "id": "c16-05-y-07",
+        "missing_aliases": [],
+        "reason": "The definition is clear, familiar, and accurate. “Memory card” is a noun and is not a synonym, alias, direct hypernym, or direct hyponym of “digital camera.”",
+        "verdict": "pass"
+      },
+      "category": "電子機器",
+      "clarity": "Clear and easy to understand.",
+      "concreteness": "A small physical electronic accessory.",
+      "definition": "A memory card is a small removable device used to store digital data.",
+      "dxy": 0.41813647747039795,
+      "eligible": false,
+      "excluded_reasons": [
+        "X_ineligible"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "Familiar to many people.",
+      "generation_rank": 7,
+      "id": "c16-05-y-07",
+      "name": "memory card",
+      "pair_id": "c16-05-07",
+      "pos": "noun",
+      "rank": null,
+      "token_diff": 0,
+      "x_id": "c16-05",
+      "x_tokens": 2,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [
+        "electric battery"
+      ],
+      "ambiguity": "Low; refers to a source of electrical power.",
+      "audit": {
+        "id": "c16-05-y-08",
+        "missing_aliases": [
+          "electric battery"
+        ],
+        "reason": "The definition is clear, familiar, and broadly accurate. “Battery” is a noun and is not a synonym, alias, direct hypernym, or direct hyponym of “digital camera.”",
+        "verdict": "pass"
+      },
+      "category": "電子機器",
+      "clarity": "Clear and easy to understand.",
+      "concreteness": "A tangible power source.",
+      "definition": "A battery is a device that stores chemical energy and supplies electrical power.",
+      "dxy": 0.6296875476837158,
+      "eligible": false,
+      "excluded_reasons": [
+        "X_ineligible"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "Very familiar to most people.",
+      "generation_rank": 8,
+      "id": "c16-05-y-08",
+      "name": "battery",
+      "pair_id": "c16-05-08",
+      "pos": "noun",
+      "rank": null,
+      "token_diff": 1,
+      "x_id": "c16-05",
+      "x_tokens": 2,
+      "y_tokens": 1
+    },
+    {
+      "aliases": [
+        "electric torch",
+        "torch"
+      ],
+      "ambiguity": "Low; refers to a portable light.",
+      "audit": {
+        "id": "c16-05-y-09",
+        "missing_aliases": [
+          "electric torch"
+        ],
+        "reason": "The definition is clear, familiar, and broadly accurate. “Flashlight” is a noun and is not a synonym, alias, direct hypernym, or direct hyponym of “digital camera.”",
+        "verdict": "pass"
+      },
+      "category": "電子機器",
+      "clarity": "Clear and easy to understand.",
+      "concreteness": "A handheld physical object.",
+      "definition": "A flashlight is a portable electric light powered by batteries.",
+      "dxy": 0.6934884786605835,
+      "eligible": false,
+      "excluded_reasons": [
+        "X_ineligible"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "Very familiar to most people.",
+      "generation_rank": 9,
+      "id": "c16-05-y-09",
+      "name": "flashlight",
+      "pair_id": "c16-05-09",
+      "pos": "noun",
+      "rank": null,
+      "token_diff": 0,
+      "x_id": "c16-05",
+      "x_tokens": 2,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [
+        "field glasses"
+      ],
+      "ambiguity": "Low; refers to a two-lens viewing instrument.",
+      "audit": {
+        "id": "c16-05-y-10",
+        "missing_aliases": [
+          "field glasses"
+        ],
+        "reason": "The concept is familiar and clear, and “binoculars” is a noun, but the definition has a number-agreement error: plural “binoculars” are called “an optical instrument.” It is not a synonym, alias, direct hypernym, or direct hyponym of “digital camera.”",
+        "verdict": "fail"
+      },
+      "category": "電子機器",
+      "clarity": "Clear and easy to understand.",
+      "concreteness": "A handheld optical instrument.",
+      "definition": "Binoculars are an optical instrument with two tubes for viewing distant objects with both eyes.",
+      "dxy": 0.8108235597610474,
+      "eligible": false,
+      "excluded_reasons": [
+        "concept_audit_fail",
+        "X_ineligible"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "Familiar to most people.",
+      "generation_rank": 10,
+      "id": "c16-05-y-10",
+      "name": "binoculars",
+      "pair_id": "c16-05-10",
+      "pos": "noun",
+      "rank": null,
+      "token_diff": 1,
+      "x_id": "c16-05",
+      "x_tokens": 2,
+      "y_tokens": 3
+    },
+    {
+      "aliases": [
+        "spyglass"
+      ],
+      "ambiguity": "Low; refers to an instrument for viewing distant objects.",
+      "audit": {
+        "id": "c16-05-y-11",
+        "missing_aliases": [
+          "spyglass"
+        ],
+        "reason": "The definition is clear, familiar, and broadly accurate. “Telescope” is a noun and is not a synonym, alias, direct hypernym, or direct hyponym of “digital camera.”",
+        "verdict": "pass"
+      },
+      "category": "電子機器",
+      "clarity": "Clear and easy to understand.",
+      "concreteness": "A tangible optical instrument.",
+      "definition": "A telescope is an optical instrument that makes distant objects appear larger.",
+      "dxy": 0.6930650472640991,
+      "eligible": false,
+      "excluded_reasons": [
+        "X_ineligible"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "Very familiar to most people.",
+      "generation_rank": 11,
+      "id": "c16-05-y-11",
+      "name": "telescope",
+      "pair_id": "c16-05-11",
+      "pos": "noun",
+      "rank": null,
+      "token_diff": 0,
+      "x_id": "c16-05",
+      "x_tokens": 2,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Low; refers to an instrument for viewing tiny objects.",
+      "audit": {
+        "id": "c16-05-y-12",
+        "missing_aliases": [],
+        "reason": "The definition is clear, familiar, and broadly accurate. “Microscope” is a noun and is not a synonym, alias, direct hypernym, or direct hyponym of “digital camera.”",
+        "verdict": "pass"
+      },
+      "category": "電子機器",
+      "clarity": "Clear and easy to understand.",
+      "concreteness": "A tangible optical instrument.",
+      "definition": "A microscope is an optical instrument that magnifies objects too small to see clearly with the unaided eye.",
+      "dxy": 0.6891341805458069,
+      "eligible": false,
+      "excluded_reasons": [
+        "X_ineligible"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "Very familiar to most people.",
+      "generation_rank": 12,
+      "id": "c16-05-y-12",
+      "name": "microscope",
+      "pair_id": "c16-05-12",
+      "pos": "noun",
+      "rank": null,
+      "token_diff": 0,
+      "x_id": "c16-05",
+      "x_tokens": 2,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [
+        "image projector"
+      ],
+      "ambiguity": "Low; refers to a device that displays images.",
+      "audit": {
+        "id": "c16-05-y-13",
+        "missing_aliases": [],
+        "reason": "The definition is clear, familiar, and broadly accurate. “Projector” and “image projector” are nouns; neither is a synonym, alias, direct hypernym, or direct hyponym of “digital camera.”",
+        "verdict": "pass"
+      },
+      "category": "電子機器",
+      "clarity": "Clear and easy to understand.",
+      "concreteness": "A concrete electronic device.",
+      "definition": "A projector is a device that displays images or video on a screen or surface.",
+      "dxy": 0.6378247737884521,
+      "eligible": false,
+      "excluded_reasons": [
+        "X_ineligible"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "Familiar to most people.",
+      "generation_rank": 13,
+      "id": "c16-05-y-13",
+      "name": "projector",
+      "pair_id": "c16-05-13",
+      "pos": "noun",
+      "rank": null,
+      "token_diff": 0,
+      "x_id": "c16-05",
+      "x_tokens": 2,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [
+        "television set",
+        "TV",
+        "TV set"
+      ],
+      "ambiguity": "Low; refers to an audiovisual display device.",
+      "audit": {
+        "id": "c16-05-y-14",
+        "missing_aliases": [
+          "TV set"
+        ],
+        "reason": "The definition is clear, familiar, and broadly accurate. “Television” is a noun and is not a synonym, alias, direct hypernym, or direct hyponym of “digital camera.”",
+        "verdict": "pass"
+      },
+      "category": "電子機器",
+      "clarity": "Clear and easy to understand.",
+      "concreteness": "A concrete household electronic device.",
+      "definition": "A television is an electronic device that displays moving images and sound.",
+      "dxy": 0.549243688583374,
+      "eligible": false,
+      "excluded_reasons": [
+        "X_ineligible"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "Very familiar to most people.",
+      "generation_rank": 14,
+      "id": "c16-05-y-14",
+      "name": "television",
+      "pair_id": "c16-05-14",
+      "pos": "noun",
+      "rank": null,
+      "token_diff": 0,
+      "x_id": "c16-05",
+      "x_tokens": 2,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [
+        "GPS device",
+        "GPS unit"
+      ],
+      "ambiguity": "Low; refers to a satellite-based location device.",
+      "audit": {
+        "id": "c16-05-y-15",
+        "missing_aliases": [
+          "GPS device"
+        ],
+        "reason": "The definition is clear and broadly accurate. “GPS receiver” is a noun and is not a synonym, alias, direct hypernym, or direct hyponym of “digital camera.”",
+        "verdict": "pass"
+      },
+      "category": "電子機器",
+      "clarity": "Clear and easy to understand.",
+      "concreteness": "A concrete electronic device.",
+      "definition": "A GPS receiver is a device that uses satellite signals to determine its location.",
+      "dxy": 0.7351697087287903,
+      "eligible": false,
+      "excluded_reasons": [
+        "X_ineligible"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "Familiar to many people.",
+      "generation_rank": 15,
+      "id": "c16-05-y-15",
+      "name": "GPS receiver",
+      "pair_id": "c16-05-15",
+      "pos": "noun",
+      "rank": null,
+      "token_diff": 0,
+      "x_id": "c16-05",
+      "x_tokens": 2,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [
+        "digital media player",
+        "MP3 player"
+      ],
+      "ambiguity": "Low; refers to a portable device for playing digital media.",
+      "audit": {
+        "id": "c16-05-y-16",
+        "missing_aliases": [
+          "MP3 player"
+        ],
+        "reason": "The definition is clear and broadly accurate. “Portable media player” is a noun and is not a synonym, alias, direct hypernym, or direct hyponym of “digital camera.”",
+        "verdict": "pass"
+      },
+      "category": "電子機器",
+      "clarity": "Clear and easy to understand.",
+      "concreteness": "A handheld electronic device.",
+      "definition": "A portable media player is a handheld device that stores and plays digital audio or video.",
+      "dxy": 0.7053637504577637,
+      "eligible": false,
+      "excluded_reasons": [
+        "X_ineligible",
+        "token_difference"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "Familiar to many people.",
+      "generation_rank": 16,
+      "id": "c16-05-y-16",
+      "name": "portable media player",
+      "pair_id": "c16-05-16",
+      "pos": "noun",
+      "rank": null,
+      "token_diff": 2,
+      "x_id": "c16-05",
+      "x_tokens": 2,
+      "y_tokens": 4
+    },
+    {
+      "aliases": [
+        "album",
+        "photograph album"
+      ],
+      "ambiguity": "Low; refers to a collection for storing photographs.",
+      "audit": {
+        "id": "c16-05-y-17",
+        "missing_aliases": [
+          "album"
+        ],
+        "reason": "The definition is clear, familiar, and accurate. “Photo album” is a noun and is not a synonym, alias, direct hypernym, or direct hyponym of “digital camera.”",
+        "verdict": "pass"
+      },
+      "category": "電子機器",
+      "clarity": "Clear and easy to understand.",
+      "concreteness": "A tangible book or collection.",
+      "definition": "A photo album is a book or collection used to arrange and preserve photographs.",
+      "dxy": 0.549846351146698,
+      "eligible": false,
+      "excluded_reasons": [
+        "X_ineligible"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "Very familiar to most people.",
+      "generation_rank": 17,
+      "id": "c16-05-y-17",
+      "name": "photo album",
+      "pair_id": "c16-05-17",
+      "pos": "noun",
+      "rank": null,
+      "token_diff": 0,
+      "x_id": "c16-05",
+      "x_tokens": 2,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [
+        "photo",
+        "picture"
+      ],
+      "ambiguity": "Low; refers to an image made by photography.",
+      "audit": {
+        "id": "c16-05-y-18",
+        "missing_aliases": [],
+        "reason": "The definition is clear, familiar, and broadly accurate. “Photograph” is a noun and is not a synonym, alias, direct hypernym, or direct hyponym of “digital camera.”",
+        "verdict": "pass"
+      },
+      "category": "電子機器",
+      "clarity": "Clear and easy to understand.",
+      "concreteness": "A visible image that may be printed or digital.",
+      "definition": "A photograph is an image made by recording light on a surface or in a digital file.",
+      "dxy": 0.33588290214538574,
+      "eligible": false,
+      "excluded_reasons": [
+        "X_ineligible"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "Very familiar to most people.",
+      "generation_rank": 18,
+      "id": "c16-05-y-18",
+      "name": "photograph",
+      "pair_id": "c16-05-18",
+      "pos": "noun",
+      "rank": null,
+      "token_diff": 0,
+      "x_id": "c16-05",
+      "x_tokens": 2,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [
+        "exposure meter",
+        "illuminance meter"
+      ],
+      "ambiguity": "Low; refers to an instrument for measuring light.",
+      "audit": {
+        "id": "c16-05-y-19",
+        "missing_aliases": [
+          "exposure meter"
+        ],
+        "reason": "The definition is clear and broadly accurate, though “light meter” can refer to instruments measuring different aspects of light. It is a noun and is not a synonym, alias, direct hypernym, or direct hyponym of “digital camera.”",
+        "verdict": "pass"
+      },
+      "category": "電子機器",
+      "clarity": "Clear and easy to understand.",
+      "concreteness": "A tangible measuring instrument.",
+      "definition": "A light meter is an instrument that measures the intensity of light.",
+      "dxy": 0.7547318935394287,
+      "eligible": false,
+      "excluded_reasons": [
+        "X_ineligible"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "Familiar to people interested in photography or lighting.",
+      "generation_rank": 19,
+      "id": "c16-05-y-19",
+      "name": "light meter",
+      "pair_id": "c16-05-19",
+      "pos": "noun",
+      "rank": null,
+      "token_diff": 0,
+      "x_id": "c16-05",
+      "x_tokens": 2,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Low; refers to a representation of a geographic area.",
+      "audit": {
+        "id": "c16-05-y-20",
+        "missing_aliases": [],
+        "reason": "The definition is clear, familiar, and accurate. “Map” is a noun and is not a synonym, alias, direct hypernym, or direct hyponym of “digital camera.”",
+        "verdict": "pass"
+      },
+      "category": "電子機器",
+      "clarity": "Clear and easy to understand.",
+      "concreteness": "A visible printed or digital representation.",
+      "definition": "A map is a representation of an area showing its features and locations.",
+      "dxy": 0.7559869289398193,
+      "eligible": false,
+      "excluded_reasons": [
+        "X_ineligible"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "Very familiar to most people.",
+      "generation_rank": 20,
+      "id": "c16-05-y-20",
+      "name": "map",
+      "pair_id": "c16-05-20",
+      "pos": "noun",
+      "rank": null,
+      "token_diff": 1,
+      "x_id": "c16-05",
+      "x_tokens": 2,
+      "y_tokens": 1
+    }
+  ]
+}

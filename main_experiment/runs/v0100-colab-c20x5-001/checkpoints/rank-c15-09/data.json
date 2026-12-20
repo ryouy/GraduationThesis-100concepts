@@ -1,0 +1,667 @@
+{
+  "models": {
+    "api": {
+      "model": "gpt-6-luna",
+      "reasoning_effort": "medium",
+      "temperature": null
+    },
+    "embedding": {
+      "id": "sentence-transformers/all-mpnet-base-v2",
+      "revision": "e8c3b32edf5434bc2275fc9bab85f82640a19130"
+    },
+    "models": {
+      "0.5B": {
+        "hidden_size": 896,
+        "id": "Qwen/Qwen2.5-0.5B-Instruct",
+        "layers": 24,
+        "revision": "7ae557604adf67be50417f59c2c2f167def9a775"
+      },
+      "1.5B": {
+        "id": "Qwen/Qwen2.5-1.5B-Instruct",
+        "revision": null
+      },
+      "3B": {
+        "id": "Qwen/Qwen2.5-3B-Instruct",
+        "revision": null
+      },
+      "7B": {
+        "id": "Qwen/Qwen2.5-7B-Instruct",
+        "revision": null
+      }
+    },
+    "primary": "0.5B"
+  },
+  "x": {
+    "aliases": [],
+    "ambiguity": "Low; a specific item of snow-sport equipment.",
+    "audit": {
+      "id": "c15-09",
+      "missing_aliases": [],
+      "reason": "A familiar noun with a clear and generally accurate definition; skis are worn on the feet, typically attached to ski boots.",
+      "verdict": "pass"
+    },
+    "category": "スポーツ用品",
+    "clarity": "Clear.",
+    "concreteness": "Very high; a tangible object.",
+    "definition": "A ski is a long, narrow piece of equipment worn on the foot for traveling over snow.",
+    "excluded_reasons": [],
+    "familiarity": "Familiar.",
+    "generation_rank": 9,
+    "id": "c15-09",
+    "name": "ski",
+    "pos": "noun"
+  },
+  "y_candidates": [
+    {
+      "aliases": [],
+      "ambiguity": "Low; a specific piece of snow-sport equipment.",
+      "audit": {
+        "id": "c15-09-y-01",
+        "missing_aliases": [],
+        "reason": "A familiar noun with a clear, accurate definition. It is neither synonymous with nor a direct hypernym or hyponym of “ski.”",
+        "verdict": "pass"
+      },
+      "category": "スポーツ用品",
+      "clarity": "Clear.",
+      "concreteness": "Very high; a tangible object.",
+      "definition": "A snowboard is a board used to travel over snow while standing sideways.",
+      "dxy": 0.5184849500656128,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Familiar.",
+      "generation_rank": 1,
+      "id": "c15-09-y-01",
+      "name": "snowboard",
+      "pair_id": "c15-09-01",
+      "pos": "noun",
+      "rank": 10,
+      "token_diff": 1,
+      "x_id": "c15-09",
+      "x_tokens": 1,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [
+        "snow shoe"
+      ],
+      "ambiguity": "Low; a specific item of winter footwear.",
+      "audit": {
+        "id": "c15-09-y-02",
+        "missing_aliases": [
+          "snow shoe"
+        ],
+        "reason": "A familiar noun with a clear, broadly accurate definition. It is neither synonymous with nor a direct hypernym or hyponym of “ski.”",
+        "verdict": "pass"
+      },
+      "category": "スポーツ用品",
+      "clarity": "Clear.",
+      "concreteness": "Very high; a tangible object.",
+      "definition": "A snowshoe is a frame attached to a boot to help a person walk on deep snow.",
+      "dxy": 0.4587852954864502,
+      "eligible": false,
+      "excluded_reasons": [
+        "token_difference"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "Familiar.",
+      "generation_rank": 2,
+      "id": "c15-09-y-02",
+      "name": "snowshoe",
+      "pair_id": "c15-09-02",
+      "pos": "noun",
+      "rank": null,
+      "token_diff": 2,
+      "x_id": "c15-09",
+      "x_tokens": 1,
+      "y_tokens": 3
+    },
+    {
+      "aliases": [
+        "sledge"
+      ],
+      "ambiguity": "Low; a recognizable snow vehicle.",
+      "audit": {
+        "id": "c15-09-y-03",
+        "missing_aliases": [
+          "sledge"
+        ],
+        "reason": "A familiar noun with a clear, conventional definition. It is neither synonymous with nor a direct hypernym or hyponym of “ski.”",
+        "verdict": "pass"
+      },
+      "category": "スポーツ用品",
+      "clarity": "Clear.",
+      "concreteness": "Very high; a tangible object.",
+      "definition": "A sled is a vehicle that slides over snow on runners.",
+      "dxy": 0.37233811616897583,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Familiar.",
+      "generation_rank": 3,
+      "id": "c15-09-y-03",
+      "name": "sled",
+      "pair_id": "c15-09-03",
+      "pos": "noun",
+      "rank": 14,
+      "token_diff": 1,
+      "x_id": "c15-09",
+      "x_tokens": 1,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Low; a specific kind of skating footwear.",
+      "audit": {
+        "id": "c15-09-y-04",
+        "missing_aliases": [],
+        "reason": "A familiar noun with a clear, accurate definition. It is neither synonymous with nor a direct hypernym or hyponym of “ski.”",
+        "verdict": "pass"
+      },
+      "category": "スポーツ用品",
+      "clarity": "Clear.",
+      "concreteness": "Very high; a tangible object.",
+      "definition": "An ice skate is a boot with a blade used for moving across ice.",
+      "dxy": 0.478621244430542,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Familiar.",
+      "generation_rank": 4,
+      "id": "c15-09-y-04",
+      "name": "ice skate",
+      "pair_id": "c15-09-04",
+      "pos": "noun",
+      "rank": 13,
+      "token_diff": 1,
+      "x_id": "c15-09",
+      "x_tokens": 1,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Low; a specific boot for skiing.",
+      "audit": {
+        "id": "c15-09-y-05",
+        "missing_aliases": [],
+        "reason": "A familiar noun, but the definition is technically imprecise: a ski boot attaches to a ski binding, rather than attaching directly to the ski. It is neither synonymous with nor a direct hypernym or hyponym of “ski.”",
+        "verdict": "fail"
+      },
+      "category": "スポーツ用品",
+      "clarity": "Clear.",
+      "concreteness": "Very high; a tangible object.",
+      "definition": "A ski boot is a stiff boot designed to attach to a ski.",
+      "dxy": 0.2872055172920227,
+      "eligible": false,
+      "excluded_reasons": [
+        "concept_audit_fail"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "Familiar.",
+      "generation_rank": 5,
+      "id": "c15-09-y-05",
+      "name": "ski boot",
+      "pair_id": "c15-09-05",
+      "pos": "noun",
+      "rank": null,
+      "token_diff": 1,
+      "x_id": "c15-09",
+      "x_tokens": 1,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [
+        "snow machine"
+      ],
+      "ambiguity": "Low; a specific type of winter vehicle.",
+      "audit": {
+        "id": "c15-09-y-06",
+        "missing_aliases": [],
+        "reason": "A familiar noun with a clear, accurate definition; the listed alias is a recognized alternate name. It is neither synonymous with nor a direct hypernym or hyponym of “ski.”",
+        "verdict": "pass"
+      },
+      "category": "スポーツ用品",
+      "clarity": "Clear.",
+      "concreteness": "Very high; a tangible object.",
+      "definition": "A snowmobile is a motorized vehicle designed to travel over snow.",
+      "dxy": 0.48890137672424316,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Familiar.",
+      "generation_rank": 6,
+      "id": "c15-09-y-06",
+      "name": "snowmobile",
+      "pair_id": "c15-09-06",
+      "pos": "noun",
+      "rank": 12,
+      "token_diff": 1,
+      "x_id": "c15-09",
+      "x_tokens": 1,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Low; a specific kind of outdoor footwear.",
+      "audit": {
+        "id": "c15-09-y-07",
+        "missing_aliases": [],
+        "reason": "A familiar noun with a clear, accurate definition. It is neither synonymous with nor a direct hypernym or hyponym of “ski.”",
+        "verdict": "pass"
+      },
+      "category": "スポーツ用品",
+      "clarity": "Clear.",
+      "concreteness": "Very high; a tangible object.",
+      "definition": "A hiking boot is a sturdy shoe designed for walking on rough outdoor paths.",
+      "dxy": 0.6541011333465576,
+      "eligible": false,
+      "excluded_reasons": [
+        "token_difference"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "Familiar.",
+      "generation_rank": 7,
+      "id": "c15-09-y-07",
+      "name": "hiking boot",
+      "pair_id": "c15-09-07",
+      "pos": "noun",
+      "rank": null,
+      "token_diff": 2,
+      "x_id": "c15-09",
+      "x_tokens": 1,
+      "y_tokens": 3
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Low; a specific wheeled board.",
+      "audit": {
+        "id": "c15-09-y-08",
+        "missing_aliases": [],
+        "reason": "A familiar noun with a clear, accurate definition. It is neither synonymous with nor a direct hypernym or hyponym of “ski.”",
+        "verdict": "pass"
+      },
+      "category": "スポーツ用品",
+      "clarity": "Clear.",
+      "concreteness": "Very high; a tangible object.",
+      "definition": "A skateboard is a short board on wheels ridden while standing.",
+      "dxy": 0.6288647055625916,
+      "eligible": false,
+      "excluded_reasons": [
+        "token_difference"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "Familiar.",
+      "generation_rank": 8,
+      "id": "c15-09-y-08",
+      "name": "skateboard",
+      "pair_id": "c15-09-08",
+      "pos": "noun",
+      "rank": null,
+      "token_diff": 2,
+      "x_id": "c15-09",
+      "x_tokens": 1,
+      "y_tokens": 3
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Low; a specific piece of water-sport equipment.",
+      "audit": {
+        "id": "c15-09-y-09",
+        "missing_aliases": [],
+        "reason": "A familiar noun with a clear, accurate definition. It is neither synonymous with nor a direct hypernym or hyponym of “ski.”",
+        "verdict": "pass"
+      },
+      "category": "スポーツ用品",
+      "clarity": "Clear.",
+      "concreteness": "Very high; a tangible object.",
+      "definition": "A surfboard is a long board used to ride on the surface of waves.",
+      "dxy": 0.6391468048095703,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Familiar.",
+      "generation_rank": 9,
+      "id": "c15-09-y-09",
+      "name": "surfboard",
+      "pair_id": "c15-09-09",
+      "pos": "noun",
+      "rank": 8,
+      "token_diff": 1,
+      "x_id": "c15-09",
+      "x_tokens": 1,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Low; a specific kind of wheeled footwear.",
+      "audit": {
+        "id": "c15-09-y-10",
+        "missing_aliases": [],
+        "reason": "A familiar noun with a clear, accurate definition. It is neither synonymous with nor a direct hypernym or hyponym of “ski.”",
+        "verdict": "pass"
+      },
+      "category": "スポーツ用品",
+      "clarity": "Clear.",
+      "concreteness": "Very high; a tangible object.",
+      "definition": "A roller skate is a boot or shoe fitted with wheels for skating on a hard surface.",
+      "dxy": 0.5037086009979248,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Familiar.",
+      "generation_rank": 10,
+      "id": "c15-09-y-10",
+      "name": "roller skate",
+      "pair_id": "c15-09-10",
+      "pos": "noun",
+      "rank": 11,
+      "token_diff": 1,
+      "x_id": "c15-09",
+      "x_tokens": 1,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [
+        "bike",
+        "cycle"
+      ],
+      "ambiguity": "Low; a familiar human-powered vehicle.",
+      "audit": {
+        "id": "c15-09-y-11",
+        "missing_aliases": [
+          "cycle"
+        ],
+        "reason": "A very familiar noun with a clear, accurate definition; the listed alias is a recognized alternate name. It is neither synonymous with nor a direct hypernym or hyponym of “ski.”",
+        "verdict": "pass"
+      },
+      "category": "スポーツ用品",
+      "clarity": "Clear.",
+      "concreteness": "Very high; a tangible object.",
+      "definition": "A bicycle is a two-wheeled vehicle powered by pedaling.",
+      "dxy": 0.7135108113288879,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": true,
+      "familiarity": "Very familiar.",
+      "generation_rank": 11,
+      "id": "c15-09-y-11",
+      "name": "bicycle",
+      "pair_id": "c15-09-11",
+      "pos": "noun",
+      "rank": 5,
+      "token_diff": 1,
+      "x_id": "c15-09",
+      "x_tokens": 1,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Low; a specific kind of small boat.",
+      "audit": {
+        "id": "c15-09-y-12",
+        "missing_aliases": [],
+        "reason": "A familiar noun with a clear, accurate definition. It is neither synonymous with nor a direct hypernym or hyponym of “ski.”",
+        "verdict": "pass"
+      },
+      "category": "スポーツ用品",
+      "clarity": "Clear.",
+      "concreteness": "Very high; a tangible object.",
+      "definition": "A kayak is a narrow boat propelled with a double-bladed paddle.",
+      "dxy": 0.6414358615875244,
+      "eligible": false,
+      "excluded_reasons": [
+        "token_difference"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "Familiar.",
+      "generation_rank": 12,
+      "id": "c15-09-y-12",
+      "name": "kayak",
+      "pair_id": "c15-09-12",
+      "pos": "noun",
+      "rank": null,
+      "token_diff": 2,
+      "x_id": "c15-09",
+      "x_tokens": 1,
+      "y_tokens": 3
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Low; a specific kind of small boat.",
+      "audit": {
+        "id": "c15-09-y-13",
+        "missing_aliases": [],
+        "reason": "A familiar noun with a clear, accurate definition. It is neither synonymous with nor a direct hypernym or hyponym of “ski.”",
+        "verdict": "pass"
+      },
+      "category": "スポーツ用品",
+      "clarity": "Clear.",
+      "concreteness": "Very high; a tangible object.",
+      "definition": "A canoe is a narrow, open boat propelled with a paddle.",
+      "dxy": 0.6741551160812378,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Familiar.",
+      "generation_rank": 13,
+      "id": "c15-09-y-13",
+      "name": "canoe",
+      "pair_id": "c15-09-13",
+      "pos": "noun",
+      "rank": 7,
+      "token_diff": 1,
+      "x_id": "c15-09",
+      "x_tokens": 1,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Low; a recognizable item of protective gear.",
+      "audit": {
+        "id": "c15-09-y-14",
+        "missing_aliases": [],
+        "reason": "A very familiar noun with a clear, accurate definition. It is neither synonymous with nor a direct hypernym or hyponym of “ski.”",
+        "verdict": "pass"
+      },
+      "category": "スポーツ用品",
+      "clarity": "Clear.",
+      "concreteness": "Very high; a tangible object.",
+      "definition": "A helmet is a hard protective covering worn on the head.",
+      "dxy": 0.7494981288909912,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": true,
+      "familiarity": "Very familiar.",
+      "generation_rank": 14,
+      "id": "c15-09-y-14",
+      "name": "helmet",
+      "pair_id": "c15-09-14",
+      "pos": "noun",
+      "rank": 3,
+      "token_diff": 1,
+      "x_id": "c15-09",
+      "x_tokens": 1,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Low; a familiar type of protective eyewear.",
+      "audit": {
+        "id": "c15-09-y-15",
+        "missing_aliases": [],
+        "reason": "A familiar plural noun with a clear, accurate definition. It is neither synonymous with nor a direct hypernym or hyponym of “ski.”",
+        "verdict": "pass"
+      },
+      "category": "スポーツ用品",
+      "clarity": "Clear.",
+      "concreteness": "Very high; a tangible object.",
+      "definition": "Goggles are protective glasses that fit closely around the eyes.",
+      "dxy": 0.752304196357727,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": true,
+      "familiarity": "Familiar.",
+      "generation_rank": 15,
+      "id": "c15-09-y-15",
+      "name": "goggles",
+      "pair_id": "c15-09-15",
+      "pos": "noun",
+      "rank": 2,
+      "token_diff": 1,
+      "x_id": "c15-09",
+      "x_tokens": 1,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Low; a familiar portable shelter.",
+      "audit": {
+        "id": "c15-09-y-16",
+        "missing_aliases": [],
+        "reason": "A very familiar noun with a clear, accurate definition. It is neither synonymous with nor a direct hypernym or hyponym of “ski.”",
+        "verdict": "pass"
+      },
+      "category": "スポーツ用品",
+      "clarity": "Clear.",
+      "concreteness": "Very high; a tangible object.",
+      "definition": "A tent is a portable shelter made from fabric supported by poles.",
+      "dxy": 0.7300029993057251,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": true,
+      "familiarity": "Very familiar.",
+      "generation_rank": 16,
+      "id": "c15-09-y-16",
+      "name": "tent",
+      "pair_id": "c15-09-16",
+      "pos": "noun",
+      "rank": 1,
+      "token_diff": 0,
+      "x_id": "c15-09",
+      "x_tokens": 1,
+      "y_tokens": 1
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Low; a common hand tool.",
+      "audit": {
+        "id": "c15-09-y-17",
+        "missing_aliases": [],
+        "reason": "A very familiar noun with a clear, accurate definition. It is neither synonymous with nor a direct hypernym or hyponym of “ski.”",
+        "verdict": "pass"
+      },
+      "category": "スポーツ用品",
+      "clarity": "Clear.",
+      "concreteness": "Very high; a tangible object.",
+      "definition": "A shovel is a tool with a broad blade used for digging or moving loose material.",
+      "dxy": 0.6131327152252197,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Very familiar.",
+      "generation_rank": 17,
+      "id": "c15-09-y-17",
+      "name": "shovel",
+      "pair_id": "c15-09-17",
+      "pos": "noun",
+      "rank": 9,
+      "token_diff": 1,
+      "x_id": "c15-09",
+      "x_tokens": 1,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Low; a familiar type of luggage.",
+      "audit": {
+        "id": "c15-09-y-18",
+        "missing_aliases": [],
+        "reason": "A very familiar noun with a clear, accurate definition. It is neither synonymous with nor a direct hypernym or hyponym of “ski.”",
+        "verdict": "pass"
+      },
+      "category": "スポーツ用品",
+      "clarity": "Clear.",
+      "concreteness": "Very high; a tangible object.",
+      "definition": "A suitcase is a rectangular container used for carrying belongings while traveling.",
+      "dxy": 0.707211971282959,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Very familiar.",
+      "generation_rank": 18,
+      "id": "c15-09-y-18",
+      "name": "suitcase",
+      "pair_id": "c15-09-18",
+      "pos": "noun",
+      "rank": 6,
+      "token_diff": 1,
+      "x_id": "c15-09",
+      "x_tokens": 1,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Low; a common climbing aid.",
+      "audit": {
+        "id": "c15-09-y-19",
+        "missing_aliases": [],
+        "reason": "A very familiar noun with a clear, accurate definition. It is neither synonymous with nor a direct hypernym or hyponym of “ski.”",
+        "verdict": "pass"
+      },
+      "category": "スポーツ用品",
+      "clarity": "Clear.",
+      "concreteness": "Very high; a tangible object.",
+      "definition": "A ladder is a structure with steps or rungs used for climbing.",
+      "dxy": 0.7257435321807861,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": true,
+      "familiarity": "Very familiar.",
+      "generation_rank": 19,
+      "id": "c15-09-y-19",
+      "name": "ladder",
+      "pair_id": "c15-09-19",
+      "pos": "noun",
+      "rank": 4,
+      "token_diff": 1,
+      "x_id": "c15-09",
+      "x_tokens": 1,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [
+        "tennis racquet"
+      ],
+      "ambiguity": "Low; a specific piece of sports equipment.",
+      "audit": {
+        "id": "c15-09-y-20",
+        "missing_aliases": [
+          "tennis racquet"
+        ],
+        "reason": "A familiar noun with a clear, accurate definition. It is neither synonymous with nor a direct hypernym or hyponym of “ski.”",
+        "verdict": "pass"
+      },
+      "category": "スポーツ用品",
+      "clarity": "Clear.",
+      "concreteness": "Very high; a tangible object.",
+      "definition": "A tennis racket is a strung frame with a handle used to hit a tennis ball.",
+      "dxy": 0.7776376008987427,
+      "eligible": false,
+      "excluded_reasons": [
+        "token_difference"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "Familiar.",
+      "generation_rank": 20,
+      "id": "c15-09-y-20",
+      "name": "tennis racket",
+      "pair_id": "c15-09-20",
+      "pos": "noun",
+      "rank": null,
+      "token_diff": 2,
+      "x_id": "c15-09",
+      "x_tokens": 1,
+      "y_tokens": 3
+    }
+  ]
+}
