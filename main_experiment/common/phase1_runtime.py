@@ -318,7 +318,9 @@ def open_phase(*,run_id,code_commit,step,mode,model_size,resume,scope,api_budget
         if is_colab() and mode not in {"standard","auto"}:
             raise RuntimeError("Colabでのローカル保存は即時API(standard)のみ。Batch/BackgroundはGitHub直接保存(--storage github)を使用")
         print("ローカル保存を復元・GitHub同期状態を確認中",flush=True)
-        storage=LocalStorage(root/"storage"/safe_id(run_id),s["repository"],github_token,limiter,run_id,branch=s["branch"],takeover=takeover)
+        # Colab（または THESIS_PUSH_VIA_API=1）では git push を使わず、ローカルに貯めた変更をGitHub APIで1コミットにまとめて保存する。
+        api=GitHubStorage(s["repository"],github_token,limiter,branch=s["branch"]) if (is_colab() or os.environ.get("THESIS_PUSH_VIA_API")) else None
+        storage=LocalStorage(root/"storage"/safe_id(run_id),s["repository"],github_token,limiter,run_id,branch=s["branch"],takeover=takeover,api=api)
         raw_manifest=storage.read_bytes(storage.manifest_path,missing_ok=True)
     else:
         raise ValueError("unknown storage mode")

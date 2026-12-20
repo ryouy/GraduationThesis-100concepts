@@ -118,11 +118,6 @@ class ManagedAPI:
         self.cp.record_api_job(job,artifacts or {},budget_usd=self.budget)
         return self._job(job["job_id"])
 
-    def _durable(self):
-        storage=self.cp.storage
-        if getattr(storage,"buffered",False):
-            storage.sync(force=True)
-
     def _read_artifact(self, path, digest):
         data=self.cp.storage.read_bytes(path,ref=self.cp.head)
         if data is None or sha256(data)!=digest:
@@ -333,7 +328,6 @@ class ManagedAPI:
         job["standard_intent_epoch"]=self.standard_limiter.acquire(job["standard_reserved_tokens"])
         job["status"]="submitting"
         job=self._event(job)
-        self._durable()  # 送信意図を必ずGitHubへ。ローカル状態を失っても二重送信しない
         print("通常API送信:",job["job_id"],flush=True)
         try:
             obj=_dump(self.client.responses.create(**row["body"]))
@@ -341,14 +335,10 @@ class ManagedAPI:
             # 429は明示的拒否として記録。通信切断・5xxなど処理済みの可能性がある場合は保留。
             if getattr(exc,"status_code",None)==429:
                 raw=_jsonl([{"custom_id":row["custom_id"],"response":None,"error":{"code":"rate_limit_rejected"}}])
-                done=self._finish(job,b"",raw)
-                self._durable()
-                return done
+                return self._finish(job,b"",raw)
             raise RuntimeError("通常APIの結果・課金を確認するまで停止。自動再送しない") from None
         raw=_jsonl([{"custom_id":row["custom_id"],"response":{"status_code":200,"body":obj},"error":None}])
-        done=self._finish(job,raw,b"")
-        self._durable()  # 課金済みの結果を即GitHubへ
-        return done
+        return self._finish(job,raw,b"")
 
     def collect(self,job_id):
         if getattr(self,"saved_only",False) is True:

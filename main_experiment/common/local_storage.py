@@ -40,7 +40,7 @@ class _RemoteView:
 
 class LocalStorage:
     buffered=True
-    def __init__(self,directory,repository,token,limiter,run_id,*,branch="main",remote=None,clock=time.time,takeover=False):
+    def __init__(self,directory,repository,token,limiter,run_id,*,branch="main",remote=None,clock=time.time,takeover=False,api=None):
         self.root="main_experiment/runs/"+safe_id(run_id)
         self.guard=self.root+"/writer.json"
         self.manifest_path=self.root+"/manifest.json"
@@ -51,6 +51,8 @@ class LocalStorage:
         self.remote=remote or "https://github.com/"+repository+".git"
         self.clock=clock
         self.takeover=takeover
+        # api: GitHubStorage互換(commit_batch)。指定時は貯めた変更をGitHub APIの1コミットにまとめて保存する（git pushを使わない）。
+        self.api=api
         self.limiter=LocalCapacity(limiter)
         self.env=os.environ.copy()
         self.env.update(GIT_TERMINAL_PROMPT="0",GIT_CONFIG_NOSYSTEM="1",
@@ -110,6 +112,16 @@ class LocalStorage:
                 return None
             raise SyncError("Git "+args[0]+" に失敗。詳細は認証・ネットワーク・remote権限を確認") from None
         return p.stdout
+    def _api_publish(self,files):
+        """貯めた変更を、GitHub APIで1コミット（ファイル数にかかわらず約7要求）にまとめて保存する。"""
+        try:
+            self.api.commit_batch({safe_path(p):d for p,d in files.items()},expected_head=self.remote_head,
+                                  message="Sync "+self.root,reserve=False)
+        except Exception as exc:
+            raise SyncError("GitHub API保存に失敗（"+type(exc).__name__+"）。ローカルの未同期データを保持") from None
+        with self.db:
+            self._set("api_commits",int(self._get("api_commits","0"))+1)
+
     def _refresh(self):
         self._git("fetch","--no-tags","--depth=1",self.remote,
                   "+refs/heads/"+self.branch+":refs/remotes/thesis/"+self.branch)
@@ -239,7 +251,7 @@ class LocalStorage:
     def statistics(self):
         return {"native_git_fetches":int(self._get("git_fetch_count","0")),
                 "native_git_pushes":int(self._get("git_push_count","0")),
-                "synced_batches":int(self._get("synced_batches","0")),"rest_calls":0,
+                "synced_batches":int(self._get("synced_batches","0")),"api_commits":int(self._get("api_commits","0")),"rest_calls":0,
                 "pending_files":self.pending_count()}
     def pending_count(self):
         return self.db.execute("SELECT count(*) FROM pending").fetchone()[0]
@@ -276,7 +288,10 @@ class LocalStorage:
                 self._set("inflight",commit)
             # Non-force fast-forward push. On a lost response, reconcile actual run tree.
             try:
-                self._git("push",self.remote,commit+":refs/heads/"+self.branch)
+                if self.api is not None:
+                    self._api_publish(files)
+                else:
+                    self._git("push",self.remote,commit+":refs/heads/"+self.branch)
             except SyncError:
                 self._refresh()
                 self._reconcile()
