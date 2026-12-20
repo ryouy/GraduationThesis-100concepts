@@ -8,7 +8,7 @@ from . import phase03_v0100 as gpu, phase03_demo as demo, phase04_v0100 as cpu
 from .common.checkpoint import Checkpoint
 from .common.validation import config_digest, json_bytes, sha256
 
-PIN03 = "bd5c8b11aceaadf60b2eaf21408de5165fc3124e"
+PIN03 = "2e1fbe10b7369e9a8754dab546a1d6176abe0b1e"
 FORMAL_RUN = "v0100-bg-main-001"
 ACTIONS = ("03+04", "03 only", "04 only", "resume")
 
