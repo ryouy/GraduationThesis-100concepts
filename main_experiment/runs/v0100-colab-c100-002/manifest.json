@@ -1,6 +1,851 @@
 {
+  "api_budget_usd": 5.0,
+  "api_jobs": {
+    "std-153ee1e83341a8441a033edf": {
+      "bounds": {
+        "xgen-c04": {
+          "input": 748,
+          "output": 9000
+        }
+      },
+      "endpoint": "/v1/responses",
+      "estimated_usd": 0.001343,
+      "event": 3,
+      "input_path": "main_experiment/runs/v0100-colab-c100-002/checkpoints/api-std-153ee1e83341a8441a033edf-0001/input.jsonl",
+      "input_sha256": "53161f833d0ab6663502414d5ed7bd3b253f812d963feeb1f4cff2982b4c4a7e",
+      "input_tokens": 95,
+      "job_id": "std-153ee1e83341a8441a033edf",
+      "mode": "standard",
+      "model": "gpt-6-luna",
+      "output_tokens": 2667,
+      "parent_job": null,
+      "prices": {
+        "input": 0.1,
+        "output": 0.5
+      },
+      "pricing_as_of": "2026-12-03",
+      "provider_terminal_status": "submitting",
+      "reasoning_effort": "medium",
+      "request_ids": [
+        "xgen-c04"
+      ],
+      "reserved_usd": 0.0,
+      "retryable_ids": [],
+      "standard_intent_epoch": 1797744850.02353,
+      "standard_reserved_tokens": 9748,
+      "status": "collected",
+      "step_id": "01_concept_candidates",
+      "successful_ids": [
+        "xgen-c04"
+      ],
+      "unknown_ids": [],
+      "updated_at": "2026-12-20T05:34:28.028851+00:00"
+    },
+    "std-33d35b382766f0e311fb460d": {
+      "bounds": {
+        "xgen-c03": {
+          "input": 748,
+          "output": 9000
+        }
+      },
+      "endpoint": "/v1/responses",
+      "estimated_usd": 0.0011780999999999999,
+      "event": 3,
+      "input_path": "main_experiment/runs/v0100-colab-c100-002/checkpoints/api-std-33d35b382766f0e311fb460d-0001/input.jsonl",
+      "input_sha256": "2ed06d5661933acec91d3cb3ea22defb05ac49e0aae65e68efad2b192aef450b",
+      "input_tokens": 96,
+      "job_id": "std-33d35b382766f0e311fb460d",
+      "mode": "standard",
+      "model": "gpt-6-luna",
+      "output_tokens": 2337,
+      "parent_job": null,
+      "prices": {
+        "input": 0.1,
+        "output": 0.5
+      },
+      "pricing_as_of": "2026-12-03",
+      "provider_terminal_status": "submitting",
+      "reasoning_effort": "medium",
+      "request_ids": [
+        "xgen-c03"
+      ],
+      "reserved_usd": 0.0,
+      "retryable_ids": [],
+      "standard_intent_epoch": 1797744837.7634234,
+      "standard_reserved_tokens": 9748,
+      "status": "collected",
+      "step_id": "01_concept_candidates",
+      "successful_ids": [
+        "xgen-c03"
+      ],
+      "unknown_ids": [],
+      "updated_at": "2026-12-20T05:34:09.978476+00:00"
+    },
+    "std-5b742396c7215ecb77243577": {
+      "bounds": {
+        "xgen-c05": {
+          "input": 748,
+          "output": 9000
+        }
+      },
+      "endpoint": "/v1/responses",
+      "estimated_usd": 0.0014247,
+      "event": 3,
+      "input_path": "main_experiment/runs/v0100-colab-c100-002/checkpoints/api-std-5b742396c7215ecb77243577-0001/input.jsonl",
+      "input_sha256": "6d85ada55767ca0b0e48d0560ac82d8ad0dd987ca9f6abe772bfd84fb6b93f76",
+      "input_tokens": 97,
+      "job_id": "std-5b742396c7215ecb77243577",
+      "mode": "standard",
+      "model": "gpt-6-luna",
+      "output_tokens": 2830,
+      "parent_job": null,
+      "prices": {
+        "input": 0.1,
+        "output": 0.5
+      },
+      "pricing_as_of": "2026-12-03",
+      "provider_terminal_status": "submitting",
+      "reasoning_effort": "medium",
+      "request_ids": [
+        "xgen-c05"
+      ],
+      "reserved_usd": 0.0,
+      "retryable_ids": [],
+      "standard_intent_epoch": 1797744868.078724,
+      "standard_reserved_tokens": 9748,
+      "status": "collected",
+      "step_id": "01_concept_candidates",
+      "successful_ids": [
+        "xgen-c05"
+      ],
+      "unknown_ids": [],
+      "updated_at": "2026-12-20T05:34:45.533369+00:00"
+    },
+    "std-6213c2ecc1e839e0da4a6f5d": {
+      "bounds": {
+        "xgen-c01": {
+          "input": 751,
+          "output": 9000
+        }
+      },
+      "endpoint": "/v1/responses",
+      "estimated_usd": 0.0013287000000000002,
+      "event": 3,
+      "input_path": "main_experiment/runs/v0100-colab-c100-002/checkpoints/api-std-6213c2ecc1e839e0da4a6f5d-0001/input.jsonl",
+      "input_sha256": "63038623f057591ccc5448eaafbea4d002da1affac71e0cce3632762eb33aaf0",
+      "input_tokens": 97,
+      "job_id": "std-6213c2ecc1e839e0da4a6f5d",
+      "mode": "standard",
+      "model": "gpt-6-luna",
+      "output_tokens": 2638,
+      "parent_job": null,
+      "prices": {
+        "input": 0.1,
+        "output": 0.5
+      },
+      "pricing_as_of": "2026-12-03",
+      "provider_terminal_status": "submitting",
+      "reasoning_effort": "medium",
+      "request_ids": [
+        "xgen-c01"
+      ],
+      "reserved_usd": 0.0,
+      "retryable_ids": [],
+      "standard_intent_epoch": 1797744810.8261855,
+      "standard_reserved_tokens": 9751,
+      "status": "collected",
+      "step_id": "01_concept_candidates",
+      "successful_ids": [
+        "xgen-c01"
+      ],
+      "unknown_ids": [],
+      "updated_at": "2026-12-20T05:33:47.852828+00:00"
+    },
+    "std-87e09500a8b4a594c162fa0b": {
+      "bounds": {
+        "xgen-c02": {
+          "input": 754,
+          "output": 9000
+        }
+      },
+      "endpoint": "/v1/responses",
+      "estimated_usd": 0.0013562000000000001,
+      "event": 3,
+      "input_path": "main_experiment/runs/v0100-colab-c100-002/checkpoints/api-std-87e09500a8b4a594c162fa0b-0001/input.jsonl",
+      "input_sha256": "65a3c57c14a08fac8d824f6047a317d9d32a7a9aa68e99044ad2097c0028006b",
+      "input_tokens": 97,
+      "job_id": "std-87e09500a8b4a594c162fa0b",
+      "mode": "standard",
+      "model": "gpt-6-luna",
+      "output_tokens": 2693,
+      "parent_job": null,
+      "prices": {
+        "input": 0.1,
+        "output": 0.5
+      },
+      "pricing_as_of": "2026-12-03",
+      "provider_terminal_status": "submitting",
+      "reasoning_effort": "medium",
+      "request_ids": [
+        "xgen-c02"
+      ],
+      "reserved_usd": 0.0,
+      "retryable_ids": [],
+      "standard_intent_epoch": 1797744827.8934033,
+      "standard_reserved_tokens": 9754,
+      "status": "collected",
+      "step_id": "01_concept_candidates",
+      "successful_ids": [
+        "xgen-c02"
+      ],
+      "unknown_ids": [],
+      "updated_at": "2026-12-20T05:33:57.701711+00:00"
+    },
+    "std-a87c6d5fd9bc66c1822d6c10": {
+      "bounds": {
+        "xaudit-c02": {
+          "input": 9825,
+          "output": 6000
+        }
+      },
+      "endpoint": "/v1/responses",
+      "estimated_usd": 0.0020134000000000003,
+      "event": 3,
+      "input_path": "main_experiment/runs/v0100-colab-c100-002/checkpoints/api-std-a87c6d5fd9bc66c1822d6c10-0001/input.jsonl",
+      "input_sha256": "4c736c239f0e5995398a9a1109d2ffc4024c978a0ab4af8824d185f0e46ba94f",
+      "input_tokens": 2699,
+      "job_id": "std-a87c6d5fd9bc66c1822d6c10",
+      "mode": "standard",
+      "model": "gpt-6-luna",
+      "output_tokens": 3487,
+      "parent_job": null,
+      "prices": {
+        "input": 0.1,
+        "output": 0.5
+      },
+      "pricing_as_of": "2026-12-03",
+      "provider_terminal_status": "submitting",
+      "reasoning_effort": "medium",
+      "request_ids": [
+        "xaudit-c02"
+      ],
+      "reserved_usd": 0.0,
+      "retryable_ids": [],
+      "standard_intent_epoch": 1797744900.0704665,
+      "standard_reserved_tokens": 15825,
+      "status": "collected",
+      "step_id": "01_concept_candidates",
+      "successful_ids": [
+        "xaudit-c02"
+      ],
+      "unknown_ids": [],
+      "updated_at": "2026-12-20T05:35:19.297163+00:00"
+    },
+    "std-ce4d5cadd80e13b3b7907485": {
+      "bounds": {
+        "xaudit-c03": {
+          "input": 8461,
+          "output": 6000
+        }
+      },
+      "endpoint": "/v1/responses",
+      "estimated_usd": 0.0,
+      "event": 2,
+      "input_path": "main_experiment/runs/v0100-colab-c100-002/checkpoints/api-std-ce4d5cadd80e13b3b7907485-0001/input.jsonl",
+      "input_sha256": "899c48dfc37e48cb13f9d464c12bfcb2088502c3fbf3bb90b06c15380e7a030f",
+      "input_tokens": 0,
+      "job_id": "std-ce4d5cadd80e13b3b7907485",
+      "mode": "standard",
+      "model": "gpt-6-luna",
+      "output_tokens": 0,
+      "parent_job": null,
+      "prices": {
+        "input": 0.1,
+        "output": 0.5
+      },
+      "pricing_as_of": "2026-12-03",
+      "reasoning_effort": "medium",
+      "request_ids": [
+        "xaudit-c03"
+      ],
+      "reserved_usd": 0.0038461,
+      "retryable_ids": [],
+      "standard_intent_epoch": 1797744919.3447366,
+      "standard_reserved_tokens": 14461,
+      "status": "submitting",
+      "step_id": "01_concept_candidates",
+      "successful_ids": [],
+      "unknown_ids": [],
+      "updated_at": "2026-12-20T05:35:19.349528+00:00"
+    },
+    "std-f39bf6465b03817b72b84415": {
+      "bounds": {
+        "xaudit-c01": {
+          "input": 10245,
+          "output": 6000
+        }
+      },
+      "endpoint": "/v1/responses",
+      "estimated_usd": 0.0013999000000000001,
+      "event": 3,
+      "input_path": "main_experiment/runs/v0100-colab-c100-002/checkpoints/api-std-f39bf6465b03817b72b84415-0001/input.jsonl",
+      "input_sha256": "09c01751ae90971e4ca113b8fe6fce9dae90a7c7f7b7d446490b3723e9de8176",
+      "input_tokens": 2664,
+      "job_id": "std-f39bf6465b03817b72b84415",
+      "mode": "standard",
+      "model": "gpt-6-luna",
+      "output_tokens": 2267,
+      "parent_job": null,
+      "prices": {
+        "input": 0.1,
+        "output": 0.5
+      },
+      "pricing_as_of": "2026-12-03",
+      "provider_terminal_status": "submitting",
+      "reasoning_effort": "medium",
+      "request_ids": [
+        "xaudit-c01"
+      ],
+      "reserved_usd": 0.0,
+      "retryable_ids": [],
+      "standard_intent_epoch": 1797744885.6465492,
+      "standard_reserved_tokens": 16245,
+      "status": "collected",
+      "step_id": "01_concept_candidates",
+      "successful_ids": [
+        "xaudit-c01"
+      ],
+      "unknown_ids": [],
+      "updated_at": "2026-12-20T05:35:00.022302+00:00"
+    }
+  },
   "categories": {},
   "chunks": {
+    "api-std-153ee1e83341a8441a033edf-0001": {
+      "artifacts": [
+        {
+          "bytes": 667,
+          "git_blob_sha": "84fa16ef202abdf831cbb2f8fb2b1dcf90a3e088",
+          "kind": "git",
+          "path": "main_experiment/runs/v0100-colab-c100-002/checkpoints/api-std-153ee1e83341a8441a033edf-0001/input.jsonl",
+          "sha256": "53161f833d0ab6663502414d5ed7bd3b253f812d963feeb1f4cff2982b4c4a7e"
+        },
+        {
+          "bytes": 891,
+          "git_blob_sha": "c6ffc127a5b1fdfcb31d13df778f0f94b7684207",
+          "kind": "git",
+          "path": "main_experiment/runs/v0100-colab-c100-002/checkpoints/api-std-153ee1e83341a8441a033edf-0001/job.json",
+          "sha256": "5102bb1ca03d6926c7d8a40fa258fb76021db97a70aa78aa6497773f3b33b138"
+        }
+      ],
+      "saved_at": "2026-12-20T05:34:10.006388+00:00",
+      "step_id": "01_concept_candidates",
+      "units": 0
+    },
+    "api-std-153ee1e83341a8441a033edf-0002": {
+      "artifacts": [
+        {
+          "bytes": 974,
+          "git_blob_sha": "423cb3e55a870cdda9b6cf8a12241b615266be35",
+          "kind": "git",
+          "path": "main_experiment/runs/v0100-colab-c100-002/checkpoints/api-std-153ee1e83341a8441a033edf-0002/job.json",
+          "sha256": "07cd80fb6a2a5b5716ad77ca4f87804601735c69cf2c08f607a48439f3e58ea4"
+        }
+      ],
+      "saved_at": "2026-12-20T05:34:10.029768+00:00",
+      "step_id": "01_concept_candidates",
+      "units": 0
+    },
+    "api-std-153ee1e83341a8441a033edf-0003": {
+      "artifacts": [
+        {
+          "bytes": 24575,
+          "git_blob_sha": "75501c0dc753251939dcfaf70c5b345846ebf356",
+          "kind": "git",
+          "path": "main_experiment/runs/v0100-colab-c100-002/checkpoints/api-std-153ee1e83341a8441a033edf-0003/output-0000.jsonl.part",
+          "sha256": "925ee3ad78a70433c550c4962d077f9994ed6bf8b8da6af7410c5c3255ef0ab1"
+        },
+        {
+          "bytes": 0,
+          "git_blob_sha": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+          "kind": "git",
+          "path": "main_experiment/runs/v0100-colab-c100-002/checkpoints/api-std-153ee1e83341a8441a033edf-0003/errors-0000.jsonl.part",
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "bytes": 8855,
+          "git_blob_sha": "d3521339d9fe4a910628247da8d1af2c4b161bbd",
+          "kind": "git",
+          "path": "main_experiment/runs/v0100-colab-c100-002/checkpoints/api-std-153ee1e83341a8441a033edf-0003/normalized-0000.jsonl.part",
+          "sha256": "9759245bd5baad714b2ae911df312c794f0ebb1297be0e6d347a502f5f4ce615"
+        },
+        {
+          "bytes": 1038,
+          "git_blob_sha": "d0529b5373dacbdf26fbad4e9f985a0a0ff24f1f",
+          "kind": "git",
+          "path": "main_experiment/runs/v0100-colab-c100-002/checkpoints/api-std-153ee1e83341a8441a033edf-0003/job.json",
+          "sha256": "3f23a9675d937bdaff329889c3e7a0f4a3dca0d031aab450d98de968f4726efb"
+        }
+      ],
+      "saved_at": "2026-12-20T05:34:28.030100+00:00",
+      "step_id": "01_concept_candidates",
+      "units": 0
+    },
+    "api-std-33d35b382766f0e311fb460d-0001": {
+      "artifacts": [
+        {
+          "bytes": 667,
+          "git_blob_sha": "354f052a03f77d21ff2da671d928c029ebd4dce8",
+          "kind": "git",
+          "path": "main_experiment/runs/v0100-colab-c100-002/checkpoints/api-std-33d35b382766f0e311fb460d-0001/input.jsonl",
+          "sha256": "2ed06d5661933acec91d3cb3ea22defb05ac49e0aae65e68efad2b192aef450b"
+        },
+        {
+          "bytes": 891,
+          "git_blob_sha": "70c119de08dbc3f53f271ade84e44ab28a0c1a2f",
+          "kind": "git",
+          "path": "main_experiment/runs/v0100-colab-c100-002/checkpoints/api-std-33d35b382766f0e311fb460d-0001/job.json",
+          "sha256": "e9e72aa4635d5a5b4b5257fd094641359b033fb8ecb9c5f1044f5eb2c99b08ab"
+        }
+      ],
+      "saved_at": "2026-12-20T05:33:57.743441+00:00",
+      "step_id": "01_concept_candidates",
+      "units": 0
+    },
+    "api-std-33d35b382766f0e311fb460d-0002": {
+      "artifacts": [
+        {
+          "bytes": 976,
+          "git_blob_sha": "3ffc57590952c2b2f798d9aed15dabfd7bbe3322",
+          "kind": "git",
+          "path": "main_experiment/runs/v0100-colab-c100-002/checkpoints/api-std-33d35b382766f0e311fb460d-0002/job.json",
+          "sha256": "54f73bd580a0c7555283245c653ece63f54f086d659bb9552c0dff4aa593e2b1"
+        }
+      ],
+      "saved_at": "2026-12-20T05:33:57.768739+00:00",
+      "step_id": "01_concept_candidates",
+      "units": 0
+    },
+    "api-std-33d35b382766f0e311fb460d-0003": {
+      "artifacts": [
+        {
+          "bytes": 21744,
+          "git_blob_sha": "328d0f34338ee9d1fa5893f1862d903e75e00043",
+          "kind": "git",
+          "path": "main_experiment/runs/v0100-colab-c100-002/checkpoints/api-std-33d35b382766f0e311fb460d-0003/output-0000.jsonl.part",
+          "sha256": "f4def692601b042d7a8ad1e23534ef75031766f2a30146753975b3cb077975f6"
+        },
+        {
+          "bytes": 0,
+          "git_blob_sha": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+          "kind": "git",
+          "path": "main_experiment/runs/v0100-colab-c100-002/checkpoints/api-std-33d35b382766f0e311fb460d-0003/errors-0000.jsonl.part",
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "bytes": 7516,
+          "git_blob_sha": "8804c4623aa89a0c7ddfc59a67b3950d88e2a63f",
+          "kind": "git",
+          "path": "main_experiment/runs/v0100-colab-c100-002/checkpoints/api-std-33d35b382766f0e311fb460d-0003/normalized-0000.jsonl.part",
+          "sha256": "c75476b1cdc47749db7793cd1670c1c23504add72d97f8d404d1eb77dd167a55"
+        },
+        {
+          "bytes": 1053,
+          "git_blob_sha": "4aa4d8bf53e873e10750d84a3b8c3c8af3e31c1e",
+          "kind": "git",
+          "path": "main_experiment/runs/v0100-colab-c100-002/checkpoints/api-std-33d35b382766f0e311fb460d-0003/job.json",
+          "sha256": "8e6d12bdcbb2d1948cf9af4534c59365831c85e5ad455ca429d084a0fe7c0c2a"
+        }
+      ],
+      "saved_at": "2026-12-20T05:34:09.979482+00:00",
+      "step_id": "01_concept_candidates",
+      "units": 0
+    },
+    "api-std-5b742396c7215ecb77243577-0001": {
+      "artifacts": [
+        {
+          "bytes": 667,
+          "git_blob_sha": "ea6c52d2750f06b5906902e94761513877290716",
+          "kind": "git",
+          "path": "main_experiment/runs/v0100-colab-c100-002/checkpoints/api-std-5b742396c7215ecb77243577-0001/input.jsonl",
+          "sha256": "6d85ada55767ca0b0e48d0560ac82d8ad0dd987ca9f6abe772bfd84fb6b93f76"
+        },
+        {
+          "bytes": 891,
+          "git_blob_sha": "f62212f592bb90237f1d28202513264b7a1eca09",
+          "kind": "git",
+          "path": "main_experiment/runs/v0100-colab-c100-002/checkpoints/api-std-5b742396c7215ecb77243577-0001/job.json",
+          "sha256": "af0fbff8eea53b2f58dc30bc16dad1c74ee932fea0a18256c04b47c20b197a8d"
+        }
+      ],
+      "saved_at": "2026-12-20T05:34:28.059600+00:00",
+      "step_id": "01_concept_candidates",
+      "units": 0
+    },
+    "api-std-5b742396c7215ecb77243577-0002": {
+      "artifacts": [
+        {
+          "bytes": 975,
+          "git_blob_sha": "b6221b5ffb1e3741af18b751517ccc21da4bfe34",
+          "kind": "git",
+          "path": "main_experiment/runs/v0100-colab-c100-002/checkpoints/api-std-5b742396c7215ecb77243577-0002/job.json",
+          "sha256": "d1bee6e6811d6b50697d6e08b7f166ee81462749b9a06e904595c382d9d75d0d"
+        }
+      ],
+      "saved_at": "2026-12-20T05:34:28.085397+00:00",
+      "step_id": "01_concept_candidates",
+      "units": 0
+    },
+    "api-std-5b742396c7215ecb77243577-0003": {
+      "artifacts": [
+        {
+          "bytes": 25677,
+          "git_blob_sha": "339136b2973892b3ec8fe128d6be4e6e1d689b5f",
+          "kind": "git",
+          "path": "main_experiment/runs/v0100-colab-c100-002/checkpoints/api-std-5b742396c7215ecb77243577-0003/output-0000.jsonl.part",
+          "sha256": "bccbcd51c903a33d7793db2aff538bcdacae9297ed0442d1972873c20218dd09"
+        },
+        {
+          "bytes": 0,
+          "git_blob_sha": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+          "kind": "git",
+          "path": "main_experiment/runs/v0100-colab-c100-002/checkpoints/api-std-5b742396c7215ecb77243577-0003/errors-0000.jsonl.part",
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "bytes": 9293,
+          "git_blob_sha": "9fdc61db561815f1346f04f918c11512676c2be3",
+          "kind": "git",
+          "path": "main_experiment/runs/v0100-colab-c100-002/checkpoints/api-std-5b742396c7215ecb77243577-0003/normalized-0000.jsonl.part",
+          "sha256": "5a25e698e64492d128047c2a1632fe7428ee3caa9e01aae2dc1548ed1d1c13b9"
+        },
+        {
+          "bytes": 1040,
+          "git_blob_sha": "69cd4862c2848f7114f1ca89d94f34ff7b20753a",
+          "kind": "git",
+          "path": "main_experiment/runs/v0100-colab-c100-002/checkpoints/api-std-5b742396c7215ecb77243577-0003/job.json",
+          "sha256": "34bfd47f43ff997dc9aafabb87506fce379278298ee9fc97b22241a7a61f31e8"
+        }
+      ],
+      "saved_at": "2026-12-20T05:34:45.534679+00:00",
+      "step_id": "01_concept_candidates",
+      "units": 0
+    },
+    "api-std-6213c2ecc1e839e0da4a6f5d-0001": {
+      "artifacts": [
+        {
+          "bytes": 670,
+          "git_blob_sha": "321b0f57e29ab3b7ce57b798b5495149e1f113d1",
+          "kind": "git",
+          "path": "main_experiment/runs/v0100-colab-c100-002/checkpoints/api-std-6213c2ecc1e839e0da4a6f5d-0001/input.jsonl",
+          "sha256": "63038623f057591ccc5448eaafbea4d002da1affac71e0cce3632762eb33aaf0"
+        },
+        {
+          "bytes": 891,
+          "git_blob_sha": "97dccc9fd0db6407bbb818fcc074404567ab7e1c",
+          "kind": "git",
+          "path": "main_experiment/runs/v0100-colab-c100-002/checkpoints/api-std-6213c2ecc1e839e0da4a6f5d-0001/job.json",
+          "sha256": "7f04d2d084475b489169371769752a89cbab105c74f04f2eb1e1d4afb731b9bd"
+        }
+      ],
+      "saved_at": "2026-12-20T05:33:30.806816+00:00",
+      "step_id": "01_concept_candidates",
+      "units": 0
+    },
+    "api-std-6213c2ecc1e839e0da4a6f5d-0002": {
+      "artifacts": [
+        {
+          "bytes": 976,
+          "git_blob_sha": "3b7d4905bb4849b5a2de3e474bb6fb63cde47438",
+          "kind": "git",
+          "path": "main_experiment/runs/v0100-colab-c100-002/checkpoints/api-std-6213c2ecc1e839e0da4a6f5d-0002/job.json",
+          "sha256": "682391521bd8ea2eeb18ddca4c0628165d8f3401e463fdb3018cf191703120ea"
+        }
+      ],
+      "saved_at": "2026-12-20T05:33:30.831437+00:00",
+      "step_id": "01_concept_candidates",
+      "units": 0
+    },
+    "api-std-6213c2ecc1e839e0da4a6f5d-0003": {
+      "artifacts": [
+        {
+          "bytes": 24586,
+          "git_blob_sha": "51bf779567a1ce25f8f58abe91d93f4452ab98ff",
+          "kind": "git",
+          "path": "main_experiment/runs/v0100-colab-c100-002/checkpoints/api-std-6213c2ecc1e839e0da4a6f5d-0003/output-0000.jsonl.part",
+          "sha256": "c05638308a9e1a80a7dd0ff5c9907454d0e33540cdb6ea58aad311e5c93e4f7d"
+        },
+        {
+          "bytes": 0,
+          "git_blob_sha": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+          "kind": "git",
+          "path": "main_experiment/runs/v0100-colab-c100-002/checkpoints/api-std-6213c2ecc1e839e0da4a6f5d-0003/errors-0000.jsonl.part",
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "bytes": 9206,
+          "git_blob_sha": "c0529068f65a255e19cd3f2f62e47da67752f30a",
+          "kind": "git",
+          "path": "main_experiment/runs/v0100-colab-c100-002/checkpoints/api-std-6213c2ecc1e839e0da4a6f5d-0003/normalized-0000.jsonl.part",
+          "sha256": "0a5151282d0d60b0900a2cac467b8b42a38c0396357005105726c26b2e6063ef"
+        },
+        {
+          "bytes": 1053,
+          "git_blob_sha": "60ebdc87cfe5b020b40a9ceaeec37e8af5b60796",
+          "kind": "git",
+          "path": "main_experiment/runs/v0100-colab-c100-002/checkpoints/api-std-6213c2ecc1e839e0da4a6f5d-0003/job.json",
+          "sha256": "d08800395015f6c63441cdc992ef54bf9ef7da941501543001d5953417e63f1a"
+        }
+      ],
+      "saved_at": "2026-12-20T05:33:47.853566+00:00",
+      "step_id": "01_concept_candidates",
+      "units": 0
+    },
+    "api-std-87e09500a8b4a594c162fa0b-0001": {
+      "artifacts": [
+        {
+          "bytes": 673,
+          "git_blob_sha": "1a3f274d2a6b19d18c73e7e853fcd3b5cfc6f8ba",
+          "kind": "git",
+          "path": "main_experiment/runs/v0100-colab-c100-002/checkpoints/api-std-87e09500a8b4a594c162fa0b-0001/input.jsonl",
+          "sha256": "65a3c57c14a08fac8d824f6047a317d9d32a7a9aa68e99044ad2097c0028006b"
+        },
+        {
+          "bytes": 902,
+          "git_blob_sha": "b404fc1bc34ac8e4e30ce8d01939f5bce51711fb",
+          "kind": "git",
+          "path": "main_experiment/runs/v0100-colab-c100-002/checkpoints/api-std-87e09500a8b4a594c162fa0b-0001/job.json",
+          "sha256": "fae49b108c2baded67f8e324fc72ae1890950a1f8b22561ad85d4c0fb586c225"
+        }
+      ],
+      "saved_at": "2026-12-20T05:33:47.876227+00:00",
+      "step_id": "01_concept_candidates",
+      "units": 0
+    },
+    "api-std-87e09500a8b4a594c162fa0b-0002": {
+      "artifacts": [
+        {
+          "bytes": 987,
+          "git_blob_sha": "808adb2b05971f07f0b039d0f78b1d986fc4c477",
+          "kind": "git",
+          "path": "main_experiment/runs/v0100-colab-c100-002/checkpoints/api-std-87e09500a8b4a594c162fa0b-0002/job.json",
+          "sha256": "6b197a24788a8297d16fa587a1c91cc9db9c96588d6709e852e6f1f6a65f1f95"
+        }
+      ],
+      "saved_at": "2026-12-20T05:33:47.898851+00:00",
+      "step_id": "01_concept_candidates",
+      "units": 0
+    },
+    "api-std-87e09500a8b4a594c162fa0b-0003": {
+      "artifacts": [
+        {
+          "bytes": 24174,
+          "git_blob_sha": "45c292a604373d6dd49ced6d302852ac9255f3c5",
+          "kind": "git",
+          "path": "main_experiment/runs/v0100-colab-c100-002/checkpoints/api-std-87e09500a8b4a594c162fa0b-0003/output-0000.jsonl.part",
+          "sha256": "deff164031fc6ecc2c6bbd3a2fed1ed4e5f90a536222f513980f92b949eefd37"
+        },
+        {
+          "bytes": 0,
+          "git_blob_sha": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+          "kind": "git",
+          "path": "main_experiment/runs/v0100-colab-c100-002/checkpoints/api-std-87e09500a8b4a594c162fa0b-0003/errors-0000.jsonl.part",
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "bytes": 8878,
+          "git_blob_sha": "360da891184b1fc60924afb6a3982bb2b2491264",
+          "kind": "git",
+          "path": "main_experiment/runs/v0100-colab-c100-002/checkpoints/api-std-87e09500a8b4a594c162fa0b-0003/normalized-0000.jsonl.part",
+          "sha256": "8621195cd719f8f723966b36d9722679b6d14575dda0faaf1bb47b0549e5fb62"
+        },
+        {
+          "bytes": 1053,
+          "git_blob_sha": "21581ee6e74e52e57587c48b2fce41ad40b45539",
+          "kind": "git",
+          "path": "main_experiment/runs/v0100-colab-c100-002/checkpoints/api-std-87e09500a8b4a594c162fa0b-0003/job.json",
+          "sha256": "5f72316f8fdbee9eaa6d9f3fdc25f52cd0222c248508be42c272f39f08e596c0"
+        }
+      ],
+      "saved_at": "2026-12-20T05:33:57.702681+00:00",
+      "step_id": "01_concept_candidates",
+      "units": 0
+    },
+    "api-std-a87c6d5fd9bc66c1822d6c10-0001": {
+      "artifacts": [
+        {
+          "bytes": 10822,
+          "git_blob_sha": "239f9c1545b8daf57f6f7bd7be9ffe56d7647cd9",
+          "kind": "git",
+          "path": "main_experiment/runs/v0100-colab-c100-002/checkpoints/api-std-a87c6d5fd9bc66c1822d6c10-0001/input.jsonl",
+          "sha256": "4c736c239f0e5995398a9a1109d2ffc4024c978a0ab4af8824d185f0e46ba94f"
+        },
+        {
+          "bytes": 896,
+          "git_blob_sha": "b49289d8a717869efebb7f7cce93b64755ee2667",
+          "kind": "git",
+          "path": "main_experiment/runs/v0100-colab-c100-002/checkpoints/api-std-a87c6d5fd9bc66c1822d6c10-0001/job.json",
+          "sha256": "3b99b0d6d01349dfbaca3aa0f5a9ae0e96ad247aeccfafc64c07064c18771e0d"
+        }
+      ],
+      "saved_at": "2026-12-20T05:35:00.051097+00:00",
+      "step_id": "01_concept_candidates",
+      "units": 0
+    },
+    "api-std-a87c6d5fd9bc66c1822d6c10-0002": {
+      "artifacts": [
+        {
+          "bytes": 982,
+          "git_blob_sha": "26587c927c8e3f1c44d3c1916d3ee067d29a5803",
+          "kind": "git",
+          "path": "main_experiment/runs/v0100-colab-c100-002/checkpoints/api-std-a87c6d5fd9bc66c1822d6c10-0002/job.json",
+          "sha256": "8ebd92235f24922b9d4a98d0c243cf651429e2a01d50140ff8bfeb6c9ede03d0"
+        }
+      ],
+      "saved_at": "2026-12-20T05:35:00.077051+00:00",
+      "step_id": "01_concept_candidates",
+      "units": 0
+    },
+    "api-std-a87c6d5fd9bc66c1822d6c10-0003": {
+      "artifacts": [
+        {
+          "bytes": 44549,
+          "git_blob_sha": "9a2dbac8e9b0771f6c6269023192b01da463c8bd",
+          "kind": "git",
+          "path": "main_experiment/runs/v0100-colab-c100-002/checkpoints/api-std-a87c6d5fd9bc66c1822d6c10-0003/output-0000.jsonl.part",
+          "sha256": "17c66c8cbbbfe290e4dccc5570bb484740076cc70a87ec05d36a50f4acfe0399"
+        },
+        {
+          "bytes": 0,
+          "git_blob_sha": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+          "kind": "git",
+          "path": "main_experiment/runs/v0100-colab-c100-002/checkpoints/api-std-a87c6d5fd9bc66c1822d6c10-0003/errors-0000.jsonl.part",
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "bytes": 6064,
+          "git_blob_sha": "1d9d877bf0a7c0cae5742b6fcff68462713a99c7",
+          "kind": "git",
+          "path": "main_experiment/runs/v0100-colab-c100-002/checkpoints/api-std-a87c6d5fd9bc66c1822d6c10-0003/normalized-0000.jsonl.part",
+          "sha256": "00985d6918d9e887d335588d13ade3b1b33b0369245852feba910fd23cb2cac3"
+        },
+        {
+          "bytes": 1063,
+          "git_blob_sha": "8c5a66219f95d7914596d33cca284e643ce9f8bc",
+          "kind": "git",
+          "path": "main_experiment/runs/v0100-colab-c100-002/checkpoints/api-std-a87c6d5fd9bc66c1822d6c10-0003/job.json",
+          "sha256": "a219cab90d6c98460fe93a0abb2fc88d68c1a7873632c30b43e57751ce3d29d5"
+        }
+      ],
+      "saved_at": "2026-12-20T05:35:19.299002+00:00",
+      "step_id": "01_concept_candidates",
+      "units": 0
+    },
+    "api-std-ce4d5cadd80e13b3b7907485-0001": {
+      "artifacts": [
+        {
+          "bytes": 9485,
+          "git_blob_sha": "5fece398528233e580a9db7dfd2c444a4503d621",
+          "kind": "git",
+          "path": "main_experiment/runs/v0100-colab-c100-002/checkpoints/api-std-ce4d5cadd80e13b3b7907485-0001/input.jsonl",
+          "sha256": "899c48dfc37e48cb13f9d464c12bfcb2088502c3fbf3bb90b06c15380e7a030f"
+        },
+        {
+          "bytes": 896,
+          "git_blob_sha": "b593c3303eaca59ab291418ba62c884a3b3f3e31",
+          "kind": "git",
+          "path": "main_experiment/runs/v0100-colab-c100-002/checkpoints/api-std-ce4d5cadd80e13b3b7907485-0001/job.json",
+          "sha256": "0d2eb61ca73322d5f4196a05fdc626dacf351a8945d7bd152b92fc33b01d35a2"
+        }
+      ],
+      "saved_at": "2026-12-20T05:35:19.325636+00:00",
+      "step_id": "01_concept_candidates",
+      "units": 0
+    },
+    "api-std-ce4d5cadd80e13b3b7907485-0002": {
+      "artifacts": [
+        {
+          "bytes": 982,
+          "git_blob_sha": "5613f46f03299bda55a82628f97d8bd6d2310bd5",
+          "kind": "git",
+          "path": "main_experiment/runs/v0100-colab-c100-002/checkpoints/api-std-ce4d5cadd80e13b3b7907485-0002/job.json",
+          "sha256": "827bc7b38b50a285cb31d16d3016c9a22bbf9636081e835308bdd687f288b939"
+        }
+      ],
+      "saved_at": "2026-12-20T05:35:19.351475+00:00",
+      "step_id": "01_concept_candidates",
+      "units": 0
+    },
+    "api-std-f39bf6465b03817b72b84415-0001": {
+      "artifacts": [
+        {
+          "bytes": 11284,
+          "git_blob_sha": "517bcac76c98dccfe399a5b6c8e54af903d8ec98",
+          "kind": "git",
+          "path": "main_experiment/runs/v0100-colab-c100-002/checkpoints/api-std-f39bf6465b03817b72b84415-0001/input.jsonl",
+          "sha256": "09c01751ae90971e4ca113b8fe6fce9dae90a7c7f7b7d446490b3723e9de8176"
+        },
+        {
+          "bytes": 897,
+          "git_blob_sha": "4c8b63c13af4282ee2db6e3990bb8f7b286dfd8e",
+          "kind": "git",
+          "path": "main_experiment/runs/v0100-colab-c100-002/checkpoints/api-std-f39bf6465b03817b72b84415-0001/job.json",
+          "sha256": "57f5044a2e5affd0bba02f9fad417fd607d08dfafc05f268d64937633f840f61"
+        }
+      ],
+      "saved_at": "2026-12-20T05:34:45.625068+00:00",
+      "step_id": "01_concept_candidates",
+      "units": 0
+    },
+    "api-std-f39bf6465b03817b72b84415-0002": {
+      "artifacts": [
+        {
+          "bytes": 983,
+          "git_blob_sha": "fb600e136d3db8345069921e3a795670bdeb38b7",
+          "kind": "git",
+          "path": "main_experiment/runs/v0100-colab-c100-002/checkpoints/api-std-f39bf6465b03817b72b84415-0002/job.json",
+          "sha256": "e9d26964e1de00e15c4c879e3d5c8b7ec24623950855fbcae40d0d9d65728244"
+        }
+      ],
+      "saved_at": "2026-12-20T05:34:45.653284+00:00",
+      "step_id": "01_concept_candidates",
+      "units": 0
+    },
+    "api-std-f39bf6465b03817b72b84415-0003": {
+      "artifacts": [
+        {
+          "bytes": 33768,
+          "git_blob_sha": "67a34654308d5a7ef65fc7defade859ec4835e67",
+          "kind": "git",
+          "path": "main_experiment/runs/v0100-colab-c100-002/checkpoints/api-std-f39bf6465b03817b72b84415-0003/output-0000.jsonl.part",
+          "sha256": "d843ddf9c4aeda35b541659bc33d2685a3720fe8a7ca9b5882931d20395f31a2"
+        },
+        {
+          "bytes": 0,
+          "git_blob_sha": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+          "kind": "git",
+          "path": "main_experiment/runs/v0100-colab-c100-002/checkpoints/api-std-f39bf6465b03817b72b84415-0003/errors-0000.jsonl.part",
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "bytes": 3420,
+          "git_blob_sha": "2eec202aecb5dc534a25f533dd9b127660c7c111",
+          "kind": "git",
+          "path": "main_experiment/runs/v0100-colab-c100-002/checkpoints/api-std-f39bf6465b03817b72b84415-0003/normalized-0000.jsonl.part",
+          "sha256": "93c898818719c13d1527bfc5e2f17ef5c88c4ac8a369ceb0b906f16c6c96fa75"
+        },
+        {
+          "bytes": 1064,
+          "git_blob_sha": "82f2cdebbed6e2dbc293d025b24e7345cff25a53",
+          "kind": "git",
+          "path": "main_experiment/runs/v0100-colab-c100-002/checkpoints/api-std-f39bf6465b03817b72b84415-0003/job.json",
+          "sha256": "4569a846d71f9253893e0669658878e91b5094b5d96c772be43de000a2349049"
+        }
+      ],
+      "saved_at": "2026-12-20T05:35:00.024087+00:00",
+      "step_id": "01_concept_candidates",
+      "units": 0
+    },
     "phase1-run-settings": {
       "artifacts": [
         {
@@ -35,6 +880,76 @@
       "saved_at": "2026-12-20T05:20:21.612730+00:00",
       "step_id": "01_concept_candidates",
       "units": 0
+    },
+    "xraw-c01": {
+      "artifacts": [
+        {
+          "bytes": 9423,
+          "git_blob_sha": "8d134b5e4ca7af01efaa40afb171bd4b369a6289",
+          "kind": "git",
+          "path": "main_experiment/runs/v0100-colab-c100-002/checkpoints/xraw-c01/data.json",
+          "sha256": "788a317a87a5aebb564526a61f1c0cd4bbf5f50247ec67e439fa2ae9447c2489"
+        }
+      ],
+      "saved_at": "2026-12-20T05:34:45.589506+00:00",
+      "step_id": "01_concept_candidates",
+      "units": 0
+    },
+    "xraw-c02": {
+      "artifacts": [
+        {
+          "bytes": 9003,
+          "git_blob_sha": "8dcec0f4db43deb69e6df5f557fe7dea11b2355a",
+          "kind": "git",
+          "path": "main_experiment/runs/v0100-colab-c100-002/checkpoints/xraw-c02/data.json",
+          "sha256": "60db503fb71799f1b9013f2952b37d599a0276e0d77066a1dae8ea6484dbb4d1"
+        }
+      ],
+      "saved_at": "2026-12-20T05:34:45.589596+00:00",
+      "step_id": "01_concept_candidates",
+      "units": 0
+    },
+    "xraw-c03": {
+      "artifacts": [
+        {
+          "bytes": 7639,
+          "git_blob_sha": "f501c62a6b2b15c74103e34dbb740efe88f0bb74",
+          "kind": "git",
+          "path": "main_experiment/runs/v0100-colab-c100-002/checkpoints/xraw-c03/data.json",
+          "sha256": "38f8452757283dc7032ec9878cf60323100789bc585fdf7963f43c1d0b9f1007"
+        }
+      ],
+      "saved_at": "2026-12-20T05:34:45.589657+00:00",
+      "step_id": "01_concept_candidates",
+      "units": 0
+    },
+    "xraw-c04": {
+      "artifacts": [
+        {
+          "bytes": 8988,
+          "git_blob_sha": "70f7ad84e608f2c70502150df077d0e3345e33b7",
+          "kind": "git",
+          "path": "main_experiment/runs/v0100-colab-c100-002/checkpoints/xraw-c04/data.json",
+          "sha256": "dc4132f35442f9c22c42310fc558e40d047a2932f0c3eb2dce1264bbcd7125f4"
+        }
+      ],
+      "saved_at": "2026-12-20T05:34:45.589722+00:00",
+      "step_id": "01_concept_candidates",
+      "units": 0
+    },
+    "xraw-c05": {
+      "artifacts": [
+        {
+          "bytes": 9362,
+          "git_blob_sha": "95233c76ad1965ae7e0446663222160e97b6e369",
+          "kind": "git",
+          "path": "main_experiment/runs/v0100-colab-c100-002/checkpoints/xraw-c05/data.json",
+          "sha256": "bdc241c546d989214111c6cb707c2127c8d2993f27b309695be7faf3c3e5af8f"
+        }
+      ],
+      "saved_at": "2026-12-20T05:34:45.589782+00:00",
+      "step_id": "01_concept_candidates",
+      "units": 0
     }
   },
   "code_commit": "500cff3edb34373759b8d38db4f3a45c212facd4",
@@ -42,6 +957,28 @@
   "contract_version": "phase1-v0.1",
   "created_at": "2026-12-20T05:20:21.250644+00:00",
   "metrics": {
+    "api_budget_usd": 5.0,
+    "api_reserved_usd": 0.0038461,
+    "api_tokens": 24764,
+    "api_usage_by_mode": {
+      "batch": {
+        "estimated_usd": 0.0,
+        "input_tokens": 0,
+        "jobs": 0,
+        "output_tokens": 0,
+        "requests": 0,
+        "reserved_usd": 0.0
+      },
+      "standard": {
+        "estimated_usd": 0.010044,
+        "input_tokens": 5845,
+        "jobs": 8,
+        "output_tokens": 18919,
+        "requests": 8,
+        "reserved_usd": 0.0038461
+      }
+    },
+    "api_usd": 0.010044,
     "github_api": {
       "blocked_until_epoch": 0.0,
       "bootstrap_until_epoch": 0.0,
@@ -56,7 +993,7 @@
       "api_commits": 1,
       "native_git_fetches": 3,
       "native_git_pushes": 0,
-      "pending_files": 3,
+      "pending_files": 57,
       "rest_calls": 0,
       "synced_batches": 1
     }
@@ -65,7 +1002,49 @@
   "protocol": "0.100",
   "run_id": "v0100-colab-c100-002",
   "schema": 1,
-  "steps": {},
+  "steps": {
+    "01_concept_candidates": {
+      "counts": {
+        "formal_adopted": 0,
+        "per_category": {
+          "乗り物": {
+            "x_generated": 20,
+            "x_ranked": 0,
+            "y_ranked": 0
+          },
+          "家具": {
+            "x_generated": 20,
+            "x_ranked": 0,
+            "y_ranked": 0
+          },
+          "植物": {
+            "x_generated": 20,
+            "x_ranked": 0,
+            "y_ranked": 0
+          },
+          "楽器": {
+            "x_generated": 20,
+            "x_ranked": 0,
+            "y_ranked": 0
+          },
+          "海洋動物": {
+            "x_generated": 20,
+            "x_ranked": 0,
+            "y_ranked": 0
+          }
+        },
+        "x_generated": 100,
+        "x_ranked": 0,
+        "y_eligible": 0,
+        "y_ranked": 0
+      },
+      "errors": [],
+      "message": "候補順位のみ。Probe/Cue探索・正式採択は未実施",
+      "resume_from": "candidate generation/audit/ranking",
+      "status": "running",
+      "target": 100
+    }
+  },
   "transport_history": [
     {
       "at": "2026-12-20T05:20:21.612324+00:00",
@@ -83,5 +1062,5 @@
   "transport_policy": {
     "01_concept_candidates": "standard"
   },
-  "updated_at": "2026-12-20T05:20:21.612748+00:00"
+  "updated_at": "2026-12-20T05:35:19.351530+00:00"
 }
