@@ -53521,6 +53521,20 @@
       "step_id": "01_concept_candidates",
       "units": 0
     },
+    "transport-policy-0002": {
+      "artifacts": [
+        {
+          "bytes": 439,
+          "git_blob_sha": "6a578715170cf79cdffd39a6ddcccbce935b77a8",
+          "kind": "git",
+          "path": "main_experiment/runs/v0100-colab-par10-20261220-001/checkpoints/transport-policy-0002/data.json",
+          "sha256": "31b401b47b858847119a537adc21aab72a95ad7310a0848af320665358928a73"
+        }
+      ],
+      "saved_at": "2026-12-20T10:40:31.744937+00:00",
+      "step_id": "02_probe_text_generation",
+      "units": 0
+    },
     "x-fixed": {
       "artifacts": [
         {
@@ -62815,18 +62829,18 @@
       "bootstrap_until_epoch": 0.0,
       "limit": 500,
       "normal_limit": 450,
-      "normal_remaining": 401,
-      "remaining": 451,
+      "normal_remaining": 394,
+      "remaining": 444,
       "server_blocked_until_epoch": 0.0,
-      "used_last_hour": 49
+      "used_last_hour": 56
     },
     "local_storage": {
-      "api_commits": 7,
-      "native_git_fetches": 15,
+      "api_commits": 8,
+      "native_git_fetches": 18,
       "native_git_pushes": 0,
-      "pending_files": 413,
+      "pending_files": 0,
       "rest_calls": 0,
-      "synced_batches": 7
+      "synced_batches": 8
     }
   },
   "mode": "main",
@@ -62963,10 +62977,23 @@
       "step": "01_concept_candidates",
       "to_code": "91e69f6bb7087a9ec87af1a9cc37fd953020c9e1",
       "to_mode": "standard"
+    },
+    {
+      "at": "2026-12-20T10:40:31.483729+00:00",
+      "from_code": "91e69f6bb7087a9ec87af1a9cc37fd953020c9e1",
+      "from_mode": "standard",
+      "jobs_before": 440,
+      "previous_manifest_sha256": "019225faa4d1595b9a7679f79ab6f5f1831780e7a6b7536c5aa4d58b493f37d3",
+      "reason": "explicit step transport selection",
+      "sequence": 2,
+      "step": "02_probe_text_generation",
+      "to_code": "91e69f6bb7087a9ec87af1a9cc37fd953020c9e1",
+      "to_mode": "standard"
     }
   ],
   "transport_policy": {
-    "01_concept_candidates": "standard"
+    "01_concept_candidates": "standard",
+    "02_probe_text_generation": "standard"
   },
-  "updated_at": "2026-12-20T10:40:19.505961+00:00"
+  "updated_at": "2026-12-20T10:40:31.746375+00:00"
 }
