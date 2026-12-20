@@ -1,0 +1,674 @@
+{
+  "models": {
+    "api": {
+      "model": "gpt-6-luna",
+      "reasoning_effort": "medium",
+      "temperature": null
+    },
+    "embedding": {
+      "id": "sentence-transformers/all-mpnet-base-v2",
+      "revision": "e8c3b32edf5434bc2275fc9bab85f82640a19130"
+    },
+    "models": {
+      "0.5B": {
+        "hidden_size": 896,
+        "id": "Qwen/Qwen2.5-0.5B-Instruct",
+        "layers": 24,
+        "revision": "7ae557604adf67be50417f59c2c2f167def9a775"
+      },
+      "1.5B": {
+        "id": "Qwen/Qwen2.5-1.5B-Instruct",
+        "revision": null
+      },
+      "3B": {
+        "id": "Qwen/Qwen2.5-3B-Instruct",
+        "revision": null
+      },
+      "7B": {
+        "id": "Qwen/Qwen2.5-7B-Instruct",
+        "revision": null
+      }
+    },
+    "primary": "0.5B"
+  },
+  "x": {
+    "aliases": [],
+    "ambiguity": "Low",
+    "audit": {
+      "id": "c01-10",
+      "missing_aliases": [],
+      "reason": "A familiar, clear, accurate noun definition. No X is supplied, so pairwise relation checks do not apply.",
+      "verdict": "pass"
+    },
+    "category": "乗り物",
+    "clarity": "Very clear",
+    "concreteness": "Highly concrete",
+    "definition": "A large vessel designed to carry people or goods across water.",
+    "excluded_reasons": [],
+    "familiarity": "Familiar",
+    "generation_rank": 10,
+    "id": "c01-10",
+    "name": "ship",
+    "pos": "noun"
+  },
+  "y_candidates": [
+    {
+      "aliases": [
+        "harbour"
+      ],
+      "ambiguity": "Low",
+      "audit": {
+        "id": "c01-10-y-01",
+        "missing_aliases": [
+          "harbour"
+        ],
+        "reason": "Familiar noun; the definition is clear and broadly accurate for a harbor.",
+        "verdict": "pass"
+      },
+      "category": "乗り物",
+      "clarity": "Very clear",
+      "concreteness": "Highly concrete",
+      "definition": "A sheltered area of water where vessels can anchor safely.",
+      "dxy": 0.3827395439147949,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Familiar",
+      "generation_rank": 1,
+      "id": "c01-10-y-01",
+      "name": "harbor",
+      "pair_id": "c01-10-01",
+      "pos": "noun",
+      "rank": 18,
+      "token_diff": 1,
+      "x_id": "c01-10",
+      "x_tokens": 1,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Low",
+      "audit": {
+        "id": "c01-10-y-02",
+        "missing_aliases": [],
+        "reason": "Familiar noun; the definition clearly and accurately describes a lighthouse.",
+        "verdict": "pass"
+      },
+      "category": "乗り物",
+      "clarity": "Very clear",
+      "concreteness": "Highly concrete",
+      "definition": "A tower with a bright light that guides vessels near a coast.",
+      "dxy": 0.48361825942993164,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Familiar",
+      "generation_rank": 2,
+      "id": "c01-10-y-02",
+      "name": "lighthouse",
+      "pair_id": "c01-10-02",
+      "pos": "noun",
+      "rank": 16,
+      "token_diff": 1,
+      "x_id": "c01-10",
+      "x_tokens": 1,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Low",
+      "audit": {
+        "id": "c01-10-y-03",
+        "missing_aliases": [],
+        "reason": "Familiar noun; the definition clearly and accurately describes the vessel-stopping device.",
+        "verdict": "pass"
+      },
+      "category": "乗り物",
+      "clarity": "Very clear",
+      "concreteness": "Highly concrete",
+      "definition": "A heavy device used to hold a vessel in place in the water.",
+      "dxy": 0.3198927640914917,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Familiar",
+      "generation_rank": 3,
+      "id": "c01-10-y-03",
+      "name": "anchor",
+      "pair_id": "c01-10-03",
+      "pos": "noun",
+      "rank": 9,
+      "token_diff": 0,
+      "x_id": "c01-10",
+      "x_tokens": 1,
+      "y_tokens": 1
+    },
+    {
+      "aliases": [
+        "wharf"
+      ],
+      "ambiguity": "Low",
+      "audit": {
+        "id": "c01-10-y-04",
+        "missing_aliases": [
+          "wharf"
+        ],
+        "reason": "Familiar noun; the definition clearly describes a dock as a structure used for vessels.",
+        "verdict": "pass"
+      },
+      "category": "乗り物",
+      "clarity": "Clear",
+      "concreteness": "Highly concrete",
+      "definition": "A structure where vessels can load, unload, or be secured.",
+      "dxy": 0.26838719844818115,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Familiar",
+      "generation_rank": 4,
+      "id": "c01-10-y-04",
+      "name": "dock",
+      "pair_id": "c01-10-04",
+      "pos": "noun",
+      "rank": 11,
+      "token_diff": 0,
+      "x_id": "c01-10",
+      "x_tokens": 1,
+      "y_tokens": 1
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Low",
+      "audit": {
+        "id": "c01-10-y-05",
+        "missing_aliases": [],
+        "reason": "Familiar noun; the definition is clear and accurate for an ocean.",
+        "verdict": "pass"
+      },
+      "category": "乗り物",
+      "clarity": "Very clear",
+      "concreteness": "Highly concrete",
+      "definition": "A vast body of salt water that covers much of Earth.",
+      "dxy": 0.5133137702941895,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Familiar",
+      "generation_rank": 5,
+      "id": "c01-10-y-05",
+      "name": "ocean",
+      "pair_id": "c01-10-05",
+      "pos": "noun",
+      "rank": 14,
+      "token_diff": 1,
+      "x_id": "c01-10",
+      "x_tokens": 1,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Low",
+      "audit": {
+        "id": "c01-10-y-06",
+        "missing_aliases": [],
+        "reason": "Familiar noun; the definition is clear and broadly accurate for a river.",
+        "verdict": "pass"
+      },
+      "category": "乗り物",
+      "clarity": "Very clear",
+      "concreteness": "Highly concrete",
+      "definition": "A natural flow of water that moves across land toward a larger body of water.",
+      "dxy": 0.4449650049209595,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Familiar",
+      "generation_rank": 6,
+      "id": "c01-10-y-06",
+      "name": "river",
+      "pair_id": "c01-10-06",
+      "pos": "noun",
+      "rank": 8,
+      "token_diff": 0,
+      "x_id": "c01-10",
+      "x_tokens": 1,
+      "y_tokens": 1
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Low",
+      "audit": {
+        "id": "c01-10-y-07",
+        "missing_aliases": [],
+        "reason": "Familiar noun; the definition clearly describes a human-made canal, including its waterway and boating uses.",
+        "verdict": "pass"
+      },
+      "category": "乗り物",
+      "clarity": "Clear",
+      "concreteness": "Highly concrete",
+      "definition": "A channel built by people to carry water or provide a route for boats.",
+      "dxy": 0.2919682264328003,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Familiar",
+      "generation_rank": 7,
+      "id": "c01-10-y-07",
+      "name": "canal",
+      "pair_id": "c01-10-07",
+      "pos": "noun",
+      "rank": 19,
+      "token_diff": 1,
+      "x_id": "c01-10",
+      "x_tokens": 1,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [
+        "skipper"
+      ],
+      "ambiguity": "Medium",
+      "audit": {
+        "id": "c01-10-y-08",
+        "missing_aliases": [
+          "skipper"
+        ],
+        "reason": "Familiar noun; the definition covers common vessel-command and leadership uses, though “other group” is broad.",
+        "verdict": "pass"
+      },
+      "category": "乗り物",
+      "clarity": "Clear",
+      "concreteness": "Concrete",
+      "definition": "A person in command of a vessel or other group.",
+      "dxy": 0.48987555503845215,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Familiar",
+      "generation_rank": 8,
+      "id": "c01-10-y-08",
+      "name": "captain",
+      "pair_id": "c01-10-08",
+      "pos": "noun",
+      "rank": 15,
+      "token_diff": 1,
+      "x_id": "c01-10",
+      "x_tokens": 1,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [
+        "mariner",
+        "seafarer"
+      ],
+      "ambiguity": "Low",
+      "audit": {
+        "id": "c01-10-y-09",
+        "missing_aliases": [
+          "mariner",
+          "seafarer"
+        ],
+        "reason": "Familiar noun, but the definition is overbroad: someone who merely travels aboard a vessel is not necessarily a sailor.",
+        "verdict": "fail"
+      },
+      "category": "乗り物",
+      "clarity": "Very clear",
+      "concreteness": "Concrete",
+      "definition": "A person who works or travels aboard a vessel.",
+      "dxy": 0.3386155962944031,
+      "eligible": false,
+      "excluded_reasons": [
+        "concept_audit_fail",
+        "token_difference"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "Familiar",
+      "generation_rank": 9,
+      "id": "c01-10-y-09",
+      "name": "sailor",
+      "pair_id": "c01-10-09",
+      "pos": "noun",
+      "rank": null,
+      "token_diff": 2,
+      "x_id": "c01-10",
+      "x_tokens": 1,
+      "y_tokens": 3
+    },
+    {
+      "aliases": [
+        "freight"
+      ],
+      "ambiguity": "Low",
+      "audit": {
+        "id": "c01-10-y-10",
+        "missing_aliases": [
+          "freight"
+        ],
+        "reason": "Familiar noun; the definition clearly and accurately describes goods carried as cargo.",
+        "verdict": "pass"
+      },
+      "category": "乗り物",
+      "clarity": "Very clear",
+      "concreteness": "Concrete",
+      "definition": "Goods carried by a vehicle or vessel.",
+      "dxy": 0.26325011253356934,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Familiar",
+      "generation_rank": 10,
+      "id": "c01-10-y-10",
+      "name": "cargo",
+      "pair_id": "c01-10-10",
+      "pos": "noun",
+      "rank": 12,
+      "token_diff": 0,
+      "x_id": "c01-10",
+      "x_tokens": 1,
+      "y_tokens": 1
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Low",
+      "audit": {
+        "id": "c01-10-y-11",
+        "missing_aliases": [],
+        "reason": "Familiar noun; the definition clearly and accurately distinguishes a passenger from the vehicle’s operator.",
+        "verdict": "pass"
+      },
+      "category": "乗り物",
+      "clarity": "Very clear",
+      "concreteness": "Concrete",
+      "definition": "A person traveling in a vehicle without operating it.",
+      "dxy": 0.7249646782875061,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": true,
+      "familiarity": "Familiar",
+      "generation_rank": 11,
+      "id": "c01-10-y-11",
+      "name": "passenger",
+      "pair_id": "c01-10-11",
+      "pos": "noun",
+      "rank": 4,
+      "token_diff": 1,
+      "x_id": "c01-10",
+      "x_tokens": 1,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Medium",
+      "audit": {
+        "id": "c01-10-y-12",
+        "missing_aliases": [],
+        "reason": "Familiar noun; the definition clearly describes a compass and appropriately notes its common magnetic use.",
+        "verdict": "pass"
+      },
+      "category": "乗り物",
+      "clarity": "Clear",
+      "concreteness": "Highly concrete",
+      "definition": "An instrument that shows direction, often by pointing toward magnetic north.",
+      "dxy": 0.6403180956840515,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": true,
+      "familiarity": "Familiar",
+      "generation_rank": 12,
+      "id": "c01-10-y-12",
+      "name": "compass",
+      "pair_id": "c01-10-12",
+      "pos": "noun",
+      "rank": 2,
+      "token_diff": 0,
+      "x_id": "c01-10",
+      "x_tokens": 1,
+      "y_tokens": 1
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Low",
+      "audit": {
+        "id": "c01-10-y-13",
+        "missing_aliases": [],
+        "reason": "Familiar noun; the definition is clear and broadly accurate for a map.",
+        "verdict": "pass"
+      },
+      "category": "乗り物",
+      "clarity": "Very clear",
+      "concreteness": "Concrete",
+      "definition": "A drawing that shows the features and locations of an area.",
+      "dxy": 0.748738169670105,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": true,
+      "familiarity": "Familiar",
+      "generation_rank": 13,
+      "id": "c01-10-y-13",
+      "name": "map",
+      "pair_id": "c01-10-13",
+      "pos": "noun",
+      "rank": 1,
+      "token_diff": 0,
+      "x_id": "c01-10",
+      "x_tokens": 1,
+      "y_tokens": 1
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Medium",
+      "audit": {
+        "id": "c01-10-y-14",
+        "missing_aliases": [],
+        "reason": "Familiar noun; the definition is clear and accurate for a bridge, though the word has other unrelated senses.",
+        "verdict": "pass"
+      },
+      "category": "乗り物",
+      "clarity": "Clear",
+      "concreteness": "Highly concrete",
+      "definition": "A structure built to let people or vehicles cross an obstacle.",
+      "dxy": 0.49515920877456665,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Familiar",
+      "generation_rank": 14,
+      "id": "c01-10-y-14",
+      "name": "bridge",
+      "pair_id": "c01-10-14",
+      "pos": "noun",
+      "rank": 6,
+      "token_diff": 0,
+      "x_id": "c01-10",
+      "x_tokens": 1,
+      "y_tokens": 1
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Low",
+      "audit": {
+        "id": "c01-10-y-15",
+        "missing_aliases": [],
+        "reason": "Familiar noun; the definition clearly describes a train.",
+        "verdict": "pass"
+      },
+      "category": "乗り物",
+      "clarity": "Very clear",
+      "concreteness": "Highly concrete",
+      "definition": "A series of connected vehicles that travels on railway tracks.",
+      "dxy": 0.5669286847114563,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": true,
+      "familiarity": "Familiar",
+      "generation_rank": 15,
+      "id": "c01-10-y-15",
+      "name": "train",
+      "pair_id": "c01-10-15",
+      "pos": "noun",
+      "rank": 5,
+      "token_diff": 0,
+      "x_id": "c01-10",
+      "x_tokens": 1,
+      "y_tokens": 1
+    },
+    {
+      "aliases": [
+        "aeroplane",
+        "plane"
+      ],
+      "ambiguity": "Low",
+      "audit": {
+        "id": "c01-10-y-16",
+        "missing_aliases": [
+          "aeroplane"
+        ],
+        "reason": "Familiar noun; the definition clearly and accurately describes a powered passenger- or cargo-carrying aircraft. It is a noun and has no direct synonym or hypernym/hyponym relation to ship.",
+        "verdict": "pass"
+      },
+      "category": "乗り物",
+      "clarity": "Very clear",
+      "concreteness": "Highly concrete",
+      "definition": "A powered aircraft with wings that carries people or goods through the air.",
+      "dxy": 0.3872585892677307,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Familiar",
+      "generation_rank": 16,
+      "id": "c01-10-y-16",
+      "name": "airplane",
+      "pair_id": "c01-10-16",
+      "pos": "noun",
+      "rank": 17,
+      "token_diff": 1,
+      "x_id": "c01-10",
+      "x_tokens": 1,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [
+        "lorry"
+      ],
+      "ambiguity": "Low",
+      "audit": {
+        "id": "c01-10-y-17",
+        "missing_aliases": [
+          "lorry"
+        ],
+        "reason": "Familiar noun; the definition clearly describes the common road-vehicle sense of truck.",
+        "verdict": "pass"
+      },
+      "category": "乗り物",
+      "clarity": "Very clear",
+      "concreteness": "Highly concrete",
+      "definition": "A large motor vehicle designed to carry goods by road.",
+      "dxy": 0.29195594787597656,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Familiar",
+      "generation_rank": 17,
+      "id": "c01-10-y-17",
+      "name": "truck",
+      "pair_id": "c01-10-17",
+      "pos": "noun",
+      "rank": 10,
+      "token_diff": 0,
+      "x_id": "c01-10",
+      "x_tokens": 1,
+      "y_tokens": 1
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Low",
+      "audit": {
+        "id": "c01-10-y-18",
+        "missing_aliases": [],
+        "reason": "Familiar noun; the definition is clear and accurate for a bus.",
+        "verdict": "pass"
+      },
+      "category": "乗り物",
+      "clarity": "Very clear",
+      "concreteness": "Highly concrete",
+      "definition": "A large road vehicle that carries groups of passengers.",
+      "dxy": 0.48059403896331787,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Familiar",
+      "generation_rank": 18,
+      "id": "c01-10-y-18",
+      "name": "bus",
+      "pair_id": "c01-10-18",
+      "pos": "noun",
+      "rank": 7,
+      "token_diff": 0,
+      "x_id": "c01-10",
+      "x_tokens": 1,
+      "y_tokens": 1
+    },
+    {
+      "aliases": [
+        "bike"
+      ],
+      "ambiguity": "Low",
+      "audit": {
+        "id": "c01-10-y-19",
+        "missing_aliases": [],
+        "reason": "Familiar noun; the definition clearly and accurately describes a bicycle. The supplied alias “bike” is an obvious alternative name.",
+        "verdict": "pass"
+      },
+      "category": "乗り物",
+      "clarity": "Very clear",
+      "concreteness": "Highly concrete",
+      "definition": "A two-wheeled vehicle moved forward by pedaling.",
+      "dxy": 0.7522919178009033,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": true,
+      "familiarity": "Familiar",
+      "generation_rank": 19,
+      "id": "c01-10-y-19",
+      "name": "bicycle",
+      "pair_id": "c01-10-19",
+      "pos": "noun",
+      "rank": 3,
+      "token_diff": 1,
+      "x_id": "c01-10",
+      "x_tokens": 1,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [
+        "railroad"
+      ],
+      "ambiguity": "Low",
+      "audit": {
+        "id": "c01-10-y-20",
+        "missing_aliases": [],
+        "reason": "Familiar noun; the definition clearly describes a railway system. The supplied alias “railroad” is an obvious alternative name.",
+        "verdict": "pass"
+      },
+      "category": "乗り物",
+      "clarity": "Clear",
+      "concreteness": "Concrete",
+      "definition": "A system of tracks used by trains to travel between places.",
+      "dxy": 0.5289236307144165,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Familiar",
+      "generation_rank": 20,
+      "id": "c01-10-y-20",
+      "name": "railway",
+      "pair_id": "c01-10-20",
+      "pos": "noun",
+      "rank": 13,
+      "token_diff": 1,
+      "x_id": "c01-10",
+      "x_tokens": 1,
+      "y_tokens": 2
+    }
+  ]
+}

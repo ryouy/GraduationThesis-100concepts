@@ -1,0 +1,686 @@
+{
+  "models": {
+    "api": {
+      "model": "gpt-6-luna",
+      "reasoning_effort": "medium",
+      "temperature": null
+    },
+    "embedding": {
+      "id": "sentence-transformers/all-mpnet-base-v2",
+      "revision": "e8c3b32edf5434bc2275fc9bab85f82640a19130"
+    },
+    "models": {
+      "0.5B": {
+        "hidden_size": 896,
+        "id": "Qwen/Qwen2.5-0.5B-Instruct",
+        "layers": 24,
+        "revision": "7ae557604adf67be50417f59c2c2f167def9a775"
+      },
+      "1.5B": {
+        "id": "Qwen/Qwen2.5-1.5B-Instruct",
+        "revision": null
+      },
+      "3B": {
+        "id": "Qwen/Qwen2.5-3B-Instruct",
+        "revision": null
+      },
+      "7B": {
+        "id": "Qwen/Qwen2.5-7B-Instruct",
+        "revision": null
+      }
+    },
+    "primary": "0.5B"
+  },
+  "x": {
+    "aliases": [
+      "lorry",
+      "motor truck"
+    ],
+    "ambiguity": "Low",
+    "audit": {
+      "id": "c01-06",
+      "missing_aliases": [
+        "motor truck"
+      ],
+      "reason": "A familiar, clear, accurate noun definition; “lorry” is already listed as an alternate name. No X is supplied, so pairwise relation checks do not apply.",
+      "verdict": "pass"
+    },
+    "category": "乗り物",
+    "clarity": "Very clear",
+    "concreteness": "Highly concrete",
+    "definition": "A large road vehicle used for carrying goods.",
+    "excluded_reasons": [],
+    "familiarity": "Very familiar",
+    "generation_rank": 6,
+    "id": "c01-06",
+    "name": "truck",
+    "pos": "noun"
+  },
+  "y_candidates": [
+    {
+      "aliases": [
+        "omnibus"
+      ],
+      "ambiguity": "Low",
+      "audit": {
+        "id": "c01-06-y-01",
+        "missing_aliases": [
+          "omnibus"
+        ],
+        "reason": "A familiar, clear noun definition that accurately describes a bus. It is not a synonym, alias, or direct hypernym or hyponym of truck.",
+        "verdict": "pass"
+      },
+      "category": "乗り物",
+      "clarity": "Very clear",
+      "concreteness": "Highly concrete",
+      "definition": "A large road vehicle that carries many passengers.",
+      "dxy": 0.1965746283531189,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Very familiar",
+      "generation_rank": 1,
+      "id": "c01-06-y-01",
+      "name": "bus",
+      "pair_id": "c01-06-01",
+      "pos": "noun",
+      "rank": 14,
+      "token_diff": 0,
+      "x_id": "c01-06",
+      "x_tokens": 1,
+      "y_tokens": 1
+    },
+    {
+      "aliases": [
+        "auto",
+        "automobile",
+        "motorcar"
+      ],
+      "ambiguity": "Low",
+      "audit": {
+        "id": "c01-06-y-02",
+        "missing_aliases": [
+          "auto",
+          "motorcar"
+        ],
+        "reason": "A familiar, clear noun definition that accurately describes a car. It is not a synonym, alias, or direct hypernym or hyponym of truck.",
+        "verdict": "pass"
+      },
+      "category": "乗り物",
+      "clarity": "Very clear",
+      "concreteness": "Highly concrete",
+      "definition": "A road vehicle with an engine that usually carries a small number of people.",
+      "dxy": 0.24213111400604248,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Very familiar",
+      "generation_rank": 2,
+      "id": "c01-06-y-02",
+      "name": "car",
+      "pair_id": "c01-06-02",
+      "pos": "noun",
+      "rank": 13,
+      "token_diff": 0,
+      "x_id": "c01-06",
+      "x_tokens": 1,
+      "y_tokens": 1
+    },
+    {
+      "aliases": [
+        "bike",
+        "cycle"
+      ],
+      "ambiguity": "Low",
+      "audit": {
+        "id": "c01-06-y-03",
+        "missing_aliases": [
+          "cycle"
+        ],
+        "reason": "A familiar, clear noun definition that accurately describes a bicycle. It is not a synonym, alias, or direct hypernym or hyponym of truck.",
+        "verdict": "pass"
+      },
+      "category": "乗り物",
+      "clarity": "Very clear",
+      "concreteness": "Highly concrete",
+      "definition": "A vehicle with two wheels that a person moves by pedaling.",
+      "dxy": 0.45851802825927734,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Very familiar",
+      "generation_rank": 3,
+      "id": "c01-06-y-03",
+      "name": "bicycle",
+      "pair_id": "c01-06-03",
+      "pos": "noun",
+      "rank": 17,
+      "token_diff": 1,
+      "x_id": "c01-06",
+      "x_tokens": 1,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Low",
+      "audit": {
+        "id": "c01-06-y-04",
+        "missing_aliases": [],
+        "reason": "A familiar, clear noun definition that accurately describes a train, though it describes the conventional engine-pulled kind. It is not a synonym, alias, or direct hypernym or hyponym of truck.",
+        "verdict": "pass"
+      },
+      "category": "乗り物",
+      "clarity": "Very clear",
+      "concreteness": "Highly concrete",
+      "definition": "A series of connected railway vehicles pulled by an engine.",
+      "dxy": 0.4759413003921509,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Very familiar",
+      "generation_rank": 4,
+      "id": "c01-06-y-04",
+      "name": "train",
+      "pair_id": "c01-06-04",
+      "pos": "noun",
+      "rank": 7,
+      "token_diff": 0,
+      "x_id": "c01-06",
+      "x_tokens": 1,
+      "y_tokens": 1
+    },
+    {
+      "aliases": [
+        "aeroplane",
+        "plane"
+      ],
+      "ambiguity": "Low",
+      "audit": {
+        "id": "c01-06-y-05",
+        "missing_aliases": [
+          "aeroplane"
+        ],
+        "reason": "A familiar, clear noun definition that accurately describes an airplane. It is not a synonym, alias, or direct hypernym or hyponym of truck.",
+        "verdict": "pass"
+      },
+      "category": "乗り物",
+      "clarity": "Very clear",
+      "concreteness": "Highly concrete",
+      "definition": "A powered aircraft with wings that carries people or goods through the air.",
+      "dxy": 0.4179650545120239,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Very familiar",
+      "generation_rank": 5,
+      "id": "c01-06-y-05",
+      "name": "airplane",
+      "pair_id": "c01-06-05",
+      "pos": "noun",
+      "rank": 19,
+      "token_diff": 1,
+      "x_id": "c01-06",
+      "x_tokens": 1,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [
+        "vessel"
+      ],
+      "ambiguity": "Low",
+      "audit": {
+        "id": "c01-06-y-06",
+        "missing_aliases": [
+          "vessel"
+        ],
+        "reason": "A familiar, clear noun definition that accurately describes a ship. It is not a synonym, alias, or direct hypernym or hyponym of truck.",
+        "verdict": "pass"
+      },
+      "category": "乗り物",
+      "clarity": "Very clear",
+      "concreteness": "Highly concrete",
+      "definition": "A large vessel that travels on water.",
+      "dxy": 0.3729499578475952,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Very familiar",
+      "generation_rank": 6,
+      "id": "c01-06-y-06",
+      "name": "ship",
+      "pair_id": "c01-06-06",
+      "pos": "noun",
+      "rank": 10,
+      "token_diff": 0,
+      "x_id": "c01-06",
+      "x_tokens": 1,
+      "y_tokens": 1
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Low",
+      "audit": {
+        "id": "c01-06-y-07",
+        "missing_aliases": [],
+        "reason": "A familiar, clear noun definition that accurately describes a tractor. It is not a synonym, alias, or direct hypernym or hyponym of truck as defined.",
+        "verdict": "pass"
+      },
+      "category": "乗り物",
+      "clarity": "Very clear",
+      "concreteness": "Highly concrete",
+      "definition": "A powerful vehicle used to pull farm equipment.",
+      "dxy": 0.28313857316970825,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Familiar",
+      "generation_rank": 7,
+      "id": "c01-06-y-07",
+      "name": "tractor",
+      "pair_id": "c01-06-07",
+      "pos": "noun",
+      "rank": 12,
+      "token_diff": 0,
+      "x_id": "c01-06",
+      "x_tokens": 1,
+      "y_tokens": 1
+    },
+    {
+      "aliases": [
+        "fork truck",
+        "forklift truck"
+      ],
+      "ambiguity": "Low",
+      "audit": {
+        "id": "c01-06-y-08",
+        "missing_aliases": [
+          "forklift truck",
+          "fork truck"
+        ],
+        "reason": "A familiar, clear noun definition that accurately describes a forklift. It is not a synonym, alias, or direct hypernym or hyponym of truck as defined.",
+        "verdict": "pass"
+      },
+      "category": "乗り物",
+      "clarity": "Very clear",
+      "concreteness": "Highly concrete",
+      "definition": "A small powered vehicle with lifting forks for moving heavy loads.",
+      "dxy": 0.32193243503570557,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Familiar",
+      "generation_rank": 8,
+      "id": "c01-06-y-08",
+      "name": "forklift",
+      "pair_id": "c01-06-08",
+      "pos": "noun",
+      "rank": 20,
+      "token_diff": 1,
+      "x_id": "c01-06",
+      "x_tokens": 1,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [
+        "roadway"
+      ],
+      "ambiguity": "Low",
+      "audit": {
+        "id": "c01-06-y-09",
+        "missing_aliases": [
+          "roadway"
+        ],
+        "reason": "A familiar, clear noun definition that accurately describes a road. A road is not a vehicle and is not a synonym, alias, or direct hypernym or hyponym of truck.",
+        "verdict": "pass"
+      },
+      "category": "乗り物",
+      "clarity": "Very clear",
+      "concreteness": "Highly concrete",
+      "definition": "A long, hard surface built for vehicles to travel on.",
+      "dxy": 0.37289392948150635,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Very familiar",
+      "generation_rank": 9,
+      "id": "c01-06-y-09",
+      "name": "road",
+      "pair_id": "c01-06-09",
+      "pos": "noun",
+      "rank": 11,
+      "token_diff": 0,
+      "x_id": "c01-06",
+      "x_tokens": 1,
+      "y_tokens": 1
+    },
+    {
+      "aliases": [
+        "freight"
+      ],
+      "ambiguity": "Low",
+      "audit": {
+        "id": "c01-06-y-10",
+        "missing_aliases": [],
+        "reason": "A familiar, clear noun definition that accurately describes cargo. Cargo may be carried by a truck but is not a synonym, alias, or direct hypernym or hyponym of truck.",
+        "verdict": "pass"
+      },
+      "category": "乗り物",
+      "clarity": "Very clear",
+      "concreteness": "Concrete",
+      "definition": "Goods carried by a vehicle, ship, or aircraft.",
+      "dxy": 0.3808128833770752,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Familiar",
+      "generation_rank": 10,
+      "id": "c01-06-y-10",
+      "name": "cargo",
+      "pair_id": "c01-06-10",
+      "pos": "noun",
+      "rank": 9,
+      "token_diff": 0,
+      "x_id": "c01-06",
+      "x_tokens": 1,
+      "y_tokens": 1
+    },
+    {
+      "aliases": [
+        "parcel"
+      ],
+      "ambiguity": "Low",
+      "audit": {
+        "id": "c01-06-y-11",
+        "missing_aliases": [],
+        "reason": "A familiar, clear noun definition that accurately describes a package. It is not a synonym, alias, or direct hypernym or hyponym of truck.",
+        "verdict": "pass"
+      },
+      "category": "乗り物",
+      "clarity": "Very clear",
+      "concreteness": "Highly concrete",
+      "definition": "An object wrapped or boxed for storage or delivery.",
+      "dxy": 0.5093884468078613,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": true,
+      "familiarity": "Very familiar",
+      "generation_rank": 11,
+      "id": "c01-06-y-11",
+      "name": "package",
+      "pair_id": "c01-06-11",
+      "pos": "noun",
+      "rank": 5,
+      "token_diff": 0,
+      "x_id": "c01-06",
+      "x_tokens": 1,
+      "y_tokens": 1
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Medium",
+      "audit": {
+        "id": "c01-06-y-12",
+        "missing_aliases": [],
+        "reason": "A familiar noun with a broad but understandable definition. It is not a synonym, alias, or direct hypernym or hyponym of truck.",
+        "verdict": "pass"
+      },
+      "category": "乗り物",
+      "clarity": "Clear",
+      "concreteness": "Highly concrete",
+      "definition": "An object used to hold or transport something.",
+      "dxy": 0.39545559883117676,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Very familiar",
+      "generation_rank": 12,
+      "id": "c01-06-y-12",
+      "name": "container",
+      "pair_id": "c01-06-12",
+      "pos": "noun",
+      "rank": 8,
+      "token_diff": 0,
+      "x_id": "c01-06",
+      "x_tokens": 1,
+      "y_tokens": 1
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Medium",
+      "audit": {
+        "id": "c01-06-y-13",
+        "missing_aliases": [],
+        "reason": "A familiar, clear noun definition that accurately describes a driver. A driver is a person, not a synonym, alias, or direct hypernym or hyponym of truck.",
+        "verdict": "pass"
+      },
+      "category": "乗り物",
+      "clarity": "Clear",
+      "concreteness": "Highly concrete",
+      "definition": "A person who controls and operates a vehicle.",
+      "dxy": 0.4768925905227661,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Very familiar",
+      "generation_rank": 13,
+      "id": "c01-06-y-13",
+      "name": "driver",
+      "pair_id": "c01-06-13",
+      "pos": "noun",
+      "rank": 6,
+      "token_diff": 0,
+      "x_id": "c01-06",
+      "x_tokens": 1,
+      "y_tokens": 1
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Medium",
+      "audit": {
+        "id": "c01-06-y-14",
+        "missing_aliases": [],
+        "reason": "A familiar noun definition that accurately describes a garage, though the wording covers both storage and repair settings. It is not a synonym, alias, or direct hypernym or hyponym of truck.",
+        "verdict": "pass"
+      },
+      "category": "乗り物",
+      "clarity": "Clear",
+      "concreteness": "Highly concrete",
+      "definition": "A building or room where vehicles are kept or repaired.",
+      "dxy": 0.4520028829574585,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Very familiar",
+      "generation_rank": 14,
+      "id": "c01-06-y-14",
+      "name": "garage",
+      "pair_id": "c01-06-14",
+      "pos": "noun",
+      "rank": 18,
+      "token_diff": 1,
+      "x_id": "c01-06",
+      "x_tokens": 1,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [
+        "tyre"
+      ],
+      "ambiguity": "Low",
+      "audit": {
+        "id": "c01-06-y-15",
+        "missing_aliases": [],
+        "reason": "A familiar, clear noun definition that accurately describes a tire. The British spelling is already listed; it is not a synonym, alias, or direct hypernym or hyponym of truck.",
+        "verdict": "pass"
+      },
+      "category": "乗り物",
+      "clarity": "Very clear",
+      "concreteness": "Highly concrete",
+      "definition": "A thick rubber covering fitted around a wheel.",
+      "dxy": 0.499556303024292,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Very familiar",
+      "generation_rank": 15,
+      "id": "c01-06-y-15",
+      "name": "tire",
+      "pair_id": "c01-06-15",
+      "pos": "noun",
+      "rank": 16,
+      "token_diff": 1,
+      "x_id": "c01-06",
+      "x_tokens": 1,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Medium",
+      "audit": {
+        "id": "c01-06-y-16",
+        "missing_aliases": [],
+        "reason": "A familiar noun definition that accurately describes fuel. Its broad wording is understandable, and it is not a synonym, alias, or direct hypernym or hyponym of truck.",
+        "verdict": "pass"
+      },
+      "category": "乗り物",
+      "clarity": "Clear",
+      "concreteness": "Concrete",
+      "definition": "A substance burned or used to provide energy.",
+      "dxy": 0.7558221817016602,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": true,
+      "familiarity": "Very familiar",
+      "generation_rank": 16,
+      "id": "c01-06-y-16",
+      "name": "fuel",
+      "pair_id": "c01-06-16",
+      "pos": "noun",
+      "rank": 2,
+      "token_diff": 0,
+      "x_id": "c01-06",
+      "x_tokens": 1,
+      "y_tokens": 1
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Medium",
+      "audit": {
+        "id": "c01-06-y-17",
+        "missing_aliases": [],
+        "reason": "A familiar, clear noun definition that accurately describes a bridge. It is not a synonym, alias, or direct hypernym or hyponym of truck.",
+        "verdict": "pass"
+      },
+      "category": "乗り物",
+      "clarity": "Clear",
+      "concreteness": "Highly concrete",
+      "definition": "A structure built over a gap so that people or vehicles can cross.",
+      "dxy": 0.5172271728515625,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": true,
+      "familiarity": "Very familiar",
+      "generation_rank": 17,
+      "id": "c01-06-y-17",
+      "name": "bridge",
+      "pair_id": "c01-06-17",
+      "pos": "noun",
+      "rank": 4,
+      "token_diff": 0,
+      "x_id": "c01-06",
+      "x_tokens": 1,
+      "y_tokens": 1
+    },
+    {
+      "aliases": [
+        "plant"
+      ],
+      "ambiguity": "Medium",
+      "audit": {
+        "id": "c01-06-y-18",
+        "missing_aliases": [],
+        "reason": "A familiar noun definition that accurately describes a factory. The alternate name plant is already listed; it is not a synonym, alias, or direct hypernym or hyponym of truck.",
+        "verdict": "pass"
+      },
+      "category": "乗り物",
+      "clarity": "Clear",
+      "concreteness": "Highly concrete",
+      "definition": "A building or group of buildings where goods are made.",
+      "dxy": 0.610457718372345,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": true,
+      "familiarity": "Very familiar",
+      "generation_rank": 18,
+      "id": "c01-06-y-18",
+      "name": "factory",
+      "pair_id": "c01-06-18",
+      "pos": "noun",
+      "rank": 3,
+      "token_diff": 0,
+      "x_id": "c01-06",
+      "x_tokens": 1,
+      "y_tokens": 1
+    },
+    {
+      "aliases": [
+        "grocery store"
+      ],
+      "ambiguity": "Low",
+      "audit": {
+        "id": "c01-06-y-19",
+        "missing_aliases": [],
+        "reason": "A familiar, clear noun definition that accurately describes a supermarket. The alternate name grocery store is already listed; it is not a synonym, alias, or direct hypernym or hyponym of truck.",
+        "verdict": "pass"
+      },
+      "category": "乗り物",
+      "clarity": "Very clear",
+      "concreteness": "Highly concrete",
+      "definition": "A large store that sells food and household goods.",
+      "dxy": 0.5500384569168091,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Very familiar",
+      "generation_rank": 19,
+      "id": "c01-06-y-19",
+      "name": "supermarket",
+      "pair_id": "c01-06-19",
+      "pos": "noun",
+      "rank": 15,
+      "token_diff": 1,
+      "x_id": "c01-06",
+      "x_tokens": 1,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Low",
+      "audit": {
+        "id": "c01-06-y-20",
+        "missing_aliases": [],
+        "reason": "A familiar, clear noun definition that accurately describes weather. It is not a synonym, alias, or direct hypernym or hyponym of truck.",
+        "verdict": "pass"
+      },
+      "category": "乗り物",
+      "clarity": "Very clear",
+      "concreteness": "Abstract",
+      "definition": "The conditions of the air outside at a particular time and place.",
+      "dxy": 0.8350588083267212,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": true,
+      "familiarity": "Very familiar",
+      "generation_rank": 20,
+      "id": "c01-06-y-20",
+      "name": "weather",
+      "pair_id": "c01-06-20",
+      "pos": "noun",
+      "rank": 1,
+      "token_diff": 0,
+      "x_id": "c01-06",
+      "x_tokens": 1,
+      "y_tokens": 1
+    }
+  ]
+}
