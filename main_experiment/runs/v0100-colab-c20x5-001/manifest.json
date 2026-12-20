@@ -15401,6 +15401,43 @@
       "unknown_ids": [],
       "updated_at": "2026-12-20T08:25:59.441682+00:00"
     },
+    "std-6a880f0bc09ed8b60d7542c1": {
+      "bounds": {
+        "pt-explore-c01-08-09-r0-dup-0011": {
+          "input": 4029,
+          "output": 4000
+        }
+      },
+      "endpoint": "/v1/responses",
+      "estimated_usd": 0.0,
+      "event": 2,
+      "input_path": "main_experiment/runs/v0100-colab-c20x5-001/checkpoints/api-std-6a880f0bc09ed8b60d7542c1-0001/input.jsonl",
+      "input_sha256": "598e4fc5d05e6791fbabafa18fc0a1c8ec47e55b18c4f7824df90beb997edb7f",
+      "input_tokens": 0,
+      "job_id": "std-6a880f0bc09ed8b60d7542c1",
+      "mode": "standard",
+      "model": "gpt-6-luna",
+      "output_tokens": 0,
+      "parent_job": null,
+      "prices": {
+        "input": 0.1,
+        "output": 0.5
+      },
+      "pricing_as_of": "2026-12-03",
+      "reasoning_effort": "medium",
+      "request_ids": [
+        "pt-explore-c01-08-09-r0-dup-0011"
+      ],
+      "reserved_usd": 0.0024029,
+      "retryable_ids": [],
+      "standard_intent_epoch": 1797761396.7219765,
+      "standard_reserved_tokens": 8029,
+      "status": "submitting",
+      "step_id": "02_probe_text_generation",
+      "successful_ids": [],
+      "unknown_ids": [],
+      "updated_at": "2026-12-20T10:09:56.729498+00:00"
+    },
     "std-6a9e187861e404bd19c7581e": {
       "bounds": {
         "pt-explore-c01-01-18-r0-train-Y-structure-gen": {
@@ -17680,6 +17717,46 @@
       ],
       "unknown_ids": [],
       "updated_at": "2026-12-20T07:52:08.893303+00:00"
+    },
+    "std-7dc6604233fb1e3f2bd32493": {
+      "bounds": {
+        "pt-explore-c01-08-09-r0-dup-0010": {
+          "input": 3963,
+          "output": 4000
+        }
+      },
+      "endpoint": "/v1/responses",
+      "estimated_usd": 0.0008762,
+      "event": 3,
+      "input_path": "main_experiment/runs/v0100-colab-c20x5-001/checkpoints/api-std-7dc6604233fb1e3f2bd32493-0001/input.jsonl",
+      "input_sha256": "73ab997eabd282d960450a248b09ef8336a2c2c553987b35ba6653218e1797df",
+      "input_tokens": 987,
+      "job_id": "std-7dc6604233fb1e3f2bd32493",
+      "mode": "standard",
+      "model": "gpt-6-luna",
+      "output_tokens": 1555,
+      "parent_job": null,
+      "prices": {
+        "input": 0.1,
+        "output": 0.5
+      },
+      "pricing_as_of": "2026-12-03",
+      "provider_terminal_status": "submitting",
+      "reasoning_effort": "medium",
+      "request_ids": [
+        "pt-explore-c01-08-09-r0-dup-0010"
+      ],
+      "reserved_usd": 0.0,
+      "retryable_ids": [],
+      "standard_intent_epoch": 1797761382.174919,
+      "standard_reserved_tokens": 7963,
+      "status": "collected",
+      "step_id": "02_probe_text_generation",
+      "successful_ids": [
+        "pt-explore-c01-08-09-r0-dup-0010"
+      ],
+      "unknown_ids": [],
+      "updated_at": "2026-12-20T10:09:55.941423+00:00"
     },
     "std-7e408f3e00337e0b4b1b3e67": {
       "bounds": {
@@ -63354,6 +63431,41 @@
       "step_id": "01_concept_candidates",
       "units": 0
     },
+    "api-std-6a880f0bc09ed8b60d7542c1-0001": {
+      "artifacts": [
+        {
+          "bytes": 4178,
+          "git_blob_sha": "6070f4e873b61fd80e4d38b24acb3f280f8d5ed1",
+          "kind": "git",
+          "path": "main_experiment/runs/v0100-colab-c20x5-001/checkpoints/api-std-6a880f0bc09ed8b60d7542c1-0001/input.jsonl",
+          "sha256": "598e4fc5d05e6791fbabafa18fc0a1c8ec47e55b18c4f7824df90beb997edb7f"
+        },
+        {
+          "bytes": 944,
+          "git_blob_sha": "b0fa29105cc9378f5ac097dc34ac7f1806655745",
+          "kind": "git",
+          "path": "main_experiment/runs/v0100-colab-c20x5-001/checkpoints/api-std-6a880f0bc09ed8b60d7542c1-0001/job.json",
+          "sha256": "0c7d7ef5498124f5cc718f59e44021ac20d1d9379b98516b374b1d0d7d4c94ca"
+        }
+      ],
+      "saved_at": "2026-12-20T10:09:56.534093+00:00",
+      "step_id": "02_probe_text_generation",
+      "units": 0
+    },
+    "api-std-6a880f0bc09ed8b60d7542c1-0002": {
+      "artifacts": [
+        {
+          "bytes": 1029,
+          "git_blob_sha": "e6fc50b380c88f066209366a1591ffcb78974185",
+          "kind": "git",
+          "path": "main_experiment/runs/v0100-colab-c20x5-001/checkpoints/api-std-6a880f0bc09ed8b60d7542c1-0002/job.json",
+          "sha256": "0cb06272a31a00bbbba8a908786c018ec015e4b5c519fd04de012f6ffbe08a85"
+        }
+      ],
+      "saved_at": "2026-12-20T10:09:57.572445+00:00",
+      "step_id": "02_probe_text_generation",
+      "units": 0
+    },
     "api-std-6a9e187861e404bd19c7581e-0001": {
       "artifacts": [
         {
@@ -67342,6 +67454,76 @@
       ],
       "saved_at": "2026-12-20T07:52:08.960387+00:00",
       "step_id": "01_concept_candidates",
+      "units": 0
+    },
+    "api-std-7dc6604233fb1e3f2bd32493-0001": {
+      "artifacts": [
+        {
+          "bytes": 4112,
+          "git_blob_sha": "7d165e6ebb8a84b07b4ce567930fbaa9e412b2c5",
+          "kind": "git",
+          "path": "main_experiment/runs/v0100-colab-c20x5-001/checkpoints/api-std-7dc6604233fb1e3f2bd32493-0001/input.jsonl",
+          "sha256": "73ab997eabd282d960450a248b09ef8336a2c2c553987b35ba6653218e1797df"
+        },
+        {
+          "bytes": 944,
+          "git_blob_sha": "5f13a2681553998bb631e603dde0b264683c1336",
+          "kind": "git",
+          "path": "main_experiment/runs/v0100-colab-c20x5-001/checkpoints/api-std-7dc6604233fb1e3f2bd32493-0001/job.json",
+          "sha256": "93af686605d9703ac811b81c31bb0900b3018d963ee3cdb60bad2dddfafbcb2d"
+        }
+      ],
+      "saved_at": "2026-12-20T10:09:42.004372+00:00",
+      "step_id": "02_probe_text_generation",
+      "units": 0
+    },
+    "api-std-7dc6604233fb1e3f2bd32493-0002": {
+      "artifacts": [
+        {
+          "bytes": 1028,
+          "git_blob_sha": "f6db01e47fe545e0100e0a4c1598e346123f248e",
+          "kind": "git",
+          "path": "main_experiment/runs/v0100-colab-c20x5-001/checkpoints/api-std-7dc6604233fb1e3f2bd32493-0002/job.json",
+          "sha256": "a6e1fe8e365d79dc8eb2932b8135a43f34e1f006bba3e49a95041b685a566d42"
+        }
+      ],
+      "saved_at": "2026-12-20T10:09:42.387949+00:00",
+      "step_id": "02_probe_text_generation",
+      "units": 0
+    },
+    "api-std-7dc6604233fb1e3f2bd32493-0003": {
+      "artifacts": [
+        {
+          "bytes": 21542,
+          "git_blob_sha": "226a8fb6f3dc6cfce8e76c4c87f5ad691692b9ac",
+          "kind": "git",
+          "path": "main_experiment/runs/v0100-colab-c20x5-001/checkpoints/api-std-7dc6604233fb1e3f2bd32493-0003/output-0000.jsonl.part",
+          "sha256": "31bcff1e4bc4e93aac5ab7a07235e12bb4059b1e394750fe6f04c13f25a28893"
+        },
+        {
+          "bytes": 0,
+          "git_blob_sha": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+          "kind": "git",
+          "path": "main_experiment/runs/v0100-colab-c20x5-001/checkpoints/api-std-7dc6604233fb1e3f2bd32493-0003/errors-0000.jsonl.part",
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "bytes": 3006,
+          "git_blob_sha": "f99eca2cf2638d4d5bbde91a1eddfa7b1af1d36c",
+          "kind": "git",
+          "path": "main_experiment/runs/v0100-colab-c20x5-001/checkpoints/api-std-7dc6604233fb1e3f2bd32493-0003/normalized-0000.jsonl.part",
+          "sha256": "648f72c81e03549558184550ac43eae8ab381f3eb8f000eb662a056de23ede5f"
+        },
+        {
+          "bytes": 1118,
+          "git_blob_sha": "aa3a137b7daaa4f5c92e4e4e2a4da5c50de85687",
+          "kind": "git",
+          "path": "main_experiment/runs/v0100-colab-c20x5-001/checkpoints/api-std-7dc6604233fb1e3f2bd32493-0003/job.json",
+          "sha256": "cbb4bea6e9de1654dfd0c057386b3bebb5f39663e146a73d556dd8321b09077e"
+        }
+      ],
+      "saved_at": "2026-12-20T10:09:56.132382+00:00",
+      "step_id": "02_probe_text_generation",
       "units": 0
     },
     "api-std-7e408f3e00337e0b4b1b3e67-0001": {
@@ -113236,6 +113418,286 @@
       "step_id": "02_probe_text_generation",
       "units": 0
     },
+    "pt-explore-c01-08-09-r0-dup-0000-quality": {
+      "artifacts": [
+        {
+          "bytes": 3008,
+          "git_blob_sha": "bfcabdc75b2c22e4b42b69084526953cdc97c5a1",
+          "kind": "git",
+          "path": "main_experiment/runs/v0100-colab-c20x5-001/checkpoints/pt-explore-c01-08-09-r0-dup-0000-quality/data.json",
+          "sha256": "26f33190fcb3257c3c3221811cb46fbee652d10fb793d60fd6bbe522e2b888ce"
+        },
+        {
+          "bytes": 2348,
+          "git_blob_sha": "e6dce013939549bba51b140392fe3dc436471235",
+          "kind": "git",
+          "path": "main_experiment/runs/v0100-colab-c20x5-001/checkpoints/pt-explore-c01-08-09-r0-dup-0000-quality/audit_response.txt",
+          "sha256": "989fe18c2abeb47c12e4132f069fe8235b1fee9954de35c3317aea66ca1d9c86"
+        },
+        {
+          "bytes": 712,
+          "git_blob_sha": "d7c107d87978af38e86419928ccf0ac08b592be6",
+          "kind": "git",
+          "path": "main_experiment/runs/v0100-colab-c20x5-001/checkpoints/pt-explore-c01-08-09-r0-dup-0000-quality/audit_processing.json",
+          "sha256": "651cbbbd6353e5a45ff8eed983b7f2427acfa4ac8402fcce901344e0b26b23fe"
+        }
+      ],
+      "saved_at": "2026-12-20T10:09:41.528626+00:00",
+      "step_id": "02_probe_text_generation",
+      "units": 0
+    },
+    "pt-explore-c01-08-09-r0-dup-0001-quality": {
+      "artifacts": [
+        {
+          "bytes": 2911,
+          "git_blob_sha": "06503c178fc031804b1b747869f7b35ea2751838",
+          "kind": "git",
+          "path": "main_experiment/runs/v0100-colab-c20x5-001/checkpoints/pt-explore-c01-08-09-r0-dup-0001-quality/data.json",
+          "sha256": "6c8c8580011fb0a7bb23c77d4312461888f189ef5b2197cad2b2b8c904c7505c"
+        },
+        {
+          "bytes": 2251,
+          "git_blob_sha": "583ed25c727d67449d246cde8dd403547aaa1061",
+          "kind": "git",
+          "path": "main_experiment/runs/v0100-colab-c20x5-001/checkpoints/pt-explore-c01-08-09-r0-dup-0001-quality/audit_response.txt",
+          "sha256": "faec741c99817f87807a00dbbc496719d31b620dc4957ead1f65d318ec5b42a6"
+        },
+        {
+          "bytes": 712,
+          "git_blob_sha": "cbab1418c474d487d73d6722d23291de1eca7b35",
+          "kind": "git",
+          "path": "main_experiment/runs/v0100-colab-c20x5-001/checkpoints/pt-explore-c01-08-09-r0-dup-0001-quality/audit_processing.json",
+          "sha256": "d1c9ed691d3d0f8a74f69953900347ede4894b2f4989026ba67426f0f5cea3a9"
+        }
+      ],
+      "saved_at": "2026-12-20T10:09:41.528727+00:00",
+      "step_id": "02_probe_text_generation",
+      "units": 0
+    },
+    "pt-explore-c01-08-09-r0-dup-0002-quality": {
+      "artifacts": [
+        {
+          "bytes": 2863,
+          "git_blob_sha": "df9e8df98b2530672238a8407800973523f05396",
+          "kind": "git",
+          "path": "main_experiment/runs/v0100-colab-c20x5-001/checkpoints/pt-explore-c01-08-09-r0-dup-0002-quality/data.json",
+          "sha256": "6813eff6144d068f0d4719a3a973f1c10eeb3b5d04944c4f99315095fc46d2b3"
+        },
+        {
+          "bytes": 2619,
+          "git_blob_sha": "02eb10e35bb20af25fa1b2e5328da9d50bde0a66",
+          "kind": "git",
+          "path": "main_experiment/runs/v0100-colab-c20x5-001/checkpoints/pt-explore-c01-08-09-r0-dup-0002-quality/audit_response.txt",
+          "sha256": "86f28e540fe6f392d7f130f72388e8b3946d31c9fb078b07ec8e6fd3270b6d46"
+        },
+        {
+          "bytes": 712,
+          "git_blob_sha": "f3f6f0bc8e40866f1958ae3c810eae0a91a818da",
+          "kind": "git",
+          "path": "main_experiment/runs/v0100-colab-c20x5-001/checkpoints/pt-explore-c01-08-09-r0-dup-0002-quality/audit_processing.json",
+          "sha256": "974e659be2395a7eef62872e6fbb87981dbb0b8c8804070c11cf42caee8304f1"
+        }
+      ],
+      "saved_at": "2026-12-20T10:09:41.528801+00:00",
+      "step_id": "02_probe_text_generation",
+      "units": 0
+    },
+    "pt-explore-c01-08-09-r0-dup-0003-quality": {
+      "artifacts": [
+        {
+          "bytes": 3034,
+          "git_blob_sha": "9893b0556e9f9ceac0f2ce65a2b6c25fd852ef4d",
+          "kind": "git",
+          "path": "main_experiment/runs/v0100-colab-c20x5-001/checkpoints/pt-explore-c01-08-09-r0-dup-0003-quality/data.json",
+          "sha256": "d771612a844032eceea316a31885b4e5f036554f617527dc73f91c550b06f1ea"
+        },
+        {
+          "bytes": 2790,
+          "git_blob_sha": "38577b250ab314b80b183131438e03d7ce04d5c7",
+          "kind": "git",
+          "path": "main_experiment/runs/v0100-colab-c20x5-001/checkpoints/pt-explore-c01-08-09-r0-dup-0003-quality/audit_response.txt",
+          "sha256": "0d77cfb5fe6ba136f4b5ebf456cd428288dd91de6f43f72469c691ce3eacf386"
+        },
+        {
+          "bytes": 712,
+          "git_blob_sha": "056713c3fcfeface521219b44614914ce1e5ea90",
+          "kind": "git",
+          "path": "main_experiment/runs/v0100-colab-c20x5-001/checkpoints/pt-explore-c01-08-09-r0-dup-0003-quality/audit_processing.json",
+          "sha256": "8e6f895a77947994dbe57cf5796e0eab49b8df7f0a4ed87f7de192fb917bcb33"
+        }
+      ],
+      "saved_at": "2026-12-20T10:09:41.528875+00:00",
+      "step_id": "02_probe_text_generation",
+      "units": 0
+    },
+    "pt-explore-c01-08-09-r0-dup-0004-quality": {
+      "artifacts": [
+        {
+          "bytes": 2747,
+          "git_blob_sha": "0311b9d1a581a5d014f08427ce42c5ec005acd38",
+          "kind": "git",
+          "path": "main_experiment/runs/v0100-colab-c20x5-001/checkpoints/pt-explore-c01-08-09-r0-dup-0004-quality/data.json",
+          "sha256": "0519722a32f6ab7334bef6b5b146e313469e0b3ece6a97cb8101668b0cba6af2"
+        },
+        {
+          "bytes": 2087,
+          "git_blob_sha": "a7188878e85b487b46ec679bf0f3dd5f41face64",
+          "kind": "git",
+          "path": "main_experiment/runs/v0100-colab-c20x5-001/checkpoints/pt-explore-c01-08-09-r0-dup-0004-quality/audit_response.txt",
+          "sha256": "3fed7b094378d6679f1755df9091b95d13d3b97af15b20d25e86b5fae2767354"
+        },
+        {
+          "bytes": 712,
+          "git_blob_sha": "540671de4ae56cbb182c2eecfe5ba9fbd21689f2",
+          "kind": "git",
+          "path": "main_experiment/runs/v0100-colab-c20x5-001/checkpoints/pt-explore-c01-08-09-r0-dup-0004-quality/audit_processing.json",
+          "sha256": "f021e9af3aaba3cc3369657f9a93715efe52ab0dfd2143a360bc5385e83836cf"
+        }
+      ],
+      "saved_at": "2026-12-20T10:09:41.528943+00:00",
+      "step_id": "02_probe_text_generation",
+      "units": 0
+    },
+    "pt-explore-c01-08-09-r0-dup-0005-quality": {
+      "artifacts": [
+        {
+          "bytes": 2900,
+          "git_blob_sha": "8fc644906a5ef448ca37ead995d72b1ef1cd93a9",
+          "kind": "git",
+          "path": "main_experiment/runs/v0100-colab-c20x5-001/checkpoints/pt-explore-c01-08-09-r0-dup-0005-quality/data.json",
+          "sha256": "d0d84fa0cfc03e70e615e0bf092051ebb951a888bbb8ca5d7543811bea34668d"
+        },
+        {
+          "bytes": 2656,
+          "git_blob_sha": "9701070c0f3d55e1778beeecf141a6dad502a311",
+          "kind": "git",
+          "path": "main_experiment/runs/v0100-colab-c20x5-001/checkpoints/pt-explore-c01-08-09-r0-dup-0005-quality/audit_response.txt",
+          "sha256": "a7a2a1ea5a4896cee3f56aba9e83d8c33943a99a31be0755d096179da43c26b6"
+        },
+        {
+          "bytes": 712,
+          "git_blob_sha": "cef7c8521687b72f7720f06da31e1f4119f9a0f3",
+          "kind": "git",
+          "path": "main_experiment/runs/v0100-colab-c20x5-001/checkpoints/pt-explore-c01-08-09-r0-dup-0005-quality/audit_processing.json",
+          "sha256": "dbe09bf37a21ee341e7c6cc28ebcb0278a6e52f99fd7d3302135153c59c08887"
+        }
+      ],
+      "saved_at": "2026-12-20T10:09:41.529020+00:00",
+      "step_id": "02_probe_text_generation",
+      "units": 0
+    },
+    "pt-explore-c01-08-09-r0-dup-0006-quality": {
+      "artifacts": [
+        {
+          "bytes": 2919,
+          "git_blob_sha": "c9b95d94f702a4348097dcdd51b975d481d9418e",
+          "kind": "git",
+          "path": "main_experiment/runs/v0100-colab-c20x5-001/checkpoints/pt-explore-c01-08-09-r0-dup-0006-quality/data.json",
+          "sha256": "22cbaed7e1c706a382d661da48281d0f6507b762ff4aba1cd52dc150675460fe"
+        },
+        {
+          "bytes": 2259,
+          "git_blob_sha": "8390bb67eeebf21c7d7458e0f1fa025f97940b23",
+          "kind": "git",
+          "path": "main_experiment/runs/v0100-colab-c20x5-001/checkpoints/pt-explore-c01-08-09-r0-dup-0006-quality/audit_response.txt",
+          "sha256": "ea40643476ffda2734e72fcc3a90d63e1828dea2111fddc338514727997fa0cd"
+        },
+        {
+          "bytes": 712,
+          "git_blob_sha": "46a237cb3bbd896a0fa127de92fab29bef51ade9",
+          "kind": "git",
+          "path": "main_experiment/runs/v0100-colab-c20x5-001/checkpoints/pt-explore-c01-08-09-r0-dup-0006-quality/audit_processing.json",
+          "sha256": "f3197546c20c1c6e4b687104c21118006a9475e8468cb498ec257416c341ef2e"
+        }
+      ],
+      "saved_at": "2026-12-20T10:09:41.529088+00:00",
+      "step_id": "02_probe_text_generation",
+      "units": 0
+    },
+    "pt-explore-c01-08-09-r0-dup-0007-quality": {
+      "artifacts": [
+        {
+          "bytes": 2808,
+          "git_blob_sha": "19c354489b044c76e686ee8b18ac5f916f847618",
+          "kind": "git",
+          "path": "main_experiment/runs/v0100-colab-c20x5-001/checkpoints/pt-explore-c01-08-09-r0-dup-0007-quality/data.json",
+          "sha256": "14b2d6f006f8f5ed91b4281bfc5a672a349f6d3b4d44ec4277fa514afff9d674"
+        },
+        {
+          "bytes": 2564,
+          "git_blob_sha": "864a29b2a0ea62759a7ffd83fda7b5f4ebca8c56",
+          "kind": "git",
+          "path": "main_experiment/runs/v0100-colab-c20x5-001/checkpoints/pt-explore-c01-08-09-r0-dup-0007-quality/audit_response.txt",
+          "sha256": "f734a7580be9b9f6ef5dd3314b462313ef588c3b6197952c9dc0b4e2030de464"
+        },
+        {
+          "bytes": 712,
+          "git_blob_sha": "f82cba0bbe7d0d560c54bbf87a2039639105539f",
+          "kind": "git",
+          "path": "main_experiment/runs/v0100-colab-c20x5-001/checkpoints/pt-explore-c01-08-09-r0-dup-0007-quality/audit_processing.json",
+          "sha256": "f4d11141e11fdb1a6e1e4ae099dae8e3407384af00b1100e178d860d2a01b489"
+        }
+      ],
+      "saved_at": "2026-12-20T10:09:41.529158+00:00",
+      "step_id": "02_probe_text_generation",
+      "units": 0
+    },
+    "pt-explore-c01-08-09-r0-dup-0008-quality": {
+      "artifacts": [
+        {
+          "bytes": 2664,
+          "git_blob_sha": "8656e7a8f4ed623af55f8cbb737f36a4cc45f27a",
+          "kind": "git",
+          "path": "main_experiment/runs/v0100-colab-c20x5-001/checkpoints/pt-explore-c01-08-09-r0-dup-0008-quality/data.json",
+          "sha256": "d4e17681ec77162c844988f4fd945ed8d0042346353c4d7f515cf54a8d5325e3"
+        },
+        {
+          "bytes": 2420,
+          "git_blob_sha": "c409aadefadf50970f2fccf9d692809e4d3e3dd5",
+          "kind": "git",
+          "path": "main_experiment/runs/v0100-colab-c20x5-001/checkpoints/pt-explore-c01-08-09-r0-dup-0008-quality/audit_response.txt",
+          "sha256": "cdf5282f873aa20d6c8ebe70f73fff8bf72f41288dff8b6d0ec0aeb919361527"
+        },
+        {
+          "bytes": 712,
+          "git_blob_sha": "2ab1e178221bd154218b75d295938af019160ec7",
+          "kind": "git",
+          "path": "main_experiment/runs/v0100-colab-c20x5-001/checkpoints/pt-explore-c01-08-09-r0-dup-0008-quality/audit_processing.json",
+          "sha256": "cad068a28e2244116cb440c5d3e177ac2ba85d47dfcd3365a19c089d4b054d79"
+        }
+      ],
+      "saved_at": "2026-12-20T10:09:41.529226+00:00",
+      "step_id": "02_probe_text_generation",
+      "units": 0
+    },
+    "pt-explore-c01-08-09-r0-dup-0009-quality": {
+      "artifacts": [
+        {
+          "bytes": 2836,
+          "git_blob_sha": "d0c923266d8e686fec46dcdddbea20b920cb4e8a",
+          "kind": "git",
+          "path": "main_experiment/runs/v0100-colab-c20x5-001/checkpoints/pt-explore-c01-08-09-r0-dup-0009-quality/data.json",
+          "sha256": "0ceb72dd1f6d147fd03e4af823fcadf4dff3f92c169515f14969f44aab4a62df"
+        },
+        {
+          "bytes": 2176,
+          "git_blob_sha": "4d4bd8034faf8452bcb1275063c4ae334941b2a5",
+          "kind": "git",
+          "path": "main_experiment/runs/v0100-colab-c20x5-001/checkpoints/pt-explore-c01-08-09-r0-dup-0009-quality/audit_response.txt",
+          "sha256": "176911198700390d50ed38f420f62c87f0d5eab05c474076a9f174e2571fc313"
+        },
+        {
+          "bytes": 712,
+          "git_blob_sha": "1a613cead2defde42b56294fbaf321cbec16d957",
+          "kind": "git",
+          "path": "main_experiment/runs/v0100-colab-c20x5-001/checkpoints/pt-explore-c01-08-09-r0-dup-0009-quality/audit_processing.json",
+          "sha256": "65a8c90d05150fbea1f32fb2803f0e2ba18515610568e0add4a28f2e2366201d"
+        }
+      ],
+      "saved_at": "2026-12-20T10:09:41.529293+00:00",
+      "step_id": "02_probe_text_generation",
+      "units": 0
+    },
     "pt-explore-c01-08-09-r0-duplicate-candidates": {
       "artifacts": [
         {
@@ -128139,8 +128601,8 @@
   "created_at": "2026-12-20T05:58:42.475200+00:00",
   "metrics": {
     "api_budget_usd": 5.0,
-    "api_reserved_usd": 0.0,
-    "api_tokens": 2533452,
+    "api_reserved_usd": 0.0024029,
+    "api_tokens": 2535994,
     "api_usage_by_mode": {
       "batch": {
         "estimated_usd": 0.0,
@@ -128151,32 +128613,32 @@
         "reserved_usd": 0.0
       },
       "standard": {
-        "estimated_usd": 0.883202000000001,
-        "input_tokens": 958810,
-        "jobs": 910,
-        "output_tokens": 1574642,
-        "requests": 910,
-        "reserved_usd": 0.0
+        "estimated_usd": 0.884078200000001,
+        "input_tokens": 959797,
+        "jobs": 912,
+        "output_tokens": 1576197,
+        "requests": 912,
+        "reserved_usd": 0.0024029
       }
     },
-    "api_usd": 0.883202000000001,
+    "api_usd": 0.884078200000001,
     "github_api": {
       "blocked_until_epoch": 0.0,
       "bootstrap_until_epoch": 0.0,
       "limit": 500,
       "normal_limit": 450,
-      "normal_remaining": 380,
-      "remaining": 430,
+      "normal_remaining": 373,
+      "remaining": 423,
       "server_blocked_until_epoch": 0.0,
-      "used_last_hour": 70
+      "used_last_hour": 77
     },
     "local_storage": {
-      "api_commits": 27,
-      "native_git_fetches": 56,
+      "api_commits": 28,
+      "native_git_fetches": 58,
       "native_git_pushes": 0,
-      "pending_files": 398,
+      "pending_files": 40,
       "rest_calls": 0,
-      "synced_batches": 27
+      "synced_batches": 28
     }
   },
   "mode": "main",
@@ -128791,5 +129253,5 @@
     "01_concept_candidates": "standard",
     "02_probe_text_generation": "standard"
   },
-  "updated_at": "2026-12-20T10:09:32.149870+00:00"
+  "updated_at": "2026-12-20T10:09:57.577226+00:00"
 }
