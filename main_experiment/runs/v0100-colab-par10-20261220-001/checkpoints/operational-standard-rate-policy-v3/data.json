@@ -1,0 +1,12 @@
+{
+  "applies_to": "v0100-colab-* (standard API only)",
+  "handling_of_429": "record explicit rejection; stop for review; never blindly replay",
+  "policy_version": "colab-standard-rate-v3",
+  "preserve_budget": true,
+  "preserve_request_history": true,
+  "preserve_research_config_digest": true,
+  "rpd": 100000,
+  "rpm": 1000,
+  "source": "main_experiment/operational_rate_policy.json",
+  "tpm": 6000000
+}
