@@ -1,0 +1,700 @@
+{
+  "models": {
+    "api": {
+      "model": "gpt-6-luna",
+      "reasoning_effort": "medium",
+      "temperature": null
+    },
+    "embedding": {
+      "id": "sentence-transformers/all-mpnet-base-v2",
+      "revision": "e8c3b32edf5434bc2275fc9bab85f82640a19130"
+    },
+    "models": {
+      "0.5B": {
+        "hidden_size": 896,
+        "id": "Qwen/Qwen2.5-0.5B-Instruct",
+        "layers": 24,
+        "revision": "7ae557604adf67be50417f59c2c2f167def9a775"
+      },
+      "1.5B": {
+        "id": "Qwen/Qwen2.5-1.5B-Instruct",
+        "revision": null
+      },
+      "3B": {
+        "id": "Qwen/Qwen2.5-3B-Instruct",
+        "revision": null
+      },
+      "7B": {
+        "id": "Qwen/Qwen2.5-7B-Instruct",
+        "revision": null
+      }
+    },
+    "primary": "0.5B"
+  },
+  "x": {
+    "aliases": [
+      "gorge"
+    ],
+    "ambiguity": "Low; usually refers to a landform.",
+    "audit": {
+      "id": "c17-09",
+      "missing_aliases": [],
+      "reason": "Common, clear noun. The definition accurately describes a canyon, and the supplied “gorge” is a close alternate name.",
+      "verdict": "pass"
+    },
+    "category": "自然地形",
+    "clarity": "Very clear.",
+    "concreteness": "Very concrete and visible.",
+    "definition": "A canyon is a deep, narrow valley with steep sides.",
+    "excluded_reasons": [],
+    "familiarity": "Familiar.",
+    "generation_rank": 9,
+    "id": "c17-09",
+    "name": "canyon",
+    "pos": "noun"
+  },
+  "y_candidates": [
+    {
+      "aliases": [
+        "bluff",
+        "precipice"
+      ],
+      "ambiguity": "Low; usually refers to a steep natural face.",
+      "audit": {
+        "id": "c17-09-y-01",
+        "missing_aliases": [
+          "bluff",
+          "precipice"
+        ],
+        "reason": "Familiar noun; the definition is clear and accurate. It is not a synonym, alias, or direct hypernym or hyponym of canyon.",
+        "verdict": "pass"
+      },
+      "category": "自然地形",
+      "clarity": "Very clear.",
+      "concreteness": "Very concrete and visible.",
+      "definition": "A cliff is a steep face of rock or earth, often beside the sea or a river.",
+      "dxy": 0.4662182331085205,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Familiar.",
+      "generation_rank": 1,
+      "id": "c17-09-y-01",
+      "name": "cliff",
+      "pair_id": "c17-09-01",
+      "pos": "noun",
+      "rank": 14,
+      "token_diff": 1,
+      "x_id": "c17-09",
+      "x_tokens": 3,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [
+        "tableland"
+      ],
+      "ambiguity": "Low; usually refers to an elevated flat region.",
+      "audit": {
+        "id": "c17-09-y-02",
+        "missing_aliases": [
+          "tableland"
+        ],
+        "reason": "Familiar noun; the definition is clear and accurate. It is not a synonym, alias, or direct hypernym or hyponym of canyon.",
+        "verdict": "pass"
+      },
+      "category": "自然地形",
+      "clarity": "Very clear.",
+      "concreteness": "Very concrete and visible.",
+      "definition": "A plateau is a broad area of high, mostly level land.",
+      "dxy": 0.534572958946228,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Familiar.",
+      "generation_rank": 2,
+      "id": "c17-09-y-02",
+      "name": "plateau",
+      "pair_id": "c17-09-02",
+      "pos": "noun",
+      "rank": 11,
+      "token_diff": 1,
+      "x_id": "c17-09",
+      "x_tokens": 3,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [
+        "mount"
+      ],
+      "ambiguity": "Low; usually refers to a large natural elevation.",
+      "audit": {
+        "id": "c17-09-y-03",
+        "missing_aliases": [
+          "mount"
+        ],
+        "reason": "Very familiar noun; the definition is clear and broadly accurate. It is not a synonym, alias, or direct hypernym or hyponym of canyon.",
+        "verdict": "pass"
+      },
+      "category": "自然地形",
+      "clarity": "Very clear.",
+      "concreteness": "Very concrete and visible.",
+      "definition": "A mountain is a very high natural rise of land.",
+      "dxy": 0.5545431971549988,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Very familiar.",
+      "generation_rank": 3,
+      "id": "c17-09-y-03",
+      "name": "mountain",
+      "pair_id": "c17-09-03",
+      "pos": "noun",
+      "rank": 10,
+      "token_diff": 1,
+      "x_id": "c17-09",
+      "x_tokens": 3,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Low; usually refers to a geological feature that may erupt.",
+      "audit": {
+        "id": "c17-09-y-04",
+        "missing_aliases": [],
+        "reason": "Familiar noun; the definition clearly describes a volcanic vent and its eruptions. It is not a synonym, alias, or direct hypernym or hyponym of canyon.",
+        "verdict": "pass"
+      },
+      "category": "自然地形",
+      "clarity": "Very clear.",
+      "concreteness": "Very concrete and visible.",
+      "definition": "A volcano is an opening in Earth's crust through which lava, ash, and gases can erupt.",
+      "dxy": 0.6474089622497559,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Familiar.",
+      "generation_rank": 4,
+      "id": "c17-09-y-04",
+      "name": "volcano",
+      "pair_id": "c17-09-04",
+      "pos": "noun",
+      "rank": 6,
+      "token_diff": 1,
+      "x_id": "c17-09",
+      "x_tokens": 3,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [
+        "cascade",
+        "falls"
+      ],
+      "ambiguity": "Low; usually refers to falling water in a natural setting.",
+      "audit": {
+        "id": "c17-09-y-05",
+        "missing_aliases": [
+          "falls",
+          "cascade"
+        ],
+        "reason": "Very familiar noun; the definition is clear and accurate. It is not a synonym, alias, or direct hypernym or hyponym of canyon.",
+        "verdict": "pass"
+      },
+      "category": "自然地形",
+      "clarity": "Very clear.",
+      "concreteness": "Very concrete and visible.",
+      "definition": "A waterfall is a place where water falls from a height over a steep edge.",
+      "dxy": 0.47173571586608887,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Very familiar.",
+      "generation_rank": 5,
+      "id": "c17-09-y-05",
+      "name": "waterfall",
+      "pair_id": "c17-09-05",
+      "pos": "noun",
+      "rank": 13,
+      "token_diff": 1,
+      "x_id": "c17-09",
+      "x_tokens": 3,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [
+        "cavern"
+      ],
+      "ambiguity": "Low; usually refers to a natural underground space.",
+      "audit": {
+        "id": "c17-09-y-06",
+        "missing_aliases": [
+          "cavern"
+        ],
+        "reason": "Familiar noun; the definition is clear and broadly accurate, though caves need not be especially large. It is not a synonym, alias, or direct hypernym or hyponym of canyon.",
+        "verdict": "pass"
+      },
+      "category": "自然地形",
+      "clarity": "Very clear.",
+      "concreteness": "Very concrete and visible.",
+      "definition": "A cave is a large natural hollow in rock or underground.",
+      "dxy": 0.4997284412384033,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Familiar.",
+      "generation_rank": 6,
+      "id": "c17-09-y-06",
+      "name": "cave",
+      "pair_id": "c17-09-06",
+      "pos": "noun",
+      "rank": 12,
+      "token_diff": 1,
+      "x_id": "c17-09",
+      "x_tokens": 3,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Low; usually refers to a very dry region.",
+      "audit": {
+        "id": "c17-09-y-07",
+        "missing_aliases": [],
+        "reason": "Very familiar noun; the definition is clear and accurate as a general description. It is not a synonym, alias, or direct hypernym or hyponym of canyon.",
+        "verdict": "pass"
+      },
+      "category": "自然地形",
+      "clarity": "Very clear.",
+      "concreteness": "Very concrete and visible.",
+      "definition": "A desert is a dry region that receives very little rain.",
+      "dxy": 0.5657273530960083,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Very familiar.",
+      "generation_rank": 7,
+      "id": "c17-09-y-07",
+      "name": "desert",
+      "pair_id": "c17-09-07",
+      "pos": "noun",
+      "rank": 9,
+      "token_diff": 1,
+      "x_id": "c17-09",
+      "x_tokens": 3,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Low; usually refers to a moving body of ice.",
+      "audit": {
+        "id": "c17-09-y-08",
+        "missing_aliases": [],
+        "reason": "Familiar noun; the definition is clear and accurate. It is not a synonym, alias, or direct hypernym or hyponym of canyon.",
+        "verdict": "pass"
+      },
+      "category": "自然地形",
+      "clarity": "Very clear.",
+      "concreteness": "Very concrete and visible.",
+      "definition": "A glacier is a large mass of ice that moves slowly over land.",
+      "dxy": 0.6430337429046631,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Familiar.",
+      "generation_rank": 8,
+      "id": "c17-09-y-08",
+      "name": "glacier",
+      "pair_id": "c17-09-08",
+      "pos": "noun",
+      "rank": 7,
+      "token_diff": 1,
+      "x_id": "c17-09",
+      "x_tokens": 3,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [
+        "isle"
+      ],
+      "ambiguity": "Low; usually refers to land surrounded by water.",
+      "audit": {
+        "id": "c17-09-y-09",
+        "missing_aliases": [
+          "isle"
+        ],
+        "reason": "Very familiar noun; the definition is clear and accurate. It is not a synonym, alias, or direct hypernym or hyponym of canyon.",
+        "verdict": "pass"
+      },
+      "category": "自然地形",
+      "clarity": "Very clear.",
+      "concreteness": "Very concrete and visible.",
+      "definition": "An island is an area of land surrounded by water.",
+      "dxy": 0.6913650631904602,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": true,
+      "familiarity": "Very familiar.",
+      "generation_rank": 9,
+      "id": "c17-09-y-09",
+      "name": "island",
+      "pair_id": "c17-09-09",
+      "pos": "noun",
+      "rank": 3,
+      "token_diff": 1,
+      "x_id": "c17-09",
+      "x_tokens": 3,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Low; usually refers to land projecting into water.",
+      "audit": {
+        "id": "c17-09-y-10",
+        "missing_aliases": [],
+        "reason": "Familiar noun; the definition is clear and accurate. It is not a synonym, alias, or direct hypernym or hyponym of canyon.",
+        "verdict": "pass"
+      },
+      "category": "自然地形",
+      "clarity": "Clear.",
+      "concreteness": "Very concrete and visible.",
+      "definition": "A peninsula is an area of land surrounded by water on most sides and joined to a larger land area.",
+      "dxy": 0.6551339030265808,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": true,
+      "familiarity": "Familiar.",
+      "generation_rank": 10,
+      "id": "c17-09-y-10",
+      "name": "peninsula",
+      "pair_id": "c17-09-10",
+      "pos": "noun",
+      "rank": 5,
+      "token_diff": 1,
+      "x_id": "c17-09",
+      "x_tokens": 3,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [
+        "river delta"
+      ],
+      "ambiguity": "Low; usually refers to land at a river mouth.",
+      "audit": {
+        "id": "c17-09-y-11",
+        "missing_aliases": [
+          "river delta"
+        ],
+        "reason": "Familiar noun; the definition is clear and accurate for a river delta. It is not a synonym, alias, or direct hypernym or hyponym of canyon.",
+        "verdict": "pass"
+      },
+      "category": "自然地形",
+      "clarity": "Clear.",
+      "concreteness": "Very concrete and visible.",
+      "definition": "A delta is a low area of land formed where a river deposits sediment as it enters a larger body of water.",
+      "dxy": 0.5298768877983093,
+      "eligible": false,
+      "excluded_reasons": [
+        "token_difference"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "Familiar.",
+      "generation_rank": 11,
+      "id": "c17-09-y-11",
+      "name": "delta",
+      "pair_id": "c17-09-11",
+      "pos": "noun",
+      "rank": null,
+      "token_diff": 2,
+      "x_id": "c17-09",
+      "x_tokens": 3,
+      "y_tokens": 1
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Low; usually refers to an inland body of water.",
+      "audit": {
+        "id": "c17-09-y-12",
+        "missing_aliases": [],
+        "reason": "Very familiar noun; the definition is clear and accurate. It is not a synonym, alias, or direct hypernym or hyponym of canyon.",
+        "verdict": "pass"
+      },
+      "category": "自然地形",
+      "clarity": "Very clear.",
+      "concreteness": "Very concrete and visible.",
+      "definition": "A lake is a large body of water surrounded by land.",
+      "dxy": 0.6969937086105347,
+      "eligible": false,
+      "excluded_reasons": [
+        "token_difference"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "Very familiar.",
+      "generation_rank": 12,
+      "id": "c17-09-y-12",
+      "name": "lake",
+      "pair_id": "c17-09-12",
+      "pos": "noun",
+      "rank": null,
+      "token_diff": 2,
+      "x_id": "c17-09",
+      "x_tokens": 3,
+      "y_tokens": 1
+    },
+    {
+      "aliases": [
+        "woodland",
+        "woods"
+      ],
+      "ambiguity": "Low; usually refers to a large wooded area.",
+      "audit": {
+        "id": "c17-09-y-13",
+        "missing_aliases": [
+          "woodland",
+          "woods"
+        ],
+        "reason": "Very familiar noun; the definition is clear and broadly accurate. It is not a synonym, alias, or direct hypernym or hyponym of canyon.",
+        "verdict": "pass"
+      },
+      "category": "自然地形",
+      "clarity": "Very clear.",
+      "concreteness": "Very concrete and visible.",
+      "definition": "A forest is a large area of land covered mainly with trees.",
+      "dxy": 0.7032243609428406,
+      "eligible": false,
+      "excluded_reasons": [
+        "token_difference"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "Very familiar.",
+      "generation_rank": 13,
+      "id": "c17-09-y-13",
+      "name": "forest",
+      "pair_id": "c17-09-13",
+      "pos": "noun",
+      "rank": null,
+      "token_diff": 2,
+      "x_id": "c17-09",
+      "x_tokens": 3,
+      "y_tokens": 1
+    },
+    {
+      "aliases": [
+        "strand"
+      ],
+      "ambiguity": "Low; usually refers to a shore used for recreation.",
+      "audit": {
+        "id": "c17-09-y-14",
+        "missing_aliases": [
+          "strand"
+        ],
+        "reason": "Very familiar noun; the definition is clear and broadly accurate, though beaches can consist of other materials too. It is not a synonym, alias, or direct hypernym or hyponym of canyon.",
+        "verdict": "pass"
+      },
+      "category": "自然地形",
+      "clarity": "Very clear.",
+      "concreteness": "Very concrete and visible.",
+      "definition": "A beach is a strip of sand or pebbles along the edge of a body of water.",
+      "dxy": 0.6715469360351562,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": true,
+      "familiarity": "Very familiar.",
+      "generation_rank": 14,
+      "id": "c17-09-y-14",
+      "name": "beach",
+      "pair_id": "c17-09-14",
+      "pos": "noun",
+      "rank": 4,
+      "token_diff": 1,
+      "x_id": "c17-09",
+      "x_tokens": 3,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [
+        "sand dune"
+      ],
+      "ambiguity": "Low; usually refers to a wind-shaped mound of sand.",
+      "audit": {
+        "id": "c17-09-y-15",
+        "missing_aliases": [
+          "sand dune"
+        ],
+        "reason": "Familiar noun; the definition is clear and accurate. It is not a synonym, alias, or direct hypernym or hyponym of canyon.",
+        "verdict": "pass"
+      },
+      "category": "自然地形",
+      "clarity": "Very clear.",
+      "concreteness": "Very concrete and visible.",
+      "definition": "A dune is a hill or ridge of sand shaped by the wind.",
+      "dxy": 0.5993860960006714,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Familiar.",
+      "generation_rank": 15,
+      "id": "c17-09-y-15",
+      "name": "dune",
+      "pair_id": "c17-09-15",
+      "pos": "noun",
+      "rank": 8,
+      "token_diff": 1,
+      "x_id": "c17-09",
+      "x_tokens": 3,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [
+        "flatland"
+      ],
+      "ambiguity": "Low; usually refers to an extensive flat region.",
+      "audit": {
+        "id": "c17-09-y-16",
+        "missing_aliases": [
+          "flatland"
+        ],
+        "reason": "Familiar noun; the definition is clear and accurate. It is not a synonym, alias, or direct hypernym or hyponym of canyon.",
+        "verdict": "pass"
+      },
+      "category": "自然地形",
+      "clarity": "Very clear.",
+      "concreteness": "Very concrete and visible.",
+      "definition": "A plain is a broad area of mostly flat land.",
+      "dxy": 0.5889135599136353,
+      "eligible": false,
+      "excluded_reasons": [
+        "token_difference"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "Familiar.",
+      "generation_rank": 16,
+      "id": "c17-09-y-16",
+      "name": "plain",
+      "pair_id": "c17-09-16",
+      "pos": "noun",
+      "rank": null,
+      "token_diff": 2,
+      "x_id": "c17-09",
+      "x_tokens": 3,
+      "y_tokens": 1
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Low; usually refers to a shallow sea feature.",
+      "audit": {
+        "id": "c17-09-y-17",
+        "missing_aliases": [],
+        "reason": "Familiar noun; the definition is clear and broadly accurate. It is not a synonym, alias, or direct hypernym or hyponym of canyon.",
+        "verdict": "pass"
+      },
+      "category": "自然地形",
+      "clarity": "Clear.",
+      "concreteness": "Very concrete and visible.",
+      "definition": "A reef is a ridge of rock or coral near the surface of the sea.",
+      "dxy": 0.6990559697151184,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": true,
+      "familiarity": "Familiar.",
+      "generation_rank": 17,
+      "id": "c17-09-y-17",
+      "name": "reef",
+      "pair_id": "c17-09-17",
+      "pos": "noun",
+      "rank": 2,
+      "token_diff": 1,
+      "x_id": "c17-09",
+      "x_tokens": 3,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Low; usually refers to a major expanse of seawater.",
+      "audit": {
+        "id": "c17-09-y-18",
+        "missing_aliases": [],
+        "reason": "Very familiar noun; the definition is clear and accurate as a general description. It is not a synonym, alias, or direct hypernym or hyponym of canyon.",
+        "verdict": "pass"
+      },
+      "category": "自然地形",
+      "clarity": "Very clear.",
+      "concreteness": "Very concrete and visible.",
+      "definition": "An ocean is one of the vast bodies of salt water covering much of Earth.",
+      "dxy": 0.7194067239761353,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": true,
+      "familiarity": "Very familiar.",
+      "generation_rank": 18,
+      "id": "c17-09-y-18",
+      "name": "ocean",
+      "pair_id": "c17-09-18",
+      "pos": "noun",
+      "rank": 1,
+      "token_diff": 1,
+      "x_id": "c17-09",
+      "x_tokens": 3,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Low; usually refers to flowing natural water.",
+      "audit": {
+        "id": "c17-09-y-19",
+        "missing_aliases": [],
+        "reason": "Very familiar noun; the definition is clear and broadly accurate, though some rivers do not reach a sea, lake, or another river. It is not a synonym, alias, or direct hypernym or hyponym of canyon.",
+        "verdict": "pass"
+      },
+      "category": "自然地形",
+      "clarity": "Very clear.",
+      "concreteness": "Very concrete and visible.",
+      "definition": "A river is a large natural stream of water that flows toward a sea, lake, or another river.",
+      "dxy": 0.6059585213661194,
+      "eligible": false,
+      "excluded_reasons": [
+        "token_difference"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "Very familiar.",
+      "generation_rank": 19,
+      "id": "c17-09-y-19",
+      "name": "river",
+      "pair_id": "c17-09-19",
+      "pos": "noun",
+      "rank": null,
+      "token_diff": 2,
+      "x_id": "c17-09",
+      "x_tokens": 3,
+      "y_tokens": 1
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Low; usually refers to a structure spanning a gap.",
+      "audit": {
+        "id": "c17-09-y-20",
+        "missing_aliases": [],
+        "reason": "Very familiar noun; the definition is clear and accurate. It is not a synonym, alias, or direct hypernym or hyponym of canyon.",
+        "verdict": "pass"
+      },
+      "category": "自然地形",
+      "clarity": "Very clear.",
+      "concreteness": "Very concrete and visible.",
+      "definition": "A bridge is a structure built to carry people or vehicles across an obstacle.",
+      "dxy": 0.8208723068237305,
+      "eligible": false,
+      "excluded_reasons": [
+        "token_difference"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "Very familiar.",
+      "generation_rank": 20,
+      "id": "c17-09-y-20",
+      "name": "bridge",
+      "pair_id": "c17-09-20",
+      "pos": "noun",
+      "rank": null,
+      "token_diff": 2,
+      "x_id": "c17-09",
+      "x_tokens": 3,
+      "y_tokens": 1
+    }
+  ]
+}

@@ -1,0 +1,681 @@
+{
+  "models": {
+    "api": {
+      "model": "gpt-6-luna",
+      "reasoning_effort": "medium",
+      "temperature": null
+    },
+    "embedding": {
+      "id": "sentence-transformers/all-mpnet-base-v2",
+      "revision": "e8c3b32edf5434bc2275fc9bab85f82640a19130"
+    },
+    "models": {
+      "0.5B": {
+        "hidden_size": 896,
+        "id": "Qwen/Qwen2.5-0.5B-Instruct",
+        "layers": 24,
+        "revision": "7ae557604adf67be50417f59c2c2f167def9a775"
+      },
+      "1.5B": {
+        "id": "Qwen/Qwen2.5-1.5B-Instruct",
+        "revision": null
+      },
+      "3B": {
+        "id": "Qwen/Qwen2.5-3B-Instruct",
+        "revision": null
+      },
+      "7B": {
+        "id": "Qwen/Qwen2.5-7B-Instruct",
+        "revision": null
+      }
+    },
+    "primary": "0.5B"
+  },
+  "x": {
+    "aliases": [],
+    "ambiguity": "Low; usually refers to a dry landscape.",
+    "audit": {
+      "id": "c17-07",
+      "missing_aliases": [],
+      "reason": "Common, clear noun. The definition accurately describes a desert by its aridity and does not incorrectly limit deserts to hot climates.",
+      "verdict": "pass"
+    },
+    "category": "自然地形",
+    "clarity": "Very clear.",
+    "concreteness": "Concrete and visible.",
+    "definition": "A desert is a dry area of land that receives very little rainfall.",
+    "excluded_reasons": [],
+    "familiarity": "Very familiar.",
+    "generation_rank": 7,
+    "id": "c17-07",
+    "name": "desert",
+    "pos": "noun"
+  },
+  "y_candidates": [
+    {
+      "aliases": [
+        "dry spell"
+      ],
+      "ambiguity": "Low; usually refers to an extended lack of rain.",
+      "audit": {
+        "id": "c17-07-y-01",
+        "missing_aliases": [
+          "dry spell"
+        ],
+        "reason": "A familiar, clear noun; the definition accurately describes drought. It is neither synonymous with nor a direct hypernym or hyponym of desert.",
+        "verdict": "pass"
+      },
+      "category": "自然地形",
+      "clarity": "Clear and straightforward.",
+      "concreteness": "An observable weather condition with visible effects.",
+      "definition": "A drought is a prolonged period with much less rainfall than usual.",
+      "dxy": 0.36579060554504395,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Very familiar.",
+      "generation_rank": 1,
+      "id": "c17-07-y-01",
+      "name": "drought",
+      "pair_id": "c17-07-01",
+      "pos": "noun",
+      "rank": 18,
+      "token_diff": 0,
+      "x_id": "c17-07",
+      "x_tokens": 2,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Low; usually refers to a fertile place in an arid region.",
+      "audit": {
+        "id": "c17-07-y-02",
+        "missing_aliases": [],
+        "reason": "A familiar, clear noun; the definition is accurate, though oases can occur in arid regions beyond deserts. It is not a direct synonym, hypernym, or hyponym of desert.",
+        "verdict": "pass"
+      },
+      "category": "自然地形",
+      "clarity": "Clear, with a specific meaning.",
+      "concreteness": "A visible place in a landscape.",
+      "definition": "An oasis is a fertile area in a desert where water is available.",
+      "dxy": 0.3687060475349426,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Familiar.",
+      "generation_rank": 2,
+      "id": "c17-07-y-02",
+      "name": "oasis",
+      "pair_id": "c17-07-02",
+      "pos": "noun",
+      "rank": 17,
+      "token_diff": 0,
+      "x_id": "c17-07",
+      "x_tokens": 2,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [
+        "sand dune"
+      ],
+      "ambiguity": "Low; usually refers to a wind-shaped mound of sand.",
+      "audit": {
+        "id": "c17-07-y-03",
+        "missing_aliases": [],
+        "reason": "A clear, familiar noun; the definition accurately describes a dune. Sand dune is already listed as an alternate name, and dune is not a direct synonym, hypernym, or hyponym of desert.",
+        "verdict": "pass"
+      },
+      "category": "自然地形",
+      "clarity": "Clear and easy to picture.",
+      "concreteness": "A visible landform.",
+      "definition": "A dune is a mound or ridge of sand shaped by the wind.",
+      "dxy": 0.47809213399887085,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Familiar.",
+      "generation_rank": 3,
+      "id": "c17-07-y-03",
+      "name": "dune",
+      "pair_id": "c17-07-03",
+      "pos": "noun",
+      "rank": 16,
+      "token_diff": 0,
+      "x_id": "c17-07",
+      "x_tokens": 2,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Low; usually refers to a distinctive type of plant.",
+      "audit": {
+        "id": "c17-07-y-04",
+        "missing_aliases": [],
+        "reason": "A familiar, clear noun; the definition gives an accurate general description of a cactus without implying all cacti have spines. It is not a direct synonym, hypernym, or hyponym of desert.",
+        "verdict": "pass"
+      },
+      "category": "自然地形",
+      "clarity": "Clear and straightforward.",
+      "concreteness": "A visible living thing.",
+      "definition": "A cactus is a plant that is adapted to dry conditions and often has spines.",
+      "dxy": 0.5126833915710449,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Very familiar.",
+      "generation_rank": 4,
+      "id": "c17-07-y-04",
+      "name": "cactus",
+      "pair_id": "c17-07-04",
+      "pos": "noun",
+      "rank": 15,
+      "token_diff": 0,
+      "x_id": "c17-07",
+      "x_tokens": 2,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [
+        "prairie"
+      ],
+      "ambiguity": "Low; usually refers to an open landscape dominated by grasses.",
+      "audit": {
+        "id": "c17-07-y-05",
+        "missing_aliases": [
+          "prairie"
+        ],
+        "reason": "A clear, familiar noun; the definition accurately describes grassland. It is not a direct synonym, hypernym, or hyponym of desert.",
+        "verdict": "pass"
+      },
+      "category": "自然地形",
+      "clarity": "Clear and easy to understand.",
+      "concreteness": "A visible natural landscape.",
+      "definition": "A grassland is a large area of land mainly covered with grasses.",
+      "dxy": 0.5757291316986084,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Familiar.",
+      "generation_rank": 5,
+      "id": "c17-07-y-05",
+      "name": "grassland",
+      "pair_id": "c17-07-05",
+      "pos": "noun",
+      "rank": 11,
+      "token_diff": 0,
+      "x_id": "c17-07",
+      "x_tokens": 2,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [
+        "woodland",
+        "woods"
+      ],
+      "ambiguity": "Low; usually refers to a tree-covered area.",
+      "audit": {
+        "id": "c17-07-y-06",
+        "missing_aliases": [
+          "woods",
+          "woodland"
+        ],
+        "reason": "A familiar, clear noun; the definition accurately describes a forest. It is not a direct synonym, hypernym, or hyponym of desert.",
+        "verdict": "pass"
+      },
+      "category": "自然地形",
+      "clarity": "Clear and straightforward.",
+      "concreteness": "A visible natural landscape.",
+      "definition": "A forest is a large area of land covered mainly with trees.",
+      "dxy": 0.686618447303772,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Very familiar.",
+      "generation_rank": 6,
+      "id": "c17-07-y-06",
+      "name": "forest",
+      "pair_id": "c17-07-06",
+      "pos": "noun",
+      "rank": 9,
+      "token_diff": 1,
+      "x_id": "c17-07",
+      "x_tokens": 2,
+      "y_tokens": 1
+    },
+    {
+      "aliases": [
+        "marsh",
+        "swamp"
+      ],
+      "ambiguity": "Low; usually refers to waterlogged land.",
+      "audit": {
+        "id": "c17-07-y-07",
+        "missing_aliases": [
+          "marsh",
+          "swamp"
+        ],
+        "reason": "A clear, familiar noun; the definition is an accurate general description of a wetland. It is not a direct synonym, hypernym, or hyponym of desert.",
+        "verdict": "pass"
+      },
+      "category": "自然地形",
+      "clarity": "Clear and specific.",
+      "concreteness": "A visible natural landscape.",
+      "definition": "A wetland is an area of land that is saturated with water for much of the year.",
+      "dxy": 0.5218691825866699,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Familiar.",
+      "generation_rank": 7,
+      "id": "c17-07-y-07",
+      "name": "wetland",
+      "pair_id": "c17-07-07",
+      "pos": "noun",
+      "rank": 20,
+      "token_diff": 1,
+      "x_id": "c17-07",
+      "x_tokens": 2,
+      "y_tokens": 3
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Low; usually refers to a high natural landform.",
+      "audit": {
+        "id": "c17-07-y-08",
+        "missing_aliases": [],
+        "reason": "A familiar, clear noun; the definition accurately describes a mountain, despite the customary lack of a precise height threshold. It is not a direct synonym, hypernym, or hyponym of desert.",
+        "verdict": "pass"
+      },
+      "category": "自然地形",
+      "clarity": "Clear and straightforward.",
+      "concreteness": "A prominent visible landform.",
+      "definition": "A mountain is a large natural elevation of the earth's surface.",
+      "dxy": 0.6829049587249756,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": true,
+      "familiarity": "Very familiar.",
+      "generation_rank": 8,
+      "id": "c17-07-y-08",
+      "name": "mountain",
+      "pair_id": "c17-07-08",
+      "pos": "noun",
+      "rank": 3,
+      "token_diff": 0,
+      "x_id": "c17-07",
+      "x_tokens": 2,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Low; usually refers to low land between higher areas.",
+      "audit": {
+        "id": "c17-07-y-09",
+        "missing_aliases": [],
+        "reason": "A familiar, clear noun; the definition accurately describes a valley. It is not a direct synonym, hypernym, or hyponym of desert.",
+        "verdict": "pass"
+      },
+      "category": "自然地形",
+      "clarity": "Clear and easy to picture.",
+      "concreteness": "A visible landform.",
+      "definition": "A valley is a low area of land between hills or mountains.",
+      "dxy": 0.5456382036209106,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Very familiar.",
+      "generation_rank": 9,
+      "id": "c17-07-y-09",
+      "name": "valley",
+      "pair_id": "c17-07-09",
+      "pos": "noun",
+      "rank": 13,
+      "token_diff": 0,
+      "x_id": "c17-07",
+      "x_tokens": 2,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [
+        "gorge"
+      ],
+      "ambiguity": "Low; usually refers to a steep-sided valley.",
+      "audit": {
+        "id": "c17-07-y-10",
+        "missing_aliases": [],
+        "reason": "A clear, familiar noun; the definition accurately describes a canyon. Gorge is already listed as an alternate name, and canyon is not a direct synonym, hypernym, or hyponym of desert.",
+        "verdict": "pass"
+      },
+      "category": "自然地形",
+      "clarity": "Clear and specific.",
+      "concreteness": "A visible landform.",
+      "definition": "A canyon is a deep, narrow valley with steep sides.",
+      "dxy": 0.5762900114059448,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Familiar.",
+      "generation_rank": 10,
+      "id": "c17-07-y-10",
+      "name": "canyon",
+      "pair_id": "c17-07-10",
+      "pos": "noun",
+      "rank": 19,
+      "token_diff": 1,
+      "x_id": "c17-07",
+      "x_tokens": 2,
+      "y_tokens": 3
+    },
+    {
+      "aliases": [
+        "tableland"
+      ],
+      "ambiguity": "Low; usually refers to elevated, level terrain.",
+      "audit": {
+        "id": "c17-07-y-11",
+        "missing_aliases": [
+          "tableland"
+        ],
+        "reason": "A clear, familiar noun; the definition accurately describes a plateau. It is not a direct synonym, hypernym, or hyponym of desert.",
+        "verdict": "pass"
+      },
+      "category": "自然地形",
+      "clarity": "Clear and straightforward.",
+      "concreteness": "A visible landform.",
+      "definition": "A plateau is a broad area of high, mostly level land.",
+      "dxy": 0.5501981973648071,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Familiar.",
+      "generation_rank": 11,
+      "id": "c17-07-y-11",
+      "name": "plateau",
+      "pair_id": "c17-07-11",
+      "pos": "noun",
+      "rank": 12,
+      "token_diff": 0,
+      "x_id": "c17-07",
+      "x_tokens": 2,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Low; usually refers to flowing natural water.",
+      "audit": {
+        "id": "c17-07-y-12",
+        "missing_aliases": [],
+        "reason": "A familiar, clear noun; the definition is accurate, though the boundary between a river and smaller streams can be imprecise. It is not a direct synonym, hypernym, or hyponym of desert.",
+        "verdict": "pass"
+      },
+      "category": "自然地形",
+      "clarity": "Clear and easy to understand.",
+      "concreteness": "A visible body of moving water.",
+      "definition": "A river is a large natural stream of water that flows across land.",
+      "dxy": 0.6051386594772339,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Very familiar.",
+      "generation_rank": 12,
+      "id": "c17-07-y-12",
+      "name": "river",
+      "pair_id": "c17-07-12",
+      "pos": "noun",
+      "rank": 10,
+      "token_diff": 1,
+      "x_id": "c17-07",
+      "x_tokens": 2,
+      "y_tokens": 1
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Low; usually refers to inland water surrounded by land.",
+      "audit": {
+        "id": "c17-07-y-13",
+        "missing_aliases": [],
+        "reason": "A familiar, clear noun; the definition accurately describes a lake, with only the usual imprecision in distinguishing large from small bodies of water. It is not a direct synonym, hypernym, or hyponym of desert.",
+        "verdict": "pass"
+      },
+      "category": "自然地形",
+      "clarity": "Clear and straightforward.",
+      "concreteness": "A visible body of water.",
+      "definition": "A lake is a large body of water surrounded by land.",
+      "dxy": 0.7151550054550171,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Very familiar.",
+      "generation_rank": 13,
+      "id": "c17-07-y-13",
+      "name": "lake",
+      "pair_id": "c17-07-13",
+      "pos": "noun",
+      "rank": 8,
+      "token_diff": 1,
+      "x_id": "c17-07",
+      "x_tokens": 2,
+      "y_tokens": 1
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Low; usually refers to a slowly moving mass of ice.",
+      "audit": {
+        "id": "c17-07-y-14",
+        "missing_aliases": [],
+        "reason": "A clear, familiar noun; the definition accurately describes a glacier. It is not a direct synonym, hypernym, or hyponym of desert.",
+        "verdict": "pass"
+      },
+      "category": "自然地形",
+      "clarity": "Clear and specific.",
+      "concreteness": "A visible natural feature.",
+      "definition": "A glacier is a large mass of ice that moves slowly over land.",
+      "dxy": 0.6685367822647095,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": true,
+      "familiarity": "Familiar.",
+      "generation_rank": 14,
+      "id": "c17-07-y-14",
+      "name": "glacier",
+      "pair_id": "c17-07-14",
+      "pos": "noun",
+      "rank": 4,
+      "token_diff": 0,
+      "x_id": "c17-07",
+      "x_tokens": 2,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [
+        "isle"
+      ],
+      "ambiguity": "Low; usually refers to land surrounded by water.",
+      "audit": {
+        "id": "c17-07-y-15",
+        "missing_aliases": [
+          "isle"
+        ],
+        "reason": "A familiar, clear noun; the definition accurately describes an island. It is not a direct synonym, hypernym, or hyponym of desert.",
+        "verdict": "pass"
+      },
+      "category": "自然地形",
+      "clarity": "Clear and straightforward.",
+      "concreteness": "A visible landform.",
+      "definition": "An island is an area of land surrounded by water.",
+      "dxy": 0.6590782403945923,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": true,
+      "familiarity": "Very familiar.",
+      "generation_rank": 15,
+      "id": "c17-07-y-15",
+      "name": "island",
+      "pair_id": "c17-07-15",
+      "pos": "noun",
+      "rank": 5,
+      "token_diff": 0,
+      "x_id": "c17-07",
+      "x_tokens": 2,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Low; usually refers to a geological feature that can erupt.",
+      "audit": {
+        "id": "c17-07-y-16",
+        "missing_aliases": [],
+        "reason": "A familiar, clear noun; the definition gives a recognizable and broadly accurate description of a volcano. It is not a direct synonym, hypernym, or hyponym of desert.",
+        "verdict": "pass"
+      },
+      "category": "自然地形",
+      "clarity": "Clear and specific.",
+      "concreteness": "A visible geological feature.",
+      "definition": "A volcano is an opening in the earth's crust through which lava and gases can escape.",
+      "dxy": 0.7183583378791809,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": true,
+      "familiarity": "Very familiar.",
+      "generation_rank": 16,
+      "id": "c17-07-y-16",
+      "name": "volcano",
+      "pair_id": "c17-07-16",
+      "pos": "noun",
+      "rank": 1,
+      "token_diff": 0,
+      "x_id": "c17-07",
+      "x_tokens": 2,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [
+        "coastline",
+        "shoreline"
+      ],
+      "ambiguity": "Low; usually refers to land beside the sea.",
+      "audit": {
+        "id": "c17-07-y-17",
+        "missing_aliases": [
+          "coastline"
+        ],
+        "reason": "A familiar, clear noun; the definition accurately describes a coast, though it focuses on sea and ocean edges. Shoreline is already listed as an alternate name; coast is not a direct synonym, hypernym, or hyponym of desert.",
+        "verdict": "pass"
+      },
+      "category": "自然地形",
+      "clarity": "Clear and straightforward.",
+      "concreteness": "A visible boundary between land and water.",
+      "definition": "A coast is the land along the edge of a sea or ocean.",
+      "dxy": 0.6523119807243347,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Very familiar.",
+      "generation_rank": 17,
+      "id": "c17-07-y-17",
+      "name": "coast",
+      "pair_id": "c17-07-17",
+      "pos": "noun",
+      "rank": 6,
+      "token_diff": 0,
+      "x_id": "c17-07",
+      "x_tokens": 2,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [
+        "cavern"
+      ],
+      "ambiguity": "Low; usually refers to a natural hollow in rock.",
+      "audit": {
+        "id": "c17-07-y-18",
+        "missing_aliases": [
+          "cavern"
+        ],
+        "reason": "A familiar, clear noun; the definition accurately describes a cave. It is not a direct synonym, hypernym, or hyponym of desert.",
+        "verdict": "pass"
+      },
+      "category": "自然地形",
+      "clarity": "Clear and easy to picture.",
+      "concreteness": "A physical natural feature.",
+      "definition": "A cave is a natural hollow or passage in rock, usually underground.",
+      "dxy": 0.6895763278007507,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": true,
+      "familiarity": "Very familiar.",
+      "generation_rank": 18,
+      "id": "c17-07-y-18",
+      "name": "cave",
+      "pair_id": "c17-07-18",
+      "pos": "noun",
+      "rank": 2,
+      "token_diff": 0,
+      "x_id": "c17-07",
+      "x_tokens": 2,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [
+        "jungle"
+      ],
+      "ambiguity": "Low; usually refers to a heavily wooded, rainy region.",
+      "audit": {
+        "id": "c17-07-y-19",
+        "missing_aliases": [
+          "jungle"
+        ],
+        "reason": "A familiar, clear noun; the definition accurately describes a rainforest. It is not a direct synonym, hypernym, or hyponym of desert.",
+        "verdict": "pass"
+      },
+      "category": "自然地形",
+      "clarity": "Clear and specific.",
+      "concreteness": "A visible natural landscape.",
+      "definition": "A rainforest is a dense forest that receives a great deal of rain.",
+      "dxy": 0.5383467078208923,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Very familiar.",
+      "generation_rank": 19,
+      "id": "c17-07-y-19",
+      "name": "rainforest",
+      "pair_id": "c17-07-19",
+      "pos": "noun",
+      "rank": 14,
+      "token_diff": 0,
+      "x_id": "c17-07",
+      "x_tokens": 2,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Low; usually refers to a large urban area.",
+      "audit": {
+        "id": "c17-07-y-20",
+        "missing_aliases": [],
+        "reason": "A familiar, clear noun; the definition is a sound general description, though city boundaries and population thresholds vary. It is not a direct synonym, hypernym, or hyponym of desert.",
+        "verdict": "pass"
+      },
+      "category": "自然地形",
+      "clarity": "Clear and straightforward.",
+      "concreteness": "A visible human settlement.",
+      "definition": "A city is a large and densely populated urban settlement.",
+      "dxy": 0.7970132231712341,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Very familiar.",
+      "generation_rank": 20,
+      "id": "c17-07-y-20",
+      "name": "city",
+      "pair_id": "c17-07-20",
+      "pos": "noun",
+      "rank": 7,
+      "token_diff": 1,
+      "x_id": "c17-07",
+      "x_tokens": 2,
+      "y_tokens": 1
+    }
+  ]
+}

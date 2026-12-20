@@ -1,0 +1,712 @@
+{
+  "models": {
+    "api": {
+      "model": "gpt-6-luna",
+      "reasoning_effort": "medium",
+      "temperature": null
+    },
+    "embedding": {
+      "id": "sentence-transformers/all-mpnet-base-v2",
+      "revision": "e8c3b32edf5434bc2275fc9bab85f82640a19130"
+    },
+    "models": {
+      "0.5B": {
+        "hidden_size": 896,
+        "id": "Qwen/Qwen2.5-0.5B-Instruct",
+        "layers": 24,
+        "revision": "7ae557604adf67be50417f59c2c2f167def9a775"
+      },
+      "1.5B": {
+        "id": "Qwen/Qwen2.5-1.5B-Instruct",
+        "revision": null
+      },
+      "3B": {
+        "id": "Qwen/Qwen2.5-3B-Instruct",
+        "revision": null
+      },
+      "7B": {
+        "id": "Qwen/Qwen2.5-7B-Instruct",
+        "revision": null
+      }
+    },
+    "primary": "0.5B"
+  },
+  "x": {
+    "aliases": [
+      "radio receiver"
+    ],
+    "ambiguity": "Medium: can also refer to the broadcasting system or medium.",
+    "audit": {
+      "id": "c16-07",
+      "missing_aliases": [],
+      "reason": "The definition clearly identifies the receiver-device meaning of radio.",
+      "verdict": "pass"
+    },
+    "category": "電子機器",
+    "clarity": "Clear: the device meaning is widely understood.",
+    "concreteness": "High: can refer to a physical receiver.",
+    "definition": "A radio is a device that receives and plays broadcasts sent through radio waves.",
+    "excluded_reasons": [],
+    "familiarity": "High: a long-established household device.",
+    "generation_rank": 7,
+    "id": "c16-07",
+    "name": "Radio",
+    "pos": "noun"
+  },
+  "y_candidates": [
+    {
+      "aliases": [
+        "television set",
+        "telly",
+        "TV",
+        "TV set"
+      ],
+      "ambiguity": "Low: the device meaning is clear.",
+      "audit": {
+        "id": "c16-07-y-01",
+        "missing_aliases": [
+          "telly",
+          "TV set"
+        ],
+        "reason": "Television is a familiar noun, and the definition clearly describes the receiving-and-display device. It is not a synonym or direct hypernym or hyponym of X.",
+        "verdict": "pass"
+      },
+      "category": "電子機器",
+      "clarity": "Clear: the device is commonly understood.",
+      "concreteness": "High: a physical household device.",
+      "definition": "A television is an electronic device that receives and displays moving images and sound.",
+      "dxy": 0.44467294216156006,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "High: widely used for viewing programs.",
+      "generation_rank": 1,
+      "id": "c16-07-y-01",
+      "name": "Television",
+      "pair_id": "c16-07-01",
+      "pos": "noun",
+      "rank": 13,
+      "token_diff": 1,
+      "x_id": "c16-07",
+      "x_tokens": 1,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [
+        "speaker"
+      ],
+      "ambiguity": "Low: the audio device meaning is clear.",
+      "audit": {
+        "id": "c16-07-y-02",
+        "missing_aliases": [],
+        "reason": "Loudspeaker is a familiar noun, and the definition accurately describes its basic function. It is not a synonym or direct hypernym or hyponym of X.",
+        "verdict": "pass"
+      },
+      "category": "電子機器",
+      "clarity": "Clear: its purpose is easy to understand.",
+      "concreteness": "High: a physical sound-producing device.",
+      "definition": "A loudspeaker is a device that converts electrical signals into audible sound.",
+      "dxy": 0.5847538709640503,
+      "eligible": false,
+      "excluded_reasons": [
+        "token_difference"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "High: commonly found in homes and public spaces.",
+      "generation_rank": 2,
+      "id": "c16-07-y-02",
+      "name": "Loudspeaker",
+      "pair_id": "c16-07-02",
+      "pos": "noun",
+      "rank": null,
+      "token_diff": 2,
+      "x_id": "c16-07",
+      "x_tokens": 1,
+      "y_tokens": 3
+    },
+    {
+      "aliases": [
+        "cans",
+        "earphones"
+      ],
+      "ambiguity": "Low: the listening-device meaning is clear.",
+      "audit": {
+        "id": "c16-07-y-03",
+        "missing_aliases": [
+          "cans"
+        ],
+        "reason": "Headphones is a familiar noun, and the definition clearly describes devices worn over or in the ears. It is not a synonym or direct hypernym or hyponym of X.",
+        "verdict": "pass"
+      },
+      "category": "電子機器",
+      "clarity": "Clear: the object and its use are familiar.",
+      "concreteness": "High: a physical wearable device.",
+      "definition": "Headphones are a pair of audio devices worn over or in the ears.",
+      "dxy": 0.616717517375946,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "High: commonly used with personal electronics.",
+      "generation_rank": 3,
+      "id": "c16-07-y-03",
+      "name": "Headphones",
+      "pair_id": "c16-07-03",
+      "pos": "noun",
+      "rank": 7,
+      "token_diff": 1,
+      "x_id": "c16-07",
+      "x_tokens": 1,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [
+        "mic",
+        "mike"
+      ],
+      "ambiguity": "Low: the sound-recording device meaning is clear.",
+      "audit": {
+        "id": "c16-07-y-04",
+        "missing_aliases": [
+          "mike"
+        ],
+        "reason": "Microphone is a familiar noun, and the definition clearly and accurately states its basic function. It is not a synonym or direct hypernym or hyponym of X.",
+        "verdict": "pass"
+      },
+      "category": "電子機器",
+      "clarity": "Clear: its basic function is widely understood.",
+      "concreteness": "High: a physical electronic device.",
+      "definition": "A microphone is a device that converts sound into an electrical signal.",
+      "dxy": 0.555864691734314,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "High: commonly used in calls and performances.",
+      "generation_rank": 4,
+      "id": "c16-07-y-04",
+      "name": "Microphone",
+      "pair_id": "c16-07-04",
+      "pos": "noun",
+      "rank": 10,
+      "token_diff": 1,
+      "x_id": "c16-07",
+      "x_tokens": 1,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [
+        "phone"
+      ],
+      "ambiguity": "Low: the communication-device meaning is clear.",
+      "audit": {
+        "id": "c16-07-y-05",
+        "missing_aliases": [],
+        "reason": "Telephone is a familiar noun, and the definition accurately describes communication by transmitting speech over distance. It is not a synonym or direct hypernym or hyponym of X.",
+        "verdict": "pass"
+      },
+      "category": "電子機器",
+      "clarity": "Clear: the device is familiar to most people.",
+      "concreteness": "High: a physical device, including mobile forms.",
+      "definition": "A telephone is a device used to transmit speech over a distance.",
+      "dxy": 0.5055670738220215,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "High: widely used for communication.",
+      "generation_rank": 5,
+      "id": "c16-07-y-05",
+      "name": "Telephone",
+      "pair_id": "c16-07-05",
+      "pos": "noun",
+      "rank": 9,
+      "token_diff": 0,
+      "x_id": "c16-07",
+      "x_tokens": 1,
+      "y_tokens": 1
+    },
+    {
+      "aliases": [
+        "photo camera",
+        "photographic camera"
+      ],
+      "ambiguity": "Low: the image-recording device meaning is clear.",
+      "audit": {
+        "id": "c16-07-y-06",
+        "missing_aliases": [
+          "photographic camera"
+        ],
+        "reason": "Camera is a familiar noun, and the definition clearly describes a device for recording photographs or video. It is not a synonym or direct hypernym or hyponym of X.",
+        "verdict": "pass"
+      },
+      "category": "電子機器",
+      "clarity": "Clear: its purpose is easy to recognize.",
+      "concreteness": "High: a physical imaging device.",
+      "definition": "A camera is a device that records photographs or video.",
+      "dxy": 0.6801831722259521,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": true,
+      "familiarity": "High: commonly used in phones and as a separate device.",
+      "generation_rank": 6,
+      "id": "c16-07-y-06",
+      "name": "Camera",
+      "pair_id": "c16-07-06",
+      "pos": "noun",
+      "rank": 1,
+      "token_diff": 0,
+      "x_id": "c16-07",
+      "x_tokens": 1,
+      "y_tokens": 1
+    },
+    {
+      "aliases": [
+        "alarm"
+      ],
+      "ambiguity": "Low: the timekeeping device meaning is clear.",
+      "audit": {
+        "id": "c16-07-y-07",
+        "missing_aliases": [],
+        "reason": "Alarm clock is a familiar noun, and the definition clearly and accurately describes its time-triggered alert function. It is not a synonym or direct hypernym or hyponym of X.",
+        "verdict": "pass"
+      },
+      "category": "電子機器",
+      "clarity": "Clear: its function is familiar.",
+      "concreteness": "High: a physical household object.",
+      "definition": "An alarm clock is a clock that sounds an alert at a set time.",
+      "dxy": 0.6242064833641052,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "High: commonly used to wake people.",
+      "generation_rank": 7,
+      "id": "c16-07-y-07",
+      "name": "Alarm clock",
+      "pair_id": "c16-07-07",
+      "pos": "noun",
+      "rank": 6,
+      "token_diff": 1,
+      "x_id": "c16-07",
+      "x_tokens": 1,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [
+        "gramophone",
+        "phonograph",
+        "turntable"
+      ],
+      "ambiguity": "Low: the audio-playback device meaning is clear.",
+      "audit": {
+        "id": "c16-07-y-08",
+        "missing_aliases": [
+          "phonograph",
+          "gramophone"
+        ],
+        "reason": "Record player is a familiar noun, and the definition accurately describes playing sound recordings from grooved discs. It is not a synonym or direct hypernym or hyponym of X.",
+        "verdict": "pass"
+      },
+      "category": "電子機器",
+      "clarity": "Clear: the device and its purpose are readily understood.",
+      "concreteness": "High: a physical music-playing device.",
+      "definition": "A record player is a device that plays sound recordings from grooved discs.",
+      "dxy": 0.5482766628265381,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Medium: recognizable though less common than digital players.",
+      "generation_rank": 8,
+      "id": "c16-07-y-08",
+      "name": "Record player",
+      "pair_id": "c16-07-08",
+      "pos": "noun",
+      "rank": 11,
+      "token_diff": 1,
+      "x_id": "c16-07",
+      "x_tokens": 1,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [
+        "digital audio player",
+        "MP3 player"
+      ],
+      "ambiguity": "Low: the personal audio-device meaning is clear.",
+      "audit": {
+        "id": "c16-07-y-09",
+        "missing_aliases": [
+          "digital audio player"
+        ],
+        "reason": "Portable music player is a familiar noun, and the definition clearly describes a carried device for playing recorded audio. It is not a synonym or direct hypernym or hyponym of X.",
+        "verdict": "pass"
+      },
+      "category": "電子機器",
+      "clarity": "Clear: its purpose is straightforward.",
+      "concreteness": "High: a physical portable device.",
+      "definition": "A portable music player is a small device for playing recorded audio while being carried.",
+      "dxy": 0.4789363741874695,
+      "eligible": false,
+      "excluded_reasons": [
+        "token_difference"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "High: a familiar kind of personal electronics.",
+      "generation_rank": 9,
+      "id": "c16-07-y-09",
+      "name": "Portable music player",
+      "pair_id": "c16-07-09",
+      "pos": "noun",
+      "rank": null,
+      "token_diff": 2,
+      "x_id": "c16-07",
+      "x_tokens": 1,
+      "y_tokens": 3
+    },
+    {
+      "aliases": [
+        "aerial"
+      ],
+      "ambiguity": "Medium: the word also names feelers on some animals.",
+      "audit": {
+        "id": "c16-07-y-10",
+        "missing_aliases": [],
+        "reason": "Antenna is a familiar noun, and the definition accurately covers sending or receiving electromagnetic signals. The animal-related sense does not make this definition unclear. It is not a synonym or direct hypernym or hyponym of X.",
+        "verdict": "pass"
+      },
+      "category": "電子機器",
+      "clarity": "Clear: its signal-related meaning is well established.",
+      "concreteness": "High: it can refer to a physical structure.",
+      "definition": "An antenna is a structure that sends or receives electromagnetic signals.",
+      "dxy": 0.3800337314605713,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "High: a common feature of communication equipment.",
+      "generation_rank": 10,
+      "id": "c16-07-y-10",
+      "name": "Antenna",
+      "pair_id": "c16-07-10",
+      "pos": "noun",
+      "rank": 15,
+      "token_diff": 1,
+      "x_id": "c16-07",
+      "x_tokens": 1,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Low: the signal-sending device meaning is clear.",
+      "audit": {
+        "id": "c16-07-y-11",
+        "missing_aliases": [],
+        "reason": "Transmitter is a familiar noun in communications, and the definition clearly describes a device that sends signals. It is not a synonym or direct hypernym or hyponym of X.",
+        "verdict": "pass"
+      },
+      "category": "電子機器",
+      "clarity": "Clear: its role is distinct from receiving equipment.",
+      "concreteness": "High: it can refer to a physical electronic device.",
+      "definition": "A transmitter is a device that sends signals to another device or location.",
+      "dxy": 0.4019697308540344,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Medium: the term is common in communications contexts.",
+      "generation_rank": 11,
+      "id": "c16-07-y-11",
+      "name": "Transmitter",
+      "pair_id": "c16-07-11",
+      "pos": "noun",
+      "rank": 14,
+      "token_diff": 1,
+      "x_id": "c16-07",
+      "x_tokens": 1,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [
+        "wireless router"
+      ],
+      "ambiguity": "Low: the network-device meaning is clear.",
+      "audit": {
+        "id": "c16-07-y-12",
+        "missing_aliases": [],
+        "reason": "Wi-Fi router is a familiar noun, and the definition clearly describes its network-connection role. It is not a synonym or direct hypernym or hyponym of X.",
+        "verdict": "pass"
+      },
+      "category": "電子機器",
+      "clarity": "Clear: its everyday function is familiar.",
+      "concreteness": "High: a physical device commonly found indoors.",
+      "definition": "A Wi-Fi router is a device that connects wireless devices to a computer network.",
+      "dxy": 0.5912113189697266,
+      "eligible": false,
+      "excluded_reasons": [
+        "token_difference"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "High: widely used in homes and workplaces.",
+      "generation_rank": 12,
+      "id": "c16-07-y-12",
+      "name": "Wi-Fi router",
+      "pair_id": "c16-07-12",
+      "pos": "noun",
+      "rank": null,
+      "token_diff": 2,
+      "x_id": "c16-07",
+      "x_tokens": 1,
+      "y_tokens": 3
+    },
+    {
+      "aliases": [
+        "orbiter"
+      ],
+      "ambiguity": "Medium: the word can also refer to a natural moon.",
+      "audit": {
+        "id": "c16-07-y-13",
+        "missing_aliases": [],
+        "reason": "Satellite is a familiar noun, and the definition accurately describes an object orbiting a celestial body. The natural-versus-artificial distinction is broad but clear. It is not a synonym or direct hypernym or hyponym of X.",
+        "verdict": "pass"
+      },
+      "category": "電子機器",
+      "clarity": "Clear: the orbiting-object meaning is widely known.",
+      "concreteness": "High: it refers to a physical object in space.",
+      "definition": "A satellite is an object that travels in orbit around a planet or other celestial body.",
+      "dxy": 0.6778345704078674,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": true,
+      "familiarity": "High: a common concept in science and communications.",
+      "generation_rank": 13,
+      "id": "c16-07-y-13",
+      "name": "Satellite",
+      "pair_id": "c16-07-13",
+      "pos": "noun",
+      "rank": 5,
+      "token_diff": 1,
+      "x_id": "c16-07",
+      "x_tokens": 1,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [
+        "daily paper",
+        "paper"
+      ],
+      "ambiguity": "Low: the publication meaning is clear.",
+      "audit": {
+        "id": "c16-07-y-14",
+        "missing_aliases": [
+          "paper"
+        ],
+        "reason": "Newspaper is a familiar noun, and the definition clearly describes a periodical that reports news and other information. It is not a synonym or direct hypernym or hyponym of X.",
+        "verdict": "pass"
+      },
+      "category": "電子機器",
+      "clarity": "Clear: its purpose and form are familiar.",
+      "concreteness": "High: it can refer to a printed object.",
+      "definition": "A newspaper is a periodical publication that reports news and other information.",
+      "dxy": 0.5033999085426331,
+      "eligible": false,
+      "excluded_reasons": [
+        "token_difference"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "High: a long-established source of news.",
+      "generation_rank": 14,
+      "id": "c16-07-y-14",
+      "name": "Newspaper",
+      "pair_id": "c16-07-14",
+      "pos": "noun",
+      "rank": null,
+      "token_diff": 2,
+      "x_id": "c16-07",
+      "x_tokens": 1,
+      "y_tokens": 3
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Low: the audio-program meaning is clear.",
+      "audit": {
+        "id": "c16-07-y-15",
+        "missing_aliases": [],
+        "reason": "Podcast is a familiar noun, and the definition gives a clear, conventional description of an online audio program. It is not a synonym or direct hypernym or hyponym of X.",
+        "verdict": "pass"
+      },
+      "category": "電子機器",
+      "clarity": "Clear: the concept is common in modern media.",
+      "concreteness": "Medium: it is primarily a digital recording.",
+      "definition": "A podcast is a digital audio program made available for listening online.",
+      "dxy": 0.5283305644989014,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "High: widely used for spoken and informational content.",
+      "generation_rank": 15,
+      "id": "c16-07-y-15",
+      "name": "Podcast",
+      "pair_id": "c16-07-15",
+      "pos": "noun",
+      "rank": 12,
+      "token_diff": 1,
+      "x_id": "c16-07",
+      "x_tokens": 1,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [
+        "broadcast station"
+      ],
+      "ambiguity": "Medium: it can refer to an organization or its facilities.",
+      "audit": {
+        "id": "c16-07-y-16",
+        "missing_aliases": [],
+        "reason": "Radio station is a familiar noun, and the definition clearly describes an organization or facility that broadcasts programs. It is not a synonym or direct hypernym or hyponym of X.",
+        "verdict": "pass"
+      },
+      "category": "電子機器",
+      "clarity": "Clear: its broadcasting role is widely understood.",
+      "concreteness": "Medium: it may mean a physical facility or an organization.",
+      "definition": "A radio station is an organization or facility that broadcasts programs to listeners.",
+      "dxy": 0.2234148383140564,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "High: a familiar source of broadcast programming.",
+      "generation_rank": 16,
+      "id": "c16-07-y-16",
+      "name": "Radio station",
+      "pair_id": "c16-07-16",
+      "pos": "noun",
+      "rank": 16,
+      "token_diff": 1,
+      "x_id": "c16-07",
+      "x_tokens": 1,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [
+        "electric battery",
+        "electric cell"
+      ],
+      "ambiguity": "Medium: the word has several unrelated meanings.",
+      "audit": {
+        "id": "c16-07-y-17",
+        "missing_aliases": [
+          "electric battery"
+        ],
+        "reason": "Battery is a familiar noun, and the definition clearly describes a chemical-energy source that supplies electrical power. It is not a synonym or direct hypernym or hyponym of X.",
+        "verdict": "pass"
+      },
+      "category": "電子機器",
+      "clarity": "Clear: the electrical-power meaning is familiar.",
+      "concreteness": "High: it refers to a physical power source.",
+      "definition": "A battery is a device that stores chemical energy and supplies electrical power.",
+      "dxy": 0.653963029384613,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": true,
+      "familiarity": "High: batteries are common in everyday devices.",
+      "generation_rank": 17,
+      "id": "c16-07-y-17",
+      "name": "Battery",
+      "pair_id": "c16-07-17",
+      "pos": "noun",
+      "rank": 3,
+      "token_diff": 0,
+      "x_id": "c16-07",
+      "x_tokens": 1,
+      "y_tokens": 1
+    },
+    {
+      "aliases": [
+        "timepiece"
+      ],
+      "ambiguity": "Low: the timekeeping meaning is clear.",
+      "audit": {
+        "id": "c16-07-y-18",
+        "missing_aliases": [],
+        "reason": "Clock is a familiar noun, and the definition clearly describes a time-measuring and time-displaying instrument. It is not a synonym or direct hypernym or hyponym of X.",
+        "verdict": "pass"
+      },
+      "category": "電子機器",
+      "clarity": "Clear: its purpose is universally familiar.",
+      "concreteness": "High: it can refer to a physical instrument.",
+      "definition": "A clock is an instrument that measures and displays the time of day.",
+      "dxy": 0.6730130910873413,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": true,
+      "familiarity": "High: clocks are common in daily life.",
+      "generation_rank": 18,
+      "id": "c16-07-y-18",
+      "name": "Clock",
+      "pair_id": "c16-07-18",
+      "pos": "noun",
+      "rank": 2,
+      "token_diff": 0,
+      "x_id": "c16-07",
+      "x_tokens": 1,
+      "y_tokens": 1
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Low: the general art-form meaning is clear.",
+      "audit": {
+        "id": "c16-07-y-19",
+        "missing_aliases": [],
+        "reason": "Music is a familiar noun, and the definition gives a clear general description of the art form. It is not a synonym or direct hypernym or hyponym of X.",
+        "verdict": "pass"
+      },
+      "category": "電子機器",
+      "clarity": "Clear: the concept is widely understood.",
+      "concreteness": "Low: it is an auditory art form rather than a physical object.",
+      "definition": "Music is an organized arrangement of sounds intended to be heard.",
+      "dxy": 0.568949818611145,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "High: music is encountered across cultures and daily life.",
+      "generation_rank": 19,
+      "id": "c16-07-y-19",
+      "name": "Music",
+      "pair_id": "c16-07-19",
+      "pos": "noun",
+      "rank": 8,
+      "token_diff": 0,
+      "x_id": "c16-07",
+      "x_tokens": 1,
+      "y_tokens": 1
+    },
+    {
+      "aliases": [
+        "gig",
+        "live performance"
+      ],
+      "ambiguity": "Low: the musical-event meaning is clear.",
+      "audit": {
+        "id": "c16-07-y-20",
+        "missing_aliases": [
+          "gig"
+        ],
+        "reason": "Concert is a familiar noun, and the definition clearly and accurately describes a public musical performance. It is not a synonym or direct hypernym or hyponym of X.",
+        "verdict": "pass"
+      },
+      "category": "電子機器",
+      "clarity": "Clear: the event is easy to recognize.",
+      "concreteness": "Medium: it is an event involving people and a place.",
+      "definition": "A concert is a public performance of music before an audience.",
+      "dxy": 0.6810767650604248,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": true,
+      "familiarity": "High: concerts are a common form of entertainment.",
+      "generation_rank": 20,
+      "id": "c16-07-y-20",
+      "name": "Concert",
+      "pair_id": "c16-07-20",
+      "pos": "noun",
+      "rank": 4,
+      "token_diff": 1,
+      "x_id": "c16-07",
+      "x_tokens": 1,
+      "y_tokens": 2
+    }
+  ]
+}

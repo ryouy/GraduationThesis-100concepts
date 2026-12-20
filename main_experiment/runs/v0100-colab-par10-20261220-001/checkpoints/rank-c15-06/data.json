@@ -1,0 +1,751 @@
+{
+  "models": {
+    "api": {
+      "model": "gpt-6-luna",
+      "reasoning_effort": "medium",
+      "temperature": null
+    },
+    "embedding": {
+      "id": "sentence-transformers/all-mpnet-base-v2",
+      "revision": "e8c3b32edf5434bc2275fc9bab85f82640a19130"
+    },
+    "models": {
+      "0.5B": {
+        "hidden_size": 896,
+        "id": "Qwen/Qwen2.5-0.5B-Instruct",
+        "layers": 24,
+        "revision": "7ae557604adf67be50417f59c2c2f167def9a775"
+      },
+      "1.5B": {
+        "id": "Qwen/Qwen2.5-1.5B-Instruct",
+        "revision": null
+      },
+      "3B": {
+        "id": "Qwen/Qwen2.5-3B-Instruct",
+        "revision": null
+      },
+      "7B": {
+        "id": "Qwen/Qwen2.5-7B-Instruct",
+        "revision": null
+      }
+    },
+    "primary": "0.5B"
+  },
+  "x": {
+    "aliases": [
+      "athletic shoe",
+      "sneaker",
+      "sports footwear",
+      "trainer"
+    ],
+    "ambiguity": "Low, though designs vary by activity.",
+    "audit": {
+      "id": "c15-06",
+      "missing_aliases": [
+        "sneaker",
+        "trainer"
+      ],
+      "reason": "The definition is clear and broadly accurate, but it omits common English alternate names for this footwear, especially regional terms.",
+      "verdict": "fail"
+    },
+    "category": "スポーツ用品",
+    "clarity": "Clear and easy to understand.",
+    "concreteness": "Very high; a tangible object.",
+    "definition": "A shoe designed to support the foot during exercise or athletic activity.",
+    "excluded_reasons": [
+      "concept_audit_fail"
+    ],
+    "familiarity": "Very familiar to most people.",
+    "generation_rank": 6,
+    "id": "c15-06",
+    "name": "sports shoe",
+    "pos": "noun"
+  },
+  "y_candidates": [
+    {
+      "aliases": [],
+      "ambiguity": "Low; it usually refers to a garment worn on the foot.",
+      "audit": {
+        "id": "c15-06-y-01",
+        "missing_aliases": [],
+        "reason": "A familiar noun with a clear, broadly accurate definition. It is not a synonym, alias, direct hypernym, or direct hyponym of sports shoe.",
+        "verdict": "pass"
+      },
+      "category": "スポーツ用品",
+      "clarity": "Clear and easy to understand.",
+      "concreteness": "Very high; a tangible item of clothing.",
+      "definition": "A knitted or woven garment worn on the foot inside a shoe.",
+      "dxy": 0.29556894302368164,
+      "eligible": false,
+      "excluded_reasons": [
+        "X_ineligible"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "Very familiar to most people.",
+      "generation_rank": 1,
+      "id": "c15-06-y-01",
+      "name": "sock",
+      "pair_id": "c15-06-01",
+      "pos": "noun",
+      "rank": null,
+      "token_diff": 1,
+      "x_id": "c15-06",
+      "x_tokens": 2,
+      "y_tokens": 1
+    },
+    {
+      "aliases": [
+        "bootlace",
+        "lace",
+        "shoe lace"
+      ],
+      "ambiguity": "Low; it refers to a fastening cord for footwear.",
+      "audit": {
+        "id": "c15-06-y-02",
+        "missing_aliases": [
+          "bootlace",
+          "shoe lace",
+          "lace"
+        ],
+        "reason": "A familiar noun with a clear and accurate definition. It is not a synonym, alias, direct hypernym, or direct hyponym of sports shoe.",
+        "verdict": "pass"
+      },
+      "category": "スポーツ用品",
+      "clarity": "Clear and easy to understand.",
+      "concreteness": "Very high; a tangible object.",
+      "definition": "A cord threaded through holes in a shoe to fasten it.",
+      "dxy": 0.4044625759124756,
+      "eligible": false,
+      "excluded_reasons": [
+        "X_ineligible",
+        "token_difference"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "Very familiar to most people.",
+      "generation_rank": 2,
+      "id": "c15-06-y-02",
+      "name": "shoelace",
+      "pair_id": "c15-06-02",
+      "pos": "noun",
+      "rank": null,
+      "token_diff": 2,
+      "x_id": "c15-06",
+      "x_tokens": 2,
+      "y_tokens": 4
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Low in ordinary usage.",
+      "audit": {
+        "id": "c15-06-y-03",
+        "missing_aliases": [],
+        "reason": "A familiar noun with a clear, broadly accurate definition. It is not a synonym, alias, direct hypernym, or direct hyponym of sports shoe.",
+        "verdict": "pass"
+      },
+      "category": "スポーツ用品",
+      "clarity": "Clear and easy to understand.",
+      "concreteness": "Very high; a visible body part.",
+      "definition": "The part of the body at the end of the leg that supports standing and walking.",
+      "dxy": 0.43789803981781006,
+      "eligible": false,
+      "excluded_reasons": [
+        "X_ineligible"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "Very familiar to most people.",
+      "generation_rank": 3,
+      "id": "c15-06-y-03",
+      "name": "foot",
+      "pair_id": "c15-06-03",
+      "pos": "noun",
+      "rank": null,
+      "token_diff": 1,
+      "x_id": "c15-06",
+      "x_tokens": 2,
+      "y_tokens": 1
+    },
+    {
+      "aliases": [
+        "athletics track",
+        "track"
+      ],
+      "ambiguity": "Low; it usually means a course for running.",
+      "audit": {
+        "id": "c15-06-y-04",
+        "missing_aliases": [
+          "track"
+        ],
+        "reason": "A familiar noun with a clear and accurate definition. The listed alternate name is appropriate. It is not a synonym, alias, direct hypernym, or direct hyponym of sports shoe.",
+        "verdict": "pass"
+      },
+      "category": "スポーツ用品",
+      "clarity": "Clear and easy to understand.",
+      "concreteness": "High; a physical sports facility.",
+      "definition": "A marked surface designed for running races and training.",
+      "dxy": 0.5439303517341614,
+      "eligible": false,
+      "excluded_reasons": [
+        "X_ineligible"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "Familiar to most people.",
+      "generation_rank": 4,
+      "id": "c15-06-y-04",
+      "name": "running track",
+      "pair_id": "c15-06-04",
+      "pos": "noun",
+      "rank": null,
+      "token_diff": 0,
+      "x_id": "c15-06",
+      "x_tokens": 2,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [
+        "running machine"
+      ],
+      "ambiguity": "Low in a fitness context.",
+      "audit": {
+        "id": "c15-06-y-05",
+        "missing_aliases": [],
+        "reason": "A familiar noun with a clear and accurate definition. The listed alternate name is appropriate. It is not a synonym, alias, direct hypernym, or direct hyponym of sports shoe.",
+        "verdict": "pass"
+      },
+      "category": "スポーツ用品",
+      "clarity": "Clear and easy to understand.",
+      "concreteness": "Very high; a tangible exercise machine.",
+      "definition": "A machine with a moving belt used for walking or running in place.",
+      "dxy": 0.5068275928497314,
+      "eligible": false,
+      "excluded_reasons": [
+        "X_ineligible"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "Familiar to most people.",
+      "generation_rank": 5,
+      "id": "c15-06-y-05",
+      "name": "treadmill",
+      "pair_id": "c15-06-05",
+      "pos": "noun",
+      "rank": null,
+      "token_diff": 1,
+      "x_id": "c15-06",
+      "x_tokens": 2,
+      "y_tokens": 3
+    },
+    {
+      "aliases": [
+        "fitness center",
+        "fitness centre",
+        "gymnasium"
+      ],
+      "ambiguity": "Low; it usually refers to an exercise facility.",
+      "audit": {
+        "id": "c15-06-y-06",
+        "missing_aliases": [
+          "fitness center",
+          "fitness centre"
+        ],
+        "reason": "A familiar noun with a clear, broadly accurate definition. The listed alternate name is appropriate. It is not a synonym, alias, direct hypernym, or direct hyponym of sports shoe.",
+        "verdict": "pass"
+      },
+      "category": "スポーツ用品",
+      "clarity": "Clear and easy to understand.",
+      "concreteness": "High; a physical place.",
+      "definition": "A building or room equipped for exercise and indoor sports.",
+      "dxy": 0.5720993876457214,
+      "eligible": false,
+      "excluded_reasons": [
+        "X_ineligible"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "Very familiar to most people.",
+      "generation_rank": 6,
+      "id": "c15-06-y-06",
+      "name": "gym",
+      "pair_id": "c15-06-06",
+      "pos": "noun",
+      "rank": null,
+      "token_diff": 0,
+      "x_id": "c15-06",
+      "x_tokens": 2,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Low in a sports context.",
+      "audit": {
+        "id": "c15-06-y-07",
+        "missing_aliases": [],
+        "reason": "A familiar noun with a clear and accurate definition; about 42 kilometers is a reasonable approximation of the official distance. It is not a synonym, alias, direct hypernym, or direct hyponym of sports shoe.",
+        "verdict": "pass"
+      },
+      "category": "スポーツ用品",
+      "clarity": "Clear and easy to understand.",
+      "concreteness": "Moderate; it is an organized sporting event.",
+      "definition": "A long-distance running race with an official length of about 42 kilometers.",
+      "dxy": 0.629046618938446,
+      "eligible": false,
+      "excluded_reasons": [
+        "X_ineligible"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "Very familiar to most people.",
+      "generation_rank": 7,
+      "id": "c15-06-y-07",
+      "name": "marathon",
+      "pair_id": "c15-06-07",
+      "pos": "noun",
+      "rank": null,
+      "token_diff": 0,
+      "x_id": "c15-06",
+      "x_tokens": 2,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [
+        "hoops"
+      ],
+      "ambiguity": "Low; it commonly refers to the sport.",
+      "audit": {
+        "id": "c15-06-y-08",
+        "missing_aliases": [
+          "hoops"
+        ],
+        "reason": "A familiar noun with a clear and accurate definition of the sport. It is not a synonym, alias, direct hypernym, or direct hyponym of sports shoe.",
+        "verdict": "pass"
+      },
+      "category": "スポーツ用品",
+      "clarity": "Clear and easy to understand.",
+      "concreteness": "Moderate; it is a familiar sport.",
+      "definition": "A team sport in which players score by throwing a ball through a raised hoop.",
+      "dxy": 0.6430292129516602,
+      "eligible": false,
+      "excluded_reasons": [
+        "X_ineligible"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "Very familiar to most people.",
+      "generation_rank": 8,
+      "id": "c15-06-y-08",
+      "name": "basketball",
+      "pair_id": "c15-06-08",
+      "pos": "noun",
+      "rank": null,
+      "token_diff": 0,
+      "x_id": "c15-06",
+      "x_tokens": 2,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [
+        "football"
+      ],
+      "ambiguity": "Low; it refers to the ball used in soccer.",
+      "audit": {
+        "id": "c15-06-y-09",
+        "missing_aliases": [],
+        "reason": "A familiar noun with a clear and accurate definition. The listed alternate name is regionally variable but valid. It is not a synonym, alias, direct hypernym, or direct hyponym of sports shoe.",
+        "verdict": "pass"
+      },
+      "category": "スポーツ用品",
+      "clarity": "Clear and easy to understand.",
+      "concreteness": "Very high; a tangible sports object.",
+      "definition": "A round ball used to play soccer.",
+      "dxy": 0.5790126323699951,
+      "eligible": false,
+      "excluded_reasons": [
+        "X_ineligible"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "Very familiar to most people.",
+      "generation_rank": 9,
+      "id": "c15-06-y-09",
+      "name": "soccer ball",
+      "pair_id": "c15-06-09",
+      "pos": "noun",
+      "rank": null,
+      "token_diff": 1,
+      "x_id": "c15-06",
+      "x_tokens": 2,
+      "y_tokens": 3
+    },
+    {
+      "aliases": [
+        "tennis racquet"
+      ],
+      "ambiguity": "Low; it is equipment used in tennis.",
+      "audit": {
+        "id": "c15-06-y-10",
+        "missing_aliases": [
+          "tennis racquet"
+        ],
+        "reason": "A familiar noun with a clear and accurate definition. The listed spelling variant is appropriate. It is not a synonym, alias, direct hypernym, or direct hyponym of sports shoe.",
+        "verdict": "pass"
+      },
+      "category": "スポーツ用品",
+      "clarity": "Clear and easy to understand.",
+      "concreteness": "Very high; a tangible sports object.",
+      "definition": "A strung frame with a handle used to hit a tennis ball.",
+      "dxy": 0.652584969997406,
+      "eligible": false,
+      "excluded_reasons": [
+        "X_ineligible"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "Familiar to most people.",
+      "generation_rank": 10,
+      "id": "c15-06-y-10",
+      "name": "tennis racket",
+      "pair_id": "c15-06-10",
+      "pos": "noun",
+      "rank": null,
+      "token_diff": 1,
+      "x_id": "c15-06",
+      "x_tokens": 2,
+      "y_tokens": 3
+    },
+    {
+      "aliases": [
+        "bike",
+        "cycle"
+      ],
+      "ambiguity": "Low in everyday use.",
+      "audit": {
+        "id": "c15-06-y-11",
+        "missing_aliases": [
+          "cycle"
+        ],
+        "reason": "A familiar noun with a clear and accurate definition. The listed alternate name is appropriate. It is not a synonym, alias, direct hypernym, or direct hyponym of sports shoe.",
+        "verdict": "pass"
+      },
+      "category": "スポーツ用品",
+      "clarity": "Clear and easy to understand.",
+      "concreteness": "Very high; a tangible vehicle.",
+      "definition": "A two-wheeled vehicle propelled by pedals.",
+      "dxy": 0.6828787922859192,
+      "eligible": false,
+      "excluded_reasons": [
+        "X_ineligible"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "Very familiar to most people.",
+      "generation_rank": 11,
+      "id": "c15-06-y-11",
+      "name": "bicycle",
+      "pair_id": "c15-06-11",
+      "pos": "noun",
+      "rank": null,
+      "token_diff": 0,
+      "x_id": "c15-06",
+      "x_tokens": 2,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Moderate; helmets are made for different activities.",
+      "audit": {
+        "id": "c15-06-y-12",
+        "missing_aliases": [],
+        "reason": "A familiar noun with a clear, broadly accurate definition. Its ambiguity across activities is acknowledged. It is not a synonym, alias, direct hypernym, or direct hyponym of sports shoe.",
+        "verdict": "pass"
+      },
+      "category": "スポーツ用品",
+      "clarity": "Clear and easy to understand.",
+      "concreteness": "Very high; a tangible protective item.",
+      "definition": "A hard protective covering worn on the head.",
+      "dxy": 0.5219797492027283,
+      "eligible": false,
+      "excluded_reasons": [
+        "X_ineligible"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "Very familiar to most people.",
+      "generation_rank": 12,
+      "id": "c15-06-y-12",
+      "name": "helmet",
+      "pair_id": "c15-06-12",
+      "pos": "noun",
+      "rank": null,
+      "token_diff": 0,
+      "x_id": "c15-06",
+      "x_tokens": 2,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [
+        "sports shirt"
+      ],
+      "ambiguity": "Moderate; the word has other meanings outside sports.",
+      "audit": {
+        "id": "c15-06-y-13",
+        "missing_aliases": [],
+        "reason": "A familiar noun with a clear definition in the stated sports context. The listed alternate name is appropriate. It is not a synonym, alias, direct hypernym, or direct hyponym of sports shoe.",
+        "verdict": "pass"
+      },
+      "category": "スポーツ用品",
+      "clarity": "Clear in a sports context.",
+      "concreteness": "Very high; a tangible garment.",
+      "definition": "A shirt worn by a player as part of a sports uniform.",
+      "dxy": 0.6263646483421326,
+      "eligible": false,
+      "excluded_reasons": [
+        "X_ineligible"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "Familiar to most people.",
+      "generation_rank": 13,
+      "id": "c15-06-y-13",
+      "name": "jersey",
+      "pair_id": "c15-06-13",
+      "pos": "noun",
+      "rank": null,
+      "token_diff": 0,
+      "x_id": "c15-06",
+      "x_tokens": 2,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [
+        "drinking bottle",
+        "sports bottle"
+      ],
+      "ambiguity": "Low; it refers to a container for water.",
+      "audit": {
+        "id": "c15-06-y-14",
+        "missing_aliases": [
+          "drinking bottle",
+          "sports bottle"
+        ],
+        "reason": "A familiar noun with a clear and accurate definition. It is not a synonym, alias, direct hypernym, or direct hyponym of sports shoe.",
+        "verdict": "pass"
+      },
+      "category": "スポーツ用品",
+      "clarity": "Clear and easy to understand.",
+      "concreteness": "Very high; a tangible object.",
+      "definition": "A portable container used for carrying drinking water.",
+      "dxy": 0.5761066675186157,
+      "eligible": false,
+      "excluded_reasons": [
+        "X_ineligible"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "Very familiar to most people.",
+      "generation_rank": 14,
+      "id": "c15-06-y-14",
+      "name": "water bottle",
+      "pair_id": "c15-06-14",
+      "pos": "noun",
+      "rank": null,
+      "token_diff": 0,
+      "x_id": "c15-06",
+      "x_tokens": 2,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [
+        "knapsack",
+        "rucksack"
+      ],
+      "ambiguity": "Low in everyday use.",
+      "audit": {
+        "id": "c15-06-y-15",
+        "missing_aliases": [
+          "knapsack"
+        ],
+        "reason": "A familiar noun with a clear and accurate definition. The listed alternate name is appropriate. It is not a synonym, alias, direct hypernym, or direct hyponym of sports shoe.",
+        "verdict": "pass"
+      },
+      "category": "スポーツ用品",
+      "clarity": "Clear and easy to understand.",
+      "concreteness": "Very high; a tangible object.",
+      "definition": "A bag carried on the back with shoulder straps.",
+      "dxy": 0.7183059453964233,
+      "eligible": false,
+      "excluded_reasons": [
+        "X_ineligible"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "Very familiar to most people.",
+      "generation_rank": 15,
+      "id": "c15-06-y-15",
+      "name": "backpack",
+      "pair_id": "c15-06-15",
+      "pos": "noun",
+      "rank": null,
+      "token_diff": 0,
+      "x_id": "c15-06",
+      "x_tokens": 2,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Low; it refers to a timer for measuring durations.",
+      "audit": {
+        "id": "c15-06-y-16",
+        "missing_aliases": [],
+        "reason": "A familiar noun with a clear and accurate definition. It is not a synonym, alias, direct hypernym, or direct hyponym of sports shoe.",
+        "verdict": "pass"
+      },
+      "category": "スポーツ用品",
+      "clarity": "Clear and easy to understand.",
+      "concreteness": "Very high; a tangible device.",
+      "definition": "A handheld timepiece used to measure elapsed time.",
+      "dxy": 0.6366289854049683,
+      "eligible": false,
+      "excluded_reasons": [
+        "X_ineligible"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "Familiar to most people.",
+      "generation_rank": 16,
+      "id": "c15-06-y-16",
+      "name": "stopwatch",
+      "pair_id": "c15-06-16",
+      "pos": "noun",
+      "rank": null,
+      "token_diff": 0,
+      "x_id": "c15-06",
+      "x_tokens": 2,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [
+        "exercise mat"
+      ],
+      "ambiguity": "Low; it is a mat used for exercise.",
+      "audit": {
+        "id": "c15-06-y-17",
+        "missing_aliases": [
+          "exercise mat"
+        ],
+        "reason": "A familiar noun with a clear and accurate definition. It is not a synonym, alias, direct hypernym, or direct hyponym of sports shoe.",
+        "verdict": "pass"
+      },
+      "category": "スポーツ用品",
+      "clarity": "Clear and easy to understand.",
+      "concreteness": "Very high; a tangible object.",
+      "definition": "A padded mat used as a surface for yoga and floor exercises.",
+      "dxy": 0.49195921421051025,
+      "eligible": false,
+      "excluded_reasons": [
+        "X_ineligible"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "Familiar to many people.",
+      "generation_rank": 17,
+      "id": "c15-06-y-17",
+      "name": "yoga mat",
+      "pair_id": "c15-06-17",
+      "pos": "noun",
+      "rank": null,
+      "token_diff": 1,
+      "x_id": "c15-06",
+      "x_tokens": 2,
+      "y_tokens": 3
+    },
+    {
+      "aliases": [
+        "pool"
+      ],
+      "ambiguity": "Moderate; the word pool has other meanings.",
+      "audit": {
+        "id": "c15-06-y-18",
+        "missing_aliases": [],
+        "reason": "A familiar noun with a clear and accurate definition. The listed alternate name is appropriate in context. It is not a synonym, alias, direct hypernym, or direct hyponym of sports shoe.",
+        "verdict": "pass"
+      },
+      "category": "スポーツ用品",
+      "clarity": "Clear in a sports context.",
+      "concreteness": "High; a physical place or facility.",
+      "definition": "A constructed basin filled with water for swimming.",
+      "dxy": 0.8699392080307007,
+      "eligible": false,
+      "excluded_reasons": [
+        "X_ineligible"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "Very familiar to most people.",
+      "generation_rank": 18,
+      "id": "c15-06-y-18",
+      "name": "swimming pool",
+      "pair_id": "c15-06-18",
+      "pos": "noun",
+      "rank": null,
+      "token_diff": 1,
+      "x_id": "c15-06",
+      "x_tokens": 2,
+      "y_tokens": 3
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Low; it refers to a wheeled riding board.",
+      "audit": {
+        "id": "c15-06-y-19",
+        "missing_aliases": [],
+        "reason": "A familiar noun with a clear, broadly accurate definition. It is not a synonym, alias, direct hypernym, or direct hyponym of sports shoe.",
+        "verdict": "pass"
+      },
+      "category": "スポーツ用品",
+      "clarity": "Clear and easy to understand.",
+      "concreteness": "Very high; a tangible sports object.",
+      "definition": "A short board with wheels that a person rides while standing.",
+      "dxy": 0.7009350657463074,
+      "eligible": false,
+      "excluded_reasons": [
+        "X_ineligible"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "Very familiar to most people.",
+      "generation_rank": 19,
+      "id": "c15-06-y-19",
+      "name": "skateboard",
+      "pair_id": "c15-06-19",
+      "pos": "noun",
+      "rank": null,
+      "token_diff": 1,
+      "x_id": "c15-06",
+      "x_tokens": 2,
+      "y_tokens": 3
+    },
+    {
+      "aliases": [
+        "sun cream",
+        "sun lotion",
+        "sunblock"
+      ],
+      "ambiguity": "Low; it is a skin product used for sun protection.",
+      "audit": {
+        "id": "c15-06-y-20",
+        "missing_aliases": [
+          "sun cream",
+          "sun lotion"
+        ],
+        "reason": "A familiar noun, but the definition is too restrictive: sunscreen also comes in forms such as sprays and sticks, not just lotions or creams. It is not a synonym, alias, direct hypernym, or direct hyponym of sports shoe.",
+        "verdict": "fail"
+      },
+      "category": "スポーツ用品",
+      "clarity": "Clear and easy to understand.",
+      "concreteness": "High; a tangible personal-care product.",
+      "definition": "A lotion or cream applied to the skin to reduce sun exposure.",
+      "dxy": 0.5679197311401367,
+      "eligible": false,
+      "excluded_reasons": [
+        "concept_audit_fail",
+        "X_ineligible"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "Very familiar to most people.",
+      "generation_rank": 20,
+      "id": "c15-06-y-20",
+      "name": "sunscreen",
+      "pair_id": "c15-06-20",
+      "pos": "noun",
+      "rank": null,
+      "token_diff": 0,
+      "x_id": "c15-06",
+      "x_tokens": 2,
+      "y_tokens": 2
+    }
+  ]
+}

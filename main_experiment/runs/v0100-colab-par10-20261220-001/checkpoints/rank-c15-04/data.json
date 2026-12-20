@@ -1,0 +1,709 @@
+{
+  "models": {
+    "api": {
+      "model": "gpt-6-luna",
+      "reasoning_effort": "medium",
+      "temperature": null
+    },
+    "embedding": {
+      "id": "sentence-transformers/all-mpnet-base-v2",
+      "revision": "e8c3b32edf5434bc2275fc9bab85f82640a19130"
+    },
+    "models": {
+      "0.5B": {
+        "hidden_size": 896,
+        "id": "Qwen/Qwen2.5-0.5B-Instruct",
+        "layers": 24,
+        "revision": "7ae557604adf67be50417f59c2c2f167def9a775"
+      },
+      "1.5B": {
+        "id": "Qwen/Qwen2.5-1.5B-Instruct",
+        "revision": null
+      },
+      "3B": {
+        "id": "Qwen/Qwen2.5-3B-Instruct",
+        "revision": null
+      },
+      "7B": {
+        "id": "Qwen/Qwen2.5-7B-Instruct",
+        "revision": null
+      }
+    },
+    "primary": "0.5B"
+  },
+  "x": {
+    "aliases": [
+      "sports helmet"
+    ],
+    "ambiguity": "Low in a sports context.",
+    "audit": {
+      "id": "c15-04",
+      "missing_aliases": [],
+      "reason": "“Helmet” is a familiar noun, and the definition is clear and accurate for the sports-protection sense. “Sports helmet” is an appropriate alternate name.",
+      "verdict": "pass"
+    },
+    "category": "スポーツ用品",
+    "clarity": "Very clear in meaning.",
+    "concreteness": "Very high; a tangible object.",
+    "definition": "A hard protective covering worn on the head during sports.",
+    "excluded_reasons": [],
+    "familiarity": "Very familiar from many sports.",
+    "generation_rank": 4,
+    "id": "c15-04",
+    "name": "helmet",
+    "pos": "noun"
+  },
+  "y_candidates": [
+    {
+      "aliases": [
+        "knee protector",
+        "kneepad"
+      ],
+      "ambiguity": "Low; the protective item is clear.",
+      "audit": {
+        "id": "c15-04-y-01",
+        "missing_aliases": [
+          "knee protector"
+        ],
+        "reason": "A familiar noun with a clear, accurate definition. It is not a synonym, alias, or direct hypernym or hyponym of the helmet concept.",
+        "verdict": "pass"
+      },
+      "category": "スポーツ用品",
+      "clarity": "Clear in meaning.",
+      "concreteness": "Very high; a tangible piece of equipment.",
+      "definition": "A padded covering worn over the knee to protect it during activity.",
+      "dxy": 0.24157220125198364,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Common in sports and work settings.",
+      "generation_rank": 1,
+      "id": "c15-04-y-01",
+      "name": "knee pad",
+      "pair_id": "c15-04-01",
+      "pos": "noun",
+      "rank": 15,
+      "token_diff": 1,
+      "x_id": "c15-04",
+      "x_tokens": 2,
+      "y_tokens": 3
+    },
+    {
+      "aliases": [
+        "gumshield",
+        "mouth protector",
+        "mouthpiece"
+      ],
+      "ambiguity": "Low in a sports context.",
+      "audit": {
+        "id": "c15-04-y-02",
+        "missing_aliases": [
+          "mouthpiece",
+          "gumshield"
+        ],
+        "reason": "A familiar noun with a clear, accurate definition. It is distinct from the helmet concept and has the same part of speech.",
+        "verdict": "pass"
+      },
+      "category": "スポーツ用品",
+      "clarity": "Clear in meaning.",
+      "concreteness": "Very high; a tangible object.",
+      "definition": "A molded piece worn over the teeth to protect the mouth during sports.",
+      "dxy": 0.2590034008026123,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Familiar from contact sports.",
+      "generation_rank": 2,
+      "id": "c15-04-y-02",
+      "name": "mouthguard",
+      "pair_id": "c15-04-02",
+      "pos": "noun",
+      "rank": 12,
+      "token_diff": 0,
+      "x_id": "c15-04",
+      "x_tokens": 2,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [
+        "shin pad"
+      ],
+      "ambiguity": "Low in a sports context.",
+      "audit": {
+        "id": "c15-04-y-03",
+        "missing_aliases": [],
+        "reason": "A familiar noun with a clear, accurate sports definition. It is distinct from the helmet concept and has the same part of speech.",
+        "verdict": "pass"
+      },
+      "category": "スポーツ用品",
+      "clarity": "Clear in meaning.",
+      "concreteness": "Very high; a tangible object.",
+      "definition": "A protective covering worn over the shin during sports.",
+      "dxy": 0.18691468238830566,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Familiar from soccer and other sports.",
+      "generation_rank": 3,
+      "id": "c15-04-y-03",
+      "name": "shin guard",
+      "pair_id": "c15-04-03",
+      "pos": "noun",
+      "rank": 16,
+      "token_diff": 1,
+      "x_id": "c15-04",
+      "x_tokens": 2,
+      "y_tokens": 3
+    },
+    {
+      "aliases": [
+        "shoulder pads"
+      ],
+      "ambiguity": "Low in a sports context.",
+      "audit": {
+        "id": "c15-04-y-04",
+        "missing_aliases": [],
+        "reason": "A familiar noun with a clear, accurate definition. The plural alias is appropriate; the concept is distinct from the helmet concept.",
+        "verdict": "pass"
+      },
+      "category": "スポーツ用品",
+      "clarity": "Clear in meaning.",
+      "concreteness": "Very high; a tangible piece of equipment.",
+      "definition": "A padded piece of equipment worn to protect the shoulders during sports.",
+      "dxy": 0.15131425857543945,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Familiar from football and hockey.",
+      "generation_rank": 4,
+      "id": "c15-04-y-04",
+      "name": "shoulder pad",
+      "pair_id": "c15-04-04",
+      "pos": "noun",
+      "rank": 17,
+      "token_diff": 1,
+      "x_id": "c15-04",
+      "x_tokens": 2,
+      "y_tokens": 3
+    },
+    {
+      "aliases": [
+        "life vest",
+        "personal flotation device",
+        "PFD"
+      ],
+      "ambiguity": "Low; its safety purpose is clear.",
+      "audit": {
+        "id": "c15-04-y-05",
+        "missing_aliases": [
+          "personal flotation device",
+          "PFD"
+        ],
+        "reason": "A familiar noun with a clear, accurate definition. It is distinct from the helmet concept and has the same part of speech.",
+        "verdict": "pass"
+      },
+      "category": "スポーツ用品",
+      "clarity": "Clear in meaning.",
+      "concreteness": "Very high; a tangible garment.",
+      "definition": "A buoyant garment worn to help keep a person afloat in water.",
+      "dxy": 0.42785871028900146,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Very familiar around boats and swimming areas.",
+      "generation_rank": 5,
+      "id": "c15-04-y-05",
+      "name": "life jacket",
+      "pair_id": "c15-04-05",
+      "pos": "noun",
+      "rank": 10,
+      "token_diff": 0,
+      "x_id": "c15-04",
+      "x_tokens": 2,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [
+        "protective goggles",
+        "swimming goggles"
+      ],
+      "ambiguity": "Low in a sports context.",
+      "audit": {
+        "id": "c15-04-y-06",
+        "missing_aliases": [
+          "swimming goggles"
+        ],
+        "reason": "A familiar noun with a clear definition of protective eyewear. It is distinct from the helmet concept and has the same part of speech.",
+        "verdict": "pass"
+      },
+      "category": "スポーツ用品",
+      "clarity": "Clear in meaning.",
+      "concreteness": "Very high; a tangible object.",
+      "definition": "Protective eyewear that fits closely around the eyes.",
+      "dxy": 0.3421117067337036,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Very familiar from swimming and other activities.",
+      "generation_rank": 6,
+      "id": "c15-04-y-06",
+      "name": "goggles",
+      "pair_id": "c15-04-06",
+      "pos": "noun",
+      "rank": 11,
+      "token_diff": 0,
+      "x_id": "c15-04",
+      "x_tokens": 2,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Low in a sports context.",
+      "audit": {
+        "id": "c15-04-y-07",
+        "missing_aliases": [],
+        "reason": "A familiar noun with a clear, accurate definition of a conventional whistle. It is distinct from the helmet concept and has the same part of speech.",
+        "verdict": "pass"
+      },
+      "category": "スポーツ用品",
+      "clarity": "Clear in meaning.",
+      "concreteness": "Very high; a tangible object.",
+      "definition": "A small device that makes a sharp sound when air is blown through it.",
+      "dxy": 0.5876555442810059,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": true,
+      "familiarity": "Very familiar from games and officiating.",
+      "generation_rank": 7,
+      "id": "c15-04-y-07",
+      "name": "whistle",
+      "pair_id": "c15-04-07",
+      "pos": "noun",
+      "rank": 5,
+      "token_diff": 0,
+      "x_id": "c15-04",
+      "x_tokens": 2,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [
+        "cleated shoe",
+        "football boot",
+        "soccer cleat"
+      ],
+      "ambiguity": "Moderate; the word has other meanings.",
+      "audit": {
+        "id": "c15-04-y-08",
+        "missing_aliases": [
+          "football boot",
+          "soccer cleat"
+        ],
+        "reason": "A familiar noun in sports contexts. The definition accurately describes the footwear sense, though the word has other senses; it is distinct from the helmet concept.",
+        "verdict": "pass"
+      },
+      "category": "スポーツ用品",
+      "clarity": "Clear when used in a sports context.",
+      "concreteness": "Very high; a tangible item of footwear.",
+      "definition": "A sports shoe with projecting studs on its sole for traction.",
+      "dxy": 0.5003758668899536,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Familiar from field sports.",
+      "generation_rank": 8,
+      "id": "c15-04-y-08",
+      "name": "cleat",
+      "pair_id": "c15-04-08",
+      "pos": "noun",
+      "rank": 7,
+      "token_diff": 0,
+      "x_id": "c15-04",
+      "x_tokens": 2,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [
+        "baseball mitt"
+      ],
+      "ambiguity": "Low in a sports context.",
+      "audit": {
+        "id": "c15-04-y-09",
+        "missing_aliases": [],
+        "reason": "A familiar noun with a clear, accurate definition. The supplied baseball mitt alias is appropriate; the concept is distinct from the helmet concept.",
+        "verdict": "pass"
+      },
+      "category": "スポーツ用品",
+      "clarity": "Clear in meaning.",
+      "concreteness": "Very high; a tangible piece of equipment.",
+      "definition": "A padded glove used to catch a baseball.",
+      "dxy": 0.463043212890625,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Very familiar from baseball.",
+      "generation_rank": 9,
+      "id": "c15-04-y-09",
+      "name": "baseball glove",
+      "pair_id": "c15-04-09",
+      "pos": "noun",
+      "rank": 14,
+      "token_diff": 1,
+      "x_id": "c15-04",
+      "x_tokens": 2,
+      "y_tokens": 3
+    },
+    {
+      "aliases": [
+        "tennis racquet"
+      ],
+      "ambiguity": "Low in a sports context.",
+      "audit": {
+        "id": "c15-04-y-10",
+        "missing_aliases": [],
+        "reason": "A familiar noun with a clear, accurate definition. The supplied racquet spelling is an appropriate alternate form; the concept is distinct from the helmet concept.",
+        "verdict": "pass"
+      },
+      "category": "スポーツ用品",
+      "clarity": "Clear in meaning.",
+      "concreteness": "Very high; a tangible piece of equipment.",
+      "definition": "A lightweight frame with strings used to hit a tennis ball.",
+      "dxy": 0.5154945850372314,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Very familiar from tennis.",
+      "generation_rank": 10,
+      "id": "c15-04-y-10",
+      "name": "tennis racket",
+      "pair_id": "c15-04-10",
+      "pos": "noun",
+      "rank": 13,
+      "token_diff": 1,
+      "x_id": "c15-04",
+      "x_tokens": 2,
+      "y_tokens": 3
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Moderate; it can also refer to the sport.",
+      "audit": {
+        "id": "c15-04-y-11",
+        "missing_aliases": [],
+        "reason": "A very familiar noun. The definition clearly specifies the ball sense despite the sport sense of the word; it is distinct from the helmet concept.",
+        "verdict": "pass"
+      },
+      "category": "スポーツ用品",
+      "clarity": "Clear with the object sense specified.",
+      "concreteness": "Very high when referring to the ball.",
+      "definition": "An inflated ball used to play the game of basketball.",
+      "dxy": 0.5407994985580444,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Extremely familiar from sports and school.",
+      "generation_rank": 11,
+      "id": "c15-04-y-11",
+      "name": "basketball",
+      "pair_id": "c15-04-11",
+      "pos": "noun",
+      "rank": 6,
+      "token_diff": 0,
+      "x_id": "c15-04",
+      "x_tokens": 2,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [
+        "goal netting",
+        "soccer net"
+      ],
+      "ambiguity": "Low in a sports context.",
+      "audit": {
+        "id": "c15-04-y-12",
+        "missing_aliases": [
+          "soccer net"
+        ],
+        "reason": "A familiar noun with a clear, accurate definition. It is distinct from the helmet concept and has the same part of speech.",
+        "verdict": "pass"
+      },
+      "category": "スポーツ用品",
+      "clarity": "Clear in meaning.",
+      "concreteness": "High; a tangible sports fixture.",
+      "definition": "A mesh attached to a goal to catch or stop a ball.",
+      "dxy": 0.46784377098083496,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Familiar from soccer and hockey.",
+      "generation_rank": 12,
+      "id": "c15-04-y-12",
+      "name": "goal net",
+      "pair_id": "c15-04-12",
+      "pos": "noun",
+      "rank": 8,
+      "token_diff": 0,
+      "x_id": "c15-04",
+      "x_tokens": 2,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [
+        "stop watch"
+      ],
+      "ambiguity": "Low; its function is clear.",
+      "audit": {
+        "id": "c15-04-y-13",
+        "missing_aliases": [
+          "stop watch"
+        ],
+        "reason": "A familiar noun with a clear, accurate definition. It is distinct from the helmet concept and has the same part of speech.",
+        "verdict": "pass"
+      },
+      "category": "スポーツ用品",
+      "clarity": "Clear in meaning.",
+      "concreteness": "Very high; a tangible device.",
+      "definition": "A handheld timepiece used to measure elapsed time.",
+      "dxy": 0.6611279845237732,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": true,
+      "familiarity": "Familiar from races and timed activities.",
+      "generation_rank": 13,
+      "id": "c15-04-y-13",
+      "name": "stopwatch",
+      "pair_id": "c15-04-13",
+      "pos": "noun",
+      "rank": 1,
+      "token_diff": 0,
+      "x_id": "c15-04",
+      "x_tokens": 2,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [
+        "starting blocks"
+      ],
+      "ambiguity": "Low in track and field.",
+      "audit": {
+        "id": "c15-04-y-14",
+        "missing_aliases": [],
+        "reason": "A familiar noun in track and field. The definition is clear and accurate for an individual starting block; the concept is distinct from the helmet concept.",
+        "verdict": "pass"
+      },
+      "category": "スポーツ用品",
+      "clarity": "Clear in meaning.",
+      "concreteness": "Very high; a tangible piece of equipment.",
+      "definition": "A footrest used by a sprinter at the start of a race.",
+      "dxy": 0.4584352970123291,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Familiar from sprint events.",
+      "generation_rank": 14,
+      "id": "c15-04-y-14",
+      "name": "starting block",
+      "pair_id": "c15-04-14",
+      "pos": "noun",
+      "rank": 9,
+      "token_diff": 0,
+      "x_id": "c15-04",
+      "x_tokens": 2,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Low; the object is readily identifiable.",
+      "audit": {
+        "id": "c15-04-y-15",
+        "missing_aliases": [],
+        "reason": "A very familiar noun with a clear, accurate definition. It is distinct from the helmet concept and has the same part of speech.",
+        "verdict": "pass"
+      },
+      "category": "スポーツ用品",
+      "clarity": "Clear in meaning.",
+      "concreteness": "Very high; a tangible object.",
+      "definition": "A short board mounted on wheels that a person rides while standing.",
+      "dxy": 0.7478100061416626,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": true,
+      "familiarity": "Very familiar from recreation and sport.",
+      "generation_rank": 15,
+      "id": "c15-04-y-15",
+      "name": "skateboard",
+      "pair_id": "c15-04-15",
+      "pos": "noun",
+      "rank": 3,
+      "token_diff": 1,
+      "x_id": "c15-04",
+      "x_tokens": 2,
+      "y_tokens": 3
+    },
+    {
+      "aliases": [
+        "drinking bottle"
+      ],
+      "ambiguity": "Low; its everyday function is clear.",
+      "audit": {
+        "id": "c15-04-y-16",
+        "missing_aliases": [],
+        "reason": "A very familiar noun with a clear, accurate definition. The supplied drinking bottle alias is appropriate; the concept is distinct from the helmet concept.",
+        "verdict": "pass"
+      },
+      "category": "スポーツ用品",
+      "clarity": "Clear in meaning.",
+      "concreteness": "Very high; a tangible container.",
+      "definition": "A portable container used for carrying drinking water.",
+      "dxy": 0.6202436685562134,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": true,
+      "familiarity": "Extremely familiar in sports and daily life.",
+      "generation_rank": 16,
+      "id": "c15-04-y-16",
+      "name": "water bottle",
+      "pair_id": "c15-04-16",
+      "pos": "noun",
+      "rank": 2,
+      "token_diff": 0,
+      "x_id": "c15-04",
+      "x_tokens": 2,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [
+        "trophy cup"
+      ],
+      "ambiguity": "Low in a competition context.",
+      "audit": {
+        "id": "c15-04-y-17",
+        "missing_aliases": [
+          "trophy cup"
+        ],
+        "reason": "The noun is familiar, but the definition is too broad: many prizes mark an achievement without being trophies. It does not clearly define the physical award sense implied by the concept, though it is distinct from the helmet concept.",
+        "verdict": "fail"
+      },
+      "category": "スポーツ用品",
+      "clarity": "Clear in meaning.",
+      "concreteness": "High; it is usually a physical award.",
+      "definition": "A prize given to mark a victory or achievement.",
+      "dxy": 0.604388415813446,
+      "eligible": false,
+      "excluded_reasons": [
+        "concept_audit_fail"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "Very familiar from competitions.",
+      "generation_rank": 17,
+      "id": "c15-04-y-17",
+      "name": "trophy",
+      "pair_id": "c15-04-17",
+      "pos": "noun",
+      "rank": null,
+      "token_diff": 0,
+      "x_id": "c15-04",
+      "x_tokens": 2,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [
+        "first-aid box",
+        "first aid kit"
+      ],
+      "ambiguity": "Low; its purpose is clear.",
+      "audit": {
+        "id": "c15-04-y-18",
+        "missing_aliases": [
+          "first-aid box"
+        ],
+        "reason": "A familiar noun with a clear, accurate definition. The supplied spelling variant is appropriate; the concept is distinct from the helmet concept.",
+        "verdict": "pass"
+      },
+      "category": "スポーツ用品",
+      "clarity": "Clear in meaning.",
+      "concreteness": "Very high; a tangible container and its contents.",
+      "definition": "A container holding basic supplies for treating minor injuries.",
+      "dxy": 0.683556079864502,
+      "eligible": false,
+      "excluded_reasons": [
+        "token_difference"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "Familiar from schools, workplaces, and sports venues.",
+      "generation_rank": 18,
+      "id": "c15-04-y-18",
+      "name": "first-aid kit",
+      "pair_id": "c15-04-18",
+      "pos": "noun",
+      "rank": null,
+      "token_diff": 2,
+      "x_id": "c15-04",
+      "x_tokens": 2,
+      "y_tokens": 4
+    },
+    {
+      "aliases": [
+        "bike pump"
+      ],
+      "ambiguity": "Low; its function is clear.",
+      "audit": {
+        "id": "c15-04-y-19",
+        "missing_aliases": [],
+        "reason": "A familiar noun with a clear, accurate definition. The supplied bike pump alias is appropriate; the concept is distinct from the helmet concept.",
+        "verdict": "pass"
+      },
+      "category": "スポーツ用品",
+      "clarity": "Clear in meaning.",
+      "concreteness": "Very high; a tangible tool.",
+      "definition": "A device used to force air into a bicycle tire.",
+      "dxy": 0.6547619104385376,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": true,
+      "familiarity": "Familiar to cyclists.",
+      "generation_rank": 19,
+      "id": "c15-04-y-19",
+      "name": "bicycle pump",
+      "pair_id": "c15-04-19",
+      "pos": "noun",
+      "rank": 4,
+      "token_diff": 1,
+      "x_id": "c15-04",
+      "x_tokens": 2,
+      "y_tokens": 3
+    },
+    {
+      "aliases": [
+        "gym mat"
+      ],
+      "ambiguity": "Low in a sports context.",
+      "audit": {
+        "id": "c15-04-y-20",
+        "missing_aliases": [],
+        "reason": "A familiar noun with a clear, accurate sports definition. The supplied gym mat alias is appropriate; the concept is distinct from the helmet concept.",
+        "verdict": "pass"
+      },
+      "category": "スポーツ用品",
+      "clarity": "Clear in meaning.",
+      "concreteness": "Very high; a tangible piece of equipment.",
+      "definition": "A padded floor covering used for practicing gymnastics.",
+      "dxy": 0.41726112365722656,
+      "eligible": false,
+      "excluded_reasons": [
+        "token_difference"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "Familiar from gyms and school classes.",
+      "generation_rank": 20,
+      "id": "c15-04-y-20",
+      "name": "gymnastics mat",
+      "pair_id": "c15-04-20",
+      "pos": "noun",
+      "rank": null,
+      "token_diff": 3,
+      "x_id": "c15-04",
+      "x_tokens": 2,
+      "y_tokens": 5
+    }
+  ]
+}

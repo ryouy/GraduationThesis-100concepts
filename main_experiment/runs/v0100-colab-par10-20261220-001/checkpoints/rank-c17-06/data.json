@@ -1,0 +1,688 @@
+{
+  "models": {
+    "api": {
+      "model": "gpt-6-luna",
+      "reasoning_effort": "medium",
+      "temperature": null
+    },
+    "embedding": {
+      "id": "sentence-transformers/all-mpnet-base-v2",
+      "revision": "e8c3b32edf5434bc2275fc9bab85f82640a19130"
+    },
+    "models": {
+      "0.5B": {
+        "hidden_size": 896,
+        "id": "Qwen/Qwen2.5-0.5B-Instruct",
+        "layers": 24,
+        "revision": "7ae557604adf67be50417f59c2c2f167def9a775"
+      },
+      "1.5B": {
+        "id": "Qwen/Qwen2.5-1.5B-Instruct",
+        "revision": null
+      },
+      "3B": {
+        "id": "Qwen/Qwen2.5-3B-Instruct",
+        "revision": null
+      },
+      "7B": {
+        "id": "Qwen/Qwen2.5-7B-Instruct",
+        "revision": null
+      }
+    },
+    "primary": "0.5B"
+  },
+  "x": {
+    "aliases": [],
+    "ambiguity": "Low; usually refers to a natural water feature.",
+    "audit": {
+      "id": "c17-06",
+      "missing_aliases": [],
+      "reason": "Common, clear noun. The definition describes a typical lake; “large” is a conventional but imprecise size distinction, since smaller bodies may also be called lakes.",
+      "verdict": "pass"
+    },
+    "category": "自然地形",
+    "clarity": "Very clear.",
+    "concreteness": "Very concrete and visible.",
+    "definition": "A lake is a large body of water surrounded by land.",
+    "excluded_reasons": [],
+    "familiarity": "Very familiar.",
+    "generation_rank": 6,
+    "id": "c17-06",
+    "name": "lake",
+    "pos": "noun"
+  },
+  "y_candidates": [
+    {
+      "aliases": [],
+      "ambiguity": "Low; usually refers to a flowing natural watercourse.",
+      "audit": {
+        "id": "c17-06-y-01",
+        "missing_aliases": [],
+        "reason": "A familiar noun, clearly and accurately defined. It is not a synonym, alias, or direct hypernym or hyponym of lake.",
+        "verdict": "pass"
+      },
+      "category": "自然地形",
+      "clarity": "Very clear.",
+      "concreteness": "Very concrete and visible.",
+      "definition": "A river is a large natural stream of water that flows across land.",
+      "dxy": 0.5186612606048584,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Very familiar.",
+      "generation_rank": 1,
+      "id": "c17-06-y-01",
+      "name": "river",
+      "pair_id": "c17-06-01",
+      "pos": "noun",
+      "rank": 7,
+      "token_diff": 0,
+      "x_id": "c17-06",
+      "x_tokens": 1,
+      "y_tokens": 1
+    },
+    {
+      "aliases": [
+        "pool"
+      ],
+      "ambiguity": "Low; usually refers to a small inland body of water.",
+      "audit": {
+        "id": "c17-06-y-02",
+        "missing_aliases": [
+          "pool"
+        ],
+        "reason": "A familiar noun with a clear, broadly accurate definition. Pool can be an alternate name in common use; it is not a synonym, alias, or direct hypernym or hyponym of lake.",
+        "verdict": "pass"
+      },
+      "category": "自然地形",
+      "clarity": "Very clear.",
+      "concreteness": "Very concrete and visible.",
+      "definition": "A pond is a small body of still water surrounded by land.",
+      "dxy": 0.3171918988227844,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Very familiar.",
+      "generation_rank": 2,
+      "id": "c17-06-y-02",
+      "name": "pond",
+      "pair_id": "c17-06-02",
+      "pos": "noun",
+      "rank": 11,
+      "token_diff": 0,
+      "x_id": "c17-06",
+      "x_tokens": 1,
+      "y_tokens": 1
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Low; usually refers to a major expanse of salt water.",
+      "audit": {
+        "id": "c17-06-y-03",
+        "missing_aliases": [],
+        "reason": "A familiar noun, clearly and accurately defined. It is not a synonym, alias, or direct hypernym or hyponym of lake.",
+        "verdict": "pass"
+      },
+      "category": "自然地形",
+      "clarity": "Very clear.",
+      "concreteness": "Very concrete and visible.",
+      "definition": "An ocean is one of the vast bodies of salt water that cover much of Earth.",
+      "dxy": 0.516549825668335,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Very familiar.",
+      "generation_rank": 3,
+      "id": "c17-06-y-03",
+      "name": "ocean",
+      "pair_id": "c17-06-03",
+      "pos": "noun",
+      "rank": 15,
+      "token_diff": 1,
+      "x_id": "c17-06",
+      "x_tokens": 1,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Low; usually refers to a large body of salt water.",
+      "audit": {
+        "id": "c17-06-y-04",
+        "missing_aliases": [],
+        "reason": "A familiar noun with a clear, generally accurate definition. It is not a synonym, alias, or direct hypernym or hyponym of lake.",
+        "verdict": "pass"
+      },
+      "category": "自然地形",
+      "clarity": "Very clear.",
+      "concreteness": "Very concrete and visible.",
+      "definition": "A sea is a large area of salt water that is often partly enclosed by land.",
+      "dxy": 0.42210060358047485,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Very familiar.",
+      "generation_rank": 4,
+      "id": "c17-06-y-04",
+      "name": "sea",
+      "pair_id": "c17-06-04",
+      "pos": "noun",
+      "rank": 10,
+      "token_diff": 0,
+      "x_id": "c17-06",
+      "x_tokens": 1,
+      "y_tokens": 1
+    },
+    {
+      "aliases": [
+        "brook",
+        "creek"
+      ],
+      "ambiguity": "Low; usually refers to a small flowing watercourse.",
+      "audit": {
+        "id": "c17-06-y-05",
+        "missing_aliases": [
+          "brook",
+          "creek"
+        ],
+        "reason": "A familiar noun with a clear, accurate definition. Brook and creek are common alternate names for a small stream; it is not a synonym, alias, or direct hypernym or hyponym of lake.",
+        "verdict": "pass"
+      },
+      "category": "自然地形",
+      "clarity": "Very clear.",
+      "concreteness": "Very concrete and visible.",
+      "definition": "A stream is a small, narrow flow of water moving over land.",
+      "dxy": 0.5237345695495605,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Very familiar.",
+      "generation_rank": 5,
+      "id": "c17-06-y-05",
+      "name": "stream",
+      "pair_id": "c17-06-05",
+      "pos": "noun",
+      "rank": 6,
+      "token_diff": 0,
+      "x_id": "c17-06",
+      "x_tokens": 1,
+      "y_tokens": 1
+    },
+    {
+      "aliases": [
+        "cascade",
+        "falls"
+      ],
+      "ambiguity": "Low; usually refers to falling water in a natural setting.",
+      "audit": {
+        "id": "c17-06-y-06",
+        "missing_aliases": [
+          "falls",
+          "cascade"
+        ],
+        "reason": "A familiar noun with a clear, accurate definition. Falls and cascade are alternate names; it is not a synonym, alias, or direct hypernym or hyponym of lake.",
+        "verdict": "pass"
+      },
+      "category": "自然地形",
+      "clarity": "Very clear.",
+      "concreteness": "Very concrete and visible.",
+      "definition": "A waterfall is a place where water drops steeply over a rock edge.",
+      "dxy": 0.6213202476501465,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": true,
+      "familiarity": "Very familiar.",
+      "generation_rank": 6,
+      "id": "c17-06-y-06",
+      "name": "waterfall",
+      "pair_id": "c17-06-06",
+      "pos": "noun",
+      "rank": 4,
+      "token_diff": 1,
+      "x_id": "c17-06",
+      "x_tokens": 1,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Low; usually refers to a grassy wetland.",
+      "audit": {
+        "id": "c17-06-y-07",
+        "missing_aliases": [],
+        "reason": "A familiar noun with a clear, broadly accurate definition. The description is typical rather than exhaustive; it is not a synonym, alias, or direct hypernym or hyponym of lake.",
+        "verdict": "pass"
+      },
+      "category": "自然地形",
+      "clarity": "Clear.",
+      "concreteness": "Very concrete and visible.",
+      "definition": "A marsh is a wet area of land with grasses and shallow water.",
+      "dxy": 0.5159454345703125,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Familiar.",
+      "generation_rank": 7,
+      "id": "c17-06-y-07",
+      "name": "marsh",
+      "pair_id": "c17-06-07",
+      "pos": "noun",
+      "rank": 8,
+      "token_diff": 0,
+      "x_id": "c17-06",
+      "x_tokens": 1,
+      "y_tokens": 1
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Low; usually refers to a wooded wetland.",
+      "audit": {
+        "id": "c17-06-y-08",
+        "missing_aliases": [],
+        "reason": "A familiar noun with a clear, broadly accurate definition. Trees and standing water are typical, though not universal; it is not a synonym, alias, or direct hypernym or hyponym of lake.",
+        "verdict": "pass"
+      },
+      "category": "自然地形",
+      "clarity": "Very clear.",
+      "concreteness": "Very concrete and visible.",
+      "definition": "A swamp is a wet area of land with trees and standing water.",
+      "dxy": 0.5020925998687744,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Very familiar.",
+      "generation_rank": 8,
+      "id": "c17-06-y-08",
+      "name": "swamp",
+      "pair_id": "c17-06-08",
+      "pos": "noun",
+      "rank": 16,
+      "token_diff": 1,
+      "x_id": "c17-06",
+      "x_tokens": 1,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Low; usually refers to a persistent moving body of ice.",
+      "audit": {
+        "id": "c17-06-y-09",
+        "missing_aliases": [],
+        "reason": "A familiar noun, clearly and accurately defined. It is not a synonym, alias, or direct hypernym or hyponym of lake.",
+        "verdict": "pass"
+      },
+      "category": "自然地形",
+      "clarity": "Very clear.",
+      "concreteness": "Very concrete and visible.",
+      "definition": "A glacier is a large mass of ice that moves slowly over land.",
+      "dxy": 0.5926826000213623,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Familiar.",
+      "generation_rank": 9,
+      "id": "c17-06-y-09",
+      "name": "glacier",
+      "pair_id": "c17-06-09",
+      "pos": "noun",
+      "rank": 13,
+      "token_diff": 1,
+      "x_id": "c17-06",
+      "x_tokens": 1,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [
+        "isle"
+      ],
+      "ambiguity": "Low; usually refers to land enclosed by water.",
+      "audit": {
+        "id": "c17-06-y-10",
+        "missing_aliases": [
+          "isle"
+        ],
+        "reason": "A familiar noun with a clear, accurate definition. Isle is an alternate name; it is not a synonym, alias, or direct hypernym or hyponym of lake.",
+        "verdict": "pass"
+      },
+      "category": "自然地形",
+      "clarity": "Very clear.",
+      "concreteness": "Very concrete and visible.",
+      "definition": "An island is an area of land surrounded by water.",
+      "dxy": 0.4158638119697571,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Very familiar.",
+      "generation_rank": 10,
+      "id": "c17-06-y-10",
+      "name": "island",
+      "pair_id": "c17-06-10",
+      "pos": "noun",
+      "rank": 17,
+      "token_diff": 1,
+      "x_id": "c17-06",
+      "x_tokens": 1,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Low; usually refers to land projecting into water.",
+      "audit": {
+        "id": "c17-06-y-11",
+        "missing_aliases": [],
+        "reason": "The noun is familiar and the part of speech is correct, but the definition omits that a peninsula is connected to the mainland, making it broad enough to include islands. It is not a synonym, alias, or direct hypernym or hyponym of lake.",
+        "verdict": "fail"
+      },
+      "category": "自然地形",
+      "clarity": "Clear.",
+      "concreteness": "Very concrete and visible.",
+      "definition": "A peninsula is an area of land surrounded by water on most sides.",
+      "dxy": 0.4229450821876526,
+      "eligible": false,
+      "excluded_reasons": [
+        "concept_audit_fail"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "Familiar.",
+      "generation_rank": 11,
+      "id": "c17-06-y-11",
+      "name": "peninsula",
+      "pair_id": "c17-06-11",
+      "pos": "noun",
+      "rank": null,
+      "token_diff": 1,
+      "x_id": "c17-06",
+      "x_tokens": 1,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [
+        "mount"
+      ],
+      "ambiguity": "Low; usually refers to a prominent high landform.",
+      "audit": {
+        "id": "c17-06-y-12",
+        "missing_aliases": [
+          "mount"
+        ],
+        "reason": "A familiar noun with a clear, conventional definition; height and steepness can vary, but the description is recognizable. Mount is an alternate noun form; it is not a synonym, alias, or direct hypernym or hyponym of lake.",
+        "verdict": "pass"
+      },
+      "category": "自然地形",
+      "clarity": "Very clear.",
+      "concreteness": "Very concrete and visible.",
+      "definition": "A mountain is a high, steep area of land that rises above its surroundings.",
+      "dxy": 0.5957173705101013,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Very familiar.",
+      "generation_rank": 12,
+      "id": "c17-06-y-12",
+      "name": "mountain",
+      "pair_id": "c17-06-12",
+      "pos": "noun",
+      "rank": 12,
+      "token_diff": 1,
+      "x_id": "c17-06",
+      "x_tokens": 1,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [
+        "dale",
+        "vale"
+      ],
+      "ambiguity": "Low; usually refers to low land between higher areas.",
+      "audit": {
+        "id": "c17-06-y-13",
+        "missing_aliases": [
+          "dale",
+          "vale"
+        ],
+        "reason": "A familiar noun, clearly and accurately defined. Dale and vale are alternate names; it is not a synonym, alias, or direct hypernym or hyponym of lake.",
+        "verdict": "pass"
+      },
+      "category": "自然地形",
+      "clarity": "Very clear.",
+      "concreteness": "Very concrete and visible.",
+      "definition": "A valley is a low area of land between hills or mountains.",
+      "dxy": 0.6331174373626709,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": true,
+      "familiarity": "Very familiar.",
+      "generation_rank": 13,
+      "id": "c17-06-y-13",
+      "name": "valley",
+      "pair_id": "c17-06-13",
+      "pos": "noun",
+      "rank": 3,
+      "token_diff": 1,
+      "x_id": "c17-06",
+      "x_tokens": 1,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [
+        "woods"
+      ],
+      "ambiguity": "Low; usually refers to a broad area of trees.",
+      "audit": {
+        "id": "c17-06-y-14",
+        "missing_aliases": [
+          "woods"
+        ],
+        "reason": "A familiar noun, clearly and accurately defined. Woods is a common alternate name; it is not a synonym, alias, or direct hypernym or hyponym of lake.",
+        "verdict": "pass"
+      },
+      "category": "自然地形",
+      "clarity": "Very clear.",
+      "concreteness": "Very concrete and visible.",
+      "definition": "A forest is a large area of land covered mainly with trees.",
+      "dxy": 0.5987153053283691,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": true,
+      "familiarity": "Very familiar.",
+      "generation_rank": 14,
+      "id": "c17-06-y-14",
+      "name": "forest",
+      "pair_id": "c17-06-14",
+      "pos": "noun",
+      "rank": 5,
+      "token_diff": 0,
+      "x_id": "c17-06",
+      "x_tokens": 1,
+      "y_tokens": 1
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Low; usually refers to a region with little rainfall.",
+      "audit": {
+        "id": "c17-06-y-15",
+        "missing_aliases": [],
+        "reason": "A familiar noun with a clear, broadly accurate definition. It is not a synonym, alias, or direct hypernym or hyponym of lake.",
+        "verdict": "pass"
+      },
+      "category": "自然地形",
+      "clarity": "Very clear.",
+      "concreteness": "Very concrete and visible.",
+      "definition": "A desert is a dry region of land that receives very little rain.",
+      "dxy": 0.710241436958313,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": true,
+      "familiarity": "Very familiar.",
+      "generation_rank": 15,
+      "id": "c17-06-y-15",
+      "name": "desert",
+      "pair_id": "c17-06-15",
+      "pos": "noun",
+      "rank": 2,
+      "token_diff": 1,
+      "x_id": "c17-06",
+      "x_tokens": 1,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [
+        "cavern"
+      ],
+      "ambiguity": "Low; usually refers to a natural underground opening.",
+      "audit": {
+        "id": "c17-06-y-16",
+        "missing_aliases": [
+          "cavern"
+        ],
+        "reason": "A familiar noun with a clear, accurate general definition. Cavern is an alternate name; it is not a synonym, alias, or direct hypernym or hyponym of lake.",
+        "verdict": "pass"
+      },
+      "category": "自然地形",
+      "clarity": "Very clear.",
+      "concreteness": "Very concrete and visible.",
+      "definition": "A cave is a hollow space in the ground or rock, usually with an opening.",
+      "dxy": 0.7222847938537598,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": true,
+      "familiarity": "Very familiar.",
+      "generation_rank": 16,
+      "id": "c17-06-y-16",
+      "name": "cave",
+      "pair_id": "c17-06-16",
+      "pos": "noun",
+      "rank": 1,
+      "token_diff": 1,
+      "x_id": "c17-06",
+      "x_tokens": 1,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Low; usually refers to a shore covered with loose material.",
+      "audit": {
+        "id": "c17-06-y-17",
+        "missing_aliases": [],
+        "reason": "A familiar noun with a clear, accurate general definition. It is not a synonym, alias, or direct hypernym or hyponym of lake.",
+        "verdict": "pass"
+      },
+      "category": "自然地形",
+      "clarity": "Very clear.",
+      "concreteness": "Very concrete and visible.",
+      "definition": "A beach is a strip of sand or stones along the edge of a body of water.",
+      "dxy": 0.53728187084198,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Very familiar.",
+      "generation_rank": 17,
+      "id": "c17-06-y-17",
+      "name": "beach",
+      "pair_id": "c17-06-17",
+      "pos": "noun",
+      "rank": 14,
+      "token_diff": 1,
+      "x_id": "c17-06",
+      "x_tokens": 1,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [
+        "gorge"
+      ],
+      "ambiguity": "Low; usually refers to a deep, steep-sided landform.",
+      "audit": {
+        "id": "c17-06-y-18",
+        "missing_aliases": [
+          "gorge"
+        ],
+        "reason": "A familiar noun, clearly and accurately defined. Gorge is an alternate name; it is not a synonym, alias, or direct hypernym or hyponym of lake.",
+        "verdict": "pass"
+      },
+      "category": "自然地形",
+      "clarity": "Very clear.",
+      "concreteness": "Very concrete and visible.",
+      "definition": "A canyon is a deep, narrow valley with steep sides.",
+      "dxy": 0.6969937086105347,
+      "eligible": false,
+      "excluded_reasons": [
+        "token_difference"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "Familiar.",
+      "generation_rank": 18,
+      "id": "c17-06-y-18",
+      "name": "canyon",
+      "pair_id": "c17-06-18",
+      "pos": "noun",
+      "rank": null,
+      "token_diff": 2,
+      "x_id": "c17-06",
+      "x_tokens": 1,
+      "y_tokens": 3
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Low; usually refers to a volcanic landform or its opening.",
+      "audit": {
+        "id": "c17-06-y-19",
+        "missing_aliases": [],
+        "reason": "The noun is familiar and the part of speech is correct, but the definition describes a volcanic opening or vent rather than the volcano as a landform, so it is incomplete and potentially misleading. It is not a synonym, alias, or direct hypernym or hyponym of lake.",
+        "verdict": "fail"
+      },
+      "category": "自然地形",
+      "clarity": "Clear.",
+      "concreteness": "Very concrete and visible.",
+      "definition": "A volcano is an opening in Earth's crust through which lava, ash, and gases can escape.",
+      "dxy": 0.7326220273971558,
+      "eligible": false,
+      "excluded_reasons": [
+        "concept_audit_fail"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "Very familiar.",
+      "generation_rank": 19,
+      "id": "c17-06-y-19",
+      "name": "volcano",
+      "pair_id": "c17-06-19",
+      "pos": "noun",
+      "rank": null,
+      "token_diff": 1,
+      "x_id": "c17-06",
+      "x_tokens": 1,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [
+        "inlet"
+      ],
+      "ambiguity": "Low; usually refers to a sheltered curve of water along a shore.",
+      "audit": {
+        "id": "c17-06-y-20",
+        "missing_aliases": [
+          "inlet"
+        ],
+        "reason": "A familiar noun with a clear, generally accurate definition. The definition appropriately allows a bay in a sea or lake; it is not a synonym, alias, or direct hypernym or hyponym of lake.",
+        "verdict": "pass"
+      },
+      "category": "自然地形",
+      "clarity": "Clear.",
+      "concreteness": "Very concrete and visible.",
+      "definition": "A bay is a part of a sea or lake that curves into the land.",
+      "dxy": 0.4566797614097595,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Familiar.",
+      "generation_rank": 20,
+      "id": "c17-06-y-20",
+      "name": "bay",
+      "pair_id": "c17-06-20",
+      "pos": "noun",
+      "rank": 9,
+      "token_diff": 0,
+      "x_id": "c17-06",
+      "x_tokens": 1,
+      "y_tokens": 1
+    }
+  ]
+}

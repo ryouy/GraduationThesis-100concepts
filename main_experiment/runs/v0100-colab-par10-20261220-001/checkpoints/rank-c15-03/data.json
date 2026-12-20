@@ -1,0 +1,685 @@
+{
+  "models": {
+    "api": {
+      "model": "gpt-6-luna",
+      "reasoning_effort": "medium",
+      "temperature": null
+    },
+    "embedding": {
+      "id": "sentence-transformers/all-mpnet-base-v2",
+      "revision": "e8c3b32edf5434bc2275fc9bab85f82640a19130"
+    },
+    "models": {
+      "0.5B": {
+        "hidden_size": 896,
+        "id": "Qwen/Qwen2.5-0.5B-Instruct",
+        "layers": 24,
+        "revision": "7ae557604adf67be50417f59c2c2f167def9a775"
+      },
+      "1.5B": {
+        "id": "Qwen/Qwen2.5-1.5B-Instruct",
+        "revision": null
+      },
+      "3B": {
+        "id": "Qwen/Qwen2.5-3B-Instruct",
+        "revision": null
+      },
+      "7B": {
+        "id": "Qwen/Qwen2.5-7B-Instruct",
+        "revision": null
+      }
+    },
+    "primary": "0.5B"
+  },
+  "x": {
+    "aliases": [
+      "baseball bat",
+      "cricket bat"
+    ],
+    "ambiguity": "Medium; it can also mean a flying mammal.",
+    "audit": {
+      "id": "c15-03",
+      "missing_aliases": [],
+      "reason": "“Bat” is a familiar noun. The definition accurately describes the sports-equipment sense, and the examples provide enough context to distinguish it from the flying mammal. “Baseball bat” and “cricket bat” are specific forms rather than essential alternate names for the general term.",
+      "verdict": "pass"
+    },
+    "category": "スポーツ用品",
+    "clarity": "Clear when understood as sports equipment.",
+    "concreteness": "Very high; a tangible object.",
+    "definition": "A solid or hollow club used to hit a ball in sports such as baseball or cricket.",
+    "excluded_reasons": [],
+    "familiarity": "Very familiar, especially in baseball.",
+    "generation_rank": 3,
+    "id": "c15-03",
+    "name": "bat",
+    "pos": "noun"
+  },
+  "y_candidates": [
+    {
+      "aliases": [],
+      "ambiguity": "Low; usually refers to the sport or its ball.",
+      "audit": {
+        "id": "c15-03-y-01",
+        "missing_aliases": [],
+        "reason": "“Baseball” is a familiar noun. The definition accurately describes the ball, though the name can also refer to the sport; the definition makes the intended sense clear. It has the same part of speech as X and is neither a synonym, alias, nor direct hypernym or hyponym of X.",
+        "verdict": "pass"
+      },
+      "category": "スポーツ用品",
+      "clarity": "Clear in this sports-equipment sense.",
+      "concreteness": "Very high; a tangible object.",
+      "definition": "A small hard ball used in the game of baseball.",
+      "dxy": 0.30673646926879883,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Very familiar, especially in countries where baseball is popular.",
+      "generation_rank": 1,
+      "id": "c15-03-y-01",
+      "name": "baseball",
+      "pair_id": "c15-03-01",
+      "pos": "noun",
+      "rank": 12,
+      "token_diff": 1,
+      "x_id": "c15-03",
+      "x_tokens": 1,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Low; the sports context is clear.",
+      "audit": {
+        "id": "c15-03-y-02",
+        "missing_aliases": [],
+        "reason": "“Cricket ball” is a clear noun phrase familiar to cricket followers. The definition is accurate and distinguishes it from other cricket equipment. It has the same part of speech as X and is neither a synonym, alias, nor direct hypernym or hyponym of X.",
+        "verdict": "pass"
+      },
+      "category": "スポーツ用品",
+      "clarity": "Clear and specific.",
+      "concreteness": "Very high; a tangible object.",
+      "definition": "A hard ball used in the game of cricket.",
+      "dxy": 0.3291115164756775,
+      "eligible": false,
+      "excluded_reasons": [
+        "token_difference"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "Familiar to people who follow cricket.",
+      "generation_rank": 2,
+      "id": "c15-03-y-02",
+      "name": "cricket ball",
+      "pair_id": "c15-03-02",
+      "pos": "noun",
+      "rank": null,
+      "token_diff": 2,
+      "x_id": "c15-03",
+      "x_tokens": 1,
+      "y_tokens": 3
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Low; the word has several kinds but a clear general meaning.",
+      "audit": {
+        "id": "c15-03-y-03",
+        "missing_aliases": [],
+        "reason": "“Glove” is a very familiar noun. The definition is clear and accurate as a general description, though gloves vary in protection and grip. It has the same part of speech as X and is neither a synonym, alias, nor direct hypernym or hyponym of X.",
+        "verdict": "pass"
+      },
+      "category": "スポーツ用品",
+      "clarity": "Clear in ordinary use.",
+      "concreteness": "Very high; a tangible object.",
+      "definition": "A covering worn on the hand to protect it or improve grip.",
+      "dxy": 0.5351191759109497,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Very familiar.",
+      "generation_rank": 3,
+      "id": "c15-03-y-03",
+      "name": "glove",
+      "pair_id": "c15-03-03",
+      "pos": "noun",
+      "rank": 8,
+      "token_diff": 1,
+      "x_id": "c15-03",
+      "x_tokens": 1,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Low; its basic meaning is consistent across uses.",
+      "audit": {
+        "id": "c15-03-y-04",
+        "missing_aliases": [],
+        "reason": "“Helmet” is a very familiar noun. The definition is clear and broadly accurate, with the context distinguishing protective helmets from other head coverings. It has the same part of speech as X and is neither a synonym, alias, nor direct hypernym or hyponym of X.",
+        "verdict": "pass"
+      },
+      "category": "スポーツ用品",
+      "clarity": "Clear and direct.",
+      "concreteness": "Very high; a tangible object.",
+      "definition": "A hard protective covering worn on the head.",
+      "dxy": 0.6530004739761353,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": true,
+      "familiarity": "Very familiar.",
+      "generation_rank": 4,
+      "id": "c15-03-y-04",
+      "name": "helmet",
+      "pair_id": "c15-03-04",
+      "pos": "noun",
+      "rank": 2,
+      "token_diff": 1,
+      "x_id": "c15-03",
+      "x_tokens": 1,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [
+        "racquet"
+      ],
+      "ambiguity": "Medium; it can also mean loud noise or dishonest activity.",
+      "audit": {
+        "id": "c15-03-y-05",
+        "missing_aliases": [],
+        "reason": "“Racket” is a familiar noun. The definition accurately describes the sports implement, and the listed spelling variant “racquet” covers an obvious alternate form. It has the same part of speech as X and is neither a synonym, alias, nor direct hypernym or hyponym of X.",
+        "verdict": "pass"
+      },
+      "category": "スポーツ用品",
+      "clarity": "Clear when understood as sports equipment.",
+      "concreteness": "Very high; a tangible object.",
+      "definition": "A framed implement with a handle and a taut surface used to strike a ball.",
+      "dxy": 0.3594108819961548,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Very familiar.",
+      "generation_rank": 5,
+      "id": "c15-03-y-05",
+      "name": "racket",
+      "pair_id": "c15-03-05",
+      "pos": "noun",
+      "rank": 11,
+      "token_diff": 1,
+      "x_id": "c15-03",
+      "x_tokens": 1,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Low; the sports context is clear.",
+      "audit": {
+        "id": "c15-03-y-06",
+        "missing_aliases": [],
+        "reason": "“Hockey stick” is a clear noun phrase. The definition is accurate for hockey equipment, and the sport context limits ambiguity. It has the same part of speech as X and is neither a synonym, alias, nor direct hypernym or hyponym of X.",
+        "verdict": "pass"
+      },
+      "category": "スポーツ用品",
+      "clarity": "Clear and specific.",
+      "concreteness": "Very high; a tangible object.",
+      "definition": "A long stick with a curved end used to move a puck or ball in hockey.",
+      "dxy": 0.4928940534591675,
+      "eligible": false,
+      "excluded_reasons": [
+        "token_difference"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "Familiar to many sports fans.",
+      "generation_rank": 6,
+      "id": "c15-03-y-06",
+      "name": "hockey stick",
+      "pair_id": "c15-03-06",
+      "pos": "noun",
+      "rank": null,
+      "token_diff": 2,
+      "x_id": "c15-03",
+      "x_tokens": 1,
+      "y_tokens": 3
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Low; the sports context is clear.",
+      "audit": {
+        "id": "c15-03-y-07",
+        "missing_aliases": [],
+        "reason": "“Golf club” is a familiar noun phrase. The definition clearly and accurately describes the equipment, despite the phrase also naming an organization in other contexts. It has the same part of speech as X and is neither a synonym, alias, nor direct hypernym or hyponym of X.",
+        "verdict": "pass"
+      },
+      "category": "スポーツ用品",
+      "clarity": "Clear and specific.",
+      "concreteness": "Very high; a tangible object.",
+      "definition": "A long-handled implement with a shaped head used to strike a golf ball.",
+      "dxy": 0.3274948000907898,
+      "eligible": false,
+      "excluded_reasons": [
+        "token_difference"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "Very familiar.",
+      "generation_rank": 7,
+      "id": "c15-03-y-07",
+      "name": "golf club",
+      "pair_id": "c15-03-07",
+      "pos": "noun",
+      "rank": null,
+      "token_diff": 2,
+      "x_id": "c15-03",
+      "x_tokens": 1,
+      "y_tokens": 3
+    },
+    {
+      "aliases": [
+        "crosse"
+      ],
+      "ambiguity": "Low; the sports context is clear.",
+      "audit": {
+        "id": "c15-03-y-08",
+        "missing_aliases": [
+          "crosse"
+        ],
+        "reason": "“Lacrosse stick” is a clear noun phrase. The definition accurately describes the implement, which is also commonly called a crosse. It has the same part of speech as X and is neither a synonym, alias, nor direct hypernym or hyponym of X.",
+        "verdict": "pass"
+      },
+      "category": "スポーツ用品",
+      "clarity": "Clear and specific.",
+      "concreteness": "Very high; a tangible object.",
+      "definition": "A long-handled implement with a netted head used to catch and throw a ball in lacrosse.",
+      "dxy": 0.491773784160614,
+      "eligible": false,
+      "excluded_reasons": [
+        "token_difference"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "Moderately familiar, especially to sports fans.",
+      "generation_rank": 8,
+      "id": "c15-03-y-08",
+      "name": "lacrosse stick",
+      "pair_id": "c15-03-08",
+      "pos": "noun",
+      "rank": null,
+      "token_diff": 2,
+      "x_id": "c15-03",
+      "x_tokens": 1,
+      "y_tokens": 3
+    },
+    {
+      "aliases": [
+        "pin",
+        "skittle"
+      ],
+      "ambiguity": "Low; the bowling context is clear.",
+      "audit": {
+        "id": "c15-03-y-09",
+        "missing_aliases": [
+          "pin"
+        ],
+        "reason": "“Bowling pin” is a familiar noun phrase. The definition is clear and accurate; “pin” is also a common short name, while the listed “skittle” is an alternate term. It has the same part of speech as X and is neither a synonym, alias, nor direct hypernym or hyponym of X.",
+        "verdict": "pass"
+      },
+      "category": "スポーツ用品",
+      "clarity": "Clear and direct.",
+      "concreteness": "Very high; a tangible object.",
+      "definition": "A tall, narrow object that players try to knock down with a bowling ball.",
+      "dxy": 0.35205382108688354,
+      "eligible": false,
+      "excluded_reasons": [
+        "token_difference"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "Familiar to most people.",
+      "generation_rank": 9,
+      "id": "c15-03-y-09",
+      "name": "bowling pin",
+      "pair_id": "c15-03-09",
+      "pos": "noun",
+      "rank": null,
+      "token_diff": 2,
+      "x_id": "c15-03",
+      "x_tokens": 1,
+      "y_tokens": 3
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Medium; it has several meanings in cricket.",
+      "audit": {
+        "id": "c15-03-y-10",
+        "missing_aliases": [],
+        "reason": "“Wicket” is a familiar noun to cricket followers. The definition accurately describes the equipment sense, though the word has other cricket meanings; the definition supplies the needed context. It has the same part of speech as X and is neither a synonym, alias, nor direct hypernym or hyponym of X.",
+        "verdict": "pass"
+      },
+      "category": "スポーツ用品",
+      "clarity": "Clear with the cricket context.",
+      "concreteness": "High; it refers to physical equipment or a sports event.",
+      "definition": "A set of stumps and bails that a bowler tries to hit in cricket.",
+      "dxy": 0.4456751346588135,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Familiar to cricket followers.",
+      "generation_rank": 10,
+      "id": "c15-03-y-10",
+      "name": "wicket",
+      "pair_id": "c15-03-10",
+      "pos": "noun",
+      "rank": 10,
+      "token_diff": 1,
+      "x_id": "c15-03",
+      "x_tokens": 1,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Medium; it can also mean the base of a cut tree.",
+      "audit": {
+        "id": "c15-03-y-11",
+        "missing_aliases": [],
+        "reason": "“Stump” is a familiar noun. The definition accurately describes a cricket stump and the cricket context resolves its other common meaning. It has the same part of speech as X and is neither a synonym, alias, nor direct hypernym or hyponym of X.",
+        "verdict": "pass"
+      },
+      "category": "スポーツ用品",
+      "clarity": "Clear when used in cricket.",
+      "concreteness": "Very high; a tangible object.",
+      "definition": "One of the upright wooden posts that form a wicket in cricket.",
+      "dxy": 0.45172977447509766,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Familiar to cricket followers.",
+      "generation_rank": 11,
+      "id": "c15-03-y-11",
+      "name": "stump",
+      "pair_id": "c15-03-11",
+      "pos": "noun",
+      "rank": 9,
+      "token_diff": 1,
+      "x_id": "c15-03",
+      "x_tokens": 1,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [
+        "mound",
+        "pitching mound"
+      ],
+      "ambiguity": "Low; the baseball context is clear.",
+      "audit": {
+        "id": "c15-03-y-12",
+        "missing_aliases": [
+          "pitching mound"
+        ],
+        "reason": "“Pitcher’s mound” is a clear noun phrase. The definition accurately describes the raised area in baseball, and “mound” is a common shortened name already listed. It has the same part of speech as X and is neither a synonym, alias, nor direct hypernym or hyponym of X.",
+        "verdict": "pass"
+      },
+      "category": "スポーツ用品",
+      "clarity": "Clear and specific.",
+      "concreteness": "High; a visible feature of a sports field.",
+      "definition": "A raised area in the center of a baseball field from which the pitcher throws.",
+      "dxy": 0.4444615840911865,
+      "eligible": false,
+      "excluded_reasons": [
+        "token_difference"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "Familiar to baseball fans.",
+      "generation_rank": 12,
+      "id": "c15-03-y-12",
+      "name": "pitcher's mound",
+      "pair_id": "c15-03-12",
+      "pos": "noun",
+      "rank": null,
+      "token_diff": 3,
+      "x_id": "c15-03",
+      "x_tokens": 1,
+      "y_tokens": 4
+    },
+    {
+      "aliases": [
+        "score board"
+      ],
+      "ambiguity": "Low; the meaning is consistent.",
+      "audit": {
+        "id": "c15-03-y-13",
+        "missing_aliases": [
+          "score board"
+        ],
+        "reason": "“Scoreboard” is a very familiar noun. The definition is clear and accurate, and the spelling variant “score board” is an obvious alternate form. It has the same part of speech as X and is neither a synonym, alias, nor direct hypernym or hyponym of X.",
+        "verdict": "pass"
+      },
+      "category": "スポーツ用品",
+      "clarity": "Clear and direct.",
+      "concreteness": "High; usually a visible physical display.",
+      "definition": "A board or display that shows the score of a game.",
+      "dxy": 0.6365688443183899,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": true,
+      "familiarity": "Very familiar.",
+      "generation_rank": 13,
+      "id": "c15-03-y-13",
+      "name": "scoreboard",
+      "pair_id": "c15-03-13",
+      "pos": "noun",
+      "rank": 4,
+      "token_diff": 1,
+      "x_id": "c15-03",
+      "x_tokens": 1,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Low; the sports role is clear.",
+      "audit": {
+        "id": "c15-03-y-14",
+        "missing_aliases": [],
+        "reason": "“Umpire” is a familiar noun. The definition accurately describes the role, though specific duties vary by sport. It has the same part of speech as X and is neither a synonym, alias, nor direct hypernym or hyponym of X.",
+        "verdict": "pass"
+      },
+      "category": "スポーツ用品",
+      "clarity": "Clear and direct.",
+      "concreteness": "High; a person performing a defined role.",
+      "definition": "An official who enforces the rules of a game and makes decisions during play.",
+      "dxy": 0.5950289368629456,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Very familiar.",
+      "generation_rank": 14,
+      "id": "c15-03-y-14",
+      "name": "umpire",
+      "pair_id": "c15-03-14",
+      "pos": "noun",
+      "rank": 7,
+      "token_diff": 1,
+      "x_id": "c15-03",
+      "x_tokens": 1,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Low; its basic meaning is clear.",
+      "audit": {
+        "id": "c15-03-y-15",
+        "missing_aliases": [],
+        "reason": "“Stadium” is a very familiar noun. The definition is clear and accurate as a general description of a sports venue. It has the same part of speech as X and is neither a synonym, alias, nor direct hypernym or hyponym of X.",
+        "verdict": "pass"
+      },
+      "category": "スポーツ用品",
+      "clarity": "Clear and direct.",
+      "concreteness": "Very high; a physical place.",
+      "definition": "A large sports venue with a field or arena surrounded by seating for spectators.",
+      "dxy": 0.7345477342605591,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": true,
+      "familiarity": "Very familiar.",
+      "generation_rank": 15,
+      "id": "c15-03-y-15",
+      "name": "stadium",
+      "pair_id": "c15-03-15",
+      "pos": "noun",
+      "rank": 1,
+      "token_diff": 1,
+      "x_id": "c15-03",
+      "x_tokens": 1,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Medium; the word can also refer to the sound itself.",
+      "audit": {
+        "id": "c15-03-y-16",
+        "missing_aliases": [],
+        "reason": "“Whistle” is a very familiar noun. The definition accurately describes the device and distinguishes it from the sound it produces. It has the same part of speech as X and is neither a synonym, alias, nor direct hypernym or hyponym of X.",
+        "verdict": "pass"
+      },
+      "category": "スポーツ用品",
+      "clarity": "Clear when referring to the device.",
+      "concreteness": "Very high; a tangible object.",
+      "definition": "A small device that makes a high-pitched sound when air is blown through it.",
+      "dxy": 0.6449311971664429,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": true,
+      "familiarity": "Very familiar.",
+      "generation_rank": 16,
+      "id": "c15-03-y-16",
+      "name": "whistle",
+      "pair_id": "c15-03-16",
+      "pos": "noun",
+      "rank": 3,
+      "token_diff": 1,
+      "x_id": "c15-03",
+      "x_tokens": 1,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Medium; it can also name parts of machines or musical instruments.",
+      "audit": {
+        "id": "c15-03-y-17",
+        "missing_aliases": [],
+        "reason": "“Hammer” is a very familiar noun. The definition is clear and accurate for the hand tool, with the tool context separating it from other uses of the word. It has the same part of speech as X and is neither a synonym, alias, nor direct hypernym or hyponym of X.",
+        "verdict": "pass"
+      },
+      "category": "スポーツ用品",
+      "clarity": "Clear in its tool sense.",
+      "concreteness": "Very high; a tangible object.",
+      "definition": "A hand tool with a heavy head used for striking objects.",
+      "dxy": 0.5103895664215088,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Very familiar.",
+      "generation_rank": 17,
+      "id": "c15-03-y-17",
+      "name": "hammer",
+      "pair_id": "c15-03-17",
+      "pos": "noun",
+      "rank": 6,
+      "token_diff": 0,
+      "x_id": "c15-03",
+      "x_tokens": 1,
+      "y_tokens": 1
+    },
+    {
+      "aliases": [
+        "ax"
+      ],
+      "ambiguity": "Medium; it can also refer to dismissing or ending something.",
+      "audit": {
+        "id": "c15-03-y-18",
+        "missing_aliases": [],
+        "reason": "“Axe” is a very familiar noun. The definition accurately describes the tool, and the listed “ax” is its common spelling variant. It has the same part of speech as X and is neither a synonym, alias, nor direct hypernym or hyponym of X.",
+        "verdict": "pass"
+      },
+      "category": "スポーツ用品",
+      "clarity": "Clear in its tool sense.",
+      "concreteness": "Very high; a tangible object.",
+      "definition": "A tool with a heavy bladed head used for chopping wood.",
+      "dxy": 0.5272595882415771,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": true,
+      "familiarity": "Very familiar.",
+      "generation_rank": 18,
+      "id": "c15-03-y-18",
+      "name": "axe",
+      "pair_id": "c15-03-18",
+      "pos": "noun",
+      "rank": 5,
+      "token_diff": 0,
+      "x_id": "c15-03",
+      "x_tokens": 1,
+      "y_tokens": 1
+    },
+    {
+      "aliases": [
+        "drum stick"
+      ],
+      "ambiguity": "Medium; it can also mean a lower part of a chicken leg.",
+      "audit": {
+        "id": "c15-03-y-19",
+        "missing_aliases": [
+          "drum stick"
+        ],
+        "reason": "“Drumstick” is a very familiar noun. The definition clearly describes the musical implement and distinguishes it from the food sense. It has the same part of speech as X and is neither a synonym, alias, nor direct hypernym or hyponym of X.",
+        "verdict": "pass"
+      },
+      "category": "スポーツ用品",
+      "clarity": "Clear when understood as a musical implement.",
+      "concreteness": "Very high; a tangible object.",
+      "definition": "A thin stick used to strike a drum.",
+      "dxy": 0.5176746845245361,
+      "eligible": false,
+      "excluded_reasons": [
+        "token_difference"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "Very familiar.",
+      "generation_rank": 19,
+      "id": "c15-03-y-19",
+      "name": "drumstick",
+      "pair_id": "c15-03-19",
+      "pos": "noun",
+      "rank": null,
+      "token_diff": 2,
+      "x_id": "c15-03",
+      "x_tokens": 1,
+      "y_tokens": 3
+    },
+    {
+      "aliases": [
+        "skate board"
+      ],
+      "ambiguity": "Low; the meaning is consistent.",
+      "audit": {
+        "id": "c15-03-y-20",
+        "missing_aliases": [
+          "skate board"
+        ],
+        "reason": "“Skateboard” is a very familiar noun. The definition is clear and accurate for the rideable board, with little ambiguity in context. It has the same part of speech as X and is neither a synonym, alias, nor direct hypernym or hyponym of X.",
+        "verdict": "pass"
+      },
+      "category": "スポーツ用品",
+      "clarity": "Clear and direct.",
+      "concreteness": "Very high; a tangible object.",
+      "definition": "A short board mounted on small wheels that a person rides while standing.",
+      "dxy": 0.7652910947799683,
+      "eligible": false,
+      "excluded_reasons": [
+        "token_difference"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "Very familiar.",
+      "generation_rank": 20,
+      "id": "c15-03-y-20",
+      "name": "skateboard",
+      "pair_id": "c15-03-20",
+      "pos": "noun",
+      "rank": null,
+      "token_diff": 2,
+      "x_id": "c15-03",
+      "x_tokens": 1,
+      "y_tokens": 3
+    }
+  ]
+}

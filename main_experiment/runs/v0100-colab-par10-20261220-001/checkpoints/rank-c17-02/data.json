@@ -1,0 +1,679 @@
+{
+  "models": {
+    "api": {
+      "model": "gpt-6-luna",
+      "reasoning_effort": "medium",
+      "temperature": null
+    },
+    "embedding": {
+      "id": "sentence-transformers/all-mpnet-base-v2",
+      "revision": "e8c3b32edf5434bc2275fc9bab85f82640a19130"
+    },
+    "models": {
+      "0.5B": {
+        "hidden_size": 896,
+        "id": "Qwen/Qwen2.5-0.5B-Instruct",
+        "layers": 24,
+        "revision": "7ae557604adf67be50417f59c2c2f167def9a775"
+      },
+      "1.5B": {
+        "id": "Qwen/Qwen2.5-1.5B-Instruct",
+        "revision": null
+      },
+      "3B": {
+        "id": "Qwen/Qwen2.5-3B-Instruct",
+        "revision": null
+      },
+      "7B": {
+        "id": "Qwen/Qwen2.5-7B-Instruct",
+        "revision": null
+      }
+    },
+    "primary": "0.5B"
+  },
+  "x": {
+    "aliases": [],
+    "ambiguity": "Low; usually refers to a landform.",
+    "audit": {
+      "id": "c17-02",
+      "missing_aliases": [],
+      "reason": "Common, clear noun. The definition is broadly accurate, though the distinction between a hill and a mountain is conventional rather than precisely defined.",
+      "verdict": "pass"
+    },
+    "category": "自然地形",
+    "clarity": "Very clear.",
+    "concreteness": "Very concrete and visible.",
+    "definition": "A hill is a raised area of land that is lower than a mountain.",
+    "excluded_reasons": [],
+    "familiarity": "Very familiar.",
+    "generation_rank": 2,
+    "id": "c17-02",
+    "name": "hill",
+    "pos": "noun"
+  },
+  "y_candidates": [
+    {
+      "aliases": [],
+      "ambiguity": "Low; usually refers to a landform.",
+      "audit": {
+        "id": "c17-02-y-01",
+        "missing_aliases": [],
+        "reason": "A familiar noun with a clear, broadly accurate definition; mountain and hill are contrasting landforms, not synonyms or direct hypernym/hyponym terms.",
+        "verdict": "pass"
+      },
+      "category": "自然地形",
+      "clarity": "Very clear.",
+      "concreteness": "Very concrete and visible.",
+      "definition": "A mountain is a very high area of land that rises steeply above its surroundings.",
+      "dxy": 0.2784067392349243,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Very familiar.",
+      "generation_rank": 1,
+      "id": "c17-02-y-01",
+      "name": "mountain",
+      "pair_id": "c17-02-01",
+      "pos": "noun",
+      "rank": 19,
+      "token_diff": 1,
+      "x_id": "c17-02",
+      "x_tokens": 1,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [
+        "dale",
+        "vale"
+      ],
+      "ambiguity": "Low; usually refers to a landform.",
+      "audit": {
+        "id": "c17-02-y-02",
+        "missing_aliases": [
+          "dale",
+          "vale"
+        ],
+        "reason": "A familiar noun with an accurate, clear definition. It is not synonymous with hill or directly above or below it in a taxonomy.",
+        "verdict": "pass"
+      },
+      "category": "自然地形",
+      "clarity": "Very clear.",
+      "concreteness": "Very concrete and visible.",
+      "definition": "A valley is a low area of land between hills or mountains, often with a river running through it.",
+      "dxy": 0.36258018016815186,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Very familiar.",
+      "generation_rank": 2,
+      "id": "c17-02-y-02",
+      "name": "valley",
+      "pair_id": "c17-02-02",
+      "pos": "noun",
+      "rank": 17,
+      "token_diff": 1,
+      "x_id": "c17-02",
+      "x_tokens": 1,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [
+        "tableland"
+      ],
+      "ambiguity": "Low; usually refers to a landform.",
+      "audit": {
+        "id": "c17-02-y-03",
+        "missing_aliases": [
+          "tableland"
+        ],
+        "reason": "A familiar geographic noun with a clear, broadly accurate definition. It has no direct synonym or hypernym/hyponym relation to hill.",
+        "verdict": "pass"
+      },
+      "category": "自然地形",
+      "clarity": "Clear.",
+      "concreteness": "Very concrete and visible.",
+      "definition": "A plateau is a broad area of high, mostly level land.",
+      "dxy": 0.35580044984817505,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Familiar to most people.",
+      "generation_rank": 3,
+      "id": "c17-02-y-03",
+      "name": "plateau",
+      "pair_id": "c17-02-03",
+      "pos": "noun",
+      "rank": 18,
+      "token_diff": 1,
+      "x_id": "c17-02",
+      "x_tokens": 1,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [
+        "flatland"
+      ],
+      "ambiguity": "Low; the word has other common meanings.",
+      "audit": {
+        "id": "c17-02-y-04",
+        "missing_aliases": [
+          "flatland"
+        ],
+        "reason": "The geographic noun sense is clear in the definition; the word also has common non-geographic meanings. It is not synonymous with or directly taxonomically related to hill.",
+        "verdict": "pass"
+      },
+      "category": "自然地形",
+      "clarity": "Clear in a geographic context.",
+      "concreteness": "Very concrete and visible.",
+      "definition": "A plain is a large area of flat or gently rolling land.",
+      "dxy": 0.4869629740715027,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Very familiar.",
+      "generation_rank": 4,
+      "id": "c17-02-y-04",
+      "name": "plain",
+      "pair_id": "c17-02-04",
+      "pos": "noun",
+      "rank": 8,
+      "token_diff": 0,
+      "x_id": "c17-02",
+      "x_tokens": 1,
+      "y_tokens": 1
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Low; usually refers to a raised landform.",
+      "audit": {
+        "id": "c17-02-y-05",
+        "missing_aliases": [],
+        "reason": "A clear, broadly accurate definition of a familiar landform noun. A ridge is not a synonym or direct hypernym/hyponym of hill.",
+        "verdict": "pass"
+      },
+      "category": "自然地形",
+      "clarity": "Clear.",
+      "concreteness": "Very concrete and visible.",
+      "definition": "A ridge is a long, narrow stretch of raised land.",
+      "dxy": 0.3726438283920288,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Familiar.",
+      "generation_rank": 5,
+      "id": "c17-02-y-05",
+      "name": "ridge",
+      "pair_id": "c17-02-05",
+      "pos": "noun",
+      "rank": 9,
+      "token_diff": 0,
+      "x_id": "c17-02",
+      "x_tokens": 1,
+      "y_tokens": 1
+    },
+    {
+      "aliases": [
+        "precipice"
+      ],
+      "ambiguity": "Low; usually refers to a steep landform.",
+      "audit": {
+        "id": "c17-02-y-06",
+        "missing_aliases": [
+          "precipice"
+        ],
+        "reason": "A familiar noun with a clear, accurate definition; the seaside location is only an example, not a requirement. It is not directly taxonomically related to hill.",
+        "verdict": "pass"
+      },
+      "category": "自然地形",
+      "clarity": "Very clear.",
+      "concreteness": "Very concrete and visible.",
+      "definition": "A cliff is a steep face of rock or earth, often beside the sea.",
+      "dxy": 0.4469258189201355,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Very familiar.",
+      "generation_rank": 6,
+      "id": "c17-02-y-06",
+      "name": "cliff",
+      "pair_id": "c17-02-06",
+      "pos": "noun",
+      "rank": 16,
+      "token_diff": 1,
+      "x_id": "c17-02",
+      "x_tokens": 1,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [
+        "gorge"
+      ],
+      "ambiguity": "Low; usually refers to a landform.",
+      "audit": {
+        "id": "c17-02-y-07",
+        "missing_aliases": [
+          "gorge"
+        ],
+        "reason": "A familiar noun with a clear, accurate definition. Although a canyon is a kind of valley, neither term is a synonym or direct hypernym/hyponym of hill.",
+        "verdict": "pass"
+      },
+      "category": "自然地形",
+      "clarity": "Very clear.",
+      "concreteness": "Very concrete and visible.",
+      "definition": "A canyon is a deep, narrow valley with steep sides.",
+      "dxy": 0.5030220746994019,
+      "eligible": false,
+      "excluded_reasons": [
+        "token_difference"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "Very familiar.",
+      "generation_rank": 7,
+      "id": "c17-02-y-07",
+      "name": "canyon",
+      "pair_id": "c17-02-07",
+      "pos": "noun",
+      "rank": null,
+      "token_diff": 2,
+      "x_id": "c17-02",
+      "x_tokens": 1,
+      "y_tokens": 3
+    },
+    {
+      "aliases": [
+        "isle"
+      ],
+      "ambiguity": "Low; usually refers to land surrounded by water.",
+      "audit": {
+        "id": "c17-02-y-08",
+        "missing_aliases": [
+          "isle"
+        ],
+        "reason": "A familiar noun with a clear, accurate definition. It is not synonymous with or directly taxonomically related to hill.",
+        "verdict": "pass"
+      },
+      "category": "自然地形",
+      "clarity": "Very clear.",
+      "concreteness": "Very concrete and visible.",
+      "definition": "An island is an area of land surrounded by water.",
+      "dxy": 0.5739427804946899,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Very familiar.",
+      "generation_rank": 8,
+      "id": "c17-02-y-08",
+      "name": "island",
+      "pair_id": "c17-02-08",
+      "pos": "noun",
+      "rank": 13,
+      "token_diff": 1,
+      "x_id": "c17-02",
+      "x_tokens": 1,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Low; usually refers to a shore.",
+      "audit": {
+        "id": "c17-02-y-09",
+        "missing_aliases": [],
+        "reason": "A familiar noun with a clear, broadly accurate definition; beaches can also consist of other loose material. It is not directly taxonomically related to hill.",
+        "verdict": "pass"
+      },
+      "category": "自然地形",
+      "clarity": "Very clear.",
+      "concreteness": "Very concrete and visible.",
+      "definition": "A beach is a shore covered with sand or small stones.",
+      "dxy": 0.5977723598480225,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Very familiar.",
+      "generation_rank": 9,
+      "id": "c17-02-y-09",
+      "name": "beach",
+      "pair_id": "c17-02-09",
+      "pos": "noun",
+      "rank": 11,
+      "token_diff": 1,
+      "x_id": "c17-02",
+      "x_tokens": 1,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Low; usually refers to a dry region.",
+      "audit": {
+        "id": "c17-02-y-10",
+        "missing_aliases": [],
+        "reason": "A familiar noun with a clear, broadly accurate definition. It is not synonymous with or directly taxonomically related to hill.",
+        "verdict": "pass"
+      },
+      "category": "自然地形",
+      "clarity": "Very clear.",
+      "concreteness": "Very concrete and visible.",
+      "definition": "A desert is a large, dry area that receives very little rain.",
+      "dxy": 0.6499132513999939,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": true,
+      "familiarity": "Very familiar.",
+      "generation_rank": 10,
+      "id": "c17-02-y-10",
+      "name": "desert",
+      "pair_id": "c17-02-10",
+      "pos": "noun",
+      "rank": 4,
+      "token_diff": 1,
+      "x_id": "c17-02",
+      "x_tokens": 1,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [
+        "woods"
+      ],
+      "ambiguity": "Low; usually refers to a tree-covered area.",
+      "audit": {
+        "id": "c17-02-y-11",
+        "missing_aliases": [],
+        "reason": "A familiar noun with a clear, accurate definition; woods is already supplied as an alternate name. It is not directly taxonomically related to hill.",
+        "verdict": "pass"
+      },
+      "category": "自然地形",
+      "clarity": "Very clear.",
+      "concreteness": "Very concrete and visible.",
+      "definition": "A forest is a large area of land covered mainly with trees.",
+      "dxy": 0.6553571224212646,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": true,
+      "familiarity": "Very familiar.",
+      "generation_rank": 11,
+      "id": "c17-02-y-11",
+      "name": "forest",
+      "pair_id": "c17-02-11",
+      "pos": "noun",
+      "rank": 2,
+      "token_diff": 0,
+      "x_id": "c17-02",
+      "x_tokens": 1,
+      "y_tokens": 1
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Low; usually refers to a natural waterway.",
+      "audit": {
+        "id": "c17-02-y-12",
+        "missing_aliases": [],
+        "reason": "A familiar noun with a clear, broadly accurate definition; rivers vary in size, so large is not essential. It is not directly taxonomically related to hill.",
+        "verdict": "pass"
+      },
+      "category": "自然地形",
+      "clarity": "Very clear.",
+      "concreteness": "Very concrete and visible.",
+      "definition": "A river is a large natural stream of water that flows across land.",
+      "dxy": 0.6490650177001953,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": true,
+      "familiarity": "Very familiar.",
+      "generation_rank": 12,
+      "id": "c17-02-y-12",
+      "name": "river",
+      "pair_id": "c17-02-12",
+      "pos": "noun",
+      "rank": 3,
+      "token_diff": 0,
+      "x_id": "c17-02",
+      "x_tokens": 1,
+      "y_tokens": 1
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Low; usually refers to an inland body of water.",
+      "audit": {
+        "id": "c17-02-y-13",
+        "missing_aliases": [],
+        "reason": "A familiar noun with a clear, accurate definition. It is not synonymous with or directly taxonomically related to hill.",
+        "verdict": "pass"
+      },
+      "category": "自然地形",
+      "clarity": "Very clear.",
+      "concreteness": "Very concrete and visible.",
+      "definition": "A lake is a large body of water surrounded by land.",
+      "dxy": 0.6717774271965027,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": true,
+      "familiarity": "Very familiar.",
+      "generation_rank": 13,
+      "id": "c17-02-y-13",
+      "name": "lake",
+      "pair_id": "c17-02-13",
+      "pos": "noun",
+      "rank": 1,
+      "token_diff": 0,
+      "x_id": "c17-02",
+      "x_tokens": 1,
+      "y_tokens": 1
+    },
+    {
+      "aliases": [
+        "cascade",
+        "falls"
+      ],
+      "ambiguity": "Low; usually refers to falling water.",
+      "audit": {
+        "id": "c17-02-y-14",
+        "missing_aliases": [
+          "falls"
+        ],
+        "reason": "A familiar noun with a clear, accurate definition; cascade is already supplied as an alternate name. It is not directly taxonomically related to hill.",
+        "verdict": "pass"
+      },
+      "category": "自然地形",
+      "clarity": "Very clear.",
+      "concreteness": "Very concrete and visible.",
+      "definition": "A waterfall is a place where water falls over a steep drop in a river or stream.",
+      "dxy": 0.6111130118370056,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Very familiar.",
+      "generation_rank": 14,
+      "id": "c17-02-y-14",
+      "name": "waterfall",
+      "pair_id": "c17-02-14",
+      "pos": "noun",
+      "rank": 6,
+      "token_diff": 1,
+      "x_id": "c17-02",
+      "x_tokens": 1,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Low; usually refers to a geological feature.",
+      "audit": {
+        "id": "c17-02-y-15",
+        "missing_aliases": [],
+        "reason": "A familiar noun with a clear, broadly accurate definition. It is not synonymous with or directly taxonomically related to hill.",
+        "verdict": "pass"
+      },
+      "category": "自然地形",
+      "clarity": "Clear.",
+      "concreteness": "Very concrete and visible.",
+      "definition": "A volcano is an opening in Earth's surface through which lava, ash, and gases can escape.",
+      "dxy": 0.5997114181518555,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Very familiar.",
+      "generation_rank": 15,
+      "id": "c17-02-y-15",
+      "name": "volcano",
+      "pair_id": "c17-02-15",
+      "pos": "noun",
+      "rank": 10,
+      "token_diff": 1,
+      "x_id": "c17-02",
+      "x_tokens": 1,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [
+        "cavern"
+      ],
+      "ambiguity": "Low; usually refers to a natural underground space.",
+      "audit": {
+        "id": "c17-02-y-16",
+        "missing_aliases": [
+          "cavern"
+        ],
+        "reason": "A familiar noun with a clear, broadly accurate definition; caves need not have an opening directly to the outside. It is not directly taxonomically related to hill.",
+        "verdict": "pass"
+      },
+      "category": "自然地形",
+      "clarity": "Very clear.",
+      "concreteness": "Very concrete and visible.",
+      "definition": "A cave is a natural hollow space in rock, usually with an opening to the outside.",
+      "dxy": 0.5966951847076416,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Very familiar.",
+      "generation_rank": 16,
+      "id": "c17-02-y-16",
+      "name": "cave",
+      "pair_id": "c17-02-16",
+      "pos": "noun",
+      "rank": 12,
+      "token_diff": 1,
+      "x_id": "c17-02",
+      "x_tokens": 1,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Low; usually refers to a moving mass of ice.",
+      "audit": {
+        "id": "c17-02-y-17",
+        "missing_aliases": [],
+        "reason": "A familiar geographic noun with a clear, accurate definition. It is not synonymous with or directly taxonomically related to hill.",
+        "verdict": "pass"
+      },
+      "category": "自然地形",
+      "clarity": "Clear.",
+      "concreteness": "Very concrete and visible.",
+      "definition": "A glacier is a large mass of ice that moves slowly over land.",
+      "dxy": 0.6221901178359985,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": true,
+      "familiarity": "Familiar.",
+      "generation_rank": 17,
+      "id": "c17-02-y-17",
+      "name": "glacier",
+      "pair_id": "c17-02-17",
+      "pos": "noun",
+      "rank": 5,
+      "token_diff": 1,
+      "x_id": "c17-02",
+      "x_tokens": 1,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [
+        "sand dune"
+      ],
+      "ambiguity": "Low; usually refers to a sandy landform.",
+      "audit": {
+        "id": "c17-02-y-18",
+        "missing_aliases": [
+          "sand dune"
+        ],
+        "reason": "A familiar noun with a clear, accurate definition. It is not synonymous with or directly taxonomically related to hill.",
+        "verdict": "pass"
+      },
+      "category": "自然地形",
+      "clarity": "Clear.",
+      "concreteness": "Very concrete and visible.",
+      "definition": "A dune is a mound or ridge of sand shaped by the wind.",
+      "dxy": 0.474509060382843,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Familiar.",
+      "generation_rank": 18,
+      "id": "c17-02-y-18",
+      "name": "dune",
+      "pair_id": "c17-02-18",
+      "pos": "noun",
+      "rank": 15,
+      "token_diff": 1,
+      "x_id": "c17-02",
+      "x_tokens": 1,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Low; usually refers to a coastal landform.",
+      "audit": {
+        "id": "c17-02-y-19",
+        "missing_aliases": [],
+        "reason": "A familiar geographic noun with a clear, accurate definition. It is not synonymous with or directly taxonomically related to hill.",
+        "verdict": "pass"
+      },
+      "category": "自然地形",
+      "clarity": "Clear.",
+      "concreteness": "Very concrete and visible.",
+      "definition": "A peninsula is an area of land surrounded by water on most sides and joined to a larger land area.",
+      "dxy": 0.4949350357055664,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Familiar.",
+      "generation_rank": 19,
+      "id": "c17-02-y-19",
+      "name": "peninsula",
+      "pair_id": "c17-02-19",
+      "pos": "noun",
+      "rank": 14,
+      "token_diff": 1,
+      "x_id": "c17-02",
+      "x_tokens": 1,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Low; usually refers to open grassland.",
+      "audit": {
+        "id": "c17-02-y-20",
+        "missing_aliases": [],
+        "reason": "A familiar noun with a clear, broadly accurate definition; grazing is not necessary for a meadow. It is not synonymous with or directly taxonomically related to hill.",
+        "verdict": "pass"
+      },
+      "category": "自然地形",
+      "clarity": "Very clear.",
+      "concreteness": "Very concrete and visible.",
+      "definition": "A meadow is a field of grass and wild plants, often used for grazing.",
+      "dxy": 0.6029358506202698,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Very familiar.",
+      "generation_rank": 20,
+      "id": "c17-02-y-20",
+      "name": "meadow",
+      "pair_id": "c17-02-20",
+      "pos": "noun",
+      "rank": 7,
+      "token_diff": 1,
+      "x_id": "c17-02",
+      "x_tokens": 1,
+      "y_tokens": 2
+    }
+  ]
+}

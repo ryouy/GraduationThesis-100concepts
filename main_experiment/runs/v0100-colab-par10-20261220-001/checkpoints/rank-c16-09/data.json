@@ -1,0 +1,704 @@
+{
+  "models": {
+    "api": {
+      "model": "gpt-6-luna",
+      "reasoning_effort": "medium",
+      "temperature": null
+    },
+    "embedding": {
+      "id": "sentence-transformers/all-mpnet-base-v2",
+      "revision": "e8c3b32edf5434bc2275fc9bab85f82640a19130"
+    },
+    "models": {
+      "0.5B": {
+        "hidden_size": 896,
+        "id": "Qwen/Qwen2.5-0.5B-Instruct",
+        "layers": 24,
+        "revision": "7ae557604adf67be50417f59c2c2f167def9a775"
+      },
+      "1.5B": {
+        "id": "Qwen/Qwen2.5-1.5B-Instruct",
+        "revision": null
+      },
+      "3B": {
+        "id": "Qwen/Qwen2.5-3B-Instruct",
+        "revision": null
+      },
+      "7B": {
+        "id": "Qwen/Qwen2.5-7B-Instruct",
+        "revision": null
+      }
+    },
+    "primary": "0.5B"
+  },
+  "x": {
+    "aliases": [
+      "computer printer"
+    ],
+    "ambiguity": "Low: usually refers to a device that prints documents.",
+    "audit": {
+      "id": "c16-09",
+      "missing_aliases": [],
+      "reason": "The definition clearly describes the familiar document and image printing device.",
+      "verdict": "pass"
+    },
+    "category": "電子機器",
+    "clarity": "Very clear: a familiar document-producing device.",
+    "concreteness": "High: a physical office or home device.",
+    "definition": "A printer is an electronic device that produces text or images on paper.",
+    "excluded_reasons": [],
+    "familiarity": "High: common in homes, schools, and workplaces.",
+    "generation_rank": 9,
+    "id": "c16-09",
+    "name": "Printer",
+    "pos": "noun"
+  },
+  "y_candidates": [
+    {
+      "aliases": [
+        "document scanner",
+        "image scanner"
+      ],
+      "ambiguity": "Low: usually means a device for digitizing documents or images.",
+      "audit": {
+        "id": "c16-09-y-01",
+        "missing_aliases": [
+          "image scanner"
+        ],
+        "reason": "A familiar device, clearly and accurately defined; it is a noun and is distinct from a printer, with no direct synonym, alias, hypernym, or hyponym relation.",
+        "verdict": "pass"
+      },
+      "category": "電子機器",
+      "clarity": "Very clear: a device that digitizes documents.",
+      "concreteness": "High: a physical electronic device.",
+      "definition": "A scanner is a device that converts a paper document or image into digital data.",
+      "dxy": 0.4313200116157532,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "High: common in homes and offices.",
+      "generation_rank": 1,
+      "id": "c16-09-y-01",
+      "name": "Scanner",
+      "pair_id": "c16-09-01",
+      "pos": "noun",
+      "rank": 12,
+      "token_diff": 0,
+      "x_id": "c16-09",
+      "x_tokens": 1,
+      "y_tokens": 1
+    },
+    {
+      "aliases": [
+        "copier",
+        "copy machine",
+        "copying machine"
+      ],
+      "ambiguity": "Low: usually means a machine for copying documents.",
+      "audit": {
+        "id": "c16-09-y-02",
+        "missing_aliases": [
+          "copy machine",
+          "copying machine"
+        ],
+        "reason": "A familiar office machine, clearly and accurately defined; it is a noun and is distinct from a printer, with no direct synonym, alias, hypernym, or hyponym relation.",
+        "verdict": "pass"
+      },
+      "category": "電子機器",
+      "clarity": "Very clear: a machine that copies documents.",
+      "concreteness": "High: a physical office machine.",
+      "definition": "A photocopier is a machine that makes paper copies of documents.",
+      "dxy": 0.3718951940536499,
+      "eligible": false,
+      "excluded_reasons": [
+        "token_difference"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "High: commonly found in workplaces and schools.",
+      "generation_rank": 2,
+      "id": "c16-09-y-02",
+      "name": "Photocopier",
+      "pair_id": "c16-09-02",
+      "pos": "noun",
+      "rank": null,
+      "token_diff": 2,
+      "x_id": "c16-09",
+      "x_tokens": 1,
+      "y_tokens": 3
+    },
+    {
+      "aliases": [
+        "facsimile machine",
+        "fax"
+      ],
+      "ambiguity": "Low: usually refers to a document-transmission device.",
+      "audit": {
+        "id": "c16-09-y-03",
+        "missing_aliases": [
+          "facsimile machine"
+        ],
+        "reason": "A recognizable device, clearly and accurately defined; it is a noun and is distinct from a printer, with no direct synonym, alias, hypernym, or hyponym relation.",
+        "verdict": "pass"
+      },
+      "category": "電子機器",
+      "clarity": "Clear: a device for sending and receiving document copies.",
+      "concreteness": "High: a physical electronic device.",
+      "definition": "A fax machine is a device that sends and receives copies of documents over a telephone line.",
+      "dxy": 0.46879392862319946,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Moderate: familiar in many workplaces.",
+      "generation_rank": 3,
+      "id": "c16-09-y-03",
+      "name": "Fax machine",
+      "pair_id": "c16-09-03",
+      "pos": "noun",
+      "rank": 16,
+      "token_diff": 1,
+      "x_id": "c16-09",
+      "x_tokens": 1,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Low: usually means an electronic information-processing device.",
+      "audit": {
+        "id": "c16-09-y-04",
+        "missing_aliases": [],
+        "reason": "A highly familiar device, clearly and accurately defined; it is a noun and is distinct from a printer, with no direct synonym, alias, hypernym, or hyponym relation.",
+        "verdict": "pass"
+      },
+      "category": "電子機器",
+      "clarity": "Very clear: a device that processes information.",
+      "concreteness": "High: a physical electronic device.",
+      "definition": "A computer is an electronic device that processes and stores information.",
+      "dxy": 0.5532808899879456,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Very high: widely used at home, school, and work.",
+      "generation_rank": 4,
+      "id": "c16-09-y-04",
+      "name": "Computer",
+      "pair_id": "c16-09-04",
+      "pos": "noun",
+      "rank": 10,
+      "token_diff": 0,
+      "x_id": "c16-09",
+      "x_tokens": 1,
+      "y_tokens": 1
+    },
+    {
+      "aliases": [
+        "computer monitor",
+        "display",
+        "screen"
+      ],
+      "ambiguity": "Moderate: it can also refer to a person or device that observes something.",
+      "audit": {
+        "id": "c16-09-y-05",
+        "missing_aliases": [
+          "display"
+        ],
+        "reason": "A familiar display device, clearly and accurately defined; it is a noun and is distinct from a printer, with no direct synonym, alias, hypernym, or hyponym relation.",
+        "verdict": "pass"
+      },
+      "category": "電子機器",
+      "clarity": "Clear: a screen used to view computer output.",
+      "concreteness": "High: a physical display device.",
+      "definition": "A monitor is a screen that displays images and information from a computer.",
+      "dxy": 0.5615007281303406,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "High: common with desktop computers.",
+      "generation_rank": 5,
+      "id": "c16-09-y-05",
+      "name": "Monitor",
+      "pair_id": "c16-09-05",
+      "pos": "noun",
+      "rank": 9,
+      "token_diff": 0,
+      "x_id": "c16-09",
+      "x_tokens": 1,
+      "y_tokens": 1
+    },
+    {
+      "aliases": [
+        "computer keyboard"
+      ],
+      "ambiguity": "Moderate: it can also mean the keys on a musical instrument.",
+      "audit": {
+        "id": "c16-09-y-06",
+        "missing_aliases": [],
+        "reason": "A familiar input device, clearly and accurately defined; it is a noun and is distinct from a printer, with no direct synonym, alias, hypernym, or hyponym relation.",
+        "verdict": "pass"
+      },
+      "category": "電子機器",
+      "clarity": "Clear: a device for entering text and commands.",
+      "concreteness": "High: a physical input device.",
+      "definition": "A keyboard is a set of keys used to enter letters and commands into a device.",
+      "dxy": 0.6174702644348145,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": true,
+      "familiarity": "Very high: commonly used with computers.",
+      "generation_rank": 6,
+      "id": "c16-09-y-06",
+      "name": "Keyboard",
+      "pair_id": "c16-09-06",
+      "pos": "noun",
+      "rank": 3,
+      "token_diff": 0,
+      "x_id": "c16-09",
+      "x_tokens": 1,
+      "y_tokens": 1
+    },
+    {
+      "aliases": [
+        "computer mouse"
+      ],
+      "ambiguity": "High: it can also refer to a small animal.",
+      "audit": {
+        "id": "c16-09-y-07",
+        "missing_aliases": [],
+        "reason": "A familiar input device, clearly and accurately defined; it is a noun and is distinct from a printer, with no direct synonym, alias, hypernym, or hyponym relation.",
+        "verdict": "pass"
+      },
+      "category": "電子機器",
+      "clarity": "Clear: a device for controlling a screen pointer.",
+      "concreteness": "High: a physical computer input device.",
+      "definition": "A mouse is a hand-operated device used to move a pointer on a computer screen.",
+      "dxy": 0.6087499260902405,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": true,
+      "familiarity": "Very high: common with desktop computers.",
+      "generation_rank": 7,
+      "id": "c16-09-y-07",
+      "name": "Mouse",
+      "pair_id": "c16-09-07",
+      "pos": "noun",
+      "rank": 5,
+      "token_diff": 0,
+      "x_id": "c16-09",
+      "x_tokens": 1,
+      "y_tokens": 1
+    },
+    {
+      "aliases": [
+        "image projector"
+      ],
+      "ambiguity": "Moderate: it may refer to different kinds of projecting equipment.",
+      "audit": {
+        "id": "c16-09-y-08",
+        "missing_aliases": [],
+        "reason": "A familiar device, clearly and accurately defined; it is a noun and is distinct from a printer, with no direct synonym, alias, hypernym, or hyponym relation.",
+        "verdict": "pass"
+      },
+      "category": "電子機器",
+      "clarity": "Clear: a device for displaying images on a large surface.",
+      "concreteness": "High: a physical electronic device.",
+      "definition": "A projector is a device that displays images or video on a large surface.",
+      "dxy": 0.597754955291748,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "High: often used in classrooms and meeting rooms.",
+      "generation_rank": 8,
+      "id": "c16-09-y-08",
+      "name": "Projector",
+      "pair_id": "c16-09-08",
+      "pos": "noun",
+      "rank": 14,
+      "token_diff": 1,
+      "x_id": "c16-09",
+      "x_tokens": 1,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Low: usually means a machine for typing text on paper.",
+      "audit": {
+        "id": "c16-09-y-09",
+        "missing_aliases": [],
+        "reason": "A clearly described, familiar machine; the definition is accurate, it is a noun, and it is distinct from a printer, with no direct synonym, alias, hypernym, or hyponym relation.",
+        "verdict": "pass"
+      },
+      "category": "電子機器",
+      "clarity": "Very clear: a machine for typing directly onto paper.",
+      "concreteness": "High: a physical writing machine.",
+      "definition": "A typewriter is a machine that prints letters onto paper when its keys are pressed.",
+      "dxy": 0.3695526123046875,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Moderate: widely recognized, though less commonly used today.",
+      "generation_rank": 9,
+      "id": "c16-09-y-09",
+      "name": "Typewriter",
+      "pair_id": "c16-09-09",
+      "pos": "noun",
+      "rank": 17,
+      "token_diff": 1,
+      "x_id": "c16-09",
+      "x_tokens": 1,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [
+        "document shredder",
+        "shredder"
+      ],
+      "ambiguity": "Moderate: a shredder can also be designed for materials other than paper.",
+      "audit": {
+        "id": "c16-09-y-10",
+        "missing_aliases": [
+          "document shredder"
+        ],
+        "reason": "A familiar office machine, clearly and accurately defined; it is a noun and is distinct from a printer, with no direct synonym, alias, hypernym, or hyponym relation.",
+        "verdict": "pass"
+      },
+      "category": "電子機器",
+      "clarity": "Very clear: a machine that destroys documents by cutting them.",
+      "concreteness": "High: a physical office machine.",
+      "definition": "A paper shredder is a machine that cuts documents into narrow pieces.",
+      "dxy": 0.5068144202232361,
+      "eligible": false,
+      "excluded_reasons": [
+        "token_difference"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "High: commonly found in offices.",
+      "generation_rank": 10,
+      "id": "c16-09-y-10",
+      "name": "Paper shredder",
+      "pair_id": "c16-09-10",
+      "pos": "noun",
+      "rank": null,
+      "token_diff": 2,
+      "x_id": "c16-09",
+      "x_tokens": 1,
+      "y_tokens": 3
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Low: usually means a tool for fastening paper.",
+      "audit": {
+        "id": "c16-09-y-11",
+        "missing_aliases": [],
+        "reason": "A highly familiar tool, clearly and accurately defined; it is a noun and is distinct from a printer, with no direct synonym, alias, hypernym, or hyponym relation.",
+        "verdict": "pass"
+      },
+      "category": "電子機器",
+      "clarity": "Very clear: a tool that joins sheets of paper.",
+      "concreteness": "High: a physical office tool.",
+      "definition": "A stapler is a handheld device that fastens sheets of paper together with metal staples.",
+      "dxy": 0.5570178031921387,
+      "eligible": false,
+      "excluded_reasons": [
+        "token_difference"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "Very high: common in homes, schools, and offices.",
+      "generation_rank": 11,
+      "id": "c16-09-y-11",
+      "name": "Stapler",
+      "pair_id": "c16-09-11",
+      "pos": "noun",
+      "rank": null,
+      "token_diff": 2,
+      "x_id": "c16-09",
+      "x_tokens": 1,
+      "y_tokens": 3
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Moderate: it can also mean a newspaper, essay, or official document.",
+      "audit": {
+        "id": "c16-09-y-12",
+        "missing_aliases": [],
+        "reason": "A familiar material, clearly and accurately defined; it is a noun and is distinct from a printer, with no direct synonym, alias, hypernym, or hyponym relation.",
+        "verdict": "pass"
+      },
+      "category": "電子機器",
+      "clarity": "Clear: a common thin material for writing and other uses.",
+      "concreteness": "High: a tangible sheet material.",
+      "definition": "Paper is a thin material made from fibers and used for writing or wrapping.",
+      "dxy": 0.4952425956726074,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Very high: used in everyday life.",
+      "generation_rank": 12,
+      "id": "c16-09-y-12",
+      "name": "Paper",
+      "pair_id": "c16-09-12",
+      "pos": "noun",
+      "rank": 11,
+      "token_diff": 0,
+      "x_id": "c16-09",
+      "x_tokens": 1,
+      "y_tokens": 1
+    },
+    {
+      "aliases": [
+        "exercise book",
+        "notepad"
+      ],
+      "ambiguity": "Moderate: it can also refer to a portable computer.",
+      "audit": {
+        "id": "c16-09-y-13",
+        "missing_aliases": [
+          "exercise book"
+        ],
+        "reason": "A familiar item, clearly and accurately defined; it is a noun and is distinct from a printer, with no direct synonym, alias, hypernym, or hyponym relation.",
+        "verdict": "pass"
+      },
+      "category": "電子機器",
+      "clarity": "Clear: a book for recording written notes.",
+      "concreteness": "High: a physical book of pages.",
+      "definition": "A notebook is a book of blank or lined pages used for writing notes.",
+      "dxy": 0.5416024923324585,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Very high: commonly used for school and personal notes.",
+      "generation_rank": 13,
+      "id": "c16-09-y-13",
+      "name": "Notebook",
+      "pair_id": "c16-09-13",
+      "pos": "noun",
+      "rank": 15,
+      "token_diff": 1,
+      "x_id": "c16-09",
+      "x_tokens": 1,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Moderate: the word also has technical meanings in other fields.",
+      "audit": {
+        "id": "c16-09-y-14",
+        "missing_aliases": [],
+        "reason": "A familiar item, clearly and accurately defined; it is a noun and is distinct from a printer, with no direct synonym, alias, hypernym, or hyponym relation.",
+        "verdict": "pass"
+      },
+      "category": "電子機器",
+      "clarity": "Very clear: a paper container for mailing documents.",
+      "concreteness": "High: a tangible paper container.",
+      "definition": "An envelope is a paper container used to enclose a letter or document for mailing.",
+      "dxy": 0.6260589957237244,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": true,
+      "familiarity": "Very high: commonly used for sending letters.",
+      "generation_rank": 14,
+      "id": "c16-09-y-14",
+      "name": "Envelope",
+      "pair_id": "c16-09-14",
+      "pos": "noun",
+      "rank": 2,
+      "token_diff": 0,
+      "x_id": "c16-09",
+      "x_tokens": 1,
+      "y_tokens": 1
+    },
+    {
+      "aliases": [
+        "photographic camera"
+      ],
+      "ambiguity": "Low: usually means a device for capturing images.",
+      "audit": {
+        "id": "c16-09-y-15",
+        "missing_aliases": [
+          "photographic camera"
+        ],
+        "reason": "A highly familiar device, clearly and accurately defined; it is a noun and is distinct from a printer, with no direct synonym, alias, hypernym, or hyponym relation.",
+        "verdict": "pass"
+      },
+      "category": "電子機器",
+      "clarity": "Very clear: a device for capturing images.",
+      "concreteness": "High: a physical imaging device.",
+      "definition": "A camera is a device that records images as photographs or video.",
+      "dxy": 0.5640844106674194,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Very high: cameras are common in phones and other devices.",
+      "generation_rank": 15,
+      "id": "c16-09-y-15",
+      "name": "Camera",
+      "pair_id": "c16-09-15",
+      "pos": "noun",
+      "rank": 8,
+      "token_diff": 0,
+      "x_id": "c16-09",
+      "x_tokens": 1,
+      "y_tokens": 1
+    },
+    {
+      "aliases": [
+        "smart phone"
+      ],
+      "ambiguity": "Low: usually means an internet-capable mobile phone.",
+      "audit": {
+        "id": "c16-09-y-16",
+        "missing_aliases": [],
+        "reason": "A highly familiar device, clearly and accurately defined; it is a noun and is distinct from a printer, with no direct synonym, alias, hypernym, or hyponym relation.",
+        "verdict": "pass"
+      },
+      "category": "電子機器",
+      "clarity": "Very clear: a mobile phone with computing and internet features.",
+      "concreteness": "High: a handheld electronic device.",
+      "definition": "A smartphone is a mobile phone that can run applications and access the internet.",
+      "dxy": 0.5999565124511719,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Very high: widely used in everyday life.",
+      "generation_rank": 16,
+      "id": "c16-09-y-16",
+      "name": "Smartphone",
+      "pair_id": "c16-09-16",
+      "pos": "noun",
+      "rank": 13,
+      "token_diff": 1,
+      "x_id": "c16-09",
+      "x_tokens": 1,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [
+        "television set",
+        "telly",
+        "TV",
+        "TV set"
+      ],
+      "ambiguity": "Moderate: it can refer to the device or the broadcast medium.",
+      "audit": {
+        "id": "c16-09-y-17",
+        "missing_aliases": [
+          "TV set",
+          "telly"
+        ],
+        "reason": "A highly familiar device, clearly and accurately defined; it is a noun and is distinct from a printer, with no direct synonym, alias, hypernym, or hyponym relation.",
+        "verdict": "pass"
+      },
+      "category": "電子機器",
+      "clarity": "Clear: a device for watching programs.",
+      "concreteness": "High: a physical electronic display.",
+      "definition": "A television is an electronic device that receives and displays broadcast or streamed programs.",
+      "dxy": 0.614090085029602,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Very high: common in homes and public spaces.",
+      "generation_rank": 17,
+      "id": "c16-09-y-17",
+      "name": "Television",
+      "pair_id": "c16-09-17",
+      "pos": "noun",
+      "rank": 7,
+      "token_diff": 1,
+      "x_id": "c16-09",
+      "x_tokens": 1,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [
+        "network router"
+      ],
+      "ambiguity": "Moderate: it can also refer to a woodworking tool.",
+      "audit": {
+        "id": "c16-09-y-18",
+        "missing_aliases": [],
+        "reason": "A familiar networking device, clearly and accurately defined; it is a noun and is distinct from a printer, with no direct synonym, alias, hypernym, or hyponym relation.",
+        "verdict": "pass"
+      },
+      "category": "電子機器",
+      "clarity": "Clear: a device that directs network data.",
+      "concreteness": "High: a physical networking device.",
+      "definition": "A router is a device that directs data between a local network and other networks.",
+      "dxy": 0.6288340091705322,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": true,
+      "familiarity": "High: common in homes and offices.",
+      "generation_rank": 18,
+      "id": "c16-09-y-18",
+      "name": "Router",
+      "pair_id": "c16-09-18",
+      "pos": "noun",
+      "rank": 1,
+      "token_diff": 0,
+      "x_id": "c16-09",
+      "x_tokens": 1,
+      "y_tokens": 1
+    },
+    {
+      "aliases": [
+        "audio speaker",
+        "loudspeaker"
+      ],
+      "ambiguity": "High: it can also mean a person who speaks.",
+      "audit": {
+        "id": "c16-09-y-19",
+        "missing_aliases": [
+          "audio speaker"
+        ],
+        "reason": "A familiar audio device, clearly and accurately defined; it is a noun and is distinct from a printer, with no direct synonym, alias, hypernym, or hyponym relation.",
+        "verdict": "pass"
+      },
+      "category": "電子機器",
+      "clarity": "Clear: a device that produces sound from an audio signal.",
+      "concreteness": "High: a physical audio device.",
+      "definition": "A speaker is a device that converts electrical signals into sound.",
+      "dxy": 0.609340250492096,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": true,
+      "familiarity": "Very high: speakers are common in homes and electronic devices.",
+      "generation_rank": 19,
+      "id": "c16-09-y-19",
+      "name": "Speaker",
+      "pair_id": "c16-09-19",
+      "pos": "noun",
+      "rank": 4,
+      "token_diff": 0,
+      "x_id": "c16-09",
+      "x_tokens": 1,
+      "y_tokens": 1
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Low: usually means a tool for doing arithmetic.",
+      "audit": {
+        "id": "c16-09-y-20",
+        "missing_aliases": [],
+        "reason": "A highly familiar device, clearly and accurately defined; it is a noun and is distinct from a printer, with no direct synonym, alias, hypernym, or hyponym relation.",
+        "verdict": "pass"
+      },
+      "category": "電子機器",
+      "clarity": "Very clear: a device for calculating numbers.",
+      "concreteness": "High: a physical handheld or desktop device.",
+      "definition": "A calculator is a device used to perform mathematical operations.",
+      "dxy": 0.6076623201370239,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Very high: commonly used at school, home, and work.",
+      "generation_rank": 20,
+      "id": "c16-09-y-20",
+      "name": "Calculator",
+      "pair_id": "c16-09-20",
+      "pos": "noun",
+      "rank": 6,
+      "token_diff": 0,
+      "x_id": "c16-09",
+      "x_tokens": 1,
+      "y_tokens": 1
+    }
+  ]
+}

@@ -1,0 +1,727 @@
+{
+  "models": {
+    "api": {
+      "model": "gpt-6-luna",
+      "reasoning_effort": "medium",
+      "temperature": null
+    },
+    "embedding": {
+      "id": "sentence-transformers/all-mpnet-base-v2",
+      "revision": "e8c3b32edf5434bc2275fc9bab85f82640a19130"
+    },
+    "models": {
+      "0.5B": {
+        "hidden_size": 896,
+        "id": "Qwen/Qwen2.5-0.5B-Instruct",
+        "layers": 24,
+        "revision": "7ae557604adf67be50417f59c2c2f167def9a775"
+      },
+      "1.5B": {
+        "id": "Qwen/Qwen2.5-1.5B-Instruct",
+        "revision": null
+      },
+      "3B": {
+        "id": "Qwen/Qwen2.5-3B-Instruct",
+        "revision": null
+      },
+      "7B": {
+        "id": "Qwen/Qwen2.5-7B-Instruct",
+        "revision": null
+      }
+    },
+    "primary": "0.5B"
+  },
+  "x": {
+    "aliases": [
+      "pair of pliers"
+    ],
+    "ambiguity": "Low; clearly refers to a gripping tool.",
+    "audit": {
+      "id": "c14-06",
+      "missing_aliases": [
+        "pair of pliers"
+      ],
+      "reason": "The definition is clear and accurate; the plural noun form is standard for this tool. “Pair of pliers” is also a common alternate expression.",
+      "verdict": "pass"
+    },
+    "category": "工具",
+    "clarity": "Clear; the jaws and purpose are easy to picture.",
+    "concreteness": "Very high; a tangible hand tool.",
+    "definition": "Pliers are a hand tool with pivoted jaws used for gripping or bending objects.",
+    "excluded_reasons": [],
+    "familiarity": "High; commonly known.",
+    "generation_rank": 6,
+    "id": "c14-06",
+    "name": "pliers",
+    "pos": "plural noun"
+  },
+  "y_candidates": [
+    {
+      "aliases": [],
+      "ambiguity": "Low; commonly refers to the striking tool.",
+      "audit": {
+        "id": "c14-06-y-01",
+        "missing_aliases": [],
+        "reason": "The definition is clear and accurate, and the term is familiar, but its part of speech is singular noun rather than the plural noun of X.",
+        "verdict": "fail"
+      },
+      "category": "工具",
+      "clarity": "Clear; its shape and use are easy to picture.",
+      "concreteness": "Very high; a tangible hand tool.",
+      "definition": "A hammer is a tool with a heavy head used for striking objects.",
+      "dxy": 0.6080793142318726,
+      "eligible": false,
+      "excluded_reasons": [
+        "concept_audit_fail",
+        "part_of_speech"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "High; commonly known.",
+      "generation_rank": 1,
+      "id": "c14-06-y-01",
+      "name": "hammer",
+      "pair_id": "c14-06-01",
+      "pos": "singular noun",
+      "rank": null,
+      "token_diff": 0,
+      "x_id": "c14-06",
+      "x_tokens": 1,
+      "y_tokens": 1
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Low; commonly refers to the hand tool.",
+      "audit": {
+        "id": "c14-06-y-02",
+        "missing_aliases": [],
+        "reason": "The definition is clear and accurate, and the term is familiar, but its part of speech is singular noun rather than the plural noun of X.",
+        "verdict": "fail"
+      },
+      "category": "工具",
+      "clarity": "Clear; its purpose is easy to understand.",
+      "concreteness": "Very high; a tangible hand tool.",
+      "definition": "A screwdriver is a hand tool used to turn screws.",
+      "dxy": 0.4205670952796936,
+      "eligible": false,
+      "excluded_reasons": [
+        "concept_audit_fail",
+        "part_of_speech",
+        "token_difference"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "High; commonly known.",
+      "generation_rank": 2,
+      "id": "c14-06-y-02",
+      "name": "screwdriver",
+      "pair_id": "c14-06-02",
+      "pos": "singular noun",
+      "rank": null,
+      "token_diff": 2,
+      "x_id": "c14-06",
+      "x_tokens": 1,
+      "y_tokens": 3
+    },
+    {
+      "aliases": [
+        "spanner"
+      ],
+      "ambiguity": "Low; clearly refers to a turning tool.",
+      "audit": {
+        "id": "c14-06-y-03",
+        "missing_aliases": [],
+        "reason": "The definition is clear and accurate, and “spanner” is already listed as an alternate name, but its part of speech is singular noun rather than the plural noun of X.",
+        "verdict": "fail"
+      },
+      "category": "工具",
+      "clarity": "Clear; its shape and use are easy to picture.",
+      "concreteness": "Very high; a tangible hand tool.",
+      "definition": "A wrench is a hand tool used to turn nuts, bolts, or pipes.",
+      "dxy": 0.4613102674484253,
+      "eligible": false,
+      "excluded_reasons": [
+        "concept_audit_fail",
+        "part_of_speech"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "High; commonly known.",
+      "generation_rank": 3,
+      "id": "c14-06-y-03",
+      "name": "wrench",
+      "pair_id": "c14-06-03",
+      "pos": "singular noun",
+      "rank": null,
+      "token_diff": 1,
+      "x_id": "c14-06",
+      "x_tokens": 1,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [
+        "pair of scissors",
+        "shears"
+      ],
+      "ambiguity": "Low; commonly refers to the cutting tool.",
+      "audit": {
+        "id": "c14-06-y-04",
+        "missing_aliases": [
+          "shears"
+        ],
+        "reason": "The definition is clear and accurate, and the plural noun matches X’s part of speech. Scissors are familiar and are neither synonymous with nor a direct hypernym or hyponym of pliers.",
+        "verdict": "pass"
+      },
+      "category": "工具",
+      "clarity": "Clear; the blades and purpose are easy to picture.",
+      "concreteness": "Very high; a tangible household tool.",
+      "definition": "Scissors are a cutting tool with two pivoted blades.",
+      "dxy": 0.5054727792739868,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": true,
+      "familiarity": "High; commonly known.",
+      "generation_rank": 4,
+      "id": "c14-06-y-04",
+      "name": "scissors",
+      "pair_id": "c14-06-04",
+      "pos": "plural noun",
+      "rank": 1,
+      "token_diff": 1,
+      "x_id": "c14-06",
+      "x_tokens": 1,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [
+        "forceps",
+        "pair of tweezers"
+      ],
+      "ambiguity": "Low; clearly refers to a small picking tool.",
+      "audit": {
+        "id": "c14-06-y-05",
+        "missing_aliases": [
+          "forceps"
+        ],
+        "reason": "The definition is clear and accurate, and the plural noun matches X’s part of speech. Tweezers are familiar and are neither synonymous with nor a direct hypernym or hyponym of pliers.",
+        "verdict": "pass"
+      },
+      "category": "工具",
+      "clarity": "Clear; its small shape and use are easy to picture.",
+      "concreteness": "Very high; a tangible handheld object.",
+      "definition": "Tweezers are a small tool with two joined arms used for picking up tiny objects.",
+      "dxy": 0.47299593687057495,
+      "eligible": false,
+      "excluded_reasons": [
+        "token_difference"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "High; commonly known.",
+      "generation_rank": 5,
+      "id": "c14-06-y-05",
+      "name": "tweezers",
+      "pair_id": "c14-06-05",
+      "pos": "plural noun",
+      "rank": null,
+      "token_diff": 3,
+      "x_id": "c14-06",
+      "x_tokens": 1,
+      "y_tokens": 4
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Low; commonly refers to a fastening device.",
+      "audit": {
+        "id": "c14-06-y-06",
+        "missing_aliases": [],
+        "reason": "The definition is clear and broadly accurate, and the term is familiar, but its part of speech is singular noun rather than the plural noun of X.",
+        "verdict": "fail"
+      },
+      "category": "工具",
+      "clarity": "Clear; its holding function is easy to understand.",
+      "concreteness": "Very high; a tangible tool or device.",
+      "definition": "A clamp is a device that holds objects tightly together.",
+      "dxy": 0.5426905751228333,
+      "eligible": false,
+      "excluded_reasons": [
+        "concept_audit_fail",
+        "part_of_speech"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "High; widely encountered.",
+      "generation_rank": 6,
+      "id": "c14-06-y-06",
+      "name": "clamp",
+      "pair_id": "c14-06-06",
+      "pos": "singular noun",
+      "rank": null,
+      "token_diff": 0,
+      "x_id": "c14-06",
+      "x_tokens": 1,
+      "y_tokens": 1
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Low; commonly refers to a cutting tool.",
+      "audit": {
+        "id": "c14-06-y-07",
+        "missing_aliases": [],
+        "reason": "The definition is clear and accurate, and the term is familiar, but its part of speech is singular noun rather than the plural noun of X.",
+        "verdict": "fail"
+      },
+      "category": "工具",
+      "clarity": "Clear; its blade and purpose are easy to picture.",
+      "concreteness": "Very high; a tangible tool.",
+      "definition": "A saw is a tool with a toothed blade used for cutting material.",
+      "dxy": 0.5829206705093384,
+      "eligible": false,
+      "excluded_reasons": [
+        "concept_audit_fail",
+        "part_of_speech"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "High; commonly known.",
+      "generation_rank": 7,
+      "id": "c14-06-y-07",
+      "name": "saw",
+      "pair_id": "c14-06-07",
+      "pos": "singular noun",
+      "rank": null,
+      "token_diff": 1,
+      "x_id": "c14-06",
+      "x_tokens": 1,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Low; clearly refers to a cutting tool.",
+      "audit": {
+        "id": "c14-06-y-08",
+        "missing_aliases": [],
+        "reason": "The definition is clear and accurate, though somewhat broad; its part of speech is singular noun rather than the plural noun of X.",
+        "verdict": "fail"
+      },
+      "category": "工具",
+      "clarity": "Clear; its edge and purpose are easy to picture.",
+      "concreteness": "Very high; a tangible hand tool.",
+      "definition": "A chisel is a tool with a sharp edge used for cutting or shaping hard materials.",
+      "dxy": 0.5958161950111389,
+      "eligible": false,
+      "excluded_reasons": [
+        "concept_audit_fail",
+        "part_of_speech"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "Medium; familiar to many people.",
+      "generation_rank": 8,
+      "id": "c14-06-y-08",
+      "name": "chisel",
+      "pair_id": "c14-06-08",
+      "pos": "singular noun",
+      "rank": null,
+      "token_diff": 1,
+      "x_id": "c14-06",
+      "x_tokens": 1,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Medium; the word has several common meanings.",
+      "audit": {
+        "id": "c14-06-y-09",
+        "missing_aliases": [],
+        "reason": "The definition is clear and accurate for the tool sense, but the word is ambiguous and its part of speech is singular noun rather than the plural noun of X.",
+        "verdict": "fail"
+      },
+      "category": "工具",
+      "clarity": "Clear when understood as the shaping tool.",
+      "concreteness": "Very high; a tangible hand tool.",
+      "definition": "A file is a tool with a rough surface used to smooth or shape material.",
+      "dxy": 0.6149523258209229,
+      "eligible": false,
+      "excluded_reasons": [
+        "concept_audit_fail",
+        "part_of_speech"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "High; commonly known.",
+      "generation_rank": 9,
+      "id": "c14-06-y-09",
+      "name": "file",
+      "pair_id": "c14-06-09",
+      "pos": "singular noun",
+      "rank": null,
+      "token_diff": 0,
+      "x_id": "c14-06",
+      "x_tokens": 1,
+      "y_tokens": 1
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Medium; the word can also refer to a practice exercise.",
+      "audit": {
+        "id": "c14-06-y-10",
+        "missing_aliases": [],
+        "reason": "The definition is clear and accurate for the tool sense, but the word is ambiguous and its part of speech is singular noun rather than the plural noun of X.",
+        "verdict": "fail"
+      },
+      "category": "工具",
+      "clarity": "Clear; its action and purpose are easy to understand.",
+      "concreteness": "Very high; a tangible power tool.",
+      "definition": "A drill is a tool that rotates a bit to make holes in material.",
+      "dxy": 0.6037530899047852,
+      "eligible": false,
+      "excluded_reasons": [
+        "concept_audit_fail",
+        "part_of_speech"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "High; commonly known.",
+      "generation_rank": 10,
+      "id": "c14-06-y-10",
+      "name": "drill",
+      "pair_id": "c14-06-10",
+      "pos": "singular noun",
+      "rank": null,
+      "token_diff": 1,
+      "x_id": "c14-06",
+      "x_tokens": 1,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [
+        "box cutter",
+        "Stanley knife"
+      ],
+      "ambiguity": "Low; clearly refers to a general-purpose cutting tool.",
+      "audit": {
+        "id": "c14-06-y-11",
+        "missing_aliases": [
+          "Stanley knife"
+        ],
+        "reason": "The definition is clear and accurate, and “box cutter” is already listed, but its part of speech is singular noun rather than the plural noun of X.",
+        "verdict": "fail"
+      },
+      "category": "工具",
+      "clarity": "Clear; its form and use are easy to picture.",
+      "concreteness": "Very high; a tangible hand tool.",
+      "definition": "A utility knife is a knife with a replaceable blade used for general cutting.",
+      "dxy": 0.6069381833076477,
+      "eligible": false,
+      "excluded_reasons": [
+        "concept_audit_fail",
+        "part_of_speech"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "High; commonly known.",
+      "generation_rank": 11,
+      "id": "c14-06-y-11",
+      "name": "utility knife",
+      "pair_id": "c14-06-11",
+      "pos": "singular noun",
+      "rank": null,
+      "token_diff": 1,
+      "x_id": "c14-06",
+      "x_tokens": 1,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [
+        "measuring tape"
+      ],
+      "ambiguity": "Low; commonly refers to a measuring tool.",
+      "audit": {
+        "id": "c14-06-y-12",
+        "missing_aliases": [],
+        "reason": "The definition is clear and accurate, and “measuring tape” is already listed, but its part of speech is singular noun rather than the plural noun of X.",
+        "verdict": "fail"
+      },
+      "category": "工具",
+      "clarity": "Clear; its form and purpose are easy to picture.",
+      "concreteness": "Very high; a tangible measuring instrument.",
+      "definition": "A tape measure is a flexible marked strip used for measuring length.",
+      "dxy": 0.6547075510025024,
+      "eligible": false,
+      "excluded_reasons": [
+        "concept_audit_fail",
+        "part_of_speech"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "High; commonly known.",
+      "generation_rank": 12,
+      "id": "c14-06-y-12",
+      "name": "tape measure",
+      "pair_id": "c14-06-12",
+      "pos": "singular noun",
+      "rank": null,
+      "token_diff": 1,
+      "x_id": "c14-06",
+      "x_tokens": 1,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [
+        "spirit level"
+      ],
+      "ambiguity": "Medium; the word has several common meanings.",
+      "audit": {
+        "id": "c14-06-y-13",
+        "missing_aliases": [],
+        "reason": "The definition is clear and accurate for the measuring-instrument sense, and “spirit level” is already listed, but its part of speech is singular noun rather than the plural noun of X.",
+        "verdict": "fail"
+      },
+      "category": "工具",
+      "clarity": "Clear when understood as the measuring instrument.",
+      "concreteness": "Very high; a tangible measuring instrument.",
+      "definition": "A level is an instrument used to determine whether a surface is horizontal or vertical.",
+      "dxy": 0.8167296648025513,
+      "eligible": false,
+      "excluded_reasons": [
+        "concept_audit_fail",
+        "part_of_speech"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "High; commonly known.",
+      "generation_rank": 13,
+      "id": "c14-06-y-13",
+      "name": "level",
+      "pair_id": "c14-06-13",
+      "pos": "singular noun",
+      "rank": null,
+      "token_diff": 0,
+      "x_id": "c14-06",
+      "x_tokens": 1,
+      "y_tokens": 1
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Low; commonly refers to the climbing structure.",
+      "audit": {
+        "id": "c14-06-y-14",
+        "missing_aliases": [],
+        "reason": "The definition is clear and accurate, and the term is familiar, but its part of speech is singular noun rather than the plural noun of X.",
+        "verdict": "fail"
+      },
+      "category": "工具",
+      "clarity": "Clear; its shape and purpose are easy to picture.",
+      "concreteness": "Very high; a tangible object.",
+      "definition": "A ladder is a frame with rungs used for climbing to higher places.",
+      "dxy": 0.8800560235977173,
+      "eligible": false,
+      "excluded_reasons": [
+        "concept_audit_fail",
+        "part_of_speech"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "High; commonly known.",
+      "generation_rank": 14,
+      "id": "c14-06-y-14",
+      "name": "ladder",
+      "pair_id": "c14-06-14",
+      "pos": "singular noun",
+      "rank": null,
+      "token_diff": 1,
+      "x_id": "c14-06",
+      "x_tokens": 1,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [
+        "paint brush"
+      ],
+      "ambiguity": "Low; clearly refers to a painting tool.",
+      "audit": {
+        "id": "c14-06-y-15",
+        "missing_aliases": [],
+        "reason": "The definition is clear and accurate, and “paint brush” is already listed, but its part of speech is singular noun rather than the plural noun of X.",
+        "verdict": "fail"
+      },
+      "category": "工具",
+      "clarity": "Clear; its form and use are easy to understand.",
+      "concreteness": "Very high; a tangible tool.",
+      "definition": "A paintbrush is a brush used to apply paint to a surface.",
+      "dxy": 0.7556166648864746,
+      "eligible": false,
+      "excluded_reasons": [
+        "concept_audit_fail",
+        "part_of_speech"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "High; commonly known.",
+      "generation_rank": 15,
+      "id": "c14-06-y-15",
+      "name": "paintbrush",
+      "pair_id": "c14-06-15",
+      "pos": "singular noun",
+      "rank": null,
+      "token_diff": 1,
+      "x_id": "c14-06",
+      "x_tokens": 1,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Low; commonly refers to the office device.",
+      "audit": {
+        "id": "c14-06-y-16",
+        "missing_aliases": [],
+        "reason": "The definition is clear and accurate, and the term is familiar, but its part of speech is singular noun rather than the plural noun of X.",
+        "verdict": "fail"
+      },
+      "category": "工具",
+      "clarity": "Clear; its purpose is easy to understand.",
+      "concreteness": "Very high; a tangible object.",
+      "definition": "A stapler is a device that fastens sheets of paper with staples.",
+      "dxy": 0.5817021131515503,
+      "eligible": false,
+      "excluded_reasons": [
+        "concept_audit_fail",
+        "part_of_speech",
+        "token_difference"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "High; commonly known.",
+      "generation_rank": 16,
+      "id": "c14-06-y-16",
+      "name": "stapler",
+      "pair_id": "c14-06-16",
+      "pos": "singular noun",
+      "rank": null,
+      "token_diff": 2,
+      "x_id": "c14-06",
+      "x_tokens": 1,
+      "y_tokens": 3
+    },
+    {
+      "aliases": [
+        "spade"
+      ],
+      "ambiguity": "Low; commonly refers to the digging tool.",
+      "audit": {
+        "id": "c14-06-y-17",
+        "missing_aliases": [
+          "spade"
+        ],
+        "reason": "The definition is clear and accurate, and the term is familiar, but its part of speech is singular noun rather than the plural noun of X.",
+        "verdict": "fail"
+      },
+      "category": "工具",
+      "clarity": "Clear; its shape and uses are easy to picture.",
+      "concreteness": "Very high; a tangible tool.",
+      "definition": "A shovel is a tool with a broad blade used for digging or moving loose material.",
+      "dxy": 0.5617969036102295,
+      "eligible": false,
+      "excluded_reasons": [
+        "concept_audit_fail",
+        "part_of_speech"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "High; commonly known.",
+      "generation_rank": 17,
+      "id": "c14-06-y-17",
+      "name": "shovel",
+      "pair_id": "c14-06-17",
+      "pos": "singular noun",
+      "rank": null,
+      "token_diff": 1,
+      "x_id": "c14-06",
+      "x_tokens": 1,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [
+        "torch"
+      ],
+      "ambiguity": "Medium; the word torch has different regional meanings.",
+      "audit": {
+        "id": "c14-06-y-18",
+        "missing_aliases": [],
+        "reason": "The definition is clear and accurate, and “torch” is already listed as an alternate name, but its part of speech is singular noun rather than the plural noun of X.",
+        "verdict": "fail"
+      },
+      "category": "工具",
+      "clarity": "Clear; its form and purpose are easy to understand.",
+      "concreteness": "Very high; a tangible object.",
+      "definition": "A flashlight is a portable electric light powered by batteries.",
+      "dxy": 0.7533943057060242,
+      "eligible": false,
+      "excluded_reasons": [
+        "concept_audit_fail",
+        "part_of_speech"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "High; commonly known.",
+      "generation_rank": 18,
+      "id": "c14-06-y-18",
+      "name": "flashlight",
+      "pair_id": "c14-06-18",
+      "pos": "singular noun",
+      "rank": null,
+      "token_diff": 1,
+      "x_id": "c14-06",
+      "x_tokens": 1,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Medium; the word has several common meanings.",
+      "audit": {
+        "id": "c14-06-y-19",
+        "missing_aliases": [],
+        "reason": "The definition is clear and accurate for the lock-operating sense, but the word is ambiguous and its part of speech is singular noun rather than the plural noun of X.",
+        "verdict": "fail"
+      },
+      "category": "工具",
+      "clarity": "Clear when understood as the object used with a lock.",
+      "concreteness": "Very high; a tangible small object.",
+      "definition": "A key is a shaped piece of metal used to operate a lock.",
+      "dxy": 0.5986952185630798,
+      "eligible": false,
+      "excluded_reasons": [
+        "concept_audit_fail",
+        "part_of_speech"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "High; commonly known.",
+      "generation_rank": 19,
+      "id": "c14-06-y-19",
+      "name": "key",
+      "pair_id": "c14-06-19",
+      "pos": "singular noun",
+      "rank": null,
+      "token_diff": 0,
+      "x_id": "c14-06",
+      "x_tokens": 1,
+      "y_tokens": 1
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Medium; the word has several common meanings.",
+      "audit": {
+        "id": "c14-06-y-20",
+        "missing_aliases": [],
+        "reason": "The definition is clear and accurate for the eating-utensil sense, but the word is ambiguous and its part of speech is singular noun rather than the plural noun of X.",
+        "verdict": "fail"
+      },
+      "category": "工具",
+      "clarity": "Clear when understood as the eating utensil.",
+      "concreteness": "Very high; a tangible utensil.",
+      "definition": "A fork is an eating utensil with a handle and several pointed prongs.",
+      "dxy": 0.559319794178009,
+      "eligible": false,
+      "excluded_reasons": [
+        "concept_audit_fail",
+        "part_of_speech"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "High; commonly known.",
+      "generation_rank": 20,
+      "id": "c14-06-y-20",
+      "name": "fork",
+      "pair_id": "c14-06-20",
+      "pos": "singular noun",
+      "rank": null,
+      "token_diff": 0,
+      "x_id": "c14-06",
+      "x_tokens": 1,
+      "y_tokens": 1
+    }
+  ]
+}

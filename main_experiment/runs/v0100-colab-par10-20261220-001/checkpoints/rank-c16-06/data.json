@@ -1,0 +1,710 @@
+{
+  "models": {
+    "api": {
+      "model": "gpt-6-luna",
+      "reasoning_effort": "medium",
+      "temperature": null
+    },
+    "embedding": {
+      "id": "sentence-transformers/all-mpnet-base-v2",
+      "revision": "e8c3b32edf5434bc2275fc9bab85f82640a19130"
+    },
+    "models": {
+      "0.5B": {
+        "hidden_size": 896,
+        "id": "Qwen/Qwen2.5-0.5B-Instruct",
+        "layers": 24,
+        "revision": "7ae557604adf67be50417f59c2c2f167def9a775"
+      },
+      "1.5B": {
+        "id": "Qwen/Qwen2.5-1.5B-Instruct",
+        "revision": null
+      },
+      "3B": {
+        "id": "Qwen/Qwen2.5-3B-Instruct",
+        "revision": null
+      },
+      "7B": {
+        "id": "Qwen/Qwen2.5-7B-Instruct",
+        "revision": null
+      }
+    },
+    "primary": "0.5B"
+  },
+  "x": {
+    "aliases": [
+      "earphones",
+      "headsets"
+    ],
+    "ambiguity": "Low: usually refers to personal audio equipment.",
+    "audit": {
+      "id": "c16-06",
+      "missing_aliases": [],
+      "reason": "The plural noun and definition are appropriate for personal audio equipment worn over or inside the ears.",
+      "verdict": "pass"
+    },
+    "category": "電子機器",
+    "clarity": "Very clear: a familiar audio device.",
+    "concreteness": "High: a physical device worn on the head or ears.",
+    "definition": "Headphones are a pair of speakers worn over or inside the ears.",
+    "excluded_reasons": [],
+    "familiarity": "High: commonly used for listening to audio.",
+    "generation_rank": 6,
+    "id": "c16-06",
+    "name": "Headphones",
+    "pos": "plural noun"
+  },
+  "y_candidates": [
+    {
+      "aliases": [
+        "speakers"
+      ],
+      "ambiguity": "Low: usually refers to audio playback devices.",
+      "audit": {
+        "id": "c16-06-y-01",
+        "missing_aliases": [],
+        "reason": "Familiar plural noun; the definition clearly and accurately describes loudspeakers. It is distinct from headphones and is not their synonym, alias, direct hypernym, or direct hyponym.",
+        "verdict": "pass"
+      },
+      "category": "電子機器",
+      "clarity": "Clear: a familiar audio device.",
+      "concreteness": "High: physical devices used to produce sound.",
+      "definition": "Loudspeakers convert electrical signals into sound that can be heard across a room.",
+      "dxy": 0.6374605894088745,
+      "eligible": false,
+      "excluded_reasons": [
+        "token_difference"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "High: common in homes and public spaces.",
+      "generation_rank": 1,
+      "id": "c16-06-y-01",
+      "name": "Loudspeakers",
+      "pair_id": "c16-06-01",
+      "pos": "plural noun",
+      "rank": null,
+      "token_diff": 2,
+      "x_id": "c16-06",
+      "x_tokens": 2,
+      "y_tokens": 4
+    },
+    {
+      "aliases": [
+        "mics"
+      ],
+      "ambiguity": "Low: usually refers to sound-recording devices.",
+      "audit": {
+        "id": "c16-06-y-02",
+        "missing_aliases": [],
+        "reason": "Familiar plural noun; the definition clearly and accurately describes microphones. It is distinct from headphones and is not their synonym, alias, direct hypernym, or direct hyponym.",
+        "verdict": "pass"
+      },
+      "category": "電子機器",
+      "clarity": "Clear: a familiar sound-capture device.",
+      "concreteness": "High: physical devices used to capture sound.",
+      "definition": "Microphones convert sound waves into electrical signals.",
+      "dxy": 0.6380243897438049,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "High: common in phones, studios, and performances.",
+      "generation_rank": 2,
+      "id": "c16-06-y-02",
+      "name": "Microphones",
+      "pair_id": "c16-06-02",
+      "pos": "plural noun",
+      "rank": 12,
+      "token_diff": 0,
+      "x_id": "c16-06",
+      "x_tokens": 2,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [
+        "radio receivers",
+        "radio sets"
+      ],
+      "ambiguity": "Low: usually refers to devices for receiving broadcasts.",
+      "audit": {
+        "id": "c16-06-y-03",
+        "missing_aliases": [
+          "radio receivers",
+          "radio sets"
+        ],
+        "reason": "Familiar plural noun; the definition clearly describes radios as broadcast receivers. The term has other uses, but the definition resolves the ambiguity. It is distinct from headphones and has no direct synonym or taxonomic relation to them.",
+        "verdict": "pass"
+      },
+      "category": "電子機器",
+      "clarity": "Clear: a familiar broadcast receiver.",
+      "concreteness": "High: physical devices with audio controls.",
+      "definition": "Radios receive and play audio broadcasts transmitted through radio waves.",
+      "dxy": 0.6561439037322998,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "High: widely used for news and music.",
+      "generation_rank": 3,
+      "id": "c16-06-y-03",
+      "name": "Radios",
+      "pair_id": "c16-06-03",
+      "pos": "plural noun",
+      "rank": 11,
+      "token_diff": 0,
+      "x_id": "c16-06",
+      "x_tokens": 2,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [
+        "TV sets",
+        "TVs"
+      ],
+      "ambiguity": "Low: usually refers to household screens.",
+      "audit": {
+        "id": "c16-06-y-04",
+        "missing_aliases": [
+          "TV sets"
+        ],
+        "reason": "Familiar plural noun; the definition clearly and accurately describes televisions. It is distinct from headphones and is not their synonym, alias, direct hypernym, or direct hyponym.",
+        "verdict": "pass"
+      },
+      "category": "電子機器",
+      "clarity": "Clear: a familiar home entertainment device.",
+      "concreteness": "High: physical electronic display devices.",
+      "definition": "Televisions display moving images and play accompanying sound.",
+      "dxy": 0.7363777756690979,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": true,
+      "familiarity": "High: common household appliances.",
+      "generation_rank": 4,
+      "id": "c16-06-y-04",
+      "name": "Televisions",
+      "pair_id": "c16-06-04",
+      "pos": "plural noun",
+      "rank": 5,
+      "token_diff": 0,
+      "x_id": "c16-06",
+      "x_tokens": 2,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [
+        "cell phones",
+        "cellphones",
+        "cellular phones",
+        "mobile phones"
+      ],
+      "ambiguity": "Low: usually refers to internet-connected mobile phones.",
+      "audit": {
+        "id": "c16-06-y-05",
+        "missing_aliases": [
+          "cell phones",
+          "cellphones",
+          "cellular phones"
+        ],
+        "reason": "Familiar plural noun; the definition clearly and accurately describes smartphones. The supplied mobile-phone alias is appropriate. Smartphones are distinct from headphones and have no direct synonym or taxonomic relation to them.",
+        "verdict": "pass"
+      },
+      "category": "電子機器",
+      "clarity": "Clear: a familiar personal electronic device.",
+      "concreteness": "High: handheld electronic devices.",
+      "definition": "Smartphones are handheld computers that can make calls and run applications.",
+      "dxy": 0.7137702703475952,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "High: used widely for communication and apps.",
+      "generation_rank": 5,
+      "id": "c16-06-y-05",
+      "name": "Smartphones",
+      "pair_id": "c16-06-05",
+      "pos": "plural noun",
+      "rank": 8,
+      "token_diff": 0,
+      "x_id": "c16-06",
+      "x_tokens": 2,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [
+        "tablet computers",
+        "tablet PCs"
+      ],
+      "ambiguity": "Medium: the word can also refer to medicinal doses.",
+      "audit": {
+        "id": "c16-06-y-06",
+        "missing_aliases": [
+          "tablet PCs"
+        ],
+        "reason": "Familiar plural noun; the definition clearly and accurately describes touchscreen-operated portable computers. The supplied tablet-computer alias is appropriate. Tablets are distinct from headphones and have no direct synonym or taxonomic relation to them.",
+        "verdict": "pass"
+      },
+      "category": "電子機器",
+      "clarity": "Clear when used for portable computers.",
+      "concreteness": "High: portable touchscreen devices.",
+      "definition": "Tablets are portable computers operated mainly through a touchscreen.",
+      "dxy": 0.7979955673217773,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": true,
+      "familiarity": "High: common personal and educational devices.",
+      "generation_rank": 6,
+      "id": "c16-06-y-06",
+      "name": "Tablets",
+      "pair_id": "c16-06-06",
+      "pos": "plural noun",
+      "rank": 3,
+      "token_diff": 0,
+      "x_id": "c16-06",
+      "x_tokens": 2,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [
+        "notebook computers",
+        "notebooks"
+      ],
+      "ambiguity": "Low: usually refers to portable computers.",
+      "audit": {
+        "id": "c16-06-y-07",
+        "missing_aliases": [
+          "notebook computers"
+        ],
+        "reason": "Familiar plural noun; the definition clearly and accurately describes laptops. The supplied notebook alias is appropriate. Laptops are distinct from headphones and have no direct synonym or taxonomic relation to them.",
+        "verdict": "pass"
+      },
+      "category": "電子機器",
+      "clarity": "Clear: a familiar type of computer.",
+      "concreteness": "High: physical computers designed to be carried.",
+      "definition": "Laptops are portable computers with a screen and keyboard attached by a hinge.",
+      "dxy": 0.7007181644439697,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "High: widely used for work and study.",
+      "generation_rank": 7,
+      "id": "c16-06-y-07",
+      "name": "Laptops",
+      "pair_id": "c16-06-07",
+      "pos": "plural noun",
+      "rank": 9,
+      "token_diff": 0,
+      "x_id": "c16-06",
+      "x_tokens": 2,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [
+        "computer keyboards"
+      ],
+      "ambiguity": "Medium: the word can refer to computer or musical instruments.",
+      "audit": {
+        "id": "c16-06-y-08",
+        "missing_aliases": [
+          "computer keyboards"
+        ],
+        "reason": "Familiar plural noun; the definition clearly describes keyboards used for input or device control. The name can also refer to musical instruments, but the definition clarifies the intended sense. Keyboards are distinct from headphones and have no direct synonym or taxonomic relation to them.",
+        "verdict": "pass"
+      },
+      "category": "電子機器",
+      "clarity": "Clear: a recognizable input device or instrument.",
+      "concreteness": "High: physical sets of keys.",
+      "definition": "Keyboards are sets of keys used to enter characters or control a device.",
+      "dxy": 0.7289449572563171,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "High: common computer and musical equipment.",
+      "generation_rank": 8,
+      "id": "c16-06-y-08",
+      "name": "Keyboards",
+      "pair_id": "c16-06-08",
+      "pos": "plural noun",
+      "rank": 7,
+      "token_diff": 0,
+      "x_id": "c16-06",
+      "x_tokens": 2,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Low: the modifier distinguishes them from animals.",
+      "audit": {
+        "id": "c16-06-y-09",
+        "missing_aliases": [],
+        "reason": "Familiar plural noun; the definition clearly and accurately describes computer mice. The modifier resolves the animal-related ambiguity. They are distinct from headphones and have no direct synonym or taxonomic relation to them.",
+        "verdict": "pass"
+      },
+      "category": "電子機器",
+      "clarity": "Clear: a familiar computer accessory.",
+      "concreteness": "High: small physical computer accessories.",
+      "definition": "Computer mice are handheld devices used to move a pointer on a screen.",
+      "dxy": 0.7313755750656128,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "High: common computer input devices.",
+      "generation_rank": 9,
+      "id": "c16-06-y-09",
+      "name": "Computer mice",
+      "pair_id": "c16-06-09",
+      "pos": "plural noun",
+      "rank": 6,
+      "token_diff": 0,
+      "x_id": "c16-06",
+      "x_tokens": 2,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Low: usually refers to image-capturing devices.",
+      "audit": {
+        "id": "c16-06-y-10",
+        "missing_aliases": [],
+        "reason": "Familiar plural noun; the definition clearly and accurately describes cameras. It is distinct from headphones and is not their synonym, alias, direct hypernym, or direct hyponym.",
+        "verdict": "pass"
+      },
+      "category": "電子機器",
+      "clarity": "Clear: a familiar image-recording device.",
+      "concreteness": "High: physical optical or digital devices.",
+      "definition": "Cameras record still images or moving pictures.",
+      "dxy": 0.8726344704627991,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": true,
+      "familiarity": "High: common in phones and dedicated equipment.",
+      "generation_rank": 10,
+      "id": "c16-06-y-10",
+      "name": "Cameras",
+      "pair_id": "c16-06-10",
+      "pos": "plural noun",
+      "rank": 1,
+      "token_diff": 0,
+      "x_id": "c16-06",
+      "x_tokens": 2,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [
+        "gamepads",
+        "video game controllers"
+      ],
+      "ambiguity": "Low: usually refers to input devices for games.",
+      "audit": {
+        "id": "c16-06-y-11",
+        "missing_aliases": [
+          "video game controllers"
+        ],
+        "reason": "Familiar plural noun; the definition clearly and accurately describes game controllers. It is distinct from headphones and is not their synonym, alias, direct hypernym, or direct hyponym.",
+        "verdict": "pass"
+      },
+      "category": "電子機器",
+      "clarity": "Clear: a familiar gaming accessory.",
+      "concreteness": "High: handheld electronic accessories.",
+      "definition": "Game controllers let players send commands to an electronic game.",
+      "dxy": 0.7925463318824768,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": true,
+      "familiarity": "High: common with video game systems.",
+      "generation_rank": 11,
+      "id": "c16-06-y-11",
+      "name": "Game controllers",
+      "pair_id": "c16-06-11",
+      "pos": "plural noun",
+      "rank": 4,
+      "token_diff": 0,
+      "x_id": "c16-06",
+      "x_tokens": 2,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Low: usually refers to timekeeping devices with alarms.",
+      "audit": {
+        "id": "c16-06-y-12",
+        "missing_aliases": [],
+        "reason": "Familiar plural noun; the definition clearly and accurately describes alarm clocks. It is distinct from headphones and is not their synonym, alias, direct hypernym, or direct hyponym.",
+        "verdict": "pass"
+      },
+      "category": "電子機器",
+      "clarity": "Clear: a familiar device for keeping time.",
+      "concreteness": "High: physical timekeeping devices.",
+      "definition": "Alarm clocks display the time and sound an alert at a set hour.",
+      "dxy": 0.8044134378433228,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": true,
+      "familiarity": "High: common household objects.",
+      "generation_rank": 12,
+      "id": "c16-06-y-12",
+      "name": "Alarm clocks",
+      "pair_id": "c16-06-12",
+      "pos": "plural noun",
+      "rank": 2,
+      "token_diff": 0,
+      "x_id": "c16-06",
+      "x_tokens": 2,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [
+        "watches",
+        "wrist watches"
+      ],
+      "ambiguity": "Low: usually refers to watches worn on the wrist.",
+      "audit": {
+        "id": "c16-06-y-13",
+        "missing_aliases": [
+          "wrist watches"
+        ],
+        "reason": "Familiar plural noun; the definition clearly and accurately describes wristwatches. The supplied watches alias is appropriate. Wristwatches are distinct from headphones and have no direct synonym or taxonomic relation to them.",
+        "verdict": "pass"
+      },
+      "category": "電子機器",
+      "clarity": "Clear: a familiar wearable device.",
+      "concreteness": "High: wearable timekeeping objects.",
+      "definition": "Wristwatches are small timekeeping devices worn on the wrist.",
+      "dxy": 0.6670901775360107,
+      "eligible": false,
+      "excluded_reasons": [
+        "token_difference"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "High: widely recognized personal accessories.",
+      "generation_rank": 13,
+      "id": "c16-06-y-13",
+      "name": "Wristwatches",
+      "pair_id": "c16-06-13",
+      "pos": "plural noun",
+      "rank": null,
+      "token_diff": 2,
+      "x_id": "c16-06",
+      "x_tokens": 2,
+      "y_tokens": 4
+    },
+    {
+      "aliases": [
+        "shades",
+        "sun glasses"
+      ],
+      "ambiguity": "Low: usually refers to tinted eyewear.",
+      "audit": {
+        "id": "c16-06-y-14",
+        "missing_aliases": [
+          "sun glasses"
+        ],
+        "reason": "Familiar plural noun; the definition clearly and accurately describes sunglasses. The supplied shades alias is appropriate. Sunglasses are distinct from headphones and have no direct synonym or taxonomic relation to them.",
+        "verdict": "pass"
+      },
+      "category": "電子機器",
+      "clarity": "Clear: a familiar kind of protective eyewear.",
+      "concreteness": "High: physical eyewear worn on the face.",
+      "definition": "Sunglasses are tinted lenses worn to reduce glare and protect the eyes.",
+      "dxy": 0.5950248837471008,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "High: common outdoor accessories.",
+      "generation_rank": 14,
+      "id": "c16-06-y-14",
+      "name": "Sunglasses",
+      "pair_id": "c16-06-14",
+      "pos": "plural noun",
+      "rank": 17,
+      "token_diff": 1,
+      "x_id": "c16-06",
+      "x_tokens": 2,
+      "y_tokens": 3
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Low: usually refers to protective headgear.",
+      "audit": {
+        "id": "c16-06-y-15",
+        "missing_aliases": [],
+        "reason": "Familiar plural noun; the definition clearly and accurately describes helmets. It is distinct from headphones and is not their synonym, alias, direct hypernym, or direct hyponym.",
+        "verdict": "pass"
+      },
+      "category": "電子機器",
+      "clarity": "Clear: a familiar piece of protective gear.",
+      "concreteness": "High: solid protective equipment worn on the head.",
+      "definition": "Helmets are hard coverings worn to protect the head from injury.",
+      "dxy": 0.5421686768531799,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "High: common in sports and transportation.",
+      "generation_rank": 15,
+      "id": "c16-06-y-15",
+      "name": "Helmets",
+      "pair_id": "c16-06-15",
+      "pos": "plural noun",
+      "rank": 18,
+      "token_diff": 1,
+      "x_id": "c16-06",
+      "x_tokens": 2,
+      "y_tokens": 3
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Low: usually refers to wearable fabric accessories.",
+      "audit": {
+        "id": "c16-06-y-16",
+        "missing_aliases": [],
+        "reason": "Familiar plural noun; the definition clearly and accurately describes scarves. It is distinct from headphones and is not their synonym, alias, direct hypernym, or direct hyponym.",
+        "verdict": "pass"
+      },
+      "category": "電子機器",
+      "clarity": "Clear: a familiar item of clothing.",
+      "concreteness": "High: tangible items of clothing.",
+      "definition": "Scarves are lengths of fabric worn around the neck or head for warmth or decoration.",
+      "dxy": 0.6576728820800781,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "High: common clothing accessories.",
+      "generation_rank": 16,
+      "id": "c16-06-y-16",
+      "name": "Scarves",
+      "pair_id": "c16-06-16",
+      "pos": "plural noun",
+      "rank": 10,
+      "token_diff": 0,
+      "x_id": "c16-06",
+      "x_tokens": 2,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [
+        "knapsacks",
+        "rucksacks"
+      ],
+      "ambiguity": "Low: usually refers to bags worn on the back.",
+      "audit": {
+        "id": "c16-06-y-17",
+        "missing_aliases": [
+          "knapsacks"
+        ],
+        "reason": "Familiar plural noun; the definition clearly and accurately describes backpacks. The supplied rucksack alias is appropriate. Backpacks are distinct from headphones and have no direct synonym or taxonomic relation to them.",
+        "verdict": "pass"
+      },
+      "category": "電子機器",
+      "clarity": "Clear: a familiar kind of carrying bag.",
+      "concreteness": "High: physical bags used to carry belongings.",
+      "definition": "Backpacks are bags carried on the back with shoulder straps.",
+      "dxy": 0.7384171485900879,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "High: common among students and travelers.",
+      "generation_rank": 17,
+      "id": "c16-06-y-17",
+      "name": "Backpacks",
+      "pair_id": "c16-06-17",
+      "pos": "plural noun",
+      "rank": 14,
+      "token_diff": 1,
+      "x_id": "c16-06",
+      "x_tokens": 2,
+      "y_tokens": 3
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Low: usually refers to bound reading material.",
+      "audit": {
+        "id": "c16-06-y-18",
+        "missing_aliases": [],
+        "reason": "Familiar plural noun; the definition clearly and accurately describes books. It is distinct from headphones and is not their synonym, alias, direct hypernym, or direct hyponym.",
+        "verdict": "pass"
+      },
+      "category": "電子機器",
+      "clarity": "Clear: a familiar form of written material.",
+      "concreteness": "High: physical objects with pages and covers.",
+      "definition": "Books are sets of written or printed pages bound together.",
+      "dxy": 0.7189785242080688,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "High: widely used for reading and reference.",
+      "generation_rank": 18,
+      "id": "c16-06-y-18",
+      "name": "Books",
+      "pair_id": "c16-06-18",
+      "pos": "plural noun",
+      "rank": 15,
+      "token_diff": 1,
+      "x_id": "c16-06",
+      "x_tokens": 2,
+      "y_tokens": 1
+    },
+    {
+      "aliases": [
+        "instruments"
+      ],
+      "ambiguity": "Low: usually refers to objects used to make music.",
+      "audit": {
+        "id": "c16-06-y-19",
+        "missing_aliases": [
+          "instruments"
+        ],
+        "reason": "Familiar plural noun; the definition clearly and accurately describes musical instruments. It is distinct from headphones and is not their synonym, alias, direct hypernym, or direct hyponym.",
+        "verdict": "pass"
+      },
+      "category": "電子機器",
+      "clarity": "Clear: a familiar category of music-making objects.",
+      "concreteness": "High: physical objects played to create sound.",
+      "definition": "Musical instruments are objects designed to produce musical sounds.",
+      "dxy": 0.6695310473442078,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "High: common in music-making and performance.",
+      "generation_rank": 19,
+      "id": "c16-06-y-19",
+      "name": "Musical instruments",
+      "pair_id": "c16-06-19",
+      "pos": "plural noun",
+      "rank": 16,
+      "token_diff": 1,
+      "x_id": "c16-06",
+      "x_tokens": 2,
+      "y_tokens": 3
+    },
+    {
+      "aliases": [
+        "bikes",
+        "pushbikes"
+      ],
+      "ambiguity": "Low: usually refers to pedal-powered two-wheeled vehicles.",
+      "audit": {
+        "id": "c16-06-y-20",
+        "missing_aliases": [
+          "pushbikes"
+        ],
+        "reason": "Familiar plural noun; the definition clearly and accurately describes bicycles. The supplied bikes alias is appropriate. Bicycles are distinct from headphones and have no direct synonym or taxonomic relation to them.",
+        "verdict": "pass"
+      },
+      "category": "電子機器",
+      "clarity": "Clear: a familiar human-powered vehicle.",
+      "concreteness": "High: tangible vehicles used for transportation.",
+      "definition": "Bicycles are two-wheeled vehicles propelled by pedals.",
+      "dxy": 0.7407082319259644,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "High: common for travel and recreation.",
+      "generation_rank": 20,
+      "id": "c16-06-y-20",
+      "name": "Bicycles",
+      "pair_id": "c16-06-20",
+      "pos": "plural noun",
+      "rank": 13,
+      "token_diff": 1,
+      "x_id": "c16-06",
+      "x_tokens": 2,
+      "y_tokens": 3
+    }
+  ]
+}

@@ -1,0 +1,725 @@
+{
+  "models": {
+    "api": {
+      "model": "gpt-6-luna",
+      "reasoning_effort": "medium",
+      "temperature": null
+    },
+    "embedding": {
+      "id": "sentence-transformers/all-mpnet-base-v2",
+      "revision": "e8c3b32edf5434bc2275fc9bab85f82640a19130"
+    },
+    "models": {
+      "0.5B": {
+        "hidden_size": 896,
+        "id": "Qwen/Qwen2.5-0.5B-Instruct",
+        "layers": 24,
+        "revision": "7ae557604adf67be50417f59c2c2f167def9a775"
+      },
+      "1.5B": {
+        "id": "Qwen/Qwen2.5-1.5B-Instruct",
+        "revision": null
+      },
+      "3B": {
+        "id": "Qwen/Qwen2.5-3B-Instruct",
+        "revision": null
+      },
+      "7B": {
+        "id": "Qwen/Qwen2.5-7B-Instruct",
+        "revision": null
+      }
+    },
+    "primary": "0.5B"
+  },
+  "x": {
+    "aliases": [
+      "bike"
+    ],
+    "ambiguity": "Low, though it is also used for transportation.",
+    "audit": {
+      "id": "c15-05",
+      "missing_aliases": [],
+      "reason": "“Bicycle” is a familiar noun, and the definition accurately describes the ordinary pedal-powered vehicle. “Bike” is a common alternate name.",
+      "verdict": "pass"
+    },
+    "category": "スポーツ用品",
+    "clarity": "Very clear and specific.",
+    "concreteness": "Very high; a tangible object.",
+    "definition": "A two-wheeled vehicle powered by pedals and used in cycling.",
+    "excluded_reasons": [
+      "duplicate_X_name_or_alias"
+    ],
+    "familiarity": "Very familiar to most people.",
+    "generation_rank": 5,
+    "id": "c15-05",
+    "name": "bicycle",
+    "pos": "noun"
+  },
+  "y_candidates": [
+    {
+      "aliases": [
+        "bike",
+        "motorbike"
+      ],
+      "ambiguity": "Low; it clearly refers to a motor-powered vehicle.",
+      "audit": {
+        "id": "c15-05-y-01",
+        "missing_aliases": [
+          "bike"
+        ],
+        "reason": "“Motorcycle” is a familiar noun, and the definition accurately describes the usual two-wheeled motor vehicle. It is distinct from a pedal-powered bicycle.",
+        "verdict": "pass"
+      },
+      "category": "スポーツ用品",
+      "clarity": "Clear and specific.",
+      "concreteness": "Very high; a tangible vehicle.",
+      "definition": "A two-wheeled vehicle powered by an engine.",
+      "dxy": 0.2238919734954834,
+      "eligible": false,
+      "excluded_reasons": [
+        "X_ineligible",
+        "alias_overlap_X"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "Very familiar to most people.",
+      "generation_rank": 1,
+      "id": "c15-05-y-01",
+      "name": "motorcycle",
+      "pair_id": "c15-05-01",
+      "pos": "noun",
+      "rank": null,
+      "token_diff": 0,
+      "x_id": "c15-05",
+      "x_tokens": 2,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [
+        "kick scooter",
+        "push scooter"
+      ],
+      "ambiguity": "Moderate; it can also refer to a motorized vehicle.",
+      "audit": {
+        "id": "c15-05-y-02",
+        "missing_aliases": [
+          "push scooter"
+        ],
+        "reason": "“Scooter” is a familiar noun. The definition describes a foot-platform scooter, though the word also commonly refers to motorized scooters.",
+        "verdict": "pass"
+      },
+      "category": "スポーツ用品",
+      "clarity": "Clear, though the term has more than one common meaning.",
+      "concreteness": "Very high; a tangible vehicle.",
+      "definition": "A small vehicle with two wheels and a narrow platform for a rider's feet.",
+      "dxy": 0.3298245668411255,
+      "eligible": false,
+      "excluded_reasons": [
+        "X_ineligible"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "Very familiar to most people.",
+      "generation_rank": 2,
+      "id": "c15-05-y-02",
+      "name": "scooter",
+      "pair_id": "c15-05-02",
+      "pos": "noun",
+      "rank": null,
+      "token_diff": 1,
+      "x_id": "c15-05",
+      "x_tokens": 2,
+      "y_tokens": 3
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Low; it clearly refers to a wheeled board.",
+      "audit": {
+        "id": "c15-05-y-03",
+        "missing_aliases": [],
+        "reason": "“Skateboard” is a familiar noun, and the definition clearly and accurately describes it. It is distinct from a bicycle.",
+        "verdict": "pass"
+      },
+      "category": "スポーツ用品",
+      "clarity": "Clear and specific.",
+      "concreteness": "Very high; a tangible object.",
+      "definition": "A short board mounted on small wheels and ridden while standing.",
+      "dxy": 0.44987916946411133,
+      "eligible": false,
+      "excluded_reasons": [
+        "X_ineligible"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "Very familiar to many people.",
+      "generation_rank": 3,
+      "id": "c15-05-y-03",
+      "name": "skateboard",
+      "pair_id": "c15-05-03",
+      "pos": "noun",
+      "rank": null,
+      "token_diff": 1,
+      "x_id": "c15-05",
+      "x_tokens": 2,
+      "y_tokens": 3
+    },
+    {
+      "aliases": [
+        "auto",
+        "automobile"
+      ],
+      "ambiguity": "Low; it commonly refers to a passenger vehicle.",
+      "audit": {
+        "id": "c15-05-y-04",
+        "missing_aliases": [
+          "auto"
+        ],
+        "reason": "“Car” is a very familiar noun, and the definition accurately describes a typical passenger car. “Automobile” is an appropriate alternate name.",
+        "verdict": "pass"
+      },
+      "category": "スポーツ用品",
+      "clarity": "Clear and specific.",
+      "concreteness": "Very high; a tangible vehicle.",
+      "definition": "A road vehicle with an engine and seats for a small number of people.",
+      "dxy": 0.5834604501724243,
+      "eligible": false,
+      "excluded_reasons": [
+        "X_ineligible"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "Extremely familiar to most people.",
+      "generation_rank": 4,
+      "id": "c15-05-y-04",
+      "name": "car",
+      "pair_id": "c15-05-04",
+      "pos": "noun",
+      "rank": null,
+      "token_diff": 1,
+      "x_id": "c15-05",
+      "x_tokens": 2,
+      "y_tokens": 1
+    },
+    {
+      "aliases": [
+        "coach",
+        "motorbus"
+      ],
+      "ambiguity": "Low; it clearly refers to a passenger vehicle.",
+      "audit": {
+        "id": "c15-05-y-05",
+        "missing_aliases": [
+          "coach"
+        ],
+        "reason": "“Bus” is a very familiar noun, and the definition clearly describes its common passenger-transport meaning.",
+        "verdict": "pass"
+      },
+      "category": "スポーツ用品",
+      "clarity": "Clear and specific.",
+      "concreteness": "Very high; a tangible vehicle.",
+      "definition": "A large road vehicle that carries many passengers.",
+      "dxy": 0.6144259572029114,
+      "eligible": false,
+      "excluded_reasons": [
+        "X_ineligible"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "Extremely familiar to most people.",
+      "generation_rank": 5,
+      "id": "c15-05-y-05",
+      "name": "bus",
+      "pair_id": "c15-05-05",
+      "pos": "noun",
+      "rank": null,
+      "token_diff": 1,
+      "x_id": "c15-05",
+      "x_tokens": 2,
+      "y_tokens": 1
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Low; it clearly refers to rail transport.",
+      "audit": {
+        "id": "c15-05-y-06",
+        "missing_aliases": [],
+        "reason": "“Train” is a very familiar noun, and the definition accurately describes a common form of rail transport.",
+        "verdict": "pass"
+      },
+      "category": "スポーツ用品",
+      "clarity": "Clear and specific.",
+      "concreteness": "Very high; a tangible vehicle.",
+      "definition": "A series of connected railway vehicles pulled by a locomotive or powered unit.",
+      "dxy": 0.5432800650596619,
+      "eligible": false,
+      "excluded_reasons": [
+        "X_ineligible"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "Extremely familiar to most people.",
+      "generation_rank": 6,
+      "id": "c15-05-y-06",
+      "name": "train",
+      "pair_id": "c15-05-06",
+      "pos": "noun",
+      "rank": null,
+      "token_diff": 1,
+      "x_id": "c15-05",
+      "x_tokens": 2,
+      "y_tokens": 1
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Low; it clearly refers to protective headgear.",
+      "audit": {
+        "id": "c15-05-y-07",
+        "missing_aliases": [],
+        "reason": "“Helmet” is a very familiar noun, and the definition is clear and accurate.",
+        "verdict": "pass"
+      },
+      "category": "スポーツ用品",
+      "clarity": "Clear and specific.",
+      "concreteness": "Very high; a tangible object.",
+      "definition": "A hard protective covering worn on the head.",
+      "dxy": 0.7188189625740051,
+      "eligible": false,
+      "excluded_reasons": [
+        "X_ineligible"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "Very familiar to most people.",
+      "generation_rank": 7,
+      "id": "c15-05-y-07",
+      "name": "helmet",
+      "pair_id": "c15-05-07",
+      "pos": "noun",
+      "rank": null,
+      "token_diff": 0,
+      "x_id": "c15-05",
+      "x_tokens": 2,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Low; the vehicle-related meaning is familiar.",
+      "audit": {
+        "id": "c15-05-y-08",
+        "missing_aliases": [],
+        "reason": "“Wheel” is a very familiar noun, and the definition accurately describes a common vehicle wheel.",
+        "verdict": "pass"
+      },
+      "category": "スポーツ用品",
+      "clarity": "Clear and specific.",
+      "concreteness": "Very high; a tangible object.",
+      "definition": "A circular object that turns around an axle and helps a vehicle move.",
+      "dxy": 0.4119682312011719,
+      "eligible": false,
+      "excluded_reasons": [
+        "X_ineligible"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "Extremely familiar to most people.",
+      "generation_rank": 8,
+      "id": "c15-05-y-08",
+      "name": "wheel",
+      "pair_id": "c15-05-08",
+      "pos": "noun",
+      "rank": null,
+      "token_diff": 1,
+      "x_id": "c15-05",
+      "x_tokens": 2,
+      "y_tokens": 1
+    },
+    {
+      "aliases": [
+        "foot pedal"
+      ],
+      "ambiguity": "Low; it clearly refers to a foot-operated lever.",
+      "audit": {
+        "id": "c15-05-y-09",
+        "missing_aliases": [
+          "foot pedal"
+        ],
+        "reason": "“Pedal” is a familiar noun, and the definition clearly describes a foot-operated lever used to power or control machinery.",
+        "verdict": "pass"
+      },
+      "category": "スポーツ用品",
+      "clarity": "Clear and specific.",
+      "concreteness": "High; a tangible mechanical part.",
+      "definition": "A lever operated by the foot to power or control a machine.",
+      "dxy": 0.48139315843582153,
+      "eligible": false,
+      "excluded_reasons": [
+        "X_ineligible"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "Very familiar to most people.",
+      "generation_rank": 9,
+      "id": "c15-05-y-09",
+      "name": "pedal",
+      "pair_id": "c15-05-09",
+      "pos": "noun",
+      "rank": null,
+      "token_diff": 0,
+      "x_id": "c15-05",
+      "x_tokens": 2,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Moderate; it has several common uses.",
+      "audit": {
+        "id": "c15-05-y-10",
+        "missing_aliases": [],
+        "reason": "“Chain” is a very familiar noun. The definition accurately describes linked metal components and acknowledges more than one common use.",
+        "verdict": "pass"
+      },
+      "category": "スポーツ用品",
+      "clarity": "Clear, though the word has multiple meanings.",
+      "concreteness": "Very high; a tangible object.",
+      "definition": "A series of connected metal links used to transmit motion or secure an object.",
+      "dxy": 0.6548106670379639,
+      "eligible": false,
+      "excluded_reasons": [
+        "X_ineligible"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "Very familiar to most people.",
+      "generation_rank": 10,
+      "id": "c15-05-y-10",
+      "name": "chain",
+      "pair_id": "c15-05-10",
+      "pos": "noun",
+      "rank": null,
+      "token_diff": 1,
+      "x_id": "c15-05",
+      "x_tokens": 2,
+      "y_tokens": 1
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Moderate; it can refer to several kinds of devices.",
+      "audit": {
+        "id": "c15-05-y-11",
+        "missing_aliases": [],
+        "reason": "“Pump” is a very familiar noun, and the definition accurately describes its common mechanical function despite the word’s range of uses.",
+        "verdict": "pass"
+      },
+      "category": "スポーツ用品",
+      "clarity": "Clear, though the word has multiple common uses.",
+      "concreteness": "Very high; a tangible device.",
+      "definition": "A device that moves air or liquid by suction or pressure.",
+      "dxy": 0.6169142723083496,
+      "eligible": false,
+      "excluded_reasons": [
+        "X_ineligible"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "Very familiar to most people.",
+      "generation_rank": 11,
+      "id": "c15-05-y-11",
+      "name": "pump",
+      "pair_id": "c15-05-11",
+      "pos": "noun",
+      "rank": null,
+      "token_diff": 0,
+      "x_id": "c15-05",
+      "x_tokens": 2,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [
+        "stoplight",
+        "traffic signal"
+      ],
+      "ambiguity": "Low; it clearly refers to a road signal.",
+      "audit": {
+        "id": "c15-05-y-12",
+        "missing_aliases": [
+          "traffic signal"
+        ],
+        "reason": "“Traffic light” is a very familiar noun, and the definition clearly describes its road-signal meaning. “Stoplight” is a common alternate name.",
+        "verdict": "pass"
+      },
+      "category": "スポーツ用品",
+      "clarity": "Clear and specific.",
+      "concreteness": "Very high; a visible physical object.",
+      "definition": "A signal at a road junction that controls the movement of traffic.",
+      "dxy": 0.6175165772438049,
+      "eligible": false,
+      "excluded_reasons": [
+        "X_ineligible"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "Extremely familiar to most people.",
+      "generation_rank": 12,
+      "id": "c15-05-y-12",
+      "name": "traffic light",
+      "pair_id": "c15-05-12",
+      "pos": "noun",
+      "rank": null,
+      "token_diff": 0,
+      "x_id": "c15-05",
+      "x_tokens": 2,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [
+        "roadway"
+      ],
+      "ambiguity": "Low; it commonly refers to a route for travel.",
+      "audit": {
+        "id": "c15-05-y-13",
+        "missing_aliases": [],
+        "reason": "“Road” is a very familiar noun, and the definition clearly describes a prepared route for vehicle travel. “Roadway” is an appropriate alternate name.",
+        "verdict": "pass"
+      },
+      "category": "スポーツ用品",
+      "clarity": "Clear and specific.",
+      "concreteness": "High; a physical surface or route.",
+      "definition": "A prepared surface for vehicles to travel on.",
+      "dxy": 0.5887835025787354,
+      "eligible": false,
+      "excluded_reasons": [
+        "X_ineligible"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "Extremely familiar to most people.",
+      "generation_rank": 13,
+      "id": "c15-05-y-13",
+      "name": "road",
+      "pair_id": "c15-05-13",
+      "pos": "noun",
+      "rank": null,
+      "token_diff": 1,
+      "x_id": "c15-05",
+      "x_tokens": 2,
+      "y_tokens": 1
+    },
+    {
+      "aliases": [
+        "bicycling"
+      ],
+      "ambiguity": "Low; it clearly refers to riding a bicycle.",
+      "audit": {
+        "id": "c15-05-y-14",
+        "missing_aliases": [],
+        "reason": "“Cycling” is a familiar noun for an activity, and the definition accurately describes riding a pedal-powered two-wheeled vehicle. It is not a synonym for the vehicle itself.",
+        "verdict": "pass"
+      },
+      "category": "スポーツ用品",
+      "clarity": "Clear and specific.",
+      "concreteness": "Moderate; it names an activity.",
+      "definition": "The activity or sport of riding a pedal-powered two-wheeled vehicle.",
+      "dxy": 0.17450034618377686,
+      "eligible": false,
+      "excluded_reasons": [
+        "X_ineligible"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "Very familiar to most people.",
+      "generation_rank": 14,
+      "id": "c15-05-y-14",
+      "name": "cycling",
+      "pair_id": "c15-05-14",
+      "pos": "noun",
+      "rank": null,
+      "token_diff": 0,
+      "x_id": "c15-05",
+      "x_tokens": 2,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Moderate; it can describe several kinds of competition.",
+      "audit": {
+        "id": "c15-05-y-15",
+        "missing_aliases": [],
+        "reason": "“Race” is a very familiar noun, and the definition captures the common competition-to-a-finish-line sense, though the word applies to many kinds of competition.",
+        "verdict": "pass"
+      },
+      "category": "スポーツ用品",
+      "clarity": "Clear, though it applies to many types of competition.",
+      "concreteness": "Moderate; it refers to an event.",
+      "definition": "A competition in which participants try to reach a finish line first.",
+      "dxy": 0.7044161558151245,
+      "eligible": false,
+      "excluded_reasons": [
+        "X_ineligible"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "Extremely familiar to most people.",
+      "generation_rank": 15,
+      "id": "c15-05-y-15",
+      "name": "race",
+      "pair_id": "c15-05-15",
+      "pos": "noun",
+      "rank": null,
+      "token_diff": 1,
+      "x_id": "c15-05",
+      "x_tokens": 2,
+      "y_tokens": 1
+    },
+    {
+      "aliases": [
+        "physical fitness"
+      ],
+      "ambiguity": "Low; it commonly refers to physical health and ability.",
+      "audit": {
+        "id": "c15-05-y-16",
+        "missing_aliases": [],
+        "reason": "“Fitness” is a very familiar noun, and the definition gives a clear, common physical-health sense. “Physical fitness” is an appropriate alternate name.",
+        "verdict": "pass"
+      },
+      "category": "スポーツ用品",
+      "clarity": "Clear and widely understood.",
+      "concreteness": "Low; it describes a condition rather than an object.",
+      "definition": "The condition of being physically healthy and strong.",
+      "dxy": 0.6810969710350037,
+      "eligible": false,
+      "excluded_reasons": [
+        "X_ineligible"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "Extremely familiar to most people.",
+      "generation_rank": 16,
+      "id": "c15-05-y-16",
+      "name": "fitness",
+      "pair_id": "c15-05-16",
+      "pos": "noun",
+      "rank": null,
+      "token_diff": 1,
+      "x_id": "c15-05",
+      "x_tokens": 2,
+      "y_tokens": 1
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Low; it commonly refers to a representation of a place.",
+      "audit": {
+        "id": "c15-05-y-17",
+        "missing_aliases": [],
+        "reason": "“Map” is a very familiar noun, and the definition accurately describes a representation of an area.",
+        "verdict": "pass"
+      },
+      "category": "スポーツ用品",
+      "clarity": "Clear and specific.",
+      "concreteness": "High; it can be a physical or digital object.",
+      "definition": "A drawing or digital image that shows the features of an area.",
+      "dxy": 0.7924894094467163,
+      "eligible": false,
+      "excluded_reasons": [
+        "X_ineligible"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "Extremely familiar to most people.",
+      "generation_rank": 17,
+      "id": "c15-05-y-17",
+      "name": "map",
+      "pair_id": "c15-05-17",
+      "pos": "noun",
+      "rank": null,
+      "token_diff": 1,
+      "x_id": "c15-05",
+      "x_tokens": 2,
+      "y_tokens": 1
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Moderate; it can also refer to a sports goal or a score.",
+      "audit": {
+        "id": "c15-05-y-18",
+        "missing_aliases": [],
+        "reason": "“Basket” is a familiar noun, and the definition accurately describes the container sense while the word’s other meanings are noted.",
+        "verdict": "pass"
+      },
+      "category": "スポーツ用品",
+      "clarity": "Clear, though it has other common meanings.",
+      "concreteness": "Very high; a tangible object.",
+      "definition": "A container made from woven material or other flexible strips.",
+      "dxy": 0.7108204960823059,
+      "eligible": false,
+      "excluded_reasons": [
+        "X_ineligible"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "Very familiar to most people.",
+      "generation_rank": 18,
+      "id": "c15-05-y-18",
+      "name": "basket",
+      "pair_id": "c15-05-18",
+      "pos": "noun",
+      "rank": null,
+      "token_diff": 1,
+      "x_id": "c15-05",
+      "x_tokens": 2,
+      "y_tokens": 1
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Moderate; it can also refer to fastening or securing something.",
+      "audit": {
+        "id": "c15-05-y-19",
+        "missing_aliases": [],
+        "reason": "“Lock” is a very familiar noun, and the definition clearly describes a device for securing something that is opened by a key or combination.",
+        "verdict": "pass"
+      },
+      "category": "スポーツ用品",
+      "clarity": "Clear, though the word has several meanings.",
+      "concreteness": "Very high; a tangible device.",
+      "definition": "A device that secures a door or object and can be opened with a key or combination.",
+      "dxy": 0.6520952582359314,
+      "eligible": false,
+      "excluded_reasons": [
+        "X_ineligible"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "Extremely familiar to most people.",
+      "generation_rank": 19,
+      "id": "c15-05-y-19",
+      "name": "lock",
+      "pair_id": "c15-05-19",
+      "pos": "noun",
+      "rank": null,
+      "token_diff": 1,
+      "x_id": "c15-05",
+      "x_tokens": 2,
+      "y_tokens": 1
+    },
+    {
+      "aliases": [
+        "running sneaker",
+        "running trainer",
+        "sneaker",
+        "trainer"
+      ],
+      "ambiguity": "Low; it clearly refers to footwear for running.",
+      "audit": {
+        "id": "c15-05-y-20",
+        "missing_aliases": [
+          "running trainer",
+          "trainer",
+          "sneaker"
+        ],
+        "reason": "“Running shoe” is a familiar noun, and the definition clearly and accurately describes footwear designed for running.",
+        "verdict": "pass"
+      },
+      "category": "スポーツ用品",
+      "clarity": "Clear and specific.",
+      "concreteness": "Very high; a tangible object.",
+      "definition": "A lightweight shoe designed for running.",
+      "dxy": 0.6289284229278564,
+      "eligible": false,
+      "excluded_reasons": [
+        "X_ineligible"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "Very familiar to most people.",
+      "generation_rank": 20,
+      "id": "c15-05-y-20",
+      "name": "running shoe",
+      "pair_id": "c15-05-20",
+      "pos": "noun",
+      "rank": null,
+      "token_diff": 0,
+      "x_id": "c15-05",
+      "x_tokens": 2,
+      "y_tokens": 2
+    }
+  ]
+}

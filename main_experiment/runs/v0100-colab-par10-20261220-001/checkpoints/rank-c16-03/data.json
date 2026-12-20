@@ -1,0 +1,710 @@
+{
+  "models": {
+    "api": {
+      "model": "gpt-6-luna",
+      "reasoning_effort": "medium",
+      "temperature": null
+    },
+    "embedding": {
+      "id": "sentence-transformers/all-mpnet-base-v2",
+      "revision": "e8c3b32edf5434bc2275fc9bab85f82640a19130"
+    },
+    "models": {
+      "0.5B": {
+        "hidden_size": 896,
+        "id": "Qwen/Qwen2.5-0.5B-Instruct",
+        "layers": 24,
+        "revision": "7ae557604adf67be50417f59c2c2f167def9a775"
+      },
+      "1.5B": {
+        "id": "Qwen/Qwen2.5-1.5B-Instruct",
+        "revision": null
+      },
+      "3B": {
+        "id": "Qwen/Qwen2.5-3B-Instruct",
+        "revision": null
+      },
+      "7B": {
+        "id": "Qwen/Qwen2.5-7B-Instruct",
+        "revision": null
+      }
+    },
+    "primary": "0.5B"
+  },
+  "x": {
+    "aliases": [
+      "computing device"
+    ],
+    "ambiguity": "Medium: can refer to many kinds of computers.",
+    "audit": {
+      "id": "c16-03",
+      "missing_aliases": [],
+      "reason": "The definition gives a clear, broadly accurate description of a computer.",
+      "verdict": "pass"
+    },
+    "category": "電子機器",
+    "clarity": "Clear: its broad meaning is widely understood.",
+    "concreteness": "High: usually refers to a physical device.",
+    "definition": "A computer is an electronic device that processes and stores information.",
+    "excluded_reasons": [],
+    "familiarity": "Very high: widely used at work, school, and home.",
+    "generation_rank": 3,
+    "id": "c16-03",
+    "name": "Computer",
+    "pos": "noun"
+  },
+  "y_candidates": [
+    {
+      "aliases": [],
+      "ambiguity": "Low: usually refers to a device that prints documents or images.",
+      "audit": {
+        "id": "c16-03-y-01",
+        "missing_aliases": [],
+        "reason": "Printer is a familiar noun, and the definition clearly and accurately describes its usual function. It is neither synonymous with nor a direct hypernym or hyponym of computer.",
+        "verdict": "pass"
+      },
+      "category": "電子機器",
+      "clarity": "Clear: its purpose is widely understood.",
+      "concreteness": "High: a physical device.",
+      "definition": "A printer is a device that produces a physical copy of digital text or images.",
+      "dxy": 0.5648534893989563,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Very high: common in homes and offices.",
+      "generation_rank": 1,
+      "id": "c16-03-y-01",
+      "name": "Printer",
+      "pair_id": "c16-03-01",
+      "pos": "noun",
+      "rank": 6,
+      "token_diff": 0,
+      "x_id": "c16-03",
+      "x_tokens": 1,
+      "y_tokens": 1
+    },
+    {
+      "aliases": [
+        "network router"
+      ],
+      "ambiguity": "Medium: it can also refer to a woodworking tool.",
+      "audit": {
+        "id": "c16-03-y-02",
+        "missing_aliases": [],
+        "reason": "Router is a familiar noun in this networking definition, which is clear and broadly accurate. The woodworking sense is an ambiguity of the name, not the definition; it is not a direct hypernym or hyponym of computer.",
+        "verdict": "pass"
+      },
+      "category": "電子機器",
+      "clarity": "Clear in a networking context.",
+      "concreteness": "High: usually a physical network device.",
+      "definition": "A router is a device that directs data between networks.",
+      "dxy": 0.6302414536476135,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": true,
+      "familiarity": "High: common in homes and workplaces.",
+      "generation_rank": 2,
+      "id": "c16-03-y-02",
+      "name": "Router",
+      "pair_id": "c16-03-02",
+      "pos": "noun",
+      "rank": 1,
+      "token_diff": 0,
+      "x_id": "c16-03",
+      "x_tokens": 1,
+      "y_tokens": 1
+    },
+    {
+      "aliases": [
+        "computer display",
+        "display",
+        "monitor",
+        "visual display unit"
+      ],
+      "ambiguity": "Medium: monitor can also mean a person or device that observes something.",
+      "audit": {
+        "id": "c16-03-y-03",
+        "missing_aliases": [
+          "computer display",
+          "visual display unit"
+        ],
+        "reason": "Computer monitor is a familiar noun, and the definition clearly describes its typical function. It is not synonymous with or a direct hypernym or hyponym of computer.",
+        "verdict": "pass"
+      },
+      "category": "電子機器",
+      "clarity": "Clear: its function is familiar.",
+      "concreteness": "High: a physical screen.",
+      "definition": "A computer monitor is a screen that displays visual output from a computing device.",
+      "dxy": 0.36318087577819824,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Very high: widely used with desktop computers.",
+      "generation_rank": 3,
+      "id": "c16-03-y-03",
+      "name": "Computer monitor",
+      "pair_id": "c16-03-03",
+      "pos": "noun",
+      "rank": 18,
+      "token_diff": 1,
+      "x_id": "c16-03",
+      "x_tokens": 1,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [
+        "computer keyboard"
+      ],
+      "ambiguity": "Medium: it can also refer to a musical instrument.",
+      "audit": {
+        "id": "c16-03-y-04",
+        "missing_aliases": [],
+        "reason": "Keyboard is a familiar noun, and the definition clearly describes a common computer keyboard use without confusing it with the musical-instrument sense. It is not a direct hypernym or hyponym of computer.",
+        "verdict": "pass"
+      },
+      "category": "電子機器",
+      "clarity": "Clear: its common uses are well known.",
+      "concreteness": "High: a physical input device.",
+      "definition": "A keyboard is a set of keys used to enter characters or commands into a device.",
+      "dxy": 0.5678642988204956,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": true,
+      "familiarity": "Very high: commonly used with computers.",
+      "generation_rank": 4,
+      "id": "c16-03-y-04",
+      "name": "Keyboard",
+      "pair_id": "c16-03-04",
+      "pos": "noun",
+      "rank": 5,
+      "token_diff": 0,
+      "x_id": "c16-03",
+      "x_tokens": 1,
+      "y_tokens": 1
+    },
+    {
+      "aliases": [
+        "mouse",
+        "pointing mouse"
+      ],
+      "ambiguity": "Medium: mouse can also refer to a small animal.",
+      "audit": {
+        "id": "c16-03-y-05",
+        "missing_aliases": [],
+        "reason": "Computer mouse is a familiar noun, and the definition clearly and accurately describes its common function. It is not synonymous with or a direct hypernym or hyponym of computer.",
+        "verdict": "pass"
+      },
+      "category": "電子機器",
+      "clarity": "Clear: its function is familiar.",
+      "concreteness": "High: a physical input device.",
+      "definition": "A computer mouse is a handheld device used to control a pointer on a screen.",
+      "dxy": 0.4298514127731323,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Very high: widely used with computers.",
+      "generation_rank": 5,
+      "id": "c16-03-y-05",
+      "name": "Computer mouse",
+      "pair_id": "c16-03-05",
+      "pos": "noun",
+      "rank": 16,
+      "token_diff": 1,
+      "x_id": "c16-03",
+      "x_tokens": 1,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [
+        "document scanner",
+        "image scanner"
+      ],
+      "ambiguity": "Medium: the word can refer to several kinds of scanning device.",
+      "audit": {
+        "id": "c16-03-y-06",
+        "missing_aliases": [
+          "image scanner"
+        ],
+        "reason": "Scanner is a familiar noun, and the definition clearly describes the usual document or image scanning function. Its scope is broad but not materially misleading; it is not a direct hypernym or hyponym of computer.",
+        "verdict": "pass"
+      },
+      "category": "電子機器",
+      "clarity": "Clear: its basic purpose is easy to understand.",
+      "concreteness": "High: usually a physical device.",
+      "definition": "A scanner is a device that converts a physical image or document into digital data.",
+      "dxy": 0.45768439769744873,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "High: commonly found in offices and multifunction printers.",
+      "generation_rank": 6,
+      "id": "c16-03-y-06",
+      "name": "Scanner",
+      "pair_id": "c16-03-06",
+      "pos": "noun",
+      "rank": 9,
+      "token_diff": 0,
+      "x_id": "c16-03",
+      "x_tokens": 1,
+      "y_tokens": 1
+    },
+    {
+      "aliases": [
+        "modulator-demodulator"
+      ],
+      "ambiguity": "Low: usually refers to a communications device.",
+      "audit": {
+        "id": "c16-03-y-07",
+        "missing_aliases": [
+          "modulator-demodulator"
+        ],
+        "reason": "Modem is a familiar noun, and the definition is clear and broadly accurate despite simplifying the technical signal-conversion process. It is not a direct hypernym or hyponym of computer.",
+        "verdict": "pass"
+      },
+      "category": "電子機器",
+      "clarity": "Clear: its role in connecting to networks is widely understood.",
+      "concreteness": "High: a physical electronic device.",
+      "definition": "A modem is a device that converts signals to enable data communication over a connection.",
+      "dxy": 0.5736438632011414,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "High: common in home internet setups.",
+      "generation_rank": 7,
+      "id": "c16-03-y-07",
+      "name": "Modem",
+      "pair_id": "c16-03-07",
+      "pos": "noun",
+      "rank": 13,
+      "token_diff": 1,
+      "x_id": "c16-03",
+      "x_tokens": 1,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [
+        "hard disk",
+        "hard disk drive",
+        "HDD"
+      ],
+      "ambiguity": "Low: usually refers to a data storage device.",
+      "audit": {
+        "id": "c16-03-y-08",
+        "missing_aliases": [
+          "HDD"
+        ],
+        "reason": "Hard drive is a familiar noun, and the definition clearly gives its data-storage function. The wording is a little narrow for external drives but remains broadly accurate; it is not a direct hypernym or hyponym of computer.",
+        "verdict": "pass"
+      },
+      "category": "電子機器",
+      "clarity": "Clear: its storage function is well known.",
+      "concreteness": "High: a physical storage device.",
+      "definition": "A hard drive is a device that stores digital data on a computer.",
+      "dxy": 0.38096410036087036,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "High: a familiar computer component.",
+      "generation_rank": 8,
+      "id": "c16-03-y-08",
+      "name": "Hard drive",
+      "pair_id": "c16-03-08",
+      "pos": "noun",
+      "rank": 17,
+      "token_diff": 1,
+      "x_id": "c16-03",
+      "x_tokens": 1,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [
+        "flash drive",
+        "memory stick",
+        "thumb drive",
+        "USB drive"
+      ],
+      "ambiguity": "Low: usually refers to portable USB storage.",
+      "audit": {
+        "id": "c16-03-y-09",
+        "missing_aliases": [
+          "memory stick"
+        ],
+        "reason": "USB flash drive is a familiar noun, and the definition clearly and accurately describes its portable storage function. It is not a direct hypernym or hyponym of computer.",
+        "verdict": "pass"
+      },
+      "category": "電子機器",
+      "clarity": "Clear: its purpose is widely understood.",
+      "concreteness": "High: a small physical device.",
+      "definition": "A USB flash drive is a small portable device that stores digital data.",
+      "dxy": 0.6184744238853455,
+      "eligible": false,
+      "excluded_reasons": [
+        "token_difference"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "Very high: commonly used for carrying files.",
+      "generation_rank": 9,
+      "id": "c16-03-y-09",
+      "name": "USB flash drive",
+      "pair_id": "c16-03-09",
+      "pos": "noun",
+      "rank": null,
+      "token_diff": 2,
+      "x_id": "c16-03",
+      "x_tokens": 1,
+      "y_tokens": 3
+    },
+    {
+      "aliases": [
+        "camera"
+      ],
+      "ambiguity": "Medium: camera can also refer to film-based devices or a room.",
+      "audit": {
+        "id": "c16-03-y-10",
+        "missing_aliases": [],
+        "reason": "Digital camera is a familiar noun, and the definition clearly and accurately describes its usual function. The broader alias camera can include film devices, but the definition itself is not misleading; this is not a direct hypernym or hyponym of computer.",
+        "verdict": "pass"
+      },
+      "category": "電子機器",
+      "clarity": "Clear: its basic function is widely understood.",
+      "concreteness": "High: a physical imaging device.",
+      "definition": "A digital camera is a device that captures and stores photographs electronically.",
+      "dxy": 0.451485276222229,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Very high: commonly used for taking photographs.",
+      "generation_rank": 10,
+      "id": "c16-03-y-10",
+      "name": "Digital camera",
+      "pair_id": "c16-03-10",
+      "pos": "noun",
+      "rank": 15,
+      "token_diff": 1,
+      "x_id": "c16-03",
+      "x_tokens": 1,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [
+        "television set",
+        "TV",
+        "TV set"
+      ],
+      "ambiguity": "Low: commonly refers to the device or the broadcast medium.",
+      "audit": {
+        "id": "c16-03-y-11",
+        "missing_aliases": [
+          "TV set"
+        ],
+        "reason": "Television is a very familiar noun, and the definition clearly and accurately describes the device. It is not synonymous with or a direct hypernym or hyponym of computer.",
+        "verdict": "pass"
+      },
+      "category": "電子機器",
+      "clarity": "Clear: its purpose is widely understood.",
+      "concreteness": "High: usually a physical electronic device.",
+      "definition": "A television is an electronic device that receives and displays video and sound.",
+      "dxy": 0.5234900116920471,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Very high: common in homes and public spaces.",
+      "generation_rank": 11,
+      "id": "c16-03-y-11",
+      "name": "Television",
+      "pair_id": "c16-03-11",
+      "pos": "noun",
+      "rank": 14,
+      "token_diff": 1,
+      "x_id": "c16-03",
+      "x_tokens": 1,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [
+        "radio receiver"
+      ],
+      "ambiguity": "Medium: it can refer to a device, a broadcast system, or the medium itself.",
+      "audit": {
+        "id": "c16-03-y-12",
+        "missing_aliases": [],
+        "reason": "Radio is a familiar noun, and the definition clearly describes a common receiver sense. The name has other related senses, but the definition is accurate and this is not a direct hypernym or hyponym of computer.",
+        "verdict": "pass"
+      },
+      "category": "電子機器",
+      "clarity": "Clear: its common meaning is familiar.",
+      "concreteness": "High: often refers to a physical device.",
+      "definition": "A radio is a device that receives audio broadcasts through radio waves.",
+      "dxy": 0.6103090643882751,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": true,
+      "familiarity": "Very high: a widely known household technology.",
+      "generation_rank": 12,
+      "id": "c16-03-y-12",
+      "name": "Radio",
+      "pair_id": "c16-03-12",
+      "pos": "noun",
+      "rank": 2,
+      "token_diff": 0,
+      "x_id": "c16-03",
+      "x_tokens": 1,
+      "y_tokens": 1
+    },
+    {
+      "aliases": [
+        "image projector",
+        "video projector"
+      ],
+      "ambiguity": "Medium: it can also refer to a person or thing that projects.",
+      "audit": {
+        "id": "c16-03-y-13",
+        "missing_aliases": [
+          "video projector"
+        ],
+        "reason": "Projector is a familiar noun, and the definition clearly and accurately describes its usual image-projecting function. It is not a direct hypernym or hyponym of computer.",
+        "verdict": "pass"
+      },
+      "category": "電子機器",
+      "clarity": "Clear: its main function is easy to understand.",
+      "concreteness": "High: usually a physical device.",
+      "definition": "A projector is a device that casts an image onto a screen or other surface.",
+      "dxy": 0.6244330406188965,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": true,
+      "familiarity": "High: common in classrooms and meeting rooms.",
+      "generation_rank": 13,
+      "id": "c16-03-y-13",
+      "name": "Projector",
+      "pair_id": "c16-03-13",
+      "pos": "noun",
+      "rank": 3,
+      "token_diff": 1,
+      "x_id": "c16-03",
+      "x_tokens": 1,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [
+        "copier",
+        "copy machine"
+      ],
+      "ambiguity": "Low: usually refers to a document-copying machine.",
+      "audit": {
+        "id": "c16-03-y-14",
+        "missing_aliases": [],
+        "reason": "Photocopier is a familiar noun, and the definition clearly and accurately describes its document-copying function. It is not a direct hypernym or hyponym of computer.",
+        "verdict": "pass"
+      },
+      "category": "電子機器",
+      "clarity": "Clear: its purpose is widely understood.",
+      "concreteness": "High: a physical office machine.",
+      "definition": "A photocopier is a machine that makes copies of printed documents.",
+      "dxy": 0.5739186406135559,
+      "eligible": false,
+      "excluded_reasons": [
+        "token_difference"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "High: commonly found in workplaces and schools.",
+      "generation_rank": 14,
+      "id": "c16-03-y-14",
+      "name": "Photocopier",
+      "pair_id": "c16-03-14",
+      "pos": "noun",
+      "rank": null,
+      "token_diff": 2,
+      "x_id": "c16-03",
+      "x_tokens": 1,
+      "y_tokens": 3
+    },
+    {
+      "aliases": [
+        "mic"
+      ],
+      "ambiguity": "Low: usually refers to an audio input device.",
+      "audit": {
+        "id": "c16-03-y-15",
+        "missing_aliases": [],
+        "reason": "Microphone is a very familiar noun, and the definition clearly and accurately describes its usual sound-to-signal function. It is not a direct hypernym or hyponym of computer.",
+        "verdict": "pass"
+      },
+      "category": "電子機器",
+      "clarity": "Clear: its role in capturing sound is familiar.",
+      "concreteness": "High: a physical audio device.",
+      "definition": "A microphone is a device that converts sound into an electrical signal.",
+      "dxy": 0.5866738557815552,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Very high: common in phones, recordings, and public speaking.",
+      "generation_rank": 15,
+      "id": "c16-03-y-15",
+      "name": "Microphone",
+      "pair_id": "c16-03-15",
+      "pos": "noun",
+      "rank": 12,
+      "token_diff": 1,
+      "x_id": "c16-03",
+      "x_tokens": 1,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [
+        "loudspeaker"
+      ],
+      "ambiguity": "Medium: it can also mean a person who speaks.",
+      "audit": {
+        "id": "c16-03-y-16",
+        "missing_aliases": [],
+        "reason": "Speaker is a familiar noun in the audio-device sense, and the definition clearly describes its usual function. The name has other senses, but this is not a direct hypernym or hyponym of computer.",
+        "verdict": "pass"
+      },
+      "category": "電子機器",
+      "clarity": "Clear in an audio context.",
+      "concreteness": "High: usually a physical audio device.",
+      "definition": "A speaker is a device that converts an electrical audio signal into sound.",
+      "dxy": 0.5996587872505188,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": true,
+      "familiarity": "Very high: common in homes and electronic devices.",
+      "generation_rank": 16,
+      "id": "c16-03-y-16",
+      "name": "Speaker",
+      "pair_id": "c16-03-16",
+      "pos": "noun",
+      "rank": 4,
+      "token_diff": 0,
+      "x_id": "c16-03",
+      "x_tokens": 1,
+      "y_tokens": 1
+    },
+    {
+      "aliases": [
+        "computer software"
+      ],
+      "ambiguity": "Low: usually refers to programs and related instructions.",
+      "audit": {
+        "id": "c16-03-y-17",
+        "missing_aliases": [],
+        "reason": "Software is a very familiar noun, and the definition clearly captures its general function, though it simplifies software to instructions. Software is not synonymous with or a direct hypernym or hyponym of computer.",
+        "verdict": "pass"
+      },
+      "category": "電子機器",
+      "clarity": "Clear: its general meaning is widely understood.",
+      "concreteness": "Low: it is a digital product rather than a physical object.",
+      "definition": "Software is a set of instructions that tells an electronic device how to perform tasks.",
+      "dxy": 0.4206479787826538,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Very high: widely used in everyday technology.",
+      "generation_rank": 17,
+      "id": "c16-03-y-17",
+      "name": "Software",
+      "pair_id": "c16-03-17",
+      "pos": "noun",
+      "rank": 10,
+      "token_diff": 0,
+      "x_id": "c16-03",
+      "x_tokens": 1,
+      "y_tokens": 1
+    },
+    {
+      "aliases": [
+        "data bank",
+        "data store"
+      ],
+      "ambiguity": "Low: usually refers to an organized collection of data.",
+      "audit": {
+        "id": "c16-03-y-18",
+        "missing_aliases": [
+          "data bank"
+        ],
+        "reason": "Database is a familiar noun, and the definition clearly and accurately describes an organized, accessible collection of information. It is not a direct hypernym or hyponym of computer.",
+        "verdict": "pass"
+      },
+      "category": "電子機器",
+      "clarity": "Clear: its basic purpose is understandable.",
+      "concreteness": "Low: often exists as digital information.",
+      "definition": "A database is an organized collection of information stored for easy access and management.",
+      "dxy": 0.5298810005187988,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "High: common in business, websites, and software.",
+      "generation_rank": 18,
+      "id": "c16-03-y-18",
+      "name": "Database",
+      "pair_id": "c16-03-18",
+      "pos": "noun",
+      "rank": 7,
+      "token_diff": 0,
+      "x_id": "c16-03",
+      "x_tokens": 1,
+      "y_tokens": 1
+    },
+    {
+      "aliases": [
+        "the Net"
+      ],
+      "ambiguity": "Low: usually refers to the worldwide network.",
+      "audit": {
+        "id": "c16-03-y-19",
+        "missing_aliases": [],
+        "reason": "Internet is a very familiar noun, and the definition clearly and accurately describes the global network. It is not synonymous with or a direct hypernym or hyponym of computer.",
+        "verdict": "pass"
+      },
+      "category": "電子機器",
+      "clarity": "Clear: its general meaning is widely understood.",
+      "concreteness": "Low: a global system rather than a single physical object.",
+      "definition": "The internet is a global network that connects computers and other devices for communication and information sharing.",
+      "dxy": 0.5167695879936218,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Very high: used worldwide.",
+      "generation_rank": 19,
+      "id": "c16-03-y-19",
+      "name": "Internet",
+      "pair_id": "c16-03-19",
+      "pos": "noun",
+      "rank": 8,
+      "token_diff": 0,
+      "x_id": "c16-03",
+      "x_tokens": 1,
+      "y_tokens": 1
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Low: usually refers to a machine for typing on paper.",
+      "audit": {
+        "id": "c16-03-y-20",
+        "missing_aliases": [],
+        "reason": "Typewriter is a familiar noun, and the definition clearly and accurately describes its usual operation. It is not synonymous with or a direct hypernym or hyponym of computer.",
+        "verdict": "pass"
+      },
+      "category": "電子機器",
+      "clarity": "Clear: its function is easy to understand.",
+      "concreteness": "High: a physical machine.",
+      "definition": "A typewriter is a machine that prints letters onto paper when its keys are pressed.",
+      "dxy": 0.5998653173446655,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "High: widely recognized, though less commonly used today.",
+      "generation_rank": 20,
+      "id": "c16-03-y-20",
+      "name": "Typewriter",
+      "pair_id": "c16-03-20",
+      "pos": "noun",
+      "rank": 11,
+      "token_diff": 1,
+      "x_id": "c16-03",
+      "x_tokens": 1,
+      "y_tokens": 2
+    }
+  ]
+}
