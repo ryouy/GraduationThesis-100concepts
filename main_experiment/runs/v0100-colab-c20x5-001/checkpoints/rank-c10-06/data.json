@@ -1,0 +1,677 @@
+{
+  "models": {
+    "api": {
+      "model": "gpt-6-luna",
+      "reasoning_effort": "medium",
+      "temperature": null
+    },
+    "embedding": {
+      "id": "sentence-transformers/all-mpnet-base-v2",
+      "revision": "e8c3b32edf5434bc2275fc9bab85f82640a19130"
+    },
+    "models": {
+      "0.5B": {
+        "hidden_size": 896,
+        "id": "Qwen/Qwen2.5-0.5B-Instruct",
+        "layers": 24,
+        "revision": "7ae557604adf67be50417f59c2c2f167def9a775"
+      },
+      "1.5B": {
+        "id": "Qwen/Qwen2.5-1.5B-Instruct",
+        "revision": null
+      },
+      "3B": {
+        "id": "Qwen/Qwen2.5-3B-Instruct",
+        "revision": null
+      },
+      "7B": {
+        "id": "Qwen/Qwen2.5-7B-Instruct",
+        "revision": null
+      }
+    },
+    "primary": "0.5B"
+  },
+  "x": {
+    "aliases": [
+      "frock"
+    ],
+    "ambiguity": "Low",
+    "audit": {
+      "id": "c10-06",
+      "missing_aliases": [
+        "frock"
+      ],
+      "reason": "The definition is clear and broadly accurate for the familiar noun “dress.” X is null, so comparison with X is not applicable.",
+      "verdict": "pass"
+    },
+    "category": "衣類",
+    "clarity": "Easy to identify",
+    "concreteness": "High",
+    "definition": "A one-piece garment that covers the body and extends down over the legs.",
+    "excluded_reasons": [],
+    "familiarity": "Very familiar",
+    "generation_rank": 6,
+    "id": "c10-06",
+    "name": "dress",
+    "pos": "noun"
+  },
+  "y_candidates": [
+    {
+      "aliases": [],
+      "ambiguity": "Low",
+      "audit": {
+        "id": "c10-06-y-01",
+        "missing_aliases": [],
+        "reason": "The definition is clear and accurate for the familiar noun “shirt”; “usually” allows for collarless or sleeveless examples. It is not a synonym, alias, or direct hypernym or hyponym of X.",
+        "verdict": "pass"
+      },
+      "category": "衣類",
+      "clarity": "Easy to identify",
+      "concreteness": "High",
+      "definition": "A garment worn on the upper body, usually with sleeves and a collar.",
+      "dxy": 0.3118189573287964,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Very familiar",
+      "generation_rank": 1,
+      "id": "c10-06-y-01",
+      "name": "shirt",
+      "pair_id": "c10-06-01",
+      "pos": "noun",
+      "rank": 9,
+      "token_diff": 0,
+      "x_id": "c10-06",
+      "x_tokens": 1,
+      "y_tokens": 1
+    },
+    {
+      "aliases": [
+        "pants",
+        "slacks"
+      ],
+      "ambiguity": "Low",
+      "audit": {
+        "id": "c10-06-y-02",
+        "missing_aliases": [
+          "slacks"
+        ],
+        "reason": "The definition is clear and accurate for the familiar noun “trousers.” It is not a synonym, alias, or direct hypernym or hyponym of X.",
+        "verdict": "pass"
+      },
+      "category": "衣類",
+      "clarity": "Easy to identify",
+      "concreteness": "High",
+      "definition": "A garment that covers each leg separately and extends from the waist to the ankles.",
+      "dxy": 0.1187664270401001,
+      "eligible": false,
+      "excluded_reasons": [
+        "token_difference"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "Very familiar",
+      "generation_rank": 2,
+      "id": "c10-06-y-02",
+      "name": "trousers",
+      "pair_id": "c10-06-02",
+      "pos": "noun",
+      "rank": null,
+      "token_diff": 2,
+      "x_id": "c10-06",
+      "x_tokens": 1,
+      "y_tokens": 3
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Low",
+      "audit": {
+        "id": "c10-06-y-03",
+        "missing_aliases": [],
+        "reason": "The definition is clear and accurate for the familiar noun “skirt.” It is not a synonym, alias, or direct hypernym or hyponym of X.",
+        "verdict": "pass"
+      },
+      "category": "衣類",
+      "clarity": "Easy to identify",
+      "concreteness": "High",
+      "definition": "A garment that hangs from the waist and covers some or all of the legs.",
+      "dxy": 0.1175379753112793,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Very familiar",
+      "generation_rank": 3,
+      "id": "c10-06-y-03",
+      "name": "skirt",
+      "pair_id": "c10-06-03",
+      "pos": "noun",
+      "rank": 17,
+      "token_diff": 1,
+      "x_id": "c10-06",
+      "x_tokens": 1,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Low",
+      "audit": {
+        "id": "c10-06-y-04",
+        "missing_aliases": [],
+        "reason": "The definition is clear and accurate for the familiar noun “coat.” It is not a synonym, alias, or direct hypernym or hyponym of X.",
+        "verdict": "pass"
+      },
+      "category": "衣類",
+      "clarity": "Easy to identify",
+      "concreteness": "High",
+      "definition": "A warm outer garment worn over other clothes.",
+      "dxy": 0.30453163385391235,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Very familiar",
+      "generation_rank": 4,
+      "id": "c10-06-y-04",
+      "name": "coat",
+      "pair_id": "c10-06-04",
+      "pos": "noun",
+      "rank": 10,
+      "token_diff": 0,
+      "x_id": "c10-06",
+      "x_tokens": 1,
+      "y_tokens": 1
+    },
+    {
+      "aliases": [
+        "jumper",
+        "pullover"
+      ],
+      "ambiguity": "Low",
+      "audit": {
+        "id": "c10-06-y-05",
+        "missing_aliases": [
+          "pullover"
+        ],
+        "reason": "The definition is clear and accurate for the familiar noun “sweater.” It is not a synonym, alias, or direct hypernym or hyponym of X.",
+        "verdict": "pass"
+      },
+      "category": "衣類",
+      "clarity": "Easy to identify",
+      "concreteness": "High",
+      "definition": "A knitted garment worn on the upper body for warmth.",
+      "dxy": 0.3241727352142334,
+      "eligible": false,
+      "excluded_reasons": [
+        "token_difference"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "Very familiar",
+      "generation_rank": 5,
+      "id": "c10-06-y-05",
+      "name": "sweater",
+      "pair_id": "c10-06-05",
+      "pos": "noun",
+      "rank": null,
+      "token_diff": 2,
+      "x_id": "c10-06",
+      "x_tokens": 1,
+      "y_tokens": 3
+    },
+    {
+      "aliases": [
+        "bathing suit",
+        "swimming costume"
+      ],
+      "ambiguity": "Low",
+      "audit": {
+        "id": "c10-06-y-06",
+        "missing_aliases": [
+          "swimming costume"
+        ],
+        "reason": "The definition is clear and accurate for the familiar noun “swimsuit.” It is not a synonym, alias, or direct hypernym or hyponym of X.",
+        "verdict": "pass"
+      },
+      "category": "衣類",
+      "clarity": "Easy to identify",
+      "concreteness": "High",
+      "definition": "A close-fitting garment worn for swimming.",
+      "dxy": 0.38943392038345337,
+      "eligible": false,
+      "excluded_reasons": [
+        "token_difference"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "Very familiar",
+      "generation_rank": 6,
+      "id": "c10-06-y-06",
+      "name": "swimsuit",
+      "pair_id": "c10-06-06",
+      "pos": "noun",
+      "rank": null,
+      "token_diff": 2,
+      "x_id": "c10-06",
+      "x_tokens": 1,
+      "y_tokens": 3
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Low",
+      "audit": {
+        "id": "c10-06-y-07",
+        "missing_aliases": [],
+        "reason": "The definition is clear and accurate for the familiar noun “apron.” It is not a synonym, alias, or direct hypernym or hyponym of X.",
+        "verdict": "pass"
+      },
+      "category": "衣類",
+      "clarity": "Easy to identify",
+      "concreteness": "High",
+      "definition": "A protective garment worn over clothes while cooking or doing messy work.",
+      "dxy": 0.36482614278793335,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Very familiar",
+      "generation_rank": 7,
+      "id": "c10-06-y-07",
+      "name": "apron",
+      "pair_id": "c10-06-07",
+      "pos": "noun",
+      "rank": 14,
+      "token_diff": 1,
+      "x_id": "c10-06",
+      "x_tokens": 1,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Low",
+      "audit": {
+        "id": "c10-06-y-08",
+        "missing_aliases": [],
+        "reason": "The definition is clear and accurate for the familiar noun “uniform.” It is not a synonym, alias, or direct hypernym or hyponym of X.",
+        "verdict": "pass"
+      },
+      "category": "衣類",
+      "clarity": "Easy to identify",
+      "concreteness": "High",
+      "definition": "A distinctive set of clothes worn by members of an organization.",
+      "dxy": 0.3883206844329834,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Very familiar",
+      "generation_rank": 8,
+      "id": "c10-06-y-08",
+      "name": "uniform",
+      "pair_id": "c10-06-08",
+      "pos": "noun",
+      "rank": 7,
+      "token_diff": 0,
+      "x_id": "c10-06",
+      "x_tokens": 1,
+      "y_tokens": 1
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Low",
+      "audit": {
+        "id": "c10-06-y-09",
+        "missing_aliases": [],
+        "reason": "The definition is clear and accurate for the familiar noun “belt.” It is not a synonym, alias, or direct hypernym or hyponym of X.",
+        "verdict": "pass"
+      },
+      "category": "衣類",
+      "clarity": "Easy to identify",
+      "concreteness": "High",
+      "definition": "A narrow strip worn around the waist to hold clothes in place.",
+      "dxy": 0.3181910514831543,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Very familiar",
+      "generation_rank": 9,
+      "id": "c10-06-y-09",
+      "name": "belt",
+      "pair_id": "c10-06-09",
+      "pos": "noun",
+      "rank": 8,
+      "token_diff": 0,
+      "x_id": "c10-06",
+      "x_tokens": 1,
+      "y_tokens": 1
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Low",
+      "audit": {
+        "id": "c10-06-y-10",
+        "missing_aliases": [],
+        "reason": "The definition is clear and accurate for the familiar noun “scarf.” It is not a synonym, alias, or direct hypernym or hyponym of X.",
+        "verdict": "pass"
+      },
+      "category": "衣類",
+      "clarity": "Easy to identify",
+      "concreteness": "High",
+      "definition": "A length of fabric worn around the neck or head for warmth or decoration.",
+      "dxy": 0.34927433729171753,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Very familiar",
+      "generation_rank": 10,
+      "id": "c10-06-y-10",
+      "name": "scarf",
+      "pair_id": "c10-06-10",
+      "pos": "noun",
+      "rank": 15,
+      "token_diff": 1,
+      "x_id": "c10-06",
+      "x_tokens": 1,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Low",
+      "audit": {
+        "id": "c10-06-y-11",
+        "missing_aliases": [],
+        "reason": "The definition is clear and broadly accurate for the familiar noun “hat.” It is not a synonym, alias, or direct hypernym or hyponym of X.",
+        "verdict": "pass"
+      },
+      "category": "衣類",
+      "clarity": "Easy to identify",
+      "concreteness": "High",
+      "definition": "A shaped covering worn on the head.",
+      "dxy": 0.41138941049575806,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Very familiar",
+      "generation_rank": 11,
+      "id": "c10-06-y-11",
+      "name": "hat",
+      "pair_id": "c10-06-11",
+      "pos": "noun",
+      "rank": 6,
+      "token_diff": 0,
+      "x_id": "c10-06",
+      "x_tokens": 1,
+      "y_tokens": 1
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Low",
+      "audit": {
+        "id": "c10-06-y-12",
+        "missing_aliases": [],
+        "reason": "The definition is clear and accurate for the familiar noun “shoe.” It is not a synonym, alias, or direct hypernym or hyponym of X.",
+        "verdict": "pass"
+      },
+      "category": "衣類",
+      "clarity": "Easy to identify",
+      "concreteness": "High",
+      "definition": "A covering worn on the foot, usually with a firm sole.",
+      "dxy": 0.335274875164032,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Very familiar",
+      "generation_rank": 12,
+      "id": "c10-06-y-12",
+      "name": "shoe",
+      "pair_id": "c10-06-12",
+      "pos": "noun",
+      "rank": 16,
+      "token_diff": 1,
+      "x_id": "c10-06",
+      "x_tokens": 1,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [
+        "pocketbook",
+        "purse"
+      ],
+      "ambiguity": "Low",
+      "audit": {
+        "id": "c10-06-y-13",
+        "missing_aliases": [
+          "pocketbook"
+        ],
+        "reason": "The definition is clear and accurate for the familiar noun “handbag.” It is not a synonym, alias, or direct hypernym or hyponym of X.",
+        "verdict": "pass"
+      },
+      "category": "衣類",
+      "clarity": "Easy to identify",
+      "concreteness": "High",
+      "definition": "A small bag carried by hand or over the shoulder.",
+      "dxy": 0.6042529344558716,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": true,
+      "familiarity": "Very familiar",
+      "generation_rank": 13,
+      "id": "c10-06-y-13",
+      "name": "handbag",
+      "pair_id": "c10-06-13",
+      "pos": "noun",
+      "rank": 4,
+      "token_diff": 1,
+      "x_id": "c10-06",
+      "x_tokens": 1,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Low",
+      "audit": {
+        "id": "c10-06-y-14",
+        "missing_aliases": [],
+        "reason": "The definition is clear and accurate for the familiar noun “necklace.” It is not a synonym, alias, or direct hypernym or hyponym of X.",
+        "verdict": "pass"
+      },
+      "category": "衣類",
+      "clarity": "Easy to identify",
+      "concreteness": "High",
+      "definition": "A piece of jewelry worn around the neck.",
+      "dxy": 0.512458860874176,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Very familiar",
+      "generation_rank": 14,
+      "id": "c10-06-y-14",
+      "name": "necklace",
+      "pair_id": "c10-06-14",
+      "pos": "noun",
+      "rank": 12,
+      "token_diff": 1,
+      "x_id": "c10-06",
+      "x_tokens": 1,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [
+        "cloth",
+        "textile"
+      ],
+      "ambiguity": "Low",
+      "audit": {
+        "id": "c10-06-y-15",
+        "missing_aliases": [
+          "textile"
+        ],
+        "reason": "The definition is clear and accurate for the familiar noun “fabric”; “cloth” is an appropriate alternate name. It is not a synonym, alias, or direct hypernym or hyponym of X.",
+        "verdict": "pass"
+      },
+      "category": "衣類",
+      "clarity": "Easy to identify",
+      "concreteness": "High",
+      "definition": "Material made by weaving, knitting, or bonding fibers together.",
+      "dxy": 0.6102420091629028,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": true,
+      "familiarity": "Very familiar",
+      "generation_rank": 15,
+      "id": "c10-06-y-15",
+      "name": "fabric",
+      "pair_id": "c10-06-15",
+      "pos": "noun",
+      "rank": 2,
+      "token_diff": 0,
+      "x_id": "c10-06",
+      "x_tokens": 1,
+      "y_tokens": 1
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Medium",
+      "audit": {
+        "id": "c10-06-y-16",
+        "missing_aliases": [],
+        "reason": "The definition is clear and describes a common clothing fastener; the noun “button” has other senses, but the definition resolves the ambiguity. It is not a synonym, alias, or direct hypernym or hyponym of X.",
+        "verdict": "pass"
+      },
+      "category": "衣類",
+      "clarity": "Easy to identify",
+      "concreteness": "High",
+      "definition": "A small fastener sewn onto clothing and pushed through a buttonhole.",
+      "dxy": 0.5713728666305542,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": true,
+      "familiarity": "Very familiar",
+      "generation_rank": 16,
+      "id": "c10-06-y-16",
+      "name": "button",
+      "pair_id": "c10-06-16",
+      "pos": "noun",
+      "rank": 5,
+      "token_diff": 0,
+      "x_id": "c10-06",
+      "x_tokens": 1,
+      "y_tokens": 1
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Medium",
+      "audit": {
+        "id": "c10-06-y-17",
+        "missing_aliases": [],
+        "reason": "The definition is clear and broadly accurate for the familiar noun “closet,” though the word can also refer to other enclosed spaces. It is not a synonym, alias, or direct hypernym or hyponym of X.",
+        "verdict": "pass"
+      },
+      "category": "衣類",
+      "clarity": "Easy to identify",
+      "concreteness": "High",
+      "definition": "A small enclosed space used for storing clothes or other items.",
+      "dxy": 0.4810718894004822,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Very familiar",
+      "generation_rank": 17,
+      "id": "c10-06-y-17",
+      "name": "closet",
+      "pair_id": "c10-06-17",
+      "pos": "noun",
+      "rank": 13,
+      "token_diff": 1,
+      "x_id": "c10-06",
+      "x_tokens": 1,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [
+        "clothes hanger"
+      ],
+      "ambiguity": "Medium",
+      "audit": {
+        "id": "c10-06-y-18",
+        "missing_aliases": [],
+        "reason": "The definition is clear and accurate for a clothes hanger, a familiar sense of the noun “hanger.” It is not a synonym, alias, or direct hypernym or hyponym of X.",
+        "verdict": "pass"
+      },
+      "category": "衣類",
+      "clarity": "Easy to identify",
+      "concreteness": "High",
+      "definition": "A shaped frame used for hanging clothes in a closet.",
+      "dxy": 0.5466027855873108,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Very familiar",
+      "generation_rank": 18,
+      "id": "c10-06-y-18",
+      "name": "hanger",
+      "pair_id": "c10-06-18",
+      "pos": "noun",
+      "rank": 11,
+      "token_diff": 1,
+      "x_id": "c10-06",
+      "x_tokens": 1,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [
+        "looking glass"
+      ],
+      "ambiguity": "Low",
+      "audit": {
+        "id": "c10-06-y-19",
+        "missing_aliases": [
+          "looking glass"
+        ],
+        "reason": "The definition is clear and accurate for the familiar noun “mirror.” It is not a synonym, alias, or direct hypernym or hyponym of X.",
+        "verdict": "pass"
+      },
+      "category": "衣類",
+      "clarity": "Easy to identify",
+      "concreteness": "High",
+      "definition": "A smooth surface that reflects images.",
+      "dxy": 0.785895049571991,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": true,
+      "familiarity": "Very familiar",
+      "generation_rank": 19,
+      "id": "c10-06-y-19",
+      "name": "mirror",
+      "pair_id": "c10-06-19",
+      "pos": "noun",
+      "rank": 1,
+      "token_diff": 0,
+      "x_id": "c10-06",
+      "x_tokens": 1,
+      "y_tokens": 1
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Low",
+      "audit": {
+        "id": "c10-06-y-20",
+        "missing_aliases": [],
+        "reason": "The definition is clear and accurate for the familiar noun “wedding,” though the word can also refer to the broader celebration. It is not a synonym, alias, or direct hypernym or hyponym of X.",
+        "verdict": "pass"
+      },
+      "category": "衣類",
+      "clarity": "Easy to identify",
+      "concreteness": "Medium",
+      "definition": "A ceremony in which two people are married.",
+      "dxy": 0.7313641309738159,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": true,
+      "familiarity": "Very familiar",
+      "generation_rank": 20,
+      "id": "c10-06-y-20",
+      "name": "wedding",
+      "pair_id": "c10-06-20",
+      "pos": "noun",
+      "rank": 3,
+      "token_diff": 1,
+      "x_id": "c10-06",
+      "x_tokens": 1,
+      "y_tokens": 2
+    }
+  ]
+}

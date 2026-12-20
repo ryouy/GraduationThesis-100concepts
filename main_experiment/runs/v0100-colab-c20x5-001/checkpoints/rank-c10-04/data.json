@@ -1,0 +1,666 @@
+{
+  "models": {
+    "api": {
+      "model": "gpt-6-luna",
+      "reasoning_effort": "medium",
+      "temperature": null
+    },
+    "embedding": {
+      "id": "sentence-transformers/all-mpnet-base-v2",
+      "revision": "e8c3b32edf5434bc2275fc9bab85f82640a19130"
+    },
+    "models": {
+      "0.5B": {
+        "hidden_size": 896,
+        "id": "Qwen/Qwen2.5-0.5B-Instruct",
+        "layers": 24,
+        "revision": "7ae557604adf67be50417f59c2c2f167def9a775"
+      },
+      "1.5B": {
+        "id": "Qwen/Qwen2.5-1.5B-Instruct",
+        "revision": null
+      },
+      "3B": {
+        "id": "Qwen/Qwen2.5-3B-Instruct",
+        "revision": null
+      },
+      "7B": {
+        "id": "Qwen/Qwen2.5-7B-Instruct",
+        "revision": null
+      }
+    },
+    "primary": "0.5B"
+  },
+  "x": {
+    "aliases": [],
+    "ambiguity": "Low",
+    "audit": {
+      "id": "c10-04",
+      "missing_aliases": [],
+      "reason": "The definition is clear and describes a typical use of the familiar noun “socks,” though socks need not be worn inside shoes. X is null, so comparison with X is not applicable.",
+      "verdict": "pass"
+    },
+    "category": "衣類",
+    "clarity": "Easy to identify",
+    "concreteness": "High",
+    "definition": "A pair of soft coverings worn on the feet inside shoes.",
+    "excluded_reasons": [],
+    "familiarity": "Very familiar",
+    "generation_rank": 4,
+    "id": "c10-04",
+    "name": "socks",
+    "pos": "noun"
+  },
+  "y_candidates": [
+    {
+      "aliases": [],
+      "ambiguity": "Low",
+      "audit": {
+        "id": "c10-04-y-01",
+        "missing_aliases": [],
+        "reason": "The definition is clear and broadly accurate for shoes, though it does not distinguish them sharply from other foot coverings. It is a familiar noun and is neither a synonym nor a direct hypernym or hyponym of socks.",
+        "verdict": "pass"
+      },
+      "category": "衣類",
+      "clarity": "Easy to identify",
+      "concreteness": "High",
+      "definition": "A pair of coverings worn on the feet for protection or support.",
+      "dxy": 0.08390307426452637,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Very familiar",
+      "generation_rank": 1,
+      "id": "c10-04-y-01",
+      "name": "shoes",
+      "pair_id": "c10-04-01",
+      "pos": "noun",
+      "rank": 12,
+      "token_diff": 0,
+      "x_id": "c10-04",
+      "x_tokens": 2,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Low",
+      "audit": {
+        "id": "c10-04-y-02",
+        "missing_aliases": [],
+        "reason": "The definition is clear and accurate for gloves. It is a familiar noun and has no synonym, alias, or direct hypernym or hyponym relation to socks.",
+        "verdict": "pass"
+      },
+      "category": "衣類",
+      "clarity": "Easy to identify",
+      "concreteness": "High",
+      "definition": "A pair of coverings worn on the hands.",
+      "dxy": 0.2212790846824646,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Very familiar",
+      "generation_rank": 2,
+      "id": "c10-04-y-02",
+      "name": "gloves",
+      "pair_id": "c10-04-02",
+      "pos": "noun",
+      "rank": 18,
+      "token_diff": 1,
+      "x_id": "c10-04",
+      "x_tokens": 2,
+      "y_tokens": 3
+    },
+    {
+      "aliases": [
+        "cap"
+      ],
+      "ambiguity": "Low",
+      "audit": {
+        "id": "c10-04-y-03",
+        "missing_aliases": [
+          "cap"
+        ],
+        "reason": "The definition is clear and broadly accurate for a hat, though it also fits some other head coverings. It is a familiar noun and has no direct taxonomic relation to socks.",
+        "verdict": "pass"
+      },
+      "category": "衣類",
+      "clarity": "Easy to identify",
+      "concreteness": "High",
+      "definition": "A covering worn on the head.",
+      "dxy": 0.363203763961792,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Very familiar",
+      "generation_rank": 3,
+      "id": "c10-04-y-03",
+      "name": "hat",
+      "pair_id": "c10-04-03",
+      "pos": "noun",
+      "rank": 17,
+      "token_diff": 1,
+      "x_id": "c10-04",
+      "x_tokens": 2,
+      "y_tokens": 1
+    },
+    {
+      "aliases": [
+        "muffler"
+      ],
+      "ambiguity": "Low",
+      "audit": {
+        "id": "c10-04-y-04",
+        "missing_aliases": [
+          "muffler"
+        ],
+        "reason": "The definition is clear and accurate for a scarf. It is a familiar noun and has no direct taxonomic relation to socks.",
+        "verdict": "pass"
+      },
+      "category": "衣類",
+      "clarity": "Easy to identify",
+      "concreteness": "High",
+      "definition": "A long piece of cloth worn around the neck for warmth or decoration.",
+      "dxy": 0.5223411321640015,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Very familiar",
+      "generation_rank": 4,
+      "id": "c10-04-y-04",
+      "name": "scarf",
+      "pair_id": "c10-04-04",
+      "pos": "noun",
+      "rank": 7,
+      "token_diff": 0,
+      "x_id": "c10-04",
+      "x_tokens": 2,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Low",
+      "audit": {
+        "id": "c10-04-y-05",
+        "missing_aliases": [],
+        "reason": "The definition is clear and broadly accurate for a shirt, though it also fits some other upper-body garments. It is a familiar noun and has no direct taxonomic relation to socks.",
+        "verdict": "pass"
+      },
+      "category": "衣類",
+      "clarity": "Easy to identify",
+      "concreteness": "High",
+      "definition": "A garment worn on the upper part of the body.",
+      "dxy": 0.42147475481033325,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Very familiar",
+      "generation_rank": 5,
+      "id": "c10-04-y-05",
+      "name": "shirt",
+      "pair_id": "c10-04-05",
+      "pos": "noun",
+      "rank": 15,
+      "token_diff": 1,
+      "x_id": "c10-04",
+      "x_tokens": 2,
+      "y_tokens": 1
+    },
+    {
+      "aliases": [
+        "pants"
+      ],
+      "ambiguity": "Low",
+      "audit": {
+        "id": "c10-04-y-06",
+        "missing_aliases": [],
+        "reason": "The definition is clear and accurate for trousers. The listed alias “pants” is an obvious equivalent in many varieties of English. It is a familiar noun and has no direct taxonomic relation to socks.",
+        "verdict": "pass"
+      },
+      "category": "衣類",
+      "clarity": "Easy to identify",
+      "concreteness": "High",
+      "definition": "A garment that covers the body from the waist to the ankles, with a separate part for each leg.",
+      "dxy": 0.39164841175079346,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Very familiar",
+      "generation_rank": 6,
+      "id": "c10-04-y-06",
+      "name": "trousers",
+      "pair_id": "c10-04-06",
+      "pos": "noun",
+      "rank": 16,
+      "token_diff": 1,
+      "x_id": "c10-04",
+      "x_tokens": 2,
+      "y_tokens": 3
+    },
+    {
+      "aliases": [
+        "PJs",
+        "pyjamas"
+      ],
+      "ambiguity": "Low",
+      "audit": {
+        "id": "c10-04-y-07",
+        "missing_aliases": [
+          "PJs"
+        ],
+        "reason": "The definition is clear and broadly accurate for pajamas. The listed alias “pyjamas” gives the common spelling variant. It is a familiar noun and has no direct taxonomic relation to socks.",
+        "verdict": "pass"
+      },
+      "category": "衣類",
+      "clarity": "Easy to identify",
+      "concreteness": "High",
+      "definition": "Loose clothing worn for sleeping.",
+      "dxy": 0.5597787499427795,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Very familiar",
+      "generation_rank": 7,
+      "id": "c10-04-y-07",
+      "name": "pajamas",
+      "pair_id": "c10-04-07",
+      "pos": "noun",
+      "rank": 14,
+      "token_diff": 1,
+      "x_id": "c10-04",
+      "x_tokens": 2,
+      "y_tokens": 3
+    },
+    {
+      "aliases": [
+        "house shoes"
+      ],
+      "ambiguity": "Low",
+      "audit": {
+        "id": "c10-04-y-08",
+        "missing_aliases": [],
+        "reason": "The definition is clear and accurate for slippers. The listed alias “house shoes” is an obvious alternate name. It is a familiar noun and has no direct taxonomic relation to socks.",
+        "verdict": "pass"
+      },
+      "category": "衣類",
+      "clarity": "Easy to identify",
+      "concreteness": "High",
+      "definition": "Soft, comfortable shoes worn indoors.",
+      "dxy": 0.22086358070373535,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Very familiar",
+      "generation_rank": 8,
+      "id": "c10-04-y-08",
+      "name": "slippers",
+      "pair_id": "c10-04-08",
+      "pos": "noun",
+      "rank": 11,
+      "token_diff": 0,
+      "x_id": "c10-04",
+      "x_tokens": 2,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Low",
+      "audit": {
+        "id": "c10-04-y-09",
+        "missing_aliases": [],
+        "reason": "The definition is clear and accurate for a towel. It is a familiar noun and has no direct taxonomic relation to socks.",
+        "verdict": "pass"
+      },
+      "category": "衣類",
+      "clarity": "Easy to identify",
+      "concreteness": "High",
+      "definition": "A piece of absorbent cloth used for drying.",
+      "dxy": 0.4720907211303711,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Very familiar",
+      "generation_rank": 9,
+      "id": "c10-04-y-09",
+      "name": "towel",
+      "pair_id": "c10-04-09",
+      "pos": "noun",
+      "rank": 9,
+      "token_diff": 0,
+      "x_id": "c10-04",
+      "x_tokens": 2,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Low",
+      "audit": {
+        "id": "c10-04-y-10",
+        "missing_aliases": [],
+        "reason": "The definition is clear and broadly accurate for a blanket. It is a familiar noun and has no direct taxonomic relation to socks.",
+        "verdict": "pass"
+      },
+      "category": "衣類",
+      "clarity": "Easy to identify",
+      "concreteness": "High",
+      "definition": "A large piece of warm material used as a bed covering.",
+      "dxy": 0.45307135581970215,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Very familiar",
+      "generation_rank": 10,
+      "id": "c10-04-y-10",
+      "name": "blanket",
+      "pair_id": "c10-04-10",
+      "pos": "noun",
+      "rank": 10,
+      "token_diff": 0,
+      "x_id": "c10-04",
+      "x_tokens": 2,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Low",
+      "audit": {
+        "id": "c10-04-y-11",
+        "missing_aliases": [],
+        "reason": "The definition is clear and accurate for a bandage. It is a familiar noun and has no direct taxonomic relation to socks.",
+        "verdict": "pass"
+      },
+      "category": "衣類",
+      "clarity": "Easy to identify",
+      "concreteness": "High",
+      "definition": "A strip of material used to cover or support an injured part of the body.",
+      "dxy": 0.4860506057739258,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Very familiar",
+      "generation_rank": 11,
+      "id": "c10-04-y-11",
+      "name": "bandage",
+      "pair_id": "c10-04-11",
+      "pos": "noun",
+      "rank": 8,
+      "token_diff": 0,
+      "x_id": "c10-04",
+      "x_tokens": 2,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [
+        "shoe-lift"
+      ],
+      "ambiguity": "Low",
+      "audit": {
+        "id": "c10-04-y-12",
+        "missing_aliases": [
+          "shoe-lift"
+        ],
+        "reason": "The definition is clear and accurate for a shoehorn. It is a familiar noun and has no direct taxonomic relation to socks.",
+        "verdict": "pass"
+      },
+      "category": "衣類",
+      "clarity": "Easy to identify",
+      "concreteness": "High",
+      "definition": "A curved tool that helps a person put on a shoe.",
+      "dxy": 0.5128628611564636,
+      "eligible": false,
+      "excluded_reasons": [
+        "token_difference"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "Familiar",
+      "generation_rank": 12,
+      "id": "c10-04-y-12",
+      "name": "shoehorn",
+      "pair_id": "c10-04-12",
+      "pos": "noun",
+      "rank": null,
+      "token_diff": 2,
+      "x_id": "c10-04",
+      "x_tokens": 2,
+      "y_tokens": 4
+    },
+    {
+      "aliases": [
+        "clothes hamper",
+        "laundry hamper"
+      ],
+      "ambiguity": "Low",
+      "audit": {
+        "id": "c10-04-y-13",
+        "missing_aliases": [
+          "laundry hamper"
+        ],
+        "reason": "The definition is clear and accurate for a laundry basket. The listed alias “clothes hamper” is appropriate. It is a familiar noun and has no direct taxonomic relation to socks.",
+        "verdict": "pass"
+      },
+      "category": "衣類",
+      "clarity": "Easy to identify",
+      "concreteness": "High",
+      "definition": "A container used for holding clothes that need to be washed.",
+      "dxy": 0.6057701110839844,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": true,
+      "familiarity": "Very familiar",
+      "generation_rank": 13,
+      "id": "c10-04-y-13",
+      "name": "laundry basket",
+      "pair_id": "c10-04-13",
+      "pos": "noun",
+      "rank": 5,
+      "token_diff": 1,
+      "x_id": "c10-04",
+      "x_tokens": 2,
+      "y_tokens": 3
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Low",
+      "audit": {
+        "id": "c10-04-y-14",
+        "missing_aliases": [],
+        "reason": "The definition is clear and broadly accurate for wool as a material. It is a familiar noun and has no direct taxonomic relation to socks.",
+        "verdict": "pass"
+      },
+      "category": "衣類",
+      "clarity": "Easy to identify",
+      "concreteness": "High",
+      "definition": "A soft, thick material made from the hair of sheep or similar animals.",
+      "dxy": 0.6102567911148071,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": true,
+      "familiarity": "Very familiar",
+      "generation_rank": 14,
+      "id": "c10-04-y-14",
+      "name": "wool",
+      "pair_id": "c10-04-14",
+      "pos": "noun",
+      "rank": 2,
+      "token_diff": 0,
+      "x_id": "c10-04",
+      "x_tokens": 2,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Medium",
+      "audit": {
+        "id": "c10-04-y-15",
+        "missing_aliases": [],
+        "reason": "The definition describes plant fibers generally and does not distinguish cotton from other plant fibers. Cotton is a familiar noun, but this definition is insufficiently specific.",
+        "verdict": "fail"
+      },
+      "category": "衣類",
+      "clarity": "Clear in the clothing context",
+      "concreteness": "High",
+      "definition": "A soft fiber from a plant that is used to make cloth.",
+      "dxy": 0.5338268280029297,
+      "eligible": false,
+      "excluded_reasons": [
+        "concept_audit_fail"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "Very familiar",
+      "generation_rank": 15,
+      "id": "c10-04-y-15",
+      "name": "cotton",
+      "pair_id": "c10-04-15",
+      "pos": "noun",
+      "rank": null,
+      "token_diff": 0,
+      "x_id": "c10-04",
+      "x_tokens": 2,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Medium",
+      "audit": {
+        "id": "c10-04-y-16",
+        "missing_aliases": [],
+        "reason": "The definition is clear and accurate for the body part foot. It is a familiar noun and is neither a synonym nor a direct hypernym or hyponym of socks.",
+        "verdict": "pass"
+      },
+      "category": "衣類",
+      "clarity": "Easy to identify",
+      "concreteness": "High",
+      "definition": "The part of the body at the end of the leg that a person stands on.",
+      "dxy": 0.5770902633666992,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Very familiar",
+      "generation_rank": 16,
+      "id": "c10-04-y-16",
+      "name": "foot",
+      "pair_id": "c10-04-16",
+      "pos": "noun",
+      "rank": 13,
+      "token_diff": 1,
+      "x_id": "c10-04",
+      "x_tokens": 2,
+      "y_tokens": 1
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Low",
+      "audit": {
+        "id": "c10-04-y-17",
+        "missing_aliases": [],
+        "reason": "The definition is clear and accurate for a suitcase. It is a familiar noun and has no direct taxonomic relation to socks.",
+        "verdict": "pass"
+      },
+      "category": "衣類",
+      "clarity": "Easy to identify",
+      "concreteness": "High",
+      "definition": "A rectangular case used for carrying clothes and other belongings while traveling.",
+      "dxy": 0.5534910559654236,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Very familiar",
+      "generation_rank": 17,
+      "id": "c10-04-y-17",
+      "name": "suitcase",
+      "pair_id": "c10-04-17",
+      "pos": "noun",
+      "rank": 6,
+      "token_diff": 0,
+      "x_id": "c10-04",
+      "x_tokens": 2,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Low",
+      "audit": {
+        "id": "c10-04-y-18",
+        "missing_aliases": [],
+        "reason": "The definition is clear and accurate for a toothbrush. It is a familiar noun and has no direct taxonomic relation to socks.",
+        "verdict": "pass"
+      },
+      "category": "衣類",
+      "clarity": "Easy to identify",
+      "concreteness": "High",
+      "definition": "A small brush used for cleaning the teeth.",
+      "dxy": 0.610546350479126,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": true,
+      "familiarity": "Very familiar",
+      "generation_rank": 18,
+      "id": "c10-04-y-18",
+      "name": "toothbrush",
+      "pair_id": "c10-04-18",
+      "pos": "noun",
+      "rank": 4,
+      "token_diff": 1,
+      "x_id": "c10-04",
+      "x_tokens": 2,
+      "y_tokens": 3
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Low",
+      "audit": {
+        "id": "c10-04-y-19",
+        "missing_aliases": [],
+        "reason": "The definition is clear and accurate for a mug. It is a familiar noun and has no direct taxonomic relation to socks.",
+        "verdict": "pass"
+      },
+      "category": "衣類",
+      "clarity": "Easy to identify",
+      "concreteness": "High",
+      "definition": "A sturdy cup with a handle, used for drinking hot beverages.",
+      "dxy": 0.657879114151001,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": true,
+      "familiarity": "Very familiar",
+      "generation_rank": 19,
+      "id": "c10-04-y-19",
+      "name": "mug",
+      "pair_id": "c10-04-19",
+      "pos": "noun",
+      "rank": 1,
+      "token_diff": 0,
+      "x_id": "c10-04",
+      "x_tokens": 2,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Low",
+      "audit": {
+        "id": "c10-04-y-20",
+        "missing_aliases": [],
+        "reason": "The definition is clear and broadly accurate for a book. It is a familiar noun and has no direct taxonomic relation to socks.",
+        "verdict": "pass"
+      },
+      "category": "衣類",
+      "clarity": "Easy to identify",
+      "concreteness": "High",
+      "definition": "A set of pages bound together that contains written or printed information.",
+      "dxy": 0.6607712507247925,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": true,
+      "familiarity": "Very familiar",
+      "generation_rank": 20,
+      "id": "c10-04-y-20",
+      "name": "book",
+      "pair_id": "c10-04-20",
+      "pos": "noun",
+      "rank": 3,
+      "token_diff": 1,
+      "x_id": "c10-04",
+      "x_tokens": 2,
+      "y_tokens": 1
+    }
+  ]
+}
