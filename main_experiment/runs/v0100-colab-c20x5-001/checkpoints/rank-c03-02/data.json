@@ -1,0 +1,675 @@
+{
+  "models": {
+    "api": {
+      "model": "gpt-6-luna",
+      "reasoning_effort": "medium",
+      "temperature": null
+    },
+    "embedding": {
+      "id": "sentence-transformers/all-mpnet-base-v2",
+      "revision": "e8c3b32edf5434bc2275fc9bab85f82640a19130"
+    },
+    "models": {
+      "0.5B": {
+        "hidden_size": 896,
+        "id": "Qwen/Qwen2.5-0.5B-Instruct",
+        "layers": 24,
+        "revision": "7ae557604adf67be50417f59c2c2f167def9a775"
+      },
+      "1.5B": {
+        "id": "Qwen/Qwen2.5-1.5B-Instruct",
+        "revision": null
+      },
+      "3B": {
+        "id": "Qwen/Qwen2.5-3B-Instruct",
+        "revision": null
+      },
+      "7B": {
+        "id": "Qwen/Qwen2.5-7B-Instruct",
+        "revision": null
+      }
+    },
+    "primary": "0.5B"
+  },
+  "x": {
+    "aliases": [],
+    "ambiguity": "Low; usually means the musical instrument.",
+    "audit": {
+      "id": "c03-02",
+      "missing_aliases": [],
+      "reason": "The definition clearly and accurately describes a guitar; plucking and strumming cover common playing methods.",
+      "verdict": "pass"
+    },
+    "category": "楽器",
+    "clarity": "Very clear and widely understood.",
+    "concreteness": "High; a tangible instrument.",
+    "definition": "A stringed instrument played by plucking or strumming its strings.",
+    "excluded_reasons": [],
+    "familiarity": "Very familiar to most English speakers.",
+    "generation_rank": 2,
+    "id": "c03-02",
+    "name": "guitar",
+    "pos": "noun"
+  },
+  "y_candidates": [
+    {
+      "aliases": [
+        "pianoforte"
+      ],
+      "ambiguity": "Low; usually means the musical instrument.",
+      "audit": {
+        "id": "c03-02-y-01",
+        "missing_aliases": [
+          "pianoforte"
+        ],
+        "reason": "Piano is a familiar noun, and the definition clearly describes the standard acoustic instrument. It is neither a synonym, alias, nor direct hypernym or hyponym of guitar.",
+        "verdict": "pass"
+      },
+      "category": "楽器",
+      "clarity": "Clear and widely understood.",
+      "concreteness": "High; a tangible instrument.",
+      "definition": "A keyboard instrument that produces sound by striking strings with hammers.",
+      "dxy": 0.3202499747276306,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Very familiar to most English speakers.",
+      "generation_rank": 1,
+      "id": "c03-02-y-01",
+      "name": "piano",
+      "pair_id": "c03-02-01",
+      "pos": "noun",
+      "rank": 11,
+      "token_diff": 0,
+      "x_id": "c03-02",
+      "x_tokens": 2,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [
+        "fiddle"
+      ],
+      "ambiguity": "Low; usually means the musical instrument.",
+      "audit": {
+        "id": "c03-02-y-02",
+        "missing_aliases": [
+          "fiddle"
+        ],
+        "reason": "Violin is a familiar noun, and the concise definition is accurate and clear. It is neither a synonym, alias, nor direct hypernym or hyponym of guitar.",
+        "verdict": "pass"
+      },
+      "category": "楽器",
+      "clarity": "Clear and widely understood.",
+      "concreteness": "High; a tangible instrument.",
+      "definition": "A small stringed instrument played with a bow.",
+      "dxy": 0.3316742181777954,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Very familiar to most English speakers.",
+      "generation_rank": 2,
+      "id": "c03-02-y-02",
+      "name": "violin",
+      "pair_id": "c03-02-02",
+      "pos": "noun",
+      "rank": 9,
+      "token_diff": 0,
+      "x_id": "c03-02",
+      "x_tokens": 2,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Low; usually means the musical instrument.",
+      "audit": {
+        "id": "c03-02-y-03",
+        "missing_aliases": [],
+        "reason": "Banjo is a familiar noun, and the definition gives a clear, broadly accurate description of its typical form. It is neither a synonym, alias, nor direct hypernym or hyponym of guitar.",
+        "verdict": "pass"
+      },
+      "category": "楽器",
+      "clarity": "Clear and easy to picture.",
+      "concreteness": "High; a tangible instrument.",
+      "definition": "A stringed instrument with a long neck and a circular body.",
+      "dxy": 0.2698362469673157,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Familiar to many English speakers.",
+      "generation_rank": 3,
+      "id": "c03-02-y-03",
+      "name": "banjo",
+      "pair_id": "c03-02-03",
+      "pos": "noun",
+      "rank": 13,
+      "token_diff": 0,
+      "x_id": "c03-02",
+      "x_tokens": 2,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [
+        "mandoline"
+      ],
+      "ambiguity": "Low; usually means the musical instrument.",
+      "audit": {
+        "id": "c03-02-y-04",
+        "missing_aliases": [
+          "mandoline"
+        ],
+        "reason": "Mandolin is a familiar noun, and the definition accurately describes its typical paired strings and compact body. It is neither a synonym, alias, nor direct hypernym or hyponym of guitar.",
+        "verdict": "pass"
+      },
+      "category": "楽器",
+      "clarity": "Clear and easy to picture.",
+      "concreteness": "High; a tangible instrument.",
+      "definition": "A small stringed instrument with a rounded body and paired strings.",
+      "dxy": 0.29590243101119995,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Familiar to many English speakers.",
+      "generation_rank": 4,
+      "id": "c03-02-y-04",
+      "name": "mandolin",
+      "pair_id": "c03-02-04",
+      "pos": "noun",
+      "rank": 12,
+      "token_diff": 0,
+      "x_id": "c03-02",
+      "x_tokens": 2,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Low; usually means the musical instrument.",
+      "audit": {
+        "id": "c03-02-y-05",
+        "missing_aliases": [],
+        "reason": "Harp is a familiar noun, and the definition is clear and accurate for the common instrument. It is neither a synonym, alias, nor direct hypernym or hyponym of guitar.",
+        "verdict": "pass"
+      },
+      "category": "楽器",
+      "clarity": "Clear and widely understood.",
+      "concreteness": "High; a tangible instrument.",
+      "definition": "A large stringed instrument whose strings are plucked with the fingers.",
+      "dxy": 0.19476956129074097,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Very familiar to most English speakers.",
+      "generation_rank": 5,
+      "id": "c03-02-y-05",
+      "name": "harp",
+      "pair_id": "c03-02-05",
+      "pos": "noun",
+      "rank": 14,
+      "token_diff": 0,
+      "x_id": "c03-02",
+      "x_tokens": 2,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [
+        "violoncello"
+      ],
+      "ambiguity": "Low; usually means the musical instrument.",
+      "audit": {
+        "id": "c03-02-y-06",
+        "missing_aliases": [],
+        "reason": "Cello is a familiar noun, and the definition accurately describes how it is typically played. The provided alias covers its alternate name. It is neither a synonym, alias, nor direct hypernym or hyponym of guitar.",
+        "verdict": "pass"
+      },
+      "category": "楽器",
+      "clarity": "Clear and easy to picture.",
+      "concreteness": "High; a tangible instrument.",
+      "definition": "A large bowed string instrument held between the knees while being played.",
+      "dxy": 0.331235408782959,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Familiar to many English speakers.",
+      "generation_rank": 6,
+      "id": "c03-02-y-06",
+      "name": "cello",
+      "pair_id": "c03-02-06",
+      "pos": "noun",
+      "rank": 10,
+      "token_diff": 0,
+      "x_id": "c03-02",
+      "x_tokens": 2,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Low; usually means the percussion instrument.",
+      "audit": {
+        "id": "c03-02-y-07",
+        "missing_aliases": [],
+        "reason": "Drum is a very familiar noun, and the definition clearly describes the common membrane-based instrument. It is neither a synonym, alias, nor direct hypernym or hyponym of guitar.",
+        "verdict": "pass"
+      },
+      "category": "楽器",
+      "clarity": "Clear and widely understood.",
+      "concreteness": "High; a tangible instrument.",
+      "definition": "A percussion instrument that makes sound when its stretched membrane is struck.",
+      "dxy": 0.4014061689376831,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Very familiar to most English speakers.",
+      "generation_rank": 7,
+      "id": "c03-02-y-07",
+      "name": "drum",
+      "pair_id": "c03-02-07",
+      "pos": "noun",
+      "rank": 6,
+      "token_diff": 0,
+      "x_id": "c03-02",
+      "x_tokens": 2,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Low; usually means the musical instrument.",
+      "audit": {
+        "id": "c03-02-y-08",
+        "missing_aliases": [],
+        "reason": "Flute is a very familiar noun, and the definition is clear and broadly accurate for the instrument. It is neither a synonym, alias, nor direct hypernym or hyponym of guitar.",
+        "verdict": "pass"
+      },
+      "category": "楽器",
+      "clarity": "Clear and widely understood.",
+      "concreteness": "High; a tangible instrument.",
+      "definition": "A wind instrument that produces sound when air is blown across an opening.",
+      "dxy": 0.3726702928543091,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Very familiar to most English speakers.",
+      "generation_rank": 8,
+      "id": "c03-02-y-08",
+      "name": "flute",
+      "pair_id": "c03-02-08",
+      "pos": "noun",
+      "rank": 8,
+      "token_diff": 0,
+      "x_id": "c03-02",
+      "x_tokens": 2,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Low; usually means the musical instrument.",
+      "audit": {
+        "id": "c03-02-y-09",
+        "missing_aliases": [],
+        "reason": "Trumpet is a very familiar noun, and the definition clearly describes the common modern instrument. It is neither a synonym, alias, nor direct hypernym or hyponym of guitar.",
+        "verdict": "pass"
+      },
+      "category": "楽器",
+      "clarity": "Clear and widely understood.",
+      "concreteness": "High; a tangible instrument.",
+      "definition": "A brass wind instrument with valves and a flared bell.",
+      "dxy": 0.507878303527832,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Very familiar to most English speakers.",
+      "generation_rank": 9,
+      "id": "c03-02-y-09",
+      "name": "trumpet",
+      "pair_id": "c03-02-09",
+      "pos": "noun",
+      "rank": 17,
+      "token_diff": 1,
+      "x_id": "c03-02",
+      "x_tokens": 2,
+      "y_tokens": 3
+    },
+    {
+      "aliases": [
+        "sax"
+      ],
+      "ambiguity": "Low; usually means the musical instrument.",
+      "audit": {
+        "id": "c03-02-y-10",
+        "missing_aliases": [],
+        "reason": "Saxophone is a familiar noun, but the definition overstates its shape: some saxophones, including many soprano saxophones, have a straight body. It is neither a synonym, alias, nor direct hypernym or hyponym of guitar.",
+        "verdict": "fail"
+      },
+      "category": "楽器",
+      "clarity": "Clear and widely understood.",
+      "concreteness": "High; a tangible instrument.",
+      "definition": "A wind instrument with a single reed and a curved metal body.",
+      "dxy": 0.4352771043777466,
+      "eligible": false,
+      "excluded_reasons": [
+        "concept_audit_fail"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "Very familiar to most English speakers.",
+      "generation_rank": 10,
+      "id": "c03-02-y-10",
+      "name": "saxophone",
+      "pair_id": "c03-02-10",
+      "pos": "noun",
+      "rank": null,
+      "token_diff": 1,
+      "x_id": "c03-02",
+      "x_tokens": 2,
+      "y_tokens": 3
+    },
+    {
+      "aliases": [
+        "uke",
+        "ukelele"
+      ],
+      "ambiguity": "Low; usually means the musical instrument.",
+      "audit": {
+        "id": "c03-02-y-11",
+        "missing_aliases": [
+          "uke"
+        ],
+        "reason": "Ukulele is a familiar noun, and the definition is clear and broadly accurate. It is neither a synonym, alias, nor direct hypernym or hyponym of guitar.",
+        "verdict": "pass"
+      },
+      "category": "楽器",
+      "clarity": "Clear and easy to picture.",
+      "concreteness": "High; a tangible instrument.",
+      "definition": "A small four-stringed instrument associated with Hawaiian music.",
+      "dxy": 0.3264753818511963,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Familiar to many English speakers.",
+      "generation_rank": 11,
+      "id": "c03-02-y-11",
+      "name": "ukulele",
+      "pair_id": "c03-02-11",
+      "pos": "noun",
+      "rank": 18,
+      "token_diff": 1,
+      "x_id": "c03-02",
+      "x_tokens": 2,
+      "y_tokens": 3
+    },
+    {
+      "aliases": [
+        "amp"
+      ],
+      "ambiguity": "Low; commonly refers to an audio device.",
+      "audit": {
+        "id": "c03-02-y-12",
+        "missing_aliases": [],
+        "reason": "Amplifier is a familiar noun, and the definition clearly describes its function. It is neither a synonym, alias, nor direct hypernym or hyponym of guitar.",
+        "verdict": "pass"
+      },
+      "category": "楽器",
+      "clarity": "Clear and easy to understand.",
+      "concreteness": "High; a tangible electronic device.",
+      "definition": "An electronic device that increases the strength of an audio signal.",
+      "dxy": 0.6246919631958008,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": true,
+      "familiarity": "Familiar to many English speakers.",
+      "generation_rank": 12,
+      "id": "c03-02-y-12",
+      "name": "amplifier",
+      "pair_id": "c03-02-12",
+      "pos": "noun",
+      "rank": 2,
+      "token_diff": 1,
+      "x_id": "c03-02",
+      "x_tokens": 2,
+      "y_tokens": 3
+    },
+    {
+      "aliases": [
+        "mic",
+        "mike"
+      ],
+      "ambiguity": "Low; usually means the sound-recording device.",
+      "audit": {
+        "id": "c03-02-y-13",
+        "missing_aliases": [
+          "mike"
+        ],
+        "reason": "Microphone is a very familiar noun, and the definition is clear and accurate. It is neither a synonym, alias, nor direct hypernym or hyponym of guitar.",
+        "verdict": "pass"
+      },
+      "category": "楽器",
+      "clarity": "Clear and widely understood.",
+      "concreteness": "High; a tangible device.",
+      "definition": "A device that converts sound waves into electrical signals.",
+      "dxy": 0.5669969916343689,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": true,
+      "familiarity": "Very familiar to most English speakers.",
+      "generation_rank": 13,
+      "id": "c03-02-y-13",
+      "name": "microphone",
+      "pair_id": "c03-02-13",
+      "pos": "noun",
+      "rank": 4,
+      "token_diff": 0,
+      "x_id": "c03-02",
+      "x_tokens": 2,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [
+        "guitar pick",
+        "pick"
+      ],
+      "ambiguity": "Low; in music, it means a string-plucking tool.",
+      "audit": {
+        "id": "c03-02-y-14",
+        "missing_aliases": [
+          "guitar pick"
+        ],
+        "reason": "Plectrum is a noun, and the definition accurately describes a tool used to pluck strings. Its supplied alias is common. It is neither a synonym, alias, nor direct hypernym or hyponym of guitar.",
+        "verdict": "pass"
+      },
+      "category": "楽器",
+      "clarity": "Clear, though the term is less common.",
+      "concreteness": "High; a small tangible object.",
+      "definition": "A small piece of material used to pluck the strings of an instrument.",
+      "dxy": 0.23499596118927002,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Familiar to many musicians and music fans.",
+      "generation_rank": 14,
+      "id": "c03-02-y-14",
+      "name": "plectrum",
+      "pair_id": "c03-02-14",
+      "pos": "noun",
+      "rank": 19,
+      "token_diff": 1,
+      "x_id": "c03-02",
+      "x_tokens": 2,
+      "y_tokens": 3
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Low; usually means a stand for musical scores.",
+      "audit": {
+        "id": "c03-02-y-15",
+        "missing_aliases": [],
+        "reason": "Music stand is a familiar noun, and the definition is clear and accurate. It is neither a synonym, alias, nor direct hypernym or hyponym of guitar.",
+        "verdict": "pass"
+      },
+      "category": "楽器",
+      "clarity": "Clear and easy to picture.",
+      "concreteness": "High; a tangible piece of equipment.",
+      "definition": "A stand that holds sheet music at a convenient height for reading.",
+      "dxy": 0.5899871587753296,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": true,
+      "familiarity": "Familiar to many English speakers.",
+      "generation_rank": 15,
+      "id": "c03-02-y-15",
+      "name": "music stand",
+      "pair_id": "c03-02-15",
+      "pos": "noun",
+      "rank": 3,
+      "token_diff": 0,
+      "x_id": "c03-02",
+      "x_tokens": 2,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [
+        "music score"
+      ],
+      "ambiguity": "Low; usually means written musical notation.",
+      "audit": {
+        "id": "c03-02-y-16",
+        "missing_aliases": [],
+        "reason": "Sheet music is a familiar noun, and the definition clearly describes written musical notation for performers. It is neither a synonym, alias, nor direct hypernym or hyponym of guitar.",
+        "verdict": "pass"
+      },
+      "category": "楽器",
+      "clarity": "Clear and widely understood.",
+      "concreteness": "Medium; it is a physical or digital representation.",
+      "definition": "Printed or written musical notation arranged for a performer.",
+      "dxy": 0.5511870384216309,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": true,
+      "familiarity": "Very familiar to many English speakers.",
+      "generation_rank": 16,
+      "id": "c03-02-y-16",
+      "name": "sheet music",
+      "pair_id": "c03-02-16",
+      "pos": "noun",
+      "rank": 5,
+      "token_diff": 0,
+      "x_id": "c03-02",
+      "x_tokens": 2,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Low; usually means a piece of music.",
+      "audit": {
+        "id": "c03-02-y-17",
+        "missing_aliases": [],
+        "reason": "Song is a very familiar noun, and the definition gives a broadly accurate description of a common kind of song. It is neither a synonym, alias, nor direct hypernym or hyponym of guitar.",
+        "verdict": "pass"
+      },
+      "category": "楽器",
+      "clarity": "Clear and widely understood.",
+      "concreteness": "Low; it is an audible composition.",
+      "definition": "A short musical composition, usually written for the human voice.",
+      "dxy": 0.5364675521850586,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Very familiar to most English speakers.",
+      "generation_rank": 17,
+      "id": "c03-02-y-17",
+      "name": "song",
+      "pair_id": "c03-02-17",
+      "pos": "noun",
+      "rank": 16,
+      "token_diff": 1,
+      "x_id": "c03-02",
+      "x_tokens": 2,
+      "y_tokens": 1
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Low; usually means a person involved in making music.",
+      "audit": {
+        "id": "c03-02-y-18",
+        "missing_aliases": [],
+        "reason": "Musician is a very familiar noun, and the definition clearly describes a person who performs or creates music. It is neither a synonym, alias, nor direct hypernym or hyponym of guitar.",
+        "verdict": "pass"
+      },
+      "category": "楽器",
+      "clarity": "Clear and widely understood.",
+      "concreteness": "High; a person.",
+      "definition": "A person who plays a musical instrument or creates music.",
+      "dxy": 0.389171302318573,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Very familiar to most English speakers.",
+      "generation_rank": 18,
+      "id": "c03-02-y-18",
+      "name": "musician",
+      "pair_id": "c03-02-18",
+      "pos": "noun",
+      "rank": 7,
+      "token_diff": 0,
+      "x_id": "c03-02",
+      "x_tokens": 2,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Low; usually means a musical ensemble.",
+      "audit": {
+        "id": "c03-02-y-19",
+        "missing_aliases": [],
+        "reason": "Orchestra is a very familiar noun, and the definition clearly describes a common musical ensemble. It is neither a synonym, alias, nor direct hypernym or hyponym of guitar.",
+        "verdict": "pass"
+      },
+      "category": "楽器",
+      "clarity": "Clear and widely understood.",
+      "concreteness": "Medium; it is a group of people.",
+      "definition": "A large group of musicians who perform instrumental music together.",
+      "dxy": 0.5834149122238159,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Very familiar to most English speakers.",
+      "generation_rank": 19,
+      "id": "c03-02-y-19",
+      "name": "orchestra",
+      "pair_id": "c03-02-19",
+      "pos": "noun",
+      "rank": 15,
+      "token_diff": 1,
+      "x_id": "c03-02",
+      "x_tokens": 2,
+      "y_tokens": 3
+    },
+    {
+      "aliases": [
+        "bike"
+      ],
+      "ambiguity": "Low; usually means a pedal-powered vehicle.",
+      "audit": {
+        "id": "c03-02-y-20",
+        "missing_aliases": [],
+        "reason": "Bicycle is a very familiar noun, and the definition is clear and accurate. It is neither a synonym, alias, nor direct hypernym or hyponym of guitar.",
+        "verdict": "pass"
+      },
+      "category": "楽器",
+      "clarity": "Clear and widely understood.",
+      "concreteness": "High; a tangible vehicle.",
+      "definition": "A two-wheeled vehicle propelled by pedals.",
+      "dxy": 0.7625433206558228,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": true,
+      "familiarity": "Very familiar to most English speakers.",
+      "generation_rank": 20,
+      "id": "c03-02-y-20",
+      "name": "bicycle",
+      "pair_id": "c03-02-20",
+      "pos": "noun",
+      "rank": 1,
+      "token_diff": 0,
+      "x_id": "c03-02",
+      "x_tokens": 2,
+      "y_tokens": 2
+    }
+  ]
+}
