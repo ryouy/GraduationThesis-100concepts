@@ -1,0 +1,71 @@
+{
+  "api_budget_usd": 5.0,
+  "api_mode": "standard",
+  "code_commit": "500cff3edb34373759b8d38db4f3a45c212facd4",
+  "config_sha256": "9736ffb26ae2de3085a44bace7e0811b68354ae42f5f1945792c16191538a353",
+  "model_size": "0.5B",
+  "models": {
+    "api": {
+      "model": "gpt-6-luna",
+      "reasoning_effort": "medium",
+      "temperature": null
+    },
+    "embedding": {
+      "id": "sentence-transformers/all-mpnet-base-v2",
+      "revision": "e8c3b32edf5434bc2275fc9bab85f82640a19130"
+    },
+    "models": {
+      "0.5B": {
+        "hidden_size": 896,
+        "id": "Qwen/Qwen2.5-0.5B-Instruct",
+        "layers": 24,
+        "revision": "7ae557604adf67be50417f59c2c2f167def9a775"
+      },
+      "1.5B": {
+        "id": "Qwen/Qwen2.5-1.5B-Instruct",
+        "revision": null
+      },
+      "3B": {
+        "id": "Qwen/Qwen2.5-3B-Instruct",
+        "revision": null
+      },
+      "7B": {
+        "id": "Qwen/Qwen2.5-7B-Instruct",
+        "revision": null
+      }
+    },
+    "primary": "0.5B"
+  },
+  "queue_limit": 200000,
+  "scope": {
+    "categories": [
+      [
+        "c01",
+        "乗り物",
+        20
+      ],
+      [
+        "c02",
+        "海洋動物",
+        20
+      ],
+      [
+        "c03",
+        "楽器",
+        20
+      ],
+      [
+        "c04",
+        "家具",
+        20
+      ],
+      [
+        "c05",
+        "植物",
+        20
+      ]
+    ],
+    "target_concepts": 25
+  },
+  "storage_mode": "sqlite-git-v1"
+}
