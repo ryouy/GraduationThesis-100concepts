@@ -1,0 +1,697 @@
+{
+  "models": {
+    "api": {
+      "model": "gpt-6-luna",
+      "reasoning_effort": "medium",
+      "temperature": null
+    },
+    "embedding": {
+      "id": "sentence-transformers/all-mpnet-base-v2",
+      "revision": "e8c3b32edf5434bc2275fc9bab85f82640a19130"
+    },
+    "models": {
+      "0.5B": {
+        "hidden_size": 896,
+        "id": "Qwen/Qwen2.5-0.5B-Instruct",
+        "layers": 24,
+        "revision": "7ae557604adf67be50417f59c2c2f167def9a775"
+      },
+      "1.5B": {
+        "id": "Qwen/Qwen2.5-1.5B-Instruct",
+        "revision": null
+      },
+      "3B": {
+        "id": "Qwen/Qwen2.5-3B-Instruct",
+        "revision": null
+      },
+      "7B": {
+        "id": "Qwen/Qwen2.5-7B-Instruct",
+        "revision": null
+      }
+    },
+    "primary": "0.5B"
+  },
+  "x": {
+    "aliases": [],
+    "ambiguity": "Low; usually refers to a bladed tool.",
+    "audit": {
+      "id": "c14-07",
+      "missing_aliases": [],
+      "reason": "Knife is a familiar noun, and the definition clearly and accurately describes the bladed cutting tool.",
+      "verdict": "pass"
+    },
+    "category": "工具",
+    "clarity": "Clear and unambiguous.",
+    "concreteness": "Highly concrete and easy to picture.",
+    "definition": "A knife is a tool with a sharp blade used for cutting.",
+    "excluded_reasons": [
+      "duplicate_X_name_or_alias"
+    ],
+    "familiarity": "Very familiar.",
+    "generation_rank": 7,
+    "id": "c14-07",
+    "name": "knife",
+    "pos": "noun"
+  },
+  "y_candidates": [
+    {
+      "aliases": [],
+      "ambiguity": "Low; usually refers to a striking tool.",
+      "audit": {
+        "id": "c14-07-y-01",
+        "missing_aliases": [],
+        "reason": "Hammer is familiar, and the clear noun definition accurately describes a striking tool. It is not synonymous with, nor a direct hypernym or hyponym of, knife.",
+        "verdict": "pass"
+      },
+      "category": "工具",
+      "clarity": "Clear and unambiguous.",
+      "concreteness": "Highly concrete and easy to picture.",
+      "definition": "A hammer is a tool with a heavy head used for striking objects.",
+      "dxy": 0.6303146481513977,
+      "eligible": false,
+      "excluded_reasons": [
+        "X_ineligible"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "Very familiar.",
+      "generation_rank": 1,
+      "id": "c14-07-y-01",
+      "name": "hammer",
+      "pair_id": "c14-07-01",
+      "pos": "noun",
+      "rank": null,
+      "token_diff": 0,
+      "x_id": "c14-07",
+      "x_tokens": 1,
+      "y_tokens": 1
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Moderate; it can also refer to the past tense of see.",
+      "audit": {
+        "id": "c14-07-y-02",
+        "missing_aliases": [],
+        "reason": "Saw is familiar, and the definition clearly and accurately describes a toothed cutting tool. Its verb sense is a manageable ambiguity; it is not synonymous with, nor a direct hypernym or hyponym of, knife.",
+        "verdict": "pass"
+      },
+      "category": "工具",
+      "clarity": "Clear in the context of tools.",
+      "concreteness": "Highly concrete and easy to picture.",
+      "definition": "A saw is a tool with a toothed edge used for cutting materials.",
+      "dxy": 0.36232566833496094,
+      "eligible": false,
+      "excluded_reasons": [
+        "X_ineligible"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "Very familiar.",
+      "generation_rank": 2,
+      "id": "c14-07-y-02",
+      "name": "saw",
+      "pair_id": "c14-07-02",
+      "pos": "noun",
+      "rank": null,
+      "token_diff": 1,
+      "x_id": "c14-07",
+      "x_tokens": 1,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Low; usually refers to a hand tool.",
+      "audit": {
+        "id": "c14-07-y-03",
+        "missing_aliases": [],
+        "reason": "Screwdriver is familiar, and the clear noun definition accurately describes its use. It is not synonymous with, nor a direct hypernym or hyponym of, knife.",
+        "verdict": "pass"
+      },
+      "category": "工具",
+      "clarity": "Clear and unambiguous.",
+      "concreteness": "Highly concrete and easy to picture.",
+      "definition": "A screwdriver is a tool used to turn screws.",
+      "dxy": 0.5850036144256592,
+      "eligible": false,
+      "excluded_reasons": [
+        "X_ineligible",
+        "token_difference"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "Very familiar.",
+      "generation_rank": 3,
+      "id": "c14-07-y-03",
+      "name": "screwdriver",
+      "pair_id": "c14-07-03",
+      "pos": "noun",
+      "rank": null,
+      "token_diff": 2,
+      "x_id": "c14-07",
+      "x_tokens": 1,
+      "y_tokens": 3
+    },
+    {
+      "aliases": [
+        "spanner"
+      ],
+      "ambiguity": "Low; usually refers to a tool.",
+      "audit": {
+        "id": "c14-07-y-04",
+        "missing_aliases": [
+          "spanner"
+        ],
+        "reason": "Wrench is familiar, and the clear noun definition accurately describes a tool for gripping and turning nuts or bolts. It is not synonymous with, nor a direct hypernym or hyponym of, knife.",
+        "verdict": "pass"
+      },
+      "category": "工具",
+      "clarity": "Clear and unambiguous.",
+      "concreteness": "Highly concrete and easy to picture.",
+      "definition": "A wrench is a tool used to grip and turn nuts or bolts.",
+      "dxy": 0.6593034267425537,
+      "eligible": false,
+      "excluded_reasons": [
+        "X_ineligible"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "Very familiar.",
+      "generation_rank": 4,
+      "id": "c14-07-y-04",
+      "name": "wrench",
+      "pair_id": "c14-07-04",
+      "pos": "noun",
+      "rank": null,
+      "token_diff": 1,
+      "x_id": "c14-07",
+      "x_tokens": 1,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [
+        "ax"
+      ],
+      "ambiguity": "Low; usually refers to a chopping tool.",
+      "audit": {
+        "id": "c14-07-y-05",
+        "missing_aliases": [],
+        "reason": "Axe is familiar, and the clear noun definition accurately describes a chopping tool. The alternate spelling ax is already listed; axe is not synonymous with, nor a direct hypernym or hyponym of, knife.",
+        "verdict": "pass"
+      },
+      "category": "工具",
+      "clarity": "Clear and unambiguous.",
+      "concreteness": "Highly concrete and easy to picture.",
+      "definition": "An axe is a tool with a heavy head and sharp edge used for chopping.",
+      "dxy": 0.36873286962509155,
+      "eligible": false,
+      "excluded_reasons": [
+        "X_ineligible"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "Very familiar.",
+      "generation_rank": 5,
+      "id": "c14-07-y-05",
+      "name": "axe",
+      "pair_id": "c14-07-05",
+      "pos": "noun",
+      "rank": null,
+      "token_diff": 0,
+      "x_id": "c14-07",
+      "x_tokens": 1,
+      "y_tokens": 1
+    },
+    {
+      "aliases": [
+        "pair of scissors"
+      ],
+      "ambiguity": "Low; usually refers to the cutting instrument.",
+      "audit": {
+        "id": "c14-07-y-06",
+        "missing_aliases": [
+          "pair of scissors"
+        ],
+        "reason": "Scissors is familiar and the intended cutting tool is clear, but the definition has a number-agreement mismatch: plural “scissors” is described as “a tool.” It is not synonymous with, nor a direct hypernym or hyponym of, knife.",
+        "verdict": "fail"
+      },
+      "category": "工具",
+      "clarity": "Clear and unambiguous.",
+      "concreteness": "Highly concrete and easy to picture.",
+      "definition": "Scissors are a tool with two crossing blades used for cutting.",
+      "dxy": 0.33114516735076904,
+      "eligible": false,
+      "excluded_reasons": [
+        "concept_audit_fail",
+        "X_ineligible"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "Very familiar.",
+      "generation_rank": 6,
+      "id": "c14-07-y-06",
+      "name": "scissors",
+      "pair_id": "c14-07-06",
+      "pos": "noun",
+      "rank": null,
+      "token_diff": 1,
+      "x_id": "c14-07",
+      "x_tokens": 1,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Low; usually refers to an eating utensil.",
+      "audit": {
+        "id": "c14-07-y-07",
+        "missing_aliases": [],
+        "reason": "Spoon is familiar, and the clear noun definition accurately describes an eating utensil. It is not synonymous with, nor a direct hypernym or hyponym of, knife.",
+        "verdict": "pass"
+      },
+      "category": "工具",
+      "clarity": "Clear and unambiguous.",
+      "concreteness": "Highly concrete and easy to picture.",
+      "definition": "A spoon is an eating utensil with a small bowl-shaped end.",
+      "dxy": 0.5966051816940308,
+      "eligible": false,
+      "excluded_reasons": [
+        "X_ineligible"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "Very familiar.",
+      "generation_rank": 7,
+      "id": "c14-07-y-07",
+      "name": "spoon",
+      "pair_id": "c14-07-07",
+      "pos": "noun",
+      "rank": null,
+      "token_diff": 1,
+      "x_id": "c14-07",
+      "x_tokens": 1,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Low; usually refers to an eating utensil.",
+      "audit": {
+        "id": "c14-07-y-08",
+        "missing_aliases": [],
+        "reason": "Fork is familiar, and the clear noun definition accurately describes an eating utensil. It is not synonymous with, nor a direct hypernym or hyponym of, knife.",
+        "verdict": "pass"
+      },
+      "category": "工具",
+      "clarity": "Clear and unambiguous.",
+      "concreteness": "Highly concrete and easy to picture.",
+      "definition": "A fork is an eating utensil with a handle and several prongs.",
+      "dxy": 0.540143609046936,
+      "eligible": false,
+      "excluded_reasons": [
+        "X_ineligible"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "Very familiar.",
+      "generation_rank": 8,
+      "id": "c14-07-y-08",
+      "name": "fork",
+      "pair_id": "c14-07-08",
+      "pos": "noun",
+      "rank": null,
+      "token_diff": 0,
+      "x_id": "c14-07",
+      "x_tokens": 1,
+      "y_tokens": 1
+    },
+    {
+      "aliases": [
+        "chopping board"
+      ],
+      "ambiguity": "Low; refers to a food preparation surface.",
+      "audit": {
+        "id": "c14-07-y-09",
+        "missing_aliases": [],
+        "reason": "Cutting board is familiar, and the definition clearly and accurately describes a food-preparation surface. The listed alternate name is adequate; it is not synonymous with, nor a direct hypernym or hyponym of, knife.",
+        "verdict": "pass"
+      },
+      "category": "工具",
+      "clarity": "Clear and unambiguous.",
+      "concreteness": "Highly concrete and easy to picture.",
+      "definition": "A cutting board is a flat surface used to prepare food with a cutting tool.",
+      "dxy": 0.39594537019729614,
+      "eligible": false,
+      "excluded_reasons": [
+        "X_ineligible",
+        "token_difference"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "Very familiar.",
+      "generation_rank": 9,
+      "id": "c14-07-y-09",
+      "name": "cutting board",
+      "pair_id": "c14-07-09",
+      "pos": "noun",
+      "rank": null,
+      "token_diff": 2,
+      "x_id": "c14-07",
+      "x_tokens": 1,
+      "y_tokens": 3
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Low; usually refers to the baked food.",
+      "audit": {
+        "id": "c14-07-y-10",
+        "missing_aliases": [],
+        "reason": "Bread is familiar, and the clear noun definition gives an accurate general description of the food. It is not synonymous with, nor a direct hypernym or hyponym of, knife.",
+        "verdict": "pass"
+      },
+      "category": "工具",
+      "clarity": "Clear and unambiguous.",
+      "concreteness": "Concrete and easy to picture.",
+      "definition": "Bread is a food made by baking dough from flour and liquid.",
+      "dxy": 0.725645899772644,
+      "eligible": false,
+      "excluded_reasons": [
+        "X_ineligible"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "Very familiar.",
+      "generation_rank": 10,
+      "id": "c14-07-y-10",
+      "name": "bread",
+      "pair_id": "c14-07-10",
+      "pos": "noun",
+      "rank": null,
+      "token_diff": 0,
+      "x_id": "c14-07",
+      "x_tokens": 1,
+      "y_tokens": 1
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Low; usually refers to the fruit.",
+      "audit": {
+        "id": "c14-07-y-11",
+        "missing_aliases": [],
+        "reason": "Apple is familiar, and the clear noun definition accurately describes the fruit in general. It is not synonymous with, nor a direct hypernym or hyponym of, knife.",
+        "verdict": "pass"
+      },
+      "category": "工具",
+      "clarity": "Clear and unambiguous.",
+      "concreteness": "Highly concrete and easy to picture.",
+      "definition": "An apple is a round edible fruit that grows on a tree.",
+      "dxy": 0.6373612880706787,
+      "eligible": false,
+      "excluded_reasons": [
+        "X_ineligible"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "Very familiar.",
+      "generation_rank": 11,
+      "id": "c14-07-y-11",
+      "name": "apple",
+      "pair_id": "c14-07-11",
+      "pos": "noun",
+      "rank": null,
+      "token_diff": 0,
+      "x_id": "c14-07",
+      "x_tokens": 1,
+      "y_tokens": 1
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Low; usually refers to the common bulb vegetable.",
+      "audit": {
+        "id": "c14-07-y-12",
+        "missing_aliases": [],
+        "reason": "Onion is familiar, and the clear noun definition accurately describes the common vegetable. It is not synonymous with, nor a direct hypernym or hyponym of, knife.",
+        "verdict": "pass"
+      },
+      "category": "工具",
+      "clarity": "Clear and unambiguous.",
+      "concreteness": "Highly concrete and easy to picture.",
+      "definition": "An onion is a round vegetable with layers and a strong flavor.",
+      "dxy": 0.6997929811477661,
+      "eligible": false,
+      "excluded_reasons": [
+        "X_ineligible"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "Very familiar.",
+      "generation_rank": 12,
+      "id": "c14-07-y-12",
+      "name": "onion",
+      "pair_id": "c14-07-12",
+      "pos": "noun",
+      "rank": null,
+      "token_diff": 1,
+      "x_id": "c14-07",
+      "x_tokens": 1,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Low; usually refers to a place for preparing food.",
+      "audit": {
+        "id": "c14-07-y-13",
+        "missing_aliases": [],
+        "reason": "Kitchen is familiar, and the clear noun definition accurately describes a place where food is prepared and cooked. It is not synonymous with, nor a direct hypernym or hyponym of, knife.",
+        "verdict": "pass"
+      },
+      "category": "工具",
+      "clarity": "Clear and unambiguous.",
+      "concreteness": "Concrete and easy to picture.",
+      "definition": "A kitchen is a room or area where food is prepared and cooked.",
+      "dxy": 0.6669667959213257,
+      "eligible": false,
+      "excluded_reasons": [
+        "X_ineligible"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "Very familiar.",
+      "generation_rank": 13,
+      "id": "c14-07-y-13",
+      "name": "kitchen",
+      "pair_id": "c14-07-13",
+      "pos": "noun",
+      "rank": null,
+      "token_diff": 1,
+      "x_id": "c14-07",
+      "x_tokens": 1,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Low; usually refers to a professional cook.",
+      "audit": {
+        "id": "c14-07-y-14",
+        "missing_aliases": [],
+        "reason": "Chef is familiar, and the clear noun definition accurately describes a professional cook. It is not synonymous with, nor a direct hypernym or hyponym of, knife.",
+        "verdict": "pass"
+      },
+      "category": "工具",
+      "clarity": "Clear and unambiguous.",
+      "concreteness": "Concrete and easy to picture.",
+      "definition": "A chef is a person who prepares and cooks food professionally.",
+      "dxy": 0.6191493272781372,
+      "eligible": false,
+      "excluded_reasons": [
+        "X_ineligible"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "Very familiar.",
+      "generation_rank": 14,
+      "id": "c14-07-y-14",
+      "name": "chef",
+      "pair_id": "c14-07-14",
+      "pos": "noun",
+      "rank": null,
+      "token_diff": 0,
+      "x_id": "c14-07",
+      "x_tokens": 1,
+      "y_tokens": 1
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Low; usually refers to a container for tools.",
+      "audit": {
+        "id": "c14-07-y-15",
+        "missing_aliases": [],
+        "reason": "Toolbox is familiar, and the clear noun definition accurately describes a container for storing and carrying tools. It is not synonymous with, nor a direct hypernym or hyponym of, knife.",
+        "verdict": "pass"
+      },
+      "category": "工具",
+      "clarity": "Clear and unambiguous.",
+      "concreteness": "Highly concrete and easy to picture.",
+      "definition": "A toolbox is a container used for storing and carrying tools.",
+      "dxy": 0.619911253452301,
+      "eligible": false,
+      "excluded_reasons": [
+        "X_ineligible"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "Very familiar.",
+      "generation_rank": 15,
+      "id": "c14-07-y-15",
+      "name": "toolbox",
+      "pair_id": "c14-07-15",
+      "pos": "noun",
+      "rank": null,
+      "token_diff": 0,
+      "x_id": "c14-07",
+      "x_tokens": 1,
+      "y_tokens": 1
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Moderate; it can also refer to a newspaper or written document.",
+      "audit": {
+        "id": "c14-07-y-16",
+        "missing_aliases": [],
+        "reason": "Paper is familiar, and the definition accurately describes the material; the other common senses are a manageable ambiguity. It is not synonymous with, nor a direct hypernym or hyponym of, knife.",
+        "verdict": "pass"
+      },
+      "category": "工具",
+      "clarity": "Clear in the context of the material.",
+      "concreteness": "Concrete and easy to picture.",
+      "definition": "Paper is a thin material made from plant fibers and used for writing or wrapping.",
+      "dxy": 0.7451907992362976,
+      "eligible": false,
+      "excluded_reasons": [
+        "X_ineligible"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "Very familiar.",
+      "generation_rank": 16,
+      "id": "c14-07-y-16",
+      "name": "paper",
+      "pair_id": "c14-07-16",
+      "pos": "noun",
+      "rank": null,
+      "token_diff": 0,
+      "x_id": "c14-07",
+      "x_tokens": 1,
+      "y_tokens": 1
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Low; usually refers to a strong cord.",
+      "audit": {
+        "id": "c14-07-y-17",
+        "missing_aliases": [],
+        "reason": "Rope is familiar, and the clear noun definition accurately describes a cord made by twisting or braiding fibers. It is not synonymous with, nor a direct hypernym or hyponym of, knife.",
+        "verdict": "pass"
+      },
+      "category": "工具",
+      "clarity": "Clear and unambiguous.",
+      "concreteness": "Highly concrete and easy to picture.",
+      "definition": "Rope is a strong thick cord made by twisting or braiding fibers.",
+      "dxy": 0.72957444190979,
+      "eligible": false,
+      "excluded_reasons": [
+        "X_ineligible"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "Very familiar.",
+      "generation_rank": 17,
+      "id": "c14-07-y-17",
+      "name": "rope",
+      "pair_id": "c14-07-17",
+      "pos": "noun",
+      "rank": null,
+      "token_diff": 1,
+      "x_id": "c14-07",
+      "x_tokens": 1,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Moderate; it can also refer to a medical or plant structure.",
+      "audit": {
+        "id": "c14-07-y-18",
+        "missing_aliases": [],
+        "reason": "Needle is familiar, and the definition clearly and accurately describes a sewing needle. Its other senses are a manageable ambiguity; it is not synonymous with, nor a direct hypernym or hyponym of, knife.",
+        "verdict": "pass"
+      },
+      "category": "工具",
+      "clarity": "Clear in the context of sewing.",
+      "concreteness": "Highly concrete and easy to picture.",
+      "definition": "A needle is a small slender tool with a pointed end used for sewing.",
+      "dxy": 0.5356123447418213,
+      "eligible": false,
+      "excluded_reasons": [
+        "X_ineligible"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "Very familiar.",
+      "generation_rank": 18,
+      "id": "c14-07-y-18",
+      "name": "needle",
+      "pair_id": "c14-07-18",
+      "pos": "noun",
+      "rank": null,
+      "token_diff": 0,
+      "x_id": "c14-07",
+      "x_tokens": 1,
+      "y_tokens": 1
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Moderate; it can also refer to a flat sheet or part of a machine.",
+      "audit": {
+        "id": "c14-07-y-19",
+        "missing_aliases": [],
+        "reason": "Plate is familiar, and the definition clearly and accurately describes tableware. Its other senses are a manageable ambiguity; it is not synonymous with, nor a direct hypernym or hyponym of, knife.",
+        "verdict": "pass"
+      },
+      "category": "工具",
+      "clarity": "Clear in the context of tableware.",
+      "concreteness": "Highly concrete and easy to picture.",
+      "definition": "A plate is a flat dish used for serving or eating food.",
+      "dxy": 0.706612229347229,
+      "eligible": false,
+      "excluded_reasons": [
+        "X_ineligible"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "Very familiar.",
+      "generation_rank": 19,
+      "id": "c14-07-y-19",
+      "name": "plate",
+      "pair_id": "c14-07-19",
+      "pos": "noun",
+      "rank": null,
+      "token_diff": 0,
+      "x_id": "c14-07",
+      "x_tokens": 1,
+      "y_tokens": 1
+    },
+    {
+      "aliases": [
+        "dressing"
+      ],
+      "ambiguity": "Low; usually refers to material used to cover an injury.",
+      "audit": {
+        "id": "c14-07-y-20",
+        "missing_aliases": [
+          "dressing"
+        ],
+        "reason": "Bandage is familiar, and the clear noun definition accurately describes material used to cover or support an injury. It is not synonymous with, nor a direct hypernym or hyponym of, knife.",
+        "verdict": "pass"
+      },
+      "category": "工具",
+      "clarity": "Clear and unambiguous.",
+      "concreteness": "Concrete and easy to picture.",
+      "definition": "A bandage is a strip of material used to cover or support an injured part of the body.",
+      "dxy": 0.7019721269607544,
+      "eligible": false,
+      "excluded_reasons": [
+        "X_ineligible"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "Very familiar.",
+      "generation_rank": 20,
+      "id": "c14-07-y-20",
+      "name": "bandage",
+      "pair_id": "c14-07-20",
+      "pos": "noun",
+      "rank": null,
+      "token_diff": 1,
+      "x_id": "c14-07",
+      "x_tokens": 1,
+      "y_tokens": 2
+    }
+  ]
+}

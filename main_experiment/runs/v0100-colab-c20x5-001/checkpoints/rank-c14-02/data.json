@@ -1,0 +1,677 @@
+{
+  "models": {
+    "api": {
+      "model": "gpt-6-luna",
+      "reasoning_effort": "medium",
+      "temperature": null
+    },
+    "embedding": {
+      "id": "sentence-transformers/all-mpnet-base-v2",
+      "revision": "e8c3b32edf5434bc2275fc9bab85f82640a19130"
+    },
+    "models": {
+      "0.5B": {
+        "hidden_size": 896,
+        "id": "Qwen/Qwen2.5-0.5B-Instruct",
+        "layers": 24,
+        "revision": "7ae557604adf67be50417f59c2c2f167def9a775"
+      },
+      "1.5B": {
+        "id": "Qwen/Qwen2.5-1.5B-Instruct",
+        "revision": null
+      },
+      "3B": {
+        "id": "Qwen/Qwen2.5-3B-Instruct",
+        "revision": null
+      },
+      "7B": {
+        "id": "Qwen/Qwen2.5-7B-Instruct",
+        "revision": null
+      }
+    },
+    "primary": "0.5B"
+  },
+  "x": {
+    "aliases": [
+      "screw driver"
+    ],
+    "ambiguity": "Low; usually refers to the tool.",
+    "audit": {
+      "id": "c14-02",
+      "missing_aliases": [],
+      "reason": "Screwdriver is a familiar noun, and the definition clearly describes its usual function. The listed spelling variant is sufficient.",
+      "verdict": "pass"
+    },
+    "category": "工具",
+    "clarity": "Clear and unambiguous.",
+    "concreteness": "Highly concrete and easy to picture.",
+    "definition": "A screwdriver is a hand tool used to turn screws.",
+    "excluded_reasons": [],
+    "familiarity": "Very familiar.",
+    "generation_rank": 2,
+    "id": "c14-02",
+    "name": "screwdriver",
+    "pos": "noun"
+  },
+  "y_candidates": [
+    {
+      "aliases": [],
+      "ambiguity": "Low; usually refers to the hand tool.",
+      "audit": {
+        "id": "c14-02-y-01",
+        "missing_aliases": [],
+        "reason": "Hammer is a familiar noun, and the definition clearly describes its usual function. It is a distinct tool from a screwdriver, with no direct synonym or hierarchy relation.",
+        "verdict": "pass"
+      },
+      "category": "工具",
+      "clarity": "Clear and unambiguous.",
+      "concreteness": "Highly concrete and easy to picture.",
+      "definition": "A hammer is a hand tool used to drive nails into materials.",
+      "dxy": 0.5048554539680481,
+      "eligible": false,
+      "excluded_reasons": [
+        "token_difference"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "Very familiar.",
+      "generation_rank": 1,
+      "id": "c14-02-y-01",
+      "name": "hammer",
+      "pair_id": "c14-02-01",
+      "pos": "noun",
+      "rank": null,
+      "token_diff": 2,
+      "x_id": "c14-02",
+      "x_tokens": 3,
+      "y_tokens": 1
+    },
+    {
+      "aliases": [
+        "spanner"
+      ],
+      "ambiguity": "Low; usually refers to the hand tool.",
+      "audit": {
+        "id": "c14-02-y-02",
+        "missing_aliases": [],
+        "reason": "Wrench is a familiar noun, and the definition accurately describes its usual function. Spanner is a valid alternate name; the tool is distinct from a screwdriver.",
+        "verdict": "pass"
+      },
+      "category": "工具",
+      "clarity": "Clear and unambiguous.",
+      "concreteness": "Highly concrete and easy to picture.",
+      "definition": "A wrench is a hand tool used to grip and turn nuts or bolts.",
+      "dxy": 0.32750725746154785,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Very familiar.",
+      "generation_rank": 2,
+      "id": "c14-02-y-02",
+      "name": "wrench",
+      "pair_id": "c14-02-02",
+      "pos": "noun",
+      "rank": 12,
+      "token_diff": 1,
+      "x_id": "c14-02",
+      "x_tokens": 3,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Low; usually refers to the hand tool.",
+      "audit": {
+        "id": "c14-02-y-03",
+        "missing_aliases": [],
+        "reason": "Pliers is a familiar noun for this hand tool, and the definition is clear and accurate. Its plural form is appropriate; it is distinct from a screwdriver.",
+        "verdict": "pass"
+      },
+      "category": "工具",
+      "clarity": "Clear and unambiguous.",
+      "concreteness": "Highly concrete and easy to picture.",
+      "definition": "Pliers are a hand tool used to grip, bend, or cut objects.",
+      "dxy": 0.4457794427871704,
+      "eligible": false,
+      "excluded_reasons": [
+        "token_difference"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "Very familiar.",
+      "generation_rank": 3,
+      "id": "c14-02-y-03",
+      "name": "pliers",
+      "pair_id": "c14-02-03",
+      "pos": "noun",
+      "rank": null,
+      "token_diff": 2,
+      "x_id": "c14-02",
+      "x_tokens": 3,
+      "y_tokens": 1
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Medium; it can also refer to a practice exercise.",
+      "audit": {
+        "id": "c14-02-y-04",
+        "missing_aliases": [],
+        "reason": "Drill is a familiar noun with multiple meanings, but the definition clearly identifies the hole-making tool. It is distinct from a screwdriver.",
+        "verdict": "pass"
+      },
+      "category": "工具",
+      "clarity": "Clear in the tool sense.",
+      "concreteness": "Highly concrete and easy to picture.",
+      "definition": "A drill is a tool used to make holes in hard materials.",
+      "dxy": 0.4325867295265198,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Very familiar.",
+      "generation_rank": 4,
+      "id": "c14-02-y-04",
+      "name": "drill",
+      "pair_id": "c14-02-04",
+      "pos": "noun",
+      "rank": 10,
+      "token_diff": 1,
+      "x_id": "c14-02",
+      "x_tokens": 3,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Low; usually refers to the cutting tool.",
+      "audit": {
+        "id": "c14-02-y-05",
+        "missing_aliases": [],
+        "reason": "Chisel is a familiar noun, and the definition clearly and accurately describes the cutting and shaping tool. It is distinct from a screwdriver.",
+        "verdict": "pass"
+      },
+      "category": "工具",
+      "clarity": "Clear and unambiguous.",
+      "concreteness": "Highly concrete and easy to picture.",
+      "definition": "A chisel is a tool with a sharp edge used to cut or shape material.",
+      "dxy": 0.5753854513168335,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Familiar to most people.",
+      "generation_rank": 5,
+      "id": "c14-02-y-05",
+      "name": "chisel",
+      "pair_id": "c14-02-05",
+      "pos": "noun",
+      "rank": 7,
+      "token_diff": 1,
+      "x_id": "c14-02",
+      "x_tokens": 3,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Low; usually refers to the fastener.",
+      "audit": {
+        "id": "c14-02-y-06",
+        "missing_aliases": [],
+        "reason": "Screw is a familiar noun, and the definition clearly describes a common fastener. Although a screwdriver is used to turn screws, a screw is not a synonym or direct hypernym or hyponym of screwdriver.",
+        "verdict": "pass"
+      },
+      "category": "工具",
+      "clarity": "Clear and unambiguous.",
+      "concreteness": "Highly concrete and easy to picture.",
+      "definition": "A screw is a metal fastener with a threaded shaft and a slotted or shaped head.",
+      "dxy": 0.3586164712905884,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Very familiar.",
+      "generation_rank": 6,
+      "id": "c14-02-y-06",
+      "name": "screw",
+      "pair_id": "c14-02-06",
+      "pos": "noun",
+      "rank": 11,
+      "token_diff": 1,
+      "x_id": "c14-02",
+      "x_tokens": 3,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Medium; it can also refer to a part of a finger or toe.",
+      "audit": {
+        "id": "c14-02-y-07",
+        "missing_aliases": [],
+        "reason": "Nail is a familiar noun, and the definition clearly describes the fastener sense. Its other common meaning is acknowledged; it is distinct from a screwdriver.",
+        "verdict": "pass"
+      },
+      "category": "工具",
+      "clarity": "Clear in the fastening sense.",
+      "concreteness": "Highly concrete and easy to picture.",
+      "definition": "A nail is a small metal pin driven into material to fasten pieces together.",
+      "dxy": 0.5434845685958862,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Very familiar.",
+      "generation_rank": 7,
+      "id": "c14-02-y-07",
+      "name": "nail",
+      "pair_id": "c14-02-07",
+      "pos": "noun",
+      "rank": 9,
+      "token_diff": 1,
+      "x_id": "c14-02",
+      "x_tokens": 3,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Medium; it can also refer to a sliding door fastener.",
+      "audit": {
+        "id": "c14-02-y-08",
+        "missing_aliases": [],
+        "reason": "Bolt is a familiar noun, and the definition clearly describes a common threaded fastener. Its other meaning is acknowledged; it is distinct from a screwdriver.",
+        "verdict": "pass"
+      },
+      "category": "工具",
+      "clarity": "Clear in the fastener sense.",
+      "concreteness": "Highly concrete and easy to picture.",
+      "definition": "A bolt is a metal fastener with a threaded shaft, usually secured by a nut.",
+      "dxy": 0.5705087780952454,
+      "eligible": false,
+      "excluded_reasons": [
+        "token_difference"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "Very familiar.",
+      "generation_rank": 8,
+      "id": "c14-02-y-08",
+      "name": "bolt",
+      "pair_id": "c14-02-08",
+      "pos": "noun",
+      "rank": null,
+      "token_diff": 2,
+      "x_id": "c14-02",
+      "x_tokens": 3,
+      "y_tokens": 1
+    },
+    {
+      "aliases": [
+        "tool box",
+        "tool chest"
+      ],
+      "ambiguity": "Low; usually refers to a tool-storage container.",
+      "audit": {
+        "id": "c14-02-y-09",
+        "missing_aliases": [
+          "tool box"
+        ],
+        "reason": "Toolbox is a familiar noun, and the definition clearly describes its storage and carrying function. Tool chest is a valid alternate name; it is distinct from a screwdriver.",
+        "verdict": "pass"
+      },
+      "category": "工具",
+      "clarity": "Clear and unambiguous.",
+      "concreteness": "Highly concrete and easy to picture.",
+      "definition": "A toolbox is a container used to store and carry tools.",
+      "dxy": 0.5850462913513184,
+      "eligible": false,
+      "excluded_reasons": [
+        "token_difference"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "Very familiar.",
+      "generation_rank": 9,
+      "id": "c14-02-y-09",
+      "name": "toolbox",
+      "pair_id": "c14-02-09",
+      "pos": "noun",
+      "rank": null,
+      "token_diff": 2,
+      "x_id": "c14-02",
+      "x_tokens": 3,
+      "y_tokens": 1
+    },
+    {
+      "aliases": [
+        "tape measure"
+      ],
+      "ambiguity": "Low; usually refers to the measuring instrument.",
+      "audit": {
+        "id": "c14-02-y-10",
+        "missing_aliases": [],
+        "reason": "Measuring tape is a familiar noun, and the definition clearly describes the instrument. Tape measure is a valid alternate name; it is distinct from a screwdriver.",
+        "verdict": "pass"
+      },
+      "category": "工具",
+      "clarity": "Clear and unambiguous.",
+      "concreteness": "Highly concrete and easy to picture.",
+      "definition": "A measuring tape is a flexible strip marked with units for measuring length.",
+      "dxy": 0.7165306806564331,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": true,
+      "familiarity": "Very familiar.",
+      "generation_rank": 10,
+      "id": "c14-02-y-10",
+      "name": "measuring tape",
+      "pair_id": "c14-02-10",
+      "pos": "noun",
+      "rank": 1,
+      "token_diff": 0,
+      "x_id": "c14-02",
+      "x_tokens": 3,
+      "y_tokens": 3
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Low; usually refers to the cutting tool.",
+      "audit": {
+        "id": "c14-02-y-11",
+        "missing_aliases": [],
+        "reason": "Scissors is a familiar noun, and the definition clearly describes the cutting tool. It is distinct from a screwdriver.",
+        "verdict": "pass"
+      },
+      "category": "工具",
+      "clarity": "Clear and unambiguous.",
+      "concreteness": "Highly concrete and easy to picture.",
+      "definition": "Scissors are a hand tool with two blades used for cutting material.",
+      "dxy": 0.5715304613113403,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Very familiar.",
+      "generation_rank": 11,
+      "id": "c14-02-y-11",
+      "name": "scissors",
+      "pair_id": "c14-02-11",
+      "pos": "noun",
+      "rank": 8,
+      "token_diff": 1,
+      "x_id": "c14-02",
+      "x_tokens": 3,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [
+        "paint brush"
+      ],
+      "ambiguity": "Low; usually refers to the painting tool.",
+      "audit": {
+        "id": "c14-02-y-12",
+        "missing_aliases": [],
+        "reason": "Paintbrush is a familiar noun, and the definition clearly and accurately describes the painting tool. Paint brush is a valid alternate spelling; it is distinct from a screwdriver.",
+        "verdict": "pass"
+      },
+      "category": "工具",
+      "clarity": "Clear and unambiguous.",
+      "concreteness": "Highly concrete and easy to picture.",
+      "definition": "A paintbrush is a tool with bristles used to apply paint to a surface.",
+      "dxy": 0.712044358253479,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": true,
+      "familiarity": "Very familiar.",
+      "generation_rank": 12,
+      "id": "c14-02-y-12",
+      "name": "paintbrush",
+      "pair_id": "c14-02-12",
+      "pos": "noun",
+      "rank": 3,
+      "token_diff": 1,
+      "x_id": "c14-02",
+      "x_tokens": 3,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Medium; it has several common meanings.",
+      "audit": {
+        "id": "c14-02-y-13",
+        "missing_aliases": [],
+        "reason": "Key is a familiar noun with several common meanings, but the definition clearly identifies the lock-operating sense. It is distinct from a screwdriver.",
+        "verdict": "pass"
+      },
+      "category": "工具",
+      "clarity": "Clear in the lock-opening sense.",
+      "concreteness": "Highly concrete and easy to picture.",
+      "definition": "A key is a shaped piece of metal used to operate a lock.",
+      "dxy": 0.5896333456039429,
+      "eligible": false,
+      "excluded_reasons": [
+        "token_difference"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "Very familiar.",
+      "generation_rank": 13,
+      "id": "c14-02-y-13",
+      "name": "key",
+      "pair_id": "c14-02-13",
+      "pos": "noun",
+      "rank": null,
+      "token_diff": 2,
+      "x_id": "c14-02",
+      "x_tokens": 3,
+      "y_tokens": 1
+    },
+    {
+      "aliases": [
+        "door knob",
+        "doorknob"
+      ],
+      "ambiguity": "Low; usually refers to the door fitting.",
+      "audit": {
+        "id": "c14-02-y-14",
+        "missing_aliases": [
+          "door knob"
+        ],
+        "reason": "Door handle is a familiar noun, and the definition clearly describes the door fitting. Doorknob is a common alternate name, though it can refer more specifically to a knob-style handle; it is distinct from a screwdriver.",
+        "verdict": "pass"
+      },
+      "category": "工具",
+      "clarity": "Clear and unambiguous.",
+      "concreteness": "Highly concrete and easy to picture.",
+      "definition": "A door handle is a part fitted to a door that a person grips to open or close it.",
+      "dxy": 0.6248828768730164,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": true,
+      "familiarity": "Very familiar.",
+      "generation_rank": 14,
+      "id": "c14-02-y-14",
+      "name": "door handle",
+      "pair_id": "c14-02-14",
+      "pos": "noun",
+      "rank": 5,
+      "token_diff": 1,
+      "x_id": "c14-02",
+      "x_tokens": 3,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [
+        "bulb",
+        "lamp bulb"
+      ],
+      "ambiguity": "Low; usually refers to the electric light source.",
+      "audit": {
+        "id": "c14-02-y-15",
+        "missing_aliases": [],
+        "reason": "Light bulb is a familiar noun, and the definition clearly describes the electric light source. The listed names are common alternatives; it is distinct from a screwdriver.",
+        "verdict": "pass"
+      },
+      "category": "工具",
+      "clarity": "Clear and unambiguous.",
+      "concreteness": "Highly concrete and easy to picture.",
+      "definition": "A light bulb is an electric device that produces light.",
+      "dxy": 0.6586341857910156,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": true,
+      "familiarity": "Very familiar.",
+      "generation_rank": 15,
+      "id": "c14-02-y-15",
+      "name": "light bulb",
+      "pair_id": "c14-02-15",
+      "pos": "noun",
+      "rank": 4,
+      "token_diff": 1,
+      "x_id": "c14-02",
+      "x_tokens": 3,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [
+        "chef's knife"
+      ],
+      "ambiguity": "Low; usually refers to a food-preparation knife.",
+      "audit": {
+        "id": "c14-02-y-16",
+        "missing_aliases": [],
+        "reason": "Kitchen knife is a familiar noun, and the definition clearly describes a food-cutting utensil. Chef's knife is a common alternate name for a common type; it is distinct from a screwdriver.",
+        "verdict": "pass"
+      },
+      "category": "工具",
+      "clarity": "Clear and unambiguous.",
+      "concreteness": "Highly concrete and easy to picture.",
+      "definition": "A kitchen knife is a bladed utensil used to cut food.",
+      "dxy": 0.5942437648773193,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Very familiar.",
+      "generation_rank": 16,
+      "id": "c14-02-y-16",
+      "name": "kitchen knife",
+      "pair_id": "c14-02-16",
+      "pos": "noun",
+      "rank": 6,
+      "token_diff": 0,
+      "x_id": "c14-02",
+      "x_tokens": 3,
+      "y_tokens": 3
+    },
+    {
+      "aliases": [
+        "bike"
+      ],
+      "ambiguity": "Low; usually refers to the pedal-powered vehicle.",
+      "audit": {
+        "id": "c14-02-y-17",
+        "missing_aliases": [],
+        "reason": "Bicycle is a familiar noun, and the definition accurately describes the vehicle. Bike is a common alternate name; it is distinct from a screwdriver.",
+        "verdict": "pass"
+      },
+      "category": "工具",
+      "clarity": "Clear and unambiguous.",
+      "concreteness": "Highly concrete and easy to picture.",
+      "definition": "A bicycle is a two-wheeled vehicle propelled by pedals.",
+      "dxy": 0.8990145921707153,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": true,
+      "familiarity": "Very familiar.",
+      "generation_rank": 17,
+      "id": "c14-02-y-17",
+      "name": "bicycle",
+      "pair_id": "c14-02-17",
+      "pos": "noun",
+      "rank": 2,
+      "token_diff": 1,
+      "x_id": "c14-02",
+      "x_tokens": 3,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Low; usually refers to a printed or bound work.",
+      "audit": {
+        "id": "c14-02-y-18",
+        "missing_aliases": [],
+        "reason": "Book is a familiar noun, and the definition clearly describes the conventional printed or bound sense. It is distinct from a screwdriver.",
+        "verdict": "pass"
+      },
+      "category": "工具",
+      "clarity": "Clear and unambiguous.",
+      "concreteness": "Highly concrete and easy to picture.",
+      "definition": "A book is a set of written or printed pages bound together.",
+      "dxy": 0.8064695596694946,
+      "eligible": false,
+      "excluded_reasons": [
+        "token_difference"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "Very familiar.",
+      "generation_rank": 18,
+      "id": "c14-02-y-18",
+      "name": "book",
+      "pair_id": "c14-02-18",
+      "pos": "noun",
+      "rank": null,
+      "token_diff": 2,
+      "x_id": "c14-02",
+      "x_tokens": 3,
+      "y_tokens": 1
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Low; usually refers to the fruit.",
+      "audit": {
+        "id": "c14-02-y-19",
+        "missing_aliases": [],
+        "reason": "Apple is a familiar noun, and the definition clearly describes the fruit. It is distinct from a screwdriver.",
+        "verdict": "pass"
+      },
+      "category": "工具",
+      "clarity": "Clear and unambiguous.",
+      "concreteness": "Highly concrete and easy to picture.",
+      "definition": "An apple is a round fruit with firm flesh and edible skin.",
+      "dxy": 0.823680579662323,
+      "eligible": false,
+      "excluded_reasons": [
+        "token_difference"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "Very familiar.",
+      "generation_rank": 19,
+      "id": "c14-02-y-19",
+      "name": "apple",
+      "pair_id": "c14-02-19",
+      "pos": "noun",
+      "rank": null,
+      "token_diff": 2,
+      "x_id": "c14-02",
+      "x_tokens": 3,
+      "y_tokens": 1
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Low; usually refers to a natural watercourse.",
+      "audit": {
+        "id": "c14-02-y-20",
+        "missing_aliases": [],
+        "reason": "River is a familiar noun, and the definition clearly describes a natural watercourse. It is distinct from a screwdriver.",
+        "verdict": "pass"
+      },
+      "category": "工具",
+      "clarity": "Clear and unambiguous.",
+      "concreteness": "Concrete and easy to picture.",
+      "definition": "A river is a natural stream of water that flows across land.",
+      "dxy": 0.8763865828514099,
+      "eligible": false,
+      "excluded_reasons": [
+        "token_difference"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "Very familiar.",
+      "generation_rank": 20,
+      "id": "c14-02-y-20",
+      "name": "river",
+      "pair_id": "c14-02-20",
+      "pos": "noun",
+      "rank": null,
+      "token_diff": 2,
+      "x_id": "c14-02",
+      "x_tokens": 3,
+      "y_tokens": 1
+    }
+  ]
+}
