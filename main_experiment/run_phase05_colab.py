@@ -6,7 +6,7 @@ requires 06/07 audited Cue decisions, which this module never fabricates.
 """
 import json
 import re
-from .common.validation import json_bytes, sha256
+from .common.validation import json_bytes, sha256, concept_scale
 from .common.checkpoint import Checkpoint
 from .phase04_v0100 import snapshot
 from . import phase05_v0100 as p05
@@ -71,8 +71,9 @@ def execute(storage, cpu_run, cpu_commit, code_commit, *, dry_run=False,
     if expected_source_commit and source.head != expected_source_commit:
         raise ValueError("02 fixed commit mismatch")
     xs = p05.get(source, "x-fixed")
-    if not xs or len(xs) != 100 or len({x["category"] for x in xs}) != 5:
-        raise ValueError("固定100 X/5カテゴリが必要")
+    scale=concept_scale()
+    if not xs or len(xs) != scale["x_total"] or len({x["category"] for x in xs}) != scale["categories"]:
+        raise ValueError(f"固定X数/カテゴリ数が設定と不一致: expected {scale['x_total']} X / {scale['categories']} categories")
     ranks = {x["id"]: rank for x in xs
              if (rank := p05.get(source, "rank-" + x["id"])) is not None}
     # Missing reserve ranks are an explicit WAITING state, not permission to
