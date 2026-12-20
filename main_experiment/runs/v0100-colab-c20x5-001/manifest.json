@@ -12593,6 +12593,27 @@
       "step_id": "01_concept_candidates",
       "units": 1
     },
+    "recovery-audit-c04-05-extra-candidate": {
+      "artifacts": [
+        {
+          "bytes": 1154,
+          "git_blob_sha": "44a97e3ee38658e27a0b6353c05ab7b0da38fa5d",
+          "kind": "git",
+          "path": "main_experiment/runs/v0100-colab-c20x5-001/checkpoints/recovery-audit-c04-05-extra-candidate/data.json",
+          "sha256": "fdea8888fc068e707478e67b4bf18cb374c900cb53d1486f7c05c21cdffe9a7d"
+        },
+        {
+          "bytes": 7112,
+          "git_blob_sha": "1f249420a16ee59765da277c886bc2a302b34930",
+          "kind": "git",
+          "path": "main_experiment/runs/v0100-colab-c20x5-001/checkpoints/recovery-audit-c04-05-extra-candidate/normalized_response.json",
+          "sha256": "2639422bfad2d7992e9ede4258438fc9ee25c23e391cb6f53e588700dd1319fb"
+        }
+      ],
+      "saved_at": "2026-12-20T07:21:22.524920+00:00",
+      "step_id": "01_concept_candidates",
+      "units": 0
+    },
     "recovery-audit-c09-duplicate-aliases": {
       "artifacts": [
         {
@@ -14804,6 +14825,20 @@
       "saved_at": "2026-12-20T07:12:36.214973+00:00",
       "step_id": "01_concept_candidates",
       "units": 0
+    },
+    "yraw-c04-05": {
+      "artifacts": [
+        {
+          "bytes": 9802,
+          "git_blob_sha": "0ece88b2a4623f65a2a1442aefaa077938b66ef1",
+          "kind": "git",
+          "path": "main_experiment/runs/v0100-colab-c20x5-001/checkpoints/yraw-c04-05/data.json",
+          "sha256": "580dff772a57e6f99d84933e83f86d013c687b9c5560da4bd1fd95c472369c5b"
+        }
+      ],
+      "saved_at": "2026-12-20T07:21:22.525089+00:00",
+      "step_id": "01_concept_candidates",
+      "units": 0
     }
   },
   "code_commit": "91e69f6bb7087a9ec87af1a9cc37fd953020c9e1",
@@ -14838,18 +14873,18 @@
       "bootstrap_until_epoch": 0.0,
       "limit": 500,
       "normal_limit": 450,
-      "normal_remaining": 422,
-      "remaining": 472,
+      "normal_remaining": 443,
+      "remaining": 493,
       "server_blocked_until_epoch": 0.0,
-      "used_last_hour": 28
+      "used_last_hour": 7
     },
     "local_storage": {
-      "api_commits": 4,
-      "native_git_fetches": 9,
+      "api_commits": 1,
+      "native_git_fetches": 3,
       "native_git_pushes": 0,
       "pending_files": 0,
       "rest_calls": 0,
-      "synced_batches": 4
+      "synced_batches": 1
     }
   },
   "mode": "main",
@@ -14991,5 +15026,5 @@
   "transport_policy": {
     "01_concept_candidates": "standard"
   },
-  "updated_at": "2026-12-20T07:12:36.215337+00:00"
+  "updated_at": "2026-12-20T07:21:22.525569+00:00"
 }
