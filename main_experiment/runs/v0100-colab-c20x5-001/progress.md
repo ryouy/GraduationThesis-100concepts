@@ -2,7 +2,7 @@
 
 **本実験・準備：v0100-colab-c20x5-001**　｜　**完了工程：0 / 20**　｜　**正式採択X：未確定 / 100（目標）**
 
-最終保存：2026-12-20T06:19:54.438201+00:00　｜　[manifest](../../../main_experiment/runs/v0100-colab-c20x5-001/manifest.json)
+最終保存：2026-12-20T06:25:42.590142+00:00　｜　[manifest](../../../main_experiment/runs/v0100-colab-c20x5-001/manifest.json)
 
 ![フェーズ別の完了工程数](./phase_progress.svg)
 
@@ -21,7 +21,7 @@
 | 01 X/Y候補・距離・順位 | CPU/API | 0 / 200 X候補 | 実行中 |
 | 02 Probe説明文生成・監査 | CPU/API | 0 / 4,000 説明文（計画値） | 未開始 |
 
-- **X/Y候補・距離・順位**：内訳 {"formal&#95;adopted": 0, "per&#95;category": {"スポーツ用品": {"x&#95;generated": 0, "x&#95;ranked": 0, "y&#95;ranked": 0}, "乗り物": {"x&#95;generated": 10, "x&#95;ranked": 0, "y&#95;ranked": 0}, "天体": {"x&#95;generated": 0, "x&#95;ranked": 0, "y&#95;ranked": 0}, "家具": {"x&#95;generated": 10, "x&#95;ranked": 0, "y&#95;ranked": 0}, "工具": {"x&#95;generated": 0, "x&#95;ranked": 0, "y&#95;ranked": 0}, "建築物": {"x&#95;generated": 0, "x&#95;ranked": 0, "y&#95;ranked": 0}, "文房具": {"x&#95;generated": 0, "x&#95;ranked": 0, "y&#95;ranked": 0}, "昆虫": {"x&#95;generated": 10, "x&#95;ranked": 0, "y&#95;ranked": 0}, "果物": {"x&#95;generated": 10, "x&#95;ranked": 0, "y&#95;ranked": 0}, "植物": {"x&#95;generated": 10, "x&#95;ranked": 0, "y&#95;ranked": 0}, "楽器": {"x&#95;generated": 10, "x&#95;ranked": 0, "y&#95;ranked": 0}, "海洋動物": {"x&#95;generated": 10, "x&#95;ranked": 0, "y&#95;ranked": 0}, "職業": {"x&#95;generated": 0, "x&#95;ranked": 0, "y&#95;ranked": 0}, "自然地形": {"x&#95;generated": 0, "x&#95;ranked": 0, "y&#95;ranked": 0}, "衣類": {"x&#95;generated": 0, "x&#95;ranked": 0, "y&#95;ranked": 0}, "調理器具": {"x&#95;generated": 0, "x&#95;ranked": 0, "y&#95;ranked": 0}, "野菜": {"x&#95;generated": 0, "x&#95;ranked": 0, "y&#95;ranked": 0}, "電子機器": {"x&#95;generated": 0, "x&#95;ranked": 0, "y&#95;ranked": 0}, "食器": {"x&#95;generated": 0, "x&#95;ranked": 0, "y&#95;ranked": 0}, "鳥類": {"x&#95;generated": 10, "x&#95;ranked": 0, "y&#95;ranked": 0}}, "x&#95;generated": 80, "x&#95;ranked": 0, "y&#95;eligible": 0, "y&#95;ranked": 0} ／ 再開位置 candidate generation/audit/ranking ／ エラー &#91;&#93; ／ メモ 候補順位のみ。Probe/Cue探索・正式採択は未実施
+- **X/Y候補・距離・順位**：内訳 {"formal&#95;adopted": 0, "per&#95;category": {"スポーツ用品": {"x&#95;generated": 10, "x&#95;ranked": 0, "y&#95;ranked": 0}, "乗り物": {"x&#95;generated": 10, "x&#95;ranked": 0, "y&#95;ranked": 0}, "天体": {"x&#95;generated": 10, "x&#95;ranked": 0, "y&#95;ranked": 0}, "家具": {"x&#95;generated": 10, "x&#95;ranked": 0, "y&#95;ranked": 0}, "工具": {"x&#95;generated": 10, "x&#95;ranked": 0, "y&#95;ranked": 0}, "建築物": {"x&#95;generated": 10, "x&#95;ranked": 0, "y&#95;ranked": 0}, "文房具": {"x&#95;generated": 10, "x&#95;ranked": 0, "y&#95;ranked": 0}, "昆虫": {"x&#95;generated": 10, "x&#95;ranked": 0, "y&#95;ranked": 0}, "果物": {"x&#95;generated": 10, "x&#95;ranked": 0, "y&#95;ranked": 0}, "植物": {"x&#95;generated": 10, "x&#95;ranked": 0, "y&#95;ranked": 0}, "楽器": {"x&#95;generated": 10, "x&#95;ranked": 0, "y&#95;ranked": 0}, "海洋動物": {"x&#95;generated": 10, "x&#95;ranked": 0, "y&#95;ranked": 0}, "職業": {"x&#95;generated": 10, "x&#95;ranked": 0, "y&#95;ranked": 0}, "自然地形": {"x&#95;generated": 10, "x&#95;ranked": 0, "y&#95;ranked": 0}, "衣類": {"x&#95;generated": 10, "x&#95;ranked": 0, "y&#95;ranked": 0}, "調理器具": {"x&#95;generated": 10, "x&#95;ranked": 0, "y&#95;ranked": 0}, "野菜": {"x&#95;generated": 10, "x&#95;ranked": 0, "y&#95;ranked": 0}, "電子機器": {"x&#95;generated": 10, "x&#95;ranked": 0, "y&#95;ranked": 0}, "食器": {"x&#95;generated": 0, "x&#95;ranked": 0, "y&#95;ranked": 0}, "鳥類": {"x&#95;generated": 10, "x&#95;ranked": 0, "y&#95;ranked": 0}}, "x&#95;generated": 190, "x&#95;ranked": 0, "y&#95;eligible": 0, "y&#95;ranked": 0} ／ 再開位置 candidate generation/audit/ranking ／ エラー &#91;&#93; ／ メモ 候補順位のみ。Probe/Cue探索・正式採択は未実施
 
 [工程予定・Colab](../../../main_experiment/notebooks/phase_01_preparation/README.md)
 
@@ -112,22 +112,22 @@
 | Probe通過 | — |
 | Cue充足ペア | — |
 | 人手監査済み | — |
-| GitHub API残り枠（保存前の記録） | 493 / 500 |
-| API使用トークン | 38209 |
-| API費用 USD | 0.0144901 |
+| GitHub API残り枠（保存前の記録） | 486 / 500 |
+| API使用トークン | 92574 |
+| API費用 USD | 0.035169399999999996 |
 | GPU時間（秒） | — |
-| 保存容量（bytes） | 625117 |
+| 保存容量（bytes） | 1477764 |
 
 GitHub API上限：500回/60分（通常450回、保存予備50回）。未記録値は実績に含めません。
 
 </details>
 
 <details>
-<summary>OpenAI API・Batch処理状況（17ジョブ）</summary>
+<summary>OpenAI API・Batch処理状況（39ジョブ）</summary>
 
 | API方式 | 入力token | 出力token | 費用推定 USD | 予約・未確定 USD |
 |---|---:|---:|---:|---:|
-| standard | 11,536 | 26,673 | 0.014490 | 0.000000 |
+| standard | 27,794 | 64,780 | 0.035169 | 0.000000 |
 | batch | 0 | 0 | 0.000000 | 0.000000 |
 | background | 未確定 | 未確定 | 0.000000 | 0.000000 |
 
@@ -138,23 +138,26 @@ run予算：5.0 USD。費用はトークン単価からの推定（未確定分�
 
 | 工程 / job | API方式 | 状態 | 要求数 | 成功 / 失敗 / 不明 | Provider ID |
 |---|---|---|---:|---|---|
-| 01&#95;concept&#95;candidates / std-f7fa82a814756778e9037faf | standard | collected | 1 | 1 / 0 / 0 | — |
-| 01&#95;concept&#95;candidates / std-0041ed8f65b61a149e7676b7 | standard | collected | 1 | 1 / 0 / 0 | — |
-| 01&#95;concept&#95;candidates / std-0e44f40f7e9c4bf112796832 | standard | collected | 1 | 1 / 0 / 0 | — |
-| 01&#95;concept&#95;candidates / std-6f354d7427674e85e6d80169 | standard | collected | 1 | 1 / 0 / 0 | — |
-| 01&#95;concept&#95;candidates / std-4145277b082e89aa40641ca1 | standard | collected | 1 | 1 / 0 / 0 | — |
-| 01&#95;concept&#95;candidates / std-dd03d601a8be42c414b79fc9 | standard | collected | 1 | 1 / 0 / 0 | — |
-| 01&#95;concept&#95;candidates / std-eb6cf0e9f879a3e7dcc5f09a | standard | collected | 1 | 1 / 0 / 0 | — |
-| 01&#95;concept&#95;candidates / std-7bace92787022efd945b3ddc | standard | collected | 1 | 1 / 0 / 0 | — |
-| 01&#95;concept&#95;candidates / std-ce4d5cadd80e13b3b7907485 | standard | collected | 1 | 1 / 0 / 0 | — |
-| 01&#95;concept&#95;candidates / std-a87c6d5fd9bc66c1822d6c10 | standard | collected | 1 | 1 / 0 / 0 | — |
-| 01&#95;concept&#95;candidates / std-f39bf6465b03817b72b84415 | standard | collected | 1 | 1 / 0 / 0 | — |
-| 01&#95;concept&#95;candidates / std-1dd46c7e98a57af3971c4448 | standard | collected | 1 | 1 / 0 / 0 | — |
-| 01&#95;concept&#95;candidates / std-5b742396c7215ecb77243577 | standard | collected | 1 | 1 / 0 / 0 | — |
-| 01&#95;concept&#95;candidates / std-153ee1e83341a8441a033edf | standard | collected | 1 | 1 / 0 / 0 | — |
-| 01&#95;concept&#95;candidates / std-33d35b382766f0e311fb460d | standard | collected | 1 | 1 / 0 / 0 | — |
-| 01&#95;concept&#95;candidates / std-87e09500a8b4a594c162fa0b | standard | collected | 1 | 1 / 0 / 0 | — |
-| 01&#95;concept&#95;candidates / std-6213c2ecc1e839e0da4a6f5d | standard | collected | 1 | 1 / 0 / 0 | — |
+| 01&#95;concept&#95;candidates / std-cf7144293d37b4d229dbce9b | standard | collected | 1 | 1 / 0 / 0 | — |
+| 01&#95;concept&#95;candidates / std-d6090bbedcd4fb050bee739a | standard | collected | 1 | 1 / 0 / 0 | — |
+| 01&#95;concept&#95;candidates / std-149f9f6354a67a1b299e8692 | standard | collected | 1 | 1 / 0 / 0 | — |
+| 01&#95;concept&#95;candidates / std-21cfd7d9f66ebb9c5418fd9e | standard | collected | 1 | 1 / 0 / 0 | — |
+| 01&#95;concept&#95;candidates / std-9a3a7d2efa1f4d9624757da0 | standard | collected | 1 | 1 / 0 / 0 | — |
+| 01&#95;concept&#95;candidates / std-5a1c6a1a857bccb9a929a8ac | standard | collected | 1 | 1 / 0 / 0 | — |
+| 01&#95;concept&#95;candidates / std-c3f328e7784d67adc5e4c4f5 | standard | collected | 1 | 1 / 0 / 0 | — |
+| 01&#95;concept&#95;candidates / std-736d050c77983ac8ce720d0a | standard | collected | 1 | 1 / 0 / 0 | — |
+| 01&#95;concept&#95;candidates / std-ba7ef6ed344b376a550f8e4f | standard | collected | 1 | 1 / 0 / 0 | — |
+| 01&#95;concept&#95;candidates / std-c6eac82c338ec9c95e8331b5 | standard | collected | 1 | 1 / 0 / 0 | — |
+| 01&#95;concept&#95;candidates / std-4e7319b13c5491062f953e0c | standard | collected | 1 | 1 / 0 / 0 | — |
+| 01&#95;concept&#95;candidates / std-d2a608afa7094e257192d8a6 | standard | collected | 1 | 1 / 0 / 0 | — |
+| 01&#95;concept&#95;candidates / std-40fb69f6ef9aa56ddfbc9d22 | standard | collected | 1 | 1 / 0 / 0 | — |
+| 01&#95;concept&#95;candidates / std-e250bcf5082f9d17ca015bb6 | standard | collected | 1 | 1 / 0 / 0 | — |
+| 01&#95;concept&#95;candidates / std-5e2e661c958db42337efcbfa | standard | collected | 1 | 1 / 0 / 0 | — |
+| 01&#95;concept&#95;candidates / std-dc4fbe0a2f166e02b2e96962 | standard | collected | 1 | 1 / 0 / 0 | — |
+| 01&#95;concept&#95;candidates / std-612992143977ea67ea4ea614 | standard | collected | 1 | 1 / 0 / 0 | — |
+| 01&#95;concept&#95;candidates / std-538588061dff2f7bef04676e | standard | collected | 1 | 1 / 0 / 0 | — |
+| 01&#95;concept&#95;candidates / std-df786f40114dcb9253494e4f | standard | collected | 1 | 1 / 0 / 0 | — |
+| 01&#95;concept&#95;candidates / std-4eb921b69ce8804a547e7b63 | standard | collected | 1 | 1 / 0 / 0 | — |
 
 直近20ジョブのみ表示。成功はAPI結果の保存を意味し、文章品質合格や実験工程の完了とは別。全件はmanifest参照。
 
