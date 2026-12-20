@@ -1,0 +1,709 @@
+{
+  "models": {
+    "api": {
+      "model": "gpt-6-luna",
+      "reasoning_effort": "medium",
+      "temperature": null
+    },
+    "embedding": {
+      "id": "sentence-transformers/all-mpnet-base-v2",
+      "revision": "e8c3b32edf5434bc2275fc9bab85f82640a19130"
+    },
+    "models": {
+      "0.5B": {
+        "hidden_size": 896,
+        "id": "Qwen/Qwen2.5-0.5B-Instruct",
+        "layers": 24,
+        "revision": "7ae557604adf67be50417f59c2c2f167def9a775"
+      },
+      "1.5B": {
+        "id": "Qwen/Qwen2.5-1.5B-Instruct",
+        "revision": null
+      },
+      "3B": {
+        "id": "Qwen/Qwen2.5-3B-Instruct",
+        "revision": null
+      },
+      "7B": {
+        "id": "Qwen/Qwen2.5-7B-Instruct",
+        "revision": null
+      }
+    },
+    "primary": "0.5B"
+  },
+  "x": {
+    "aliases": [],
+    "ambiguity": "Low; a recognizable piece of exercise equipment.",
+    "audit": {
+      "id": "c15-07",
+      "missing_aliases": [],
+      "reason": "A familiar noun with a clear, accurate definition; no material ambiguity.",
+      "verdict": "pass"
+    },
+    "category": "スポーツ用品",
+    "clarity": "Very clear.",
+    "concreteness": "Very high; a tangible object.",
+    "definition": "A dumbbell is a short bar with a weight at each end used for exercise.",
+    "excluded_reasons": [],
+    "familiarity": "Familiar.",
+    "generation_rank": 7,
+    "id": "c15-07",
+    "name": "dumbbell",
+    "pos": "noun"
+  },
+  "y_candidates": [
+    {
+      "aliases": [
+        "weight bar"
+      ],
+      "ambiguity": "Low; a familiar type of weight-training equipment.",
+      "audit": {
+        "id": "c15-07-y-01",
+        "missing_aliases": [
+          "weight bar"
+        ],
+        "reason": "A familiar noun with a clear, accurate definition. It is related to, but neither synonymous with nor a direct hypernym or hyponym of, dumbbell.",
+        "verdict": "pass"
+      },
+      "category": "スポーツ用品",
+      "clarity": "Very clear.",
+      "concreteness": "Very high; a tangible object.",
+      "definition": "A barbell is a long bar with weights attached at both ends for strength training.",
+      "dxy": 0.21349608898162842,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Familiar.",
+      "generation_rank": 1,
+      "id": "c15-07-y-01",
+      "name": "barbell",
+      "pair_id": "c15-07-01",
+      "pos": "noun",
+      "rank": 20,
+      "token_diff": 1,
+      "x_id": "c15-07",
+      "x_tokens": 3,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [
+        "kettle bell"
+      ],
+      "ambiguity": "Low; a recognizable piece of exercise equipment.",
+      "audit": {
+        "id": "c15-07-y-02",
+        "missing_aliases": [
+          "kettle bell"
+        ],
+        "reason": "A familiar noun with a clear, accurate definition. It is a distinct type of weight-training equipment, not a synonym or direct hypernym or hyponym of dumbbell.",
+        "verdict": "pass"
+      },
+      "category": "スポーツ用品",
+      "clarity": "Very clear.",
+      "concreteness": "Very high; a tangible object.",
+      "definition": "A kettlebell is a weighted ball with a handle used for exercise.",
+      "dxy": 0.2864689230918884,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Familiar.",
+      "generation_rank": 2,
+      "id": "c15-07-y-02",
+      "name": "kettlebell",
+      "pair_id": "c15-07-02",
+      "pos": "noun",
+      "rank": 16,
+      "token_diff": 0,
+      "x_id": "c15-07",
+      "x_tokens": 3,
+      "y_tokens": 3
+    },
+    {
+      "aliases": [
+        "exercise band"
+      ],
+      "ambiguity": "Low; a common fitness accessory.",
+      "audit": {
+        "id": "c15-07-y-03",
+        "missing_aliases": [],
+        "reason": "A familiar noun with a clear, accurate definition. Its listed alternate name is suitable, and it is not synonymous with or a direct hypernym or hyponym of dumbbell.",
+        "verdict": "pass"
+      },
+      "category": "スポーツ用品",
+      "clarity": "Very clear.",
+      "concreteness": "Very high; a tangible object.",
+      "definition": "A resistance band is a stretchy strip used to provide resistance during exercise.",
+      "dxy": 0.5477055907249451,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Familiar.",
+      "generation_rank": 3,
+      "id": "c15-07-y-03",
+      "name": "resistance band",
+      "pair_id": "c15-07-03",
+      "pos": "noun",
+      "rank": 14,
+      "token_diff": 0,
+      "x_id": "c15-07",
+      "x_tokens": 3,
+      "y_tokens": 3
+    },
+    {
+      "aliases": [
+        "weight disc"
+      ],
+      "ambiguity": "Low; a recognizable piece of weight-training equipment.",
+      "audit": {
+        "id": "c15-07-y-04",
+        "missing_aliases": [
+          "weight disc"
+        ],
+        "reason": "A familiar noun with a clear, accurate definition. It is a separate piece of equipment, not a synonym or direct hypernym or hyponym of dumbbell.",
+        "verdict": "pass"
+      },
+      "category": "スポーツ用品",
+      "clarity": "Very clear.",
+      "concreteness": "Very high; a tangible object.",
+      "definition": "A weight plate is a flat, heavy disc designed to be fitted onto a bar for exercise.",
+      "dxy": 0.40382182598114014,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Familiar.",
+      "generation_rank": 4,
+      "id": "c15-07-y-04",
+      "name": "weight plate",
+      "pair_id": "c15-07-04",
+      "pos": "noun",
+      "rank": 19,
+      "token_diff": 1,
+      "x_id": "c15-07",
+      "x_tokens": 3,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [
+        "fitness mat",
+        "workout mat"
+      ],
+      "ambiguity": "Low; a common exercise surface.",
+      "audit": {
+        "id": "c15-07-y-05",
+        "missing_aliases": [
+          "workout mat"
+        ],
+        "reason": "A familiar noun with a clear, accurate definition. The listed alternate name is suitable; this is not synonymous with or a direct hypernym or hyponym of dumbbell.",
+        "verdict": "pass"
+      },
+      "category": "スポーツ用品",
+      "clarity": "Very clear.",
+      "concreteness": "Very high; a tangible object.",
+      "definition": "An exercise mat is a padded surface used for workouts on the floor.",
+      "dxy": 0.5639603734016418,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Familiar.",
+      "generation_rank": 5,
+      "id": "c15-07-y-05",
+      "name": "exercise mat",
+      "pair_id": "c15-07-05",
+      "pos": "noun",
+      "rank": 17,
+      "token_diff": 1,
+      "x_id": "c15-07",
+      "x_tokens": 3,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [
+        "skipping rope"
+      ],
+      "ambiguity": "Low; a familiar piece of sports equipment.",
+      "audit": {
+        "id": "c15-07-y-06",
+        "missing_aliases": [],
+        "reason": "A familiar noun with a clear, accurate definition. The listed alternate name is suitable, and it is not synonymous with or a direct hypernym or hyponym of dumbbell.",
+        "verdict": "pass"
+      },
+      "category": "スポーツ用品",
+      "clarity": "Very clear.",
+      "concreteness": "Very high; a tangible object.",
+      "definition": "A jump rope is a cord with handles that a person swings while jumping over it.",
+      "dxy": 0.6783804297447205,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Familiar.",
+      "generation_rank": 6,
+      "id": "c15-07-y-06",
+      "name": "jump rope",
+      "pair_id": "c15-07-06",
+      "pos": "noun",
+      "rank": 11,
+      "token_diff": 1,
+      "x_id": "c15-07",
+      "x_tokens": 3,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [
+        "running machine"
+      ],
+      "ambiguity": "Low; a recognizable exercise machine.",
+      "audit": {
+        "id": "c15-07-y-07",
+        "missing_aliases": [
+          "running machine"
+        ],
+        "reason": "A familiar noun with a clear, accurate definition. It is an exercise machine, not a synonym or direct hypernym or hyponym of dumbbell.",
+        "verdict": "pass"
+      },
+      "category": "スポーツ用品",
+      "clarity": "Very clear.",
+      "concreteness": "Very high; a tangible object.",
+      "definition": "A treadmill is an exercise machine with a moving belt for walking or running in place.",
+      "dxy": 0.6403026580810547,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": true,
+      "familiarity": "Familiar.",
+      "generation_rank": 7,
+      "id": "c15-07-y-07",
+      "name": "treadmill",
+      "pair_id": "c15-07-07",
+      "pos": "noun",
+      "rank": 4,
+      "token_diff": 0,
+      "x_id": "c15-07",
+      "x_tokens": 3,
+      "y_tokens": 3
+    },
+    {
+      "aliases": [
+        "rower"
+      ],
+      "ambiguity": "Low; a common type of indoor exercise machine.",
+      "audit": {
+        "id": "c15-07-y-08",
+        "missing_aliases": [],
+        "reason": "A familiar noun with a clear, accurate definition. The listed alternate name is suitable, and it is not synonymous with or a direct hypernym or hyponym of dumbbell.",
+        "verdict": "pass"
+      },
+      "category": "スポーツ用品",
+      "clarity": "Very clear.",
+      "concreteness": "Very high; a tangible object.",
+      "definition": "A rowing machine is an exercise device that simulates the motion of rowing a boat.",
+      "dxy": 0.619823694229126,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Familiar.",
+      "generation_rank": 8,
+      "id": "c15-07-y-08",
+      "name": "rowing machine",
+      "pair_id": "c15-07-08",
+      "pos": "noun",
+      "rank": 12,
+      "token_diff": 1,
+      "x_id": "c15-07",
+      "x_tokens": 3,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [
+        "exercise bicycle",
+        "exercise bike"
+      ],
+      "ambiguity": "Low; a familiar indoor exercise machine.",
+      "audit": {
+        "id": "c15-07-y-09",
+        "missing_aliases": [
+          "exercise bicycle"
+        ],
+        "reason": "A familiar noun with a clear, accurate definition. The listed alternate name is suitable, and it is not synonymous with or a direct hypernym or hyponym of dumbbell.",
+        "verdict": "pass"
+      },
+      "category": "スポーツ用品",
+      "clarity": "Very clear.",
+      "concreteness": "Very high; a tangible object.",
+      "definition": "A stationary bike is an exercise machine with pedals that stays in one place.",
+      "dxy": 0.5556892156600952,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Familiar.",
+      "generation_rank": 9,
+      "id": "c15-07-y-09",
+      "name": "stationary bike",
+      "pair_id": "c15-07-09",
+      "pos": "noun",
+      "rank": 13,
+      "token_diff": 0,
+      "x_id": "c15-07",
+      "x_tokens": 3,
+      "y_tokens": 3
+    },
+    {
+      "aliases": [
+        "chin-up bar"
+      ],
+      "ambiguity": "Low; a recognizable piece of exercise equipment.",
+      "audit": {
+        "id": "c15-07-y-10",
+        "missing_aliases": [
+          "chin-up bar"
+        ],
+        "reason": "A familiar noun with a clear, accurate definition. It is a distinct piece of equipment, not a synonym or direct hypernym or hyponym of dumbbell.",
+        "verdict": "pass"
+      },
+      "category": "スポーツ用品",
+      "clarity": "Very clear.",
+      "concreteness": "Very high; a tangible object.",
+      "definition": "A pull-up bar is a horizontal bar that a person grips to perform pull-ups.",
+      "dxy": 0.5171393156051636,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Familiar.",
+      "generation_rank": 10,
+      "id": "c15-07-y-10",
+      "name": "pull-up bar",
+      "pair_id": "c15-07-10",
+      "pos": "noun",
+      "rank": 15,
+      "token_diff": 0,
+      "x_id": "c15-07",
+      "x_tokens": 3,
+      "y_tokens": 3
+    },
+    {
+      "aliases": [
+        "med ball"
+      ],
+      "ambiguity": "Low; a familiar type of fitness equipment.",
+      "audit": {
+        "id": "c15-07-y-11",
+        "missing_aliases": [
+          "med ball"
+        ],
+        "reason": "A familiar noun with a clear, accurate definition. It is not synonymous with or a direct hypernym or hyponym of dumbbell.",
+        "verdict": "pass"
+      },
+      "category": "スポーツ用品",
+      "clarity": "Very clear.",
+      "concreteness": "Very high; a tangible object.",
+      "definition": "A medicine ball is a heavy ball used for strength and fitness exercises.",
+      "dxy": 0.5369242429733276,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Familiar.",
+      "generation_rank": 11,
+      "id": "c15-07-y-11",
+      "name": "medicine ball",
+      "pair_id": "c15-07-11",
+      "pos": "noun",
+      "rank": 18,
+      "token_diff": 1,
+      "x_id": "c15-07",
+      "x_tokens": 3,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [
+        "massage roller"
+      ],
+      "ambiguity": "Low; a recognizable fitness and recovery tool.",
+      "audit": {
+        "id": "c15-07-y-12",
+        "missing_aliases": [
+          "massage roller"
+        ],
+        "reason": "A familiar noun with a clear, accurate definition. It is a distinct fitness tool, not a synonym or direct hypernym or hyponym of dumbbell.",
+        "verdict": "pass"
+      },
+      "category": "スポーツ用品",
+      "clarity": "Clear.",
+      "concreteness": "Very high; a tangible object.",
+      "definition": "A foam roller is a firm cylinder used to massage muscles or support exercise movements.",
+      "dxy": 0.7220312356948853,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": true,
+      "familiarity": "Familiar.",
+      "generation_rank": 12,
+      "id": "c15-07-y-12",
+      "name": "foam roller",
+      "pair_id": "c15-07-12",
+      "pos": "noun",
+      "rank": 2,
+      "token_diff": 0,
+      "x_id": "c15-07",
+      "x_tokens": 3,
+      "y_tokens": 3
+    },
+    {
+      "aliases": [
+        "yoga brick"
+      ],
+      "ambiguity": "Low; a recognizable yoga accessory.",
+      "audit": {
+        "id": "c15-07-y-13",
+        "missing_aliases": [
+          "yoga brick"
+        ],
+        "reason": "A familiar noun with a clear, accurate definition. It is a distinct yoga accessory, not a synonym or direct hypernym or hyponym of dumbbell.",
+        "verdict": "pass"
+      },
+      "category": "スポーツ用品",
+      "clarity": "Very clear.",
+      "concreteness": "Very high; a tangible object.",
+      "definition": "A yoga block is a firm, lightweight block used to support poses during yoga.",
+      "dxy": 0.64666748046875,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": true,
+      "familiarity": "Familiar.",
+      "generation_rank": 13,
+      "id": "c15-07-y-13",
+      "name": "yoga block",
+      "pair_id": "c15-07-13",
+      "pos": "noun",
+      "rank": 3,
+      "token_diff": 0,
+      "x_id": "c15-07",
+      "x_tokens": 3,
+      "y_tokens": 3
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Low; a familiar timing device.",
+      "audit": {
+        "id": "c15-07-y-14",
+        "missing_aliases": [],
+        "reason": "A familiar noun with a clear, accurate definition. It is a timing device, not a synonym or direct hypernym or hyponym of dumbbell.",
+        "verdict": "pass"
+      },
+      "category": "スポーツ用品",
+      "clarity": "Very clear.",
+      "concreteness": "Very high; a tangible object.",
+      "definition": "A stopwatch is a handheld timer used to measure the duration of an event.",
+      "dxy": 0.6870043277740479,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Familiar.",
+      "generation_rank": 14,
+      "id": "c15-07-y-14",
+      "name": "stopwatch",
+      "pair_id": "c15-07-14",
+      "pos": "noun",
+      "rank": 10,
+      "token_diff": 1,
+      "x_id": "c15-07",
+      "x_tokens": 3,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [
+        "drinking bottle"
+      ],
+      "ambiguity": "Low; an everyday container.",
+      "audit": {
+        "id": "c15-07-y-15",
+        "missing_aliases": [
+          "drinking bottle"
+        ],
+        "reason": "A very familiar noun with a clear, accurate definition. It is not synonymous with or a direct hypernym or hyponym of dumbbell.",
+        "verdict": "pass"
+      },
+      "category": "スポーツ用品",
+      "clarity": "Very clear.",
+      "concreteness": "Very high; a tangible object.",
+      "definition": "A water bottle is a portable container used for carrying drinking water.",
+      "dxy": 0.7718417644500732,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Very familiar.",
+      "generation_rank": 15,
+      "id": "c15-07-y-15",
+      "name": "water bottle",
+      "pair_id": "c15-07-15",
+      "pos": "noun",
+      "rank": 8,
+      "token_diff": 1,
+      "x_id": "c15-07",
+      "x_tokens": 3,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [
+        "jogging shoe",
+        "running sneaker"
+      ],
+      "ambiguity": "Low; a familiar type of athletic footwear.",
+      "audit": {
+        "id": "c15-07-y-16",
+        "missing_aliases": [
+          "jogging shoe"
+        ],
+        "reason": "A very familiar noun with a clear, accurate definition. The listed alternate name is suitable, and it is not synonymous with or a direct hypernym or hyponym of dumbbell.",
+        "verdict": "pass"
+      },
+      "category": "スポーツ用品",
+      "clarity": "Very clear.",
+      "concreteness": "Very high; a tangible object.",
+      "definition": "A running shoe is a lightweight shoe designed for running.",
+      "dxy": 0.779359757900238,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Very familiar.",
+      "generation_rank": 16,
+      "id": "c15-07-y-16",
+      "name": "running shoe",
+      "pair_id": "c15-07-16",
+      "pos": "noun",
+      "rank": 7,
+      "token_diff": 1,
+      "x_id": "c15-07",
+      "x_tokens": 3,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [
+        "bike helmet",
+        "cycle helmet"
+      ],
+      "ambiguity": "Low; a familiar piece of safety equipment.",
+      "audit": {
+        "id": "c15-07-y-17",
+        "missing_aliases": [
+          "cycle helmet"
+        ],
+        "reason": "A familiar noun with a clear, accurate definition. The listed alternate name is suitable, and it is not synonymous with or a direct hypernym or hyponym of dumbbell.",
+        "verdict": "pass"
+      },
+      "category": "スポーツ用品",
+      "clarity": "Very clear.",
+      "concreteness": "Very high; a tangible object.",
+      "definition": "A bicycle helmet is protective headgear worn while riding a bicycle.",
+      "dxy": 0.776587963104248,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": true,
+      "familiarity": "Familiar.",
+      "generation_rank": 17,
+      "id": "c15-07-y-17",
+      "name": "bicycle helmet",
+      "pair_id": "c15-07-17",
+      "pos": "noun",
+      "rank": 1,
+      "token_diff": 0,
+      "x_id": "c15-07",
+      "x_tokens": 3,
+      "y_tokens": 3
+    },
+    {
+      "aliases": [
+        "tennis racquet"
+      ],
+      "ambiguity": "Low; a recognizable piece of sports equipment.",
+      "audit": {
+        "id": "c15-07-y-18",
+        "missing_aliases": [],
+        "reason": "A familiar noun with a clear, accurate definition. The listed spelling variant is suitable, and it is not synonymous with or a direct hypernym or hyponym of dumbbell.",
+        "verdict": "pass"
+      },
+      "category": "スポーツ用品",
+      "clarity": "Very clear.",
+      "concreteness": "Very high; a tangible object.",
+      "definition": "A tennis racket is a framed instrument with strings used to hit a tennis ball.",
+      "dxy": 0.6248070001602173,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": true,
+      "familiarity": "Familiar.",
+      "generation_rank": 18,
+      "id": "c15-07-y-18",
+      "name": "tennis racket",
+      "pair_id": "c15-07-18",
+      "pos": "noun",
+      "rank": 5,
+      "token_diff": 0,
+      "x_id": "c15-07",
+      "x_tokens": 3,
+      "y_tokens": 3
+    },
+    {
+      "aliases": [
+        "knapsack",
+        "rucksack"
+      ],
+      "ambiguity": "Low; a common type of bag.",
+      "audit": {
+        "id": "c15-07-y-19",
+        "missing_aliases": [
+          "knapsack"
+        ],
+        "reason": "A very familiar noun with a clear, accurate definition. The listed alternate name is suitable, and it is not synonymous with or a direct hypernym or hyponym of dumbbell.",
+        "verdict": "pass"
+      },
+      "category": "スポーツ用品",
+      "clarity": "Very clear.",
+      "concreteness": "Very high; a tangible object.",
+      "definition": "A backpack is a bag carried on the back with shoulder straps.",
+      "dxy": 0.7279120683670044,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Very familiar.",
+      "generation_rank": 19,
+      "id": "c15-07-y-19",
+      "name": "backpack",
+      "pair_id": "c15-07-19",
+      "pos": "noun",
+      "rank": 9,
+      "token_diff": 1,
+      "x_id": "c15-07",
+      "x_tokens": 3,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [
+        "spanner"
+      ],
+      "ambiguity": "Low; a familiar hand tool.",
+      "audit": {
+        "id": "c15-07-y-20",
+        "missing_aliases": [
+          "spanner"
+        ],
+        "reason": "A familiar noun with a clear, accurate definition. It is a hand tool, not a synonym or direct hypernym or hyponym of dumbbell.",
+        "verdict": "pass"
+      },
+      "category": "スポーツ用品",
+      "clarity": "Very clear.",
+      "concreteness": "Very high; a tangible object.",
+      "definition": "A wrench is a hand tool used to grip and turn nuts, bolts, or pipes.",
+      "dxy": 0.8210458159446716,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Familiar.",
+      "generation_rank": 20,
+      "id": "c15-07-y-20",
+      "name": "wrench",
+      "pair_id": "c15-07-20",
+      "pos": "noun",
+      "rank": 6,
+      "token_diff": 1,
+      "x_id": "c15-07",
+      "x_tokens": 3,
+      "y_tokens": 2
+    }
+  ]
+}

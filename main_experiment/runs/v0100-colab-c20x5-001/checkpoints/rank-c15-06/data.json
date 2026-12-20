@@ -1,0 +1,683 @@
+{
+  "models": {
+    "api": {
+      "model": "gpt-6-luna",
+      "reasoning_effort": "medium",
+      "temperature": null
+    },
+    "embedding": {
+      "id": "sentence-transformers/all-mpnet-base-v2",
+      "revision": "e8c3b32edf5434bc2275fc9bab85f82640a19130"
+    },
+    "models": {
+      "0.5B": {
+        "hidden_size": 896,
+        "id": "Qwen/Qwen2.5-0.5B-Instruct",
+        "layers": 24,
+        "revision": "7ae557604adf67be50417f59c2c2f167def9a775"
+      },
+      "1.5B": {
+        "id": "Qwen/Qwen2.5-1.5B-Instruct",
+        "revision": null
+      },
+      "3B": {
+        "id": "Qwen/Qwen2.5-3B-Instruct",
+        "revision": null
+      },
+      "7B": {
+        "id": "Qwen/Qwen2.5-7B-Instruct",
+        "revision": null
+      }
+    },
+    "primary": "0.5B"
+  },
+  "x": {
+    "aliases": [
+      "baseball mitt",
+      "fielder's glove"
+    ],
+    "ambiguity": "Low; the sport is specified.",
+    "audit": {
+      "id": "c15-06",
+      "missing_aliases": [],
+      "reason": "A familiar noun with a clear, accurate definition. The listed alternate names are appropriate.",
+      "verdict": "pass"
+    },
+    "category": "スポーツ用品",
+    "clarity": "Very clear.",
+    "concreteness": "Very high; a tangible object.",
+    "definition": "A baseball glove is a padded glove worn to catch a ball in baseball.",
+    "excluded_reasons": [],
+    "familiarity": "Familiar.",
+    "generation_rank": 6,
+    "id": "c15-06",
+    "name": "baseball glove",
+    "pos": "noun"
+  },
+  "y_candidates": [
+    {
+      "aliases": [],
+      "ambiguity": "Low; the baseball equipment is clearly specified.",
+      "audit": {
+        "id": "c15-06-y-01",
+        "missing_aliases": [],
+        "reason": "A familiar noun with a clear and accurate definition. It is distinct from a baseball glove and has the same part of speech as X.",
+        "verdict": "pass"
+      },
+      "category": "スポーツ用品",
+      "clarity": "Very clear.",
+      "concreteness": "Very high; a tangible object.",
+      "definition": "A baseball bat is a long, solid club used to hit a ball in baseball.",
+      "dxy": 0.3965184688568115,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Familiar.",
+      "generation_rank": 1,
+      "id": "c15-06-y-01",
+      "name": "baseball bat",
+      "pair_id": "c15-06-01",
+      "pos": "noun",
+      "rank": 13,
+      "token_diff": 0,
+      "x_id": "c15-06",
+      "x_tokens": 3,
+      "y_tokens": 3
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Low; the sport-specific ball is clearly specified.",
+      "audit": {
+        "id": "c15-06-y-02",
+        "missing_aliases": [],
+        "reason": "A very familiar noun with a clear, accurate definition. It is distinct from a baseball glove and has the same part of speech as X.",
+        "verdict": "pass"
+      },
+      "category": "スポーツ用品",
+      "clarity": "Very clear.",
+      "concreteness": "Very high; a tangible object.",
+      "definition": "A baseball is a small, hard ball used in the game of baseball.",
+      "dxy": 0.2982085347175598,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Very familiar.",
+      "generation_rank": 2,
+      "id": "c15-06-y-02",
+      "name": "baseball",
+      "pair_id": "c15-06-02",
+      "pos": "noun",
+      "rank": 17,
+      "token_diff": 1,
+      "x_id": "c15-06",
+      "x_tokens": 3,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [
+        "catcher mask"
+      ],
+      "ambiguity": "Low; its baseball use is clear.",
+      "audit": {
+        "id": "c15-06-y-03",
+        "missing_aliases": [],
+        "reason": "A familiar noun with a clear and accurate definition. The listed alias is appropriate; it is distinct from a baseball glove and has the same part of speech as X.",
+        "verdict": "pass"
+      },
+      "category": "スポーツ用品",
+      "clarity": "Very clear.",
+      "concreteness": "Very high; a tangible object.",
+      "definition": "A catcher's mask is protective headgear worn by a baseball catcher.",
+      "dxy": 0.3702247142791748,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Familiar.",
+      "generation_rank": 3,
+      "id": "c15-06-y-03",
+      "name": "catcher's mask",
+      "pair_id": "c15-06-03",
+      "pos": "noun",
+      "rank": 16,
+      "token_diff": 1,
+      "x_id": "c15-06",
+      "x_tokens": 3,
+      "y_tokens": 4
+    },
+    {
+      "aliases": [
+        "baseball batting helmet"
+      ],
+      "ambiguity": "Low; its baseball use is clear.",
+      "audit": {
+        "id": "c15-06-y-04",
+        "missing_aliases": [],
+        "reason": "A familiar noun with a clear and accurate definition. The listed alias is appropriate; it is distinct from a baseball glove and has the same part of speech as X.",
+        "verdict": "pass"
+      },
+      "category": "スポーツ用品",
+      "clarity": "Very clear.",
+      "concreteness": "Very high; a tangible object.",
+      "definition": "A batting helmet is protective headgear worn by a baseball batter.",
+      "dxy": 0.33425939083099365,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Familiar.",
+      "generation_rank": 4,
+      "id": "c15-06-y-04",
+      "name": "batting helmet",
+      "pair_id": "c15-06-04",
+      "pos": "noun",
+      "rank": 14,
+      "token_diff": 0,
+      "x_id": "c15-06",
+      "x_tokens": 3,
+      "y_tokens": 3
+    },
+    {
+      "aliases": [
+        "baseball hat"
+      ],
+      "ambiguity": "Low; it names a familiar style of hat.",
+      "audit": {
+        "id": "c15-06-y-05",
+        "missing_aliases": [],
+        "reason": "A very familiar noun with a clear and accurate definition. The listed alias is appropriate; it is distinct from a baseball glove and has the same part of speech as X.",
+        "verdict": "pass"
+      },
+      "category": "スポーツ用品",
+      "clarity": "Very clear.",
+      "concreteness": "Very high; a tangible object.",
+      "definition": "A baseball cap is a soft hat with a stiff brim projecting over the face.",
+      "dxy": 0.45100831985473633,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Very familiar.",
+      "generation_rank": 5,
+      "id": "c15-06-y-05",
+      "name": "baseball cap",
+      "pair_id": "c15-06-05",
+      "pos": "noun",
+      "rank": 12,
+      "token_diff": 0,
+      "x_id": "c15-06",
+      "x_tokens": 3,
+      "y_tokens": 3
+    },
+    {
+      "aliases": [
+        "pitching mound"
+      ],
+      "ambiguity": "Low; the baseball field feature is specified.",
+      "audit": {
+        "id": "c15-06-y-06",
+        "missing_aliases": [],
+        "reason": "A familiar noun with a clear and accurate definition. The listed alias is appropriate; it is distinct from a baseball glove and has the same part of speech as X.",
+        "verdict": "pass"
+      },
+      "category": "スポーツ用品",
+      "clarity": "Clear.",
+      "concreteness": "High; a physical feature of a field.",
+      "definition": "A pitcher's mound is a raised area in the center of a baseball field from which the pitcher throws.",
+      "dxy": 0.525073766708374,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Familiar.",
+      "generation_rank": 6,
+      "id": "c15-06-y-06",
+      "name": "pitcher's mound",
+      "pair_id": "c15-06-06",
+      "pos": "noun",
+      "rank": 15,
+      "token_diff": 1,
+      "x_id": "c15-06",
+      "x_tokens": 3,
+      "y_tokens": 4
+    },
+    {
+      "aliases": [
+        "score board"
+      ],
+      "ambiguity": "Low; its function is clear.",
+      "audit": {
+        "id": "c15-06-y-07",
+        "missing_aliases": [],
+        "reason": "A very familiar noun with a clear, accurate definition. The listed spelling variant is appropriate; it is distinct from a baseball glove and has the same part of speech as X.",
+        "verdict": "pass"
+      },
+      "category": "スポーツ用品",
+      "clarity": "Very clear.",
+      "concreteness": "High; a physical display.",
+      "definition": "A scoreboard is a display that shows the score of a game or contest.",
+      "dxy": 0.7210749983787537,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Very familiar.",
+      "generation_rank": 7,
+      "id": "c15-06-y-07",
+      "name": "scoreboard",
+      "pair_id": "c15-06-07",
+      "pos": "noun",
+      "rank": 9,
+      "token_diff": 1,
+      "x_id": "c15-06",
+      "x_tokens": 3,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Low; the sports equipment is clearly specified.",
+      "audit": {
+        "id": "c15-06-y-08",
+        "missing_aliases": [],
+        "reason": "A very familiar noun with a clear and accurate definition. It is distinct from a baseball glove and has the same part of speech as X.",
+        "verdict": "pass"
+      },
+      "category": "スポーツ用品",
+      "clarity": "Very clear.",
+      "concreteness": "Very high; a tangible object.",
+      "definition": "A basketball is an inflated ball used to play basketball.",
+      "dxy": 0.6398928761482239,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Very familiar.",
+      "generation_rank": 8,
+      "id": "c15-06-y-08",
+      "name": "basketball",
+      "pair_id": "c15-06-08",
+      "pos": "noun",
+      "rank": 11,
+      "token_diff": 1,
+      "x_id": "c15-06",
+      "x_tokens": 3,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [
+        "tennis racquet"
+      ],
+      "ambiguity": "Low; its sport and function are clear.",
+      "audit": {
+        "id": "c15-06-y-09",
+        "missing_aliases": [],
+        "reason": "A familiar noun with a clear and accurate definition. The listed spelling variant is appropriate; it is distinct from a baseball glove and has the same part of speech as X.",
+        "verdict": "pass"
+      },
+      "category": "スポーツ用品",
+      "clarity": "Very clear.",
+      "concreteness": "Very high; a tangible object.",
+      "definition": "A tennis racket is a framed instrument with strings used to hit a tennis ball.",
+      "dxy": 0.6692780256271362,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": true,
+      "familiarity": "Familiar.",
+      "generation_rank": 9,
+      "id": "c15-06-y-09",
+      "name": "tennis racket",
+      "pair_id": "c15-06-09",
+      "pos": "noun",
+      "rank": 4,
+      "token_diff": 0,
+      "x_id": "c15-06",
+      "x_tokens": 3,
+      "y_tokens": 3
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Moderate; hockey has several forms.",
+      "audit": {
+        "id": "c15-06-y-10",
+        "missing_aliases": [],
+        "reason": "A familiar noun with a clear definition that covers both puck- and ball-playing forms of hockey. It is distinct from a baseball glove and has the same part of speech as X.",
+        "verdict": "pass"
+      },
+      "category": "スポーツ用品",
+      "clarity": "Clear.",
+      "concreteness": "Very high; a tangible object.",
+      "definition": "A hockey stick is a long implement with a curved blade used to move a puck or ball in hockey.",
+      "dxy": 0.6648348569869995,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": true,
+      "familiarity": "Familiar.",
+      "generation_rank": 10,
+      "id": "c15-06-y-10",
+      "name": "hockey stick",
+      "pair_id": "c15-06-10",
+      "pos": "noun",
+      "rank": 5,
+      "token_diff": 0,
+      "x_id": "c15-06",
+      "x_tokens": 3,
+      "y_tokens": 3
+    },
+    {
+      "aliases": [
+        "football boot",
+        "football cleat",
+        "soccer boot",
+        "soccer shoe"
+      ],
+      "ambiguity": "Low; the sport-specific footwear is clear.",
+      "audit": {
+        "id": "c15-06-y-11",
+        "missing_aliases": [
+          "soccer shoe",
+          "football cleat"
+        ],
+        "reason": "A familiar noun with a clear and accurate definition. The listed alternatives are appropriate; it is distinct from a baseball glove and has the same part of speech as X.",
+        "verdict": "pass"
+      },
+      "category": "スポーツ用品",
+      "clarity": "Very clear.",
+      "concreteness": "Very high; a tangible object.",
+      "definition": "A soccer cleat is a shoe with studs on its sole worn by a soccer player.",
+      "dxy": 0.6686793565750122,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Familiar.",
+      "generation_rank": 11,
+      "id": "c15-06-y-11",
+      "name": "soccer cleat",
+      "pair_id": "c15-06-11",
+      "pos": "noun",
+      "rank": 10,
+      "token_diff": 1,
+      "x_id": "c15-06",
+      "x_tokens": 3,
+      "y_tokens": 4
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Low; the sport is specified.",
+      "audit": {
+        "id": "c15-06-y-12",
+        "missing_aliases": [],
+        "reason": "A recognizable noun with a clear and accurate definition. It is distinct from a baseball glove and has the same part of speech as X.",
+        "verdict": "pass"
+      },
+      "category": "スポーツ用品",
+      "clarity": "Very clear.",
+      "concreteness": "Very high; a tangible object.",
+      "definition": "A cricket bat is a flat-bladed wooden implement used to hit a ball in cricket.",
+      "dxy": 0.6227866411209106,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Familiar to many people.",
+      "generation_rank": 12,
+      "id": "c15-06-y-12",
+      "name": "cricket bat",
+      "pair_id": "c15-06-12",
+      "pos": "noun",
+      "rank": 6,
+      "token_diff": 0,
+      "x_id": "c15-06",
+      "x_tokens": 3,
+      "y_tokens": 3
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Moderate; it can refer to equipment or an organization.",
+      "audit": {
+        "id": "c15-06-y-13",
+        "missing_aliases": [],
+        "reason": "A very familiar noun. Although the name can also refer to an organization, the definition clearly establishes the equipment sense; it is distinct from a baseball glove and has the same part of speech as X.",
+        "verdict": "pass"
+      },
+      "category": "スポーツ用品",
+      "clarity": "Clear in the equipment sense.",
+      "concreteness": "Very high when referring to equipment.",
+      "definition": "A golf club is a long-handled implement used to strike a golf ball.",
+      "dxy": 0.7642121315002441,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": true,
+      "familiarity": "Very familiar.",
+      "generation_rank": 13,
+      "id": "c15-06-y-13",
+      "name": "golf club",
+      "pair_id": "c15-06-13",
+      "pos": "noun",
+      "rank": 1,
+      "token_diff": 0,
+      "x_id": "c15-06",
+      "x_tokens": 3,
+      "y_tokens": 3
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Low; its purpose is clear.",
+      "audit": {
+        "id": "c15-06-y-14",
+        "missing_aliases": [],
+        "reason": "A familiar noun with a clear and accurate definition. It is distinct from a baseball glove and has the same part of speech as X.",
+        "verdict": "pass"
+      },
+      "category": "スポーツ用品",
+      "clarity": "Very clear.",
+      "concreteness": "Very high; a tangible object.",
+      "definition": "A fishing net is a mesh device used to catch fish.",
+      "dxy": 0.7508575320243835,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": true,
+      "familiarity": "Familiar.",
+      "generation_rank": 14,
+      "id": "c15-06-y-14",
+      "name": "fishing net",
+      "pair_id": "c15-06-14",
+      "pos": "noun",
+      "rank": 2,
+      "token_diff": 0,
+      "x_id": "c15-06",
+      "x_tokens": 3,
+      "y_tokens": 3
+    },
+    {
+      "aliases": [
+        "knapsack",
+        "rucksack"
+      ],
+      "ambiguity": "Low; it names a familiar type of bag.",
+      "audit": {
+        "id": "c15-06-y-15",
+        "missing_aliases": [
+          "knapsack"
+        ],
+        "reason": "A very familiar noun with a clear and accurate definition. The listed alias is appropriate; it is distinct from a baseball glove and has the same part of speech as X.",
+        "verdict": "pass"
+      },
+      "category": "スポーツ用品",
+      "clarity": "Very clear.",
+      "concreteness": "Very high; a tangible object.",
+      "definition": "A backpack is a bag carried on a person's back with shoulder straps.",
+      "dxy": 0.7701261639595032,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Very familiar.",
+      "generation_rank": 15,
+      "id": "c15-06-y-15",
+      "name": "backpack",
+      "pair_id": "c15-06-15",
+      "pos": "noun",
+      "rank": 8,
+      "token_diff": 1,
+      "x_id": "c15-06",
+      "x_tokens": 3,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [
+        "brolly"
+      ],
+      "ambiguity": "Low; the everyday object is clear.",
+      "audit": {
+        "id": "c15-06-y-16",
+        "missing_aliases": [
+          "brolly"
+        ],
+        "reason": "The definition is clear, but it incorrectly implies that all umbrellas are folding devices; many are not. It is distinct from a baseball glove and has the same part of speech as X.",
+        "verdict": "fail"
+      },
+      "category": "スポーツ用品",
+      "clarity": "Very clear.",
+      "concreteness": "Very high; a tangible object.",
+      "definition": "An umbrella is a folding device with a canopy used for protection from rain or sun.",
+      "dxy": 0.6470431089401245,
+      "eligible": false,
+      "excluded_reasons": [
+        "concept_audit_fail"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "Very familiar.",
+      "generation_rank": 16,
+      "id": "c15-06-y-16",
+      "name": "umbrella",
+      "pair_id": "c15-06-16",
+      "pos": "noun",
+      "rank": null,
+      "token_diff": 1,
+      "x_id": "c15-06",
+      "x_tokens": 3,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [
+        "leather billfold"
+      ],
+      "ambiguity": "Low; the material and purpose are specified.",
+      "audit": {
+        "id": "c15-06-y-17",
+        "missing_aliases": [],
+        "reason": "The definition is clear but too restrictive: leather wallets are not necessarily folding cases. The listed alias is appropriate; it is distinct from a baseball glove and has the same part of speech as X.",
+        "verdict": "fail"
+      },
+      "category": "スポーツ用品",
+      "clarity": "Very clear.",
+      "concreteness": "Very high; a tangible object.",
+      "definition": "A leather wallet is a small folding case made of leather for carrying money and cards.",
+      "dxy": 0.6977635622024536,
+      "eligible": false,
+      "excluded_reasons": [
+        "concept_audit_fail"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "Very familiar.",
+      "generation_rank": 17,
+      "id": "c15-06-y-17",
+      "name": "leather wallet",
+      "pair_id": "c15-06-17",
+      "pos": "noun",
+      "rank": null,
+      "token_diff": 0,
+      "x_id": "c15-06",
+      "x_tokens": 3,
+      "y_tokens": 3
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Low; its basic function is clear.",
+      "audit": {
+        "id": "c15-06-y-18",
+        "missing_aliases": [],
+        "reason": "A very familiar noun with a clear and accurate definition. It is distinct from a baseball glove and has the same part of speech as X.",
+        "verdict": "pass"
+      },
+      "category": "スポーツ用品",
+      "clarity": "Very clear.",
+      "concreteness": "High; a physical measuring instrument.",
+      "definition": "A thermometer is an instrument used to measure temperature.",
+      "dxy": 0.7326761484146118,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": true,
+      "familiarity": "Very familiar.",
+      "generation_rank": 18,
+      "id": "c15-06-y-18",
+      "name": "thermometer",
+      "pair_id": "c15-06-18",
+      "pos": "noun",
+      "rank": 3,
+      "token_diff": 0,
+      "x_id": "c15-06",
+      "x_tokens": 3,
+      "y_tokens": 3
+    },
+    {
+      "aliases": [
+        "tool box",
+        "tool chest"
+      ],
+      "ambiguity": "Low; its purpose is clear.",
+      "audit": {
+        "id": "c15-06-y-19",
+        "missing_aliases": [
+          "tool box"
+        ],
+        "reason": "A very familiar noun with a clear and accurate definition. The listed alternative is appropriate; it is distinct from a baseball glove and has the same part of speech as X.",
+        "verdict": "pass"
+      },
+      "category": "スポーツ用品",
+      "clarity": "Very clear.",
+      "concreteness": "Very high; a tangible object.",
+      "definition": "A toolbox is a container used to store and carry tools.",
+      "dxy": 0.6949795484542847,
+      "eligible": false,
+      "excluded_reasons": [
+        "token_difference"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "Very familiar.",
+      "generation_rank": 19,
+      "id": "c15-06-y-19",
+      "name": "toolbox",
+      "pair_id": "c15-06-19",
+      "pos": "noun",
+      "rank": null,
+      "token_diff": 2,
+      "x_id": "c15-06",
+      "x_tokens": 3,
+      "y_tokens": 1
+    },
+    {
+      "aliases": [
+        "alarm"
+      ],
+      "ambiguity": "Low; the household device is clear.",
+      "audit": {
+        "id": "c15-06-y-20",
+        "missing_aliases": [],
+        "reason": "A very familiar noun with a clear and accurate definition. The listed alias is understandable but broad; it is distinct from a baseball glove and has the same part of speech as X.",
+        "verdict": "pass"
+      },
+      "category": "スポーツ用品",
+      "clarity": "Very clear.",
+      "concreteness": "Very high; a tangible object.",
+      "definition": "An alarm clock is a clock that can be set to make a sound at a chosen time.",
+      "dxy": 0.8460502624511719,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Very familiar.",
+      "generation_rank": 20,
+      "id": "c15-06-y-20",
+      "name": "alarm clock",
+      "pair_id": "c15-06-20",
+      "pos": "noun",
+      "rank": 7,
+      "token_diff": 1,
+      "x_id": "c15-06",
+      "x_tokens": 3,
+      "y_tokens": 2
+    }
+  ]
+}

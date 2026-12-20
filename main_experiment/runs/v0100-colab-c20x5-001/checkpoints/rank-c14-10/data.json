@@ -1,0 +1,709 @@
+{
+  "models": {
+    "api": {
+      "model": "gpt-6-luna",
+      "reasoning_effort": "medium",
+      "temperature": null
+    },
+    "embedding": {
+      "id": "sentence-transformers/all-mpnet-base-v2",
+      "revision": "e8c3b32edf5434bc2275fc9bab85f82640a19130"
+    },
+    "models": {
+      "0.5B": {
+        "hidden_size": 896,
+        "id": "Qwen/Qwen2.5-0.5B-Instruct",
+        "layers": 24,
+        "revision": "7ae557604adf67be50417f59c2c2f167def9a775"
+      },
+      "1.5B": {
+        "id": "Qwen/Qwen2.5-1.5B-Instruct",
+        "revision": null
+      },
+      "3B": {
+        "id": "Qwen/Qwen2.5-3B-Instruct",
+        "revision": null
+      },
+      "7B": {
+        "id": "Qwen/Qwen2.5-7B-Instruct",
+        "revision": null
+      }
+    },
+    "primary": "0.5B"
+  },
+  "x": {
+    "aliases": [
+      "measuring tape"
+    ],
+    "ambiguity": "Low; usually refers to the measuring tool.",
+    "audit": {
+      "id": "c14-10",
+      "missing_aliases": [],
+      "reason": "Tape measure is a familiar noun, and the definition clearly and accurately describes the flexible measuring tool. Measuring tape is a common alternative name.",
+      "verdict": "pass"
+    },
+    "category": "工具",
+    "clarity": "Clear and unambiguous.",
+    "concreteness": "Highly concrete and easy to picture.",
+    "definition": "A tape measure is a flexible marked strip used for measuring length.",
+    "excluded_reasons": [],
+    "familiarity": "Familiar.",
+    "generation_rank": 10,
+    "id": "c14-10",
+    "name": "tape measure",
+    "pos": "noun"
+  },
+  "y_candidates": [
+    {
+      "aliases": [
+        "rule"
+      ],
+      "ambiguity": "Low; usually means a marked measuring edge.",
+      "audit": {
+        "id": "c14-10-y-01",
+        "missing_aliases": [],
+        "reason": "Ruler is a familiar noun, and the definition clearly describes a marked straightedge used for measuring or drawing. It is distinct from a flexible tape measure and is not its direct synonym or hypernym.",
+        "verdict": "pass"
+      },
+      "category": "工具",
+      "clarity": "Clear and unambiguous.",
+      "concreteness": "Highly concrete and easy to picture.",
+      "definition": "A ruler is a straight strip marked with units for measuring or drawing lines.",
+      "dxy": 0.32316672801971436,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Very familiar.",
+      "generation_rank": 1,
+      "id": "c14-10-y-01",
+      "name": "ruler",
+      "pair_id": "c14-10-01",
+      "pos": "noun",
+      "rank": 14,
+      "token_diff": 0,
+      "x_id": "c14-10",
+      "x_tokens": 2,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [
+        "yard rule",
+        "yard stick"
+      ],
+      "ambiguity": "Low; usually means a one-yard measuring stick.",
+      "audit": {
+        "id": "c14-10-y-02",
+        "missing_aliases": [
+          "yard stick"
+        ],
+        "reason": "Yardstick is a familiar noun, and the definition accurately describes a measuring stick. It is distinct from a tape measure and is not its direct synonym or hypernym.",
+        "verdict": "pass"
+      },
+      "category": "工具",
+      "clarity": "Clear and unambiguous.",
+      "concreteness": "Highly concrete and easy to picture.",
+      "definition": "A yardstick is a straight stick marked in inches and yards for measuring length.",
+      "dxy": 0.38913488388061523,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Familiar.",
+      "generation_rank": 2,
+      "id": "c14-10-y-02",
+      "name": "yardstick",
+      "pair_id": "c14-10-02",
+      "pos": "noun",
+      "rank": 13,
+      "token_diff": 0,
+      "x_id": "c14-10",
+      "x_tokens": 2,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [
+        "meter rule",
+        "metre stick"
+      ],
+      "ambiguity": "Low; usually means a one-meter measuring rod.",
+      "audit": {
+        "id": "c14-10-y-03",
+        "missing_aliases": [
+          "meter rule"
+        ],
+        "reason": "Meter stick is a familiar noun, and the definition clearly describes a marked measuring rod. It is distinct from a tape measure and is not its direct synonym or hypernym.",
+        "verdict": "pass"
+      },
+      "category": "工具",
+      "clarity": "Clear and unambiguous.",
+      "concreteness": "Highly concrete and easy to picture.",
+      "definition": "A meter stick is a straight rod marked in centimeters and meters for measuring length.",
+      "dxy": 0.42934679985046387,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Familiar.",
+      "generation_rank": 3,
+      "id": "c14-10-y-03",
+      "name": "meter stick",
+      "pair_id": "c14-10-03",
+      "pos": "noun",
+      "rank": 12,
+      "token_diff": 0,
+      "x_id": "c14-10",
+      "x_tokens": 2,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [
+        "calliper",
+        "callipers"
+      ],
+      "ambiguity": "Low; usually means a measuring instrument.",
+      "audit": {
+        "id": "c14-10-y-04",
+        "missing_aliases": [
+          "callipers"
+        ],
+        "reason": "Caliper is a familiar noun, and the definition accurately describes an adjustable measuring instrument. The wording is broad but clear; a caliper is distinct from a tape measure.",
+        "verdict": "pass"
+      },
+      "category": "工具",
+      "clarity": "Clear and unambiguous.",
+      "concreteness": "Highly concrete and easy to picture.",
+      "definition": "A caliper is an instrument with adjustable legs for measuring the distance between two surfaces.",
+      "dxy": 0.5247827768325806,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Familiar.",
+      "generation_rank": 4,
+      "id": "c14-10-y-04",
+      "name": "caliper",
+      "pair_id": "c14-10-04",
+      "pos": "noun",
+      "rank": 10,
+      "token_diff": 0,
+      "x_id": "c14-10",
+      "x_tokens": 2,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [
+        "micrometer gauge",
+        "micrometer screw gauge"
+      ],
+      "ambiguity": "Moderate; it can also name a unit of length.",
+      "audit": {
+        "id": "c14-10-y-05",
+        "missing_aliases": [
+          "micrometer screw gauge"
+        ],
+        "reason": "Micrometer is a recognizable noun, and the definition accurately describes the precision instrument while distinguishing it from the unit-of-length meaning. It is distinct from a tape measure.",
+        "verdict": "pass"
+      },
+      "category": "工具",
+      "clarity": "Clear when used for the measuring instrument.",
+      "concreteness": "Highly concrete and easy to picture.",
+      "definition": "A micrometer is a precision instrument used to measure very small distances or thicknesses.",
+      "dxy": 0.45558440685272217,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Somewhat familiar.",
+      "generation_rank": 5,
+      "id": "c14-10-y-05",
+      "name": "micrometer",
+      "pair_id": "c14-10-05",
+      "pos": "noun",
+      "rank": 11,
+      "token_diff": 0,
+      "x_id": "c14-10",
+      "x_tokens": 2,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Low; usually means an angle-measuring tool.",
+      "audit": {
+        "id": "c14-10-y-06",
+        "missing_aliases": [],
+        "reason": "Protractor is a familiar noun, and the definition clearly and accurately describes an angle-measuring tool. It is distinct from a tape measure.",
+        "verdict": "pass"
+      },
+      "category": "工具",
+      "clarity": "Clear and unambiguous.",
+      "concreteness": "Highly concrete and easy to picture.",
+      "definition": "A protractor is a marked instrument used to measure or draw angles.",
+      "dxy": 0.5540147423744202,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Familiar.",
+      "generation_rank": 6,
+      "id": "c14-10-y-06",
+      "name": "protractor",
+      "pair_id": "c14-10-06",
+      "pos": "noun",
+      "rank": 8,
+      "token_diff": 0,
+      "x_id": "c14-10",
+      "x_tokens": 2,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [
+        "bubble level",
+        "level"
+      ],
+      "ambiguity": "Low; usually means a leveling tool.",
+      "audit": {
+        "id": "c14-10-y-07",
+        "missing_aliases": [
+          "level"
+        ],
+        "reason": "Spirit level is a familiar noun, and the definition clearly describes its purpose. It is a distinct tool, not a synonym or direct hypernym of tape measure.",
+        "verdict": "pass"
+      },
+      "category": "工具",
+      "clarity": "Clear and unambiguous.",
+      "concreteness": "Highly concrete and easy to picture.",
+      "definition": "A spirit level is a tool that shows whether a surface is horizontal or vertical.",
+      "dxy": 0.7487562894821167,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": true,
+      "familiarity": "Familiar.",
+      "generation_rank": 7,
+      "id": "c14-10-y-07",
+      "name": "spirit level",
+      "pair_id": "c14-10-07",
+      "pos": "noun",
+      "rank": 1,
+      "token_diff": 0,
+      "x_id": "c14-10",
+      "x_tokens": 2,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [
+        "laser distance meter",
+        "laser range finder"
+      ],
+      "ambiguity": "Low; usually means a laser-based distance-measuring device.",
+      "audit": {
+        "id": "c14-10-y-08",
+        "missing_aliases": [
+          "laser range finder"
+        ],
+        "reason": "Laser rangefinder is a recognizable noun, and the definition clearly and accurately describes an electronic distance-measuring device. It is distinct from a tape measure.",
+        "verdict": "pass"
+      },
+      "category": "工具",
+      "clarity": "Clear and unambiguous.",
+      "concreteness": "Concrete and easy to picture.",
+      "definition": "A laser rangefinder is an electronic device that measures distance using a laser beam.",
+      "dxy": 0.5962651968002319,
+      "eligible": false,
+      "excluded_reasons": [
+        "token_difference"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "Somewhat familiar.",
+      "generation_rank": 8,
+      "id": "c14-10-y-08",
+      "name": "laser rangefinder",
+      "pair_id": "c14-10-08",
+      "pos": "noun",
+      "rank": null,
+      "token_diff": 3,
+      "x_id": "c14-10",
+      "x_tokens": 2,
+      "y_tokens": 5
+    },
+    {
+      "aliases": [
+        "mileage counter",
+        "mileometer"
+      ],
+      "ambiguity": "Low; usually means a vehicle distance counter.",
+      "audit": {
+        "id": "c14-10-y-09",
+        "missing_aliases": [
+          "mileage counter"
+        ],
+        "reason": "Odometer is a familiar noun, and the definition clearly describes a vehicle-distance counter. It is distinct from a tape measure and is not its direct synonym or hypernym.",
+        "verdict": "pass"
+      },
+      "category": "工具",
+      "clarity": "Clear and unambiguous.",
+      "concreteness": "Concrete and easy to picture.",
+      "definition": "An odometer is a device that records the distance traveled by a vehicle.",
+      "dxy": 0.6436001062393188,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": true,
+      "familiarity": "Familiar.",
+      "generation_rank": 9,
+      "id": "c14-10-y-09",
+      "name": "odometer",
+      "pair_id": "c14-10-09",
+      "pos": "noun",
+      "rank": 2,
+      "token_diff": 0,
+      "x_id": "c14-10",
+      "x_tokens": 2,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [
+        "scale",
+        "weighing machine"
+      ],
+      "ambiguity": "Low; usually means a device for weighing.",
+      "audit": {
+        "id": "c14-10-y-10",
+        "missing_aliases": [
+          "scale"
+        ],
+        "reason": "Weighing scale is a very familiar noun, and the definition clearly describes a device used to determine weight. It is distinct from a tape measure.",
+        "verdict": "pass"
+      },
+      "category": "工具",
+      "clarity": "Clear and unambiguous.",
+      "concreteness": "Highly concrete and easy to picture.",
+      "definition": "A weighing scale is a device used to determine the weight of an object or person.",
+      "dxy": 0.5812273025512695,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Very familiar.",
+      "generation_rank": 10,
+      "id": "c14-10-y-10",
+      "name": "weighing scale",
+      "pair_id": "c14-10-10",
+      "pos": "noun",
+      "rank": 15,
+      "token_diff": 1,
+      "x_id": "c14-10",
+      "x_tokens": 2,
+      "y_tokens": 3
+    },
+    {
+      "aliases": [
+        "temperature gauge"
+      ],
+      "ambiguity": "Low; usually means a temperature-measuring instrument.",
+      "audit": {
+        "id": "c14-10-y-11",
+        "missing_aliases": [
+          "temperature gauge"
+        ],
+        "reason": "Thermometer is a very familiar noun, and the definition is clear and accurate. It measures temperature rather than length and is distinct from a tape measure.",
+        "verdict": "pass"
+      },
+      "category": "工具",
+      "clarity": "Clear and unambiguous.",
+      "concreteness": "Highly concrete and easy to picture.",
+      "definition": "A thermometer is an instrument used to measure temperature.",
+      "dxy": 0.568484365940094,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Very familiar.",
+      "generation_rank": 11,
+      "id": "c14-10-y-11",
+      "name": "thermometer",
+      "pair_id": "c14-10-11",
+      "pos": "noun",
+      "rank": 16,
+      "token_diff": 1,
+      "x_id": "c14-10",
+      "x_tokens": 2,
+      "y_tokens": 3
+    },
+    {
+      "aliases": [
+        "stop watch"
+      ],
+      "ambiguity": "Low; usually means a timer for measuring elapsed time.",
+      "audit": {
+        "id": "c14-10-y-12",
+        "missing_aliases": [],
+        "reason": "Stopwatch is a familiar noun, and the definition clearly and accurately describes a handheld timepiece for measuring elapsed time. It is distinct from a tape measure.",
+        "verdict": "pass"
+      },
+      "category": "工具",
+      "clarity": "Clear and unambiguous.",
+      "concreteness": "Highly concrete and easy to picture.",
+      "definition": "A stopwatch is a handheld timepiece used to measure elapsed time.",
+      "dxy": 0.5469611883163452,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Familiar.",
+      "generation_rank": 12,
+      "id": "c14-10-y-12",
+      "name": "stopwatch",
+      "pair_id": "c14-10-12",
+      "pos": "noun",
+      "rank": 9,
+      "token_diff": 0,
+      "x_id": "c14-10",
+      "x_tokens": 2,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [
+        "magnetic compass"
+      ],
+      "ambiguity": "Moderate; it can also mean a drawing tool or a range of movement.",
+      "audit": {
+        "id": "c14-10-y-13",
+        "missing_aliases": [],
+        "reason": "Compass is a very familiar noun, and the definition clearly identifies the navigation instrument. The word has other meanings, but the definition resolves that ambiguity; it is distinct from a tape measure.",
+        "verdict": "pass"
+      },
+      "category": "工具",
+      "clarity": "Clear when referring to the navigation instrument.",
+      "concreteness": "Highly concrete and easy to picture.",
+      "definition": "A compass is an instrument with a magnetic needle that points toward north.",
+      "dxy": 0.7486238479614258,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": true,
+      "familiarity": "Very familiar.",
+      "generation_rank": 13,
+      "id": "c14-10-y-13",
+      "name": "compass",
+      "pair_id": "c14-10-13",
+      "pos": "noun",
+      "rank": 5,
+      "token_diff": 1,
+      "x_id": "c14-10",
+      "x_tokens": 2,
+      "y_tokens": 1
+    },
+    {
+      "aliases": [
+        "chalk snap line",
+        "snap line"
+      ],
+      "ambiguity": "Low; usually means a line-marking tool.",
+      "audit": {
+        "id": "c14-10-y-14",
+        "missing_aliases": [
+          "snap line"
+        ],
+        "reason": "Chalk line is a recognizable noun, and the definition clearly describes how the tool marks a straight line. It is distinct from a tape measure.",
+        "verdict": "pass"
+      },
+      "category": "工具",
+      "clarity": "Clear and unambiguous.",
+      "concreteness": "Highly concrete and easy to picture.",
+      "definition": "A chalk line is a cord coated with chalk that marks a straight line when snapped against a surface.",
+      "dxy": 0.6037210822105408,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": true,
+      "familiarity": "Somewhat familiar.",
+      "generation_rank": 14,
+      "id": "c14-10-y-14",
+      "name": "chalk line",
+      "pair_id": "c14-10-14",
+      "pos": "noun",
+      "rank": 3,
+      "token_diff": 0,
+      "x_id": "c14-10",
+      "x_tokens": 2,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [
+        "plumb line weight",
+        "plummet"
+      ],
+      "ambiguity": "Low; usually means a cord-hung leveling weight.",
+      "audit": {
+        "id": "c14-10-y-15",
+        "missing_aliases": [
+          "plummet"
+        ],
+        "reason": "Plumb bob is a recognizable noun, and the definition accurately describes a cord-suspended weight used to establish vertical. It is distinct from a tape measure.",
+        "verdict": "pass"
+      },
+      "category": "工具",
+      "clarity": "Clear and unambiguous.",
+      "concreteness": "Highly concrete and easy to picture.",
+      "definition": "A plumb bob is a weight suspended from a cord to establish a true vertical line.",
+      "dxy": 0.7150744199752808,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Somewhat familiar.",
+      "generation_rank": 15,
+      "id": "c14-10-y-15",
+      "name": "plumb bob",
+      "pair_id": "c14-10-15",
+      "pos": "noun",
+      "rank": 6,
+      "token_diff": 1,
+      "x_id": "c14-10",
+      "x_tokens": 2,
+      "y_tokens": 3
+    },
+    {
+      "aliases": [
+        "seam gauge"
+      ],
+      "ambiguity": "Low; usually means a small sewing measurement tool.",
+      "audit": {
+        "id": "c14-10-y-16",
+        "missing_aliases": [],
+        "reason": "Sewing gauge is a recognizable noun, and the definition clearly describes a small ruler for measuring fabric. It is distinct from a tape measure and is not its direct synonym or hypernym.",
+        "verdict": "pass"
+      },
+      "category": "工具",
+      "clarity": "Clear and unambiguous.",
+      "concreteness": "Highly concrete and easy to picture.",
+      "definition": "A sewing gauge is a small adjustable ruler used to measure short lengths of fabric.",
+      "dxy": 0.42945611476898193,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Somewhat familiar.",
+      "generation_rank": 16,
+      "id": "c14-10-y-16",
+      "name": "sewing gauge",
+      "pair_id": "c14-10-16",
+      "pos": "noun",
+      "rank": 19,
+      "token_diff": 1,
+      "x_id": "c14-10",
+      "x_tokens": 2,
+      "y_tokens": 3
+    },
+    {
+      "aliases": [
+        "cord"
+      ],
+      "ambiguity": "Moderate; it can refer to different thin flexible materials.",
+      "audit": {
+        "id": "c14-10-y-17",
+        "missing_aliases": [],
+        "reason": "String is a very familiar noun, and the definition clearly describes a thin cord made from fibers or similar material. It is distinct from a tape measure.",
+        "verdict": "pass"
+      },
+      "category": "工具",
+      "clarity": "Clear in its common physical sense.",
+      "concreteness": "Highly concrete and easy to picture.",
+      "definition": "String is a thin cord made of twisted fibers or similar material.",
+      "dxy": 0.6550170183181763,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Very familiar.",
+      "generation_rank": 17,
+      "id": "c14-10-y-17",
+      "name": "string",
+      "pair_id": "c14-10-17",
+      "pos": "noun",
+      "rank": 7,
+      "token_diff": 1,
+      "x_id": "c14-10",
+      "x_tokens": 2,
+      "y_tokens": 1
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Moderate; it can also refer to a strip or band of other material.",
+      "audit": {
+        "id": "c14-10-y-18",
+        "missing_aliases": [],
+        "reason": "Ribbon is a very familiar noun, and the definition clearly describes its common fabric sense. It is distinct from a tape measure and is not its direct synonym or hypernym.",
+        "verdict": "pass"
+      },
+      "category": "工具",
+      "clarity": "Clear in its common fabric sense.",
+      "concreteness": "Highly concrete and easy to picture.",
+      "definition": "A ribbon is a narrow strip of fabric used for tying, decorating, or trimming.",
+      "dxy": 0.5253090858459473,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Very familiar.",
+      "generation_rank": 18,
+      "id": "c14-10-y-18",
+      "name": "ribbon",
+      "pair_id": "c14-10-18",
+      "pos": "noun",
+      "rank": 18,
+      "token_diff": 1,
+      "x_id": "c14-10",
+      "x_tokens": 2,
+      "y_tokens": 1
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Moderate; it can also refer to other bands or geographical zones.",
+      "audit": {
+        "id": "c14-10-y-19",
+        "missing_aliases": [],
+        "reason": "Belt is a very familiar noun, and the definition clearly describes its common clothing sense. It is distinct from a tape measure and is not its direct synonym or hypernym.",
+        "verdict": "pass"
+      },
+      "category": "工具",
+      "clarity": "Clear in its common clothing sense.",
+      "concreteness": "Highly concrete and easy to picture.",
+      "definition": "A belt is a strip of material worn around the waist to hold clothing in place.",
+      "dxy": 0.558978796005249,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Very familiar.",
+      "generation_rank": 19,
+      "id": "c14-10-y-19",
+      "name": "belt",
+      "pair_id": "c14-10-19",
+      "pos": "noun",
+      "rank": 17,
+      "token_diff": 1,
+      "x_id": "c14-10",
+      "x_tokens": 2,
+      "y_tokens": 1
+    },
+    {
+      "aliases": [
+        "hosepipe",
+        "water hose"
+      ],
+      "ambiguity": "Low; usually means a flexible water hose for outdoor use.",
+      "audit": {
+        "id": "c14-10-y-20",
+        "missing_aliases": [
+          "water hose"
+        ],
+        "reason": "Garden hose is a very familiar noun, and the definition clearly and accurately describes a flexible outdoor water tube. It is distinct from a tape measure.",
+        "verdict": "pass"
+      },
+      "category": "工具",
+      "clarity": "Clear and unambiguous.",
+      "concreteness": "Highly concrete and easy to picture.",
+      "definition": "A garden hose is a flexible tube used to carry water outdoors.",
+      "dxy": 0.7796733379364014,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": true,
+      "familiarity": "Very familiar.",
+      "generation_rank": 20,
+      "id": "c14-10-y-20",
+      "name": "garden hose",
+      "pair_id": "c14-10-20",
+      "pos": "noun",
+      "rank": 4,
+      "token_diff": 1,
+      "x_id": "c14-10",
+      "x_tokens": 2,
+      "y_tokens": 3
+    }
+  ]
+}

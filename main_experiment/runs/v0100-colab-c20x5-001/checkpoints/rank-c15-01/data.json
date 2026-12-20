@@ -1,0 +1,723 @@
+{
+  "models": {
+    "api": {
+      "model": "gpt-6-luna",
+      "reasoning_effort": "medium",
+      "temperature": null
+    },
+    "embedding": {
+      "id": "sentence-transformers/all-mpnet-base-v2",
+      "revision": "e8c3b32edf5434bc2275fc9bab85f82640a19130"
+    },
+    "models": {
+      "0.5B": {
+        "hidden_size": 896,
+        "id": "Qwen/Qwen2.5-0.5B-Instruct",
+        "layers": 24,
+        "revision": "7ae557604adf67be50417f59c2c2f167def9a775"
+      },
+      "1.5B": {
+        "id": "Qwen/Qwen2.5-1.5B-Instruct",
+        "revision": null
+      },
+      "3B": {
+        "id": "Qwen/Qwen2.5-3B-Instruct",
+        "revision": null
+      },
+      "7B": {
+        "id": "Qwen/Qwen2.5-7B-Instruct",
+        "revision": null
+      }
+    },
+    "primary": "0.5B"
+  },
+  "x": {
+    "aliases": [],
+    "ambiguity": "Low; its sports use is clear in context.",
+    "audit": {
+      "id": "c15-01",
+      "missing_aliases": [],
+      "reason": "The definition is clear and familiar, but it is too narrow: balls used in sports such as American football and rugby are oval, not round.",
+      "verdict": "fail"
+    },
+    "category": "スポーツ用品",
+    "clarity": "Very clear.",
+    "concreteness": "Very high; a tangible object.",
+    "definition": "A ball is a round object used in many games and sports.",
+    "excluded_reasons": [
+      "concept_audit_fail"
+    ],
+    "familiarity": "Very familiar.",
+    "generation_rank": 1,
+    "id": "c15-01",
+    "name": "ball",
+    "pos": "noun"
+  },
+  "y_candidates": [
+    {
+      "aliases": [
+        "racquet"
+      ],
+      "ambiguity": "Low; its sporting use is clear.",
+      "audit": {
+        "id": "c15-01-y-01",
+        "missing_aliases": [
+          "racquet"
+        ],
+        "reason": "The definition is clear, but too narrow: rackets are also used to hit shuttlecocks, notably in badminton, not just balls.",
+        "verdict": "fail"
+      },
+      "category": "スポーツ用品",
+      "clarity": "Clear and specific.",
+      "concreteness": "Very high; a tangible piece of equipment.",
+      "definition": "A racket is a handled frame with a netted surface used to hit a ball in sports.",
+      "dxy": 0.47714245319366455,
+      "eligible": false,
+      "excluded_reasons": [
+        "concept_audit_fail",
+        "X_ineligible"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "Very familiar.",
+      "generation_rank": 1,
+      "id": "c15-01-y-01",
+      "name": "racket",
+      "pair_id": "c15-01-01",
+      "pos": "noun",
+      "rank": null,
+      "token_diff": 1,
+      "x_id": "c15-01",
+      "x_tokens": 1,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Moderate; it can also refer to an animal.",
+      "audit": {
+        "id": "c15-01-y-02",
+        "missing_aliases": [],
+        "reason": "The definition is clear and broadly accurate for the sports-equipment sense of “bat.” It is a familiar noun, and its animal sense is a separate ambiguity. It is not a synonym, alias, direct hypernym, or direct hyponym of “ball.”",
+        "verdict": "pass"
+      },
+      "category": "スポーツ用品",
+      "clarity": "Clear in a sports context.",
+      "concreteness": "Very high; a tangible piece of equipment.",
+      "definition": "A bat is a shaped piece of equipment used to hit a ball in sports.",
+      "dxy": 0.4496840238571167,
+      "eligible": false,
+      "excluded_reasons": [
+        "X_ineligible"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "Very familiar.",
+      "generation_rank": 2,
+      "id": "c15-01-y-02",
+      "name": "bat",
+      "pair_id": "c15-01-02",
+      "pos": "noun",
+      "rank": null,
+      "token_diff": 0,
+      "x_id": "c15-01",
+      "x_tokens": 1,
+      "y_tokens": 1
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Moderate; it also means a desired result.",
+      "audit": {
+        "id": "c15-01-y-03",
+        "missing_aliases": [],
+        "reason": "The definition is clear but too narrow: in sports such as ice hockey, players send a puck rather than a ball into the goal. It is a familiar noun with other common senses, and it is not a synonym, alias, direct hypernym, or direct hyponym of “ball.”",
+        "verdict": "fail"
+      },
+      "category": "スポーツ用品",
+      "clarity": "Clear in a sports context.",
+      "concreteness": "High; often a visible sports structure or marked area.",
+      "definition": "A goal is a marked area or structure into which players try to send a ball to score.",
+      "dxy": 0.5566832423210144,
+      "eligible": false,
+      "excluded_reasons": [
+        "concept_audit_fail",
+        "X_ineligible"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "Very familiar.",
+      "generation_rank": 3,
+      "id": "c15-01-y-03",
+      "name": "goal",
+      "pair_id": "c15-01-03",
+      "pos": "noun",
+      "rank": null,
+      "token_diff": 0,
+      "x_id": "c15-01",
+      "x_tokens": 1,
+      "y_tokens": 1
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Moderate; it has several common non-sporting uses.",
+      "audit": {
+        "id": "c15-01-y-04",
+        "missing_aliases": [],
+        "reason": "The definition is clear and accurate for common sports uses of a net. The noun has other senses, but the sports context resolves the ambiguity. It is not a synonym, alias, direct hypernym, or direct hyponym of “ball.”",
+        "verdict": "pass"
+      },
+      "category": "スポーツ用品",
+      "clarity": "Clear with the sports definition.",
+      "concreteness": "Very high; a tangible piece of equipment.",
+      "definition": "A net is a mesh barrier used to divide a playing area or catch a ball.",
+      "dxy": 0.4961564540863037,
+      "eligible": false,
+      "excluded_reasons": [
+        "X_ineligible"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "Very familiar.",
+      "generation_rank": 4,
+      "id": "c15-01-y-04",
+      "name": "net",
+      "pair_id": "c15-01-04",
+      "pos": "noun",
+      "rank": null,
+      "token_diff": 0,
+      "x_id": "c15-01",
+      "x_tokens": 1,
+      "y_tokens": 1
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Low; the object is easy to identify.",
+      "audit": {
+        "id": "c15-01-y-05",
+        "missing_aliases": [],
+        "reason": "The definition is clear and accurate for a familiar whistle, though not every whistle is operated by blowing air through it. It is a noun and is not a synonym, alias, direct hypernym, or direct hyponym of “ball.”",
+        "verdict": "pass"
+      },
+      "category": "スポーツ用品",
+      "clarity": "Clear and concise.",
+      "concreteness": "Very high; a tangible object.",
+      "definition": "A whistle is a small device that makes a sharp sound when air is blown through it.",
+      "dxy": 0.7800973653793335,
+      "eligible": false,
+      "excluded_reasons": [
+        "X_ineligible"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "Very familiar.",
+      "generation_rank": 5,
+      "id": "c15-01-y-05",
+      "name": "whistle",
+      "pair_id": "c15-01-05",
+      "pos": "noun",
+      "rank": null,
+      "token_diff": 1,
+      "x_id": "c15-01",
+      "x_tokens": 1,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Low; its meaning is familiar.",
+      "audit": {
+        "id": "c15-01-y-06",
+        "missing_aliases": [],
+        "reason": "The definition is clear, accurate, and familiar. It is a noun and is not a synonym, alias, direct hypernym, or direct hyponym of “ball.”",
+        "verdict": "pass"
+      },
+      "category": "スポーツ用品",
+      "clarity": "Clear and concise.",
+      "concreteness": "Very high; a tangible object.",
+      "definition": "A helmet is a hard protective covering worn on the head.",
+      "dxy": 0.7891921997070312,
+      "eligible": false,
+      "excluded_reasons": [
+        "X_ineligible"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "Very familiar.",
+      "generation_rank": 6,
+      "id": "c15-01-y-06",
+      "name": "helmet",
+      "pair_id": "c15-01-06",
+      "pos": "noun",
+      "rank": null,
+      "token_diff": 1,
+      "x_id": "c15-01",
+      "x_tokens": 1,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [
+        "score board"
+      ],
+      "ambiguity": "Low; its purpose is specific.",
+      "audit": {
+        "id": "c15-01-y-07",
+        "missing_aliases": [
+          "score board"
+        ],
+        "reason": "The definition is clear and accurate for the familiar sports display. It is a noun and is not a synonym, alias, direct hypernym, or direct hyponym of “ball.”",
+        "verdict": "pass"
+      },
+      "category": "スポーツ用品",
+      "clarity": "Clear and specific.",
+      "concreteness": "High; usually a visible display.",
+      "definition": "A scoreboard is a display that shows the score in a game or competition.",
+      "dxy": 0.619770884513855,
+      "eligible": false,
+      "excluded_reasons": [
+        "X_ineligible"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "Very familiar.",
+      "generation_rank": 7,
+      "id": "c15-01-y-07",
+      "name": "scoreboard",
+      "pair_id": "c15-01-07",
+      "pos": "noun",
+      "rank": null,
+      "token_diff": 1,
+      "x_id": "c15-01",
+      "x_tokens": 1,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Low; the role is clear.",
+      "audit": {
+        "id": "c15-01-y-08",
+        "missing_aliases": [],
+        "reason": "The definition is clear and accurate for the familiar sports role. It is a noun and is not a synonym, alias, direct hypernym, or direct hyponym of “ball.”",
+        "verdict": "pass"
+      },
+      "category": "スポーツ用品",
+      "clarity": "Clear and specific.",
+      "concreteness": "High; a person with a defined role.",
+      "definition": "A referee is an official who enforces the rules of a game or sport.",
+      "dxy": 0.5668681859970093,
+      "eligible": false,
+      "excluded_reasons": [
+        "X_ineligible"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "Very familiar.",
+      "generation_rank": 8,
+      "id": "c15-01-y-08",
+      "name": "referee",
+      "pair_id": "c15-01-08",
+      "pos": "noun",
+      "rank": null,
+      "token_diff": 1,
+      "x_id": "c15-01",
+      "x_tokens": 1,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [
+        "sportsperson"
+      ],
+      "ambiguity": "Low; the meaning is familiar.",
+      "audit": {
+        "id": "c15-01-y-09",
+        "missing_aliases": [
+          "sportsperson"
+        ],
+        "reason": "The definition is clear and broadly accurate for a familiar noun. It is not a synonym, alias, direct hypernym, or direct hyponym of “ball.”",
+        "verdict": "pass"
+      },
+      "category": "スポーツ用品",
+      "clarity": "Clear and concise.",
+      "concreteness": "High; a person.",
+      "definition": "An athlete is a person trained or skilled in sports or physical exercise.",
+      "dxy": 0.5945497751235962,
+      "eligible": false,
+      "excluded_reasons": [
+        "X_ineligible"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "Very familiar.",
+      "generation_rank": 9,
+      "id": "c15-01-y-09",
+      "name": "athlete",
+      "pair_id": "c15-01-09",
+      "pos": "noun",
+      "rank": null,
+      "token_diff": 0,
+      "x_id": "c15-01",
+      "x_tokens": 1,
+      "y_tokens": 1
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Low; the general meaning is clear.",
+      "audit": {
+        "id": "c15-01-y-10",
+        "missing_aliases": [],
+        "reason": "The definition is clear, familiar, and accurate. It is a noun and is not a synonym, alias, direct hypernym, or direct hyponym of “ball.”",
+        "verdict": "pass"
+      },
+      "category": "スポーツ用品",
+      "clarity": "Clear and broad.",
+      "concreteness": "Moderate; it refers to a group of people.",
+      "definition": "A team is a group of people who work or play together toward a shared goal.",
+      "dxy": 0.6765796542167664,
+      "eligible": false,
+      "excluded_reasons": [
+        "X_ineligible"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "Very familiar.",
+      "generation_rank": 10,
+      "id": "c15-01-y-10",
+      "name": "team",
+      "pair_id": "c15-01-10",
+      "pos": "noun",
+      "rank": null,
+      "token_diff": 0,
+      "x_id": "c15-01",
+      "x_tokens": 1,
+      "y_tokens": 1
+    },
+    {
+      "aliases": [
+        "game"
+      ],
+      "ambiguity": "Moderate; it has several unrelated meanings.",
+      "audit": {
+        "id": "c15-01-y-11",
+        "missing_aliases": [
+          "game"
+        ],
+        "reason": "The definition is clear and accurate for the sports sense of this familiar noun; its other senses do not make the definition unclear. It is not a synonym, alias, direct hypernym, or direct hyponym of “ball.”",
+        "verdict": "pass"
+      },
+      "category": "スポーツ用品",
+      "clarity": "Clear in a sporting context.",
+      "concreteness": "Moderate; it refers to an event.",
+      "definition": "A match is a contest between individuals or teams in a sport or game.",
+      "dxy": 0.584540605545044,
+      "eligible": false,
+      "excluded_reasons": [
+        "X_ineligible"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "Very familiar.",
+      "generation_rank": 11,
+      "id": "c15-01-y-11",
+      "name": "match",
+      "pair_id": "c15-01-11",
+      "pos": "noun",
+      "rank": null,
+      "token_diff": 0,
+      "x_id": "c15-01",
+      "x_tokens": 1,
+      "y_tokens": 1
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Low; the meaning is specific.",
+      "audit": {
+        "id": "c15-01-y-12",
+        "missing_aliases": [],
+        "reason": "The definition is clear and accurate for the familiar sports-venue sense. It is a noun and is not a synonym, alias, direct hypernym, or direct hyponym of “ball.”",
+        "verdict": "pass"
+      },
+      "category": "スポーツ用品",
+      "clarity": "Clear and specific.",
+      "concreteness": "Very high; a physical structure.",
+      "definition": "A stadium is a large structure with seating for spectators at sports events.",
+      "dxy": 0.6066637635231018,
+      "eligible": false,
+      "excluded_reasons": [
+        "X_ineligible"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "Very familiar.",
+      "generation_rank": 12,
+      "id": "c15-01-y-12",
+      "name": "stadium",
+      "pair_id": "c15-01-12",
+      "pos": "noun",
+      "rank": null,
+      "token_diff": 1,
+      "x_id": "c15-01",
+      "x_tokens": 1,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [
+        "field",
+        "sports field"
+      ],
+      "ambiguity": "Low; the phrase clearly refers to a sports area.",
+      "audit": {
+        "id": "c15-01-y-13",
+        "missing_aliases": [
+          "sports field",
+          "field"
+        ],
+        "reason": "The definition is clear and accurate for a familiar sports-area term. It is a noun and is not a synonym, alias, direct hypernym, or direct hyponym of “ball.”",
+        "verdict": "pass"
+      },
+      "category": "スポーツ用品",
+      "clarity": "Clear and concise.",
+      "concreteness": "Very high; a physical place.",
+      "definition": "A playing field is an area of ground used for sports or games.",
+      "dxy": 0.48027515411376953,
+      "eligible": false,
+      "excluded_reasons": [
+        "X_ineligible"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "Very familiar.",
+      "generation_rank": 13,
+      "id": "c15-01-y-13",
+      "name": "playing field",
+      "pair_id": "c15-01-13",
+      "pos": "noun",
+      "rank": null,
+      "token_diff": 1,
+      "x_id": "c15-01",
+      "x_tokens": 1,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [
+        "running sneaker",
+        "running trainer",
+        "trainer"
+      ],
+      "ambiguity": "Low; its purpose is clear.",
+      "audit": {
+        "id": "c15-01-y-14",
+        "missing_aliases": [
+          "running trainer",
+          "trainer"
+        ],
+        "reason": "The definition is clear and accurate. The noun is familiar, and the listed “running sneaker” is an alternate name; “running trainer” is also a common equivalent, especially in British English. It is not a synonym, alias, direct hypernym, or direct hyponym of “ball.”",
+        "verdict": "pass"
+      },
+      "category": "スポーツ用品",
+      "clarity": "Clear and specific.",
+      "concreteness": "Very high; a tangible object.",
+      "definition": "A running shoe is a lightweight shoe designed for running.",
+      "dxy": 0.7735591530799866,
+      "eligible": false,
+      "excluded_reasons": [
+        "X_ineligible"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "Very familiar.",
+      "generation_rank": 14,
+      "id": "c15-01-y-14",
+      "name": "running shoe",
+      "pair_id": "c15-01-14",
+      "pos": "noun",
+      "rank": null,
+      "token_diff": 1,
+      "x_id": "c15-01",
+      "x_tokens": 1,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [
+        "flying disc"
+      ],
+      "ambiguity": "Low; it refers to a familiar flying toy or sports object.",
+      "audit": {
+        "id": "c15-01-y-15",
+        "missing_aliases": [],
+        "reason": "The definition is clear and broadly accurate for this familiar noun, and “flying disc” is already listed as an alternate name. It is not a synonym, alias, direct hypernym, or direct hyponym of “ball.”",
+        "verdict": "pass"
+      },
+      "category": "スポーツ用品",
+      "clarity": "Clear and specific.",
+      "concreteness": "Very high; a tangible object.",
+      "definition": "A frisbee is a flat plastic disc thrown between people or used in games.",
+      "dxy": 0.4944264888763428,
+      "eligible": false,
+      "excluded_reasons": [
+        "X_ineligible",
+        "token_difference"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "Very familiar.",
+      "generation_rank": 15,
+      "id": "c15-01-y-15",
+      "name": "frisbee",
+      "pair_id": "c15-01-15",
+      "pos": "noun",
+      "rank": null,
+      "token_diff": 2,
+      "x_id": "c15-01",
+      "x_tokens": 1,
+      "y_tokens": 3
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Low; the object is easy to identify.",
+      "audit": {
+        "id": "c15-01-y-16",
+        "missing_aliases": [],
+        "reason": "The definition is clear, accurate, and familiar. It is a noun and is not a synonym, alias, direct hypernym, or direct hyponym of “ball.”",
+        "verdict": "pass"
+      },
+      "category": "スポーツ用品",
+      "clarity": "Clear and specific.",
+      "concreteness": "Very high; a tangible object.",
+      "definition": "A skateboard is a short board mounted on wheels that a person rides while standing.",
+      "dxy": 0.7452771663665771,
+      "eligible": false,
+      "excluded_reasons": [
+        "X_ineligible",
+        "token_difference"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "Very familiar.",
+      "generation_rank": 16,
+      "id": "c15-01-y-16",
+      "name": "skateboard",
+      "pair_id": "c15-01-16",
+      "pos": "noun",
+      "rank": null,
+      "token_diff": 2,
+      "x_id": "c15-01",
+      "x_tokens": 1,
+      "y_tokens": 3
+    },
+    {
+      "aliases": [
+        "bike",
+        "cycle"
+      ],
+      "ambiguity": "Low; its meaning is familiar.",
+      "audit": {
+        "id": "c15-01-y-17",
+        "missing_aliases": [
+          "cycle"
+        ],
+        "reason": "The definition is clear and accurate for the familiar vehicle, and “bike” is already listed as an alternate name. It is not a synonym, alias, direct hypernym, or direct hyponym of “ball.”",
+        "verdict": "pass"
+      },
+      "category": "スポーツ用品",
+      "clarity": "Clear and concise.",
+      "concreteness": "Very high; a tangible vehicle.",
+      "definition": "A bicycle is a two-wheeled vehicle propelled by pedals.",
+      "dxy": 0.7920952439308167,
+      "eligible": false,
+      "excluded_reasons": [
+        "X_ineligible"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "Very familiar.",
+      "generation_rank": 17,
+      "id": "c15-01-y-17",
+      "name": "bicycle",
+      "pair_id": "c15-01-17",
+      "pos": "noun",
+      "rank": null,
+      "token_diff": 1,
+      "x_id": "c15-01",
+      "x_tokens": 1,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [
+        "chess board"
+      ],
+      "ambiguity": "Low; it refers to a specific game surface.",
+      "audit": {
+        "id": "c15-01-y-18",
+        "missing_aliases": [
+          "chess board"
+        ],
+        "reason": "The definition is clear and accurate for a familiar chess-playing object. It is a noun and is not a synonym, alias, direct hypernym, or direct hyponym of “ball.”",
+        "verdict": "pass"
+      },
+      "category": "スポーツ用品",
+      "clarity": "Clear and specific.",
+      "concreteness": "Very high; a tangible object.",
+      "definition": "A chessboard is a square board marked with a grid of light and dark squares for playing chess.",
+      "dxy": 0.7283577919006348,
+      "eligible": false,
+      "excluded_reasons": [
+        "X_ineligible",
+        "token_difference"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "Very familiar.",
+      "generation_rank": 18,
+      "id": "c15-01-y-18",
+      "name": "chessboard",
+      "pair_id": "c15-01-18",
+      "pos": "noun",
+      "rank": null,
+      "token_diff": 2,
+      "x_id": "c15-01",
+      "x_tokens": 1,
+      "y_tokens": 3
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Low; its function is specific.",
+      "audit": {
+        "id": "c15-01-y-19",
+        "missing_aliases": [],
+        "reason": "The definition is clear, accurate, and familiar. It is a noun and is not a synonym, alias, direct hypernym, or direct hyponym of “ball.”",
+        "verdict": "pass"
+      },
+      "category": "スポーツ用品",
+      "clarity": "Clear and concise.",
+      "concreteness": "Very high; a tangible device.",
+      "definition": "A stopwatch is a device used to measure elapsed time.",
+      "dxy": 0.7537407875061035,
+      "eligible": false,
+      "excluded_reasons": [
+        "X_ineligible"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "Very familiar.",
+      "generation_rank": 19,
+      "id": "c15-01-y-19",
+      "name": "stopwatch",
+      "pair_id": "c15-01-19",
+      "pos": "noun",
+      "rank": null,
+      "token_diff": 1,
+      "x_id": "c15-01",
+      "x_tokens": 1,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Low; its purpose is clear.",
+      "audit": {
+        "id": "c15-01-y-20",
+        "missing_aliases": [],
+        "reason": "The definition is clear and accurate for the familiar award sense. It is a noun and is not a synonym, alias, direct hypernym, or direct hyponym of “ball.”",
+        "verdict": "pass"
+      },
+      "category": "スポーツ用品",
+      "clarity": "Clear and specific.",
+      "concreteness": "Very high; a tangible object.",
+      "definition": "A trophy is an object awarded as a prize for winning a contest or achievement.",
+      "dxy": 0.6660807728767395,
+      "eligible": false,
+      "excluded_reasons": [
+        "X_ineligible"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "Very familiar.",
+      "generation_rank": 20,
+      "id": "c15-01-y-20",
+      "name": "trophy",
+      "pair_id": "c15-01-20",
+      "pos": "noun",
+      "rank": null,
+      "token_diff": 1,
+      "x_id": "c15-01",
+      "x_tokens": 1,
+      "y_tokens": 2
+    }
+  ]
+}

@@ -1,0 +1,727 @@
+{
+  "models": {
+    "api": {
+      "model": "gpt-6-luna",
+      "reasoning_effort": "medium",
+      "temperature": null
+    },
+    "embedding": {
+      "id": "sentence-transformers/all-mpnet-base-v2",
+      "revision": "e8c3b32edf5434bc2275fc9bab85f82640a19130"
+    },
+    "models": {
+      "0.5B": {
+        "hidden_size": 896,
+        "id": "Qwen/Qwen2.5-0.5B-Instruct",
+        "layers": 24,
+        "revision": "7ae557604adf67be50417f59c2c2f167def9a775"
+      },
+      "1.5B": {
+        "id": "Qwen/Qwen2.5-1.5B-Instruct",
+        "revision": null
+      },
+      "3B": {
+        "id": "Qwen/Qwen2.5-3B-Instruct",
+        "revision": null
+      },
+      "7B": {
+        "id": "Qwen/Qwen2.5-7B-Instruct",
+        "revision": null
+      }
+    },
+    "primary": "0.5B"
+  },
+  "x": {
+    "aliases": [
+      "bat"
+    ],
+    "ambiguity": "Low; the sport is specified.",
+    "audit": {
+      "id": "c15-04",
+      "missing_aliases": [],
+      "reason": "The definition is clear, but “solid” can incorrectly imply that the bat is not hollow; many baseball bats, particularly metal bats, are hollow.",
+      "verdict": "fail"
+    },
+    "category": "スポーツ用品",
+    "clarity": "Very clear.",
+    "concreteness": "Very high; a tangible object.",
+    "definition": "A baseball bat is a long, solid implement used to hit a ball in baseball.",
+    "excluded_reasons": [
+      "concept_audit_fail"
+    ],
+    "familiarity": "Very familiar.",
+    "generation_rank": 4,
+    "id": "c15-04",
+    "name": "baseball bat",
+    "pos": "noun"
+  },
+  "y_candidates": [
+    {
+      "aliases": [
+        "baseball mitt",
+        "fielder's glove",
+        "fielder's mitt"
+      ],
+      "ambiguity": "Low; its baseball use is clear.",
+      "audit": {
+        "id": "c15-04-y-01",
+        "missing_aliases": [
+          "baseball mitt",
+          "fielder's mitt"
+        ],
+        "reason": "The familiar noun is clearly and accurately defined. It is distinct from a baseball bat and has the same part of speech as X.",
+        "verdict": "pass"
+      },
+      "category": "スポーツ用品",
+      "clarity": "Clear and easy to picture.",
+      "concreteness": "Very high; a tangible piece of sports equipment.",
+      "definition": "A baseball glove is a padded glove worn by a player to catch a ball.",
+      "dxy": 0.37521493434906006,
+      "eligible": false,
+      "excluded_reasons": [
+        "X_ineligible"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "Very familiar.",
+      "generation_rank": 1,
+      "id": "c15-04-y-01",
+      "name": "baseball glove",
+      "pair_id": "c15-04-01",
+      "pos": "noun",
+      "rank": null,
+      "token_diff": 0,
+      "x_id": "c15-04",
+      "x_tokens": 3,
+      "y_tokens": 3
+    },
+    {
+      "aliases": [
+        "catcher mitt",
+        "catcher's glove"
+      ],
+      "ambiguity": "Low; it refers to a specific piece of baseball equipment.",
+      "audit": {
+        "id": "c15-04-y-02",
+        "missing_aliases": [
+          "catcher mitt"
+        ],
+        "reason": "The familiar noun is clearly and accurately defined; “glove” is a reasonable general description of a mitt. It is distinct from a baseball bat and has the same part of speech as X.",
+        "verdict": "pass"
+      },
+      "category": "スポーツ用品",
+      "clarity": "Clear, with a specific use.",
+      "concreteness": "Very high; a tangible object.",
+      "definition": "A catcher's mitt is a heavily padded glove used by a baseball catcher.",
+      "dxy": 0.42185115814208984,
+      "eligible": false,
+      "excluded_reasons": [
+        "X_ineligible"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "Familiar to many people.",
+      "generation_rank": 2,
+      "id": "c15-04-y-02",
+      "name": "catcher's mitt",
+      "pair_id": "c15-04-02",
+      "pos": "noun",
+      "rank": null,
+      "token_diff": 1,
+      "x_id": "c15-04",
+      "x_tokens": 3,
+      "y_tokens": 4
+    },
+    {
+      "aliases": [
+        "batter's helmet"
+      ],
+      "ambiguity": "Low; its sports use is clear.",
+      "audit": {
+        "id": "c15-04-y-03",
+        "missing_aliases": [
+          "batter's helmet"
+        ],
+        "reason": "The familiar noun is clearly and accurately defined. It is distinct from a baseball bat and has the same part of speech as X.",
+        "verdict": "pass"
+      },
+      "category": "スポーツ用品",
+      "clarity": "Clear and straightforward.",
+      "concreteness": "Very high; a tangible object.",
+      "definition": "A batting helmet is a protective helmet worn by a batter.",
+      "dxy": 0.3702436685562134,
+      "eligible": false,
+      "excluded_reasons": [
+        "X_ineligible"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "Very familiar.",
+      "generation_rank": 3,
+      "id": "c15-04-y-03",
+      "name": "batting helmet",
+      "pair_id": "c15-04-03",
+      "pos": "noun",
+      "rank": null,
+      "token_diff": 0,
+      "x_id": "c15-04",
+      "x_tokens": 3,
+      "y_tokens": 3
+    },
+    {
+      "aliases": [
+        "tennis racquet"
+      ],
+      "ambiguity": "Low; the sport is specified.",
+      "audit": {
+        "id": "c15-04-y-04",
+        "missing_aliases": [],
+        "reason": "The familiar noun is clearly and accurately defined, and the spelling variant is listed as an alias. It is distinct from a baseball bat and has the same part of speech as X.",
+        "verdict": "pass"
+      },
+      "category": "スポーツ用品",
+      "clarity": "Clear and easy to visualize.",
+      "concreteness": "Very high; a tangible object.",
+      "definition": "A tennis racket is a framed implement with strings used to hit a tennis ball.",
+      "dxy": 0.5740573406219482,
+      "eligible": false,
+      "excluded_reasons": [
+        "X_ineligible"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "Very familiar.",
+      "generation_rank": 4,
+      "id": "c15-04-y-04",
+      "name": "tennis racket",
+      "pair_id": "c15-04-04",
+      "pos": "noun",
+      "rank": null,
+      "token_diff": 0,
+      "x_id": "c15-04",
+      "x_tokens": 3,
+      "y_tokens": 3
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Low; its use in hockey is clear.",
+      "audit": {
+        "id": "c15-04-y-05",
+        "missing_aliases": [],
+        "reason": "The familiar noun is clearly defined; the mention of a puck or ball accommodates different kinds of hockey. It is distinct from a baseball bat and has the same part of speech as X.",
+        "verdict": "pass"
+      },
+      "category": "スポーツ用品",
+      "clarity": "Clear, though hockey types vary.",
+      "concreteness": "Very high; a tangible object.",
+      "definition": "A hockey stick is a long implement with a curved blade used to move a puck or ball.",
+      "dxy": 0.5393909215927124,
+      "eligible": false,
+      "excluded_reasons": [
+        "X_ineligible"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "Very familiar.",
+      "generation_rank": 5,
+      "id": "c15-04-y-05",
+      "name": "hockey stick",
+      "pair_id": "c15-04-05",
+      "pos": "noun",
+      "rank": null,
+      "token_diff": 0,
+      "x_id": "c15-04",
+      "x_tokens": 3,
+      "y_tokens": 3
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Low; its sporting use is clear.",
+      "audit": {
+        "id": "c15-04-y-06",
+        "missing_aliases": [],
+        "reason": "The familiar noun is clearly and accurately defined. It is distinct from a baseball bat and has the same part of speech as X.",
+        "verdict": "pass"
+      },
+      "category": "スポーツ用品",
+      "clarity": "Clear and concise.",
+      "concreteness": "Very high; a tangible object.",
+      "definition": "A golf club is an implement used to strike a golf ball toward a hole.",
+      "dxy": 0.6372471451759338,
+      "eligible": false,
+      "excluded_reasons": [
+        "X_ineligible"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "Very familiar.",
+      "generation_rank": 6,
+      "id": "c15-04-y-06",
+      "name": "golf club",
+      "pair_id": "c15-04-06",
+      "pos": "noun",
+      "rank": null,
+      "token_diff": 0,
+      "x_id": "c15-04",
+      "x_tokens": 3,
+      "y_tokens": 3
+    },
+    {
+      "aliases": [
+        "ping-pong bat",
+        "ping-pong paddle",
+        "table tennis bat"
+      ],
+      "ambiguity": "Low; the sport is specified.",
+      "audit": {
+        "id": "c15-04-y-07",
+        "missing_aliases": [
+          "table tennis bat",
+          "ping-pong bat"
+        ],
+        "reason": "The familiar noun is clearly and accurately defined, and a common alternate name is listed. It is distinct from a baseball bat and has the same part of speech as X.",
+        "verdict": "pass"
+      },
+      "category": "スポーツ用品",
+      "clarity": "Clear and easy to picture.",
+      "concreteness": "Very high; a tangible object.",
+      "definition": "A table tennis paddle is a small flat implement used to strike a table tennis ball.",
+      "dxy": 0.576701283454895,
+      "eligible": false,
+      "excluded_reasons": [
+        "X_ineligible"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "Familiar to many people.",
+      "generation_rank": 7,
+      "id": "c15-04-y-07",
+      "name": "table tennis paddle",
+      "pair_id": "c15-04-07",
+      "pos": "noun",
+      "rank": null,
+      "token_diff": 0,
+      "x_id": "c15-04",
+      "x_tokens": 3,
+      "y_tokens": 3
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Low; its use is clear.",
+      "audit": {
+        "id": "c15-04-y-08",
+        "missing_aliases": [],
+        "reason": "The familiar noun is clearly and accurately defined. It is distinct from a baseball bat and has the same part of speech as X.",
+        "verdict": "pass"
+      },
+      "category": "スポーツ用品",
+      "clarity": "Clear and specific.",
+      "concreteness": "Very high; a tangible object.",
+      "definition": "A canoe paddle is a long-handled blade used to propel a canoe through water.",
+      "dxy": 0.7313098311424255,
+      "eligible": false,
+      "excluded_reasons": [
+        "X_ineligible"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "Familiar to many people.",
+      "generation_rank": 8,
+      "id": "c15-04-y-08",
+      "name": "canoe paddle",
+      "pair_id": "c15-04-08",
+      "pos": "noun",
+      "rank": null,
+      "token_diff": 0,
+      "x_id": "c15-04",
+      "x_tokens": 3,
+      "y_tokens": 3
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Low; the object is clearly defined.",
+      "audit": {
+        "id": "c15-04-y-09",
+        "missing_aliases": [],
+        "reason": "The familiar noun is clearly and accurately defined. It is distinct from a baseball bat and has the same part of speech as X.",
+        "verdict": "pass"
+      },
+      "category": "スポーツ用品",
+      "clarity": "Clear and straightforward.",
+      "concreteness": "Very high; a tangible object.",
+      "definition": "An oar is a long pole with a flat blade used to propel a boat.",
+      "dxy": 0.7113962769508362,
+      "eligible": false,
+      "excluded_reasons": [
+        "X_ineligible"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "Very familiar.",
+      "generation_rank": 9,
+      "id": "c15-04-y-09",
+      "name": "oar",
+      "pair_id": "c15-04-09",
+      "pos": "noun",
+      "rank": null,
+      "token_diff": 1,
+      "x_id": "c15-04",
+      "x_tokens": 3,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Low; the common tool is meant.",
+      "audit": {
+        "id": "c15-04-y-10",
+        "missing_aliases": [],
+        "reason": "The familiar noun is clearly and accurately defined. It is distinct from a baseball bat and has the same part of speech as X.",
+        "verdict": "pass"
+      },
+      "category": "スポーツ用品",
+      "clarity": "Clear and concise.",
+      "concreteness": "Very high; a tangible object.",
+      "definition": "A hammer is a hand tool with a heavy head used for striking objects.",
+      "dxy": 0.5719916224479675,
+      "eligible": false,
+      "excluded_reasons": [
+        "X_ineligible",
+        "token_difference"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "Very familiar.",
+      "generation_rank": 10,
+      "id": "c15-04-y-10",
+      "name": "hammer",
+      "pair_id": "c15-04-10",
+      "pos": "noun",
+      "rank": null,
+      "token_diff": 2,
+      "x_id": "c15-04",
+      "x_tokens": 3,
+      "y_tokens": 1
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Low; the tool is clearly identified.",
+      "audit": {
+        "id": "c15-04-y-11",
+        "missing_aliases": [],
+        "reason": "The familiar noun is clearly and accurately defined. It is distinct from a baseball bat and has the same part of speech as X.",
+        "verdict": "pass"
+      },
+      "category": "スポーツ用品",
+      "clarity": "Clear, with a simple description.",
+      "concreteness": "Very high; a tangible object.",
+      "definition": "A mallet is a hammer with a large head, often made of wood or rubber.",
+      "dxy": 0.6220079660415649,
+      "eligible": false,
+      "excluded_reasons": [
+        "X_ineligible"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "Familiar to many people.",
+      "generation_rank": 11,
+      "id": "c15-04-y-11",
+      "name": "mallet",
+      "pair_id": "c15-04-11",
+      "pos": "noun",
+      "rank": null,
+      "token_diff": 1,
+      "x_id": "c15-04",
+      "x_tokens": 3,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Low; the common tool is meant.",
+      "audit": {
+        "id": "c15-04-y-12",
+        "missing_aliases": [],
+        "reason": "The familiar noun is clearly and accurately defined. It is distinct from a baseball bat and has the same part of speech as X.",
+        "verdict": "pass"
+      },
+      "category": "スポーツ用品",
+      "clarity": "Clear and easy to visualize.",
+      "concreteness": "Very high; a tangible object.",
+      "definition": "A shovel is a tool with a broad blade used for digging or moving loose material.",
+      "dxy": 0.6641333103179932,
+      "eligible": false,
+      "excluded_reasons": [
+        "X_ineligible"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "Very familiar.",
+      "generation_rank": 12,
+      "id": "c15-04-y-12",
+      "name": "shovel",
+      "pair_id": "c15-04-12",
+      "pos": "noun",
+      "rank": null,
+      "token_diff": 1,
+      "x_id": "c15-04",
+      "x_tokens": 3,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Low; the household object is meant.",
+      "audit": {
+        "id": "c15-04-y-13",
+        "missing_aliases": [],
+        "reason": "The familiar noun is clearly and accurately defined. It is distinct from a baseball bat and has the same part of speech as X.",
+        "verdict": "pass"
+      },
+      "category": "スポーツ用品",
+      "clarity": "Clear and familiar.",
+      "concreteness": "Very high; a tangible object.",
+      "definition": "A broom is a cleaning tool with bristles attached to a long handle.",
+      "dxy": 0.5908817052841187,
+      "eligible": false,
+      "excluded_reasons": [
+        "X_ineligible"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "Very familiar.",
+      "generation_rank": 13,
+      "id": "c15-04-y-13",
+      "name": "broom",
+      "pair_id": "c15-04-13",
+      "pos": "noun",
+      "rank": null,
+      "token_diff": 1,
+      "x_id": "c15-04",
+      "x_tokens": 3,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [
+        "parasol"
+      ],
+      "ambiguity": "Low; the common object is meant.",
+      "audit": {
+        "id": "c15-04-y-14",
+        "missing_aliases": [
+          "parasol"
+        ],
+        "reason": "The familiar noun is clearly defined; the description captures its common protective use. It is distinct from a baseball bat and has the same part of speech as X.",
+        "verdict": "pass"
+      },
+      "category": "スポーツ用品",
+      "clarity": "Clear and straightforward.",
+      "concreteness": "Very high; a tangible object.",
+      "definition": "An umbrella is a folding canopy held over a person for protection from rain or sun.",
+      "dxy": 0.6727643013000488,
+      "eligible": false,
+      "excluded_reasons": [
+        "X_ineligible"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "Very familiar.",
+      "generation_rank": 14,
+      "id": "c15-04-y-14",
+      "name": "umbrella",
+      "pair_id": "c15-04-14",
+      "pos": "noun",
+      "rank": null,
+      "token_diff": 1,
+      "x_id": "c15-04",
+      "x_tokens": 3,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [
+        "electric torch",
+        "torch"
+      ],
+      "ambiguity": "Low; the portable light is meant.",
+      "audit": {
+        "id": "c15-04-y-15",
+        "missing_aliases": [
+          "electric torch"
+        ],
+        "reason": "The familiar noun is clearly and accurately defined, and a common regional alternate name is listed. It is distinct from a baseball bat and has the same part of speech as X.",
+        "verdict": "pass"
+      },
+      "category": "スポーツ用品",
+      "clarity": "Clear and concise.",
+      "concreteness": "Very high; a tangible object.",
+      "definition": "A flashlight is a portable electric light powered by batteries.",
+      "dxy": 0.66216641664505,
+      "eligible": false,
+      "excluded_reasons": [
+        "X_ineligible"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "Very familiar.",
+      "generation_rank": 15,
+      "id": "c15-04-y-15",
+      "name": "flashlight",
+      "pair_id": "c15-04-15",
+      "pos": "noun",
+      "rank": null,
+      "token_diff": 1,
+      "x_id": "c15-04",
+      "x_tokens": 3,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [
+        "fishing pole"
+      ],
+      "ambiguity": "Low; its purpose is clear.",
+      "audit": {
+        "id": "c15-04-y-16",
+        "missing_aliases": [],
+        "reason": "The familiar noun is clearly and accurately defined, and a common alternate name is listed. It is distinct from a baseball bat and has the same part of speech as X.",
+        "verdict": "pass"
+      },
+      "category": "スポーツ用品",
+      "clarity": "Clear and specific.",
+      "concreteness": "Very high; a tangible object.",
+      "definition": "A fishing rod is a long flexible pole used with a line to catch fish.",
+      "dxy": 0.644377589225769,
+      "eligible": false,
+      "excluded_reasons": [
+        "X_ineligible"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "Very familiar.",
+      "generation_rank": 16,
+      "id": "c15-04-y-16",
+      "name": "fishing rod",
+      "pair_id": "c15-04-16",
+      "pos": "noun",
+      "rank": null,
+      "token_diff": 0,
+      "x_id": "c15-04",
+      "x_tokens": 3,
+      "y_tokens": 3
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Moderate; the word can also refer to a food item.",
+      "audit": {
+        "id": "c15-04-y-17",
+        "missing_aliases": [],
+        "reason": "The familiar noun has another common meaning, but the definition clearly identifies the musical instrument sense and is accurate. It is distinct from a baseball bat and has the same part of speech as X.",
+        "verdict": "pass"
+      },
+      "category": "スポーツ用品",
+      "clarity": "Clear when its musical meaning is specified.",
+      "concreteness": "Very high; a tangible object.",
+      "definition": "A drumstick is a slender stick used to strike a drum.",
+      "dxy": 0.6315531730651855,
+      "eligible": false,
+      "excluded_reasons": [
+        "X_ineligible"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "Very familiar.",
+      "generation_rank": 17,
+      "id": "c15-04-y-17",
+      "name": "drumstick",
+      "pair_id": "c15-04-17",
+      "pos": "noun",
+      "rank": null,
+      "token_diff": 0,
+      "x_id": "c15-04",
+      "x_tokens": 3,
+      "y_tokens": 3
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Low; the kitchen tool is meant.",
+      "audit": {
+        "id": "c15-04-y-18",
+        "missing_aliases": [],
+        "reason": "The familiar noun is clearly and accurately defined. It is distinct from a baseball bat and has the same part of speech as X.",
+        "verdict": "pass"
+      },
+      "category": "スポーツ用品",
+      "clarity": "Clear and easy to picture.",
+      "concreteness": "Very high; a tangible object.",
+      "definition": "A rolling pin is a cylindrical kitchen tool used to flatten dough.",
+      "dxy": 0.7636169791221619,
+      "eligible": false,
+      "excluded_reasons": [
+        "X_ineligible"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "Very familiar.",
+      "generation_rank": 18,
+      "id": "c15-04-y-18",
+      "name": "rolling pin",
+      "pair_id": "c15-04-18",
+      "pos": "noun",
+      "rank": null,
+      "token_diff": 1,
+      "x_id": "c15-04",
+      "x_tokens": 3,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [
+        "cane",
+        "walking stick"
+      ],
+      "ambiguity": "Low; its use for support is clear.",
+      "audit": {
+        "id": "c15-04-y-19",
+        "missing_aliases": [
+          "walking stick"
+        ],
+        "reason": "The familiar noun is clearly and accurately defined, and a common shorter alternate name is listed. It is distinct from a baseball bat and has the same part of speech as X.",
+        "verdict": "pass"
+      },
+      "category": "スポーツ用品",
+      "clarity": "Clear and direct.",
+      "concreteness": "Very high; a tangible object.",
+      "definition": "A walking cane is a stick used to support a person while walking.",
+      "dxy": 0.7184067964553833,
+      "eligible": false,
+      "excluded_reasons": [
+        "X_ineligible"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "Very familiar.",
+      "generation_rank": 19,
+      "id": "c15-04-y-19",
+      "name": "walking cane",
+      "pair_id": "c15-04-19",
+      "pos": "noun",
+      "rank": null,
+      "token_diff": 1,
+      "x_id": "c15-04",
+      "x_tokens": 3,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [
+        "pry bar",
+        "wrecking bar"
+      ],
+      "ambiguity": "Low; the hand tool is meant.",
+      "audit": {
+        "id": "c15-04-y-20",
+        "missing_aliases": [
+          "wrecking bar"
+        ],
+        "reason": "The familiar noun is clearly and accurately defined, and a common alternate name is listed. It is distinct from a baseball bat and has the same part of speech as X.",
+        "verdict": "pass"
+      },
+      "category": "スポーツ用品",
+      "clarity": "Clear and specific.",
+      "concreteness": "Very high; a tangible object.",
+      "definition": "A crowbar is a metal bar with a flattened end used for prying objects apart.",
+      "dxy": 0.5949526429176331,
+      "eligible": false,
+      "excluded_reasons": [
+        "X_ineligible"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "Familiar to many people.",
+      "generation_rank": 20,
+      "id": "c15-04-y-20",
+      "name": "crowbar",
+      "pair_id": "c15-04-20",
+      "pos": "noun",
+      "rank": null,
+      "token_diff": 1,
+      "x_id": "c15-04",
+      "x_tokens": 3,
+      "y_tokens": 2
+    }
+  ]
+}
