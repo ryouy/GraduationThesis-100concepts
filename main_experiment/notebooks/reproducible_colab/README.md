@@ -11,49 +11,40 @@
 - **旧5カテゴリrunのデータと新20カテゴリrunを混在させません。** 新規run例は `v0100-colab-c20x5-001` です。旧runは保管したままにします。
 - 200件は生成・順位付けする**X候補数**です。100件は正式採択する**ペア数の上限**です。
 
-## 推奨構成（8冊）
+## 推奨ノートブック（01〜08の8冊）
 
-| 実行順 | ノートブック | 工程・注意点 |
+| ノートブック | 内容 | 旧工程 |
 |---|---|---|
-| 1 | [01_02.ipynb](01_02.ipynb) | 01・02 概念候補・Probe文（実装コード内蔵版） |
-| 2 | [03_04.ipynb](03_04.ipynb) | 03・04 Hidden State抽出・Probe学習。GPU/CPU切替を確認 |
-| 3 | [05_前半.ipynb](05_前半.ipynb) | 05前半 概念引継ぎ（06へのhandoff） |
-| 4 | [06_07.ipynb](06_07.ipynb) | 06・07 Cue生成・選定 |
-| 5 | [05_後半.ipynb](05_後半.ipynb) | 05後半 独立確認・BH補正・正式採択。07の保存済みrun必須 |
-| 6 | [08_09.ipynb](08_09.ipynb) | 08・09 本実験Hidden State・Probe/Logit Lens |
-| 7 | [10_11.ipynb](10_11.ipynb) | 10・11 回答生成・AI/人手評価。10完了後に11を実行 |
-| 8 | [12.ipynb](12.ipynb) | 12 統計解析・図表生成 |
+| [01](01.ipynb) | 概念候補・Probe文 | 旧01・02 |
+| [02](02.ipynb) | Probe Hidden State・学習 | 旧03・04 |
+| [03](03.ipynb) | 概念引継ぎ | 旧05前半 |
+| [04](04.ipynb) | Cue生成・選定 | 旧06・07 |
+| [05](05.ipynb) | 独立確認・BH補正・採択 | 旧05後半 |
+| [06](06.ipynb) | 本実験Hidden State・Lens | 旧08・09 |
+| [07](07.ipynb) | 回答生成・評価 | 旧10・11 |
+| [08](08.ipynb) | 統計解析 | 旧12 |
 
-**正式な実行順：01・02 → 03・04 → 05前半 → 06・07 → 05後半 → 08・09 → 10・11 → 12**。
+**実行順：01 → 02 → 03 → 04 → 05 → 06 → 07 → 08**。
 
-工程番号は維持しています。05後半が07の結果を必要とするため、05を前後に分割しています。旧ノートブックは進行中runの互換性を保つため残しており、現在動作中の01・02や保存済みrunには触れていません。
+- **ノートブック番号は実行順、旧工程番号は研究データの内部識別子**です。保存済みrunのstep_idやデータ形式を改番しません。
+- 01は旧01→02を固定順で実行します。工程選択ドロップダウンは削除しました。処理途中で停止した際は同じrunのチェックポイントを使って再開します。
+- 02・04・06・07は複数工程の統合版です。段階ごとに入力runやGPU/CPUを確認して実行します。
+- **内部ソースの長いセルと準備処理はColabで初期折りたたみ**。実行結果は表示され、必要な際にコードを展開できます。設定フォームは表示したままです。
+- データ永続化はGitHub、Colab一時領域で計算します。Google Driveは使いません。
+- 現時点ではGPU/APIを含む新8冊の通し実行検証は未実施です。
 
-- Drive不使用。Colab一時領域とGitHubチェックポイントを使用します。
-- 01_02は固定ソースをノートブックのコードセル内に収録。03_04以降の一部には既存の外部Python実装への依存が残り、全冊の自己完結化は未完了です。
-- 統合版は構造上の統合であり、Colabでの全工程通し実行・API書込みの動作確認は未実施です。
+## 工程間の入力と出力
 
-## 実行順と、次のノートブックへ渡す値
-
-**推奨は [05前半](05_前半.ipynb) → [06_07](06_07.ipynb) → [05後半](05_後半.ipynb) です。** 05後半は07の凍結成果物が必要です。
-
-各ノートブックが保存した **run ID**（と必要ならコミットSHA）を、次のノートブックの設定フォームへ貼り付けます。空欄の項目は上流の出力で、貼らないと停止します（既存の旧実験runを誤って読まないため、初期値を空にしています）。
-
-| 工程 | ノートブック | 環境 | 受け取る値（設定フォーム） | 次へ渡す値 |
-|---|---|---|---|---|
-| 01・02 | [概念候補・Probe説明文](01_02_concept_and_probe_texts.ipynb) | CPU+API | `STEP`（01→02の順に切替）、`RUN_ID`（共通） | `RUN_ID` |
-| 03 | [Hidden State](03_probe_hidden_states.ipynb) | GPU | `SOURCE_RUN_02` | GPU run / commit |
-| 04 | [Probe学習](04_probe_training.ipynb) | CPU | `SOURCE_RUN_02`、`GPU_RUN`、`GPU_COMMIT` | CPU run / commit |
-| 05a | [概念選定・06への引継ぎ](05a_concept_handoff.ipynb) | CPU | `CPU_RUN`、`CPU_COMMIT` | 05のrun / commit / handoff key / SHA256 |
-| 06 | [Cue生成・エクスポート](06_cue_generation_export.ipynb) | CPU+API | `SOURCE_RUN_05`、`SOURCE_COMMIT_05`、`SOURCE_KEY_05`、`SOURCE_SHA256_05` | `EXPORT_RUN` |
-| 07 | [Cue選定](07_cue_selection.ipynb) | CPU | `SOURCE_RUN`（06の `EXPORT_RUN`） | `OUTPUT_RUN` |
-| 05b | [独立確認・BH補正・正式採択](05b_concept_confirmation.ipynb) | CPU+GPU+API | `CPU_RUN`、`CPU_COMMIT`、`SEVEN_RUN`（07の `OUTPUT_RUN`） | 採択ペア（08以降へ） |
-| 08 | [本実験Hidden State](08_main_hidden_states.ipynb) | GPU | `source_run`（07の `OUTPUT_RUN`） | `run_id` |
-| 09 | [Probe / Logit Lens](09_probe_logit_lens.ipynb) | GPU | `source08`、`probe_run`（04のCPU run） | `run_id` |
-| 10 | [回答生成](10_response_generation.ipynb) | GPU | `source08`、`source09` | `run_id` |
-| 11 | [回答評価](11_response_evaluation.ipynb) | CPU+API | `source10`、`source07` | `run_id` |
-| 12 | [統計解析](12_statistical_analysis.ipynb) | CPU | `source09`、`source10`、（保存時）`save_to_github` | 図表・CSV（GitHubの `main_experiment/runs/<analysis_id>/` に保存可） |
-
-**実行順は 01 → 02 → 03 → 04 → 05a → 06 → 07 → 05b → 08 → … → 12 です。** 05aと05bは同一ノートブック内の独立した節です。05bは07の凍結結果が必要なため、06・07の完了後に実行します。統合ノートブック内の工程は依存順に実行します。
+| 冊 | 内部工程 | 入力・受渡し |
+|---|---|---|
+| 01 | 旧01・02 | 同一RUN_IDで順に実行 → 02へSOURCE_RUN_02 |
+| 02 | 旧03・04 | 03のGPU run/commitを04で使用 → CPU_RUN/CPU_COMMIT |
+| 03 | 旧05a | CPU_RUN/CPU_COMMIT → SOURCE_RUN_05とhandoff情報 |
+| 04 | 旧06・07 | 06のEXPORT_RUNを07で選定 → 07 OUTPUT_RUN |
+| 05 | 旧05b | CPU_RUN/CPU_COMMIT、07 OUTPUT_RUN → 採択ペア |
+| 06 | 旧08・09 | 採択後の07成果物、04 Probe run → 08/09 run |
+| 07 | 旧10・11 | 08/09入力と10の回答 → 11評価run |
+| 08 | 旧12 | 09/10成果物 → 図表・統計結果 |
 
 ## 保存・再開の運用
 
