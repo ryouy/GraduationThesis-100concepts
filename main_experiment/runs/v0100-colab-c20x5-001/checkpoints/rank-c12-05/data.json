@@ -1,0 +1,679 @@
+{
+  "models": {
+    "api": {
+      "model": "gpt-6-luna",
+      "reasoning_effort": "medium",
+      "temperature": null
+    },
+    "embedding": {
+      "id": "sentence-transformers/all-mpnet-base-v2",
+      "revision": "e8c3b32edf5434bc2275fc9bab85f82640a19130"
+    },
+    "models": {
+      "0.5B": {
+        "hidden_size": 896,
+        "id": "Qwen/Qwen2.5-0.5B-Instruct",
+        "layers": 24,
+        "revision": "7ae557604adf67be50417f59c2c2f167def9a775"
+      },
+      "1.5B": {
+        "id": "Qwen/Qwen2.5-1.5B-Instruct",
+        "revision": null
+      },
+      "3B": {
+        "id": "Qwen/Qwen2.5-3B-Instruct",
+        "revision": null
+      },
+      "7B": {
+        "id": "Qwen/Qwen2.5-7B-Instruct",
+        "revision": null
+      }
+    },
+    "primary": "0.5B"
+  },
+  "x": {
+    "aliases": [
+      "rubber"
+    ],
+    "ambiguity": "Low; the meaning is clear in stationery contexts.",
+    "audit": {
+      "id": "c12-05",
+      "missing_aliases": [],
+      "reason": "The definition accurately describes the familiar stationery meaning of the noun. “Rubber” is a regional alternate name; no obvious alternate name is missing.",
+      "verdict": "pass"
+    },
+    "category": "文房具",
+    "clarity": "Clear everyday meaning.",
+    "concreteness": "Highly tangible.",
+    "definition": "An eraser is an object used to remove pencil marks from paper.",
+    "excluded_reasons": [],
+    "familiarity": "Very familiar.",
+    "generation_rank": 5,
+    "id": "c12-05",
+    "name": "eraser",
+    "pos": "noun"
+  },
+  "y_candidates": [
+    {
+      "aliases": [],
+      "ambiguity": "Low; the common writing tool is clear.",
+      "audit": {
+        "id": "c12-05-y-01",
+        "missing_aliases": [],
+        "reason": "The definition accurately describes the familiar graphite pencil. It is a clear noun and is not a synonym, alias, direct hypernym, or direct hyponym of eraser.",
+        "verdict": "pass"
+      },
+      "category": "文房具",
+      "clarity": "Clear everyday meaning.",
+      "concreteness": "Highly tangible.",
+      "definition": "A pencil is a writing tool with a graphite core inside a wooden or plastic casing.",
+      "dxy": 0.4258934259414673,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Very familiar.",
+      "generation_rank": 1,
+      "id": "c12-05-y-01",
+      "name": "pencil",
+      "pair_id": "c12-05-01",
+      "pos": "noun",
+      "rank": 16,
+      "token_diff": 0,
+      "x_id": "c12-05",
+      "x_tokens": 2,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [
+        "rule"
+      ],
+      "ambiguity": "Low; the measuring tool is clear.",
+      "audit": {
+        "id": "c12-05-y-02",
+        "missing_aliases": [
+          "rule"
+        ],
+        "reason": "The definition accurately describes the familiar measuring tool. It is a clear noun and is not a synonym, alias, direct hypernym, or direct hyponym of eraser.",
+        "verdict": "pass"
+      },
+      "category": "文房具",
+      "clarity": "Clear everyday meaning.",
+      "concreteness": "Highly tangible.",
+      "definition": "A ruler is a straight-edged tool marked with units for measuring length.",
+      "dxy": 0.6464014649391174,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": true,
+      "familiarity": "Very familiar.",
+      "generation_rank": 2,
+      "id": "c12-05-y-02",
+      "name": "ruler",
+      "pair_id": "c12-05-02",
+      "pos": "noun",
+      "rank": 4,
+      "token_diff": 0,
+      "x_id": "c12-05",
+      "x_tokens": 2,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [
+        "exercise book"
+      ],
+      "ambiguity": "Low; the paper item is clear.",
+      "audit": {
+        "id": "c12-05-y-03",
+        "missing_aliases": [
+          "exercise book"
+        ],
+        "reason": "The definition accurately describes a familiar bound set of pages. It is a clear noun and is not a synonym, alias, direct hypernym, or direct hyponym of eraser.",
+        "verdict": "pass"
+      },
+      "category": "文房具",
+      "clarity": "Clear everyday meaning.",
+      "concreteness": "Highly tangible.",
+      "definition": "A notebook is a set of pages bound together for writing or drawing.",
+      "dxy": 0.6395196914672852,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": true,
+      "familiarity": "Very familiar.",
+      "generation_rank": 3,
+      "id": "c12-05-y-03",
+      "name": "notebook",
+      "pair_id": "c12-05-03",
+      "pos": "noun",
+      "rank": 5,
+      "token_diff": 0,
+      "x_id": "c12-05",
+      "x_tokens": 2,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [
+        "paperclip"
+      ],
+      "ambiguity": "Low; the stationery item is clear.",
+      "audit": {
+        "id": "c12-05-y-04",
+        "missing_aliases": [
+          "paperclip"
+        ],
+        "reason": "The definition accurately describes the familiar wire stationery item. It is a clear noun and is not a synonym, alias, direct hypernym, or direct hyponym of eraser.",
+        "verdict": "pass"
+      },
+      "category": "文房具",
+      "clarity": "Clear everyday meaning.",
+      "concreteness": "Highly tangible.",
+      "definition": "A paper clip is a bent piece of wire used to hold sheets of paper together.",
+      "dxy": 0.6139006018638611,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Very familiar.",
+      "generation_rank": 4,
+      "id": "c12-05-y-04",
+      "name": "paper clip",
+      "pair_id": "c12-05-04",
+      "pos": "noun",
+      "rank": 6,
+      "token_diff": 0,
+      "x_id": "c12-05",
+      "x_tokens": 2,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Low; the office tool is clear.",
+      "audit": {
+        "id": "c12-05-y-05",
+        "missing_aliases": [],
+        "reason": "The definition accurately describes the familiar paper-fastening device. It is a clear noun and is not a synonym, alias, direct hypernym, or direct hyponym of eraser.",
+        "verdict": "pass"
+      },
+      "category": "文房具",
+      "clarity": "Clear everyday meaning.",
+      "concreteness": "Highly tangible.",
+      "definition": "A stapler is a device that fastens sheets of paper with metal staples.",
+      "dxy": 0.5516377687454224,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Very familiar.",
+      "generation_rank": 5,
+      "id": "c12-05-y-05",
+      "name": "stapler",
+      "pair_id": "c12-05-05",
+      "pos": "noun",
+      "rank": 17,
+      "token_diff": 1,
+      "x_id": "c12-05",
+      "x_tokens": 2,
+      "y_tokens": 3
+    },
+    {
+      "aliases": [
+        "felt-tip pen",
+        "marker pen"
+      ],
+      "ambiguity": "Low; the writing tool is clear.",
+      "audit": {
+        "id": "c12-05-y-06",
+        "missing_aliases": [
+          "marker pen"
+        ],
+        "reason": "The definition accurately describes a familiar broad-tipped writing or drawing pen. It is a clear noun and is not a synonym, alias, direct hypernym, or direct hyponym of eraser.",
+        "verdict": "pass"
+      },
+      "category": "文房具",
+      "clarity": "Clear everyday meaning.",
+      "concreteness": "Highly tangible.",
+      "definition": "A marker is a pen with a broad, ink-filled tip used for writing or drawing.",
+      "dxy": 0.40997910499572754,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Very familiar.",
+      "generation_rank": 6,
+      "id": "c12-05-y-06",
+      "name": "marker",
+      "pair_id": "c12-05-06",
+      "pos": "noun",
+      "rank": 20,
+      "token_diff": 1,
+      "x_id": "c12-05",
+      "x_tokens": 2,
+      "y_tokens": 1
+    },
+    {
+      "aliases": [
+        "wax crayon"
+      ],
+      "ambiguity": "Low; the coloring tool is clear.",
+      "audit": {
+        "id": "c12-05-y-07",
+        "missing_aliases": [
+          "wax crayon"
+        ],
+        "reason": "The definition accurately describes the familiar wax coloring stick. It is a clear noun and is not a synonym, alias, direct hypernym, or direct hyponym of eraser.",
+        "verdict": "pass"
+      },
+      "category": "文房具",
+      "clarity": "Clear everyday meaning.",
+      "concreteness": "Highly tangible.",
+      "definition": "A crayon is a stick of colored wax used for drawing or coloring.",
+      "dxy": 0.5455747842788696,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Very familiar.",
+      "generation_rank": 7,
+      "id": "c12-05-y-07",
+      "name": "crayon",
+      "pair_id": "c12-05-07",
+      "pos": "noun",
+      "rank": 18,
+      "token_diff": 1,
+      "x_id": "c12-05",
+      "x_tokens": 2,
+      "y_tokens": 3
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Low; the cutting tool is clear.",
+      "audit": {
+        "id": "c12-05-y-08",
+        "missing_aliases": [],
+        "reason": "The definition accurately describes the familiar two-bladed cutting tool. It is a clear noun and is not a synonym, alias, direct hypernym, or direct hyponym of eraser.",
+        "verdict": "pass"
+      },
+      "category": "文房具",
+      "clarity": "Clear everyday meaning.",
+      "concreteness": "Highly tangible.",
+      "definition": "Scissors are a cutting tool made of two blades joined at a pivot.",
+      "dxy": 0.7167816758155823,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": true,
+      "familiarity": "Very familiar.",
+      "generation_rank": 8,
+      "id": "c12-05-y-08",
+      "name": "scissors",
+      "pair_id": "c12-05-08",
+      "pos": "noun",
+      "rank": 1,
+      "token_diff": 0,
+      "x_id": "c12-05",
+      "x_tokens": 2,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Low; the stationery adhesive is clear.",
+      "audit": {
+        "id": "c12-05-y-09",
+        "missing_aliases": [],
+        "reason": "The definition accurately describes a familiar solid adhesive in a tube. It is a clear noun and is not a synonym, alias, direct hypernym, or direct hyponym of eraser.",
+        "verdict": "pass"
+      },
+      "category": "文房具",
+      "clarity": "Clear everyday meaning.",
+      "concreteness": "Highly tangible.",
+      "definition": "A glue stick is a tube of solid adhesive used to attach paper and other materials.",
+      "dxy": 0.6278596520423889,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Very familiar.",
+      "generation_rank": 9,
+      "id": "c12-05-y-09",
+      "name": "glue stick",
+      "pair_id": "c12-05-09",
+      "pos": "noun",
+      "rank": 12,
+      "token_diff": 1,
+      "x_id": "c12-05",
+      "x_tokens": 2,
+      "y_tokens": 3
+    },
+    {
+      "aliases": [
+        "white-out tape"
+      ],
+      "ambiguity": "Low; the writing-correction product is clear.",
+      "audit": {
+        "id": "c12-05-y-10",
+        "missing_aliases": [
+          "white-out tape"
+        ],
+        "reason": "The definition accurately describes the familiar product used to cover writing. It is a clear noun and is not a synonym, alias, direct hypernym, or direct hyponym of eraser.",
+        "verdict": "pass"
+      },
+      "category": "文房具",
+      "clarity": "Clear everyday meaning.",
+      "concreteness": "Highly tangible.",
+      "definition": "Correction tape is a strip of opaque material applied over writing to cover it.",
+      "dxy": 0.5366365313529968,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Familiar.",
+      "generation_rank": 10,
+      "id": "c12-05-y-10",
+      "name": "correction tape",
+      "pair_id": "c12-05-10",
+      "pos": "noun",
+      "rank": 19,
+      "token_diff": 1,
+      "x_id": "c12-05",
+      "x_tokens": 2,
+      "y_tokens": 3
+    },
+    {
+      "aliases": [
+        "highlighter pen",
+        "highlighting pen"
+      ],
+      "ambiguity": "Low; the stationery tool is clear.",
+      "audit": {
+        "id": "c12-05-y-11",
+        "missing_aliases": [
+          "highlighter pen",
+          "highlighting pen"
+        ],
+        "reason": "The definition accurately describes a familiar pen used to mark text. It is a clear noun and is not a synonym, alias, direct hypernym, or direct hyponym of eraser.",
+        "verdict": "pass"
+      },
+      "category": "文房具",
+      "clarity": "Clear everyday meaning.",
+      "concreteness": "Highly tangible.",
+      "definition": "A highlighter is a brightly colored pen used to mark important passages.",
+      "dxy": 0.46589839458465576,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Very familiar.",
+      "generation_rank": 11,
+      "id": "c12-05-y-11",
+      "name": "highlighter",
+      "pair_id": "c12-05-11",
+      "pos": "noun",
+      "rank": 15,
+      "token_diff": 0,
+      "x_id": "c12-05",
+      "x_tokens": 2,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Low; the paper container is clear.",
+      "audit": {
+        "id": "c12-05-y-12",
+        "missing_aliases": [],
+        "reason": "The definition accurately describes the familiar paper container for sending documents. It is a clear noun and is not a synonym, alias, direct hypernym, or direct hyponym of eraser.",
+        "verdict": "pass"
+      },
+      "category": "文房具",
+      "clarity": "Clear everyday meaning.",
+      "concreteness": "Highly tangible.",
+      "definition": "An envelope is a flat paper container used for sending a letter or document.",
+      "dxy": 0.6788811087608337,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": true,
+      "familiarity": "Very familiar.",
+      "generation_rank": 12,
+      "id": "c12-05-y-12",
+      "name": "envelope",
+      "pair_id": "c12-05-12",
+      "pos": "noun",
+      "rank": 2,
+      "token_diff": 0,
+      "x_id": "c12-05",
+      "x_tokens": 2,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Low; the calculation device is clear.",
+      "audit": {
+        "id": "c12-05-y-13",
+        "missing_aliases": [],
+        "reason": "The definition accurately describes the familiar calculation device. It is a clear noun and is not a synonym, alias, direct hypernym, or direct hyponym of eraser.",
+        "verdict": "pass"
+      },
+      "category": "文房具",
+      "clarity": "Clear everyday meaning.",
+      "concreteness": "Highly tangible.",
+      "definition": "A calculator is a device used to perform mathematical calculations.",
+      "dxy": 0.6942036151885986,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Very familiar.",
+      "generation_rank": 13,
+      "id": "c12-05-y-13",
+      "name": "calculator",
+      "pair_id": "c12-05-13",
+      "pos": "noun",
+      "rank": 10,
+      "token_diff": 1,
+      "x_id": "c12-05",
+      "x_tokens": 2,
+      "y_tokens": 1
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Low; the furniture item is clear.",
+      "audit": {
+        "id": "c12-05-y-14",
+        "missing_aliases": [],
+        "reason": "The definition accurately describes the familiar work or writing furniture. It is a clear noun and is not a synonym, alias, direct hypernym, or direct hyponym of eraser.",
+        "verdict": "pass"
+      },
+      "category": "文房具",
+      "clarity": "Clear everyday meaning.",
+      "concreteness": "Highly tangible.",
+      "definition": "A desk is a piece of furniture with a flat surface used for working or writing.",
+      "dxy": 0.714811384677887,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Very familiar.",
+      "generation_rank": 14,
+      "id": "c12-05-y-14",
+      "name": "desk",
+      "pair_id": "c12-05-14",
+      "pos": "noun",
+      "rank": 9,
+      "token_diff": 1,
+      "x_id": "c12-05",
+      "x_tokens": 2,
+      "y_tokens": 1
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Low; the common sheet material is clear.",
+      "audit": {
+        "id": "c12-05-y-15",
+        "missing_aliases": [],
+        "reason": "The definition accurately describes familiar paper and its common uses. It is a clear noun and is not a synonym, alias, direct hypernym, or direct hyponym of eraser.",
+        "verdict": "pass"
+      },
+      "category": "文房具",
+      "clarity": "Clear everyday meaning.",
+      "concreteness": "Highly tangible.",
+      "definition": "Paper is a thin material made from plant fibers and used for writing or printing.",
+      "dxy": 0.6279512047767639,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Very familiar.",
+      "generation_rank": 15,
+      "id": "c12-05-y-15",
+      "name": "paper",
+      "pair_id": "c12-05-15",
+      "pos": "noun",
+      "rank": 11,
+      "token_diff": 1,
+      "x_id": "c12-05",
+      "x_tokens": 2,
+      "y_tokens": 1
+    },
+    {
+      "aliases": [
+        "adhesive tape",
+        "sticky tape"
+      ],
+      "ambiguity": "Moderate; the word can refer to several kinds of strip material.",
+      "audit": {
+        "id": "c12-05-y-16",
+        "missing_aliases": [
+          "adhesive tape",
+          "sticky tape"
+        ],
+        "reason": "The definition accurately describes tape broadly; the word has multiple material types, but the stated use is clear. It is a noun and is not a synonym, alias, direct hypernym, or direct hyponym of eraser.",
+        "verdict": "pass"
+      },
+      "category": "文房具",
+      "clarity": "Clear in ordinary household and stationery contexts.",
+      "concreteness": "Highly tangible.",
+      "definition": "Tape is a narrow strip of material used to fasten or cover objects.",
+      "dxy": 0.6135450005531311,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Very familiar.",
+      "generation_rank": 16,
+      "id": "c12-05-y-16",
+      "name": "tape",
+      "pair_id": "c12-05-16",
+      "pos": "noun",
+      "rank": 13,
+      "token_diff": 1,
+      "x_id": "c12-05",
+      "x_tokens": 2,
+      "y_tokens": 1
+    },
+    {
+      "aliases": [
+        "paint brush"
+      ],
+      "ambiguity": "Low; the painting tool is clear.",
+      "audit": {
+        "id": "c12-05-y-17",
+        "missing_aliases": [
+          "paint brush"
+        ],
+        "reason": "The definition accurately describes the familiar bristled paint-applying tool. It is a clear noun and is not a synonym, alias, direct hypernym, or direct hyponym of eraser.",
+        "verdict": "pass"
+      },
+      "category": "文房具",
+      "clarity": "Clear everyday meaning.",
+      "concreteness": "Highly tangible.",
+      "definition": "A paintbrush is a tool with bristles used to apply paint to a surface.",
+      "dxy": 0.5386210680007935,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Very familiar.",
+      "generation_rank": 17,
+      "id": "c12-05-y-17",
+      "name": "paintbrush",
+      "pair_id": "c12-05-17",
+      "pos": "noun",
+      "rank": 14,
+      "token_diff": 0,
+      "x_id": "c12-05",
+      "x_tokens": 2,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Low; the absorbent cleaning material is clear.",
+      "audit": {
+        "id": "c12-05-y-18",
+        "missing_aliases": [],
+        "reason": "The definition accurately describes a familiar porous cleaning material. It is a clear noun and is not a synonym, alias, direct hypernym, or direct hyponym of eraser.",
+        "verdict": "pass"
+      },
+      "category": "文房具",
+      "clarity": "Clear everyday meaning.",
+      "concreteness": "Highly tangible.",
+      "definition": "A sponge is a soft, porous material that absorbs liquid and is used for cleaning.",
+      "dxy": 0.6594231128692627,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": true,
+      "familiarity": "Very familiar.",
+      "generation_rank": 18,
+      "id": "c12-05-y-18",
+      "name": "sponge",
+      "pair_id": "c12-05-18",
+      "pos": "noun",
+      "rank": 3,
+      "token_diff": 0,
+      "x_id": "c12-05",
+      "x_tokens": 2,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Low; the cleansing product is clear.",
+      "audit": {
+        "id": "c12-05-y-19",
+        "missing_aliases": [],
+        "reason": "The definition accurately describes the familiar cleansing substance and its common use. It is a clear noun and is not a synonym, alias, direct hypernym, or direct hyponym of eraser.",
+        "verdict": "pass"
+      },
+      "category": "文房具",
+      "clarity": "Clear everyday meaning.",
+      "concreteness": "Highly tangible.",
+      "definition": "Soap is a cleansing substance used with water to wash skin or objects.",
+      "dxy": 0.7731322050094604,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Very familiar.",
+      "generation_rank": 19,
+      "id": "c12-05-y-19",
+      "name": "soap",
+      "pair_id": "c12-05-19",
+      "pos": "noun",
+      "rank": 8,
+      "token_diff": 1,
+      "x_id": "c12-05",
+      "x_tokens": 2,
+      "y_tokens": 1
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Low; the date-keeping tool is clear.",
+      "audit": {
+        "id": "c12-05-y-20",
+        "missing_aliases": [],
+        "reason": "The definition accurately describes a familiar calendar chart or system. It is a clear noun and is not a synonym, alias, direct hypernym, or direct hyponym of eraser.",
+        "verdict": "pass"
+      },
+      "category": "文房具",
+      "clarity": "Clear everyday meaning.",
+      "concreteness": "Tangible or digital.",
+      "definition": "A calendar is a chart or system that shows the days, weeks, and months of a year.",
+      "dxy": 0.9067114591598511,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Very familiar.",
+      "generation_rank": 20,
+      "id": "c12-05-y-20",
+      "name": "calendar",
+      "pair_id": "c12-05-20",
+      "pos": "noun",
+      "rank": 7,
+      "token_diff": 1,
+      "x_id": "c12-05",
+      "x_tokens": 2,
+      "y_tokens": 1
+    }
+  ]
+}

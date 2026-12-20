@@ -1,0 +1,708 @@
+{
+  "models": {
+    "api": {
+      "model": "gpt-6-luna",
+      "reasoning_effort": "medium",
+      "temperature": null
+    },
+    "embedding": {
+      "id": "sentence-transformers/all-mpnet-base-v2",
+      "revision": "e8c3b32edf5434bc2275fc9bab85f82640a19130"
+    },
+    "models": {
+      "0.5B": {
+        "hidden_size": 896,
+        "id": "Qwen/Qwen2.5-0.5B-Instruct",
+        "layers": 24,
+        "revision": "7ae557604adf67be50417f59c2c2f167def9a775"
+      },
+      "1.5B": {
+        "id": "Qwen/Qwen2.5-1.5B-Instruct",
+        "revision": null
+      },
+      "3B": {
+        "id": "Qwen/Qwen2.5-3B-Instruct",
+        "revision": null
+      },
+      "7B": {
+        "id": "Qwen/Qwen2.5-7B-Instruct",
+        "revision": null
+      }
+    },
+    "primary": "0.5B"
+  },
+  "x": {
+    "aliases": [
+      "lead pencil"
+    ],
+    "ambiguity": "Low; usually means a graphite writing tool.",
+    "audit": {
+      "id": "c12-02",
+      "missing_aliases": [
+        "lead pencil"
+      ],
+      "reason": "The definition describes a graphite pencil but is too narrow for the general noun: colored pencils are also pencils and do not have a graphite core. “Lead pencil” is an obvious alternate name.",
+      "verdict": "fail"
+    },
+    "category": "文房具",
+    "clarity": "Clear everyday meaning.",
+    "concreteness": "Highly tangible.",
+    "definition": "A pencil is a writing tool with a graphite core that can be erased.",
+    "excluded_reasons": [
+      "concept_audit_fail"
+    ],
+    "familiarity": "Extremely familiar.",
+    "generation_rank": 2,
+    "id": "c12-02",
+    "name": "pencil",
+    "pos": "noun"
+  },
+  "y_candidates": [
+    {
+      "aliases": [],
+      "ambiguity": "Low; usually an ink-writing instrument.",
+      "audit": {
+        "id": "c12-02-y-01",
+        "missing_aliases": [],
+        "reason": "A familiar noun with a clear, accurate definition. It is not a synonym, alias, or direct hypernym or hyponym of the context concept.",
+        "verdict": "pass"
+      },
+      "category": "文房具",
+      "clarity": "Clear everyday meaning.",
+      "concreteness": "Highly tangible.",
+      "definition": "A pen is a writing tool that uses ink to make marks.",
+      "dxy": 0.27486348152160645,
+      "eligible": false,
+      "excluded_reasons": [
+        "X_ineligible"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "Extremely familiar.",
+      "generation_rank": 1,
+      "id": "c12-02-y-01",
+      "name": "pen",
+      "pair_id": "c12-02-01",
+      "pos": "noun",
+      "rank": null,
+      "token_diff": 1,
+      "x_id": "c12-02",
+      "x_tokens": 2,
+      "y_tokens": 1
+    },
+    {
+      "aliases": [
+        "felt-tip marker",
+        "marker pen"
+      ],
+      "ambiguity": "Low; usually a felt-tipped writing tool.",
+      "audit": {
+        "id": "c12-02-y-02",
+        "missing_aliases": [
+          "felt-tip marker"
+        ],
+        "reason": "The definition is too restrictive: markers can make fine marks, and the tip itself need not be colored. The noun is familiar and distinct from the context concept.",
+        "verdict": "fail"
+      },
+      "category": "文房具",
+      "clarity": "Clear everyday meaning.",
+      "concreteness": "Highly tangible.",
+      "definition": "A marker is a writing tool that uses a colored tip to make broad marks.",
+      "dxy": 0.43041372299194336,
+      "eligible": false,
+      "excluded_reasons": [
+        "concept_audit_fail",
+        "X_ineligible"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "Very familiar.",
+      "generation_rank": 2,
+      "id": "c12-02-y-02",
+      "name": "marker",
+      "pair_id": "c12-02-02",
+      "pos": "noun",
+      "rank": null,
+      "token_diff": 1,
+      "x_id": "c12-02",
+      "x_tokens": 2,
+      "y_tokens": 1
+    },
+    {
+      "aliases": [
+        "wax crayon"
+      ],
+      "ambiguity": "Low; usually a colored drawing stick.",
+      "audit": {
+        "id": "c12-02-y-03",
+        "missing_aliases": [
+          "wax crayon"
+        ],
+        "reason": "A familiar noun with a clear, broadly accurate definition. It is distinct from the context concept.",
+        "verdict": "pass"
+      },
+      "category": "文房具",
+      "clarity": "Clear everyday meaning.",
+      "concreteness": "Highly tangible.",
+      "definition": "A crayon is a stick of colored wax or similar material used for drawing.",
+      "dxy": 0.4724491834640503,
+      "eligible": false,
+      "excluded_reasons": [
+        "X_ineligible"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "Extremely familiar.",
+      "generation_rank": 3,
+      "id": "c12-02-y-03",
+      "name": "crayon",
+      "pair_id": "c12-02-03",
+      "pos": "noun",
+      "rank": null,
+      "token_diff": 1,
+      "x_id": "c12-02",
+      "x_tokens": 2,
+      "y_tokens": 3
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Low; usually a writing or drawing material.",
+      "audit": {
+        "id": "c12-02-y-04",
+        "missing_aliases": [],
+        "reason": "A familiar noun with a clear, broadly accurate definition. It is distinct from the context concept.",
+        "verdict": "pass"
+      },
+      "category": "文房具",
+      "clarity": "Clear everyday meaning.",
+      "concreteness": "Highly tangible.",
+      "definition": "Chalk is a soft material used for writing or drawing on rough surfaces.",
+      "dxy": 0.5615010857582092,
+      "eligible": false,
+      "excluded_reasons": [
+        "X_ineligible"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "Very familiar.",
+      "generation_rank": 4,
+      "id": "c12-02-y-04",
+      "name": "chalk",
+      "pair_id": "c12-02-04",
+      "pos": "noun",
+      "rank": null,
+      "token_diff": 1,
+      "x_id": "c12-02",
+      "x_tokens": 2,
+      "y_tokens": 1
+    },
+    {
+      "aliases": [
+        "rubber"
+      ],
+      "ambiguity": "Low; usually a tool for removing pencil marks.",
+      "audit": {
+        "id": "c12-02-y-05",
+        "missing_aliases": [],
+        "reason": "A familiar noun with a clear, accurate definition. The listed alias is a common alternate name, and the concept is distinct from the context concept.",
+        "verdict": "pass"
+      },
+      "category": "文房具",
+      "clarity": "Clear everyday meaning.",
+      "concreteness": "Highly tangible.",
+      "definition": "An eraser is an object used to remove marks made by a pencil.",
+      "dxy": 0.30586421489715576,
+      "eligible": false,
+      "excluded_reasons": [
+        "X_ineligible"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "Extremely familiar.",
+      "generation_rank": 5,
+      "id": "c12-02-y-05",
+      "name": "eraser",
+      "pair_id": "c12-02-05",
+      "pos": "noun",
+      "rank": null,
+      "token_diff": 0,
+      "x_id": "c12-02",
+      "x_tokens": 2,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [
+        "sharpener"
+      ],
+      "ambiguity": "Low; usually a device for sharpening pencils.",
+      "audit": {
+        "id": "c12-02-y-06",
+        "missing_aliases": [],
+        "reason": "A familiar noun with a clear, accurate definition. The listed alias is a common shortened name, and the concept is distinct from the context concept.",
+        "verdict": "pass"
+      },
+      "category": "文房具",
+      "clarity": "Clear everyday meaning.",
+      "concreteness": "Highly tangible.",
+      "definition": "A pencil sharpener is a tool that sharpens the tip of a pencil.",
+      "dxy": 0.32393819093704224,
+      "eligible": false,
+      "excluded_reasons": [
+        "X_ineligible",
+        "token_difference"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "Very familiar.",
+      "generation_rank": 6,
+      "id": "c12-02-y-06",
+      "name": "pencil sharpener",
+      "pair_id": "c12-02-06",
+      "pos": "noun",
+      "rank": null,
+      "token_diff": 2,
+      "x_id": "c12-02",
+      "x_tokens": 2,
+      "y_tokens": 4
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Low; usually a measuring or line-drawing tool.",
+      "audit": {
+        "id": "c12-02-y-07",
+        "missing_aliases": [],
+        "reason": "A familiar noun with a clear, accurate definition. It is distinct from the context concept.",
+        "verdict": "pass"
+      },
+      "category": "文房具",
+      "clarity": "Clear everyday meaning.",
+      "concreteness": "Highly tangible.",
+      "definition": "A ruler is a straight tool marked with units for measuring length or drawing lines.",
+      "dxy": 0.6166935563087463,
+      "eligible": false,
+      "excluded_reasons": [
+        "X_ineligible"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "Extremely familiar.",
+      "generation_rank": 7,
+      "id": "c12-02-y-07",
+      "name": "ruler",
+      "pair_id": "c12-02-07",
+      "pos": "noun",
+      "rank": null,
+      "token_diff": 0,
+      "x_id": "c12-02",
+      "x_tokens": 2,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Low; usually a book of pages for writing.",
+      "audit": {
+        "id": "c12-02-y-08",
+        "missing_aliases": [],
+        "reason": "A familiar noun with a clear, accurate definition. It is distinct from the context concept.",
+        "verdict": "pass"
+      },
+      "category": "文房具",
+      "clarity": "Clear everyday meaning.",
+      "concreteness": "Highly tangible.",
+      "definition": "A notebook is a set of bound pages used for writing notes.",
+      "dxy": 0.539881706237793,
+      "eligible": false,
+      "excluded_reasons": [
+        "X_ineligible"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "Extremely familiar.",
+      "generation_rank": 8,
+      "id": "c12-02-y-08",
+      "name": "notebook",
+      "pair_id": "c12-02-08",
+      "pos": "noun",
+      "rank": null,
+      "token_diff": 0,
+      "x_id": "c12-02",
+      "x_tokens": 2,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Low; usually the sheet material used for writing or printing.",
+      "audit": {
+        "id": "c12-02-y-09",
+        "missing_aliases": [],
+        "reason": "A familiar noun with a clear, broadly accurate definition. It is distinct from the context concept.",
+        "verdict": "pass"
+      },
+      "category": "文房具",
+      "clarity": "Clear everyday meaning.",
+      "concreteness": "Highly tangible.",
+      "definition": "Paper is a thin material made into sheets for writing, printing, or wrapping.",
+      "dxy": 0.6094770431518555,
+      "eligible": false,
+      "excluded_reasons": [
+        "X_ineligible"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "Extremely familiar.",
+      "generation_rank": 9,
+      "id": "c12-02-y-09",
+      "name": "paper",
+      "pair_id": "c12-02-09",
+      "pos": "noun",
+      "rank": null,
+      "token_diff": 1,
+      "x_id": "c12-02",
+      "x_tokens": 2,
+      "y_tokens": 1
+    },
+    {
+      "aliases": [
+        "paint brush"
+      ],
+      "ambiguity": "Low; usually a bristled tool for applying paint.",
+      "audit": {
+        "id": "c12-02-y-10",
+        "missing_aliases": [],
+        "reason": "A familiar noun with a clear, accurate definition. The listed spelling variant is an alternate name, and the concept is distinct from the context concept.",
+        "verdict": "pass"
+      },
+      "category": "文房具",
+      "clarity": "Clear everyday meaning.",
+      "concreteness": "Highly tangible.",
+      "definition": "A paintbrush is a tool with bristles used to spread paint.",
+      "dxy": 0.6469864845275879,
+      "eligible": false,
+      "excluded_reasons": [
+        "X_ineligible"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "Very familiar.",
+      "generation_rank": 10,
+      "id": "c12-02-y-10",
+      "name": "paintbrush",
+      "pair_id": "c12-02-10",
+      "pos": "noun",
+      "rank": null,
+      "token_diff": 0,
+      "x_id": "c12-02",
+      "x_tokens": 2,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Low; usually a substance used to make written or printed marks.",
+      "audit": {
+        "id": "c12-02-y-11",
+        "missing_aliases": [],
+        "reason": "A familiar noun with a clear, accurate definition. It is distinct from the context concept.",
+        "verdict": "pass"
+      },
+      "category": "文房具",
+      "clarity": "Clear everyday meaning.",
+      "concreteness": "Tangible material.",
+      "definition": "Ink is a colored liquid or paste used for writing, drawing, or printing.",
+      "dxy": 0.4727048873901367,
+      "eligible": false,
+      "excluded_reasons": [
+        "X_ineligible"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "Extremely familiar.",
+      "generation_rank": 11,
+      "id": "c12-02-y-11",
+      "name": "ink",
+      "pair_id": "c12-02-11",
+      "pos": "noun",
+      "rank": null,
+      "token_diff": 1,
+      "x_id": "c12-02",
+      "x_tokens": 2,
+      "y_tokens": 1
+    },
+    {
+      "aliases": [
+        "pair of scissors"
+      ],
+      "ambiguity": "Low; usually a hand tool for cutting.",
+      "audit": {
+        "id": "c12-02-y-12",
+        "missing_aliases": [
+          "pair of scissors"
+        ],
+        "reason": "A familiar noun with a clear, accurate definition. It is a plural-form noun and is distinct from the context concept.",
+        "verdict": "pass"
+      },
+      "category": "文房具",
+      "clarity": "Clear everyday meaning.",
+      "concreteness": "Highly tangible.",
+      "definition": "Scissors are a tool with two blades joined at a pivot for cutting.",
+      "dxy": 0.6541508436203003,
+      "eligible": false,
+      "excluded_reasons": [
+        "X_ineligible"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "Extremely familiar.",
+      "generation_rank": 12,
+      "id": "c12-02-y-12",
+      "name": "scissors",
+      "pair_id": "c12-02-12",
+      "pos": "noun",
+      "rank": null,
+      "token_diff": 0,
+      "x_id": "c12-02",
+      "x_tokens": 2,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Low; usually an office tool for fastening paper.",
+      "audit": {
+        "id": "c12-02-y-13",
+        "missing_aliases": [],
+        "reason": "A familiar noun with a clear, accurate definition. It is distinct from the context concept.",
+        "verdict": "pass"
+      },
+      "category": "文房具",
+      "clarity": "Clear everyday meaning.",
+      "concreteness": "Highly tangible.",
+      "definition": "A stapler is a device that fastens sheets of paper together with metal staples.",
+      "dxy": 0.7037209272384644,
+      "eligible": false,
+      "excluded_reasons": [
+        "X_ineligible"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "Very familiar.",
+      "generation_rank": 13,
+      "id": "c12-02-y-13",
+      "name": "stapler",
+      "pair_id": "c12-02-13",
+      "pos": "noun",
+      "rank": null,
+      "token_diff": 1,
+      "x_id": "c12-02",
+      "x_tokens": 2,
+      "y_tokens": 3
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Low; usually a solid adhesive applicator.",
+      "audit": {
+        "id": "c12-02-y-14",
+        "missing_aliases": [],
+        "reason": "A familiar noun with a clear, accurate definition. It is distinct from the context concept.",
+        "verdict": "pass"
+      },
+      "category": "文房具",
+      "clarity": "Clear everyday meaning.",
+      "concreteness": "Highly tangible.",
+      "definition": "A glue stick is a solid adhesive in a tube that can be spread on a surface.",
+      "dxy": 0.6816622614860535,
+      "eligible": false,
+      "excluded_reasons": [
+        "X_ineligible"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "Very familiar.",
+      "generation_rank": 14,
+      "id": "c12-02-y-14",
+      "name": "glue stick",
+      "pair_id": "c12-02-14",
+      "pos": "noun",
+      "rank": null,
+      "token_diff": 1,
+      "x_id": "c12-02",
+      "x_tokens": 2,
+      "y_tokens": 3
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Low; usually a device for doing arithmetic.",
+      "audit": {
+        "id": "c12-02-y-15",
+        "missing_aliases": [],
+        "reason": "A familiar noun with a clear, accurate definition. It is distinct from the context concept.",
+        "verdict": "pass"
+      },
+      "category": "文房具",
+      "clarity": "Clear everyday meaning.",
+      "concreteness": "Highly tangible.",
+      "definition": "A calculator is a device used to perform mathematical operations.",
+      "dxy": 0.6810738444328308,
+      "eligible": false,
+      "excluded_reasons": [
+        "X_ineligible"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "Extremely familiar.",
+      "generation_rank": 15,
+      "id": "c12-02-y-15",
+      "name": "calculator",
+      "pair_id": "c12-02-15",
+      "pos": "noun",
+      "rank": null,
+      "token_diff": 1,
+      "x_id": "c12-02",
+      "x_tokens": 2,
+      "y_tokens": 1
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Low; usually a work table.",
+      "audit": {
+        "id": "c12-02-y-16",
+        "missing_aliases": [],
+        "reason": "A familiar noun with a clear, accurate definition. It is distinct from the context concept.",
+        "verdict": "pass"
+      },
+      "category": "文房具",
+      "clarity": "Clear everyday meaning.",
+      "concreteness": "Highly tangible.",
+      "definition": "A desk is a table used for writing, working, or studying.",
+      "dxy": 0.6861789226531982,
+      "eligible": false,
+      "excluded_reasons": [
+        "X_ineligible"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "Extremely familiar.",
+      "generation_rank": 16,
+      "id": "c12-02-y-16",
+      "name": "desk",
+      "pair_id": "c12-02-16",
+      "pos": "noun",
+      "rank": null,
+      "token_diff": 1,
+      "x_id": "c12-02",
+      "x_tokens": 2,
+      "y_tokens": 1
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Low; usually a bound collection of pages.",
+      "audit": {
+        "id": "c12-02-y-17",
+        "missing_aliases": [],
+        "reason": "A familiar noun with a clear, conventional definition. It is distinct from the context concept.",
+        "verdict": "pass"
+      },
+      "category": "文房具",
+      "clarity": "Clear everyday meaning.",
+      "concreteness": "Highly tangible.",
+      "definition": "A book is a set of written or printed pages bound together.",
+      "dxy": 0.6695423126220703,
+      "eligible": false,
+      "excluded_reasons": [
+        "X_ineligible"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "Extremely familiar.",
+      "generation_rank": 17,
+      "id": "c12-02-y-17",
+      "name": "book",
+      "pair_id": "c12-02-17",
+      "pos": "noun",
+      "rank": null,
+      "token_diff": 1,
+      "x_id": "c12-02",
+      "x_tokens": 2,
+      "y_tokens": 1
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Low; usually a paper container for mail.",
+      "audit": {
+        "id": "c12-02-y-18",
+        "missing_aliases": [],
+        "reason": "A familiar noun with a clear, conventional definition. It is distinct from the context concept.",
+        "verdict": "pass"
+      },
+      "category": "文房具",
+      "clarity": "Clear everyday meaning.",
+      "concreteness": "Highly tangible.",
+      "definition": "An envelope is a flat paper container used for sending a letter or document.",
+      "dxy": 0.7311359643936157,
+      "eligible": false,
+      "excluded_reasons": [
+        "X_ineligible"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "Extremely familiar.",
+      "generation_rank": 18,
+      "id": "c12-02-y-18",
+      "name": "envelope",
+      "pair_id": "c12-02-18",
+      "pos": "noun",
+      "rank": null,
+      "token_diff": 0,
+      "x_id": "c12-02",
+      "x_tokens": 2,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [
+        "sticky tape",
+        "tape"
+      ],
+      "ambiguity": "Low; usually a sticky strip used for fastening.",
+      "audit": {
+        "id": "c12-02-y-19",
+        "missing_aliases": [
+          "sticky tape"
+        ],
+        "reason": "A familiar noun with a clear, broadly accurate definition. The listed alias is common, and the concept is distinct from the context concept.",
+        "verdict": "pass"
+      },
+      "category": "文房具",
+      "clarity": "Clear everyday meaning.",
+      "concreteness": "Highly tangible.",
+      "definition": "Adhesive tape is a narrow strip of material coated with a sticky substance.",
+      "dxy": 0.7875881791114807,
+      "eligible": false,
+      "excluded_reasons": [
+        "X_ineligible"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "Very familiar.",
+      "generation_rank": 19,
+      "id": "c12-02-y-19",
+      "name": "adhesive tape",
+      "pair_id": "c12-02-19",
+      "pos": "noun",
+      "rank": null,
+      "token_diff": 1,
+      "x_id": "c12-02",
+      "x_tokens": 2,
+      "y_tokens": 3
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Low; usually a household light source.",
+      "audit": {
+        "id": "c12-02-y-20",
+        "missing_aliases": [],
+        "reason": "A familiar noun with a clear, accurate definition. It is distinct from the context concept.",
+        "verdict": "pass"
+      },
+      "category": "文房具",
+      "clarity": "Clear everyday meaning.",
+      "concreteness": "Highly tangible.",
+      "definition": "A lamp is a device that produces light.",
+      "dxy": 0.7444384098052979,
+      "eligible": false,
+      "excluded_reasons": [
+        "X_ineligible"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "Extremely familiar.",
+      "generation_rank": 20,
+      "id": "c12-02-y-20",
+      "name": "lamp",
+      "pair_id": "c12-02-20",
+      "pos": "noun",
+      "rank": null,
+      "token_diff": 1,
+      "x_id": "c12-02",
+      "x_tokens": 2,
+      "y_tokens": 1
+    }
+  ]
+}
