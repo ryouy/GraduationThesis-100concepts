@@ -6,9 +6,24 @@
     "海洋動物",
     "楽器",
     "家具",
-    "植物"
+    "植物",
+    "鳥類",
+    "昆虫",
+    "果物",
+    "野菜",
+    "衣類",
+    "調理器具",
+    "文房具",
+    "建築物",
+    "工具",
+    "スポーツ用品",
+    "電子機器",
+    "自然地形",
+    "天体",
+    "職業",
+    "食器"
   ],
-  "x_candidates_per_category": 20,
+  "x_candidates_per_category": 10,
   "confirmation_candidates_per_category": 8,
   "y_candidates": 20,
   "y_max_trials": 5,
@@ -100,12 +115,20 @@
     "responses": 25,
     "evaluation": 25
   },
-  "initial_x_per_category": 20,
+  "initial_x_per_category": 10,
   "reserve_x_per_category": 0,
-  "target_per_category": 20,
+  "target_per_category": 5,
   "preparation": {
     "target_hours": 24,
     "review_hours": 20
   },
-  "pairs_per_category": 20
+  "pairs_per_category": 10,
+  "category_design": {
+    "target_categories": 20,
+    "target_pairs_per_category": 5,
+    "initial_x_per_category": 5,
+    "additional_ranked_x_per_category": 5,
+    "total_prepared_x_per_category": 10,
+    "policy": "Pre-rank five fallback X candidates per category; admit only eligible, protocol-passing pairs; record deficits rather than relaxing criteria."
+  }
 }
