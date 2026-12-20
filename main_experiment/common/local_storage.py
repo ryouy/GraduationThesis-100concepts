@@ -118,7 +118,10 @@ class LocalStorage:
             self.api.commit_batch({safe_path(p):d for p,d in files.items()},expected_head=self.remote_head,
                                   message="Sync "+self.root,reserve=False)
         except Exception as exc:
-            raise SyncError("GitHub API保存に失敗（"+type(exc).__name__+"）。ローカルの未同期データを保持") from None
+            # Preserve the actual GitHub HTTP status and operation. Never print tokens.
+            status=getattr(exc,"status",None)
+            detail=(f" HTTP {status}" if status is not None else "")
+            raise SyncError("GitHub API保存に失敗（"+type(exc).__name__+detail+"）。ローカルの未同期データを保持") from None
         with self.db:
             self._set("api_commits",int(self._get("api_commits","0"))+1)
 
