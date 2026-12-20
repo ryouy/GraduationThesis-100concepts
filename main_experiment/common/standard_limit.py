@@ -21,7 +21,7 @@ class StandardLimiter:
             policy_path=Path(__file__).resolve().parents[1]/"operational_rate_policy.json"
             if policy_path.is_file():
                 policy=json.loads(policy_path.read_text(encoding="utf-8"))
-                if policy.get("policy_version")!="colab-standard-rate-v2":
+                if policy.get("policy_version") not in {"colab-standard-rate-v2","colab-standard-rate-v3"}:
                     raise StandardLimitError("unsupported operational rate policy")
                 limits={key:policy[key] for key in ("rpm","rpd","tpm")}
             else:
