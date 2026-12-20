@@ -15,8 +15,20 @@ class StandardLimiter:
         self.path.parent.mkdir(parents=True,exist_ok=True)
         self.clock=clock
         self.lock=RLock()
-        limits=limits or config("api")["standard_limits_observed"]
-        self.rpm=min(10,limits["rpm"]); self.rpd=min(50,limits["rpd"]); self.tpm=min(60000,limits["tpm"])
+        # Throughput is an operational policy, not a frozen research parameter.
+        # The pinned v0.100 config is deliberately unchanged for existing runs.
+        if limits is None:
+            policy_path=Path(__file__).resolve().parents[1]/"operational_rate_policy.json"
+            if policy_path.is_file():
+                policy=json.loads(policy_path.read_text(encoding="utf-8"))
+                if policy.get("policy_version")!="colab-standard-rate-v2":
+                    raise StandardLimitError("unsupported operational rate policy")
+                limits={key:policy[key] for key in ("rpm","rpd","tpm")}
+            else:
+                limits=config("api")["standard_limits_observed"]
+        if any(type(limits.get(key)) is not int or limits[key]<=0 for key in ("rpm","rpd","tpm")):
+            raise StandardLimitError("operational rate limits must be positive integers")
+        self.rpm=limits["rpm"]; self.rpd=limits["rpd"]; self.tpm=limits["tpm"]
         if self.path.exists():
             state=json.loads(self.path.read_text())
             self.events=state["events"]; self.block_until=state["block_until"]
