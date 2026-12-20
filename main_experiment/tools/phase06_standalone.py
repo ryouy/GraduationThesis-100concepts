@@ -580,8 +580,8 @@ def run(*, github_token, api_key=None, state_dir,
     unavailable when the API request was made. An authoritative response, when
     received, is atomically retained on disk before attempting synchronization.
     """
-    if type(max_new_requests) is not int or not 0 <= max_new_requests <= 100:
-        raise ValueError("MAX_NEW_REQUESTS must be 0..100")
+    if type(max_new_requests) is not int or max_new_requests < 0:
+        raise ValueError("MAX_NEW_REQUESTS must be >= 0 (0 means no request-count cap)")
     if type(sync_every) is not int or not 1 <= sync_every <= 40:
         raise ValueError("SYNC_EVERY must be 1..40")
     if not dry_run and not (allow_paid and other_writers_stopped):
@@ -696,7 +696,7 @@ def run(*, github_token, api_key=None, state_dir,
                         blocked.append(key+" intent without response: manual recovery required")
                         break
                 else:
-                    if sent>=max_new_requests:
+                    if max_new_requests and sent>=max_new_requests:
                         break
                     input_upper=len(question.encode("utf-8"))+256
                     reserved=(input_upper*input_price_per_million+
@@ -728,7 +728,7 @@ def run(*, github_token, api_key=None, state_dir,
                 if unsynced>=sync_files:
                     synced_entries+=local.flush(gh,root,batch_files=sync_files)
                     print("GitHub batched ZIP sync:",synced_entries,"journal entries")
-            if sent>=max_new_requests or blocked:
+            if (max_new_requests and sent>=max_new_requests) or blocked:
                 break
     finally:
         # Keep CSV and JSON on disk even when GitHub rate limits are exhausted.
