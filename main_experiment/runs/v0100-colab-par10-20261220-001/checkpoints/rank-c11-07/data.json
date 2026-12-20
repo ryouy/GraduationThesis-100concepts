@@ -1,0 +1,680 @@
+{
+  "models": {
+    "api": {
+      "model": "gpt-6-luna",
+      "reasoning_effort": "medium",
+      "temperature": null
+    },
+    "embedding": {
+      "id": "sentence-transformers/all-mpnet-base-v2",
+      "revision": "e8c3b32edf5434bc2275fc9bab85f82640a19130"
+    },
+    "models": {
+      "0.5B": {
+        "hidden_size": 896,
+        "id": "Qwen/Qwen2.5-0.5B-Instruct",
+        "layers": 24,
+        "revision": "7ae557604adf67be50417f59c2c2f167def9a775"
+      },
+      "1.5B": {
+        "id": "Qwen/Qwen2.5-1.5B-Instruct",
+        "revision": null
+      },
+      "3B": {
+        "id": "Qwen/Qwen2.5-3B-Instruct",
+        "revision": null
+      },
+      "7B": {
+        "id": "Qwen/Qwen2.5-7B-Instruct",
+        "revision": null
+      }
+    },
+    "primary": "0.5B"
+  },
+  "x": {
+    "aliases": [
+      "egg whisk",
+      "wire whisk"
+    ],
+    "ambiguity": "Low—clearly a tool for beating ingredients.",
+    "audit": {
+      "id": "c11-07",
+      "missing_aliases": [
+        "egg whisk"
+      ],
+      "reason": "A familiar noun with a clear, accurate definition of a common kitchen tool. “Wire whisk” is an obvious alternate name.",
+      "verdict": "pass"
+    },
+    "category": "調理器具",
+    "clarity": "Very clear—its purpose is easy to understand.",
+    "concreteness": "High—a tangible hand tool.",
+    "definition": "A wire tool used to beat or blend ingredients.",
+    "excluded_reasons": [],
+    "familiarity": "High—a familiar kitchen utensil.",
+    "generation_rank": 7,
+    "id": "c11-07",
+    "name": "Whisk",
+    "pos": "noun"
+  },
+  "y_candidates": [
+    {
+      "aliases": [
+        "turner"
+      ],
+      "ambiguity": "Low—a familiar kitchen tool.",
+      "audit": {
+        "id": "c11-07-y-01",
+        "missing_aliases": [
+          "turner"
+        ],
+        "reason": "A familiar noun with a clear, broadly accurate definition. It is neither synonymous with nor a direct hypernym or hyponym of whisk.",
+        "verdict": "pass"
+      },
+      "category": "調理器具",
+      "clarity": "Very clear—its uses are easy to understand.",
+      "concreteness": "High—a tangible utensil.",
+      "definition": "A broad, flat tool used to lift, turn, or spread food.",
+      "dxy": 0.39805305004119873,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "High—a common kitchen item.",
+      "generation_rank": 1,
+      "id": "c11-07-y-01",
+      "name": "Spatula",
+      "pair_id": "c11-07-01",
+      "pos": "noun",
+      "rank": 19,
+      "token_diff": 1,
+      "x_id": "c11-07",
+      "x_tokens": 2,
+      "y_tokens": 3
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Low—a distinct serving utensil.",
+      "audit": {
+        "id": "c11-07-y-02",
+        "missing_aliases": [],
+        "reason": "A familiar noun accurately defined as a serving utensil for liquids. It is neither synonymous with nor a direct hypernym or hyponym of whisk.",
+        "verdict": "pass"
+      },
+      "category": "調理器具",
+      "clarity": "Very clear—its purpose is easy to picture.",
+      "concreteness": "High—a tangible kitchen tool.",
+      "definition": "A large spoon with a deep bowl used for serving liquids.",
+      "dxy": 0.47918665409088135,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": true,
+      "familiarity": "High—a common serving utensil.",
+      "generation_rank": 2,
+      "id": "c11-07-y-02",
+      "name": "Ladle",
+      "pair_id": "c11-07-02",
+      "pos": "noun",
+      "rank": 5,
+      "token_diff": 0,
+      "x_id": "c11-07",
+      "x_tokens": 2,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Low—a recognizable kitchen tool.",
+      "audit": {
+        "id": "c11-07-y-03",
+        "missing_aliases": [],
+        "reason": "A familiar noun with a clear, accurate definition. It is neither synonymous with nor a direct hypernym or hyponym of whisk.",
+        "verdict": "pass"
+      },
+      "category": "調理器具",
+      "clarity": "Very clear—its grasping function is easy to understand.",
+      "concreteness": "High—a tangible hand tool.",
+      "definition": "A hinged tool used to grasp and lift food.",
+      "dxy": 0.4310271739959717,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "High—a common cooking utensil.",
+      "generation_rank": 3,
+      "id": "c11-07-y-03",
+      "name": "Tongs",
+      "pair_id": "c11-07-03",
+      "pos": "noun",
+      "rank": 9,
+      "token_diff": 0,
+      "x_id": "c11-07",
+      "x_tokens": 2,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Low—a familiar baking tool.",
+      "audit": {
+        "id": "c11-07-y-04",
+        "missing_aliases": [],
+        "reason": "A familiar noun with a clear, accurate definition of a baking tool. It is neither synonymous with nor a direct hypernym or hyponym of whisk.",
+        "verdict": "pass"
+      },
+      "category": "調理器具",
+      "clarity": "Very clear—its purpose is easy to picture.",
+      "concreteness": "High—a tangible kitchen implement.",
+      "definition": "A smooth cylinder used to flatten dough.",
+      "dxy": 0.4482400417327881,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "High—a common baking item.",
+      "generation_rank": 4,
+      "id": "c11-07-y-04",
+      "name": "Rolling pin",
+      "pair_id": "c11-07-04",
+      "pos": "noun",
+      "rank": 18,
+      "token_diff": 1,
+      "x_id": "c11-07",
+      "x_tokens": 2,
+      "y_tokens": 3
+    },
+    {
+      "aliases": [
+        "sifter",
+        "strainer"
+      ],
+      "ambiguity": "Low—a recognizable kitchen implement.",
+      "audit": {
+        "id": "c11-07-y-05",
+        "missing_aliases": [
+          "sifter",
+          "strainer"
+        ],
+        "reason": "A familiar noun with a clear and accurate definition. It is neither synonymous with nor a direct hypernym or hyponym of whisk.",
+        "verdict": "pass"
+      },
+      "category": "調理器具",
+      "clarity": "Clear—its separating function is straightforward.",
+      "concreteness": "High—a tangible tool.",
+      "definition": "A mesh tool used to separate fine particles from larger ones.",
+      "dxy": 0.3914203643798828,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "High—a familiar cooking item.",
+      "generation_rank": 5,
+      "id": "c11-07-y-05",
+      "name": "Sieve",
+      "pair_id": "c11-07-05",
+      "pos": "noun",
+      "rank": 10,
+      "token_diff": 0,
+      "x_id": "c11-07",
+      "x_tokens": 2,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [
+        "measuring jug"
+      ],
+      "ambiguity": "Low—a clearly defined kitchen item.",
+      "audit": {
+        "id": "c11-07-y-06",
+        "missing_aliases": [
+          "measuring jug"
+        ],
+        "reason": "A familiar noun with a clear, accurate definition. It is neither synonymous with nor a direct hypernym or hyponym of whisk.",
+        "verdict": "pass"
+      },
+      "category": "調理器具",
+      "clarity": "Very clear—its purpose is explicit.",
+      "concreteness": "High—a tangible container.",
+      "definition": "A cup marked with units for measuring ingredients.",
+      "dxy": 0.5045771598815918,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "High—a common household tool.",
+      "generation_rank": 6,
+      "id": "c11-07-y-06",
+      "name": "Measuring cup",
+      "pair_id": "c11-07-06",
+      "pos": "noun",
+      "rank": 15,
+      "token_diff": 1,
+      "x_id": "c11-07",
+      "x_tokens": 2,
+      "y_tokens": 3
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Low—a familiar kitchen container.",
+      "audit": {
+        "id": "c11-07-y-07",
+        "missing_aliases": [],
+        "reason": "A familiar noun with a clear, accurate definition. It is neither synonymous with nor a direct hypernym or hyponym of whisk.",
+        "verdict": "pass"
+      },
+      "category": "調理器具",
+      "clarity": "Very clear—its use is easy to understand.",
+      "concreteness": "High—a tangible object.",
+      "definition": "A deep bowl used to combine ingredients.",
+      "dxy": 0.3333969712257385,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "High—a common kitchen item.",
+      "generation_rank": 7,
+      "id": "c11-07-y-07",
+      "name": "Mixing bowl",
+      "pair_id": "c11-07-07",
+      "pos": "noun",
+      "rank": 20,
+      "token_diff": 1,
+      "x_id": "c11-07",
+      "x_tokens": 2,
+      "y_tokens": 3
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Low—a distinct piece of cookware.",
+      "audit": {
+        "id": "c11-07-y-08",
+        "missing_aliases": [],
+        "reason": "A familiar noun with a clear and accurate definition of cookware. It is neither synonymous with nor a direct hypernym or hyponym of whisk.",
+        "verdict": "pass"
+      },
+      "category": "調理器具",
+      "clarity": "Very clear—its form and use are easy to picture.",
+      "concreteness": "High—a tangible cooking vessel.",
+      "definition": "A deep cooking pan with a long handle, used for heating food.",
+      "dxy": 0.49392950534820557,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "High—a common kitchen item.",
+      "generation_rank": 8,
+      "id": "c11-07-y-08",
+      "name": "Saucepan",
+      "pair_id": "c11-07-08",
+      "pos": "noun",
+      "rank": 16,
+      "token_diff": 1,
+      "x_id": "c11-07",
+      "x_tokens": 2,
+      "y_tokens": 3
+    },
+    {
+      "aliases": [
+        "cheese grater"
+      ],
+      "ambiguity": "Low—a recognizable kitchen tool.",
+      "audit": {
+        "id": "c11-07-y-09",
+        "missing_aliases": [
+          "cheese grater"
+        ],
+        "reason": "A familiar noun with a clear, accurate definition. It is neither synonymous with nor a direct hypernym or hyponym of whisk.",
+        "verdict": "pass"
+      },
+      "category": "調理器具",
+      "clarity": "Clear—its function is easy to understand.",
+      "concreteness": "High—a tangible implement.",
+      "definition": "A tool with rough-edged holes used to shred food into small pieces.",
+      "dxy": 0.3337186574935913,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "High—a common cooking utensil.",
+      "generation_rank": 9,
+      "id": "c11-07-y-09",
+      "name": "Grater",
+      "pair_id": "c11-07-09",
+      "pos": "noun",
+      "rank": 11,
+      "token_diff": 0,
+      "x_id": "c11-07",
+      "x_tokens": 2,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [
+        "tin opener"
+      ],
+      "ambiguity": "Low—a clearly defined kitchen device.",
+      "audit": {
+        "id": "c11-07-y-10",
+        "missing_aliases": [
+          "tin opener"
+        ],
+        "reason": "A familiar noun with a clear, accurate definition of a household device. It is neither synonymous with nor a direct hypernym or hyponym of whisk.",
+        "verdict": "pass"
+      },
+      "category": "調理器具",
+      "clarity": "Very clear—its purpose is explicit.",
+      "concreteness": "High—a tangible tool.",
+      "definition": "A device used to cut open sealed metal cans.",
+      "dxy": 0.4341740608215332,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "High—a common household item.",
+      "generation_rank": 10,
+      "id": "c11-07-y-10",
+      "name": "Can opener",
+      "pair_id": "c11-07-10",
+      "pos": "noun",
+      "rank": 8,
+      "token_diff": 0,
+      "x_id": "c11-07",
+      "x_tokens": 2,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [
+        "chopping board"
+      ],
+      "ambiguity": "Low—a familiar kitchen surface.",
+      "audit": {
+        "id": "c11-07-y-11",
+        "missing_aliases": [
+          "chopping board"
+        ],
+        "reason": "A familiar noun with a clear, accurate definition. It is neither synonymous with nor a direct hypernym or hyponym of whisk.",
+        "verdict": "pass"
+      },
+      "category": "調理器具",
+      "clarity": "Very clear—its purpose is easy to understand.",
+      "concreteness": "High—a tangible object.",
+      "definition": "A flat surface used to protect a counter while cutting food.",
+      "dxy": 0.4789915084838867,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "High—a common kitchen item.",
+      "generation_rank": 11,
+      "id": "c11-07-y-11",
+      "name": "Cutting board",
+      "pair_id": "c11-07-11",
+      "pos": "noun",
+      "rank": 17,
+      "token_diff": 1,
+      "x_id": "c11-07",
+      "x_tokens": 2,
+      "y_tokens": 3
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Low—a familiar eating utensil.",
+      "audit": {
+        "id": "c11-07-y-12",
+        "missing_aliases": [],
+        "reason": "A highly familiar noun with a clear, accurate definition. It is neither synonymous with nor a direct hypernym or hyponym of whisk.",
+        "verdict": "pass"
+      },
+      "category": "調理器具",
+      "clarity": "Very clear—its shape is easy to recognize.",
+      "concreteness": "High—a tangible object.",
+      "definition": "An eating utensil with a handle and several pointed prongs.",
+      "dxy": 0.46435004472732544,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Very high—an everyday item.",
+      "generation_rank": 12,
+      "id": "c11-07-y-12",
+      "name": "Fork",
+      "pair_id": "c11-07-12",
+      "pos": "noun",
+      "rank": 6,
+      "token_diff": 0,
+      "x_id": "c11-07",
+      "x_tokens": 2,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [
+        "liquidizer"
+      ],
+      "ambiguity": "Low—a common kitchen appliance.",
+      "audit": {
+        "id": "c11-07-y-13",
+        "missing_aliases": [
+          "liquidizer"
+        ],
+        "reason": "A familiar noun with a clear, accurate definition of a kitchen appliance. It is neither synonymous with nor a direct hypernym or hyponym of whisk.",
+        "verdict": "pass"
+      },
+      "category": "調理器具",
+      "clarity": "Clear—its function is easy to understand.",
+      "concreteness": "High—a tangible machine.",
+      "definition": "An electric appliance that mixes or purées food in a container.",
+      "dxy": 0.2877131700515747,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "High—a familiar household appliance.",
+      "generation_rank": 13,
+      "id": "c11-07-y-13",
+      "name": "Blender",
+      "pair_id": "c11-07-13",
+      "pos": "noun",
+      "rank": 12,
+      "token_diff": 0,
+      "x_id": "c11-07",
+      "x_tokens": 2,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Low—a common food item.",
+      "audit": {
+        "id": "c11-07-y-14",
+        "missing_aliases": [],
+        "reason": "A highly familiar noun with a clear, broadly accurate definition of a common food. It is neither synonymous with nor a direct hypernym or hyponym of whisk.",
+        "verdict": "pass"
+      },
+      "category": "調理器具",
+      "clarity": "Very clear—a basic food concept.",
+      "concreteness": "High—a tangible food.",
+      "definition": "A round or oval food produced by a bird, especially a chicken.",
+      "dxy": 0.6526656746864319,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": true,
+      "familiarity": "Very high—a familiar ingredient.",
+      "generation_rank": 14,
+      "id": "c11-07-y-14",
+      "name": "Egg",
+      "pair_id": "c11-07-14",
+      "pos": "noun",
+      "rank": 1,
+      "token_diff": 0,
+      "x_id": "c11-07",
+      "x_tokens": 2,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Low—a common cooking ingredient.",
+      "audit": {
+        "id": "c11-07-y-15",
+        "missing_aliases": [],
+        "reason": "A familiar noun with a clear, broadly accurate definition. It is neither synonymous with nor a direct hypernym or hyponym of whisk.",
+        "verdict": "pass"
+      },
+      "category": "調理器具",
+      "clarity": "Clear—its form and use are easy to understand.",
+      "concreteness": "High—a tangible substance.",
+      "definition": "A powder made by grinding grain or other foods, used in cooking and baking.",
+      "dxy": 0.4816080331802368,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": true,
+      "familiarity": "High—a familiar pantry item.",
+      "generation_rank": 15,
+      "id": "c11-07-y-15",
+      "name": "Flour",
+      "pair_id": "c11-07-15",
+      "pos": "noun",
+      "rank": 4,
+      "token_diff": 0,
+      "x_id": "c11-07",
+      "x_tokens": 2,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Low in a cooking context—a familiar mixture.",
+      "audit": {
+        "id": "c11-07-y-16",
+        "missing_aliases": [],
+        "reason": "A familiar noun with a clear and broadly accurate definition in the cooking context. It is neither synonymous with nor a direct hypernym or hyponym of whisk.",
+        "verdict": "pass"
+      },
+      "category": "調理器具",
+      "clarity": "Clear—its consistency and use are easy to picture.",
+      "concreteness": "High—a tangible food mixture.",
+      "definition": "A pourable mixture of flour and liquid used in cooking or baking.",
+      "dxy": 0.4347793459892273,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "High—a common cooking term.",
+      "generation_rank": 16,
+      "id": "c11-07-y-16",
+      "name": "Batter",
+      "pair_id": "c11-07-16",
+      "pos": "noun",
+      "rank": 7,
+      "token_diff": 0,
+      "x_id": "c11-07",
+      "x_tokens": 2,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Low—a specific food preparation.",
+      "audit": {
+        "id": "c11-07-y-17",
+        "missing_aliases": [],
+        "reason": "A recognizable noun with a clear, accurate definition of a common meringue mixture. It is neither synonymous with nor a direct hypernym or hyponym of whisk.",
+        "verdict": "pass"
+      },
+      "category": "調理器具",
+      "clarity": "Clear—its main ingredients are easy to identify.",
+      "concreteness": "High—a tangible food.",
+      "definition": "A light mixture of beaten egg whites and sugar.",
+      "dxy": 0.6291547417640686,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": true,
+      "familiarity": "Moderate—a familiar baking term.",
+      "generation_rank": 17,
+      "id": "c11-07-y-17",
+      "name": "Meringue",
+      "pair_id": "c11-07-17",
+      "pos": "noun",
+      "rank": 2,
+      "token_diff": 1,
+      "x_id": "c11-07",
+      "x_tokens": 2,
+      "y_tokens": 3
+    },
+    {
+      "aliases": [
+        "dressing"
+      ],
+      "ambiguity": "Low—a familiar food item.",
+      "audit": {
+        "id": "c11-07-y-18",
+        "missing_aliases": [
+          "dressing"
+        ],
+        "reason": "A familiar noun with a clear, accurate definition. It is neither synonymous with nor a direct hypernym or hyponym of whisk.",
+        "verdict": "pass"
+      },
+      "category": "調理器具",
+      "clarity": "Very clear—its purpose is easy to understand.",
+      "concreteness": "High—a tangible liquid or sauce.",
+      "definition": "A sauce added to a salad for flavor.",
+      "dxy": 0.5480177998542786,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "High—a common meal accompaniment.",
+      "generation_rank": 18,
+      "id": "c11-07-y-18",
+      "name": "Salad dressing",
+      "pair_id": "c11-07-18",
+      "pos": "noun",
+      "rank": 14,
+      "token_diff": 1,
+      "x_id": "c11-07",
+      "x_tokens": 2,
+      "y_tokens": 3
+    },
+    {
+      "aliases": [
+        "flapjack",
+        "hotcake"
+      ],
+      "ambiguity": "Low—a recognizable food.",
+      "audit": {
+        "id": "c11-07-y-19",
+        "missing_aliases": [
+          "flapjack"
+        ],
+        "reason": "A highly familiar noun with a clear, broadly accurate definition. The listed alias hotcake is appropriate; it is neither synonymous with nor a direct hypernym or hyponym of whisk.",
+        "verdict": "pass"
+      },
+      "category": "調理器具",
+      "clarity": "Very clear—its appearance and ingredients are familiar.",
+      "concreteness": "High—a tangible prepared dish.",
+      "definition": "A thin, round cake cooked in a pan from a flour-based batter.",
+      "dxy": 0.6198033690452576,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": true,
+      "familiarity": "Very high—a common breakfast food.",
+      "generation_rank": 19,
+      "id": "c11-07-y-19",
+      "name": "Pancake",
+      "pair_id": "c11-07-19",
+      "pos": "noun",
+      "rank": 3,
+      "token_diff": 1,
+      "x_id": "c11-07",
+      "x_tokens": 2,
+      "y_tokens": 3
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Low—a recognizable food preparation.",
+      "audit": {
+        "id": "c11-07-y-20",
+        "missing_aliases": [],
+        "reason": "A familiar noun with a clear, broadly accurate definition of a food preparation. It is neither synonymous with nor a direct hypernym or hyponym of whisk.",
+        "verdict": "pass"
+      },
+      "category": "調理器具",
+      "clarity": "Clear—its texture and basic ingredients are easy to understand.",
+      "concreteness": "High—a tangible food.",
+      "definition": "A thick, soft mixture made from milk or cream and eggs.",
+      "dxy": 0.5994711518287659,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "High—a familiar dessert or filling.",
+      "generation_rank": 20,
+      "id": "c11-07-y-20",
+      "name": "Custard",
+      "pair_id": "c11-07-20",
+      "pos": "noun",
+      "rank": 13,
+      "token_diff": 1,
+      "x_id": "c11-07",
+      "x_tokens": 2,
+      "y_tokens": 3
+    }
+  ]
+}

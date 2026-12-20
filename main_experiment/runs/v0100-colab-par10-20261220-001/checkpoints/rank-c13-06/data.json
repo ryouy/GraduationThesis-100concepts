@@ -1,0 +1,695 @@
+{
+  "models": {
+    "api": {
+      "model": "gpt-6-luna",
+      "reasoning_effort": "medium",
+      "temperature": null
+    },
+    "embedding": {
+      "id": "sentence-transformers/all-mpnet-base-v2",
+      "revision": "e8c3b32edf5434bc2275fc9bab85f82640a19130"
+    },
+    "models": {
+      "0.5B": {
+        "hidden_size": 896,
+        "id": "Qwen/Qwen2.5-0.5B-Instruct",
+        "layers": 24,
+        "revision": "7ae557604adf67be50417f59c2c2f167def9a775"
+      },
+      "1.5B": {
+        "id": "Qwen/Qwen2.5-1.5B-Instruct",
+        "revision": null
+      },
+      "3B": {
+        "id": "Qwen/Qwen2.5-3B-Instruct",
+        "revision": null
+      },
+      "7B": {
+        "id": "Qwen/Qwen2.5-7B-Instruct",
+        "revision": null
+      }
+    },
+    "primary": "0.5B"
+  },
+  "x": {
+    "aliases": [
+      "office block"
+    ],
+    "ambiguity": "Low; clearly refers to a workplace building.",
+    "audit": {
+      "id": "c13-06",
+      "missing_aliases": [],
+      "reason": "The definition is clear and accurate, though somewhat tautological. “Office building” is a familiar noun phrase, and “office block” is an appropriate alternate.",
+      "verdict": "pass"
+    },
+    "category": "建築物",
+    "clarity": "High; its function is apparent.",
+    "concreteness": "Very high; a physical structure.",
+    "definition": "An office building is a building where people work in offices.",
+    "excluded_reasons": [],
+    "familiarity": "High; common in towns and cities.",
+    "generation_rank": 6,
+    "id": "c13-06",
+    "name": "office building",
+    "pos": "noun"
+  },
+  "y_candidates": [
+    {
+      "aliases": [
+        "co-working space",
+        "shared workspace"
+      ],
+      "ambiguity": "Low; clearly refers to a shared workplace.",
+      "audit": {
+        "id": "c13-06-y-01",
+        "missing_aliases": [
+          "co-working space"
+        ],
+        "reason": "The definition is clear and accurate, and the term is familiar. It is a noun and is neither synonymous with nor a direct hypernym or hyponym of an office building.",
+        "verdict": "pass"
+      },
+      "category": "建築物",
+      "clarity": "High; its purpose is apparent.",
+      "concreteness": "High; a usable physical place.",
+      "definition": "A coworking space is a shared workplace used by people from different organizations.",
+      "dxy": 0.35858094692230225,
+      "eligible": false,
+      "excluded_reasons": [
+        "token_difference"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "High; common in many cities.",
+      "generation_rank": 1,
+      "id": "c13-06-y-01",
+      "name": "coworking space",
+      "pair_id": "c13-06-01",
+      "pos": "noun",
+      "rank": null,
+      "token_diff": 2,
+      "x_id": "c13-06",
+      "x_tokens": 2,
+      "y_tokens": 4
+    },
+    {
+      "aliases": [
+        "manufacturing plant"
+      ],
+      "ambiguity": "Low; clearly refers to a place of production.",
+      "audit": {
+        "id": "c13-06-y-02",
+        "missing_aliases": [],
+        "reason": "The definition accurately covers factories made up of one or more buildings. The term is familiar, clear, and a noun; it has no direct synonym or hypernym/hyponym relation to an office building.",
+        "verdict": "pass"
+      },
+      "category": "建築物",
+      "clarity": "High; its function is apparent.",
+      "concreteness": "Very high; a physical facility.",
+      "definition": "A factory is a building or group of buildings where goods are manufactured.",
+      "dxy": 0.5474451780319214,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "High; a common type of workplace.",
+      "generation_rank": 2,
+      "id": "c13-06-y-02",
+      "name": "factory",
+      "pair_id": "c13-06-02",
+      "pos": "noun",
+      "rank": 16,
+      "token_diff": 1,
+      "x_id": "c13-06",
+      "x_tokens": 2,
+      "y_tokens": 1
+    },
+    {
+      "aliases": [
+        "storage warehouse",
+        "storehouse"
+      ],
+      "ambiguity": "Low; clearly refers to a storage building.",
+      "audit": {
+        "id": "c13-06-y-03",
+        "missing_aliases": [
+          "storehouse"
+        ],
+        "reason": "The definition is clear and accurate for the common sense of warehouse. It is a familiar noun and is not a direct synonym, hypernym, or hyponym of an office building.",
+        "verdict": "pass"
+      },
+      "category": "建築物",
+      "clarity": "High; its purpose is apparent.",
+      "concreteness": "Very high; a physical structure.",
+      "definition": "A warehouse is a large building used for storing goods.",
+      "dxy": 0.5532745122909546,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "High; common in commercial areas.",
+      "generation_rank": 3,
+      "id": "c13-06-y-03",
+      "name": "warehouse",
+      "pair_id": "c13-06-03",
+      "pos": "noun",
+      "rank": 15,
+      "token_diff": 1,
+      "x_id": "c13-06",
+      "x_tokens": 2,
+      "y_tokens": 1
+    },
+    {
+      "aliases": [
+        "apartment block",
+        "apartment house",
+        "block of apartments",
+        "block of flats"
+      ],
+      "ambiguity": "Low; clearly refers to a residential structure.",
+      "audit": {
+        "id": "c13-06-y-04",
+        "missing_aliases": [
+          "apartment block",
+          "block of apartments",
+          "apartment house"
+        ],
+        "reason": "The definition clearly and accurately describes a residential building with multiple homes. The noun is familiar and has no direct synonym or hypernym/hyponym relation to an office building.",
+        "verdict": "pass"
+      },
+      "category": "建築物",
+      "clarity": "High; its residential function is clear.",
+      "concreteness": "Very high; a physical structure.",
+      "definition": "An apartment building is a structure containing multiple homes for rent or ownership.",
+      "dxy": 0.46024906635284424,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "High; common in towns and cities.",
+      "generation_rank": 4,
+      "id": "c13-06-y-04",
+      "name": "apartment building",
+      "pair_id": "c13-06-04",
+      "pos": "noun",
+      "rank": 18,
+      "token_diff": 1,
+      "x_id": "c13-06",
+      "x_tokens": 2,
+      "y_tokens": 3
+    },
+    {
+      "aliases": [
+        "mall",
+        "shopping center",
+        "shopping centre"
+      ],
+      "ambiguity": "Low; clearly refers to a retail complex.",
+      "audit": {
+        "id": "c13-06-y-05",
+        "missing_aliases": [
+          "mall",
+          "shopping centre"
+        ],
+        "reason": "The definition is clear and accurate, including malls that comprise a complex rather than one building. It is a familiar noun and is not a direct synonym, hypernym, or hyponym of an office building.",
+        "verdict": "pass"
+      },
+      "category": "建築物",
+      "clarity": "High; its purpose is apparent.",
+      "concreteness": "Very high; a physical place.",
+      "definition": "A shopping mall is a large building or complex containing many shops.",
+      "dxy": 0.5621584057807922,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "High; familiar in many communities.",
+      "generation_rank": 5,
+      "id": "c13-06-y-05",
+      "name": "shopping mall",
+      "pair_id": "c13-06-05",
+      "pos": "noun",
+      "rank": 10,
+      "token_diff": 0,
+      "x_id": "c13-06",
+      "x_tokens": 2,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Low; clearly refers to paid lodging.",
+      "audit": {
+        "id": "c13-06-y-06",
+        "missing_aliases": [],
+        "reason": "The definition is clear and accurate for the familiar lodging sense of hotel. It is a noun and has no direct synonym or hypernym/hyponym relation to an office building.",
+        "verdict": "pass"
+      },
+      "category": "建築物",
+      "clarity": "High; its function is apparent.",
+      "concreteness": "Very high; a physical place.",
+      "definition": "A hotel is a building where travelers can pay to stay overnight.",
+      "dxy": 0.6112909317016602,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "High; widely encountered by travelers.",
+      "generation_rank": 6,
+      "id": "c13-06-y-06",
+      "name": "hotel",
+      "pair_id": "c13-06-06",
+      "pos": "noun",
+      "rank": 8,
+      "token_diff": 1,
+      "x_id": "c13-06",
+      "x_tokens": 2,
+      "y_tokens": 1
+    },
+    {
+      "aliases": [
+        "meeting room"
+      ],
+      "ambiguity": "Low; clearly refers to a meeting space.",
+      "audit": {
+        "id": "c13-06-y-07",
+        "missing_aliases": [],
+        "reason": "The definition clearly and accurately describes a room for meetings and group discussions. It is a familiar noun and is not a direct synonym, hypernym, or hyponym of an office building.",
+        "verdict": "pass"
+      },
+      "category": "建築物",
+      "clarity": "High; its use is clear.",
+      "concreteness": "High; a physical room.",
+      "definition": "A conference room is a room used for meetings and group discussions.",
+      "dxy": 0.59212327003479,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "High; common in workplaces.",
+      "generation_rank": 7,
+      "id": "c13-06-y-07",
+      "name": "conference room",
+      "pair_id": "c13-06-07",
+      "pos": "noun",
+      "rank": 9,
+      "token_diff": 0,
+      "x_id": "c13-06",
+      "x_tokens": 2,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [
+        "entrance hall",
+        "foyer"
+      ],
+      "ambiguity": "Low; its building-related meaning is familiar.",
+      "audit": {
+        "id": "c13-06-y-08",
+        "missing_aliases": [
+          "foyer"
+        ],
+        "reason": "The definition clearly captures the common building-related senses of lobby. It is a familiar noun and has no direct synonym or hypernym/hyponym relation to an office building.",
+        "verdict": "pass"
+      },
+      "category": "建築物",
+      "clarity": "High; its location and use are clear.",
+      "concreteness": "High; a physical interior space.",
+      "definition": "A lobby is an entrance hall or waiting area inside a building.",
+      "dxy": 0.524709939956665,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "High; common in public buildings.",
+      "generation_rank": 8,
+      "id": "c13-06-y-08",
+      "name": "lobby",
+      "pair_id": "c13-06-08",
+      "pos": "noun",
+      "rank": 17,
+      "token_diff": 1,
+      "x_id": "c13-06",
+      "x_tokens": 2,
+      "y_tokens": 1
+    },
+    {
+      "aliases": [
+        "lift"
+      ],
+      "ambiguity": "Low; clearly refers to vertical transport.",
+      "audit": {
+        "id": "c13-06-y-09",
+        "missing_aliases": [],
+        "reason": "The definition is clear and accurate for the common passenger elevator. The term is a familiar noun and is not a direct synonym, hypernym, or hyponym of an office building.",
+        "verdict": "pass"
+      },
+      "category": "建築物",
+      "clarity": "High; its function is apparent.",
+      "concreteness": "Very high; a physical machine.",
+      "definition": "An elevator is a powered platform or compartment that carries people between floors.",
+      "dxy": 0.6110716462135315,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": true,
+      "familiarity": "High; common in multistory buildings.",
+      "generation_rank": 9,
+      "id": "c13-06-y-09",
+      "name": "elevator",
+      "pair_id": "c13-06-09",
+      "pos": "noun",
+      "rank": 3,
+      "token_diff": 0,
+      "x_id": "c13-06",
+      "x_tokens": 2,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Low; the furniture meaning is common.",
+      "audit": {
+        "id": "c13-06-y-10",
+        "missing_aliases": [],
+        "reason": "The definition is clear, accurate, and familiar. Desk is a noun and is not a direct synonym, hypernym, or hyponym of an office building.",
+        "verdict": "pass"
+      },
+      "category": "建築物",
+      "clarity": "High; its form and use are clear.",
+      "concreteness": "Very high; a tangible object.",
+      "definition": "A desk is a piece of furniture with a flat surface used for working or writing.",
+      "dxy": 0.4567432999610901,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "High; common in homes and workplaces.",
+      "generation_rank": 10,
+      "id": "c13-06-y-10",
+      "name": "desk",
+      "pair_id": "c13-06-10",
+      "pos": "noun",
+      "rank": 19,
+      "token_diff": 1,
+      "x_id": "c13-06",
+      "x_tokens": 2,
+      "y_tokens": 1
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Low; clearly refers to an electronic device.",
+      "audit": {
+        "id": "c13-06-y-11",
+        "missing_aliases": [],
+        "reason": "The definition is clear and accurate for the familiar general sense of computer. It is a noun and has no direct synonym or hypernym/hyponym relation to an office building.",
+        "verdict": "pass"
+      },
+      "category": "建築物",
+      "clarity": "High; its general function is clear.",
+      "concreteness": "Very high; a tangible device.",
+      "definition": "A computer is an electronic device that processes information according to instructions.",
+      "dxy": 0.785579264163971,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": true,
+      "familiarity": "Very high; widely used in daily life.",
+      "generation_rank": 11,
+      "id": "c13-06-y-11",
+      "name": "computer",
+      "pair_id": "c13-06-11",
+      "pos": "noun",
+      "rank": 4,
+      "token_diff": 1,
+      "x_id": "c13-06",
+      "x_tokens": 2,
+      "y_tokens": 1
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Low; clearly refers to a building-design professional.",
+      "audit": {
+        "id": "c13-06-y-12",
+        "missing_aliases": [],
+        "reason": "The definition accurately describes the profession; “often” appropriately avoids implying that every architect supervises construction. The familiar term is a noun and is unrelated by direct synonym or hypernym/hyponym to an office building.",
+        "verdict": "pass"
+      },
+      "category": "建築物",
+      "clarity": "High; the role is clear.",
+      "concreteness": "High; a person with a defined occupation.",
+      "definition": "An architect is a person who designs buildings and often supervises their construction.",
+      "dxy": 0.5218771696090698,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "High; a widely known profession.",
+      "generation_rank": 12,
+      "id": "c13-06-y-12",
+      "name": "architect",
+      "pair_id": "c13-06-12",
+      "pos": "noun",
+      "rank": 12,
+      "token_diff": 0,
+      "x_id": "c13-06",
+      "x_tokens": 2,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [
+        "building site"
+      ],
+      "ambiguity": "Low; clearly refers to an active building area.",
+      "audit": {
+        "id": "c13-06-y-13",
+        "missing_aliases": [],
+        "reason": "The definition is clear and accurate for an active construction site. It is a familiar noun and is not a direct synonym, hypernym, or hyponym of an office building.",
+        "verdict": "pass"
+      },
+      "category": "建築物",
+      "clarity": "High; its activity is apparent.",
+      "concreteness": "Very high; a physical location.",
+      "definition": "A construction site is an area where a building or other structure is being built.",
+      "dxy": 0.5439642667770386,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "High; often visible in developing areas.",
+      "generation_rank": 13,
+      "id": "c13-06-y-13",
+      "name": "construction site",
+      "pair_id": "c13-06-13",
+      "pos": "noun",
+      "rank": 11,
+      "token_diff": 0,
+      "x_id": "c13-06",
+      "x_tokens": 2,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [
+        "rental agreement"
+      ],
+      "ambiguity": "Low; the property-agreement meaning is familiar.",
+      "audit": {
+        "id": "c13-06-y-14",
+        "missing_aliases": [],
+        "reason": "The definition clearly describes a common property-lease arrangement and is accurate for the usual rental sense. Lease is a familiar noun with no direct synonym or hypernym/hyponym relation to an office building.",
+        "verdict": "pass"
+      },
+      "category": "建築物",
+      "clarity": "High; its purpose is clear.",
+      "concreteness": "Low; primarily a legal arrangement.",
+      "definition": "A lease is a legal agreement allowing someone to use property for a specified period in exchange for payment.",
+      "dxy": 0.6990913152694702,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": true,
+      "familiarity": "High; common in property rental.",
+      "generation_rank": 14,
+      "id": "c13-06-y-14",
+      "name": "lease",
+      "pair_id": "c13-06-14",
+      "pos": "noun",
+      "rank": 5,
+      "token_diff": 1,
+      "x_id": "c13-06",
+      "x_tokens": 2,
+      "y_tokens": 1
+    },
+    {
+      "aliases": [
+        "journey to work"
+      ],
+      "ambiguity": "Low; clearly refers to regular work travel.",
+      "audit": {
+        "id": "c13-06-y-15",
+        "missing_aliases": [],
+        "reason": "The definition accurately describes the common work-related sense of commute. It is a familiar noun and is not a direct synonym, hypernym, or hyponym of an office building.",
+        "verdict": "pass"
+      },
+      "category": "建築物",
+      "clarity": "High; its meaning is apparent.",
+      "concreteness": "Moderate; a journey experienced in the physical world.",
+      "definition": "A commute is a regular journey between a person's home and place of work.",
+      "dxy": 0.6342021226882935,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": true,
+      "familiarity": "Very high; common among workers.",
+      "generation_rank": 15,
+      "id": "c13-06-y-15",
+      "name": "commute",
+      "pair_id": "c13-06-15",
+      "pos": "noun",
+      "rank": 2,
+      "token_diff": 0,
+      "x_id": "c13-06",
+      "x_tokens": 2,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [
+        "staff member",
+        "worker"
+      ],
+      "ambiguity": "Low; clearly refers to a paid worker.",
+      "audit": {
+        "id": "c13-06-y-16",
+        "missing_aliases": [
+          "staff member"
+        ],
+        "reason": "The definition is clear and accurate for the common employment sense. Employee is a familiar noun and is not a direct synonym, hypernym, or hyponym of an office building.",
+        "verdict": "pass"
+      },
+      "category": "建築物",
+      "clarity": "High; the role is clear.",
+      "concreteness": "Very high; a person.",
+      "definition": "An employee is a person who works for an organization in return for pay.",
+      "dxy": 0.5539501309394836,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Very high; common in workplaces.",
+      "generation_rank": 16,
+      "id": "c13-06-y-16",
+      "name": "employee",
+      "pair_id": "c13-06-16",
+      "pos": "noun",
+      "rank": 14,
+      "token_diff": 1,
+      "x_id": "c13-06",
+      "x_tokens": 2,
+      "y_tokens": 1
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Low; clearly refers to an urban settlement.",
+      "audit": {
+        "id": "c13-06-y-17",
+        "missing_aliases": [],
+        "reason": "The definition is clear and broadly accurate for the common urban-settlement sense. City is a familiar noun and has no direct synonym or hypernym/hyponym relation to an office building.",
+        "verdict": "pass"
+      },
+      "category": "建築物",
+      "clarity": "High; its general meaning is clear.",
+      "concreteness": "High; a physical inhabited place.",
+      "definition": "A city is a large and densely populated urban settlement.",
+      "dxy": 0.6508811712265015,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Very high; widely known.",
+      "generation_rank": 17,
+      "id": "c13-06-y-17",
+      "name": "city",
+      "pair_id": "c13-06-17",
+      "pos": "noun",
+      "rank": 7,
+      "token_diff": 1,
+      "x_id": "c13-06",
+      "x_tokens": 2,
+      "y_tokens": 1
+    },
+    {
+      "aliases": [
+        "court building"
+      ],
+      "ambiguity": "Low; clearly refers to a judicial building.",
+      "audit": {
+        "id": "c13-06-y-18",
+        "missing_aliases": [],
+        "reason": "The definition clearly and accurately describes a courthouse. It is a familiar noun and is not a direct synonym, hypernym, or hyponym of an office building.",
+        "verdict": "pass"
+      },
+      "category": "建築物",
+      "clarity": "High; its function is apparent.",
+      "concreteness": "Very high; a physical structure.",
+      "definition": "A courthouse is a building where legal cases are heard and official court business is conducted.",
+      "dxy": 0.5188007354736328,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "High; a recognized public building.",
+      "generation_rank": 18,
+      "id": "c13-06-y-18",
+      "name": "courthouse",
+      "pair_id": "c13-06-18",
+      "pos": "noun",
+      "rank": 13,
+      "token_diff": 0,
+      "x_id": "c13-06",
+      "x_tokens": 2,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Low; clearly refers to an information resource center.",
+      "audit": {
+        "id": "c13-06-y-19",
+        "missing_aliases": [],
+        "reason": "The definition is clear and accurate for the common institution or place sense of library. It is a familiar noun and has no direct synonym or hypernym/hyponym relation to an office building.",
+        "verdict": "pass"
+      },
+      "category": "建築物",
+      "clarity": "High; its purpose is clear.",
+      "concreteness": "High; usually a physical place.",
+      "definition": "A library is a place where books and other information resources are kept for people to use.",
+      "dxy": 0.6580713391304016,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Very high; common in communities.",
+      "generation_rank": 19,
+      "id": "c13-06-y-19",
+      "name": "library",
+      "pair_id": "c13-06-19",
+      "pos": "noun",
+      "rank": 6,
+      "token_diff": 1,
+      "x_id": "c13-06",
+      "x_tokens": 2,
+      "y_tokens": 1
+    },
+    {
+      "aliases": [
+        "generating station",
+        "power station"
+      ],
+      "ambiguity": "Low; clearly refers to an electricity-generating facility.",
+      "audit": {
+        "id": "c13-06-y-20",
+        "missing_aliases": [
+          "generating station"
+        ],
+        "reason": "The definition is clear and accurate for an electricity-generating power plant. It is a familiar noun and is not a direct synonym, hypernym, or hyponym of an office building.",
+        "verdict": "pass"
+      },
+      "category": "建築物",
+      "clarity": "High; its function is apparent.",
+      "concreteness": "Very high; a physical industrial site.",
+      "definition": "A power plant is a facility that generates electricity for distribution to users.",
+      "dxy": 0.6483758091926575,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": true,
+      "familiarity": "High; a recognized type of infrastructure.",
+      "generation_rank": 20,
+      "id": "c13-06-y-20",
+      "name": "power plant",
+      "pair_id": "c13-06-20",
+      "pos": "noun",
+      "rank": 1,
+      "token_diff": 0,
+      "x_id": "c13-06",
+      "x_tokens": 2,
+      "y_tokens": 2
+    }
+  ]
+}

@@ -1,0 +1,705 @@
+{
+  "models": {
+    "api": {
+      "model": "gpt-6-luna",
+      "reasoning_effort": "medium",
+      "temperature": null
+    },
+    "embedding": {
+      "id": "sentence-transformers/all-mpnet-base-v2",
+      "revision": "e8c3b32edf5434bc2275fc9bab85f82640a19130"
+    },
+    "models": {
+      "0.5B": {
+        "hidden_size": 896,
+        "id": "Qwen/Qwen2.5-0.5B-Instruct",
+        "layers": 24,
+        "revision": "7ae557604adf67be50417f59c2c2f167def9a775"
+      },
+      "1.5B": {
+        "id": "Qwen/Qwen2.5-1.5B-Instruct",
+        "revision": null
+      },
+      "3B": {
+        "id": "Qwen/Qwen2.5-3B-Instruct",
+        "revision": null
+      },
+      "7B": {
+        "id": "Qwen/Qwen2.5-7B-Instruct",
+        "revision": null
+      }
+    },
+    "primary": "0.5B"
+  },
+  "x": {
+    "aliases": [
+      "exercise book",
+      "notepad"
+    ],
+    "ambiguity": "Low; usually refers to a book of pages for notes.",
+    "audit": {
+      "id": "c12-03",
+      "missing_aliases": [
+        "exercise book"
+      ],
+      "reason": "Common and clear noun. The definition is accurate; “notepad” is a near-synonym, although it often refers to a pad of unbound sheets rather than a bound notebook.",
+      "verdict": "pass"
+    },
+    "category": "文房具",
+    "clarity": "Clear and specific.",
+    "concreteness": "A physical object.",
+    "definition": "A notebook is a set of blank or lined pages bound together for writing in.",
+    "excluded_reasons": [],
+    "familiarity": "Very familiar.",
+    "generation_rank": 3,
+    "id": "c12-03",
+    "name": "notebook",
+    "pos": "noun"
+  },
+  "y_candidates": [
+    {
+      "aliases": [
+        "lead pencil"
+      ],
+      "ambiguity": "Low; a familiar writing tool.",
+      "audit": {
+        "id": "c12-03-y-01",
+        "missing_aliases": [
+          "lead pencil"
+        ],
+        "reason": "Very familiar noun; the definition is clear and accurate for a pencil. It has the same part of speech as X and is neither a synonym, alias, nor direct hypernym or hyponym of X.",
+        "verdict": "pass"
+      },
+      "category": "文房具",
+      "clarity": "Clear and specific.",
+      "concreteness": "A physical object.",
+      "definition": "A pencil is a writing tool with a core that leaves marks on paper.",
+      "dxy": 0.5038278698921204,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Very familiar.",
+      "generation_rank": 1,
+      "id": "c12-03-y-01",
+      "name": "pencil",
+      "pair_id": "c12-03-01",
+      "pos": "noun",
+      "rank": 13,
+      "token_diff": 0,
+      "x_id": "c12-03",
+      "x_tokens": 2,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [
+        "ink pen"
+      ],
+      "ambiguity": "Low; a familiar writing instrument.",
+      "audit": {
+        "id": "c12-03-y-02",
+        "missing_aliases": [
+          "ink pen"
+        ],
+        "reason": "Very familiar noun; the definition is clear and accurate for an ink-writing instrument. It has the same part of speech as X and is neither a synonym, alias, nor direct hypernym or hyponym of X.",
+        "verdict": "pass"
+      },
+      "category": "文房具",
+      "clarity": "Clear and specific.",
+      "concreteness": "A physical object.",
+      "definition": "A pen is a writing instrument that uses ink to make marks.",
+      "dxy": 0.43056774139404297,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Very familiar.",
+      "generation_rank": 2,
+      "id": "c12-03-y-02",
+      "name": "pen",
+      "pair_id": "c12-03-02",
+      "pos": "noun",
+      "rank": 20,
+      "token_diff": 1,
+      "x_id": "c12-03",
+      "x_tokens": 2,
+      "y_tokens": 1
+    },
+    {
+      "aliases": [
+        "rubber"
+      ],
+      "ambiguity": "Low; a common school supply.",
+      "audit": {
+        "id": "c12-03-y-03",
+        "missing_aliases": [],
+        "reason": "Very familiar noun; the definition is clear and accurate. “Rubber” is already listed as an alternate name. It has the same part of speech as X and is neither a synonym, alias, nor direct hypernym or hyponym of X.",
+        "verdict": "pass"
+      },
+      "category": "文房具",
+      "clarity": "Clear and specific.",
+      "concreteness": "A physical object.",
+      "definition": "An eraser is an object used to remove pencil marks from a surface.",
+      "dxy": 0.6455173492431641,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": true,
+      "familiarity": "Very familiar.",
+      "generation_rank": 3,
+      "id": "c12-03-y-03",
+      "name": "eraser",
+      "pair_id": "c12-03-03",
+      "pos": "noun",
+      "rank": 3,
+      "token_diff": 0,
+      "x_id": "c12-03",
+      "x_tokens": 2,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [
+        "rule"
+      ],
+      "ambiguity": "Low; the measuring tool is a common meaning.",
+      "audit": {
+        "id": "c12-03-y-04",
+        "missing_aliases": [
+          "rule"
+        ],
+        "reason": "Very familiar noun; the definition clearly describes the measuring tool and is accurate. It has the same part of speech as X and is neither a synonym, alias, nor direct hypernym or hyponym of X.",
+        "verdict": "pass"
+      },
+      "category": "文房具",
+      "clarity": "Clear and specific.",
+      "concreteness": "A physical object.",
+      "definition": "A ruler is a straight-edged tool marked with units for measuring length.",
+      "dxy": 0.669171154499054,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": true,
+      "familiarity": "Very familiar.",
+      "generation_rank": 4,
+      "id": "c12-03-y-04",
+      "name": "ruler",
+      "pair_id": "c12-03-04",
+      "pos": "noun",
+      "rank": 2,
+      "token_diff": 0,
+      "x_id": "c12-03",
+      "x_tokens": 2,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [
+        "file folder"
+      ],
+      "ambiguity": "Low; a common paper organizer.",
+      "audit": {
+        "id": "c12-03-y-05",
+        "missing_aliases": [],
+        "reason": "Very familiar noun; the definition is clear and accurate for a paper-organizing folder. “File folder” is already listed. It has the same part of speech as X and is neither a synonym, alias, nor direct hypernym or hyponym of X.",
+        "verdict": "pass"
+      },
+      "category": "文房具",
+      "clarity": "Clear and specific.",
+      "concreteness": "A physical object.",
+      "definition": "A folder is a cover used to hold and organize loose papers.",
+      "dxy": 0.5303434729576111,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Very familiar.",
+      "generation_rank": 5,
+      "id": "c12-03-y-05",
+      "name": "folder",
+      "pair_id": "c12-03-05",
+      "pos": "noun",
+      "rank": 18,
+      "token_diff": 1,
+      "x_id": "c12-03",
+      "x_tokens": 2,
+      "y_tokens": 1
+    },
+    {
+      "aliases": [
+        "loose-leaf binder",
+        "ring binder"
+      ],
+      "ambiguity": "Low; a common office and school item.",
+      "audit": {
+        "id": "c12-03-y-06",
+        "missing_aliases": [
+          "loose-leaf binder"
+        ],
+        "reason": "Very familiar noun; the definition is clear and accurate for a ring- or clip-style binder. “Ring binder” is already listed. It has the same part of speech as X and is neither a synonym, alias, nor direct hypernym or hyponym of X.",
+        "verdict": "pass"
+      },
+      "category": "文房具",
+      "clarity": "Clear and specific.",
+      "concreteness": "A physical object.",
+      "definition": "A binder is a cover with rings or clips that hold punched papers together.",
+      "dxy": 0.47910773754119873,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Very familiar.",
+      "generation_rank": 6,
+      "id": "c12-03-y-06",
+      "name": "binder",
+      "pair_id": "c12-03-06",
+      "pos": "noun",
+      "rank": 14,
+      "token_diff": 0,
+      "x_id": "c12-03",
+      "x_tokens": 2,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Low; a recognizable writing aid.",
+      "audit": {
+        "id": "c12-03-y-07",
+        "missing_aliases": [],
+        "reason": "Very familiar noun; the definition clearly and accurately describes a clipboard. It has the same part of speech as X and is neither a synonym, alias, nor direct hypernym or hyponym of X.",
+        "verdict": "pass"
+      },
+      "category": "文房具",
+      "clarity": "Clear and specific.",
+      "concreteness": "A physical object.",
+      "definition": "A clipboard is a flat board with a clip for holding papers while writing.",
+      "dxy": 0.5154584646224976,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Very familiar.",
+      "generation_rank": 7,
+      "id": "c12-03-y-07",
+      "name": "clipboard",
+      "pair_id": "c12-03-07",
+      "pos": "noun",
+      "rank": 19,
+      "token_diff": 1,
+      "x_id": "c12-03",
+      "x_tokens": 2,
+      "y_tokens": 1
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Low; a common office tool.",
+      "audit": {
+        "id": "c12-03-y-08",
+        "missing_aliases": [],
+        "reason": "Very familiar noun; the definition clearly and accurately describes a stapler. It has the same part of speech as X and is neither a synonym, alias, nor direct hypernym or hyponym of X.",
+        "verdict": "pass"
+      },
+      "category": "文房具",
+      "clarity": "Clear and specific.",
+      "concreteness": "A physical object.",
+      "definition": "A stapler is a device that fastens sheets of paper with metal staples.",
+      "dxy": 0.5871132612228394,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Very familiar.",
+      "generation_rank": 8,
+      "id": "c12-03-y-08",
+      "name": "stapler",
+      "pair_id": "c12-03-08",
+      "pos": "noun",
+      "rank": 16,
+      "token_diff": 1,
+      "x_id": "c12-03",
+      "x_tokens": 2,
+      "y_tokens": 3
+    },
+    {
+      "aliases": [
+        "paperclip"
+      ],
+      "ambiguity": "Low; a familiar paper-fastening item.",
+      "audit": {
+        "id": "c12-03-y-09",
+        "missing_aliases": [],
+        "reason": "Very familiar noun; the definition is clear and accurate. “Paperclip” is already listed as an alternate spelling. It has the same part of speech as X and is neither a synonym, alias, nor direct hypernym or hyponym of X.",
+        "verdict": "pass"
+      },
+      "category": "文房具",
+      "clarity": "Clear and specific.",
+      "concreteness": "A physical object.",
+      "definition": "A paper clip is a bent piece of wire used to fasten sheets of paper temporarily.",
+      "dxy": 0.5690751671791077,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Very familiar.",
+      "generation_rank": 9,
+      "id": "c12-03-y-09",
+      "name": "paper clip",
+      "pair_id": "c12-03-09",
+      "pos": "noun",
+      "rank": 9,
+      "token_diff": 0,
+      "x_id": "c12-03",
+      "x_tokens": 2,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [
+        "note card",
+        "record card"
+      ],
+      "ambiguity": "Low; a common small card for notes.",
+      "audit": {
+        "id": "c12-03-y-10",
+        "missing_aliases": [
+          "note card"
+        ],
+        "reason": "Familiar noun; the definition is clear and accurate for an index card. “Record card” is already listed. It has the same part of speech as X and is neither a synonym, alias, nor direct hypernym or hyponym of X.",
+        "verdict": "pass"
+      },
+      "category": "文房具",
+      "clarity": "Clear and specific.",
+      "concreteness": "A physical object.",
+      "definition": "An index card is a small, stiff card used for writing brief notes or information.",
+      "dxy": 0.6245000958442688,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": true,
+      "familiarity": "Familiar.",
+      "generation_rank": 10,
+      "id": "c12-03-y-10",
+      "name": "index card",
+      "pair_id": "c12-03-10",
+      "pos": "noun",
+      "rank": 4,
+      "token_diff": 0,
+      "x_id": "c12-03",
+      "x_tokens": 2,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [
+        "adhesive note",
+        "Post-it note"
+      ],
+      "ambiguity": "Low; a familiar self-sticking note.",
+      "audit": {
+        "id": "c12-03-y-11",
+        "missing_aliases": [
+          "Post-it note"
+        ],
+        "reason": "Very familiar noun; the definition is clear and accurate. “Adhesive note” is already listed, and the product name “Post-it note” is a common alternate name. It has the same part of speech as X and is neither a synonym, alias, nor direct hypernym or hyponym of X.",
+        "verdict": "pass"
+      },
+      "category": "文房具",
+      "clarity": "Clear and specific.",
+      "concreteness": "A physical object.",
+      "definition": "A sticky note is a small sheet of paper with an adhesive strip for temporary attachment.",
+      "dxy": 0.5241778492927551,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Very familiar.",
+      "generation_rank": 11,
+      "id": "c12-03-y-11",
+      "name": "sticky note",
+      "pair_id": "c12-03-11",
+      "pos": "noun",
+      "rank": 12,
+      "token_diff": 0,
+      "x_id": "c12-03",
+      "x_tokens": 2,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [
+        "mailing envelope"
+      ],
+      "ambiguity": "Low; a common mailing item.",
+      "audit": {
+        "id": "c12-03-y-12",
+        "missing_aliases": [
+          "mailing envelope"
+        ],
+        "reason": "Very familiar noun; the definition is clear and accurate, though mailing is a common use rather than a requirement. It has the same part of speech as X and is neither a synonym, alias, nor direct hypernym or hyponym of X.",
+        "verdict": "pass"
+      },
+      "category": "文房具",
+      "clarity": "Clear and specific.",
+      "concreteness": "A physical object.",
+      "definition": "An envelope is a paper container used for enclosing and mailing a letter or document.",
+      "dxy": 0.47905051708221436,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Very familiar.",
+      "generation_rank": 12,
+      "id": "c12-03-y-12",
+      "name": "envelope",
+      "pair_id": "c12-03-12",
+      "pos": "noun",
+      "rank": 15,
+      "token_diff": 0,
+      "x_id": "c12-03",
+      "x_tokens": 2,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [
+        "course book",
+        "coursebook"
+      ],
+      "ambiguity": "Low; a familiar educational book.",
+      "audit": {
+        "id": "c12-03-y-13",
+        "missing_aliases": [
+          "course book"
+        ],
+        "reason": "Very familiar noun; the definition is clear and accurate. “Coursebook” is already listed as an alternate name. It has the same part of speech as X and is neither a synonym, alias, nor direct hypernym or hyponym of X.",
+        "verdict": "pass"
+      },
+      "category": "文房具",
+      "clarity": "Clear and specific.",
+      "concreteness": "A physical object.",
+      "definition": "A textbook is a book designed to teach a subject through organized lessons and information.",
+      "dxy": 0.5369776487350464,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Very familiar.",
+      "generation_rank": 13,
+      "id": "c12-03-y-13",
+      "name": "textbook",
+      "pair_id": "c12-03-13",
+      "pos": "noun",
+      "rank": 11,
+      "token_diff": 0,
+      "x_id": "c12-03",
+      "x_tokens": 2,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Low; commonly refers to a date-organizing chart or system.",
+      "audit": {
+        "id": "c12-03-y-14",
+        "missing_aliases": [],
+        "reason": "Very familiar noun; the definition clearly and accurately describes a calendar, while allowing either a physical chart or a system. It has the same part of speech as X and is neither a synonym, alias, nor direct hypernym or hyponym of X.",
+        "verdict": "pass"
+      },
+      "category": "文房具",
+      "clarity": "Clear and specific.",
+      "concreteness": "Often a physical object, though it may be digital.",
+      "definition": "A calendar is a chart or system that shows the days, weeks, and months of a year.",
+      "dxy": 0.7051726579666138,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Very familiar.",
+      "generation_rank": 14,
+      "id": "c12-03-y-14",
+      "name": "calendar",
+      "pair_id": "c12-03-14",
+      "pos": "noun",
+      "rank": 6,
+      "token_diff": 1,
+      "x_id": "c12-03",
+      "x_tokens": 2,
+      "y_tokens": 1
+    },
+    {
+      "aliases": [
+        "writing desk"
+      ],
+      "ambiguity": "Low; a common item of furniture.",
+      "audit": {
+        "id": "c12-03-y-15",
+        "missing_aliases": [
+          "writing desk"
+        ],
+        "reason": "Very familiar noun; the definition is clear and accurate for a desk. It has the same part of speech as X and is neither a synonym, alias, nor direct hypernym or hyponym of X.",
+        "verdict": "pass"
+      },
+      "category": "文房具",
+      "clarity": "Clear and specific.",
+      "concreteness": "A physical object.",
+      "definition": "A desk is a piece of furniture with a flat surface used for working or studying.",
+      "dxy": 0.564434289932251,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Very familiar.",
+      "generation_rank": 15,
+      "id": "c12-03-y-15",
+      "name": "desk",
+      "pair_id": "c12-03-15",
+      "pos": "noun",
+      "rank": 17,
+      "token_diff": 1,
+      "x_id": "c12-03",
+      "x_tokens": 2,
+      "y_tokens": 1
+    },
+    {
+      "aliases": [
+        "knapsack",
+        "rucksack"
+      ],
+      "ambiguity": "Low; a familiar type of bag.",
+      "audit": {
+        "id": "c12-03-y-16",
+        "missing_aliases": [
+          "knapsack"
+        ],
+        "reason": "Very familiar noun; the definition is clear and accurate. “Rucksack” is already listed as an alternate name. It has the same part of speech as X and is neither a synonym, alias, nor direct hypernym or hyponym of X.",
+        "verdict": "pass"
+      },
+      "category": "文房具",
+      "clarity": "Clear and specific.",
+      "concreteness": "A physical object.",
+      "definition": "A backpack is a bag carried on the back with shoulder straps.",
+      "dxy": 0.7110562920570374,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": true,
+      "familiarity": "Very familiar.",
+      "generation_rank": 16,
+      "id": "c12-03-y-16",
+      "name": "backpack",
+      "pair_id": "c12-03-16",
+      "pos": "noun",
+      "rank": 1,
+      "token_diff": 0,
+      "x_id": "c12-03",
+      "x_tokens": 2,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [
+        "dry-erase board",
+        "marker board"
+      ],
+      "ambiguity": "Low; a familiar reusable writing surface.",
+      "audit": {
+        "id": "c12-03-y-17",
+        "missing_aliases": [
+          "marker board"
+        ],
+        "reason": "Very familiar noun; the definition clearly and accurately describes a whiteboard. “Dry-erase board” is already listed. It has the same part of speech as X and is neither a synonym, alias, nor direct hypernym or hyponym of X.",
+        "verdict": "pass"
+      },
+      "category": "文房具",
+      "clarity": "Clear and specific.",
+      "concreteness": "A physical object.",
+      "definition": "A whiteboard is a smooth board designed for writing on with erasable markers.",
+      "dxy": 0.5495133399963379,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Very familiar.",
+      "generation_rank": 17,
+      "id": "c12-03-y-17",
+      "name": "whiteboard",
+      "pair_id": "c12-03-17",
+      "pos": "noun",
+      "rank": 10,
+      "token_diff": 0,
+      "x_id": "c12-03",
+      "x_tokens": 2,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Low; a common calculating device.",
+      "audit": {
+        "id": "c12-03-y-18",
+        "missing_aliases": [],
+        "reason": "Very familiar noun; the definition is clear and accurate for a calculating device. It has the same part of speech as X and is neither a synonym, alias, nor direct hypernym or hyponym of X.",
+        "verdict": "pass"
+      },
+      "category": "文房具",
+      "clarity": "Clear and specific.",
+      "concreteness": "A physical object.",
+      "definition": "A calculator is a device used to perform mathematical calculations.",
+      "dxy": 0.7141343355178833,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": true,
+      "familiarity": "Very familiar.",
+      "generation_rank": 18,
+      "id": "c12-03-y-18",
+      "name": "calculator",
+      "pair_id": "c12-03-18",
+      "pos": "noun",
+      "rank": 5,
+      "token_diff": 1,
+      "x_id": "c12-03",
+      "x_tokens": 2,
+      "y_tokens": 1
+    },
+    {
+      "aliases": [
+        "computer keyboard"
+      ],
+      "ambiguity": "Moderate; it can refer to computer or musical instruments.",
+      "audit": {
+        "id": "c12-03-y-19",
+        "missing_aliases": [
+          "computer keyboard"
+        ],
+        "reason": "Very familiar noun; the definition clearly identifies the computer-input sense and is accurate, despite the word also naming musical instruments. It has the same part of speech as X and is neither a synonym, alias, nor direct hypernym or hyponym of X.",
+        "verdict": "pass"
+      },
+      "category": "文房具",
+      "clarity": "Clear when referring to a computer input device.",
+      "concreteness": "A physical object.",
+      "definition": "A keyboard is a set of keys used to enter letters and commands into a device.",
+      "dxy": 0.6312662363052368,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Very familiar.",
+      "generation_rank": 19,
+      "id": "c12-03-y-19",
+      "name": "keyboard",
+      "pair_id": "c12-03-19",
+      "pos": "noun",
+      "rank": 8,
+      "token_diff": 1,
+      "x_id": "c12-03",
+      "x_tokens": 2,
+      "y_tokens": 1
+    },
+    {
+      "aliases": [
+        "photographic camera"
+      ],
+      "ambiguity": "Low; a familiar image-recording device.",
+      "audit": {
+        "id": "c12-03-y-20",
+        "missing_aliases": [
+          "photographic camera"
+        ],
+        "reason": "Very familiar noun; the definition is clear and accurate for an image-recording device. It has the same part of speech as X and is neither a synonym, alias, nor direct hypernym or hyponym of X.",
+        "verdict": "pass"
+      },
+      "category": "文房具",
+      "clarity": "Clear and specific.",
+      "concreteness": "A physical object.",
+      "definition": "A camera is a device that records images as photographs or video.",
+      "dxy": 0.6611020565032959,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Very familiar.",
+      "generation_rank": 20,
+      "id": "c12-03-y-20",
+      "name": "camera",
+      "pair_id": "c12-03-20",
+      "pos": "noun",
+      "rank": 7,
+      "token_diff": 1,
+      "x_id": "c12-03",
+      "x_tokens": 2,
+      "y_tokens": 1
+    }
+  ]
+}

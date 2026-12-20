@@ -1,0 +1,700 @@
+{
+  "models": {
+    "api": {
+      "model": "gpt-6-luna",
+      "reasoning_effort": "medium",
+      "temperature": null
+    },
+    "embedding": {
+      "id": "sentence-transformers/all-mpnet-base-v2",
+      "revision": "e8c3b32edf5434bc2275fc9bab85f82640a19130"
+    },
+    "models": {
+      "0.5B": {
+        "hidden_size": 896,
+        "id": "Qwen/Qwen2.5-0.5B-Instruct",
+        "layers": 24,
+        "revision": "7ae557604adf67be50417f59c2c2f167def9a775"
+      },
+      "1.5B": {
+        "id": "Qwen/Qwen2.5-1.5B-Instruct",
+        "revision": null
+      },
+      "3B": {
+        "id": "Qwen/Qwen2.5-3B-Instruct",
+        "revision": null
+      },
+      "7B": {
+        "id": "Qwen/Qwen2.5-7B-Instruct",
+        "revision": null
+      }
+    },
+    "primary": "0.5B"
+  },
+  "x": {
+    "aliases": [
+      "jersey",
+      "jumper",
+      "pullover"
+    ],
+    "ambiguity": "Low; usually means a knitted upper-body garment.",
+    "audit": {
+      "id": "c10-09",
+      "missing_aliases": [
+        "jersey"
+      ],
+      "reason": "The definition is clear and broadly accurate for a sweater. The part of speech is correct; X is null, so the requested relation checks for Y do not apply.",
+      "verdict": "pass"
+    },
+    "category": "衣類",
+    "clarity": "Clear, though regional names differ.",
+    "concreteness": "A tangible knitted garment.",
+    "definition": "A warm knitted garment worn on the upper body.",
+    "excluded_reasons": [],
+    "familiarity": "Very familiar in everyday English.",
+    "generation_rank": 9,
+    "id": "c10-09",
+    "name": "sweater",
+    "pos": "noun"
+  },
+  "y_candidates": [
+    {
+      "aliases": [
+        "tee",
+        "tee shirt",
+        "tee-shirt"
+      ],
+      "ambiguity": "Low; usually refers to a casual short-sleeved shirt.",
+      "audit": {
+        "id": "c10-09-y-01",
+        "missing_aliases": [
+          "tee-shirt"
+        ],
+        "reason": "T-shirt is a familiar noun, and the definition describes its common form clearly. Round necklines are typical but not universal; it is not synonymous with, nor a direct hypernym or hyponym of, sweater.",
+        "verdict": "pass"
+      },
+      "category": "衣類",
+      "clarity": "Clear, common clothing term.",
+      "concreteness": "A tangible item of clothing.",
+      "definition": "A lightweight shirt with short sleeves and a round neckline.",
+      "dxy": 0.45985519886016846,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Very familiar in everyday English.",
+      "generation_rank": 1,
+      "id": "c10-09-y-01",
+      "name": "T-shirt",
+      "pair_id": "c10-09-01",
+      "pos": "noun",
+      "rank": 9,
+      "token_diff": 1,
+      "x_id": "c10-09",
+      "x_tokens": 3,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Low; usually means an outer garment.",
+      "audit": {
+        "id": "c10-09-y-02",
+        "missing_aliases": [],
+        "reason": "Jacket is a familiar noun, and the definition is clear and broadly accurate. It is not synonymous with, nor a direct hypernym or hyponym of, sweater.",
+        "verdict": "pass"
+      },
+      "category": "衣類",
+      "clarity": "Clear, common clothing term.",
+      "concreteness": "A tangible item of clothing.",
+      "definition": "A short coat worn over other clothing for warmth or protection.",
+      "dxy": 0.2516558766365051,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Very familiar in everyday English.",
+      "generation_rank": 2,
+      "id": "c10-09-y-02",
+      "name": "jacket",
+      "pair_id": "c10-09-02",
+      "pos": "noun",
+      "rank": 15,
+      "token_diff": 1,
+      "x_id": "c10-09",
+      "x_tokens": 3,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [
+        "overcoat"
+      ],
+      "ambiguity": "Low; usually means a warm outer garment.",
+      "audit": {
+        "id": "c10-09-y-03",
+        "missing_aliases": [
+          "overcoat"
+        ],
+        "reason": "Coat is a familiar noun, and the definition is clear for the common long outer garment sense. It is not synonymous with, nor a direct hypernym or hyponym of, sweater.",
+        "verdict": "pass"
+      },
+      "category": "衣類",
+      "clarity": "Clear, common clothing term.",
+      "concreteness": "A tangible item of clothing.",
+      "definition": "A long outer garment worn to keep the body warm.",
+      "dxy": 0.1478157639503479,
+      "eligible": false,
+      "excluded_reasons": [
+        "token_difference"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "Very familiar in everyday English.",
+      "generation_rank": 3,
+      "id": "c10-09-y-03",
+      "name": "coat",
+      "pair_id": "c10-09-03",
+      "pos": "noun",
+      "rank": null,
+      "token_diff": 2,
+      "x_id": "c10-09",
+      "x_tokens": 3,
+      "y_tokens": 1
+    },
+    {
+      "aliases": [
+        "muffler"
+      ],
+      "ambiguity": "Low; usually refers to a neck garment.",
+      "audit": {
+        "id": "c10-09-y-04",
+        "missing_aliases": [
+          "muffler"
+        ],
+        "reason": "Scarf is a familiar noun, and the definition is clear and accurate. It is not synonymous with, nor a direct hypernym or hyponym of, sweater.",
+        "verdict": "pass"
+      },
+      "category": "衣類",
+      "clarity": "Clear, common clothing term.",
+      "concreteness": "A tangible clothing accessory.",
+      "definition": "A length of fabric worn around the neck for warmth or decoration.",
+      "dxy": 0.25897181034088135,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Very familiar in everyday English.",
+      "generation_rank": 4,
+      "id": "c10-09-y-04",
+      "name": "scarf",
+      "pair_id": "c10-09-04",
+      "pos": "noun",
+      "rank": 14,
+      "token_diff": 1,
+      "x_id": "c10-09",
+      "x_tokens": 3,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Low; usually means a hand covering.",
+      "audit": {
+        "id": "c10-09-y-05",
+        "missing_aliases": [],
+        "reason": "Glove is a familiar noun, and the definition accurately distinguishes it from a hand covering without separate finger sections. It is not synonymous with, nor a direct hypernym or hyponym of, sweater.",
+        "verdict": "pass"
+      },
+      "category": "衣類",
+      "clarity": "Clear, common clothing term.",
+      "concreteness": "A tangible clothing accessory.",
+      "definition": "A covering worn on the hand, with separate sections for the fingers.",
+      "dxy": 0.334989070892334,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Very familiar in everyday English.",
+      "generation_rank": 5,
+      "id": "c10-09-y-05",
+      "name": "glove",
+      "pair_id": "c10-09-05",
+      "pos": "noun",
+      "rank": 12,
+      "token_diff": 1,
+      "x_id": "c10-09",
+      "x_tokens": 3,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Low; usually refers to a foot covering.",
+      "audit": {
+        "id": "c10-09-y-06",
+        "missing_aliases": [],
+        "reason": "Sock is a familiar noun, and the definition is clear and accurate. It is not synonymous with, nor a direct hypernym or hyponym of, sweater.",
+        "verdict": "pass"
+      },
+      "category": "衣類",
+      "clarity": "Clear, common clothing term.",
+      "concreteness": "A tangible item of clothing.",
+      "definition": "A soft garment worn on the foot, usually beneath a shoe.",
+      "dxy": 0.3450365662574768,
+      "eligible": false,
+      "excluded_reasons": [
+        "token_difference"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "Very familiar in everyday English.",
+      "generation_rank": 6,
+      "id": "c10-09-y-06",
+      "name": "sock",
+      "pair_id": "c10-09-06",
+      "pos": "noun",
+      "rank": null,
+      "token_diff": 2,
+      "x_id": "c10-09",
+      "x_tokens": 3,
+      "y_tokens": 1
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Low; usually means a head covering.",
+      "audit": {
+        "id": "c10-09-y-07",
+        "missing_aliases": [],
+        "reason": "Hat is a familiar noun, and the definition is clear and broadly accurate. It is not synonymous with, nor a direct hypernym or hyponym of, sweater.",
+        "verdict": "pass"
+      },
+      "category": "衣類",
+      "clarity": "Clear, common clothing term.",
+      "concreteness": "A tangible clothing accessory.",
+      "definition": "A shaped covering worn on the head.",
+      "dxy": 0.2972198724746704,
+      "eligible": false,
+      "excluded_reasons": [
+        "token_difference"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "Very familiar in everyday English.",
+      "generation_rank": 7,
+      "id": "c10-09-y-07",
+      "name": "hat",
+      "pair_id": "c10-09-07",
+      "pos": "noun",
+      "rank": null,
+      "token_diff": 2,
+      "x_id": "c10-09",
+      "x_tokens": 3,
+      "y_tokens": 1
+    },
+    {
+      "aliases": [
+        "pants",
+        "slacks"
+      ],
+      "ambiguity": "Medium; the word pants has different regional meanings.",
+      "audit": {
+        "id": "c10-09-y-08",
+        "missing_aliases": [
+          "slacks"
+        ],
+        "reason": "Trousers is a familiar noun, and the definition is clear and accurate for the usual full-length garment. The listed alias pants is regionally ambiguous, as noted. It is not synonymous with, nor a direct hypernym or hyponym of, sweater.",
+        "verdict": "pass"
+      },
+      "category": "衣類",
+      "clarity": "Clear, though regional names differ.",
+      "concreteness": "A tangible item of clothing.",
+      "definition": "A garment that covers the body from the waist to the ankles and has separate sections for each leg.",
+      "dxy": 0.35498523712158203,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": true,
+      "familiarity": "Very familiar in everyday English.",
+      "generation_rank": 8,
+      "id": "c10-09-y-08",
+      "name": "trousers",
+      "pair_id": "c10-09-08",
+      "pos": "noun",
+      "rank": 3,
+      "token_diff": 0,
+      "x_id": "c10-09",
+      "x_tokens": 3,
+      "y_tokens": 3
+    },
+    {
+      "aliases": [
+        "frock"
+      ],
+      "ambiguity": "Medium; the word also has verb uses.",
+      "audit": {
+        "id": "c10-09-y-09",
+        "missing_aliases": [
+          "frock"
+        ],
+        "reason": "Dress is a familiar noun, but the definition is too broad: it does not specify the characteristic one-piece garment and could also describe a skirt or other garment. It is not synonymous with, nor a direct hypernym or hyponym of, sweater.",
+        "verdict": "fail"
+      },
+      "category": "衣類",
+      "clarity": "Clear in its clothing sense.",
+      "concreteness": "A tangible item of clothing.",
+      "definition": "A garment that covers the body and hangs down over the legs.",
+      "dxy": 0.2736275792121887,
+      "eligible": false,
+      "excluded_reasons": [
+        "concept_audit_fail",
+        "token_difference"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "Very familiar in everyday English.",
+      "generation_rank": 9,
+      "id": "c10-09-y-09",
+      "name": "dress",
+      "pair_id": "c10-09-09",
+      "pos": "noun",
+      "rank": null,
+      "token_diff": 2,
+      "x_id": "c10-09",
+      "x_tokens": 3,
+      "y_tokens": 1
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Low; usually refers to footwear.",
+      "audit": {
+        "id": "c10-09-y-10",
+        "missing_aliases": [],
+        "reason": "Shoe is a familiar noun, and the definition is clear and broadly accurate. It is not synonymous with, nor a direct hypernym or hyponym of, sweater.",
+        "verdict": "pass"
+      },
+      "category": "衣類",
+      "clarity": "Clear, common clothing term.",
+      "concreteness": "A tangible item of footwear.",
+      "definition": "A covering worn on the foot, usually with a firm sole.",
+      "dxy": 0.37634074687957764,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Very familiar in everyday English.",
+      "generation_rank": 10,
+      "id": "c10-09-y-10",
+      "name": "shoe",
+      "pair_id": "c10-09-10",
+      "pos": "noun",
+      "rank": 11,
+      "token_diff": 1,
+      "x_id": "c10-09",
+      "x_tokens": 3,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Low; usually means a bed covering.",
+      "audit": {
+        "id": "c10-09-y-11",
+        "missing_aliases": [],
+        "reason": "Blanket is a familiar noun, and the definition is clear and accurate for a bed covering. It is not synonymous with, nor a direct hypernym or hyponym of, sweater.",
+        "verdict": "pass"
+      },
+      "category": "衣類",
+      "clarity": "Clear, common household term.",
+      "concreteness": "A tangible household fabric.",
+      "definition": "A large piece of thick fabric used to keep a person warm in bed.",
+      "dxy": 0.2668811082839966,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Very familiar in everyday English.",
+      "generation_rank": 11,
+      "id": "c10-09-y-11",
+      "name": "blanket",
+      "pair_id": "c10-09-11",
+      "pos": "noun",
+      "rank": 13,
+      "token_diff": 1,
+      "x_id": "c10-09",
+      "x_tokens": 3,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Low; usually refers to material for textile crafts.",
+      "audit": {
+        "id": "c10-09-y-12",
+        "missing_aliases": [],
+        "reason": "Yarn is a familiar noun, and the definition is clear and accurate for textile crafts. It is not synonymous with, nor a direct hypernym or hyponym of, sweater.",
+        "verdict": "pass"
+      },
+      "category": "衣類",
+      "clarity": "Clear, especially in craft contexts.",
+      "concreteness": "A tangible strand of fiber.",
+      "definition": "A long strand of fibers used for knitting or weaving.",
+      "dxy": 0.43256938457489014,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Familiar in everyday English.",
+      "generation_rank": 12,
+      "id": "c10-09-y-12",
+      "name": "yarn",
+      "pair_id": "c10-09-12",
+      "pos": "noun",
+      "rank": 10,
+      "token_diff": 1,
+      "x_id": "c10-09",
+      "x_tokens": 3,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [
+        "knitting pin"
+      ],
+      "ambiguity": "Low; usually means a tool for knitting.",
+      "audit": {
+        "id": "c10-09-y-13",
+        "missing_aliases": [
+          "knitting pin"
+        ],
+        "reason": "Knitting needle is a familiar noun in craft contexts, and the definition is clear and accurate. It is not synonymous with, nor a direct hypernym or hyponym of, sweater.",
+        "verdict": "pass"
+      },
+      "category": "衣類",
+      "clarity": "Clear, common craft term.",
+      "concreteness": "A tangible craft tool.",
+      "definition": "A slender rod used to form loops of yarn into knitted fabric.",
+      "dxy": 0.4239223003387451,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": true,
+      "familiarity": "Familiar to people who knit.",
+      "generation_rank": 13,
+      "id": "c10-09-y-13",
+      "name": "knitting needle",
+      "pair_id": "c10-09-13",
+      "pos": "noun",
+      "rank": 2,
+      "token_diff": 0,
+      "x_id": "c10-09",
+      "x_tokens": 3,
+      "y_tokens": 3
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Low; usually refers to animal fiber.",
+      "audit": {
+        "id": "c10-09-y-14",
+        "missing_aliases": [],
+        "reason": "Wool is a familiar noun, and the definition accurately describes the animal fiber and its textile use. It is not synonymous with, nor a direct hypernym or hyponym of, sweater.",
+        "verdict": "pass"
+      },
+      "category": "衣類",
+      "clarity": "Clear, common material term.",
+      "concreteness": "A tangible natural material.",
+      "definition": "The soft, curly hair of sheep and certain other animals, used as a textile fiber.",
+      "dxy": 0.483246386051178,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Very familiar in everyday English.",
+      "generation_rank": 14,
+      "id": "c10-09-y-14",
+      "name": "wool",
+      "pair_id": "c10-09-14",
+      "pos": "noun",
+      "rank": 8,
+      "token_diff": 1,
+      "x_id": "c10-09",
+      "x_tokens": 3,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [
+        "laundry machine",
+        "washer"
+      ],
+      "ambiguity": "Low; usually means a household laundry appliance.",
+      "audit": {
+        "id": "c10-09-y-15",
+        "missing_aliases": [
+          "laundry machine"
+        ],
+        "reason": "Washing machine is a familiar noun, and the definition is clear and accurate. The listed alias washer is common. It is not synonymous with, nor a direct hypernym or hyponym of, sweater.",
+        "verdict": "pass"
+      },
+      "category": "衣類",
+      "clarity": "Clear, common household term.",
+      "concreteness": "A tangible household appliance.",
+      "definition": "A machine that washes clothes and other fabrics.",
+      "dxy": 0.5348843336105347,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Very familiar in everyday English.",
+      "generation_rank": 15,
+      "id": "c10-09-y-15",
+      "name": "washing machine",
+      "pair_id": "c10-09-15",
+      "pos": "noun",
+      "rank": 6,
+      "token_diff": 1,
+      "x_id": "c10-09",
+      "x_tokens": 3,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [
+        "cupboard",
+        "wardrobe"
+      ],
+      "ambiguity": "Medium; its meaning varies somewhat by region.",
+      "audit": {
+        "id": "c10-09-y-16",
+        "missing_aliases": [
+          "cupboard",
+          "wardrobe"
+        ],
+        "reason": "Closet is a familiar noun, and the definition is clear for a storage space, though the precise sense varies by region. It is not synonymous with, nor a direct hypernym or hyponym of, sweater.",
+        "verdict": "pass"
+      },
+      "category": "衣類",
+      "clarity": "Clear, though regional usage differs.",
+      "concreteness": "A tangible storage space.",
+      "definition": "A small enclosed space used for storing clothes or other household items.",
+      "dxy": 0.5763646364212036,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": true,
+      "familiarity": "Very familiar in everyday English.",
+      "generation_rank": 16,
+      "id": "c10-09-y-16",
+      "name": "closet",
+      "pair_id": "c10-09-16",
+      "pos": "noun",
+      "rank": 4,
+      "token_diff": 1,
+      "x_id": "c10-09",
+      "x_tokens": 3,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [
+        "detergent",
+        "washing detergent"
+      ],
+      "ambiguity": "Low; usually means a product for washing laundry.",
+      "audit": {
+        "id": "c10-09-y-17",
+        "missing_aliases": [
+          "washing detergent"
+        ],
+        "reason": "Laundry detergent is a familiar noun, and the definition is clear and accurate. The listed alias detergent is broader but commonly used in context. It is not synonymous with, nor a direct hypernym or hyponym of, sweater.",
+        "verdict": "pass"
+      },
+      "category": "衣類",
+      "clarity": "Clear, common household term.",
+      "concreteness": "A tangible household product.",
+      "definition": "A cleaning substance used to wash clothes and other fabrics.",
+      "dxy": 0.5499140024185181,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": true,
+      "familiarity": "Very familiar in everyday English.",
+      "generation_rank": 17,
+      "id": "c10-09-y-17",
+      "name": "laundry detergent",
+      "pair_id": "c10-09-17",
+      "pos": "noun",
+      "rank": 1,
+      "token_diff": 0,
+      "x_id": "c10-09",
+      "x_tokens": 3,
+      "y_tokens": 3
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Low; usually refers to the farm animal.",
+      "audit": {
+        "id": "c10-09-y-18",
+        "missing_aliases": [],
+        "reason": "Sheep is a familiar noun, and the definition is clear and accurate. It is not synonymous with, nor a direct hypernym or hyponym of, sweater.",
+        "verdict": "pass"
+      },
+      "category": "衣類",
+      "clarity": "Clear, common animal name.",
+      "concreteness": "A tangible living animal.",
+      "definition": "A woolly farm animal raised for its fleece, meat, or milk.",
+      "dxy": 0.5408365726470947,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": true,
+      "familiarity": "Very familiar in everyday English.",
+      "generation_rank": 18,
+      "id": "c10-09-y-18",
+      "name": "sheep",
+      "pair_id": "c10-09-18",
+      "pos": "noun",
+      "rank": 5,
+      "token_diff": 1,
+      "x_id": "c10-09",
+      "x_tokens": 3,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [
+        "coffee mug"
+      ],
+      "ambiguity": "Medium; the word has several unrelated meanings.",
+      "audit": {
+        "id": "c10-09-y-19",
+        "missing_aliases": [
+          "coffee mug"
+        ],
+        "reason": "Mug is a familiar noun, and the definition clearly describes its common drinkware sense. It is not synonymous with, nor a direct hypernym or hyponym of, sweater.",
+        "verdict": "pass"
+      },
+      "category": "衣類",
+      "clarity": "Clear in its common drinkware sense.",
+      "concreteness": "A tangible household object.",
+      "definition": "A sturdy cup with a handle, used for hot drinks.",
+      "dxy": 0.5097059011459351,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Very familiar in everyday English.",
+      "generation_rank": 19,
+      "id": "c10-09-y-19",
+      "name": "mug",
+      "pair_id": "c10-09-19",
+      "pos": "noun",
+      "rank": 7,
+      "token_diff": 1,
+      "x_id": "c10-09",
+      "x_tokens": 3,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Medium; the word has several common senses.",
+      "audit": {
+        "id": "c10-09-y-20",
+        "missing_aliases": [],
+        "reason": "Book is a familiar noun, and the definition clearly describes a bound physical book. It is not synonymous with, nor a direct hypernym or hyponym of, sweater.",
+        "verdict": "pass"
+      },
+      "category": "衣類",
+      "clarity": "Clear in its printed-object sense.",
+      "concreteness": "A tangible object, though digital uses are common.",
+      "definition": "A set of written or printed pages bound together.",
+      "dxy": 0.7058382034301758,
+      "eligible": false,
+      "excluded_reasons": [
+        "token_difference"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "Very familiar in everyday English.",
+      "generation_rank": 20,
+      "id": "c10-09-y-20",
+      "name": "book",
+      "pair_id": "c10-09-20",
+      "pos": "noun",
+      "rank": null,
+      "token_diff": 2,
+      "x_id": "c10-09",
+      "x_tokens": 3,
+      "y_tokens": 1
+    }
+  ]
+}

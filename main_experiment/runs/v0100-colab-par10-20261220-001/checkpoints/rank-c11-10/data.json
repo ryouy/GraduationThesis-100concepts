@@ -1,0 +1,691 @@
+{
+  "models": {
+    "api": {
+      "model": "gpt-6-luna",
+      "reasoning_effort": "medium",
+      "temperature": null
+    },
+    "embedding": {
+      "id": "sentence-transformers/all-mpnet-base-v2",
+      "revision": "e8c3b32edf5434bc2275fc9bab85f82640a19130"
+    },
+    "models": {
+      "0.5B": {
+        "hidden_size": 896,
+        "id": "Qwen/Qwen2.5-0.5B-Instruct",
+        "layers": 24,
+        "revision": "7ae557604adf67be50417f59c2c2f167def9a775"
+      },
+      "1.5B": {
+        "id": "Qwen/Qwen2.5-1.5B-Instruct",
+        "revision": null
+      },
+      "3B": {
+        "id": "Qwen/Qwen2.5-3B-Instruct",
+        "revision": null
+      },
+      "7B": {
+        "id": "Qwen/Qwen2.5-7B-Instruct",
+        "revision": null
+      }
+    },
+    "primary": "0.5B"
+  },
+  "x": {
+    "aliases": [
+      "dough roller"
+    ],
+    "ambiguity": "Low—clearly a tool for flattening dough.",
+    "audit": {
+      "id": "c11-10",
+      "missing_aliases": [],
+      "reason": "A familiar noun with a clear and accurate definition. “Dough roller” is an understandable alternate name.",
+      "verdict": "pass"
+    },
+    "category": "調理器具",
+    "clarity": "Very clear—its purpose is easy to picture.",
+    "concreteness": "High—a tangible kitchen tool.",
+    "definition": "A smooth cylinder used to flatten dough.",
+    "excluded_reasons": [],
+    "familiarity": "Moderate—a familiar baking utensil.",
+    "generation_rank": 10,
+    "id": "c11-10",
+    "name": "Rolling pin",
+    "pos": "noun"
+  },
+  "y_candidates": [
+    {
+      "aliases": [
+        "basting brush"
+      ],
+      "ambiguity": "Low—a familiar baking utensil.",
+      "audit": {
+        "id": "c11-10-y-01",
+        "missing_aliases": [
+          "basting brush"
+        ],
+        "reason": "A familiar noun with a clear, accurate definition. It is a distinct kitchen tool from a rolling pin.",
+        "verdict": "pass"
+      },
+      "category": "調理器具",
+      "clarity": "Clear—its brushing purpose is easy to picture.",
+      "concreteness": "High—a tangible kitchen tool.",
+      "definition": "A small brush used to spread liquid over pastry or other food.",
+      "dxy": 0.38024401664733887,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": true,
+      "familiarity": "Moderate—common in baking.",
+      "generation_rank": 1,
+      "id": "c11-10-y-01",
+      "name": "Pastry brush",
+      "pair_id": "c11-10-01",
+      "pos": "noun",
+      "rank": 5,
+      "token_diff": 0,
+      "x_id": "c11-10",
+      "x_tokens": 3,
+      "y_tokens": 3
+    },
+    {
+      "aliases": [
+        "bench scraper",
+        "pastry scraper"
+      ],
+      "ambiguity": "Low—a distinct tool for handling dough.",
+      "audit": {
+        "id": "c11-10-y-02",
+        "missing_aliases": [
+          "pastry scraper"
+        ],
+        "reason": "A clear and accurate noun definition; “bench scraper” is a valid alternate name. It is distinct from a rolling pin.",
+        "verdict": "pass"
+      },
+      "category": "調理器具",
+      "clarity": "Clear—its dough-handling purpose is easy to picture.",
+      "concreteness": "High—a tangible kitchen tool.",
+      "definition": "A flat tool used to cut, lift, or gather dough.",
+      "dxy": 0.15281975269317627,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Moderate—common among bakers.",
+      "generation_rank": 2,
+      "id": "c11-10-y-02",
+      "name": "Dough scraper",
+      "pair_id": "c11-10-02",
+      "pos": "noun",
+      "rank": 10,
+      "token_diff": 0,
+      "x_id": "c11-10",
+      "x_tokens": 3,
+      "y_tokens": 3
+    },
+    {
+      "aliases": [
+        "wire whisk"
+      ],
+      "ambiguity": "Low—a well-known mixing utensil.",
+      "audit": {
+        "id": "c11-10-y-03",
+        "missing_aliases": [
+          "wire whisk"
+        ],
+        "reason": "A familiar noun with a clear, accurate definition and no material ambiguity. It is distinct from a rolling pin.",
+        "verdict": "pass"
+      },
+      "category": "調理器具",
+      "clarity": "Clear—its mixing purpose is easy to picture.",
+      "concreteness": "High—a tangible kitchen tool.",
+      "definition": "A utensil made of loops of wire used to beat or mix ingredients.",
+      "dxy": 0.40627801418304443,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "High—common in home kitchens.",
+      "generation_rank": 3,
+      "id": "c11-10-y-03",
+      "name": "Whisk",
+      "pair_id": "c11-10-03",
+      "pos": "noun",
+      "rank": 17,
+      "token_diff": 1,
+      "x_id": "c11-10",
+      "x_tokens": 3,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [
+        "sifter",
+        "strainer"
+      ],
+      "ambiguity": "Low—a familiar kitchen implement.",
+      "audit": {
+        "id": "c11-10-y-04",
+        "missing_aliases": [
+          "sifter"
+        ],
+        "reason": "A familiar noun with a clear, accurate definition. The stated function describes sieving; it is distinct from a rolling pin.",
+        "verdict": "pass"
+      },
+      "category": "調理器具",
+      "clarity": "Clear—its separating function is easy to understand.",
+      "concreteness": "High—a tangible household object.",
+      "definition": "A device with a mesh bottom used to separate fine particles from larger ones.",
+      "dxy": 0.46314340829849243,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "High—widely used in cooking.",
+      "generation_rank": 4,
+      "id": "c11-10-y-04",
+      "name": "Sieve",
+      "pair_id": "c11-10-04",
+      "pos": "noun",
+      "rank": 14,
+      "token_diff": 1,
+      "x_id": "c11-10",
+      "x_tokens": 3,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Low—a common kitchen container.",
+      "audit": {
+        "id": "c11-10-y-05",
+        "missing_aliases": [],
+        "reason": "A familiar noun with a clear, accurate definition. It is distinct from a rolling pin.",
+        "verdict": "pass"
+      },
+      "category": "調理器具",
+      "clarity": "Clear—its use is easy to picture.",
+      "concreteness": "High—a tangible household object.",
+      "definition": "A deep bowl used for combining ingredients.",
+      "dxy": 0.403275728225708,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": true,
+      "familiarity": "High—common in home kitchens.",
+      "generation_rank": 5,
+      "id": "c11-10-y-05",
+      "name": "Mixing bowl",
+      "pair_id": "c11-10-05",
+      "pos": "noun",
+      "rank": 3,
+      "token_diff": 0,
+      "x_id": "c11-10",
+      "x_tokens": 3,
+      "y_tokens": 3
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Low—a familiar kitchen measuring tool.",
+      "audit": {
+        "id": "c11-10-y-06",
+        "missing_aliases": [],
+        "reason": "A familiar noun with a clear, accurate definition. It is distinct from a rolling pin.",
+        "verdict": "pass"
+      },
+      "category": "調理器具",
+      "clarity": "Clear—its measuring purpose is obvious.",
+      "concreteness": "High—a tangible household object.",
+      "definition": "A marked container used to measure quantities of cooking ingredients.",
+      "dxy": 0.4576852321624756,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": true,
+      "familiarity": "High—common in cooking.",
+      "generation_rank": 6,
+      "id": "c11-10-y-06",
+      "name": "Measuring cup",
+      "pair_id": "c11-10-06",
+      "pos": "noun",
+      "rank": 2,
+      "token_diff": 0,
+      "x_id": "c11-10",
+      "x_tokens": 3,
+      "y_tokens": 3
+    },
+    {
+      "aliases": [
+        "turner"
+      ],
+      "ambiguity": "Moderate—the word can refer to several utensil designs.",
+      "audit": {
+        "id": "c11-10-y-07",
+        "missing_aliases": [
+          "turner"
+        ],
+        "reason": "A familiar noun with a broadly accurate definition. “Spatula” covers several utensil designs, but the stated uses make the meaning clear; it is distinct from a rolling pin.",
+        "verdict": "pass"
+      },
+      "category": "調理器具",
+      "clarity": "Clear—its basic uses are easy to understand.",
+      "concreteness": "High—a tangible kitchen tool.",
+      "definition": "A broad, flat utensil used to lift, spread, or turn food.",
+      "dxy": 0.3484528064727783,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "High—common in home kitchens.",
+      "generation_rank": 7,
+      "id": "c11-10-y-07",
+      "name": "Spatula",
+      "pair_id": "c11-10-07",
+      "pos": "noun",
+      "rank": 7,
+      "token_diff": 0,
+      "x_id": "c11-10",
+      "x_tokens": 3,
+      "y_tokens": 3
+    },
+    {
+      "aliases": [
+        "biscuit cutter"
+      ],
+      "ambiguity": "Low—a familiar baking tool.",
+      "audit": {
+        "id": "c11-10-y-08",
+        "missing_aliases": [
+          "biscuit cutter"
+        ],
+        "reason": "A familiar noun with a clear, accurate definition. It is distinct from a rolling pin.",
+        "verdict": "pass"
+      },
+      "category": "調理器具",
+      "clarity": "Clear—its purpose is easy to picture.",
+      "concreteness": "High—a tangible kitchen tool.",
+      "definition": "A shaped tool used to cut dough into decorative pieces.",
+      "dxy": 0.21632766723632812,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "High—well known from baking.",
+      "generation_rank": 8,
+      "id": "c11-10-y-08",
+      "name": "Cookie cutter",
+      "pair_id": "c11-10-08",
+      "pos": "noun",
+      "rank": 18,
+      "token_diff": 1,
+      "x_id": "c11-10",
+      "x_tokens": 3,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [
+        "pastry cutter"
+      ],
+      "ambiguity": "Low—a specialized but recognizable baking utensil.",
+      "audit": {
+        "id": "c11-10-y-09",
+        "missing_aliases": [],
+        "reason": "A clear, accurate noun definition for a specialized baking utensil. It is distinct from a rolling pin.",
+        "verdict": "pass"
+      },
+      "category": "調理器具",
+      "clarity": "Clear—its cutting function is easy to picture.",
+      "concreteness": "High—a tangible kitchen tool.",
+      "definition": "A small rotating blade used to cut pastry or dough.",
+      "dxy": 0.2736293077468872,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Moderate—used in some baking.",
+      "generation_rank": 9,
+      "id": "c11-10-y-09",
+      "name": "Pastry wheel",
+      "pair_id": "c11-10-09",
+      "pos": "noun",
+      "rank": 9,
+      "token_diff": 0,
+      "x_id": "c11-10",
+      "x_tokens": 3,
+      "y_tokens": 3
+    },
+    {
+      "aliases": [
+        "cookie sheet",
+        "sheet pan"
+      ],
+      "ambiguity": "Low—a common oven pan.",
+      "audit": {
+        "id": "c11-10-y-10",
+        "missing_aliases": [
+          "sheet pan"
+        ],
+        "reason": "A familiar noun with a clear, accurate definition. “Cookie sheet” is a valid alternate name; it is distinct from a rolling pin.",
+        "verdict": "pass"
+      },
+      "category": "調理器具",
+      "clarity": "Clear—its baking use is easy to understand.",
+      "concreteness": "High—a tangible kitchen item.",
+      "definition": "A flat metal pan used for baking food in an oven.",
+      "dxy": 0.36696070432662964,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "High—common in home kitchens.",
+      "generation_rank": 10,
+      "id": "c11-10-y-10",
+      "name": "Baking sheet",
+      "pair_id": "c11-10-10",
+      "pos": "noun",
+      "rank": 6,
+      "token_diff": 0,
+      "x_id": "c11-10",
+      "x_tokens": 3,
+      "y_tokens": 3
+    },
+    {
+      "aliases": [
+        "chopping board"
+      ],
+      "ambiguity": "Low—a common kitchen surface.",
+      "audit": {
+        "id": "c11-10-y-11",
+        "missing_aliases": [],
+        "reason": "A familiar noun with a clear, accurate definition. “Chopping board” is a valid alternate name; it is distinct from a rolling pin.",
+        "verdict": "pass"
+      },
+      "category": "調理器具",
+      "clarity": "Clear—its purpose is easy to picture.",
+      "concreteness": "High—a tangible household object.",
+      "definition": "A flat surface used to protect a counter while food is being cut.",
+      "dxy": 0.3804805278778076,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": true,
+      "familiarity": "High—widely used in cooking.",
+      "generation_rank": 11,
+      "id": "c11-10-y-11",
+      "name": "Cutting board",
+      "pair_id": "c11-10-11",
+      "pos": "noun",
+      "rank": 4,
+      "token_diff": 0,
+      "x_id": "c11-10",
+      "x_tokens": 3,
+      "y_tokens": 3
+    },
+    {
+      "aliases": [
+        "food scale"
+      ],
+      "ambiguity": "Low—a familiar measuring device.",
+      "audit": {
+        "id": "c11-10-y-12",
+        "missing_aliases": [],
+        "reason": "A clear, accurate noun definition. “Food scale” is a valid alternate name; it is distinct from a rolling pin.",
+        "verdict": "pass"
+      },
+      "category": "調理器具",
+      "clarity": "Clear—its measuring purpose is easy to understand.",
+      "concreteness": "High—a tangible kitchen object.",
+      "definition": "A device used to measure the weight of food ingredients.",
+      "dxy": 0.5130147933959961,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Moderate—common among cooks and bakers.",
+      "generation_rank": 12,
+      "id": "c11-10-y-12",
+      "name": "Kitchen scale",
+      "pair_id": "c11-10-12",
+      "pos": "noun",
+      "rank": 11,
+      "token_diff": 1,
+      "x_id": "c11-10",
+      "x_tokens": 3,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Low—a recognizable paired utensil.",
+      "audit": {
+        "id": "c11-10-y-13",
+        "missing_aliases": [],
+        "reason": "A clear, accurate noun definition for the paired grinding tools. It is distinct from a rolling pin.",
+        "verdict": "pass"
+      },
+      "category": "調理器具",
+      "clarity": "Clear—their grinding function is easy to picture.",
+      "concreteness": "High—tangible kitchen tools.",
+      "definition": "A bowl and club-shaped tool used together to crush or grind ingredients.",
+      "dxy": 0.4249006509780884,
+      "eligible": false,
+      "excluded_reasons": [
+        "token_difference"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "Moderate—known from cooking and traditional food preparation.",
+      "generation_rank": 13,
+      "id": "c11-10-y-13",
+      "name": "Mortar and pestle",
+      "pair_id": "c11-10-13",
+      "pos": "noun",
+      "rank": null,
+      "token_diff": 3,
+      "x_id": "c11-10",
+      "x_tokens": 3,
+      "y_tokens": 6
+    },
+    {
+      "aliases": [
+        "cheese grater"
+      ],
+      "ambiguity": "Low—a common kitchen utensil.",
+      "audit": {
+        "id": "c11-10-y-14",
+        "missing_aliases": [],
+        "reason": "A familiar noun with a clear, accurate definition. “Cheese grater” is a valid alternate name; it is distinct from a rolling pin.",
+        "verdict": "pass"
+      },
+      "category": "調理器具",
+      "clarity": "Clear—its shredding purpose is easy to picture.",
+      "concreteness": "High—a tangible kitchen tool.",
+      "definition": "A tool with rough-edged holes used to shred food into small pieces.",
+      "dxy": 0.41345763206481934,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "High—widely used in cooking.",
+      "generation_rank": 14,
+      "id": "c11-10-y-14",
+      "name": "Grater",
+      "pair_id": "c11-10-14",
+      "pos": "noun",
+      "rank": 16,
+      "token_diff": 1,
+      "x_id": "c11-10",
+      "x_tokens": 3,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Low—a familiar kitchen knife.",
+      "audit": {
+        "id": "c11-10-y-15",
+        "missing_aliases": [],
+        "reason": "A familiar noun with a clear, accurate definition and no material ambiguity. It is distinct from a rolling pin.",
+        "verdict": "pass"
+      },
+      "category": "調理器具",
+      "clarity": "Clear—its purpose is easy to understand.",
+      "concreteness": "High—a tangible kitchen tool.",
+      "definition": "A long knife with a serrated blade used to slice bread.",
+      "dxy": 0.4732822775840759,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": true,
+      "familiarity": "High—common in many kitchens.",
+      "generation_rank": 15,
+      "id": "c11-10-y-15",
+      "name": "Bread knife",
+      "pair_id": "c11-10-15",
+      "pos": "noun",
+      "rank": 1,
+      "token_diff": 0,
+      "x_id": "c11-10",
+      "x_tokens": 3,
+      "y_tokens": 3
+    },
+    {
+      "aliases": [
+        "masher"
+      ],
+      "ambiguity": "Low—a specialized kitchen utensil.",
+      "audit": {
+        "id": "c11-10-y-16",
+        "missing_aliases": [
+          "masher"
+        ],
+        "reason": "A familiar noun with a clear, accurate definition. It is distinct from a rolling pin.",
+        "verdict": "pass"
+      },
+      "category": "調理器具",
+      "clarity": "Clear—its purpose is easy to picture.",
+      "concreteness": "High—a tangible kitchen tool.",
+      "definition": "A handheld utensil used to crush cooked potatoes into a soft mixture.",
+      "dxy": 0.46519041061401367,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "High—well known in home cooking.",
+      "generation_rank": 16,
+      "id": "c11-10-y-16",
+      "name": "Potato masher",
+      "pair_id": "c11-10-16",
+      "pos": "noun",
+      "rank": 13,
+      "token_diff": 1,
+      "x_id": "c11-10",
+      "x_tokens": 3,
+      "y_tokens": 4
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Low—a distinct tool for shaping dough.",
+      "audit": {
+        "id": "c11-10-y-17",
+        "missing_aliases": [],
+        "reason": "A clear and accurate noun definition. Although it also flattens dough, a tortilla press is a distinct tool, not a synonym or direct hypernym or hyponym of a rolling pin.",
+        "verdict": "pass"
+      },
+      "category": "調理器具",
+      "clarity": "Clear—its flattening action is easy to picture.",
+      "concreteness": "High—a tangible cooking tool.",
+      "definition": "A hinged device used to flatten balls of dough into thin rounds.",
+      "dxy": 0.1977473497390747,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Moderate—common in some cuisines.",
+      "generation_rank": 17,
+      "id": "c11-10-y-17",
+      "name": "Tortilla press",
+      "pair_id": "c11-10-17",
+      "pos": "noun",
+      "rank": 19,
+      "token_diff": 1,
+      "x_id": "c11-10",
+      "x_tokens": 3,
+      "y_tokens": 4
+    },
+    {
+      "aliases": [
+        "pasta maker"
+      ],
+      "ambiguity": "Low—a recognizable food-preparation device.",
+      "audit": {
+        "id": "c11-10-y-18",
+        "missing_aliases": [],
+        "reason": "A clear, accurate noun definition. “Pasta maker” is a valid alternate name; it is distinct from a rolling pin.",
+        "verdict": "pass"
+      },
+      "category": "調理器具",
+      "clarity": "Clear—its dough-processing function is easy to understand.",
+      "concreteness": "High—a tangible kitchen machine.",
+      "definition": "A device that presses and cuts dough into sheets or strands of pasta.",
+      "dxy": 0.2791292667388916,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Moderate—known to people who make pasta.",
+      "generation_rank": 18,
+      "id": "c11-10-y-18",
+      "name": "Pasta machine",
+      "pair_id": "c11-10-18",
+      "pos": "noun",
+      "rank": 8,
+      "token_diff": 0,
+      "x_id": "c11-10",
+      "x_tokens": 3,
+      "y_tokens": 3
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Low—a familiar home-improvement tool.",
+      "audit": {
+        "id": "c11-10-y-19",
+        "missing_aliases": [],
+        "reason": "A familiar noun with a clear, accurate definition. It is distinct from a rolling pin used for dough.",
+        "verdict": "pass"
+      },
+      "category": "調理器具",
+      "clarity": "Clear—its coating function is easy to picture.",
+      "concreteness": "High—a tangible tool.",
+      "definition": "A handheld tool with a rotating cylinder used to spread paint over surfaces.",
+      "dxy": 0.5089982748031616,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "High—commonly used for painting.",
+      "generation_rank": 19,
+      "id": "c11-10-y-19",
+      "name": "Paint roller",
+      "pair_id": "c11-10-19",
+      "pos": "noun",
+      "rank": 12,
+      "token_diff": 1,
+      "x_id": "c11-10",
+      "x_tokens": 3,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [
+        "lint remover",
+        "sticky roller"
+      ],
+      "ambiguity": "Low—a recognizable household item.",
+      "audit": {
+        "id": "c11-10-y-20",
+        "missing_aliases": [
+          "lint remover",
+          "sticky roller"
+        ],
+        "reason": "A familiar noun with a clear, accurate definition. It is distinct from a rolling pin.",
+        "verdict": "pass"
+      },
+      "category": "調理器具",
+      "clarity": "Clear—its cleaning purpose is easy to understand.",
+      "concreteness": "High—a tangible household tool.",
+      "definition": "A handheld cylinder covered with adhesive material used to remove lint from fabric.",
+      "dxy": 0.45487940311431885,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "High—commonly used for cleaning clothing.",
+      "generation_rank": 20,
+      "id": "c11-10-y-20",
+      "name": "Lint roller",
+      "pair_id": "c11-10-20",
+      "pos": "noun",
+      "rank": 15,
+      "token_diff": 1,
+      "x_id": "c11-10",
+      "x_tokens": 3,
+      "y_tokens": 2
+    }
+  ]
+}

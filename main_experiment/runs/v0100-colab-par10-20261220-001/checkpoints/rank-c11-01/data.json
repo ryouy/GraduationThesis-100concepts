@@ -1,0 +1,704 @@
+{
+  "models": {
+    "api": {
+      "model": "gpt-6-luna",
+      "reasoning_effort": "medium",
+      "temperature": null
+    },
+    "embedding": {
+      "id": "sentence-transformers/all-mpnet-base-v2",
+      "revision": "e8c3b32edf5434bc2275fc9bab85f82640a19130"
+    },
+    "models": {
+      "0.5B": {
+        "hidden_size": 896,
+        "id": "Qwen/Qwen2.5-0.5B-Instruct",
+        "layers": 24,
+        "revision": "7ae557604adf67be50417f59c2c2f167def9a775"
+      },
+      "1.5B": {
+        "id": "Qwen/Qwen2.5-1.5B-Instruct",
+        "revision": null
+      },
+      "3B": {
+        "id": "Qwen/Qwen2.5-3B-Instruct",
+        "revision": null
+      },
+      "7B": {
+        "id": "Qwen/Qwen2.5-7B-Instruct",
+        "revision": null
+      }
+    },
+    "primary": "0.5B"
+  },
+  "x": {
+    "aliases": [
+      "cook's knife"
+    ],
+    "ambiguity": "Low—clearly a kitchen cutting tool.",
+    "audit": {
+      "id": "c11-01",
+      "missing_aliases": [],
+      "reason": "A familiar noun with a clear, broadly accurate definition. “Cook’s knife” is an alternate name; “chef’s knife” usually denotes a particular kind of kitchen knife rather than the whole category.",
+      "verdict": "pass"
+    },
+    "category": "調理器具",
+    "clarity": "Very clear—its purpose is easy to identify.",
+    "concreteness": "High—a tangible hand tool.",
+    "definition": "A sharp-bladed tool used to cut food.",
+    "excluded_reasons": [],
+    "familiarity": "Very high—used in most kitchens.",
+    "generation_rank": 1,
+    "id": "c11-01",
+    "name": "Kitchen knife",
+    "pos": "noun"
+  },
+  "y_candidates": [
+    {
+      "aliases": [
+        "chopping board"
+      ],
+      "ambiguity": "Low—clearly a food-preparation surface.",
+      "audit": {
+        "id": "c11-01-y-01",
+        "missing_aliases": [],
+        "reason": "A familiar noun with a clear, accurate definition. It is a distinct kitchen item, not a synonym or direct hypernym or hyponym of “kitchen knife.”",
+        "verdict": "pass"
+      },
+      "category": "調理器具",
+      "clarity": "Very clear—its purpose is easy to identify.",
+      "concreteness": "High—a tangible kitchen item.",
+      "definition": "A flat surface used to protect a counter while food is being cut.",
+      "dxy": 0.3423950672149658,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Very high—common in home kitchens.",
+      "generation_rank": 1,
+      "id": "c11-01-y-01",
+      "name": "Cutting board",
+      "pair_id": "c11-01-01",
+      "pos": "noun",
+      "rank": 16,
+      "token_diff": 1,
+      "x_id": "c11-01",
+      "x_tokens": 2,
+      "y_tokens": 3
+    },
+    {
+      "aliases": [
+        "peeler",
+        "potato peeler"
+      ],
+      "ambiguity": "Low—a familiar food-preparation tool.",
+      "audit": {
+        "id": "c11-01-y-02",
+        "missing_aliases": [
+          "peeler"
+        ],
+        "reason": "A familiar noun with a clear, accurate definition. It is distinct from “kitchen knife” and has the same part of speech.",
+        "verdict": "pass"
+      },
+      "category": "調理器具",
+      "clarity": "Very clear—its purpose is easy to identify.",
+      "concreteness": "High—a tangible handheld implement.",
+      "definition": "A handheld tool used to remove the outer skin of fruits and vegetables.",
+      "dxy": 0.2807767391204834,
+      "eligible": false,
+      "excluded_reasons": [
+        "token_difference"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "High—common in many kitchens.",
+      "generation_rank": 2,
+      "id": "c11-01-y-02",
+      "name": "Vegetable peeler",
+      "pair_id": "c11-01-02",
+      "pos": "noun",
+      "rank": null,
+      "token_diff": 3,
+      "x_id": "c11-01",
+      "x_tokens": 2,
+      "y_tokens": 5
+    },
+    {
+      "aliases": [
+        "culinary shears",
+        "kitchen scissors"
+      ],
+      "ambiguity": "Low—clearly a kitchen cutting tool.",
+      "audit": {
+        "id": "c11-01-y-03",
+        "missing_aliases": [
+          "culinary shears"
+        ],
+        "reason": "A familiar noun with a clear, accurate definition. Kitchen shears are distinct from “kitchen knife,” not its synonym or direct hypernym or hyponym.",
+        "verdict": "pass"
+      },
+      "category": "調理器具",
+      "clarity": "Clear—its use is readily understood.",
+      "concreteness": "High—a tangible handheld implement.",
+      "definition": "A pair of scissors designed for cutting food and kitchen materials.",
+      "dxy": 0.24530208110809326,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "High—found in many home kitchens.",
+      "generation_rank": 3,
+      "id": "c11-01-y-03",
+      "name": "Kitchen shears",
+      "pair_id": "c11-01-03",
+      "pos": "noun",
+      "rank": 18,
+      "token_diff": 1,
+      "x_id": "c11-01",
+      "x_tokens": 2,
+      "y_tokens": 3
+    },
+    {
+      "aliases": [
+        "cheese grater",
+        "four-sided grater"
+      ],
+      "ambiguity": "Low—a recognizable food-preparation tool.",
+      "audit": {
+        "id": "c11-01-y-04",
+        "missing_aliases": [
+          "four-sided grater"
+        ],
+        "reason": "The definition describes a grater generally but omits the box-shaped form that distinguishes a box grater. The listed alternate name “cheese grater” is broader and does not resolve that mismatch.",
+        "verdict": "fail"
+      },
+      "category": "調理器具",
+      "clarity": "Clear—it has a recognizable food-preparation purpose.",
+      "concreteness": "High—a tangible kitchen implement.",
+      "definition": "A metal kitchen tool with pierced surfaces for shredding or slicing food.",
+      "dxy": 0.22273015975952148,
+      "eligible": false,
+      "excluded_reasons": [
+        "concept_audit_fail"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "High—common in home kitchens.",
+      "generation_rank": 4,
+      "id": "c11-01-y-04",
+      "name": "Box grater",
+      "pair_id": "c11-01-04",
+      "pos": "noun",
+      "rank": null,
+      "token_diff": 1,
+      "x_id": "c11-01",
+      "x_tokens": 2,
+      "y_tokens": 3
+    },
+    {
+      "aliases": [
+        "tin opener"
+      ],
+      "ambiguity": "Low—clearly a household opening tool.",
+      "audit": {
+        "id": "c11-01-y-05",
+        "missing_aliases": [
+          "tin opener"
+        ],
+        "reason": "A familiar noun with a clear, accurate definition. It is a distinct kitchen device, not a synonym or direct hypernym or hyponym of “kitchen knife.”",
+        "verdict": "pass"
+      },
+      "category": "調理器具",
+      "clarity": "Very clear—its purpose is easy to identify.",
+      "concreteness": "High—a tangible kitchen device.",
+      "definition": "A device used to remove the lid from a metal can.",
+      "dxy": 0.5016387701034546,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": true,
+      "familiarity": "Very high—common in kitchens.",
+      "generation_rank": 5,
+      "id": "c11-01-y-05",
+      "name": "Can opener",
+      "pair_id": "c11-01-05",
+      "pos": "noun",
+      "rank": 1,
+      "token_diff": 0,
+      "x_id": "c11-01",
+      "x_tokens": 2,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Low—a familiar kitchen container.",
+      "audit": {
+        "id": "c11-01-y-06",
+        "missing_aliases": [],
+        "reason": "A familiar noun with a clear, accurate definition. It is distinct from “kitchen knife” and has the same part of speech.",
+        "verdict": "pass"
+      },
+      "category": "調理器具",
+      "clarity": "Very clear—its purpose is easy to identify.",
+      "concreteness": "High—a tangible vessel.",
+      "definition": "A deep bowl used for combining ingredients.",
+      "dxy": 0.4401981830596924,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Very high—common in home kitchens.",
+      "generation_rank": 6,
+      "id": "c11-01-y-06",
+      "name": "Mixing bowl",
+      "pair_id": "c11-01-06",
+      "pos": "noun",
+      "rank": 13,
+      "token_diff": 1,
+      "x_id": "c11-01",
+      "x_tokens": 2,
+      "y_tokens": 3
+    },
+    {
+      "aliases": [
+        "flipper",
+        "turner"
+      ],
+      "ambiguity": "Moderate—the word can refer to several utensils.",
+      "audit": {
+        "id": "c11-01-y-07",
+        "missing_aliases": [
+          "turner",
+          "flipper"
+        ],
+        "reason": "A familiar noun with a broadly accurate definition for the cooking sense. The name can refer to different utensil forms, as noted, but the definition makes the intended sense understandable. It is distinct from “kitchen knife.”",
+        "verdict": "pass"
+      },
+      "category": "調理器具",
+      "clarity": "Clear—its general role is readily understood.",
+      "concreteness": "High—a tangible kitchen utensil.",
+      "definition": "A broad, flat utensil used for lifting, spreading, or turning food.",
+      "dxy": 0.2536640763282776,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Very high—widely used in cooking.",
+      "generation_rank": 7,
+      "id": "c11-01-y-07",
+      "name": "Spatula",
+      "pair_id": "c11-01-07",
+      "pos": "noun",
+      "rank": 17,
+      "token_diff": 1,
+      "x_id": "c11-01",
+      "x_tokens": 2,
+      "y_tokens": 3
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Low—a recognizable gripping utensil.",
+      "audit": {
+        "id": "c11-01-y-08",
+        "missing_aliases": [],
+        "reason": "A familiar noun with a clear, generally accurate definition. Tongs need not always have a hinge, but the definition captures their common grasping and lifting function. They are distinct from “kitchen knife.”",
+        "verdict": "pass"
+      },
+      "category": "調理器具",
+      "clarity": "Very clear—its purpose is easy to identify.",
+      "concreteness": "High—a tangible kitchen tool.",
+      "definition": "A hinged utensil used to grasp and lift food.",
+      "dxy": 0.2902495265007019,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "High—common in kitchens and at meals.",
+      "generation_rank": 8,
+      "id": "c11-01-y-08",
+      "name": "Tongs",
+      "pair_id": "c11-01-08",
+      "pos": "noun",
+      "rank": 8,
+      "token_diff": 0,
+      "x_id": "c11-01",
+      "x_tokens": 2,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [
+        "egg whisk"
+      ],
+      "ambiguity": "Low—a familiar cooking utensil.",
+      "audit": {
+        "id": "c11-01-y-09",
+        "missing_aliases": [
+          "egg whisk"
+        ],
+        "reason": "A familiar noun with a clear, accurate definition. It is a distinct kitchen utensil, not a synonym or direct hypernym or hyponym of “kitchen knife.”",
+        "verdict": "pass"
+      },
+      "category": "調理器具",
+      "clarity": "Clear—its purpose is readily understood.",
+      "concreteness": "High—a tangible kitchen tool.",
+      "definition": "A utensil made of loops of wire used to beat or blend ingredients.",
+      "dxy": 0.29152607917785645,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "High—common in home cooking.",
+      "generation_rank": 9,
+      "id": "c11-01-y-09",
+      "name": "Whisk",
+      "pair_id": "c11-01-09",
+      "pos": "noun",
+      "rank": 7,
+      "token_diff": 0,
+      "x_id": "c11-01",
+      "x_tokens": 2,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [
+        "soup ladle"
+      ],
+      "ambiguity": "Low—a recognizable serving utensil.",
+      "audit": {
+        "id": "c11-01-y-10",
+        "missing_aliases": [
+          "soup ladle"
+        ],
+        "reason": "A familiar noun with a clear, accurate definition. It is distinct from “kitchen knife” and has the same part of speech.",
+        "verdict": "pass"
+      },
+      "category": "調理器具",
+      "clarity": "Very clear—its purpose is easy to identify.",
+      "concreteness": "High—a tangible kitchen implement.",
+      "definition": "A long-handled spoon with a deep bowl used for serving liquids.",
+      "dxy": 0.4084400534629822,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": true,
+      "familiarity": "High—common in kitchens.",
+      "generation_rank": 10,
+      "id": "c11-01-y-10",
+      "name": "Ladle",
+      "pair_id": "c11-01-10",
+      "pos": "noun",
+      "rank": 3,
+      "token_diff": 0,
+      "x_id": "c11-01",
+      "x_tokens": 2,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Low—a clearly defined baking tool.",
+      "audit": {
+        "id": "c11-01-y-11",
+        "missing_aliases": [],
+        "reason": "A familiar noun with a clear, accurate definition. It is a distinct baking tool, not a synonym or direct hypernym or hyponym of “kitchen knife.”",
+        "verdict": "pass"
+      },
+      "category": "調理器具",
+      "clarity": "Very clear—its purpose is easy to identify.",
+      "concreteness": "High—a tangible kitchen implement.",
+      "definition": "A cylindrical tool rolled over dough to flatten it.",
+      "dxy": 0.45123523473739624,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "High—well known from baking.",
+      "generation_rank": 11,
+      "id": "c11-01-y-11",
+      "name": "Rolling pin",
+      "pair_id": "c11-01-11",
+      "pos": "noun",
+      "rank": 11,
+      "token_diff": 1,
+      "x_id": "c11-01",
+      "x_tokens": 2,
+      "y_tokens": 3
+    },
+    {
+      "aliases": [
+        "measuring jug"
+      ],
+      "ambiguity": "Low—a familiar kitchen measuring tool.",
+      "audit": {
+        "id": "c11-01-y-12",
+        "missing_aliases": [
+          "measuring jug"
+        ],
+        "reason": "A familiar noun with a clear, accurate definition. It is distinct from “kitchen knife” and has the same part of speech.",
+        "verdict": "pass"
+      },
+      "category": "調理器具",
+      "clarity": "Very clear—its purpose is easy to identify.",
+      "concreteness": "High—a tangible container.",
+      "definition": "A marked container used to measure the volume of ingredients.",
+      "dxy": 0.5364338159561157,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Very high—common in home kitchens.",
+      "generation_rank": 12,
+      "id": "c11-01-y-12",
+      "name": "Measuring cup",
+      "pair_id": "c11-01-12",
+      "pos": "noun",
+      "rank": 9,
+      "token_diff": 1,
+      "x_id": "c11-01",
+      "x_tokens": 2,
+      "y_tokens": 3
+    },
+    {
+      "aliases": [
+        "frypan",
+        "skillet"
+      ],
+      "ambiguity": "Low—a familiar cooking vessel.",
+      "audit": {
+        "id": "c11-01-y-13",
+        "missing_aliases": [
+          "frypan"
+        ],
+        "reason": "A familiar noun with a clear, accurate definition. “Skillet” is an alternate name; the item is distinct from “kitchen knife.”",
+        "verdict": "pass"
+      },
+      "category": "調理器具",
+      "clarity": "Very clear—its purpose is easy to identify.",
+      "concreteness": "High—a tangible piece of cookware.",
+      "definition": "A shallow pan with a handle used for cooking food on a stovetop.",
+      "dxy": 0.44948941469192505,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Very high—common in kitchens.",
+      "generation_rank": 13,
+      "id": "c11-01-y-13",
+      "name": "Frying pan",
+      "pair_id": "c11-01-13",
+      "pos": "noun",
+      "rank": 12,
+      "token_diff": 1,
+      "x_id": "c11-01",
+      "x_tokens": 2,
+      "y_tokens": 3
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Low—a recognizable piece of cookware.",
+      "audit": {
+        "id": "c11-01-y-14",
+        "missing_aliases": [],
+        "reason": "A familiar noun with a clear, accurate definition. It is a distinct cooking vessel, not a synonym or direct hypernym or hyponym of “kitchen knife.”",
+        "verdict": "pass"
+      },
+      "category": "調理器具",
+      "clarity": "Clear—its typical use is readily understood.",
+      "concreteness": "High—a tangible cooking vessel.",
+      "definition": "A deep cooking pan with a long handle, usually used for heating liquids.",
+      "dxy": 0.40610945224761963,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "High—common in home kitchens.",
+      "generation_rank": 14,
+      "id": "c11-01-y-14",
+      "name": "Saucepan",
+      "pair_id": "c11-01-14",
+      "pos": "noun",
+      "rank": 15,
+      "token_diff": 1,
+      "x_id": "c11-01",
+      "x_tokens": 2,
+      "y_tokens": 3
+    },
+    {
+      "aliases": [
+        "strainer"
+      ],
+      "ambiguity": "Moderate—the name can overlap with other draining tools.",
+      "audit": {
+        "id": "c11-01-y-15",
+        "missing_aliases": [],
+        "reason": "A familiar noun with a clear, accurate definition. “Strainer” is a common overlapping name; the item is distinct from “kitchen knife.”",
+        "verdict": "pass"
+      },
+      "category": "調理器具",
+      "clarity": "Clear—its purpose is readily understood.",
+      "concreteness": "High—a tangible kitchen vessel.",
+      "definition": "A perforated bowl used to drain liquid from food.",
+      "dxy": 0.38217926025390625,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": true,
+      "familiarity": "High—common in home kitchens.",
+      "generation_rank": 15,
+      "id": "c11-01-y-15",
+      "name": "Colander",
+      "pair_id": "c11-01-15",
+      "pos": "noun",
+      "rank": 4,
+      "token_diff": 0,
+      "x_id": "c11-01",
+      "x_tokens": 2,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [
+        "garlic crusher"
+      ],
+      "ambiguity": "Low—a specialized food-preparation tool.",
+      "audit": {
+        "id": "c11-01-y-16",
+        "missing_aliases": [
+          "garlic crusher"
+        ],
+        "reason": "A recognizable kitchen noun with a clear, accurate definition. It is distinct from “kitchen knife” and has the same part of speech.",
+        "verdict": "pass"
+      },
+      "category": "調理器具",
+      "clarity": "Clear—its purpose is readily understood.",
+      "concreteness": "High—a tangible kitchen implement.",
+      "definition": "A hinged tool that crushes garlic cloves through small holes.",
+      "dxy": 0.41645991802215576,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Moderate—known to many home cooks.",
+      "generation_rank": 16,
+      "id": "c11-01-y-16",
+      "name": "Garlic press",
+      "pair_id": "c11-01-16",
+      "pos": "noun",
+      "rank": 14,
+      "token_diff": 1,
+      "x_id": "c11-01",
+      "x_tokens": 2,
+      "y_tokens": 3
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Low—a recognizable food-preparation appliance.",
+      "audit": {
+        "id": "c11-01-y-17",
+        "missing_aliases": [],
+        "reason": "A familiar noun with a clear, broadly accurate definition. It is a distinct appliance, not a synonym or direct hypernym or hyponym of “kitchen knife.”",
+        "verdict": "pass"
+      },
+      "category": "調理器具",
+      "clarity": "Clear—its general purpose is easy to understand.",
+      "concreteness": "High—a tangible electrical appliance.",
+      "definition": "An electric kitchen appliance that chops, mixes, or processes ingredients.",
+      "dxy": 0.32134926319122314,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "High—common in many modern kitchens.",
+      "generation_rank": 17,
+      "id": "c11-01-y-17",
+      "name": "Food processor",
+      "pair_id": "c11-01-17",
+      "pos": "noun",
+      "rank": 6,
+      "token_diff": 0,
+      "x_id": "c11-01",
+      "x_tokens": 2,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [
+        "liquidizer"
+      ],
+      "ambiguity": "Low—a familiar kitchen appliance.",
+      "audit": {
+        "id": "c11-01-y-18",
+        "missing_aliases": [
+          "liquidizer"
+        ],
+        "reason": "A familiar noun with a clear, accurate definition. It is a distinct appliance, not a synonym or direct hypernym or hyponym of “kitchen knife.”",
+        "verdict": "pass"
+      },
+      "category": "調理器具",
+      "clarity": "Very clear—its purpose is easy to identify.",
+      "concreteness": "High—a tangible electrical appliance.",
+      "definition": "An electric appliance with rotating blades used to mix or purée ingredients.",
+      "dxy": 0.3536391258239746,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": true,
+      "familiarity": "Very high—widely used in homes.",
+      "generation_rank": 18,
+      "id": "c11-01-y-18",
+      "name": "Blender",
+      "pair_id": "c11-01-18",
+      "pos": "noun",
+      "rank": 5,
+      "token_diff": 0,
+      "x_id": "c11-01",
+      "x_tokens": 2,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [
+        "oven glove"
+      ],
+      "ambiguity": "Low—a clearly defined protective item.",
+      "audit": {
+        "id": "c11-01-y-19",
+        "missing_aliases": [],
+        "reason": "A familiar noun with a clear, accurate definition. “Oven glove” is an alternate name; the item is distinct from “kitchen knife.”",
+        "verdict": "pass"
+      },
+      "category": "調理器具",
+      "clarity": "Very clear—its purpose is easy to identify.",
+      "concreteness": "High—a tangible kitchen accessory.",
+      "definition": "A padded covering worn on the hand to handle hot cookware.",
+      "dxy": 0.46305376291275024,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Very high—common in home kitchens.",
+      "generation_rank": 19,
+      "id": "c11-01-y-19",
+      "name": "Oven mitt",
+      "pair_id": "c11-01-19",
+      "pos": "noun",
+      "rank": 10,
+      "token_diff": 1,
+      "x_id": "c11-01",
+      "x_tokens": 2,
+      "y_tokens": 3
+    },
+    {
+      "aliases": [
+        "cook's apron",
+        "kitchen apron"
+      ],
+      "ambiguity": "Low—a familiar protective garment.",
+      "audit": {
+        "id": "c11-01-y-20",
+        "missing_aliases": [
+          "kitchen apron",
+          "cook's apron"
+        ],
+        "reason": "A familiar noun with a clear, accurate general definition. It is distinct from “kitchen knife” and has the same part of speech.",
+        "verdict": "pass"
+      },
+      "category": "調理器具",
+      "clarity": "Clear—its protective purpose is readily understood.",
+      "concreteness": "High—a tangible item of clothing.",
+      "definition": "A garment worn over clothing to protect it while working or cooking.",
+      "dxy": 0.4944515824317932,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": true,
+      "familiarity": "Very high—a common household item.",
+      "generation_rank": 20,
+      "id": "c11-01-y-20",
+      "name": "Apron",
+      "pair_id": "c11-01-20",
+      "pos": "noun",
+      "rank": 2,
+      "token_diff": 0,
+      "x_id": "c11-01",
+      "x_tokens": 2,
+      "y_tokens": 2
+    }
+  ]
+}

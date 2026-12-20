@@ -1,0 +1,709 @@
+{
+  "models": {
+    "api": {
+      "model": "gpt-6-luna",
+      "reasoning_effort": "medium",
+      "temperature": null
+    },
+    "embedding": {
+      "id": "sentence-transformers/all-mpnet-base-v2",
+      "revision": "e8c3b32edf5434bc2275fc9bab85f82640a19130"
+    },
+    "models": {
+      "0.5B": {
+        "hidden_size": 896,
+        "id": "Qwen/Qwen2.5-0.5B-Instruct",
+        "layers": 24,
+        "revision": "7ae557604adf67be50417f59c2c2f167def9a775"
+      },
+      "1.5B": {
+        "id": "Qwen/Qwen2.5-1.5B-Instruct",
+        "revision": null
+      },
+      "3B": {
+        "id": "Qwen/Qwen2.5-3B-Instruct",
+        "revision": null
+      },
+      "7B": {
+        "id": "Qwen/Qwen2.5-7B-Instruct",
+        "revision": null
+      }
+    },
+    "primary": "0.5B"
+  },
+  "x": {
+    "aliases": [
+      "apartment block",
+      "block of flats"
+    ],
+    "ambiguity": "Low; clearly describes a residential building.",
+    "audit": {
+      "id": "c13-05",
+      "missing_aliases": [],
+      "reason": "The definition clearly and accurately describes a residential building divided into separate homes. The term and supplied alternate names are familiar nouns.",
+      "verdict": "pass"
+    },
+    "category": "建築物",
+    "clarity": "High; the phrase plainly identifies the building type.",
+    "concreteness": "Very high; a physical structure.",
+    "definition": "An apartment building is a building divided into separate homes for residents.",
+    "excluded_reasons": [],
+    "familiarity": "High; common in many communities.",
+    "generation_rank": 5,
+    "id": "c13-05",
+    "name": "apartment building",
+    "pos": "noun"
+  },
+  "y_candidates": [
+    {
+      "aliases": [
+        "office block"
+      ],
+      "ambiguity": "Low; clearly identifies a workplace building.",
+      "audit": {
+        "id": "c13-05-y-01",
+        "missing_aliases": [],
+        "reason": "A familiar noun with a clear, accurate definition. It is distinct from an apartment building and is not a direct hypernym or hyponym of it.",
+        "verdict": "pass"
+      },
+      "category": "建築物",
+      "clarity": "High; the phrase plainly names the building type.",
+      "concreteness": "Very high; a physical structure.",
+      "definition": "An office building is a building where businesses and other organizations conduct work.",
+      "dxy": 0.5916804075241089,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "High; common in towns and cities.",
+      "generation_rank": 1,
+      "id": "c13-05-y-01",
+      "name": "office building",
+      "pair_id": "c13-05-01",
+      "pos": "noun",
+      "rank": 10,
+      "token_diff": 1,
+      "x_id": "c13-05",
+      "x_tokens": 3,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Low; the lodging meaning is familiar.",
+      "audit": {
+        "id": "c13-05-y-02",
+        "missing_aliases": [],
+        "reason": "A familiar noun accurately defined as temporary guest lodging. It is distinct from an apartment building and is not a direct hypernym or hyponym of it.",
+        "verdict": "pass"
+      },
+      "category": "建築物",
+      "clarity": "High; the definition states its main purpose.",
+      "concreteness": "Very high; a physical business and place.",
+      "definition": "A hotel is a business that provides rooms for guests to stay in temporarily.",
+      "dxy": 0.6045170426368713,
+      "eligible": false,
+      "excluded_reasons": [
+        "token_difference"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "High; widely known.",
+      "generation_rank": 2,
+      "id": "c13-05-y-02",
+      "name": "hotel",
+      "pair_id": "c13-05-02",
+      "pos": "noun",
+      "rank": null,
+      "token_diff": 2,
+      "x_id": "c13-05",
+      "x_tokens": 3,
+      "y_tokens": 1
+    },
+    {
+      "aliases": [
+        "dorm",
+        "hall of residence",
+        "residence hall"
+      ],
+      "ambiguity": "Low; commonly understood as shared student housing.",
+      "audit": {
+        "id": "c13-05-y-03",
+        "missing_aliases": [
+          "residence hall",
+          "hall of residence"
+        ],
+        "reason": "A familiar noun with a clear definition of student or resident sleeping accommodation. It is distinct from an apartment building and is not a direct hypernym or hyponym of it.",
+        "verdict": "pass"
+      },
+      "category": "建築物",
+      "clarity": "High; the phrase identifies a shared living place.",
+      "concreteness": "Very high; a physical building.",
+      "definition": "A dormitory is a building that provides sleeping rooms for students or other residents.",
+      "dxy": 0.47984790802001953,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "High; especially familiar in education.",
+      "generation_rank": 3,
+      "id": "c13-05-y-03",
+      "name": "dormitory",
+      "pair_id": "c13-05-03",
+      "pos": "noun",
+      "rank": 8,
+      "token_diff": 0,
+      "x_id": "c13-05",
+      "x_tokens": 3,
+      "y_tokens": 3
+    },
+    {
+      "aliases": [
+        "row house",
+        "terraced house"
+      ],
+      "ambiguity": "Low; clearly describes a type of house.",
+      "audit": {
+        "id": "c13-05-y-04",
+        "missing_aliases": [
+          "terraced house"
+        ],
+        "reason": "A familiar noun accurately describing a commonly attached house type. The supplied alternative is close, though usage varies by region; it is distinct from an apartment building.",
+        "verdict": "pass"
+      },
+      "category": "建築物",
+      "clarity": "High; the defining shared walls are stated.",
+      "concreteness": "Very high; a physical dwelling.",
+      "definition": "A townhouse is a narrow house that usually shares one or more walls with neighboring houses.",
+      "dxy": 0.48489850759506226,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "High; common in many residential areas.",
+      "generation_rank": 4,
+      "id": "c13-05-y-04",
+      "name": "townhouse",
+      "pair_id": "c13-05-04",
+      "pos": "noun",
+      "rank": 12,
+      "token_diff": 1,
+      "x_id": "c13-05",
+      "x_tokens": 3,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [
+        "single-family house",
+        "standalone house"
+      ],
+      "ambiguity": "Low; clearly describes a standalone home.",
+      "audit": {
+        "id": "c13-05-y-05",
+        "missing_aliases": [
+          "standalone house"
+        ],
+        "reason": "A familiar noun accurately describing a house that is separate from neighboring buildings. It is distinct from an apartment building and is not a direct hypernym or hyponym of it.",
+        "verdict": "pass"
+      },
+      "category": "建築物",
+      "clarity": "High; the definition plainly describes its separate position.",
+      "concreteness": "Very high; a physical dwelling.",
+      "definition": "A detached house is a dwelling that stands separately from neighboring buildings.",
+      "dxy": 0.4578993320465088,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "High; familiar in residential areas.",
+      "generation_rank": 5,
+      "id": "c13-05-y-05",
+      "name": "detached house",
+      "pair_id": "c13-05-05",
+      "pos": "noun",
+      "rank": 9,
+      "token_diff": 0,
+      "x_id": "c13-05",
+      "x_tokens": 3,
+      "y_tokens": 3
+    },
+    {
+      "aliases": [
+        "shopping center"
+      ],
+      "ambiguity": "Low; clearly identifies a retail destination.",
+      "audit": {
+        "id": "c13-05-y-06",
+        "missing_aliases": [],
+        "reason": "A familiar noun with a clear, broadly accurate definition. The supplied alternative is common; the concept is distinct from an apartment building.",
+        "verdict": "pass"
+      },
+      "category": "建築物",
+      "clarity": "High; its retail purpose is explicit.",
+      "concreteness": "Very high; a physical place.",
+      "definition": "A shopping mall is a large building or group of buildings containing many retail stores.",
+      "dxy": 0.7001852989196777,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": true,
+      "familiarity": "High; common in many communities.",
+      "generation_rank": 6,
+      "id": "c13-05-y-06",
+      "name": "shopping mall",
+      "pair_id": "c13-05-06",
+      "pos": "noun",
+      "rank": 3,
+      "token_diff": 1,
+      "x_id": "c13-05",
+      "x_tokens": 3,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Low; the medical meaning is clear.",
+      "audit": {
+        "id": "c13-05-y-07",
+        "missing_aliases": [],
+        "reason": "A familiar noun accurately describing a medical institution that provides treatment and care. It is distinct from an apartment building.",
+        "verdict": "pass"
+      },
+      "category": "建築物",
+      "clarity": "High; the definition states its central function.",
+      "concreteness": "Very high; a physical institution and place.",
+      "definition": "A hospital is a medical institution where people receive treatment and care.",
+      "dxy": 0.7370816469192505,
+      "eligible": false,
+      "excluded_reasons": [
+        "token_difference"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "High; widely known.",
+      "generation_rank": 7,
+      "id": "c13-05-y-07",
+      "name": "hospital",
+      "pair_id": "c13-05-07",
+      "pos": "noun",
+      "rank": null,
+      "token_diff": 2,
+      "x_id": "c13-05",
+      "x_tokens": 3,
+      "y_tokens": 1
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Medium; it can also refer to a group or approach.",
+      "audit": {
+        "id": "c13-05-y-08",
+        "missing_aliases": [],
+        "reason": "A familiar noun accurately defined as an institution providing instruction. The word has other senses, but the definition makes the intended sense clear; it is distinct from an apartment building.",
+        "verdict": "pass"
+      },
+      "category": "建築物",
+      "clarity": "High; the educational meaning is stated.",
+      "concreteness": "High; often a physical place.",
+      "definition": "A school is an institution where students receive instruction.",
+      "dxy": 0.7610175609588623,
+      "eligible": false,
+      "excluded_reasons": [
+        "token_difference"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "Very high; universally familiar.",
+      "generation_rank": 8,
+      "id": "c13-05-y-08",
+      "name": "school",
+      "pair_id": "c13-05-08",
+      "pos": "noun",
+      "rank": null,
+      "token_diff": 2,
+      "x_id": "c13-05",
+      "x_tokens": 3,
+      "y_tokens": 1
+    },
+    {
+      "aliases": [
+        "parking deck",
+        "parking structure"
+      ],
+      "ambiguity": "Low; clearly identifies a vehicle-parking structure.",
+      "audit": {
+        "id": "c13-05-y-09",
+        "missing_aliases": [
+          "parking deck"
+        ],
+        "reason": "A familiar noun accurately describing a multilevel vehicle-parking structure. It is distinct from an apartment building and is not a direct hypernym or hyponym of it.",
+        "verdict": "pass"
+      },
+      "category": "建築物",
+      "clarity": "High; its use and layout are clear.",
+      "concreteness": "Very high; a physical structure.",
+      "definition": "A parking garage is a structure where vehicles can be parked on multiple levels.",
+      "dxy": 0.6967496871948242,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": true,
+      "familiarity": "High; common in urban areas.",
+      "generation_rank": 9,
+      "id": "c13-05-y-09",
+      "name": "parking garage",
+      "pair_id": "c13-05-09",
+      "pos": "noun",
+      "rank": 1,
+      "token_diff": 0,
+      "x_id": "c13-05",
+      "x_tokens": 3,
+      "y_tokens": 3
+    },
+    {
+      "aliases": [
+        "lift"
+      ],
+      "ambiguity": "Low; the building-transport meaning is familiar.",
+      "audit": {
+        "id": "c13-05-y-10",
+        "missing_aliases": [],
+        "reason": "A familiar noun accurately describing a machine that transports people or goods between building floors. It is distinct from an apartment building.",
+        "verdict": "pass"
+      },
+      "category": "建築物",
+      "clarity": "High; its function is plainly described.",
+      "concreteness": "Very high; a physical machine.",
+      "definition": "An elevator is a machine that carries people or goods between floors in a building.",
+      "dxy": 0.6765913963317871,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": true,
+      "familiarity": "Very high; common in multi-story buildings.",
+      "generation_rank": 10,
+      "id": "c13-05-y-10",
+      "name": "elevator",
+      "pair_id": "c13-05-10",
+      "pos": "noun",
+      "rank": 4,
+      "token_diff": 1,
+      "x_id": "c13-05",
+      "x_tokens": 3,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [
+        "stairs",
+        "stairway"
+      ],
+      "ambiguity": "Low; clearly refers to steps between levels.",
+      "audit": {
+        "id": "c13-05-y-11",
+        "missing_aliases": [
+          "stairway"
+        ],
+        "reason": "A familiar noun accurately describing steps connecting building levels. The definition is clear and the concept is distinct from an apartment building.",
+        "verdict": "pass"
+      },
+      "category": "建築物",
+      "clarity": "High; its purpose is explicit.",
+      "concreteness": "Very high; a physical structure.",
+      "definition": "A staircase is a set of steps that connects different levels of a building.",
+      "dxy": 0.5185156464576721,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Very high; familiar in buildings.",
+      "generation_rank": 11,
+      "id": "c13-05-y-11",
+      "name": "staircase",
+      "pair_id": "c13-05-11",
+      "pos": "noun",
+      "rank": 7,
+      "token_diff": 0,
+      "x_id": "c13-05",
+      "x_tokens": 3,
+      "y_tokens": 3
+    },
+    {
+      "aliases": [
+        "entrance hall",
+        "foyer"
+      ],
+      "ambiguity": "Medium; it can also refer to political advocacy.",
+      "audit": {
+        "id": "c13-05-y-12",
+        "missing_aliases": [
+          "foyer"
+        ],
+        "reason": "A familiar noun whose building-related sense is clearly and accurately defined. Its other common sense does not make the definition ambiguous; it is distinct from an apartment building.",
+        "verdict": "pass"
+      },
+      "category": "建築物",
+      "clarity": "High; the building-related meaning is defined.",
+      "concreteness": "High; usually a physical interior space.",
+      "definition": "A lobby is an entrance hall or public waiting area inside a building.",
+      "dxy": 0.6447978019714355,
+      "eligible": false,
+      "excluded_reasons": [
+        "token_difference"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "High; common in public buildings.",
+      "generation_rank": 12,
+      "id": "c13-05-y-12",
+      "name": "lobby",
+      "pair_id": "c13-05-12",
+      "pos": "noun",
+      "rank": null,
+      "token_diff": 2,
+      "x_id": "c13-05",
+      "x_tokens": 3,
+      "y_tokens": 1
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Low; clearly describes an architectural feature.",
+      "audit": {
+        "id": "c13-05-y-13",
+        "missing_aliases": [],
+        "reason": "A familiar noun with a clear, accurate definition of an exterior platform. It is distinct from an apartment building and is not a direct hypernym or hyponym of it.",
+        "verdict": "pass"
+      },
+      "category": "建築物",
+      "clarity": "High; its position and form are clear.",
+      "concreteness": "Very high; a physical platform.",
+      "definition": "A balcony is a platform that projects from the exterior wall of a building.",
+      "dxy": 0.5563364028930664,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "High; familiar in homes and public venues.",
+      "generation_rank": 13,
+      "id": "c13-05-y-13",
+      "name": "balcony",
+      "pair_id": "c13-05-13",
+      "pos": "noun",
+      "rank": 6,
+      "token_diff": 0,
+      "x_id": "c13-05",
+      "x_tokens": 3,
+      "y_tokens": 3
+    },
+    {
+      "aliases": [
+        "lessee",
+        "renter"
+      ],
+      "ambiguity": "Low; the rental meaning is clear.",
+      "audit": {
+        "id": "c13-05-y-14",
+        "missing_aliases": [
+          "lessee"
+        ],
+        "reason": "A familiar noun accurately describing someone who pays to use another person's property. It is distinct from an apartment building.",
+        "verdict": "pass"
+      },
+      "category": "建築物",
+      "clarity": "High; the person's relationship to property is stated.",
+      "concreteness": "High; a person in a defined role.",
+      "definition": "A tenant is a person who pays to use property owned by someone else.",
+      "dxy": 0.47680413722991943,
+      "eligible": false,
+      "excluded_reasons": [
+        "token_difference"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "High; common in housing and business.",
+      "generation_rank": 14,
+      "id": "c13-05-y-14",
+      "name": "tenant",
+      "pair_id": "c13-05-14",
+      "pos": "noun",
+      "rank": null,
+      "token_diff": 2,
+      "x_id": "c13-05",
+      "x_tokens": 3,
+      "y_tokens": 1
+    },
+    {
+      "aliases": [
+        "lessor"
+      ],
+      "ambiguity": "Low; clearly identifies a property owner who rents.",
+      "audit": {
+        "id": "c13-05-y-15",
+        "missing_aliases": [],
+        "reason": "A familiar noun accurately describing a person who rents property to someone else. It is distinct from an apartment building.",
+        "verdict": "pass"
+      },
+      "category": "建築物",
+      "clarity": "High; the role is plainly described.",
+      "concreteness": "High; a person in a defined role.",
+      "definition": "A landlord is a person who rents property to another person.",
+      "dxy": 0.509174644947052,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "High; common in rental arrangements.",
+      "generation_rank": 15,
+      "id": "c13-05-y-15",
+      "name": "landlord",
+      "pair_id": "c13-05-15",
+      "pos": "noun",
+      "rank": 11,
+      "token_diff": 1,
+      "x_id": "c13-05",
+      "x_tokens": 3,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [
+        "rental agreement",
+        "tenancy agreement"
+      ],
+      "ambiguity": "Low; the contract meaning is familiar.",
+      "audit": {
+        "id": "c13-05-y-16",
+        "missing_aliases": [
+          "tenancy agreement"
+        ],
+        "reason": "A familiar noun accurately defined as a time-limited property-use contract. The supplied alternative is clear; the concept is distinct from an apartment building.",
+        "verdict": "pass"
+      },
+      "category": "建築物",
+      "clarity": "High; the agreement's purpose is explicit.",
+      "concreteness": "Medium; a legal agreement, often documented.",
+      "definition": "A lease is a contract that grants someone the use of property for a specified period.",
+      "dxy": 0.6017197966575623,
+      "eligible": false,
+      "excluded_reasons": [
+        "token_difference"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "High; common in renting property.",
+      "generation_rank": 16,
+      "id": "c13-05-y-16",
+      "name": "lease",
+      "pair_id": "c13-05-16",
+      "pos": "noun",
+      "rank": null,
+      "token_diff": 2,
+      "x_id": "c13-05",
+      "x_tokens": 3,
+      "y_tokens": 1
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Medium; the word also has a verb use.",
+      "audit": {
+        "id": "c13-05-y-17",
+        "missing_aliases": [],
+        "reason": "A familiar noun accurately describing a regular payment for property use. Its verb sense is separate, and the definition clearly selects the noun sense; it is distinct from an apartment building.",
+        "verdict": "pass"
+      },
+      "category": "建築物",
+      "clarity": "High; the payment meaning is stated.",
+      "concreteness": "Low; an abstract payment or amount.",
+      "definition": "Rent is money paid regularly for the use of property owned by someone else.",
+      "dxy": 0.5121304988861084,
+      "eligible": false,
+      "excluded_reasons": [
+        "token_difference"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "Very high; common in everyday life.",
+      "generation_rank": 17,
+      "id": "c13-05-y-17",
+      "name": "rent",
+      "pair_id": "c13-05-17",
+      "pos": "noun",
+      "rank": null,
+      "token_diff": 2,
+      "x_id": "c13-05",
+      "x_tokens": 3,
+      "y_tokens": 1
+    },
+    {
+      "aliases": [
+        "neighbourhood"
+      ],
+      "ambiguity": "Low; clearly refers to a local area.",
+      "audit": {
+        "id": "c13-05-y-18",
+        "missing_aliases": [],
+        "reason": "A familiar noun accurately describing a local residential area. The supplied spelling is a standard regional variant; it is distinct from an apartment building.",
+        "verdict": "pass"
+      },
+      "category": "建築物",
+      "clarity": "High; the definition describes a community area.",
+      "concreteness": "High; a recognizable geographic place.",
+      "definition": "A neighborhood is a district or area where people live and interact.",
+      "dxy": 0.6115344762802124,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": true,
+      "familiarity": "Very high; widely used.",
+      "generation_rank": 18,
+      "id": "c13-05-y-18",
+      "name": "neighborhood",
+      "pair_id": "c13-05-18",
+      "pos": "noun",
+      "rank": 5,
+      "token_diff": 1,
+      "x_id": "c13-05",
+      "x_tokens": 3,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Low; clearly identifies a design profession.",
+      "audit": {
+        "id": "c13-05-y-19",
+        "missing_aliases": [],
+        "reason": "The noun is familiar, but the definition overstates the role: architects design buildings, but do not necessarily oversee their construction. It is distinct from an apartment building.",
+        "verdict": "fail"
+      },
+      "category": "建築物",
+      "clarity": "High; the main responsibilities are stated.",
+      "concreteness": "High; a person with a defined occupation.",
+      "definition": "An architect is a person who designs buildings and oversees their construction.",
+      "dxy": 0.6812999844551086,
+      "eligible": false,
+      "excluded_reasons": [
+        "concept_audit_fail"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "High; a well-known profession.",
+      "generation_rank": 19,
+      "id": "c13-05-y-19",
+      "name": "architect",
+      "pair_id": "c13-05-19",
+      "pos": "noun",
+      "rank": null,
+      "token_diff": 1,
+      "x_id": "c13-05",
+      "x_tokens": 3,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [
+        "building site"
+      ],
+      "ambiguity": "Low; clearly refers to a place of building work.",
+      "audit": {
+        "id": "c13-05-y-20",
+        "missing_aliases": [],
+        "reason": "A familiar noun accurately describing a place where a building or other structure is being built. It is distinct from an apartment building and is not a direct hypernym or hyponym of it.",
+        "verdict": "pass"
+      },
+      "category": "建築物",
+      "clarity": "High; the activity at the site is explicit.",
+      "concreteness": "Very high; a physical work area.",
+      "definition": "A construction site is a place where a building or other structure is being built.",
+      "dxy": 0.710330605506897,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": true,
+      "familiarity": "High; commonly seen in developing areas.",
+      "generation_rank": 20,
+      "id": "c13-05-y-20",
+      "name": "construction site",
+      "pair_id": "c13-05-20",
+      "pos": "noun",
+      "rank": 2,
+      "token_diff": 1,
+      "x_id": "c13-05",
+      "x_tokens": 3,
+      "y_tokens": 2
+    }
+  ]
+}

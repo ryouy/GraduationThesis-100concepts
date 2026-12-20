@@ -1,0 +1,683 @@
+{
+  "models": {
+    "api": {
+      "model": "gpt-6-luna",
+      "reasoning_effort": "medium",
+      "temperature": null
+    },
+    "embedding": {
+      "id": "sentence-transformers/all-mpnet-base-v2",
+      "revision": "e8c3b32edf5434bc2275fc9bab85f82640a19130"
+    },
+    "models": {
+      "0.5B": {
+        "hidden_size": 896,
+        "id": "Qwen/Qwen2.5-0.5B-Instruct",
+        "layers": 24,
+        "revision": "7ae557604adf67be50417f59c2c2f167def9a775"
+      },
+      "1.5B": {
+        "id": "Qwen/Qwen2.5-1.5B-Instruct",
+        "revision": null
+      },
+      "3B": {
+        "id": "Qwen/Qwen2.5-3B-Instruct",
+        "revision": null
+      },
+      "7B": {
+        "id": "Qwen/Qwen2.5-7B-Instruct",
+        "revision": null
+      }
+    },
+    "primary": "0.5B"
+  },
+  "x": {
+    "aliases": [],
+    "ambiguity": "Moderate; the word can also refer to non-clothing covers.",
+    "audit": {
+      "id": "c10-08",
+      "missing_aliases": [],
+      "reason": "The definition is clear and broadly accurate for a jacket; the stated typical features do not make it ambiguous in context. The part of speech is correct; X is null, so the requested relation checks for Y do not apply.",
+      "verdict": "pass"
+    },
+    "category": "衣類",
+    "clarity": "Clear in a clothing context.",
+    "concreteness": "A tangible garment worn on the upper body.",
+    "definition": "A short outer garment that covers the upper body and usually opens at the front.",
+    "excluded_reasons": [],
+    "familiarity": "Very familiar in everyday English.",
+    "generation_rank": 8,
+    "id": "c10-08",
+    "name": "jacket",
+    "pos": "noun"
+  },
+  "y_candidates": [
+    {
+      "aliases": [],
+      "ambiguity": "Low in a clothing context.",
+      "audit": {
+        "id": "c10-08-y-01",
+        "missing_aliases": [],
+        "reason": "A familiar noun with a clear, broadly accurate definition; sleeves and a collar are usual rather than universal features. It is distinct from jacket, not a synonym or direct hypernym or hyponym.",
+        "verdict": "pass"
+      },
+      "category": "衣類",
+      "clarity": "Clear and specific.",
+      "concreteness": "A tangible garment worn on the body.",
+      "definition": "A garment for the upper body, usually with sleeves and a collar.",
+      "dxy": 0.1468214988708496,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Very familiar in everyday English.",
+      "generation_rank": 1,
+      "id": "c10-08-y-01",
+      "name": "shirt",
+      "pair_id": "c10-08-01",
+      "pos": "noun",
+      "rank": 19,
+      "token_diff": 1,
+      "x_id": "c10-08",
+      "x_tokens": 2,
+      "y_tokens": 1
+    },
+    {
+      "aliases": [
+        "pants"
+      ],
+      "ambiguity": "Low in a clothing context.",
+      "audit": {
+        "id": "c10-08-y-02",
+        "missing_aliases": [],
+        "reason": "A familiar noun with a clear, accurate definition. The listed alias “pants” is an obvious alternative name. It is distinct from jacket, not a synonym or direct hypernym or hyponym.",
+        "verdict": "pass"
+      },
+      "category": "衣類",
+      "clarity": "Clear and specific.",
+      "concreteness": "A tangible garment worn on the body.",
+      "definition": "A garment covering the body from the waist down, with a separate part for each leg.",
+      "dxy": 0.19265419244766235,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Very familiar in everyday English.",
+      "generation_rank": 2,
+      "id": "c10-08-y-02",
+      "name": "trousers",
+      "pair_id": "c10-08-02",
+      "pos": "noun",
+      "rank": 18,
+      "token_diff": 1,
+      "x_id": "c10-08",
+      "x_tokens": 2,
+      "y_tokens": 3
+    },
+    {
+      "aliases": [
+        "frock"
+      ],
+      "ambiguity": "Moderate; the word has other common meanings.",
+      "audit": {
+        "id": "c10-08-y-03",
+        "missing_aliases": [
+          "frock"
+        ],
+        "reason": "A familiar noun with a clear definition that describes the usual garment; the gender wording reflects conventional use but is somewhat restrictive. It is distinct from jacket, not a synonym or direct hypernym or hyponym.",
+        "verdict": "pass"
+      },
+      "category": "衣類",
+      "clarity": "Clear in a clothing context.",
+      "concreteness": "A tangible garment worn on the body.",
+      "definition": "A one-piece garment for a woman or girl, typically covering the body and extending over the legs.",
+      "dxy": 0.22914552688598633,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Very familiar in everyday English.",
+      "generation_rank": 3,
+      "id": "c10-08-y-03",
+      "name": "dress",
+      "pair_id": "c10-08-03",
+      "pos": "noun",
+      "rank": 16,
+      "token_diff": 1,
+      "x_id": "c10-08",
+      "x_tokens": 2,
+      "y_tokens": 1
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Low in a clothing context.",
+      "audit": {
+        "id": "c10-08-y-04",
+        "missing_aliases": [],
+        "reason": "A familiar noun with a clear, accurate definition. It is distinct from jacket, not a synonym or direct hypernym or hyponym.",
+        "verdict": "pass"
+      },
+      "category": "衣類",
+      "clarity": "Clear and specific.",
+      "concreteness": "A tangible garment worn on the body.",
+      "definition": "A garment that hangs from the waist and covers part or all of the legs.",
+      "dxy": 0.24250662326812744,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Very familiar in everyday English.",
+      "generation_rank": 4,
+      "id": "c10-08-y-04",
+      "name": "skirt",
+      "pair_id": "c10-08-04",
+      "pos": "noun",
+      "rank": 9,
+      "token_diff": 0,
+      "x_id": "c10-08",
+      "x_tokens": 2,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [
+        "jumper",
+        "pullover"
+      ],
+      "ambiguity": "Moderate; the word has other meanings.",
+      "audit": {
+        "id": "c10-08-y-05",
+        "missing_aliases": [
+          "pullover"
+        ],
+        "reason": "A familiar noun with a clear, broadly accurate definition; “knitted” and “for warmth” describe the usual garment. The listed alias “jumper” is valid. It is distinct from jacket, not a synonym or direct hypernym or hyponym.",
+        "verdict": "pass"
+      },
+      "category": "衣類",
+      "clarity": "Clear in a clothing context.",
+      "concreteness": "A tangible garment worn on the body.",
+      "definition": "A knitted garment worn on the upper body for warmth.",
+      "dxy": 0.20537447929382324,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Very familiar in everyday English.",
+      "generation_rank": 5,
+      "id": "c10-08-y-05",
+      "name": "sweater",
+      "pair_id": "c10-08-05",
+      "pos": "noun",
+      "rank": 17,
+      "token_diff": 1,
+      "x_id": "c10-08",
+      "x_tokens": 2,
+      "y_tokens": 3
+    },
+    {
+      "aliases": [
+        "necktie"
+      ],
+      "ambiguity": "Moderate; the word has several unrelated meanings.",
+      "audit": {
+        "id": "c10-08-y-06",
+        "missing_aliases": [],
+        "reason": "A familiar noun with a clear, accurate clothing definition. The listed alias “necktie” is valid. It is distinct from jacket, not a synonym or direct hypernym or hyponym.",
+        "verdict": "pass"
+      },
+      "category": "衣類",
+      "clarity": "Clear in a clothing context.",
+      "concreteness": "A tangible clothing accessory.",
+      "definition": "A long narrow piece of cloth worn around the neck, usually with formal clothing.",
+      "dxy": 0.28481757640838623,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Very familiar in everyday English.",
+      "generation_rank": 6,
+      "id": "c10-08-y-06",
+      "name": "tie",
+      "pair_id": "c10-08-06",
+      "pos": "noun",
+      "rank": 14,
+      "token_diff": 1,
+      "x_id": "c10-08",
+      "x_tokens": 2,
+      "y_tokens": 1
+    },
+    {
+      "aliases": [
+        "muffler"
+      ],
+      "ambiguity": "Moderate; the word can have other meanings.",
+      "audit": {
+        "id": "c10-08-y-07",
+        "missing_aliases": [
+          "muffler"
+        ],
+        "reason": "A familiar noun with a clear, accurate definition. It is distinct from jacket, not a synonym or direct hypernym or hyponym.",
+        "verdict": "pass"
+      },
+      "category": "衣類",
+      "clarity": "Clear in a clothing context.",
+      "concreteness": "A tangible clothing accessory.",
+      "definition": "A length of cloth worn around the neck or head for warmth or decoration.",
+      "dxy": 0.24828273057937622,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Very familiar in everyday English.",
+      "generation_rank": 7,
+      "id": "c10-08-y-07",
+      "name": "scarf",
+      "pair_id": "c10-08-07",
+      "pos": "noun",
+      "rank": 8,
+      "token_diff": 0,
+      "x_id": "c10-08",
+      "x_tokens": 2,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Low in a clothing context.",
+      "audit": {
+        "id": "c10-08-y-08",
+        "missing_aliases": [],
+        "reason": "A familiar plural noun with a clear, accurate definition of gloves. It is distinct from jacket, not a synonym or direct hypernym or hyponym.",
+        "verdict": "pass"
+      },
+      "category": "衣類",
+      "clarity": "Clear and specific.",
+      "concreteness": "Tangible items worn on the hands.",
+      "definition": "Hand coverings with separate sections for the fingers and thumb.",
+      "dxy": 0.4656623601913452,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Very familiar in everyday English.",
+      "generation_rank": 8,
+      "id": "c10-08-y-08",
+      "name": "gloves",
+      "pair_id": "c10-08-08",
+      "pos": "noun",
+      "rank": 11,
+      "token_diff": 1,
+      "x_id": "c10-08",
+      "x_tokens": 2,
+      "y_tokens": 3
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Low in a clothing context.",
+      "audit": {
+        "id": "c10-08-y-09",
+        "missing_aliases": [],
+        "reason": "A familiar noun with a clear, accurate general definition. It is distinct from jacket, not a synonym or direct hypernym or hyponym.",
+        "verdict": "pass"
+      },
+      "category": "衣類",
+      "clarity": "Clear and specific.",
+      "concreteness": "A tangible item worn on the head.",
+      "definition": "A shaped covering worn on the head, often for warmth or protection.",
+      "dxy": 0.280062198638916,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Very familiar in everyday English.",
+      "generation_rank": 9,
+      "id": "c10-08-y-09",
+      "name": "hat",
+      "pair_id": "c10-08-09",
+      "pos": "noun",
+      "rank": 15,
+      "token_diff": 1,
+      "x_id": "c10-08",
+      "x_tokens": 2,
+      "y_tokens": 1
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Low in a clothing context.",
+      "audit": {
+        "id": "c10-08-y-10",
+        "missing_aliases": [],
+        "reason": "A familiar plural noun with a clear, accurate definition. It is distinct from jacket, not a synonym or direct hypernym or hyponym.",
+        "verdict": "pass"
+      },
+      "category": "衣類",
+      "clarity": "Clear and specific.",
+      "concreteness": "Tangible items worn on the feet.",
+      "definition": "Soft coverings worn on the feet inside shoes.",
+      "dxy": 0.45129477977752686,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Very familiar in everyday English.",
+      "generation_rank": 10,
+      "id": "c10-08-y-10",
+      "name": "socks",
+      "pair_id": "c10-08-10",
+      "pos": "noun",
+      "rank": 6,
+      "token_diff": 0,
+      "x_id": "c10-08",
+      "x_tokens": 2,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Low in a clothing context.",
+      "audit": {
+        "id": "c10-08-y-11",
+        "missing_aliases": [],
+        "reason": "A familiar plural noun with a clear, broadly accurate definition; a firm sole is typical of shoes. It is distinct from jacket, not a synonym or direct hypernym or hyponym.",
+        "verdict": "pass"
+      },
+      "category": "衣類",
+      "clarity": "Clear and specific.",
+      "concreteness": "Tangible items worn on the feet.",
+      "definition": "Coverings worn on the feet, usually with a firm sole.",
+      "dxy": 0.324344277381897,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Very familiar in everyday English.",
+      "generation_rank": 11,
+      "id": "c10-08-y-11",
+      "name": "shoes",
+      "pair_id": "c10-08-11",
+      "pos": "noun",
+      "rank": 7,
+      "token_diff": 0,
+      "x_id": "c10-08",
+      "x_tokens": 2,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Moderate; the word has other common meanings.",
+      "audit": {
+        "id": "c10-08-y-12",
+        "missing_aliases": [],
+        "reason": "A familiar noun with a clear, accurate definition. It is distinct from jacket, not a synonym or direct hypernym or hyponym.",
+        "verdict": "pass"
+      },
+      "category": "衣類",
+      "clarity": "Clear in a clothing context.",
+      "concreteness": "A tangible clothing accessory.",
+      "definition": "A strip of material worn around the waist to hold clothing in place or as decoration.",
+      "dxy": 0.3323103189468384,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Very familiar in everyday English.",
+      "generation_rank": 12,
+      "id": "c10-08-y-12",
+      "name": "belt",
+      "pair_id": "c10-08-12",
+      "pos": "noun",
+      "rank": 13,
+      "token_diff": 1,
+      "x_id": "c10-08",
+      "x_tokens": 2,
+      "y_tokens": 1
+    },
+    {
+      "aliases": [
+        "knapsack",
+        "rucksack"
+      ],
+      "ambiguity": "Low in everyday use.",
+      "audit": {
+        "id": "c10-08-y-13",
+        "missing_aliases": [
+          "knapsack"
+        ],
+        "reason": "A familiar noun with a clear, accurate definition. The listed alias “rucksack” is valid. It is distinct from jacket, not a synonym or direct hypernym or hyponym.",
+        "verdict": "pass"
+      },
+      "category": "衣類",
+      "clarity": "Clear and specific.",
+      "concreteness": "A tangible bag carried on the body.",
+      "definition": "A bag carried on the back with straps over the shoulders.",
+      "dxy": 0.5553961396217346,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": true,
+      "familiarity": "Very familiar in everyday English.",
+      "generation_rank": 13,
+      "id": "c10-08-y-13",
+      "name": "backpack",
+      "pair_id": "c10-08-13",
+      "pos": "noun",
+      "rank": 3,
+      "token_diff": 0,
+      "x_id": "c10-08",
+      "x_tokens": 2,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [
+        "brolly"
+      ],
+      "ambiguity": "Moderate; the word has figurative uses.",
+      "audit": {
+        "id": "c10-08-y-14",
+        "missing_aliases": [
+          "brolly"
+        ],
+        "reason": "A familiar noun, but the definition inaccurately requires a folding canopy; many standard umbrellas do not fold. It is distinct from jacket, not a synonym or direct hypernym or hyponym.",
+        "verdict": "fail"
+      },
+      "category": "衣類",
+      "clarity": "Clear in its everyday sense.",
+      "concreteness": "A tangible handheld object.",
+      "definition": "A handheld device with a folding canopy used for protection from rain or sun.",
+      "dxy": 0.5035879611968994,
+      "eligible": false,
+      "excluded_reasons": [
+        "concept_audit_fail"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "Very familiar in everyday English.",
+      "generation_rank": 14,
+      "id": "c10-08-y-14",
+      "name": "umbrella",
+      "pair_id": "c10-08-14",
+      "pos": "noun",
+      "rank": null,
+      "token_diff": 0,
+      "x_id": "c10-08",
+      "x_tokens": 2,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [
+        "clothes hanger",
+        "coat hanger"
+      ],
+      "ambiguity": "Moderate; the word has other meanings.",
+      "audit": {
+        "id": "c10-08-y-15",
+        "missing_aliases": [
+          "coat hanger"
+        ],
+        "reason": "A familiar noun with a clear, accurate definition in the clothing context. The listed alias “clothes hanger” is valid. It is distinct from jacket, not a synonym or direct hypernym or hyponym.",
+        "verdict": "pass"
+      },
+      "category": "衣類",
+      "clarity": "Clear in a clothing context.",
+      "concreteness": "A tangible household object.",
+      "definition": "A shaped frame used for hanging clothes in a wardrobe or closet.",
+      "dxy": 0.4646425247192383,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": true,
+      "familiarity": "Very familiar in everyday English.",
+      "generation_rank": 15,
+      "id": "c10-08-y-15",
+      "name": "hanger",
+      "pair_id": "c10-08-15",
+      "pos": "noun",
+      "rank": 5,
+      "token_diff": 0,
+      "x_id": "c10-08",
+      "x_tokens": 2,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [
+        "armoire"
+      ],
+      "ambiguity": "Moderate; it can also refer to a person's collection of clothes.",
+      "audit": {
+        "id": "c10-08-y-16",
+        "missing_aliases": [
+          "armoire"
+        ],
+        "reason": "A familiar noun with a clear definition of the furniture sense; “tall” is typical rather than essential. It is distinct from jacket, not a synonym or direct hypernym or hyponym.",
+        "verdict": "pass"
+      },
+      "category": "衣類",
+      "clarity": "Clear in the furniture sense.",
+      "concreteness": "A tangible piece of furniture.",
+      "definition": "A tall piece of furniture used for storing clothes.",
+      "dxy": 0.49266624450683594,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": true,
+      "familiarity": "Very familiar in everyday English.",
+      "generation_rank": 16,
+      "id": "c10-08-y-16",
+      "name": "wardrobe",
+      "pair_id": "c10-08-16",
+      "pos": "noun",
+      "rank": 4,
+      "token_diff": 0,
+      "x_id": "c10-08",
+      "x_tokens": 2,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [
+        "zip",
+        "zip fastener"
+      ],
+      "ambiguity": "Moderate; the word can have other meanings.",
+      "audit": {
+        "id": "c10-08-y-17",
+        "missing_aliases": [
+          "zip fastener"
+        ],
+        "reason": "A familiar noun with a clear, accurate definition. The listed alias “zip” is valid. It is distinct from jacket, not a synonym or direct hypernym or hyponym.",
+        "verdict": "pass"
+      },
+      "category": "衣類",
+      "clarity": "Clear in a clothing context.",
+      "concreteness": "A tangible fastening device.",
+      "definition": "A fastening made of two rows of teeth that are joined or separated by a sliding tab.",
+      "dxy": 0.648850679397583,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": true,
+      "familiarity": "Very familiar in everyday English.",
+      "generation_rank": 17,
+      "id": "c10-08-y-17",
+      "name": "zipper",
+      "pair_id": "c10-08-17",
+      "pos": "noun",
+      "rank": 1,
+      "token_diff": 0,
+      "x_id": "c10-08",
+      "x_tokens": 2,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Moderate; the word has several common meanings.",
+      "audit": {
+        "id": "c10-08-y-18",
+        "missing_aliases": [],
+        "reason": "A familiar noun with a clear, accurate definition of a clothing fastener. It is distinct from jacket, not a synonym or direct hypernym or hyponym.",
+        "verdict": "pass"
+      },
+      "category": "衣類",
+      "clarity": "Clear in a clothing context.",
+      "concreteness": "A tangible clothing fastener.",
+      "definition": "A small fastener attached to clothing and passed through a hole to hold parts together.",
+      "dxy": 0.4650537967681885,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Very familiar in everyday English.",
+      "generation_rank": 18,
+      "id": "c10-08-y-18",
+      "name": "button",
+      "pair_id": "c10-08-18",
+      "pos": "noun",
+      "rank": 12,
+      "token_diff": 1,
+      "x_id": "c10-08",
+      "x_tokens": 2,
+      "y_tokens": 1
+    },
+    {
+      "aliases": [
+        "cloth",
+        "textile"
+      ],
+      "ambiguity": "Moderate; the word can also refer to a structure or framework.",
+      "audit": {
+        "id": "c10-08-y-19",
+        "missing_aliases": [
+          "textile"
+        ],
+        "reason": "A familiar noun with a clear, broadly accurate definition. The listed alias “cloth” is valid in this material sense. It is distinct from jacket, not a synonym or direct hypernym or hyponym.",
+        "verdict": "pass"
+      },
+      "category": "衣類",
+      "clarity": "Clear in its material sense.",
+      "concreteness": "A tangible material used to make clothing and other goods.",
+      "definition": "Cloth produced by weaving, knitting, or bonding fibers together.",
+      "dxy": 0.5267750024795532,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Very familiar in everyday English.",
+      "generation_rank": 19,
+      "id": "c10-08-y-19",
+      "name": "fabric",
+      "pair_id": "c10-08-19",
+      "pos": "noun",
+      "rank": 10,
+      "token_diff": 1,
+      "x_id": "c10-08",
+      "x_tokens": 2,
+      "y_tokens": 1
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Moderate; it can refer to the washing process or a place where washing is done.",
+      "audit": {
+        "id": "c10-08-y-20",
+        "missing_aliases": [],
+        "reason": "A familiar noun with a clear, accurate definition of the items being washed or awaiting washing; the word also has related process and place senses. It is distinct from jacket, not a synonym or direct hypernym or hyponym.",
+        "verdict": "pass"
+      },
+      "category": "衣類",
+      "clarity": "Clear in a household context.",
+      "concreteness": "A collection of tangible washable items.",
+      "definition": "Clothes and other washable items that need to be washed or have been washed.",
+      "dxy": 0.6237074732780457,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": true,
+      "familiarity": "Very familiar in everyday English.",
+      "generation_rank": 20,
+      "id": "c10-08-y-20",
+      "name": "laundry",
+      "pair_id": "c10-08-20",
+      "pos": "noun",
+      "rank": 2,
+      "token_diff": 0,
+      "x_id": "c10-08",
+      "x_tokens": 2,
+      "y_tokens": 2
+    }
+  ]
+}

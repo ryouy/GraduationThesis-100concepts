@@ -1,0 +1,693 @@
+{
+  "models": {
+    "api": {
+      "model": "gpt-6-luna",
+      "reasoning_effort": "medium",
+      "temperature": null
+    },
+    "embedding": {
+      "id": "sentence-transformers/all-mpnet-base-v2",
+      "revision": "e8c3b32edf5434bc2275fc9bab85f82640a19130"
+    },
+    "models": {
+      "0.5B": {
+        "hidden_size": 896,
+        "id": "Qwen/Qwen2.5-0.5B-Instruct",
+        "layers": 24,
+        "revision": "7ae557604adf67be50417f59c2c2f167def9a775"
+      },
+      "1.5B": {
+        "id": "Qwen/Qwen2.5-1.5B-Instruct",
+        "revision": null
+      },
+      "3B": {
+        "id": "Qwen/Qwen2.5-3B-Instruct",
+        "revision": null
+      },
+      "7B": {
+        "id": "Qwen/Qwen2.5-7B-Instruct",
+        "revision": null
+      }
+    },
+    "primary": "0.5B"
+  },
+  "x": {
+    "aliases": [
+      "measuring rule",
+      "measuring ruler"
+    ],
+    "ambiguity": "Moderate; the word can also mean a person who governs.",
+    "audit": {
+      "id": "c12-06",
+      "missing_aliases": [
+        "measuring rule"
+      ],
+      "reason": "Common and clear noun in this context. The definition is accurate for a measuring ruler and distinguishes it from the governing-person sense.",
+      "verdict": "pass"
+    },
+    "category": "文房具",
+    "clarity": "Clear in a stationery context.",
+    "concreteness": "A physical object.",
+    "definition": "A ruler is a straight strip marked with units for measuring lengths or drawing lines.",
+    "excluded_reasons": [],
+    "familiarity": "Very familiar.",
+    "generation_rank": 6,
+    "id": "c12-06",
+    "name": "ruler",
+    "pos": "noun"
+  },
+  "y_candidates": [
+    {
+      "aliases": [
+        "graphite pencil",
+        "lead pencil"
+      ],
+      "ambiguity": "Low; the writing tool is the usual meaning.",
+      "audit": {
+        "id": "c12-06-y-01",
+        "missing_aliases": [
+          "graphite pencil",
+          "lead pencil"
+        ],
+        "reason": "A familiar, clear noun; the definition accurately describes a graphite pencil. It is not a synonym of, or directly hierarchically related to, ruler.",
+        "verdict": "pass"
+      },
+      "category": "文房具",
+      "clarity": "Clear in a stationery context.",
+      "concreteness": "A physical object.",
+      "definition": "A pencil is a writing tool with a graphite core that leaves marks on paper.",
+      "dxy": 0.5841803550720215,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Very familiar.",
+      "generation_rank": 1,
+      "id": "c12-06-y-01",
+      "name": "pencil",
+      "pair_id": "c12-06-01",
+      "pos": "noun",
+      "rank": 13,
+      "token_diff": 0,
+      "x_id": "c12-06",
+      "x_tokens": 2,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [
+        "writing pen"
+      ],
+      "ambiguity": "Low; the writing tool is the usual meaning.",
+      "audit": {
+        "id": "c12-06-y-02",
+        "missing_aliases": [
+          "writing pen"
+        ],
+        "reason": "A familiar, clear noun; the definition accurately describes a pen. It is not a synonym of, or directly hierarchically related to, ruler.",
+        "verdict": "pass"
+      },
+      "category": "文房具",
+      "clarity": "Clear in a stationery context.",
+      "concreteness": "A physical object.",
+      "definition": "A pen is a writing tool that uses ink to make marks on a surface.",
+      "dxy": 0.584046483039856,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Very familiar.",
+      "generation_rank": 2,
+      "id": "c12-06-y-02",
+      "name": "pen",
+      "pair_id": "c12-06-02",
+      "pos": "noun",
+      "rank": 18,
+      "token_diff": 1,
+      "x_id": "c12-06",
+      "x_tokens": 2,
+      "y_tokens": 1
+    },
+    {
+      "aliases": [
+        "pencil eraser",
+        "rubber"
+      ],
+      "ambiguity": "Moderate; rubber can also refer to the material.",
+      "audit": {
+        "id": "c12-06-y-03",
+        "missing_aliases": [
+          "pencil eraser"
+        ],
+        "reason": "A familiar noun with a clear definition. Rubber is a common alternate name in some varieties of English; the concept is distinct from ruler.",
+        "verdict": "pass"
+      },
+      "category": "文房具",
+      "clarity": "Clear in a stationery context.",
+      "concreteness": "A physical object.",
+      "definition": "An eraser is an object used to remove pencil marks from paper.",
+      "dxy": 0.6319400072097778,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": true,
+      "familiarity": "Very familiar.",
+      "generation_rank": 3,
+      "id": "c12-06-y-03",
+      "name": "eraser",
+      "pair_id": "c12-06-03",
+      "pos": "noun",
+      "rank": 5,
+      "token_diff": 0,
+      "x_id": "c12-06",
+      "x_tokens": 2,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Low; the geometry tool is the usual meaning.",
+      "audit": {
+        "id": "c12-06-y-04",
+        "missing_aliases": [],
+        "reason": "A familiar, clear noun; the definition accurately describes a tool for measuring or drawing angles. It is distinct from ruler.",
+        "verdict": "pass"
+      },
+      "category": "文房具",
+      "clarity": "Clear in a mathematics or stationery context.",
+      "concreteness": "A physical object.",
+      "definition": "A protractor is a marked tool used to measure or draw angles.",
+      "dxy": 0.49115121364593506,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Familiar.",
+      "generation_rank": 4,
+      "id": "c12-06-y-04",
+      "name": "protractor",
+      "pair_id": "c12-06-04",
+      "pos": "noun",
+      "rank": 16,
+      "token_diff": 0,
+      "x_id": "c12-06",
+      "x_tokens": 2,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [
+        "drawing compass",
+        "pair of compasses"
+      ],
+      "ambiguity": "High; it can also mean a navigation instrument.",
+      "audit": {
+        "id": "c12-06-y-05",
+        "missing_aliases": [
+          "pair of compasses"
+        ],
+        "reason": "A familiar noun; the drawing-instrument sense is clear from the definition, despite compass having other meanings. It is distinct from ruler.",
+        "verdict": "pass"
+      },
+      "category": "文房具",
+      "clarity": "Clear when identified as a drawing instrument.",
+      "concreteness": "A physical object.",
+      "definition": "A compass is a drawing instrument with two hinged legs used to make circles or arcs.",
+      "dxy": 0.5835277438163757,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Familiar.",
+      "generation_rank": 5,
+      "id": "c12-06-y-05",
+      "name": "compass",
+      "pair_id": "c12-06-05",
+      "pos": "noun",
+      "rank": 19,
+      "token_diff": 1,
+      "x_id": "c12-06",
+      "x_tokens": 2,
+      "y_tokens": 1
+    },
+    {
+      "aliases": [
+        "drafting triangle",
+        "triangle"
+      ],
+      "ambiguity": "Moderate; triangle has several other meanings.",
+      "audit": {
+        "id": "c12-06-y-06",
+        "missing_aliases": [
+          "drafting triangle"
+        ],
+        "reason": "A familiar noun; the definition clearly describes the geometry tool and its common drawing and angle-related uses. It is distinct from ruler.",
+        "verdict": "pass"
+      },
+      "category": "文房具",
+      "clarity": "Clear in a geometry or stationery context.",
+      "concreteness": "A physical object.",
+      "definition": "A set square is a triangular tool used to draw straight lines and measure angles.",
+      "dxy": 0.5332494974136353,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Familiar.",
+      "generation_rank": 6,
+      "id": "c12-06-y-06",
+      "name": "set square",
+      "pair_id": "c12-06-06",
+      "pos": "noun",
+      "rank": 15,
+      "token_diff": 0,
+      "x_id": "c12-06",
+      "x_tokens": 2,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [
+        "measuring tape"
+      ],
+      "ambiguity": "Low; the measuring tool is the usual meaning.",
+      "audit": {
+        "id": "c12-06-y-07",
+        "missing_aliases": [],
+        "reason": "A familiar, clear noun; the definition accurately describes a flexible length-measuring tool. It is distinct from ruler.",
+        "verdict": "pass"
+      },
+      "category": "文房具",
+      "clarity": "Clear in a measuring context.",
+      "concreteness": "A physical object.",
+      "definition": "A tape measure is a flexible marked strip used to measure lengths.",
+      "dxy": 0.30168747901916504,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Very familiar.",
+      "generation_rank": 7,
+      "id": "c12-06-y-07",
+      "name": "tape measure",
+      "pair_id": "c12-06-07",
+      "pos": "noun",
+      "rank": 17,
+      "token_diff": 0,
+      "x_id": "c12-06",
+      "x_tokens": 2,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Moderate; it can also refer to a document or publication.",
+      "audit": {
+        "id": "c12-06-y-08",
+        "missing_aliases": [],
+        "reason": "A familiar noun; the definition accurately describes paper as a material, and its other senses do not make the definition unclear. It is distinct from ruler.",
+        "verdict": "pass"
+      },
+      "category": "文房具",
+      "clarity": "Clear in a stationery context.",
+      "concreteness": "A physical material.",
+      "definition": "Paper is a thin material made in sheets for writing, printing, or wrapping.",
+      "dxy": 0.6286117434501648,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Very familiar.",
+      "generation_rank": 8,
+      "id": "c12-06-y-08",
+      "name": "paper",
+      "pair_id": "c12-06-08",
+      "pos": "noun",
+      "rank": 10,
+      "token_diff": 1,
+      "x_id": "c12-06",
+      "x_tokens": 2,
+      "y_tokens": 1
+    },
+    {
+      "aliases": [
+        "exercise book",
+        "notepad"
+      ],
+      "ambiguity": "Moderate; it can also mean a portable computer.",
+      "audit": {
+        "id": "c12-06-y-09",
+        "missing_aliases": [
+          "exercise book"
+        ],
+        "reason": "A familiar noun; the definition clearly describes a notebook, and the portable-computer sense does not create ambiguity here. It is distinct from ruler.",
+        "verdict": "pass"
+      },
+      "category": "文房具",
+      "clarity": "Clear in a stationery context.",
+      "concreteness": "A physical object.",
+      "definition": "A notebook is a book of blank or lined pages used for writing notes.",
+      "dxy": 0.6219999194145203,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Very familiar.",
+      "generation_rank": 9,
+      "id": "c12-06-y-09",
+      "name": "notebook",
+      "pair_id": "c12-06-09",
+      "pos": "noun",
+      "rank": 6,
+      "token_diff": 0,
+      "x_id": "c12-06",
+      "x_tokens": 2,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Low; the cutting tool is the usual meaning.",
+      "audit": {
+        "id": "c12-06-y-10",
+        "missing_aliases": [],
+        "reason": "A familiar noun; the definition accurately describes scissors. The plural form is still a noun, matching ruler's part of speech; the concepts are distinct.",
+        "verdict": "pass"
+      },
+      "category": "文房具",
+      "clarity": "Clear in a household or stationery context.",
+      "concreteness": "A physical object.",
+      "definition": "Scissors are a cutting tool made of two blades joined at a pivot.",
+      "dxy": 0.5701862573623657,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Very familiar.",
+      "generation_rank": 10,
+      "id": "c12-06-y-10",
+      "name": "scissors",
+      "pair_id": "c12-06-10",
+      "pos": "noun",
+      "rank": 14,
+      "token_diff": 0,
+      "x_id": "c12-06",
+      "x_tokens": 2,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Low; the office device is the usual meaning.",
+      "audit": {
+        "id": "c12-06-y-11",
+        "missing_aliases": [],
+        "reason": "A familiar, clear noun; the definition accurately describes a stapler. It is distinct from ruler.",
+        "verdict": "pass"
+      },
+      "category": "文房具",
+      "clarity": "Clear in an office or stationery context.",
+      "concreteness": "A physical object.",
+      "definition": "A stapler is a device that fastens sheets of paper together with staples.",
+      "dxy": 0.64098060131073,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Familiar.",
+      "generation_rank": 11,
+      "id": "c12-06-y-11",
+      "name": "stapler",
+      "pair_id": "c12-06-11",
+      "pos": "noun",
+      "rank": 8,
+      "token_diff": 1,
+      "x_id": "c12-06",
+      "x_tokens": 2,
+      "y_tokens": 3
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Low; the calculating device is the usual meaning.",
+      "audit": {
+        "id": "c12-06-y-12",
+        "missing_aliases": [],
+        "reason": "A familiar, clear noun; the definition accurately describes a calculator. It is distinct from ruler.",
+        "verdict": "pass"
+      },
+      "category": "文房具",
+      "clarity": "Clear in a school or office context.",
+      "concreteness": "A physical object.",
+      "definition": "A calculator is a device used to perform mathematical operations.",
+      "dxy": 0.6234090328216553,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Very familiar.",
+      "generation_rank": 12,
+      "id": "c12-06-y-12",
+      "name": "calculator",
+      "pair_id": "c12-06-12",
+      "pos": "noun",
+      "rank": 11,
+      "token_diff": 1,
+      "x_id": "c12-06",
+      "x_tokens": 2,
+      "y_tokens": 1
+    },
+    {
+      "aliases": [
+        "paperclip"
+      ],
+      "ambiguity": "Low; the stationery item is the usual meaning.",
+      "audit": {
+        "id": "c12-06-y-13",
+        "missing_aliases": [],
+        "reason": "A familiar, clear noun; the definition accurately describes a paper clip. The supplied spelling variant is an alternate name; the concept is distinct from ruler.",
+        "verdict": "pass"
+      },
+      "category": "文房具",
+      "clarity": "Clear in a stationery context.",
+      "concreteness": "A physical object.",
+      "definition": "A paper clip is a small bent piece of wire used to hold sheets of paper together.",
+      "dxy": 0.6111711263656616,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Very familiar.",
+      "generation_rank": 13,
+      "id": "c12-06-y-13",
+      "name": "paper clip",
+      "pair_id": "c12-06-13",
+      "pos": "noun",
+      "rank": 7,
+      "token_diff": 0,
+      "x_id": "c12-06",
+      "x_tokens": 2,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [
+        "adhesive"
+      ],
+      "ambiguity": "Low; the bonding substance is the usual meaning.",
+      "audit": {
+        "id": "c12-06-y-14",
+        "missing_aliases": [],
+        "reason": "A familiar noun; the definition clearly describes glue, though adhesive is a broader term. Glue is distinct from ruler.",
+        "verdict": "pass"
+      },
+      "category": "文房具",
+      "clarity": "Clear in a craft or stationery context.",
+      "concreteness": "A physical substance.",
+      "definition": "Glue is a sticky substance used to join materials together.",
+      "dxy": 0.8213810920715332,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": true,
+      "familiarity": "Very familiar.",
+      "generation_rank": 14,
+      "id": "c12-06-y-14",
+      "name": "glue",
+      "pair_id": "c12-06-14",
+      "pos": "noun",
+      "rank": 1,
+      "token_diff": 0,
+      "x_id": "c12-06",
+      "x_tokens": 2,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [
+        "highlighter pen"
+      ],
+      "ambiguity": "Moderate; it can also refer to a cosmetic product.",
+      "audit": {
+        "id": "c12-06-y-15",
+        "missing_aliases": [
+          "highlighter pen"
+        ],
+        "reason": "A familiar noun; the definition clearly describes the stationery sense despite other meanings of highlighter. It is distinct from ruler.",
+        "verdict": "pass"
+      },
+      "category": "文房具",
+      "clarity": "Clear in a stationery context.",
+      "concreteness": "A physical object.",
+      "definition": "A highlighter is a pen with bright ink used to emphasize parts of text.",
+      "dxy": 0.6895291209220886,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": true,
+      "familiarity": "Very familiar.",
+      "generation_rank": 15,
+      "id": "c12-06-y-15",
+      "name": "highlighter",
+      "pair_id": "c12-06-15",
+      "pos": "noun",
+      "rank": 4,
+      "token_diff": 0,
+      "x_id": "c12-06",
+      "x_tokens": 2,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [
+        "felt-tip pen",
+        "marker pen"
+      ],
+      "ambiguity": "Moderate; it can also mean a sign or indicator.",
+      "audit": {
+        "id": "c12-06-y-16",
+        "missing_aliases": [
+          "marker pen"
+        ],
+        "reason": "A familiar noun; the definition clearly describes the writing tool despite other meanings of marker. It is distinct from ruler.",
+        "verdict": "pass"
+      },
+      "category": "文房具",
+      "clarity": "Clear in a stationery context.",
+      "concreteness": "A physical object.",
+      "definition": "A marker is a pen with a broad or felt tip used for making visible marks.",
+      "dxy": 0.5238741636276245,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Very familiar.",
+      "generation_rank": 16,
+      "id": "c12-06-y-16",
+      "name": "marker",
+      "pair_id": "c12-06-16",
+      "pos": "noun",
+      "rank": 20,
+      "token_diff": 1,
+      "x_id": "c12-06",
+      "x_tokens": 2,
+      "y_tokens": 1
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Low; the paper container is the usual meaning.",
+      "audit": {
+        "id": "c12-06-y-17",
+        "missing_aliases": [],
+        "reason": "A familiar, clear noun; the definition accurately describes the usual paper envelope. It is distinct from ruler.",
+        "verdict": "pass"
+      },
+      "category": "文房具",
+      "clarity": "Clear in a mailing or stationery context.",
+      "concreteness": "A physical object.",
+      "definition": "An envelope is a flat paper container used to hold a letter or document.",
+      "dxy": 0.7382558584213257,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": true,
+      "familiarity": "Very familiar.",
+      "generation_rank": 17,
+      "id": "c12-06-y-17",
+      "name": "envelope",
+      "pair_id": "c12-06-17",
+      "pos": "noun",
+      "rank": 3,
+      "token_diff": 0,
+      "x_id": "c12-06",
+      "x_tokens": 2,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Low; the measuring instrument is the usual meaning.",
+      "audit": {
+        "id": "c12-06-y-18",
+        "missing_aliases": [],
+        "reason": "A familiar, clear noun; the definition accurately describes an instrument for measuring temperature. It is distinct from ruler.",
+        "verdict": "pass"
+      },
+      "category": "文房具",
+      "clarity": "Clear in a science or health context.",
+      "concreteness": "A physical object.",
+      "definition": "A thermometer is an instrument used to measure temperature.",
+      "dxy": 0.6208016276359558,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Very familiar.",
+      "generation_rank": 18,
+      "id": "c12-06-y-18",
+      "name": "thermometer",
+      "pair_id": "c12-06-18",
+      "pos": "noun",
+      "rank": 12,
+      "token_diff": 1,
+      "x_id": "c12-06",
+      "x_tokens": 2,
+      "y_tokens": 3
+    },
+    {
+      "aliases": [
+        "bubble level",
+        "spirit level"
+      ],
+      "ambiguity": "High; it has many unrelated meanings.",
+      "audit": {
+        "id": "c12-06-y-19",
+        "missing_aliases": [
+          "bubble level"
+        ],
+        "reason": "A familiar noun; the definition identifies the hand-tool sense clearly despite the word's other meanings. It is distinct from ruler.",
+        "verdict": "pass"
+      },
+      "category": "文房具",
+      "clarity": "Clear when identified as a hand tool.",
+      "concreteness": "A physical object.",
+      "definition": "A level is a tool used to check whether a surface is horizontal or vertical.",
+      "dxy": 0.6336113214492798,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Familiar.",
+      "generation_rank": 19,
+      "id": "c12-06-y-19",
+      "name": "level",
+      "pair_id": "c12-06-19",
+      "pos": "noun",
+      "rank": 9,
+      "token_diff": 1,
+      "x_id": "c12-06",
+      "x_tokens": 2,
+      "y_tokens": 1
+    },
+    {
+      "aliases": [
+        "paint brush"
+      ],
+      "ambiguity": "Low; the painting tool is the usual meaning.",
+      "audit": {
+        "id": "c12-06-y-20",
+        "missing_aliases": [],
+        "reason": "A familiar, clear noun; the definition accurately describes a paintbrush. The supplied spelling variant is an alternate name; the concept is distinct from ruler.",
+        "verdict": "pass"
+      },
+      "category": "文房具",
+      "clarity": "Clear in an art or household context.",
+      "concreteness": "A physical object.",
+      "definition": "A paintbrush is a tool with bristles used to apply paint to a surface.",
+      "dxy": 0.7858150005340576,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": true,
+      "familiarity": "Very familiar.",
+      "generation_rank": 20,
+      "id": "c12-06-y-20",
+      "name": "paintbrush",
+      "pair_id": "c12-06-20",
+      "pos": "noun",
+      "rank": 2,
+      "token_diff": 0,
+      "x_id": "c12-06",
+      "x_tokens": 2,
+      "y_tokens": 2
+    }
+  ]
+}

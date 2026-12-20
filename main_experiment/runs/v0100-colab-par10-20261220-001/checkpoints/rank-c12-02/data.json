@@ -1,0 +1,715 @@
+{
+  "models": {
+    "api": {
+      "model": "gpt-6-luna",
+      "reasoning_effort": "medium",
+      "temperature": null
+    },
+    "embedding": {
+      "id": "sentence-transformers/all-mpnet-base-v2",
+      "revision": "e8c3b32edf5434bc2275fc9bab85f82640a19130"
+    },
+    "models": {
+      "0.5B": {
+        "hidden_size": 896,
+        "id": "Qwen/Qwen2.5-0.5B-Instruct",
+        "layers": 24,
+        "revision": "7ae557604adf67be50417f59c2c2f167def9a775"
+      },
+      "1.5B": {
+        "id": "Qwen/Qwen2.5-1.5B-Instruct",
+        "revision": null
+      },
+      "3B": {
+        "id": "Qwen/Qwen2.5-3B-Instruct",
+        "revision": null
+      },
+      "7B": {
+        "id": "Qwen/Qwen2.5-7B-Instruct",
+        "revision": null
+      }
+    },
+    "primary": "0.5B"
+  },
+  "x": {
+    "aliases": [
+      "graphite pencil",
+      "lead pencil"
+    ],
+    "ambiguity": "Low; usually refers to a graphite writing instrument.",
+    "audit": {
+      "id": "c12-02",
+      "missing_aliases": [
+        "graphite pencil"
+      ],
+      "reason": "Common and clear noun. The definition accurately covers graphite and colored pencils, though “lead” in the supplied alias is a traditional name, not the pencil’s actual material.",
+      "verdict": "pass"
+    },
+    "category": "文房具",
+    "clarity": "Clear and specific.",
+    "concreteness": "A physical object.",
+    "definition": "A pencil is a writing or drawing instrument with a thin rod of graphite or colored material.",
+    "excluded_reasons": [],
+    "familiarity": "Extremely familiar.",
+    "generation_rank": 2,
+    "id": "c12-02",
+    "name": "pencil",
+    "pos": "noun"
+  },
+  "y_candidates": [
+    {
+      "aliases": [
+        "ink pen",
+        "writing pen"
+      ],
+      "ambiguity": "Low; commonly refers to an ink-writing instrument.",
+      "audit": {
+        "id": "c12-02-y-01",
+        "missing_aliases": [
+          "ink pen",
+          "writing pen"
+        ],
+        "reason": "A familiar, clear noun; the definition accurately describes an ink-writing instrument. It is not synonymous with, nor a direct hypernym or hyponym of, pencil.",
+        "verdict": "pass"
+      },
+      "category": "文房具",
+      "clarity": "Clear and specific.",
+      "concreteness": "A physical object.",
+      "definition": "A pen is a writing instrument that applies ink to a surface.",
+      "dxy": 0.2675180435180664,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Extremely familiar.",
+      "generation_rank": 1,
+      "id": "c12-02-y-01",
+      "name": "pen",
+      "pair_id": "c12-02-01",
+      "pos": "noun",
+      "rank": 19,
+      "token_diff": 1,
+      "x_id": "c12-02",
+      "x_tokens": 2,
+      "y_tokens": 1
+    },
+    {
+      "aliases": [
+        "felt-tip marker",
+        "felt-tip pen"
+      ],
+      "ambiguity": "Low; commonly refers to a broad-tipped ink instrument.",
+      "audit": {
+        "id": "c12-02-y-02",
+        "missing_aliases": [
+          "felt-tip marker"
+        ],
+        "reason": "A familiar, clear noun; the definition accurately describes a marker, and it is distinct from pencil in meaning and part of the same broad category.",
+        "verdict": "pass"
+      },
+      "category": "文房具",
+      "clarity": "Clear and specific.",
+      "concreteness": "A physical object.",
+      "definition": "A marker is a writing instrument that uses a porous tip to apply ink.",
+      "dxy": 0.39669620990753174,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Extremely familiar.",
+      "generation_rank": 2,
+      "id": "c12-02-y-02",
+      "name": "marker",
+      "pair_id": "c12-02-02",
+      "pos": "noun",
+      "rank": 18,
+      "token_diff": 1,
+      "x_id": "c12-02",
+      "x_tokens": 2,
+      "y_tokens": 1
+    },
+    {
+      "aliases": [
+        "wax crayon"
+      ],
+      "ambiguity": "Low; commonly refers to a coloring stick.",
+      "audit": {
+        "id": "c12-02-y-03",
+        "missing_aliases": [
+          "wax crayon"
+        ],
+        "reason": "A familiar, clear noun; the definition accurately describes a common kind of drawing stick. It is not synonymous with or hierarchically related to pencil.",
+        "verdict": "pass"
+      },
+      "category": "文房具",
+      "clarity": "Clear and specific.",
+      "concreteness": "A physical object.",
+      "definition": "A crayon is a stick of colored wax or chalk used for drawing.",
+      "dxy": 0.40112829208374023,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Extremely familiar.",
+      "generation_rank": 3,
+      "id": "c12-02-y-03",
+      "name": "crayon",
+      "pair_id": "c12-02-03",
+      "pos": "noun",
+      "rank": 17,
+      "token_diff": 1,
+      "x_id": "c12-02",
+      "x_tokens": 2,
+      "y_tokens": 3
+    },
+    {
+      "aliases": [
+        "blackboard chalk",
+        "school chalk"
+      ],
+      "ambiguity": "Moderate; it can refer to the material or a writing stick made from it.",
+      "audit": {
+        "id": "c12-02-y-04",
+        "missing_aliases": [
+          "blackboard chalk",
+          "school chalk"
+        ],
+        "reason": "A familiar noun with some material-versus-object ambiguity; the definition is accurate for writing or drawing chalk. It is not a direct hypernym or hyponym of pencil.",
+        "verdict": "pass"
+      },
+      "category": "文房具",
+      "clarity": "Clear in a writing context.",
+      "concreteness": "A physical material or object.",
+      "definition": "Chalk is a soft white or colored material used for writing or drawing.",
+      "dxy": 0.5016891956329346,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Extremely familiar.",
+      "generation_rank": 4,
+      "id": "c12-02-y-04",
+      "name": "chalk",
+      "pair_id": "c12-02-04",
+      "pos": "noun",
+      "rank": 12,
+      "token_diff": 1,
+      "x_id": "c12-02",
+      "x_tokens": 2,
+      "y_tokens": 1
+    },
+    {
+      "aliases": [
+        "rubber"
+      ],
+      "ambiguity": "Low; commonly refers to a tool for removing marks.",
+      "audit": {
+        "id": "c12-02-y-05",
+        "missing_aliases": [],
+        "reason": "A familiar, clear noun; the definition accurately describes an eraser. The supplied alias “rubber” is a common regional alternate, and the concept is distinct from pencil.",
+        "verdict": "pass"
+      },
+      "category": "文房具",
+      "clarity": "Clear and specific.",
+      "concreteness": "A physical object.",
+      "definition": "An eraser is an object used to remove marks made by a pencil or other writing tool.",
+      "dxy": 0.446955144405365,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Extremely familiar.",
+      "generation_rank": 5,
+      "id": "c12-02-y-05",
+      "name": "eraser",
+      "pair_id": "c12-02-05",
+      "pos": "noun",
+      "rank": 7,
+      "token_diff": 0,
+      "x_id": "c12-02",
+      "x_tokens": 2,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [
+        "sharpener"
+      ],
+      "ambiguity": "Low; commonly refers to a device for sharpening pencils.",
+      "audit": {
+        "id": "c12-02-y-06",
+        "missing_aliases": [],
+        "reason": "A familiar, clear noun; the definition accurately describes a device for sharpening pencils. It is related to pencil by use, not by synonymy or direct hierarchy.",
+        "verdict": "pass"
+      },
+      "category": "文房具",
+      "clarity": "Clear and specific.",
+      "concreteness": "A physical object.",
+      "definition": "A pencil sharpener is a device that trims a pencil to expose a writing point.",
+      "dxy": 0.2683870792388916,
+      "eligible": false,
+      "excluded_reasons": [
+        "token_difference"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "Extremely familiar.",
+      "generation_rank": 6,
+      "id": "c12-02-y-06",
+      "name": "pencil sharpener",
+      "pair_id": "c12-02-06",
+      "pos": "noun",
+      "rank": null,
+      "token_diff": 2,
+      "x_id": "c12-02",
+      "x_tokens": 2,
+      "y_tokens": 4
+    },
+    {
+      "aliases": [
+        "measuring rule",
+        "straightedge"
+      ],
+      "ambiguity": "Low; commonly refers to a tool for measuring or drawing straight lines.",
+      "audit": {
+        "id": "c12-02-y-07",
+        "missing_aliases": [
+          "measuring rule"
+        ],
+        "reason": "A familiar, clear noun; the definition accurately describes a marked measuring tool. It is not synonymous with or hierarchically related to pencil.",
+        "verdict": "pass"
+      },
+      "category": "文房具",
+      "clarity": "Clear and specific.",
+      "concreteness": "A physical object.",
+      "definition": "A ruler is a straight measuring tool marked with units of length.",
+      "dxy": 0.6056584119796753,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": true,
+      "familiarity": "Extremely familiar.",
+      "generation_rank": 7,
+      "id": "c12-02-y-07",
+      "name": "ruler",
+      "pair_id": "c12-02-07",
+      "pos": "noun",
+      "rank": 2,
+      "token_diff": 0,
+      "x_id": "c12-02",
+      "x_tokens": 2,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [
+        "copybook",
+        "exercise book"
+      ],
+      "ambiguity": "Low; commonly refers to a book of blank or lined pages.",
+      "audit": {
+        "id": "c12-02-y-08",
+        "missing_aliases": [
+          "exercise book",
+          "copybook"
+        ],
+        "reason": "A familiar, clear noun; the definition accurately describes a bound collection of pages for writing or drawing. It is distinct from pencil.",
+        "verdict": "pass"
+      },
+      "category": "文房具",
+      "clarity": "Clear and specific.",
+      "concreteness": "A physical object.",
+      "definition": "A notebook is a set of bound pages used for writing or drawing.",
+      "dxy": 0.47735416889190674,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Extremely familiar.",
+      "generation_rank": 8,
+      "id": "c12-02-y-08",
+      "name": "notebook",
+      "pair_id": "c12-02-08",
+      "pos": "noun",
+      "rank": 6,
+      "token_diff": 0,
+      "x_id": "c12-02",
+      "x_tokens": 2,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [
+        "sketch pad",
+        "sketchpad"
+      ],
+      "ambiguity": "Low; commonly refers to a book for making sketches.",
+      "audit": {
+        "id": "c12-02-y-09",
+        "missing_aliases": [
+          "sketch pad",
+          "sketchpad"
+        ],
+        "reason": "A familiar, clear noun; the definition accurately describes a book mainly used for drawing. It is distinct from pencil.",
+        "verdict": "pass"
+      },
+      "category": "文房具",
+      "clarity": "Clear and specific.",
+      "concreteness": "A physical object.",
+      "definition": "A sketchbook is a book of pages used mainly for drawing.",
+      "dxy": 0.4673696756362915,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Very familiar.",
+      "generation_rank": 9,
+      "id": "c12-02-y-09",
+      "name": "sketchbook",
+      "pair_id": "c12-02-09",
+      "pos": "noun",
+      "rank": 13,
+      "token_diff": 1,
+      "x_id": "c12-02",
+      "x_tokens": 2,
+      "y_tokens": 3
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Moderate; it can refer to the material or a document made from it.",
+      "audit": {
+        "id": "c12-02-y-10",
+        "missing_aliases": [],
+        "reason": "A familiar noun with some material-versus-document ambiguity; the definition accurately describes paper used for writing or printing. It is not a direct hypernym or hyponym of pencil.",
+        "verdict": "pass"
+      },
+      "category": "文房具",
+      "clarity": "Clear in a stationery context.",
+      "concreteness": "A physical material.",
+      "definition": "Paper is a thin material made from processed fibers and used for writing or printing.",
+      "dxy": 0.5536335706710815,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Extremely familiar.",
+      "generation_rank": 10,
+      "id": "c12-02-y-10",
+      "name": "paper",
+      "pair_id": "c12-02-10",
+      "pos": "noun",
+      "rank": 10,
+      "token_diff": 1,
+      "x_id": "c12-02",
+      "x_tokens": 2,
+      "y_tokens": 1
+    },
+    {
+      "aliases": [
+        "clip board"
+      ],
+      "ambiguity": "Low; commonly refers to a portable board for holding sheets.",
+      "audit": {
+        "id": "c12-02-y-11",
+        "missing_aliases": [
+          "clip board"
+        ],
+        "reason": "A familiar, clear noun; the definition accurately describes a board with a clip for holding papers. It is distinct from pencil.",
+        "verdict": "pass"
+      },
+      "category": "文房具",
+      "clarity": "Clear and specific.",
+      "concreteness": "A physical object.",
+      "definition": "A clipboard is a flat board with a clip for holding papers while writing.",
+      "dxy": 0.5774695873260498,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Very familiar.",
+      "generation_rank": 11,
+      "id": "c12-02-y-11",
+      "name": "clipboard",
+      "pair_id": "c12-02-11",
+      "pos": "noun",
+      "rank": 9,
+      "token_diff": 1,
+      "x_id": "c12-02",
+      "x_tokens": 2,
+      "y_tokens": 1
+    },
+    {
+      "aliases": [
+        "writing desk"
+      ],
+      "ambiguity": "Low; commonly refers to a work table.",
+      "audit": {
+        "id": "c12-02-y-12",
+        "missing_aliases": [
+          "writing desk"
+        ],
+        "reason": "A familiar, clear noun; the definition accurately describes a table designed for work. It is distinct from pencil.",
+        "verdict": "pass"
+      },
+      "category": "文房具",
+      "clarity": "Clear and specific.",
+      "concreteness": "A physical object.",
+      "definition": "A desk is a table designed for reading, writing, or working.",
+      "dxy": 0.7047724723815918,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": true,
+      "familiarity": "Extremely familiar.",
+      "generation_rank": 12,
+      "id": "c12-02-y-12",
+      "name": "desk",
+      "pair_id": "c12-02-12",
+      "pos": "noun",
+      "rank": 3,
+      "token_diff": 1,
+      "x_id": "c12-02",
+      "x_tokens": 2,
+      "y_tokens": 1
+    },
+    {
+      "aliases": [
+        "ball pen",
+        "biro"
+      ],
+      "ambiguity": "Low; commonly refers to a pen with a rolling ball tip.",
+      "audit": {
+        "id": "c12-02-y-13",
+        "missing_aliases": [
+          "ball pen"
+        ],
+        "reason": "A familiar, clear noun; the definition accurately describes a pen with a ball tip. The supplied alias “biro” is a common alternate name, and the concept is distinct from pencil.",
+        "verdict": "pass"
+      },
+      "category": "文房具",
+      "clarity": "Clear and specific.",
+      "concreteness": "A physical object.",
+      "definition": "A ballpoint pen is a pen that dispenses ink through a small rotating ball at its tip.",
+      "dxy": 0.42545992136001587,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Extremely familiar.",
+      "generation_rank": 13,
+      "id": "c12-02-y-13",
+      "name": "ballpoint pen",
+      "pair_id": "c12-02-13",
+      "pos": "noun",
+      "rank": 14,
+      "token_diff": 1,
+      "x_id": "c12-02",
+      "x_tokens": 2,
+      "y_tokens": 3
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Low; commonly refers to a refillable ink pen with a nib.",
+      "audit": {
+        "id": "c12-02-y-14",
+        "missing_aliases": [],
+        "reason": "A familiar, clear noun; the definition accurately describes a pen that feeds liquid ink to a nib. It is distinct from pencil.",
+        "verdict": "pass"
+      },
+      "category": "文房具",
+      "clarity": "Clear and specific.",
+      "concreteness": "A physical object.",
+      "definition": "A fountain pen is a pen that feeds liquid ink to a pointed nib.",
+      "dxy": 0.41932499408721924,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Very familiar.",
+      "generation_rank": 14,
+      "id": "c12-02-y-14",
+      "name": "fountain pen",
+      "pair_id": "c12-02-14",
+      "pos": "noun",
+      "rank": 15,
+      "token_diff": 1,
+      "x_id": "c12-02",
+      "x_tokens": 2,
+      "y_tokens": 3
+    },
+    {
+      "aliases": [
+        "drawing charcoal"
+      ],
+      "ambiguity": "Low; commonly refers to charcoal made for drawing.",
+      "audit": {
+        "id": "c12-02-y-15",
+        "missing_aliases": [],
+        "reason": "A clear noun for a familiar drawing material; the definition accurately describes a compressed charcoal stick. The supplied alias is appropriate, and the concept is distinct from pencil.",
+        "verdict": "pass"
+      },
+      "category": "文房具",
+      "clarity": "Clear and specific.",
+      "concreteness": "A physical object.",
+      "definition": "A charcoal stick is a piece of compressed charcoal used for drawing.",
+      "dxy": 0.41917282342910767,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Familiar among artists.",
+      "generation_rank": 15,
+      "id": "c12-02-y-15",
+      "name": "charcoal stick",
+      "pair_id": "c12-02-15",
+      "pos": "noun",
+      "rank": 16,
+      "token_diff": 1,
+      "x_id": "c12-02",
+      "x_tokens": 2,
+      "y_tokens": 3
+    },
+    {
+      "aliases": [
+        "paint brush"
+      ],
+      "ambiguity": "Low; commonly refers to a brush used for painting.",
+      "audit": {
+        "id": "c12-02-y-16",
+        "missing_aliases": [],
+        "reason": "A familiar, clear noun; the definition accurately describes a bristled tool for applying paint. The supplied spelling variant is an obvious alternate, and the concept is distinct from pencil.",
+        "verdict": "pass"
+      },
+      "category": "文房具",
+      "clarity": "Clear and specific.",
+      "concreteness": "A physical object.",
+      "definition": "A paintbrush is a tool with bristles used to apply paint to a surface.",
+      "dxy": 0.5529815554618835,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": true,
+      "familiarity": "Extremely familiar.",
+      "generation_rank": 16,
+      "id": "c12-02-y-16",
+      "name": "paintbrush",
+      "pair_id": "c12-02-16",
+      "pos": "noun",
+      "rank": 4,
+      "token_diff": 0,
+      "x_id": "c12-02",
+      "x_tokens": 2,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Moderate; it can refer to a digital tool or a pointed writing instrument.",
+      "audit": {
+        "id": "c12-02-y-17",
+        "missing_aliases": [],
+        "reason": "A familiar noun with multiple uses; the definition clearly covers its writing, drawing, and touch-surface uses. It is not synonymous with or hierarchically related to pencil.",
+        "verdict": "pass"
+      },
+      "category": "文房具",
+      "clarity": "Clear with context.",
+      "concreteness": "A physical object.",
+      "definition": "A stylus is a narrow tool used to write, draw, or operate a touch-sensitive surface.",
+      "dxy": 0.4419211149215698,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Familiar.",
+      "generation_rank": 17,
+      "id": "c12-02-y-17",
+      "name": "stylus",
+      "pair_id": "c12-02-17",
+      "pos": "noun",
+      "rank": 8,
+      "token_diff": 0,
+      "x_id": "c12-02",
+      "x_tokens": 2,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [
+        "drawing compass",
+        "pair of compasses"
+      ],
+      "ambiguity": "Moderate; it can also refer to a navigation instrument.",
+      "audit": {
+        "id": "c12-02-y-18",
+        "missing_aliases": [
+          "pair of compasses"
+        ],
+        "reason": "A familiar noun with a navigation-related ambiguity; the definition clearly identifies the drawing-tool sense and is accurate. It is distinct from pencil.",
+        "verdict": "pass"
+      },
+      "category": "文房具",
+      "clarity": "Clear in a geometry context.",
+      "concreteness": "A physical object.",
+      "definition": "A compass is a drawing tool with two arms used to draw circles or measure distances.",
+      "dxy": 0.5485349297523499,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Very familiar.",
+      "generation_rank": 18,
+      "id": "c12-02-y-18",
+      "name": "compass",
+      "pair_id": "c12-02-18",
+      "pos": "noun",
+      "rank": 11,
+      "token_diff": 1,
+      "x_id": "c12-02",
+      "x_tokens": 2,
+      "y_tokens": 1
+    },
+    {
+      "aliases": [
+        "highlighter pen"
+      ],
+      "ambiguity": "Low; commonly refers to a fluorescent marking pen.",
+      "audit": {
+        "id": "c12-02-y-19",
+        "missing_aliases": [
+          "highlighter pen"
+        ],
+        "reason": "A familiar, clear noun; the definition accurately describes a marker used to emphasize text. It is distinct from pencil.",
+        "verdict": "pass"
+      },
+      "category": "文房具",
+      "clarity": "Clear and specific.",
+      "concreteness": "A physical object.",
+      "definition": "A highlighter is a marker with bright ink used to emphasize text.",
+      "dxy": 0.5260152220726013,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": true,
+      "familiarity": "Extremely familiar.",
+      "generation_rank": 19,
+      "id": "c12-02-y-19",
+      "name": "highlighter",
+      "pair_id": "c12-02-19",
+      "pos": "noun",
+      "rank": 5,
+      "token_diff": 0,
+      "x_id": "c12-02",
+      "x_tokens": 2,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [
+        "pair of scissors"
+      ],
+      "ambiguity": "Low; commonly refers to a hand-operated cutting tool.",
+      "audit": {
+        "id": "c12-02-y-20",
+        "missing_aliases": [
+          "pair of scissors"
+        ],
+        "reason": "A familiar plural-form noun; the definition accurately describes the two-bladed cutting tool. It is distinct from pencil.",
+        "verdict": "pass"
+      },
+      "category": "文房具",
+      "clarity": "Clear and specific.",
+      "concreteness": "A physical object.",
+      "definition": "Scissors are a cutting tool made of two blades joined at a pivot.",
+      "dxy": 0.6775375604629517,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": true,
+      "familiarity": "Extremely familiar.",
+      "generation_rank": 20,
+      "id": "c12-02-y-20",
+      "name": "scissors",
+      "pair_id": "c12-02-20",
+      "pos": "noun",
+      "rank": 1,
+      "token_diff": 0,
+      "x_id": "c12-02",
+      "x_tokens": 2,
+      "y_tokens": 2
+    }
+  ]
+}

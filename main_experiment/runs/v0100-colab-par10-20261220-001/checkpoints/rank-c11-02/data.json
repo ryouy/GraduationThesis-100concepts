@@ -1,0 +1,697 @@
+{
+  "models": {
+    "api": {
+      "model": "gpt-6-luna",
+      "reasoning_effort": "medium",
+      "temperature": null
+    },
+    "embedding": {
+      "id": "sentence-transformers/all-mpnet-base-v2",
+      "revision": "e8c3b32edf5434bc2275fc9bab85f82640a19130"
+    },
+    "models": {
+      "0.5B": {
+        "hidden_size": 896,
+        "id": "Qwen/Qwen2.5-0.5B-Instruct",
+        "layers": 24,
+        "revision": "7ae557604adf67be50417f59c2c2f167def9a775"
+      },
+      "1.5B": {
+        "id": "Qwen/Qwen2.5-1.5B-Instruct",
+        "revision": null
+      },
+      "3B": {
+        "id": "Qwen/Qwen2.5-3B-Instruct",
+        "revision": null
+      },
+      "7B": {
+        "id": "Qwen/Qwen2.5-7B-Instruct",
+        "revision": null
+      }
+    },
+    "primary": "0.5B"
+  },
+  "x": {
+    "aliases": [
+      "pot"
+    ],
+    "ambiguity": "Low—clearly a cooking vessel.",
+    "audit": {
+      "id": "c11-02",
+      "missing_aliases": [],
+      "reason": "A familiar noun and a clear, accurate definition of a common cooking vessel. “Pot” is an obvious alternate name.",
+      "verdict": "pass"
+    },
+    "category": "調理器具",
+    "clarity": "Very clear—its use is easy to understand.",
+    "concreteness": "High—a tangible kitchen vessel.",
+    "definition": "A deep vessel used to cook food on a stove.",
+    "excluded_reasons": [],
+    "familiarity": "Very high—a common kitchen item.",
+    "generation_rank": 2,
+    "id": "c11-02",
+    "name": "Cooking pot",
+    "pos": "noun"
+  },
+  "y_candidates": [
+    {
+      "aliases": [
+        "skillet"
+      ],
+      "ambiguity": "Low—a familiar cooking utensil.",
+      "audit": {
+        "id": "c11-02-y-01",
+        "missing_aliases": [],
+        "reason": "Familiar noun; the definition accurately describes a frying pan. It is distinct from a cooking pot, with no direct synonym or hypernym/hyponym relation.",
+        "verdict": "pass"
+      },
+      "category": "調理器具",
+      "clarity": "Very clear—its purpose is easy to understand.",
+      "concreteness": "High—a tangible kitchen item.",
+      "definition": "A shallow pan used to fry food on a stove.",
+      "dxy": 0.17492544651031494,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": true,
+      "familiarity": "Very high—a common kitchen item.",
+      "generation_rank": 1,
+      "id": "c11-02-y-01",
+      "name": "Frying pan",
+      "pair_id": "c11-02-01",
+      "pos": "noun",
+      "rank": 5,
+      "token_diff": 0,
+      "x_id": "c11-02",
+      "x_tokens": 3,
+      "y_tokens": 3
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Low—a familiar kitchen item.",
+      "audit": {
+        "id": "c11-02-y-02",
+        "missing_aliases": [],
+        "reason": "Clear, familiar noun and accurate definition. A mixing bowl is distinct from a cooking pot, not a direct synonym or hypernym/hyponym.",
+        "verdict": "pass"
+      },
+      "category": "調理器具",
+      "clarity": "Very clear—its use is easy to understand.",
+      "concreteness": "High—a tangible bowl.",
+      "definition": "A deep bowl used to combine ingredients.",
+      "dxy": 0.3019561767578125,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": true,
+      "familiarity": "High—a common kitchen item.",
+      "generation_rank": 2,
+      "id": "c11-02-y-02",
+      "name": "Mixing bowl",
+      "pair_id": "c11-02-02",
+      "pos": "noun",
+      "rank": 4,
+      "token_diff": 0,
+      "x_id": "c11-02",
+      "x_tokens": 3,
+      "y_tokens": 3
+    },
+    {
+      "aliases": [
+        "pasta strainer",
+        "strainer"
+      ],
+      "ambiguity": "Low—a recognizable kitchen utensil.",
+      "audit": {
+        "id": "c11-02-y-03",
+        "missing_aliases": [
+          "pasta strainer"
+        ],
+        "reason": "Familiar noun; the definition correctly describes a colander. It is distinct from a cooking pot, with no direct synonym or hypernym/hyponym relation.",
+        "verdict": "pass"
+      },
+      "category": "調理器具",
+      "clarity": "Clear—its function is straightforward.",
+      "concreteness": "High—a tangible kitchen item.",
+      "definition": "A perforated bowl used to drain liquid from food.",
+      "dxy": 0.3357926607131958,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "High—a common kitchen utensil.",
+      "generation_rank": 3,
+      "id": "c11-02-y-03",
+      "name": "Colander",
+      "pair_id": "c11-02-03",
+      "pos": "noun",
+      "rank": 10,
+      "token_diff": 1,
+      "x_id": "c11-02",
+      "x_tokens": 3,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [
+        "baking sheet",
+        "cookie sheet",
+        "sheet pan"
+      ],
+      "ambiguity": "Low—a familiar baking item.",
+      "audit": {
+        "id": "c11-02-y-04",
+        "missing_aliases": [
+          "sheet pan",
+          "cookie sheet"
+        ],
+        "reason": "Clear, familiar noun and accurate definition. A baking tray is distinct from a cooking pot, not a direct synonym or hypernym/hyponym.",
+        "verdict": "pass"
+      },
+      "category": "調理器具",
+      "clarity": "Very clear—its use is easy to understand.",
+      "concreteness": "High—a tangible kitchen item.",
+      "definition": "A flat metal pan used for baking food in an oven.",
+      "dxy": 0.35096532106399536,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": true,
+      "familiarity": "High—a common baking item.",
+      "generation_rank": 4,
+      "id": "c11-02-y-04",
+      "name": "Baking tray",
+      "pair_id": "c11-02-04",
+      "pos": "noun",
+      "rank": 3,
+      "token_diff": 0,
+      "x_id": "c11-02",
+      "x_tokens": 3,
+      "y_tokens": 3
+    },
+    {
+      "aliases": [
+        "chopping board"
+      ],
+      "ambiguity": "Low—a familiar kitchen tool.",
+      "audit": {
+        "id": "c11-02-y-05",
+        "missing_aliases": [],
+        "reason": "Familiar noun and accurate, clear definition. A cutting board is distinct from a cooking pot, with no direct synonym or hypernym/hyponym relation.",
+        "verdict": "pass"
+      },
+      "category": "調理器具",
+      "clarity": "Very clear—its purpose is easy to understand.",
+      "concreteness": "High—a tangible household item.",
+      "definition": "A flat surface used for cutting food.",
+      "dxy": 0.4513285160064697,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": true,
+      "familiarity": "Very high—a common kitchen item.",
+      "generation_rank": 5,
+      "id": "c11-02-y-05",
+      "name": "Cutting board",
+      "pair_id": "c11-02-05",
+      "pos": "noun",
+      "rank": 1,
+      "token_diff": 0,
+      "x_id": "c11-02",
+      "x_tokens": 3,
+      "y_tokens": 3
+    },
+    {
+      "aliases": [
+        "flipper",
+        "turner"
+      ],
+      "ambiguity": "Moderate—the word can refer to different utensils.",
+      "audit": {
+        "id": "c11-02-y-06",
+        "missing_aliases": [
+          "turner",
+          "flipper"
+        ],
+        "reason": "Familiar noun; the definition accurately describes a turner-style cooking spatula. Although “spatula” has other utensil senses, the definition clarifies this one. It is distinct from a cooking pot.",
+        "verdict": "pass"
+      },
+      "category": "調理器具",
+      "clarity": "Clear—its general function is easy to understand.",
+      "concreteness": "High—a tangible kitchen utensil.",
+      "definition": "A broad, flat utensil used to lift or turn food.",
+      "dxy": 0.35347211360931396,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": true,
+      "familiarity": "High—a common kitchen tool.",
+      "generation_rank": 6,
+      "id": "c11-02-y-06",
+      "name": "Spatula",
+      "pair_id": "c11-02-06",
+      "pos": "noun",
+      "rank": 2,
+      "token_diff": 0,
+      "x_id": "c11-02",
+      "x_tokens": 3,
+      "y_tokens": 3
+    },
+    {
+      "aliases": [
+        "soup ladle"
+      ],
+      "ambiguity": "Low—a recognizable serving utensil.",
+      "audit": {
+        "id": "c11-02-y-07",
+        "missing_aliases": [
+          "soup ladle"
+        ],
+        "reason": "Familiar noun and accurate definition. A ladle is a serving utensil, distinct from a cooking pot and not directly related to it by synonymy or hypernymy.",
+        "verdict": "pass"
+      },
+      "category": "調理器具",
+      "clarity": "Very clear—its use is easy to understand.",
+      "concreteness": "High—a tangible kitchen utensil.",
+      "definition": "A large, deep spoon used to serve liquids.",
+      "dxy": 0.3003321886062622,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "High—a common kitchen tool.",
+      "generation_rank": 7,
+      "id": "c11-02-y-07",
+      "name": "Ladle",
+      "pair_id": "c11-02-07",
+      "pos": "noun",
+      "rank": 11,
+      "token_diff": 1,
+      "x_id": "c11-02",
+      "x_tokens": 3,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Low—a familiar kitchen tool.",
+      "audit": {
+        "id": "c11-02-y-08",
+        "missing_aliases": [],
+        "reason": "Familiar noun; the definition clearly and accurately describes a whisk. It is distinct from a cooking pot, with no direct synonym or hypernym/hyponym relation.",
+        "verdict": "pass"
+      },
+      "category": "調理器具",
+      "clarity": "Very clear—its purpose is easy to understand.",
+      "concreteness": "High—a tangible utensil.",
+      "definition": "A kitchen utensil used to beat or mix ingredients.",
+      "dxy": 0.4271262288093567,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "High—a common kitchen item.",
+      "generation_rank": 8,
+      "id": "c11-02-y-08",
+      "name": "Whisk",
+      "pair_id": "c11-02-08",
+      "pos": "noun",
+      "rank": 7,
+      "token_diff": 1,
+      "x_id": "c11-02",
+      "x_tokens": 3,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Low—a familiar cooking appliance.",
+      "audit": {
+        "id": "c11-02-y-09",
+        "missing_aliases": [],
+        "reason": "Familiar noun and broadly accurate definition of an oven. The appliance is distinct from a cooking pot, not its direct synonym or hypernym/hyponym.",
+        "verdict": "pass"
+      },
+      "category": "調理器具",
+      "clarity": "Very clear—its function is easy to understand.",
+      "concreteness": "High—a tangible household appliance.",
+      "definition": "An enclosed appliance used to cook food with heat.",
+      "dxy": 0.20201420783996582,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Very high—a common household appliance.",
+      "generation_rank": 9,
+      "id": "c11-02-y-09",
+      "name": "Oven",
+      "pair_id": "c11-02-09",
+      "pos": "noun",
+      "rank": 14,
+      "token_diff": 1,
+      "x_id": "c11-02",
+      "x_tokens": 3,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [
+        "cooktop",
+        "range"
+      ],
+      "ambiguity": "Moderate—the word has several common meanings.",
+      "audit": {
+        "id": "c11-02-y-10",
+        "missing_aliases": [
+          "range"
+        ],
+        "reason": "Familiar noun; the definition identifies the cooking-appliance sense of “stove.” The word has other senses, but the definition resolves that ambiguity. A stove is distinct from a cooking pot.",
+        "verdict": "pass"
+      },
+      "category": "調理器具",
+      "clarity": "Clear—the cooking meaning is familiar.",
+      "concreteness": "High—a tangible kitchen appliance.",
+      "definition": "A kitchen appliance with burners used for cooking food.",
+      "dxy": 0.2245328426361084,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Very high—a common household appliance.",
+      "generation_rank": 10,
+      "id": "c11-02-y-10",
+      "name": "Stove",
+      "pair_id": "c11-02-10",
+      "pos": "noun",
+      "rank": 12,
+      "token_diff": 1,
+      "x_id": "c11-02",
+      "x_tokens": 3,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [
+        "microwave oven"
+      ],
+      "ambiguity": "Low—a familiar kitchen appliance.",
+      "audit": {
+        "id": "c11-02-y-11",
+        "missing_aliases": [],
+        "reason": "Familiar noun and accurate definition. “Microwave” in this appliance sense is distinct from a cooking pot, with no direct synonym or hypernym/hyponym relation.",
+        "verdict": "pass"
+      },
+      "category": "調理器具",
+      "clarity": "Very clear—its purpose is easy to understand.",
+      "concreteness": "High—a tangible household appliance.",
+      "definition": "An appliance that heats food using microwave energy.",
+      "dxy": 0.3915565013885498,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Very high—a common household appliance.",
+      "generation_rank": 11,
+      "id": "c11-02-y-11",
+      "name": "Microwave",
+      "pair_id": "c11-02-11",
+      "pos": "noun",
+      "rank": 8,
+      "token_diff": 1,
+      "x_id": "c11-02",
+      "x_tokens": 3,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [
+        "fridge"
+      ],
+      "ambiguity": "Low—a familiar household appliance.",
+      "audit": {
+        "id": "c11-02-y-12",
+        "missing_aliases": [],
+        "reason": "Familiar noun and accurate, clear definition. A refrigerator is distinct from a cooking pot, not a direct synonym or hypernym/hyponym.",
+        "verdict": "pass"
+      },
+      "category": "調理器具",
+      "clarity": "Very clear—its function is easy to understand.",
+      "concreteness": "High—a tangible household appliance.",
+      "definition": "An appliance that keeps food cold.",
+      "dxy": 0.3631211519241333,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Very high—a common household appliance.",
+      "generation_rank": 12,
+      "id": "c11-02-y-12",
+      "name": "Refrigerator",
+      "pair_id": "c11-02-12",
+      "pos": "noun",
+      "rank": 9,
+      "token_diff": 1,
+      "x_id": "c11-02",
+      "x_tokens": 3,
+      "y_tokens": 4
+    },
+    {
+      "aliases": [
+        "tea kettle"
+      ],
+      "ambiguity": "Low—a familiar household item.",
+      "audit": {
+        "id": "c11-02-y-13",
+        "missing_aliases": [
+          "tea kettle"
+        ],
+        "reason": "Familiar noun; the definition clearly describes a kettle, though heating water for drinking is a slightly narrow description of its use. It is distinct from a cooking pot.",
+        "verdict": "pass"
+      },
+      "category": "調理器具",
+      "clarity": "Very clear—its purpose is easy to understand.",
+      "concreteness": "High—a tangible vessel.",
+      "definition": "A vessel used to heat water for drinking.",
+      "dxy": 0.21607083082199097,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Very high—a common household item.",
+      "generation_rank": 13,
+      "id": "c11-02-y-13",
+      "name": "Kettle",
+      "pair_id": "c11-02-13",
+      "pos": "noun",
+      "rank": 13,
+      "token_diff": 1,
+      "x_id": "c11-02",
+      "x_tokens": 3,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Low—a familiar place in a home.",
+      "audit": {
+        "id": "c11-02-y-14",
+        "missing_aliases": [],
+        "reason": "Familiar noun and clear, accurate definition. A kitchen is a room or area, distinct from a cooking pot and not directly related to it by synonymy or hypernymy.",
+        "verdict": "pass"
+      },
+      "category": "調理器具",
+      "clarity": "Very clear—its purpose is easy to understand.",
+      "concreteness": "High—a physical room or area.",
+      "definition": "A room or area where food is prepared and cooked.",
+      "dxy": 0.34729933738708496,
+      "eligible": false,
+      "excluded_reasons": [
+        "token_difference"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "Very high—a common household space.",
+      "generation_rank": 14,
+      "id": "c11-02-y-14",
+      "name": "Kitchen",
+      "pair_id": "c11-02-14",
+      "pos": "noun",
+      "rank": null,
+      "token_diff": 2,
+      "x_id": "c11-02",
+      "x_tokens": 3,
+      "y_tokens": 1
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Low—a familiar kind of instruction.",
+      "audit": {
+        "id": "c11-02-y-15",
+        "missing_aliases": [],
+        "reason": "Familiar noun and accurate definition of a recipe. It is an instruction set, distinct from a cooking pot and not directly related to it by synonymy or hypernymy.",
+        "verdict": "pass"
+      },
+      "category": "調理器具",
+      "clarity": "Very clear—its meaning is easy to understand.",
+      "concreteness": "Low—primarily a written set of instructions.",
+      "definition": "A set of instructions for preparing a particular dish.",
+      "dxy": 0.4609348773956299,
+      "eligible": false,
+      "excluded_reasons": [
+        "token_difference"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "Very high—a common everyday concept.",
+      "generation_rank": 15,
+      "id": "c11-02-y-15",
+      "name": "Recipe",
+      "pair_id": "c11-02-15",
+      "pos": "noun",
+      "rank": null,
+      "token_diff": 2,
+      "x_id": "c11-02",
+      "x_tokens": 3,
+      "y_tokens": 1
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Low—a familiar kind of food.",
+      "audit": {
+        "id": "c11-02-y-16",
+        "missing_aliases": [],
+        "reason": "Familiar noun and clear definition of soup. It is a food, distinct from a cooking pot and not directly related to it by synonymy or hypernymy.",
+        "verdict": "pass"
+      },
+      "category": "調理器具",
+      "clarity": "Very clear—a familiar food category.",
+      "concreteness": "High—a tangible food.",
+      "definition": "A liquid food made by cooking ingredients in broth or water.",
+      "dxy": 0.41247785091400146,
+      "eligible": false,
+      "excluded_reasons": [
+        "token_difference"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "Very high—a common food.",
+      "generation_rank": 16,
+      "id": "c11-02-y-16",
+      "name": "Soup",
+      "pair_id": "c11-02-16",
+      "pos": "noun",
+      "rank": null,
+      "token_diff": 2,
+      "x_id": "c11-02",
+      "x_tokens": 3,
+      "y_tokens": 1
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Low—a familiar food.",
+      "audit": {
+        "id": "c11-02-y-17",
+        "missing_aliases": [],
+        "reason": "Familiar noun and clear definition of rice as a food grain. It is distinct from a cooking pot, with no direct synonym or hypernym/hyponym relation.",
+        "verdict": "pass"
+      },
+      "category": "調理器具",
+      "clarity": "Very clear—a familiar food item.",
+      "concreteness": "High—a tangible grain.",
+      "definition": "A grain commonly cooked and eaten as food.",
+      "dxy": 0.4492742419242859,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Very high—a common staple food.",
+      "generation_rank": 17,
+      "id": "c11-02-y-17",
+      "name": "Rice",
+      "pair_id": "c11-02-17",
+      "pos": "noun",
+      "rank": 6,
+      "token_diff": 1,
+      "x_id": "c11-02",
+      "x_tokens": 3,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [
+        "cook"
+      ],
+      "ambiguity": "Low—a familiar occupation.",
+      "audit": {
+        "id": "c11-02-y-18",
+        "missing_aliases": [
+          "cook"
+        ],
+        "reason": "Familiar noun and accurate definition of a chef. It denotes a person, distinct from a cooking pot and not directly related to it by synonymy or hypernymy.",
+        "verdict": "pass"
+      },
+      "category": "調理器具",
+      "clarity": "Very clear—the role is easy to understand.",
+      "concreteness": "High—a person.",
+      "definition": "A person whose job is to prepare and cook food.",
+      "dxy": 0.3821261525154114,
+      "eligible": false,
+      "excluded_reasons": [
+        "token_difference"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "Very high—a widely known occupation.",
+      "generation_rank": 18,
+      "id": "c11-02-y-18",
+      "name": "Chef",
+      "pair_id": "c11-02-18",
+      "pos": "noun",
+      "rank": null,
+      "token_diff": 2,
+      "x_id": "c11-02",
+      "x_tokens": 3,
+      "y_tokens": 1
+    },
+    {
+      "aliases": [
+        "dish"
+      ],
+      "ambiguity": "Moderate—the word has several common meanings.",
+      "audit": {
+        "id": "c11-02-y-19",
+        "missing_aliases": [
+          "dish"
+        ],
+        "reason": "Familiar noun; the definition clarifies the dish sense of “plate,” which otherwise has several meanings. A plate is distinct from a cooking pot, not a direct synonym or hypernym/hyponym.",
+        "verdict": "pass"
+      },
+      "category": "調理器具",
+      "clarity": "Clear—the dish meaning is familiar.",
+      "concreteness": "High—a tangible dish.",
+      "definition": "A flat dish used for serving or eating food.",
+      "dxy": 0.328366756439209,
+      "eligible": false,
+      "excluded_reasons": [
+        "token_difference"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "Very high—a common household item.",
+      "generation_rank": 19,
+      "id": "c11-02-y-19",
+      "name": "Plate",
+      "pair_id": "c11-02-19",
+      "pos": "noun",
+      "rank": null,
+      "token_diff": 2,
+      "x_id": "c11-02",
+      "x_tokens": 3,
+      "y_tokens": 1
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Moderate—the word has several common meanings.",
+      "audit": {
+        "id": "c11-02-y-20",
+        "missing_aliases": [],
+        "reason": "Familiar noun; the definition is clear and describes a common table, though it also fits some other furniture. A table is distinct from a cooking pot, with no direct synonym or hypernym/hyponym relation.",
+        "verdict": "pass"
+      },
+      "category": "調理器具",
+      "clarity": "Clear—the furniture meaning is familiar.",
+      "concreteness": "High—a tangible piece of furniture.",
+      "definition": "A piece of furniture with a flat top supported by legs.",
+      "dxy": 0.5531305074691772,
+      "eligible": false,
+      "excluded_reasons": [
+        "token_difference"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "Very high—a common household object.",
+      "generation_rank": 20,
+      "id": "c11-02-y-20",
+      "name": "Table",
+      "pair_id": "c11-02-20",
+      "pos": "noun",
+      "rank": null,
+      "token_diff": 2,
+      "x_id": "c11-02",
+      "x_tokens": 3,
+      "y_tokens": 1
+    }
+  ]
+}

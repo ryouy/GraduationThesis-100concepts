@@ -1,0 +1,693 @@
+{
+  "models": {
+    "api": {
+      "model": "gpt-6-luna",
+      "reasoning_effort": "medium",
+      "temperature": null
+    },
+    "embedding": {
+      "id": "sentence-transformers/all-mpnet-base-v2",
+      "revision": "e8c3b32edf5434bc2275fc9bab85f82640a19130"
+    },
+    "models": {
+      "0.5B": {
+        "hidden_size": 896,
+        "id": "Qwen/Qwen2.5-0.5B-Instruct",
+        "layers": 24,
+        "revision": "7ae557604adf67be50417f59c2c2f167def9a775"
+      },
+      "1.5B": {
+        "id": "Qwen/Qwen2.5-1.5B-Instruct",
+        "revision": null
+      },
+      "3B": {
+        "id": "Qwen/Qwen2.5-3B-Instruct",
+        "revision": null
+      },
+      "7B": {
+        "id": "Qwen/Qwen2.5-7B-Instruct",
+        "revision": null
+      }
+    },
+    "primary": "0.5B"
+  },
+  "x": {
+    "aliases": [
+      "soup ladle"
+    ],
+    "ambiguity": "Low—clearly a large serving spoon.",
+    "audit": {
+      "id": "c11-08",
+      "missing_aliases": [],
+      "reason": "A familiar noun with a clear, accurate definition. “Soup ladle” is an obvious alternate name.",
+      "verdict": "pass"
+    },
+    "category": "調理器具",
+    "clarity": "Very clear—its shape and use are distinct.",
+    "concreteness": "High—a tangible hand tool.",
+    "definition": "A long-handled spoon used to serve liquids.",
+    "excluded_reasons": [],
+    "familiarity": "Moderate—common but less used than a spoon.",
+    "generation_rank": 8,
+    "id": "c11-08",
+    "name": "Ladle",
+    "pos": "noun"
+  },
+  "y_candidates": [
+    {
+      "aliases": [
+        "sauce pan"
+      ],
+      "ambiguity": "Low—clearly a cooking vessel.",
+      "audit": {
+        "id": "c11-08-y-01",
+        "missing_aliases": [],
+        "reason": "A familiar noun with a clear, accurate definition. It has the same part of speech as X and is not a synonym, alias, direct hypernym, or direct hyponym of X.",
+        "verdict": "pass"
+      },
+      "category": "調理器具",
+      "clarity": "Clear—its shape and cooking use are distinct.",
+      "concreteness": "High—a tangible kitchen item.",
+      "definition": "A deep cooking pan with a long handle and usually a lid.",
+      "dxy": 0.36748337745666504,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "High—a common household utensil.",
+      "generation_rank": 1,
+      "id": "c11-08-y-01",
+      "name": "Saucepan",
+      "pair_id": "c11-08-01",
+      "pos": "noun",
+      "rank": 17,
+      "token_diff": 1,
+      "x_id": "c11-08",
+      "x_tokens": 2,
+      "y_tokens": 3
+    },
+    {
+      "aliases": [
+        "stock pot"
+      ],
+      "ambiguity": "Low—clearly a large cooking pot.",
+      "audit": {
+        "id": "c11-08-y-02",
+        "missing_aliases": [],
+        "reason": "A clear, accurate noun for a large pot used to cook soups and stocks. It has the same part of speech as X and is not a synonym, alias, direct hypernym, or direct hyponym of X.",
+        "verdict": "pass"
+      },
+      "category": "調理器具",
+      "clarity": "Clear—its size and cooking purpose are specific.",
+      "concreteness": "High—a tangible kitchen vessel.",
+      "definition": "A large, deep pot used for cooking soups and stocks.",
+      "dxy": 0.42565929889678955,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Moderate—a common but specialized pot.",
+      "generation_rank": 2,
+      "id": "c11-08-y-02",
+      "name": "Stockpot",
+      "pair_id": "c11-08-02",
+      "pos": "noun",
+      "rank": 6,
+      "token_diff": 0,
+      "x_id": "c11-08",
+      "x_tokens": 2,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Low—clearly a kitchen bowl.",
+      "audit": {
+        "id": "c11-08-y-03",
+        "missing_aliases": [],
+        "reason": "A familiar noun with a clear, accurate definition. It has the same part of speech as X and is not a synonym, alias, direct hypernym, or direct hyponym of X.",
+        "verdict": "pass"
+      },
+      "category": "調理器具",
+      "clarity": "Clear—its shape and use are easy to identify.",
+      "concreteness": "High—a tangible household object.",
+      "definition": "A deep bowl used for combining ingredients.",
+      "dxy": 0.35532671213150024,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "High—a common kitchen item.",
+      "generation_rank": 3,
+      "id": "c11-08-y-03",
+      "name": "Mixing bowl",
+      "pair_id": "c11-08-03",
+      "pos": "noun",
+      "rank": 18,
+      "token_diff": 1,
+      "x_id": "c11-08",
+      "x_tokens": 2,
+      "y_tokens": 3
+    },
+    {
+      "aliases": [
+        "measuring jug"
+      ],
+      "ambiguity": "Low—clearly a measuring tool.",
+      "audit": {
+        "id": "c11-08-y-04",
+        "missing_aliases": [
+          "measuring jug"
+        ],
+        "reason": "A familiar noun with a clear, accurate definition. “Measuring jug” is an obvious regional alternate name. It has the same part of speech as X and is not a synonym, alias, direct hypernym, or direct hyponym of X.",
+        "verdict": "pass"
+      },
+      "category": "調理器具",
+      "clarity": "Clear—its markings and purpose are distinctive.",
+      "concreteness": "High—a tangible kitchen item.",
+      "definition": "A cup marked with units for measuring ingredients.",
+      "dxy": 0.43963009119033813,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "High—a common household tool.",
+      "generation_rank": 4,
+      "id": "c11-08-y-04",
+      "name": "Measuring cup",
+      "pair_id": "c11-08-04",
+      "pos": "noun",
+      "rank": 14,
+      "token_diff": 1,
+      "x_id": "c11-08",
+      "x_tokens": 2,
+      "y_tokens": 3
+    },
+    {
+      "aliases": [
+        "jug"
+      ],
+      "ambiguity": "Moderate—the word can also refer to a baseball player.",
+      "audit": {
+        "id": "c11-08-y-05",
+        "missing_aliases": [],
+        "reason": "A familiar noun with a clear, accurate definition; “jug” is already listed as an alias. It has the same part of speech as X and is not a synonym, alias, direct hypernym, or direct hyponym of X.",
+        "verdict": "pass"
+      },
+      "category": "調理器具",
+      "clarity": "Clear in a kitchen context—its pouring function is recognizable.",
+      "concreteness": "High—a tangible container.",
+      "definition": "A container with a handle and spout used for pouring liquids.",
+      "dxy": 0.2841564416885376,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "High—a familiar household object.",
+      "generation_rank": 5,
+      "id": "c11-08-y-05",
+      "name": "Pitcher",
+      "pair_id": "c11-08-05",
+      "pos": "noun",
+      "rank": 10,
+      "token_diff": 0,
+      "x_id": "c11-08",
+      "x_tokens": 2,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [
+        "soup tureen"
+      ],
+      "ambiguity": "Low—clearly a covered serving dish.",
+      "audit": {
+        "id": "c11-08-y-06",
+        "missing_aliases": [],
+        "reason": "A clear, accurate noun for a covered serving dish. “Soup tureen” is already listed as an alias. It has the same part of speech as X and is not a synonym, alias, direct hypernym, or direct hyponym of X.",
+        "verdict": "pass"
+      },
+      "category": "調理器具",
+      "clarity": "Clear—its serving purpose and form are specific.",
+      "concreteness": "High—a tangible serving vessel.",
+      "definition": "A large covered serving dish used for soup or stew.",
+      "dxy": 0.3107692003250122,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Moderate—less common than ordinary bowls.",
+      "generation_rank": 6,
+      "id": "c11-08-y-06",
+      "name": "Tureen",
+      "pair_id": "c11-08-06",
+      "pos": "noun",
+      "rank": 9,
+      "token_diff": 0,
+      "x_id": "c11-08",
+      "x_tokens": 2,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [
+        "egg whisk"
+      ],
+      "ambiguity": "Moderate—the word can also mean to move quickly.",
+      "audit": {
+        "id": "c11-08-y-07",
+        "missing_aliases": [
+          "egg whisk"
+        ],
+        "reason": "A familiar noun with a clear, accurate definition; the verb sense does not obscure the kitchen-tool sense in context. “Egg whisk” is an obvious alternate name. It has the same part of speech as X and is not a synonym, alias, direct hypernym, or direct hyponym of X.",
+        "verdict": "pass"
+      },
+      "category": "調理器具",
+      "clarity": "Clear in a kitchen context—its form and use are distinct.",
+      "concreteness": "High—a tangible hand tool.",
+      "definition": "A kitchen tool made of loops of wire used for beating or mixing.",
+      "dxy": 0.46076977252960205,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": true,
+      "familiarity": "High—a common cooking utensil.",
+      "generation_rank": 7,
+      "id": "c11-08-y-07",
+      "name": "Whisk",
+      "pair_id": "c11-08-07",
+      "pos": "noun",
+      "rank": 3,
+      "token_diff": 0,
+      "x_id": "c11-08",
+      "x_tokens": 2,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [
+        "flipper",
+        "turner"
+      ],
+      "ambiguity": "Moderate—the term can refer to several tool shapes.",
+      "audit": {
+        "id": "c11-08-y-08",
+        "missing_aliases": [
+          "turner",
+          "flipper"
+        ],
+        "reason": "A familiar noun with a clear definition of a common food-turning type of spatula. “Turner” and “flipper” are obvious alternate names for this use. It has the same part of speech as X and is not a synonym, alias, direct hypernym, or direct hyponym of X.",
+        "verdict": "pass"
+      },
+      "category": "調理器具",
+      "clarity": "Clear—its flat shape and food-handling use are recognizable.",
+      "concreteness": "High—a tangible hand tool.",
+      "definition": "A broad, flat kitchen tool used for lifting or turning food.",
+      "dxy": 0.3701598644256592,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "High—a common kitchen utensil.",
+      "generation_rank": 8,
+      "id": "c11-08-y-08",
+      "name": "Spatula",
+      "pair_id": "c11-08-08",
+      "pos": "noun",
+      "rank": 16,
+      "token_diff": 1,
+      "x_id": "c11-08",
+      "x_tokens": 2,
+      "y_tokens": 3
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Low—clearly a gripping tool.",
+      "audit": {
+        "id": "c11-08-y-09",
+        "missing_aliases": [],
+        "reason": "A familiar noun with a clear, accurate definition. It has the same part of speech as X and is not a synonym, alias, direct hypernym, or direct hyponym of X.",
+        "verdict": "pass"
+      },
+      "category": "調理器具",
+      "clarity": "Clear—its gripping action and paired arms are distinctive.",
+      "concreteness": "High—a tangible hand tool.",
+      "definition": "A tool with two arms joined at one end for gripping objects.",
+      "dxy": 0.5042612552642822,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": true,
+      "familiarity": "High—a familiar kitchen utensil.",
+      "generation_rank": 9,
+      "id": "c11-08-y-09",
+      "name": "Tongs",
+      "pair_id": "c11-08-09",
+      "pos": "noun",
+      "rank": 2,
+      "token_diff": 0,
+      "x_id": "c11-08",
+      "x_tokens": 2,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [
+        "cullender",
+        "strainer"
+      ],
+      "ambiguity": "Low—clearly a draining vessel.",
+      "audit": {
+        "id": "c11-08-y-10",
+        "missing_aliases": [
+          "cullender",
+          "strainer"
+        ],
+        "reason": "A familiar noun with a clear, accurate definition. “Cullender” is an alternate spelling, and “strainer” is a common alternate name. It has the same part of speech as X and is not a synonym, alias, direct hypernym, or direct hyponym of X.",
+        "verdict": "pass"
+      },
+      "category": "調理器具",
+      "clarity": "Clear—its perforations and draining purpose are distinct.",
+      "concreteness": "High—a tangible kitchen item.",
+      "definition": "A bowl with holes used for draining liquid from food.",
+      "dxy": 0.3798685073852539,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Moderate—a common but specialized utensil.",
+      "generation_rank": 10,
+      "id": "c11-08-y-10",
+      "name": "Colander",
+      "pair_id": "c11-08-10",
+      "pos": "noun",
+      "rank": 8,
+      "token_diff": 0,
+      "x_id": "c11-08",
+      "x_tokens": 2,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Low—clearly a tea-filtering tool.",
+      "audit": {
+        "id": "c11-08-y-11",
+        "missing_aliases": [],
+        "reason": "A clear, accurate noun for a tool that strains loose tea leaves from liquid. It has the same part of speech as X and is not a synonym, alias, direct hypernym, or direct hyponym of X.",
+        "verdict": "pass"
+      },
+      "category": "調理器具",
+      "clarity": "Clear—its small mesh form and purpose are specific.",
+      "concreteness": "High—a tangible kitchen tool.",
+      "definition": "A small mesh device used to separate loose tea leaves from liquid.",
+      "dxy": 0.43573689460754395,
+      "eligible": false,
+      "excluded_reasons": [
+        "token_difference"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "Moderate—familiar to tea drinkers.",
+      "generation_rank": 11,
+      "id": "c11-08-y-11",
+      "name": "Tea strainer",
+      "pair_id": "c11-08-11",
+      "pos": "noun",
+      "rank": null,
+      "token_diff": 2,
+      "x_id": "c11-08",
+      "x_tokens": 2,
+      "y_tokens": 4
+    },
+    {
+      "aliases": [
+        "tray"
+      ],
+      "ambiguity": "Low—clearly a carrying surface.",
+      "audit": {
+        "id": "c11-08-y-12",
+        "missing_aliases": [],
+        "reason": "A familiar noun with a clear, accurate definition; “tray” is already listed as an alias. It has the same part of speech as X and is not a synonym, alias, direct hypernym, or direct hyponym of X.",
+        "verdict": "pass"
+      },
+      "category": "調理器具",
+      "clarity": "Clear—its flat shape and carrying use are easy to understand.",
+      "concreteness": "High—a tangible household object.",
+      "definition": "A flat object used to carry food or drinks.",
+      "dxy": 0.3157651424407959,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "High—a common serving item.",
+      "generation_rank": 12,
+      "id": "c11-08-y-12",
+      "name": "Serving tray",
+      "pair_id": "c11-08-12",
+      "pos": "noun",
+      "rank": 19,
+      "token_diff": 1,
+      "x_id": "c11-08",
+      "x_tokens": 2,
+      "y_tokens": 3
+    },
+    {
+      "aliases": [
+        "tea kettle"
+      ],
+      "ambiguity": "Low—clearly a water-heating vessel.",
+      "audit": {
+        "id": "c11-08-y-13",
+        "missing_aliases": [
+          "tea kettle"
+        ],
+        "reason": "A familiar noun with a clear, accurate definition. “Tea kettle” is an obvious alternate name. It has the same part of speech as X and is not a synonym, alias, direct hypernym, or direct hyponym of X.",
+        "verdict": "pass"
+      },
+      "category": "調理器具",
+      "clarity": "Clear—its heating function is straightforward.",
+      "concreteness": "High—a tangible household item.",
+      "definition": "A vessel used for heating water.",
+      "dxy": 0.4307703971862793,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": true,
+      "familiarity": "High—a familiar kitchen object.",
+      "generation_rank": 13,
+      "id": "c11-08-y-13",
+      "name": "Kettle",
+      "pair_id": "c11-08-13",
+      "pos": "noun",
+      "rank": 5,
+      "token_diff": 0,
+      "x_id": "c11-08",
+      "x_tokens": 2,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [
+        "cooker",
+        "hob",
+        "range"
+      ],
+      "ambiguity": "Moderate—the word has other meanings in some contexts.",
+      "audit": {
+        "id": "c11-08-y-14",
+        "missing_aliases": [
+          "range",
+          "hob"
+        ],
+        "reason": "A familiar noun with a clear, accurate definition in the kitchen-appliance sense; “cooker” is already listed as an alias. “Range” and “hob” are also common alternate names. It has the same part of speech as X and is not a synonym, alias, direct hypernym, or direct hyponym of X.",
+        "verdict": "pass"
+      },
+      "category": "調理器具",
+      "clarity": "Clear in a kitchen context—its cooking function is evident.",
+      "concreteness": "High—a tangible household appliance.",
+      "definition": "An appliance used for cooking food by heat.",
+      "dxy": 0.4470755457878113,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": true,
+      "familiarity": "High—a common kitchen appliance.",
+      "generation_rank": 14,
+      "id": "c11-08-y-14",
+      "name": "Stove",
+      "pair_id": "c11-08-14",
+      "pos": "noun",
+      "rank": 4,
+      "token_diff": 0,
+      "x_id": "c11-08",
+      "x_tokens": 2,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [
+        "sink"
+      ],
+      "ambiguity": "Moderate—the word can refer to other kinds of basins.",
+      "audit": {
+        "id": "c11-08-y-15",
+        "missing_aliases": [],
+        "reason": "A familiar noun with a clear, accurate definition; “sink” is already listed as an alias. It has the same part of speech as X and is not a synonym, alias, direct hypernym, or direct hyponym of X.",
+        "verdict": "pass"
+      },
+      "category": "調理器具",
+      "clarity": "Clear in a kitchen context—its location and use are recognizable.",
+      "concreteness": "High—a tangible household fixture.",
+      "definition": "A fixed basin used for washing dishes and preparing food.",
+      "dxy": 0.4177130460739136,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "High—a familiar kitchen feature.",
+      "generation_rank": 15,
+      "id": "c11-08-y-15",
+      "name": "Kitchen sink",
+      "pair_id": "c11-08-15",
+      "pos": "noun",
+      "rank": 7,
+      "token_diff": 0,
+      "x_id": "c11-08",
+      "x_tokens": 2,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Low—clearly a set of cooking instructions.",
+      "audit": {
+        "id": "c11-08-y-16",
+        "missing_aliases": [],
+        "reason": "A familiar noun with a clear, accurate definition. It has the same part of speech as X and is not a synonym, alias, direct hypernym, or direct hyponym of X.",
+        "verdict": "pass"
+      },
+      "category": "調理器具",
+      "clarity": "Clear—its purpose and content are easy to understand.",
+      "concreteness": "Low—usually information recorded in written or digital form.",
+      "definition": "A set of instructions for preparing a particular dish.",
+      "dxy": 0.5016242861747742,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "High—a common concept in cooking.",
+      "generation_rank": 16,
+      "id": "c11-08-y-16",
+      "name": "Recipe",
+      "pair_id": "c11-08-16",
+      "pos": "noun",
+      "rank": 13,
+      "token_diff": 1,
+      "x_id": "c11-08",
+      "x_tokens": 2,
+      "y_tokens": 1
+    },
+    {
+      "aliases": [
+        "eatery"
+      ],
+      "ambiguity": "Low—clearly a place that serves meals.",
+      "audit": {
+        "id": "c11-08-y-17",
+        "missing_aliases": [
+          "eatery"
+        ],
+        "reason": "A familiar noun with a clear, accurate definition. “Eatery” is an obvious alternate name. It has the same part of speech as X and is not a synonym, alias, direct hypernym, or direct hyponym of X.",
+        "verdict": "pass"
+      },
+      "category": "調理器具",
+      "clarity": "Clear—its purpose is familiar and specific.",
+      "concreteness": "High—a tangible place.",
+      "definition": "A place where meals are prepared and served to customers.",
+      "dxy": 0.5423850417137146,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "High—a common type of business.",
+      "generation_rank": 17,
+      "id": "c11-08-y-17",
+      "name": "Restaurant",
+      "pair_id": "c11-08-17",
+      "pos": "noun",
+      "rank": 12,
+      "token_diff": 1,
+      "x_id": "c11-08",
+      "x_tokens": 2,
+      "y_tokens": 1
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Low—clearly a protective garment.",
+      "audit": {
+        "id": "c11-08-y-18",
+        "missing_aliases": [],
+        "reason": "A familiar noun with a clear, accurate definition. It has the same part of speech as X and is not a synonym, alias, direct hypernym, or direct hyponym of X.",
+        "verdict": "pass"
+      },
+      "category": "調理器具",
+      "clarity": "Clear—its form and protective use are recognizable.",
+      "concreteness": "High—a tangible piece of clothing.",
+      "definition": "A garment worn over clothing to protect it while working.",
+      "dxy": 0.6757706999778748,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": true,
+      "familiarity": "High—a familiar household item.",
+      "generation_rank": 18,
+      "id": "c11-08-y-18",
+      "name": "Apron",
+      "pair_id": "c11-08-18",
+      "pos": "noun",
+      "rank": 1,
+      "token_diff": 0,
+      "x_id": "c11-08",
+      "x_tokens": 2,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [
+        "table fork"
+      ],
+      "ambiguity": "Moderate—the word can also refer to a division or branching point.",
+      "audit": {
+        "id": "c11-08-y-19",
+        "missing_aliases": [
+          "table fork"
+        ],
+        "reason": "A familiar noun with a clear, accurate definition. “Table fork” is an obvious alternate name. It has the same part of speech as X and is not a synonym, alias, direct hypernym, or direct hyponym of X.",
+        "verdict": "pass"
+      },
+      "category": "調理器具",
+      "clarity": "Clear in a dining context—its shape is distinctive.",
+      "concreteness": "High—a tangible eating utensil.",
+      "definition": "An eating utensil with a handle and several pointed prongs.",
+      "dxy": 0.25152087211608887,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "High—one of the most common utensils.",
+      "generation_rank": 19,
+      "id": "c11-08-y-19",
+      "name": "Fork",
+      "pair_id": "c11-08-19",
+      "pos": "noun",
+      "rank": 11,
+      "token_diff": 0,
+      "x_id": "c11-08",
+      "x_tokens": 2,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [
+        "pail"
+      ],
+      "ambiguity": "Low—clearly a portable container.",
+      "audit": {
+        "id": "c11-08-y-20",
+        "missing_aliases": [],
+        "reason": "A familiar noun with a clear, accurate definition; “pail” is already listed as an alias. It has the same part of speech as X and is not a synonym, alias, direct hypernym, or direct hyponym of X.",
+        "verdict": "pass"
+      },
+      "category": "調理器具",
+      "clarity": "Clear—its form and carrying use are easy to identify.",
+      "concreteness": "High—a tangible container.",
+      "definition": "A cylindrical container with a handle used for carrying liquids or materials.",
+      "dxy": 0.4172583818435669,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "High—a common household and work item.",
+      "generation_rank": 20,
+      "id": "c11-08-y-20",
+      "name": "Bucket",
+      "pair_id": "c11-08-20",
+      "pos": "noun",
+      "rank": 15,
+      "token_diff": 1,
+      "x_id": "c11-08",
+      "x_tokens": 2,
+      "y_tokens": 1
+    }
+  ]
+}

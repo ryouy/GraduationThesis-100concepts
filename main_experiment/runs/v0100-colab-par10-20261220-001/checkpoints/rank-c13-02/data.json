@@ -1,0 +1,690 @@
+{
+  "models": {
+    "api": {
+      "model": "gpt-6-luna",
+      "reasoning_effort": "medium",
+      "temperature": null
+    },
+    "embedding": {
+      "id": "sentence-transformers/all-mpnet-base-v2",
+      "revision": "e8c3b32edf5434bc2275fc9bab85f82640a19130"
+    },
+    "models": {
+      "0.5B": {
+        "hidden_size": 896,
+        "id": "Qwen/Qwen2.5-0.5B-Instruct",
+        "layers": 24,
+        "revision": "7ae557604adf67be50417f59c2c2f167def9a775"
+      },
+      "1.5B": {
+        "id": "Qwen/Qwen2.5-1.5B-Instruct",
+        "revision": null
+      },
+      "3B": {
+        "id": "Qwen/Qwen2.5-3B-Instruct",
+        "revision": null
+      },
+      "7B": {
+        "id": "Qwen/Qwen2.5-7B-Instruct",
+        "revision": null
+      }
+    },
+    "primary": "0.5B"
+  },
+  "x": {
+    "aliases": [
+      "schoolhouse"
+    ],
+    "ambiguity": "Moderate; can also mean an educational institution.",
+    "audit": {
+      "id": "c13-02",
+      "missing_aliases": [],
+      "reason": "The definition accurately describes the building sense and is clear. “School” is a familiar noun; its institutional sense is a known ambiguity, not a serious problem here.",
+      "verdict": "pass"
+    },
+    "category": "建築物",
+    "clarity": "High; the building sense is widely understood.",
+    "concreteness": "Very high; refers here to a physical building.",
+    "definition": "A school is a building where students are taught.",
+    "excluded_reasons": [],
+    "familiarity": "Very high; common everyday word.",
+    "generation_rank": 2,
+    "id": "c13-02",
+    "name": "school",
+    "pos": "noun"
+  },
+  "y_candidates": [
+    {
+      "aliases": [],
+      "ambiguity": "Low; commonly refers to a place for books and reading.",
+      "audit": {
+        "id": "c13-02-y-01",
+        "missing_aliases": [],
+        "reason": "“Library” is a familiar noun, and the definition clearly describes a common library function. It is not a synonym, alias, direct hypernym, or direct hyponym of the building sense of “school.”",
+        "verdict": "pass"
+      },
+      "category": "建築物",
+      "clarity": "High; the usual meaning is widely understood.",
+      "concreteness": "High; often refers to a physical place.",
+      "definition": "A library is a place where people can read or borrow books.",
+      "dxy": 0.6560730934143066,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": true,
+      "familiarity": "Very high; a common everyday word.",
+      "generation_rank": 1,
+      "id": "c13-02-y-01",
+      "name": "library",
+      "pair_id": "c13-02-01",
+      "pos": "noun",
+      "rank": 5,
+      "token_diff": 0,
+      "x_id": "c13-02",
+      "x_tokens": 1,
+      "y_tokens": 1
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Low; usually refers to a medical facility.",
+      "audit": {
+        "id": "c13-02-y-02",
+        "missing_aliases": [],
+        "reason": "“Hospital” is a familiar noun, and the definition clearly describes a medical-care facility. It is not a synonym, alias, direct hypernym, or direct hyponym of the building sense of “school.”",
+        "verdict": "pass"
+      },
+      "category": "建築物",
+      "clarity": "High; the meaning is widely understood.",
+      "concreteness": "Very high; refers to a physical place.",
+      "definition": "A hospital is a place where sick or injured people receive medical care.",
+      "dxy": 0.7310918569564819,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": true,
+      "familiarity": "Very high; a common everyday word.",
+      "generation_rank": 2,
+      "id": "c13-02-y-02",
+      "name": "hospital",
+      "pair_id": "c13-02-02",
+      "pos": "noun",
+      "rank": 1,
+      "token_diff": 0,
+      "x_id": "c13-02",
+      "x_tokens": 1,
+      "y_tokens": 1
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Low; commonly refers to a place displaying collections.",
+      "audit": {
+        "id": "c13-02-y-03",
+        "missing_aliases": [],
+        "reason": "“Museum” is a familiar noun, and the definition clearly describes a common function of museums. It is not a synonym, alias, direct hypernym, or direct hyponym of the building sense of “school.”",
+        "verdict": "pass"
+      },
+      "category": "建築物",
+      "clarity": "High; the usual meaning is clear.",
+      "concreteness": "High; often refers to a physical place.",
+      "definition": "A museum is a place where objects of historical, artistic, or scientific interest are displayed.",
+      "dxy": 0.706195592880249,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "High; a familiar public place.",
+      "generation_rank": 3,
+      "id": "c13-02-y-03",
+      "name": "museum",
+      "pair_id": "c13-02-03",
+      "pos": "noun",
+      "rank": 10,
+      "token_diff": 1,
+      "x_id": "c13-02",
+      "x_tokens": 1,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Moderate; it can also refer to a Christian religious group.",
+      "audit": {
+        "id": "c13-02-y-04",
+        "missing_aliases": [],
+        "reason": "“Church” is a familiar noun. The definition accurately gives its Christian building sense; its use for a religious group is a familiar ambiguity, not a serious obstacle here. It is not a synonym, alias, direct hypernym, or direct hyponym of the building sense of “school.”",
+        "verdict": "pass"
+      },
+      "category": "建築物",
+      "clarity": "High; the building sense is familiar.",
+      "concreteness": "Very high; in this sense it is a physical building.",
+      "definition": "A church is a building used for Christian worship.",
+      "dxy": 0.651543140411377,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Very high; a common word.",
+      "generation_rank": 4,
+      "id": "c13-02-y-04",
+      "name": "church",
+      "pair_id": "c13-02-04",
+      "pos": "noun",
+      "rank": 6,
+      "token_diff": 0,
+      "x_id": "c13-02",
+      "x_tokens": 1,
+      "y_tokens": 1
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Moderate; it can also mean a position or department.",
+      "audit": {
+        "id": "c13-02-y-05",
+        "missing_aliases": [],
+        "reason": "“Office” is a familiar noun, and the definition clearly describes its workplace sense. Its other common senses do not make the definition seriously ambiguous. It is not a synonym, alias, direct hypernym, or direct hyponym of the building sense of “school.”",
+        "verdict": "pass"
+      },
+      "category": "建築物",
+      "clarity": "High; the workplace meaning is familiar.",
+      "concreteness": "High; often refers to a physical workplace.",
+      "definition": "An office is a place where people do administrative or professional work.",
+      "dxy": 0.6562110185623169,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": true,
+      "familiarity": "Very high; a common everyday word.",
+      "generation_rank": 5,
+      "id": "c13-02-y-05",
+      "name": "office",
+      "pair_id": "c13-02-05",
+      "pos": "noun",
+      "rank": 4,
+      "token_diff": 0,
+      "x_id": "c13-02",
+      "x_tokens": 1,
+      "y_tokens": 1
+    },
+    {
+      "aliases": [
+        "manufacturing plant",
+        "plant"
+      ],
+      "ambiguity": "Low; commonly refers to a place where goods are produced.",
+      "audit": {
+        "id": "c13-02-y-06",
+        "missing_aliases": [
+          "plant",
+          "manufacturing plant"
+        ],
+        "reason": "“Factory” is a familiar noun, and the definition clearly describes a common kind of factory, though not every factory relies on machines. It is not a synonym, alias, direct hypernym, or direct hyponym of the building sense of “school.”",
+        "verdict": "pass"
+      },
+      "category": "建築物",
+      "clarity": "High; the meaning is straightforward.",
+      "concreteness": "Very high; refers to a physical building.",
+      "definition": "A factory is a building where goods are made using machines.",
+      "dxy": 0.7152107357978821,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": true,
+      "familiarity": "High; a familiar word.",
+      "generation_rank": 6,
+      "id": "c13-02-y-06",
+      "name": "factory",
+      "pair_id": "c13-02-06",
+      "pos": "noun",
+      "rank": 3,
+      "token_diff": 0,
+      "x_id": "c13-02",
+      "x_tokens": 1,
+      "y_tokens": 1
+    },
+    {
+      "aliases": [
+        "court building"
+      ],
+      "ambiguity": "Low; commonly refers to a court building.",
+      "audit": {
+        "id": "c13-02-y-07",
+        "missing_aliases": [
+          "court building"
+        ],
+        "reason": "“Courthouse” is a familiar noun, and the definition clearly describes its main function. It is not a synonym, alias, direct hypernym, or direct hyponym of the building sense of “school.”",
+        "verdict": "pass"
+      },
+      "category": "建築物",
+      "clarity": "High; the meaning is clear.",
+      "concreteness": "Very high; refers to a physical building.",
+      "definition": "A courthouse is a building where legal cases are heard.",
+      "dxy": 0.6891102194786072,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "High; a familiar civic building.",
+      "generation_rank": 7,
+      "id": "c13-02-y-07",
+      "name": "courthouse",
+      "pair_id": "c13-02-07",
+      "pos": "noun",
+      "rank": 11,
+      "token_diff": 1,
+      "x_id": "c13-02",
+      "x_tokens": 1,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Low; commonly refers to a postal service location.",
+      "audit": {
+        "id": "c13-02-y-08",
+        "missing_aliases": [],
+        "reason": "“Post office” is a familiar noun, and the definition clearly describes a common postal-service location. It is not a synonym, alias, direct hypernym, or direct hyponym of the building sense of “school.”",
+        "verdict": "pass"
+      },
+      "category": "建築物",
+      "clarity": "High; the usual meaning is widely understood.",
+      "concreteness": "High; often refers to a physical place.",
+      "definition": "A post office is a place where people send and receive mail.",
+      "dxy": 0.794613242149353,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Very high; a common everyday term.",
+      "generation_rank": 8,
+      "id": "c13-02-y-08",
+      "name": "post office",
+      "pair_id": "c13-02-08",
+      "pos": "noun",
+      "rank": 7,
+      "token_diff": 1,
+      "x_id": "c13-02",
+      "x_tokens": 1,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [
+        "community centre"
+      ],
+      "ambiguity": "Low; commonly refers to a local public facility.",
+      "audit": {
+        "id": "c13-02-y-09",
+        "missing_aliases": [
+          "community centre"
+        ],
+        "reason": "“Community center” is a familiar noun, and the definition clearly describes its usual public function. It is not a synonym, alias, direct hypernym, or direct hyponym of the building sense of “school.”",
+        "verdict": "pass"
+      },
+      "category": "建築物",
+      "clarity": "High; the meaning is straightforward.",
+      "concreteness": "High; usually refers to a physical place.",
+      "definition": "A community center is a public place where local people gather for activities.",
+      "dxy": 0.7544112205505371,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "High; a familiar kind of public facility.",
+      "generation_rank": 9,
+      "id": "c13-02-y-09",
+      "name": "community center",
+      "pair_id": "c13-02-09",
+      "pos": "noun",
+      "rank": 8,
+      "token_diff": 1,
+      "x_id": "c13-02",
+      "x_tokens": 1,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [
+        "child care center",
+        "childcare center",
+        "day care center",
+        "day nursery"
+      ],
+      "ambiguity": "Low; commonly refers to a childcare facility.",
+      "audit": {
+        "id": "c13-02-y-10",
+        "missing_aliases": [
+          "child care center",
+          "childcare center",
+          "day nursery"
+        ],
+        "reason": "“Daycare center” is a familiar noun, and the definition clearly describes a childcare facility. The listed alternative is valid; the term is not a synonym, alias, direct hypernym, or direct hyponym of the building sense of “school.”",
+        "verdict": "pass"
+      },
+      "category": "建築物",
+      "clarity": "High; the meaning is clear.",
+      "concreteness": "High; usually refers to a physical place.",
+      "definition": "A daycare center is a place where young children are cared for during the day.",
+      "dxy": 0.6940919160842896,
+      "eligible": false,
+      "excluded_reasons": [
+        "token_difference"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "High; a familiar term.",
+      "generation_rank": 10,
+      "id": "c13-02-y-10",
+      "name": "daycare center",
+      "pair_id": "c13-02-10",
+      "pos": "noun",
+      "rank": null,
+      "token_diff": 2,
+      "x_id": "c13-02",
+      "x_tokens": 1,
+      "y_tokens": 3
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Low; commonly refers to a room used for teaching.",
+      "audit": {
+        "id": "c13-02-y-11",
+        "missing_aliases": [],
+        "reason": "“Classroom” is a familiar noun, and the definition clearly describes a room used for teaching. It is not a synonym, alias, direct hypernym, or direct hyponym of the building sense of “school.”",
+        "verdict": "pass"
+      },
+      "category": "建築物",
+      "clarity": "High; the meaning is widely understood.",
+      "concreteness": "Very high; refers to a physical room.",
+      "definition": "A classroom is a room where lessons are taught.",
+      "dxy": 0.2687010169029236,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Very high; a common word.",
+      "generation_rank": 11,
+      "id": "c13-02-y-11",
+      "name": "classroom",
+      "pair_id": "c13-02-11",
+      "pos": "noun",
+      "rank": 18,
+      "token_diff": 1,
+      "x_id": "c13-02",
+      "x_tokens": 1,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Low; commonly refers to an outdoor play area.",
+      "audit": {
+        "id": "c13-02-y-12",
+        "missing_aliases": [],
+        "reason": "“Playground” is a familiar noun, and the definition clearly describes a common outdoor play area. It is not a synonym, alias, direct hypernym, or direct hyponym of the building sense of “school.”",
+        "verdict": "pass"
+      },
+      "category": "建築物",
+      "clarity": "High; the usual meaning is clear.",
+      "concreteness": "Very high; refers to a physical place.",
+      "definition": "A playground is an outdoor area with equipment for children to play on.",
+      "dxy": 0.7515273690223694,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Very high; a common word.",
+      "generation_rank": 12,
+      "id": "c13-02-y-12",
+      "name": "playground",
+      "pair_id": "c13-02-12",
+      "pos": "noun",
+      "rank": 9,
+      "token_diff": 1,
+      "x_id": "c13-02",
+      "x_tokens": 1,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Low; commonly refers to a self-service eating place.",
+      "audit": {
+        "id": "c13-02-y-13",
+        "missing_aliases": [],
+        "reason": "“Cafeteria” is a familiar noun, and the definition clearly describes a common self-service eating place. It is not a synonym, alias, direct hypernym, or direct hyponym of the building sense of “school.”",
+        "verdict": "pass"
+      },
+      "category": "建築物",
+      "clarity": "High; the meaning is straightforward.",
+      "concreteness": "High; often refers to a physical place.",
+      "definition": "A cafeteria is a place where people choose and eat meals served at a counter.",
+      "dxy": 0.6672714948654175,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "High; a familiar word.",
+      "generation_rank": 13,
+      "id": "c13-02-y-13",
+      "name": "cafeteria",
+      "pair_id": "c13-02-13",
+      "pos": "noun",
+      "rank": 12,
+      "token_diff": 1,
+      "x_id": "c13-02",
+      "x_tokens": 1,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [
+        "gym",
+        "sports hall"
+      ],
+      "ambiguity": "Moderate; it can also refer to a school in some regions.",
+      "audit": {
+        "id": "c13-02-y-14",
+        "missing_aliases": [
+          "sports hall"
+        ],
+        "reason": "“Gymnasium” is a familiar noun, and the definition clearly describes its sports-and-exercise sense. The listed short form is valid; its regional school sense is a familiar ambiguity. It is not a synonym, alias, direct hypernym, or direct hyponym of the building sense of “school.”",
+        "verdict": "pass"
+      },
+      "category": "建築物",
+      "clarity": "High; the sports-facility meaning is common.",
+      "concreteness": "Very high; refers to a physical space.",
+      "definition": "A gymnasium is a large room or building used for sports and exercise.",
+      "dxy": 0.6307407021522522,
+      "eligible": false,
+      "excluded_reasons": [
+        "token_difference"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "Very high; especially familiar in its shortened form.",
+      "generation_rank": 14,
+      "id": "c13-02-y-14",
+      "name": "gymnasium",
+      "pair_id": "c13-02-14",
+      "pos": "noun",
+      "rank": null,
+      "token_diff": 3,
+      "x_id": "c13-02",
+      "x_tokens": 1,
+      "y_tokens": 4
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Low; commonly refers to a student transport vehicle.",
+      "audit": {
+        "id": "c13-02-y-15",
+        "missing_aliases": [],
+        "reason": "“School bus” is a familiar noun, and the definition clearly describes a student-transport vehicle. Despite containing “school,” it is not a synonym, alias, direct hypernym, or direct hyponym of the building sense of “school.”",
+        "verdict": "pass"
+      },
+      "category": "建築物",
+      "clarity": "High; the meaning is clear.",
+      "concreteness": "Very high; refers to a physical vehicle.",
+      "definition": "A school bus is a vehicle used to transport students to and from school.",
+      "dxy": 0.4534188508987427,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Very high; a familiar everyday term.",
+      "generation_rank": 15,
+      "id": "c13-02-y-15",
+      "name": "school bus",
+      "pair_id": "c13-02-15",
+      "pos": "noun",
+      "rank": 17,
+      "token_diff": 1,
+      "x_id": "c13-02",
+      "x_tokens": 1,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [
+        "coursebook",
+        "text book"
+      ],
+      "ambiguity": "Low; commonly refers to a book for learning.",
+      "audit": {
+        "id": "c13-02-y-16",
+        "missing_aliases": [
+          "text book",
+          "coursebook"
+        ],
+        "reason": "“Textbook” is a familiar noun, and the definition clearly describes its common educational use. It is not a synonym, alias, direct hypernym, or direct hyponym of the building sense of “school.”",
+        "verdict": "pass"
+      },
+      "category": "建築物",
+      "clarity": "High; the meaning is widely understood.",
+      "concreteness": "Very high; refers to a physical book.",
+      "definition": "A textbook is a book used to study a subject.",
+      "dxy": 0.648373007774353,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Very high; a common educational term.",
+      "generation_rank": 16,
+      "id": "c13-02-y-16",
+      "name": "textbook",
+      "pair_id": "c13-02-16",
+      "pos": "noun",
+      "rank": 13,
+      "token_diff": 1,
+      "x_id": "c13-02",
+      "x_tokens": 1,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [
+        "blackboard"
+      ],
+      "ambiguity": "Low; commonly refers to a board for writing with chalk.",
+      "audit": {
+        "id": "c13-02-y-17",
+        "missing_aliases": [],
+        "reason": "“Chalkboard” is a familiar noun, and the definition accurately describes a writing surface used with chalk. The listed alternative is valid. It is not a synonym, alias, direct hypernym, or direct hyponym of the building sense of “school.”",
+        "verdict": "pass"
+      },
+      "category": "建築物",
+      "clarity": "High; the meaning is straightforward.",
+      "concreteness": "Very high; refers to a physical object.",
+      "definition": "A chalkboard is a dark writing surface used with chalk.",
+      "dxy": 0.6300314664840698,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "High; a familiar classroom object.",
+      "generation_rank": 17,
+      "id": "c13-02-y-17",
+      "name": "chalkboard",
+      "pair_id": "c13-02-17",
+      "pos": "noun",
+      "rank": 14,
+      "token_diff": 1,
+      "x_id": "c13-02",
+      "x_tokens": 1,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Moderate; it can also mean a workplace or service counter.",
+      "audit": {
+        "id": "c13-02-y-18",
+        "missing_aliases": [],
+        "reason": "“Desk” is a familiar noun, and the definition clearly describes its furniture sense. Its other common senses are a familiar ambiguity, not a serious obstacle here. It is not a synonym, alias, direct hypernym, or direct hyponym of the building sense of “school.”",
+        "verdict": "pass"
+      },
+      "category": "建築物",
+      "clarity": "High; the furniture meaning is familiar.",
+      "concreteness": "Very high; refers to a physical piece of furniture.",
+      "definition": "A desk is a piece of furniture with a flat surface for working at.",
+      "dxy": 0.7212933301925659,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": true,
+      "familiarity": "Very high; a common everyday word.",
+      "generation_rank": 18,
+      "id": "c13-02-y-18",
+      "name": "desk",
+      "pair_id": "c13-02-18",
+      "pos": "noun",
+      "rank": 2,
+      "token_diff": 0,
+      "x_id": "c13-02",
+      "x_tokens": 1,
+      "y_tokens": 1
+    },
+    {
+      "aliases": [
+        "educator",
+        "instructor"
+      ],
+      "ambiguity": "Low; commonly refers to a person who teaches.",
+      "audit": {
+        "id": "c13-02-y-19",
+        "missing_aliases": [
+          "educator",
+          "instructor"
+        ],
+        "reason": "“Teacher” is a familiar noun, and the definition is clear and broadly accurate. It is not a synonym, alias, direct hypernym, or direct hyponym of the building sense of “school.”",
+        "verdict": "pass"
+      },
+      "category": "建築物",
+      "clarity": "High; the meaning is widely understood.",
+      "concreteness": "High; refers to a person.",
+      "definition": "A teacher is a person who helps others learn.",
+      "dxy": 0.49150192737579346,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Very high; a common everyday word.",
+      "generation_rank": 19,
+      "id": "c13-02-y-19",
+      "name": "teacher",
+      "pair_id": "c13-02-19",
+      "pos": "noun",
+      "rank": 15,
+      "token_diff": 0,
+      "x_id": "c13-02",
+      "x_tokens": 1,
+      "y_tokens": 1
+    },
+    {
+      "aliases": [
+        "learner",
+        "pupil"
+      ],
+      "ambiguity": "Low; commonly refers to a person engaged in study.",
+      "audit": {
+        "id": "c13-02-y-20",
+        "missing_aliases": [
+          "pupil",
+          "learner"
+        ],
+        "reason": "“Student” is a familiar noun, and the definition clearly describes someone engaged in study. It is not a synonym, alias, direct hypernym, or direct hyponym of the building sense of “school.”",
+        "verdict": "pass"
+      },
+      "category": "建築物",
+      "clarity": "High; the meaning is straightforward.",
+      "concreteness": "High; refers to a person.",
+      "definition": "A student is a person who is studying at a school or other place of learning.",
+      "dxy": 0.3731521964073181,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Very high; a common everyday word.",
+      "generation_rank": 20,
+      "id": "c13-02-y-20",
+      "name": "student",
+      "pair_id": "c13-02-20",
+      "pos": "noun",
+      "rank": 16,
+      "token_diff": 0,
+      "x_id": "c13-02",
+      "x_tokens": 1,
+      "y_tokens": 1
+    }
+  ]
+}

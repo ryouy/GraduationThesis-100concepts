@@ -1,0 +1,718 @@
+{
+  "models": {
+    "api": {
+      "model": "gpt-6-luna",
+      "reasoning_effort": "medium",
+      "temperature": null
+    },
+    "embedding": {
+      "id": "sentence-transformers/all-mpnet-base-v2",
+      "revision": "e8c3b32edf5434bc2275fc9bab85f82640a19130"
+    },
+    "models": {
+      "0.5B": {
+        "hidden_size": 896,
+        "id": "Qwen/Qwen2.5-0.5B-Instruct",
+        "layers": 24,
+        "revision": "7ae557604adf67be50417f59c2c2f167def9a775"
+      },
+      "1.5B": {
+        "id": "Qwen/Qwen2.5-1.5B-Instruct",
+        "revision": null
+      },
+      "3B": {
+        "id": "Qwen/Qwen2.5-3B-Instruct",
+        "revision": null
+      },
+      "7B": {
+        "id": "Qwen/Qwen2.5-7B-Instruct",
+        "revision": null
+      }
+    },
+    "primary": "0.5B"
+  },
+  "x": {
+    "aliases": [],
+    "ambiguity": "Low: a clearly named leafy vegetable.",
+    "audit": {
+      "id": "c09-10",
+      "missing_aliases": [],
+      "reason": "The definition is broadly accurate but too generic to distinguish spinach from other leafy green vegetables commonly eaten cooked or raw.",
+      "verdict": "fail"
+    },
+    "category": "野菜",
+    "clarity": "High: easy to identify.",
+    "concreteness": "High: a tangible food.",
+    "definition": "A leafy green vegetable commonly eaten cooked or raw.",
+    "excluded_reasons": [
+      "concept_audit_fail"
+    ],
+    "familiarity": "High: commonly known.",
+    "generation_rank": 10,
+    "id": "c09-10",
+    "name": "spinach",
+    "pos": "noun"
+  },
+  "y_candidates": [
+    {
+      "aliases": [
+        "borecole"
+      ],
+      "ambiguity": "Low: a familiar leafy vegetable.",
+      "audit": {
+        "id": "c09-10-y-01",
+        "missing_aliases": [
+          "borecole"
+        ],
+        "reason": "Kale is a familiar leafy vegetable, and the definition is clear and broadly accurate. It is a noun and is neither a synonym nor a direct hypernym or hyponym of spinach.",
+        "verdict": "pass"
+      },
+      "category": "野菜",
+      "clarity": "High: easy to identify.",
+      "concreteness": "High: a tangible food.",
+      "definition": "A sturdy leafy vegetable with dark green or purple leaves.",
+      "dxy": 0.3033781051635742,
+      "eligible": false,
+      "excluded_reasons": [
+        "X_ineligible"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "High: commonly known.",
+      "generation_rank": 1,
+      "id": "c09-10-y-01",
+      "name": "kale",
+      "pair_id": "c09-10-01",
+      "pos": "noun",
+      "rank": null,
+      "token_diff": 0,
+      "x_id": "c09-10",
+      "x_tokens": 2,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Low: a clearly named vegetable.",
+      "audit": {
+        "id": "c09-10-y-02",
+        "missing_aliases": [],
+        "reason": "Lettuce is a familiar vegetable, and the salad-use description is clear and accurate. It is a noun and is neither a synonym nor a direct hypernym or hyponym of spinach.",
+        "verdict": "pass"
+      },
+      "category": "野菜",
+      "clarity": "High: easy to identify.",
+      "concreteness": "High: a tangible food.",
+      "definition": "A leafy vegetable often used as the base of salads.",
+      "dxy": 0.11742091178894043,
+      "eligible": false,
+      "excluded_reasons": [
+        "X_ineligible"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "High: commonly known.",
+      "generation_rank": 2,
+      "id": "c09-10-y-02",
+      "name": "lettuce",
+      "pair_id": "c09-10-02",
+      "pos": "noun",
+      "rank": null,
+      "token_diff": 0,
+      "x_id": "c09-10",
+      "x_tokens": 2,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [
+        "chard",
+        "silverbeet"
+      ],
+      "ambiguity": "Low: a recognizable leafy vegetable.",
+      "audit": {
+        "id": "c09-10-y-03",
+        "missing_aliases": [
+          "chard",
+          "silverbeet"
+        ],
+        "reason": "Swiss chard is accurately described by its broad leaves and colorful stems. It is a noun and is neither a synonym nor a direct hypernym or hyponym of spinach.",
+        "verdict": "pass"
+      },
+      "category": "野菜",
+      "clarity": "High: easy to identify.",
+      "concreteness": "High: a tangible food.",
+      "definition": "A leafy vegetable with broad leaves and thick, colorful stems.",
+      "dxy": 0.2683354616165161,
+      "eligible": false,
+      "excluded_reasons": [
+        "X_ineligible",
+        "token_difference"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "Medium: known to many cooks.",
+      "generation_rank": 3,
+      "id": "c09-10-y-03",
+      "name": "Swiss chard",
+      "pair_id": "c09-10-03",
+      "pos": "noun",
+      "rank": null,
+      "token_diff": 2,
+      "x_id": "c09-10",
+      "x_tokens": 2,
+      "y_tokens": 4
+    },
+    {
+      "aliases": [
+        "collards"
+      ],
+      "ambiguity": "Low: a clearly named vegetable.",
+      "audit": {
+        "id": "c09-10-y-04",
+        "missing_aliases": [],
+        "reason": "Collard greens are clearly and accurately described. The term is a noun and is neither a synonym nor a direct hypernym or hyponym of spinach.",
+        "verdict": "pass"
+      },
+      "category": "野菜",
+      "clarity": "High: easy to identify.",
+      "concreteness": "High: a tangible food.",
+      "definition": "A leafy vegetable with broad, sturdy leaves.",
+      "dxy": 0.2822306752204895,
+      "eligible": false,
+      "excluded_reasons": [
+        "X_ineligible"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "Medium: especially familiar in some cuisines.",
+      "generation_rank": 4,
+      "id": "c09-10-y-04",
+      "name": "collard greens",
+      "pair_id": "c09-10-04",
+      "pos": "noun",
+      "rank": null,
+      "token_diff": 1,
+      "x_id": "c09-10",
+      "x_tokens": 2,
+      "y_tokens": 3
+    },
+    {
+      "aliases": [
+        "rocket"
+      ],
+      "ambiguity": "Low: a distinctive salad green.",
+      "audit": {
+        "id": "c09-10-y-05",
+        "missing_aliases": [],
+        "reason": "Arugula is accurately described as a peppery salad green. It is a noun and is neither a synonym nor a direct hypernym or hyponym of spinach.",
+        "verdict": "pass"
+      },
+      "category": "野菜",
+      "clarity": "High: easy to identify.",
+      "concreteness": "High: a tangible food.",
+      "definition": "A peppery leafy vegetable commonly used in salads.",
+      "dxy": 0.17323797941207886,
+      "eligible": false,
+      "excluded_reasons": [
+        "X_ineligible"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "Medium: familiar to many salad eaters.",
+      "generation_rank": 5,
+      "id": "c09-10-y-05",
+      "name": "arugula",
+      "pair_id": "c09-10-05",
+      "pos": "noun",
+      "rank": null,
+      "token_diff": 1,
+      "x_id": "c09-10",
+      "x_tokens": 2,
+      "y_tokens": 3
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Low: a clearly named vegetable.",
+      "audit": {
+        "id": "c09-10-y-06",
+        "missing_aliases": [],
+        "reason": "Cabbage is clearly and accurately described by its tightly packed leaves and round head. It is a noun and is neither a synonym nor a direct hypernym or hyponym of spinach.",
+        "verdict": "pass"
+      },
+      "category": "野菜",
+      "clarity": "High: easy to identify.",
+      "concreteness": "High: a tangible food.",
+      "definition": "A vegetable with tightly packed leaves forming a round head.",
+      "dxy": 0.37602853775024414,
+      "eligible": false,
+      "excluded_reasons": [
+        "X_ineligible"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "High: commonly known.",
+      "generation_rank": 6,
+      "id": "c09-10-y-06",
+      "name": "cabbage",
+      "pair_id": "c09-10-06",
+      "pos": "noun",
+      "rank": null,
+      "token_diff": 0,
+      "x_id": "c09-10",
+      "x_tokens": 2,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [
+        "bok choi",
+        "pak choi"
+      ],
+      "ambiguity": "Low: a recognizable Asian vegetable.",
+      "audit": {
+        "id": "c09-10-y-07",
+        "missing_aliases": [
+          "bok choi"
+        ],
+        "reason": "Bok choy is accurately described by its crisp stalks and dark leaves. It is a noun and is neither a synonym nor a direct hypernym or hyponym of spinach.",
+        "verdict": "pass"
+      },
+      "category": "野菜",
+      "clarity": "High: easy to identify.",
+      "concreteness": "High: a tangible food.",
+      "definition": "A vegetable with crisp white stalks and dark green leaves.",
+      "dxy": 0.32332760095596313,
+      "eligible": false,
+      "excluded_reasons": [
+        "X_ineligible",
+        "token_difference"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "Medium: familiar to many grocery shoppers.",
+      "generation_rank": 7,
+      "id": "c09-10-y-07",
+      "name": "bok choy",
+      "pair_id": "c09-10-07",
+      "pos": "noun",
+      "rank": null,
+      "token_diff": 2,
+      "x_id": "c09-10",
+      "x_tokens": 2,
+      "y_tokens": 4
+    },
+    {
+      "aliases": [
+        "water cress"
+      ],
+      "ambiguity": "Low: a distinct edible plant.",
+      "audit": {
+        "id": "c09-10-y-08",
+        "missing_aliases": [
+          "water cress"
+        ],
+        "reason": "Watercress is accurately described as a peppery aquatic edible plant. It is a noun and is neither a synonym nor a direct hypernym or hyponym of spinach.",
+        "verdict": "pass"
+      },
+      "category": "野菜",
+      "clarity": "High: easy to identify.",
+      "concreteness": "High: a tangible food.",
+      "definition": "A peppery aquatic plant whose leaves are eaten as a vegetable.",
+      "dxy": 0.24014723300933838,
+      "eligible": false,
+      "excluded_reasons": [
+        "X_ineligible"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "Medium: less common than many salad greens.",
+      "generation_rank": 8,
+      "id": "c09-10-y-08",
+      "name": "watercress",
+      "pair_id": "c09-10-08",
+      "pos": "noun",
+      "rank": null,
+      "token_diff": 1,
+      "x_id": "c09-10",
+      "x_tokens": 2,
+      "y_tokens": 3
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Low: a clearly named vegetable.",
+      "audit": {
+        "id": "c09-10-y-09",
+        "missing_aliases": [],
+        "reason": "Broccoli is accurately described by its edible green flower buds and thick stalks. It is a noun and is neither a synonym nor a direct hypernym or hyponym of spinach.",
+        "verdict": "pass"
+      },
+      "category": "野菜",
+      "clarity": "High: easy to identify.",
+      "concreteness": "High: a tangible food.",
+      "definition": "A vegetable with edible green flower buds on thick stalks.",
+      "dxy": 0.2464502453804016,
+      "eligible": false,
+      "excluded_reasons": [
+        "X_ineligible"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "High: commonly known.",
+      "generation_rank": 9,
+      "id": "c09-10-y-09",
+      "name": "broccoli",
+      "pair_id": "c09-10-09",
+      "pos": "noun",
+      "rank": null,
+      "token_diff": 0,
+      "x_id": "c09-10",
+      "x_tokens": 2,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Low: a familiar culinary herb.",
+      "audit": {
+        "id": "c09-10-y-10",
+        "missing_aliases": [],
+        "reason": "Parsley is accurately identified as a fragrant leafy herb. It is a noun and is neither a synonym nor a direct hypernym or hyponym of spinach.",
+        "verdict": "pass"
+      },
+      "category": "野菜",
+      "clarity": "High: easy to identify.",
+      "concreteness": "High: a tangible food.",
+      "definition": "A fragrant herb with edible green leaves.",
+      "dxy": 0.40417981147766113,
+      "eligible": false,
+      "excluded_reasons": [
+        "X_ineligible"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "High: commonly known.",
+      "generation_rank": 10,
+      "id": "c09-10-y-10",
+      "name": "parsley",
+      "pair_id": "c09-10-10",
+      "pos": "noun",
+      "rank": null,
+      "token_diff": 0,
+      "x_id": "c09-10",
+      "x_tokens": 2,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Low: a clearly named vegetable.",
+      "audit": {
+        "id": "c09-10-y-11",
+        "missing_aliases": [],
+        "reason": "Celery is clearly and accurately described by its crisp, pale green stalks. It is a noun and is neither a synonym nor a direct hypernym or hyponym of spinach.",
+        "verdict": "pass"
+      },
+      "category": "野菜",
+      "clarity": "High: easy to identify.",
+      "concreteness": "High: a tangible food.",
+      "definition": "A crisp vegetable with long, pale green stalks.",
+      "dxy": 0.3147127628326416,
+      "eligible": false,
+      "excluded_reasons": [
+        "X_ineligible"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "High: commonly known.",
+      "generation_rank": 11,
+      "id": "c09-10-y-11",
+      "name": "celery",
+      "pair_id": "c09-10-11",
+      "pos": "noun",
+      "rank": null,
+      "token_diff": 0,
+      "x_id": "c09-10",
+      "x_tokens": 2,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [
+        "snap beans",
+        "string beans"
+      ],
+      "ambiguity": "Low: a common type of edible pod.",
+      "audit": {
+        "id": "c09-10-y-12",
+        "missing_aliases": [
+          "snap beans"
+        ],
+        "reason": "Green beans are accurately described as long green edible pods. The term is a noun and is neither a synonym nor a direct hypernym or hyponym of spinach.",
+        "verdict": "pass"
+      },
+      "category": "野菜",
+      "clarity": "High: easy to identify.",
+      "concreteness": "High: a tangible food.",
+      "definition": "Long green pods eaten as a vegetable.",
+      "dxy": 0.3369449973106384,
+      "eligible": false,
+      "excluded_reasons": [
+        "X_ineligible"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "High: commonly known.",
+      "generation_rank": 12,
+      "id": "c09-10-y-12",
+      "name": "green beans",
+      "pair_id": "c09-10-12",
+      "pos": "noun",
+      "rank": null,
+      "token_diff": 0,
+      "x_id": "c09-10",
+      "x_tokens": 2,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [
+        "garden peas",
+        "green peas"
+      ],
+      "ambiguity": "Low: a familiar food.",
+      "audit": {
+        "id": "c09-10-y-13",
+        "missing_aliases": [
+          "garden peas",
+          "green peas"
+        ],
+        "reason": "Peas are clearly described as edible seeds commonly used as a vegetable. The plural noun is the same part of speech as spinach and is neither a synonym nor a direct hypernym or hyponym of it.",
+        "verdict": "pass"
+      },
+      "category": "野菜",
+      "clarity": "High: easy to identify.",
+      "concreteness": "High: a tangible food.",
+      "definition": "Small round seeds commonly eaten as a vegetable.",
+      "dxy": 0.2575770616531372,
+      "eligible": false,
+      "excluded_reasons": [
+        "X_ineligible"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "High: commonly known.",
+      "generation_rank": 13,
+      "id": "c09-10-y-13",
+      "name": "peas",
+      "pair_id": "c09-10-13",
+      "pos": "noun",
+      "rank": null,
+      "token_diff": 0,
+      "x_id": "c09-10",
+      "x_tokens": 2,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Low: a clearly named vegetable.",
+      "audit": {
+        "id": "c09-10-y-14",
+        "missing_aliases": [],
+        "reason": "Asparagus is accurately described by its tender shoots and compact tips. It is a noun and is neither a synonym nor a direct hypernym or hyponym of spinach.",
+        "verdict": "pass"
+      },
+      "category": "野菜",
+      "clarity": "High: easy to identify.",
+      "concreteness": "High: a tangible food.",
+      "definition": "A vegetable with tender green shoots and compact tips.",
+      "dxy": 0.32354795932769775,
+      "eligible": false,
+      "excluded_reasons": [
+        "X_ineligible"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "High: commonly known.",
+      "generation_rank": 14,
+      "id": "c09-10-y-14",
+      "name": "asparagus",
+      "pair_id": "c09-10-14",
+      "pos": "noun",
+      "rank": null,
+      "token_diff": 0,
+      "x_id": "c09-10",
+      "x_tokens": 2,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [
+        "beet"
+      ],
+      "ambiguity": "Low: a recognizable root vegetable.",
+      "audit": {
+        "id": "c09-10-y-15",
+        "missing_aliases": [],
+        "reason": "Beetroot is accurately described as a deep-colored, earthy root vegetable. It is a noun and is neither a synonym nor a direct hypernym or hyponym of spinach.",
+        "verdict": "pass"
+      },
+      "category": "野菜",
+      "clarity": "High: easy to identify.",
+      "concreteness": "High: a tangible food.",
+      "definition": "A deep-colored root vegetable with an earthy flavor.",
+      "dxy": 0.297992467880249,
+      "eligible": false,
+      "excluded_reasons": [
+        "X_ineligible"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "High: commonly known.",
+      "generation_rank": 15,
+      "id": "c09-10-y-15",
+      "name": "beetroot",
+      "pair_id": "c09-10-15",
+      "pos": "noun",
+      "rank": null,
+      "token_diff": 1,
+      "x_id": "c09-10",
+      "x_tokens": 2,
+      "y_tokens": 3
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Low: a clearly named vegetable.",
+      "audit": {
+        "id": "c09-10-y-16",
+        "missing_aliases": [],
+        "reason": "Carrot is clearly and accurately described as a crunchy root vegetable that is usually orange. It is a noun and is neither a synonym nor a direct hypernym or hyponym of spinach.",
+        "verdict": "pass"
+      },
+      "category": "野菜",
+      "clarity": "High: easy to identify.",
+      "concreteness": "High: a tangible food.",
+      "definition": "A crunchy root vegetable that is usually orange.",
+      "dxy": 0.22218501567840576,
+      "eligible": false,
+      "excluded_reasons": [
+        "X_ineligible"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "High: commonly known.",
+      "generation_rank": 16,
+      "id": "c09-10-y-16",
+      "name": "carrot",
+      "pair_id": "c09-10-16",
+      "pos": "noun",
+      "rank": null,
+      "token_diff": 0,
+      "x_id": "c09-10",
+      "x_tokens": 2,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Low: a familiar food with a clear name.",
+      "audit": {
+        "id": "c09-10-y-17",
+        "missing_aliases": [],
+        "reason": "Tomato is accurately described botanically as an edible fruit commonly used in savory dishes. It is a noun and is neither a synonym nor a direct hypernym or hyponym of spinach.",
+        "verdict": "pass"
+      },
+      "category": "野菜",
+      "clarity": "High: easy to identify.",
+      "concreteness": "High: a tangible food.",
+      "definition": "A juicy edible fruit commonly used in savory dishes.",
+      "dxy": 0.27767670154571533,
+      "eligible": false,
+      "excluded_reasons": [
+        "X_ineligible"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "High: commonly known.",
+      "generation_rank": 17,
+      "id": "c09-10-y-17",
+      "name": "tomato",
+      "pair_id": "c09-10-17",
+      "pos": "noun",
+      "rank": null,
+      "token_diff": 0,
+      "x_id": "c09-10",
+      "x_tokens": 2,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Low: a distinct edible seed.",
+      "audit": {
+        "id": "c09-10-y-18",
+        "missing_aliases": [],
+        "reason": "Lentil is clearly and accurately described as an edible legume seed. It is a noun and is neither a synonym nor a direct hypernym or hyponym of spinach.",
+        "verdict": "pass"
+      },
+      "category": "野菜",
+      "clarity": "High: easy to identify.",
+      "concreteness": "High: a tangible food.",
+      "definition": "A small edible legume seed used in soups and other dishes.",
+      "dxy": 0.23269110918045044,
+      "eligible": false,
+      "excluded_reasons": [
+        "X_ineligible"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "High: commonly known.",
+      "generation_rank": 18,
+      "id": "c09-10-y-18",
+      "name": "lentil",
+      "pair_id": "c09-10-18",
+      "pos": "noun",
+      "rank": null,
+      "token_diff": 1,
+      "x_id": "c09-10",
+      "x_tokens": 2,
+      "y_tokens": 3
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Medium: the word can refer to many kinds of fungi.",
+      "audit": {
+        "id": "c09-10-y-19",
+        "missing_aliases": [],
+        "reason": "Mushroom is accurately defined as a fungus's fleshy fruiting body, often eaten as food. It is a noun and is neither a synonym nor a direct hypernym or hyponym of spinach.",
+        "verdict": "pass"
+      },
+      "category": "野菜",
+      "clarity": "High: easy to identify.",
+      "concreteness": "High: a tangible food.",
+      "definition": "The fleshy fruiting body of a fungus, often used as food.",
+      "dxy": 0.3506746292114258,
+      "eligible": false,
+      "excluded_reasons": [
+        "X_ineligible"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "High: commonly known.",
+      "generation_rank": 19,
+      "id": "c09-10-y-19",
+      "name": "mushroom",
+      "pair_id": "c09-10-19",
+      "pos": "noun",
+      "rank": null,
+      "token_diff": 1,
+      "x_id": "c09-10",
+      "x_tokens": 2,
+      "y_tokens": 3
+    },
+    {
+      "aliases": [
+        "omelette"
+      ],
+      "ambiguity": "Low: a familiar prepared dish.",
+      "audit": {
+        "id": "c09-10-y-20",
+        "missing_aliases": [],
+        "reason": "Omelet is a familiar prepared dish, and the definition is clear and broadly accurate. It is a noun and is neither a synonym nor a direct hypernym or hyponym of spinach.",
+        "verdict": "pass"
+      },
+      "category": "野菜",
+      "clarity": "High: easy to identify.",
+      "concreteness": "High: a tangible food.",
+      "definition": "A dish of beaten eggs cooked in a pan and folded over a filling.",
+      "dxy": 0.5858578681945801,
+      "eligible": false,
+      "excluded_reasons": [
+        "X_ineligible"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "High: commonly known.",
+      "generation_rank": 20,
+      "id": "c09-10-y-20",
+      "name": "omelet",
+      "pair_id": "c09-10-20",
+      "pos": "noun",
+      "rank": null,
+      "token_diff": 0,
+      "x_id": "c09-10",
+      "x_tokens": 2,
+      "y_tokens": 2
+    }
+  ]
+}

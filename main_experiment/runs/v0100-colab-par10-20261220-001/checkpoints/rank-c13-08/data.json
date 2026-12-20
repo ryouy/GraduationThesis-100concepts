@@ -1,0 +1,698 @@
+{
+  "models": {
+    "api": {
+      "model": "gpt-6-luna",
+      "reasoning_effort": "medium",
+      "temperature": null
+    },
+    "embedding": {
+      "id": "sentence-transformers/all-mpnet-base-v2",
+      "revision": "e8c3b32edf5434bc2275fc9bab85f82640a19130"
+    },
+    "models": {
+      "0.5B": {
+        "hidden_size": 896,
+        "id": "Qwen/Qwen2.5-0.5B-Instruct",
+        "layers": 24,
+        "revision": "7ae557604adf67be50417f59c2c2f167def9a775"
+      },
+      "1.5B": {
+        "id": "Qwen/Qwen2.5-1.5B-Instruct",
+        "revision": null
+      },
+      "3B": {
+        "id": "Qwen/Qwen2.5-3B-Instruct",
+        "revision": null
+      },
+      "7B": {
+        "id": "Qwen/Qwen2.5-7B-Instruct",
+        "revision": null
+      }
+    },
+    "primary": "0.5B"
+  },
+  "x": {
+    "aliases": [
+      "church building"
+    ],
+    "ambiguity": "Moderate; can also mean a Christian congregation.",
+    "audit": {
+      "id": "c13-08",
+      "missing_aliases": [],
+      "reason": "The definition accurately describes the building sense and is clear. The congregation sense is a familiar ambiguity; “church” is a noun.",
+      "verdict": "pass"
+    },
+    "category": "建築物",
+    "clarity": "High; its religious use is clear.",
+    "concreteness": "Very high; refers here to a physical structure.",
+    "definition": "A church is a building used for Christian worship.",
+    "excluded_reasons": [],
+    "familiarity": "High; widely known.",
+    "generation_rank": 8,
+    "id": "c13-08",
+    "name": "church",
+    "pos": "noun"
+  },
+  "y_candidates": [
+    {
+      "aliases": [
+        "masjid"
+      ],
+      "ambiguity": "Low; usually refers to a Muslim place of worship.",
+      "audit": {
+        "id": "c13-08-y-01",
+        "missing_aliases": [
+          "masjid"
+        ],
+        "reason": "The definition is clear and accurate for the familiar noun. It is not a synonym, alias, direct hypernym, or direct hyponym of the Christian-worship building sense of church.",
+        "verdict": "pass"
+      },
+      "category": "建築物",
+      "clarity": "High; its religious use is clear.",
+      "concreteness": "Very high; refers to a physical building.",
+      "definition": "A mosque is a building where Muslims gather for prayer and worship.",
+      "dxy": 0.4866739511489868,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "High; widely known.",
+      "generation_rank": 1,
+      "id": "c13-08-y-01",
+      "name": "mosque",
+      "pair_id": "c13-08-01",
+      "pos": "noun",
+      "rank": 16,
+      "token_diff": 1,
+      "x_id": "c13-08",
+      "x_tokens": 1,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [
+        "shul"
+      ],
+      "ambiguity": "Low; usually refers to a Jewish place of worship.",
+      "audit": {
+        "id": "c13-08-y-02",
+        "missing_aliases": [
+          "shul"
+        ],
+        "reason": "The definition is clear and accurate; synagogues are commonly used for worship and study. It is not a synonym, alias, direct hypernym, or direct hyponym of church.",
+        "verdict": "pass"
+      },
+      "category": "建築物",
+      "clarity": "High; its religious and communal use is clear.",
+      "concreteness": "Very high; refers to a physical building.",
+      "definition": "A synagogue is a building where Jewish people gather for worship and study.",
+      "dxy": 0.43597865104675293,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "High; widely known.",
+      "generation_rank": 2,
+      "id": "c13-08-y-02",
+      "name": "synagogue",
+      "pair_id": "c13-08-02",
+      "pos": "noun",
+      "rank": 17,
+      "token_diff": 1,
+      "x_id": "c13-08",
+      "x_tokens": 1,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [
+        "temple"
+      ],
+      "ambiguity": "Moderate; temple can refer to other religious buildings.",
+      "audit": {
+        "id": "c13-08-y-03",
+        "missing_aliases": [],
+        "reason": "The definition accurately describes a Buddhist place of worship and practice. The noun has the expected part of speech and is distinct from church in the stated sense.",
+        "verdict": "pass"
+      },
+      "category": "建築物",
+      "clarity": "High; the Buddhist context is explicit.",
+      "concreteness": "Very high; refers to a physical building.",
+      "definition": "A Buddhist temple is a building used for Buddhist worship and religious practice.",
+      "dxy": 0.5563684701919556,
+      "eligible": false,
+      "excluded_reasons": [
+        "token_difference"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "High; widely recognized.",
+      "generation_rank": 3,
+      "id": "c13-08-y-03",
+      "name": "Buddhist temple",
+      "pair_id": "c13-08-03",
+      "pos": "noun",
+      "rank": null,
+      "token_diff": 3,
+      "x_id": "c13-08",
+      "x_tokens": 1,
+      "y_tokens": 4
+    },
+    {
+      "aliases": [
+        "abbey"
+      ],
+      "ambiguity": "Low; usually refers to a religious community and its residence.",
+      "audit": {
+        "id": "c13-08-y-04",
+        "missing_aliases": [
+          "abbey"
+        ],
+        "reason": "The definition clearly and accurately describes a residential religious community and its place. It is not a synonym, alias, direct hypernym, or direct hyponym of church.",
+        "verdict": "pass"
+      },
+      "category": "建築物",
+      "clarity": "High; its religious and residential function is clear.",
+      "concreteness": "High; often refers to a physical complex.",
+      "definition": "A monastery is a place where a community of monks or nuns lives and practices religion.",
+      "dxy": 0.5624094009399414,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "High; widely known.",
+      "generation_rank": 4,
+      "id": "c13-08-y-04",
+      "name": "monastery",
+      "pair_id": "c13-08-04",
+      "pos": "noun",
+      "rank": 15,
+      "token_diff": 1,
+      "x_id": "c13-08",
+      "x_tokens": 1,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Moderate; it can refer to a place, structure, or sacred object.",
+      "audit": {
+        "id": "c13-08-y-05",
+        "missing_aliases": [],
+        "reason": "The definition is clear and accurate for the broad noun sense; a shrine need not be a conventional building. It is not a synonym, alias, direct hypernym, or direct hyponym of church.",
+        "verdict": "pass"
+      },
+      "category": "建築物",
+      "clarity": "High; its devotional purpose is clear.",
+      "concreteness": "High; often refers to a physical place or structure.",
+      "definition": "A shrine is a place set aside for honoring a sacred person, object, or event.",
+      "dxy": 0.6172902584075928,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "High; widely known.",
+      "generation_rank": 5,
+      "id": "c13-08-y-05",
+      "name": "shrine",
+      "pair_id": "c13-08-05",
+      "pos": "noun",
+      "rank": 14,
+      "token_diff": 1,
+      "x_id": "c13-08",
+      "x_tokens": 1,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [
+        "schoolhouse"
+      ],
+      "ambiguity": "Moderate; it can refer to an institution or its building.",
+      "audit": {
+        "id": "c13-08-y-06",
+        "missing_aliases": [
+          "schoolhouse"
+        ],
+        "reason": "The definition accurately covers both the educational institution and its building. The noun is distinct from church in the stated sense.",
+        "verdict": "pass"
+      },
+      "category": "建築物",
+      "clarity": "High; its educational function is clear.",
+      "concreteness": "High; often refers to a physical building.",
+      "definition": "A school is an institution or building where students receive instruction.",
+      "dxy": 0.6809313297271729,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": true,
+      "familiarity": "Very high; commonly encountered.",
+      "generation_rank": 6,
+      "id": "c13-08-y-06",
+      "name": "school",
+      "pair_id": "c13-08-06",
+      "pos": "noun",
+      "rank": 4,
+      "token_diff": 0,
+      "x_id": "c13-08",
+      "x_tokens": 1,
+      "y_tokens": 1
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Moderate; it can mean a building, collection, or service.",
+      "audit": {
+        "id": "c13-08-y-07",
+        "missing_aliases": [],
+        "reason": "The definition is clear, but saying library resources are kept “for public use” is too restrictive: school, university, private, and other libraries may serve limited communities rather than the public generally.",
+        "verdict": "fail"
+      },
+      "category": "建築物",
+      "clarity": "High; its information and lending functions are clear.",
+      "concreteness": "High; often refers to a physical place.",
+      "definition": "A library is a place where books and other information resources are kept for public use.",
+      "dxy": 0.7567888498306274,
+      "eligible": false,
+      "excluded_reasons": [
+        "concept_audit_fail"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "Very high; commonly encountered.",
+      "generation_rank": 7,
+      "id": "c13-08-y-07",
+      "name": "library",
+      "pair_id": "c13-08-07",
+      "pos": "noun",
+      "rank": null,
+      "token_diff": 0,
+      "x_id": "c13-08",
+      "x_tokens": 1,
+      "y_tokens": 1
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Low; usually refers to a medical institution or its building.",
+      "audit": {
+        "id": "c13-08-y-08",
+        "missing_aliases": [],
+        "reason": "The definition is clear and accurately describes the medical institution; it need not be a particular kind of building. The noun is distinct from church in the stated sense.",
+        "verdict": "pass"
+      },
+      "category": "建築物",
+      "clarity": "High; its medical purpose is clear.",
+      "concreteness": "Very high; commonly refers to a physical building.",
+      "definition": "A hospital is an institution where sick or injured people receive medical care.",
+      "dxy": 0.6414511203765869,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": true,
+      "familiarity": "Very high; commonly encountered.",
+      "generation_rank": 8,
+      "id": "c13-08-y-08",
+      "name": "hospital",
+      "pair_id": "c13-08-08",
+      "pos": "noun",
+      "rank": 5,
+      "token_diff": 0,
+      "x_id": "c13-08",
+      "x_tokens": 1,
+      "y_tokens": 1
+    },
+    {
+      "aliases": [
+        "court building"
+      ],
+      "ambiguity": "Low; usually refers to a building used by courts.",
+      "audit": {
+        "id": "c13-08-y-09",
+        "missing_aliases": [
+          "court building"
+        ],
+        "reason": "The definition is clear and accurate for a courthouse as a building used for judicial proceedings and business. It is not a synonym, alias, direct hypernym, or direct hyponym of church.",
+        "verdict": "pass"
+      },
+      "category": "建築物",
+      "clarity": "High; its legal function is clear.",
+      "concreteness": "Very high; refers to a physical building.",
+      "definition": "A courthouse is a building where legal cases are heard and judicial business is conducted.",
+      "dxy": 0.6391170024871826,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "High; widely recognized.",
+      "generation_rank": 9,
+      "id": "c13-08-y-09",
+      "name": "courthouse",
+      "pair_id": "c13-08-09",
+      "pos": "noun",
+      "rank": 10,
+      "token_diff": 1,
+      "x_id": "c13-08",
+      "x_tokens": 1,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [
+        "playhouse",
+        "theatre"
+      ],
+      "ambiguity": "Moderate; it can also refer to the art of dramatic performance.",
+      "audit": {
+        "id": "c13-08-y-10",
+        "missing_aliases": [
+          "playhouse"
+        ],
+        "reason": "The definition is clear and accurate, and the noun has the expected part of speech. It is distinct from church in the stated sense.",
+        "verdict": "pass"
+      },
+      "category": "建築物",
+      "clarity": "High; its performance function is clear.",
+      "concreteness": "High; often refers to a physical venue.",
+      "definition": "A theater is a building or space where plays and other performances are presented.",
+      "dxy": 0.6180652976036072,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Very high; commonly encountered.",
+      "generation_rank": 10,
+      "id": "c13-08-y-10",
+      "name": "theater",
+      "pair_id": "c13-08-10",
+      "pos": "noun",
+      "rank": 13,
+      "token_diff": 1,
+      "x_id": "c13-08",
+      "x_tokens": 1,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Low; usually refers to an institution or its building.",
+      "audit": {
+        "id": "c13-08-y-11",
+        "missing_aliases": [],
+        "reason": "The definition clearly describes a familiar museum function and is accurate, though museums may also preserve and study collections. The noun is distinct from church in the stated sense.",
+        "verdict": "pass"
+      },
+      "category": "建築物",
+      "clarity": "High; its exhibition purpose is clear.",
+      "concreteness": "High; often refers to a physical building.",
+      "definition": "A museum is a place where objects of historical, scientific, or artistic interest are displayed.",
+      "dxy": 0.7454320192337036,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Very high; commonly encountered.",
+      "generation_rank": 11,
+      "id": "c13-08-y-11",
+      "name": "museum",
+      "pair_id": "c13-08-11",
+      "pos": "noun",
+      "rank": 7,
+      "token_diff": 1,
+      "x_id": "c13-08",
+      "x_tokens": 1,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Low; usually refers to a sports or events venue.",
+      "audit": {
+        "id": "c13-08-y-12",
+        "missing_aliases": [],
+        "reason": "The definition clearly and accurately describes a familiar kind of sports and events venue. It is not a synonym, alias, direct hypernym, or direct hyponym of church.",
+        "verdict": "pass"
+      },
+      "category": "建築物",
+      "clarity": "High; its use as an event venue is clear.",
+      "concreteness": "Very high; refers to a physical structure.",
+      "definition": "A stadium is a large venue with tiers of seats for sports events or other spectacles.",
+      "dxy": 0.6352499723434448,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "High; widely known.",
+      "generation_rank": 12,
+      "id": "c13-08-y-12",
+      "name": "stadium",
+      "pair_id": "c13-08-12",
+      "pos": "noun",
+      "rank": 11,
+      "token_diff": 1,
+      "x_id": "c13-08",
+      "x_tokens": 1,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [
+        "dwelling",
+        "home",
+        "residence"
+      ],
+      "ambiguity": "Moderate; home can refer to a dwelling or a sense of belonging.",
+      "audit": {
+        "id": "c13-08-y-13",
+        "missing_aliases": [
+          "dwelling",
+          "residence"
+        ],
+        "reason": "The definition is clear and accurate for the residential-building sense. The noun is not a synonym, alias, direct hypernym, or direct hyponym of church.",
+        "verdict": "pass"
+      },
+      "category": "建築物",
+      "clarity": "High; its residential purpose is clear.",
+      "concreteness": "Very high; refers to a physical building.",
+      "definition": "A house is a building in which people live.",
+      "dxy": 0.6222500801086426,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Very high; commonly encountered.",
+      "generation_rank": 13,
+      "id": "c13-08-y-13",
+      "name": "house",
+      "pair_id": "c13-08-13",
+      "pos": "noun",
+      "rank": 6,
+      "token_diff": 0,
+      "x_id": "c13-08",
+      "x_tokens": 1,
+      "y_tokens": 1
+    },
+    {
+      "aliases": [
+        "apartment block",
+        "block of flats"
+      ],
+      "ambiguity": "Low; refers to a residential building with several homes.",
+      "audit": {
+        "id": "c13-08-y-14",
+        "missing_aliases": [
+          "block of flats"
+        ],
+        "reason": "The definition clearly and accurately describes a building containing multiple separate homes. The noun is distinct from church in the stated sense.",
+        "verdict": "pass"
+      },
+      "category": "建築物",
+      "clarity": "High; its residential arrangement is clear.",
+      "concreteness": "Very high; refers to a physical structure.",
+      "definition": "An apartment building is a structure containing multiple separate homes for residents.",
+      "dxy": 0.6228974461555481,
+      "eligible": false,
+      "excluded_reasons": [
+        "token_difference"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "High; widely known.",
+      "generation_rank": 14,
+      "id": "c13-08-y-14",
+      "name": "apartment building",
+      "pair_id": "c13-08-14",
+      "pos": "noun",
+      "rank": null,
+      "token_diff": 2,
+      "x_id": "c13-08",
+      "x_tokens": 1,
+      "y_tokens": 3
+    },
+    {
+      "aliases": [
+        "office block"
+      ],
+      "ambiguity": "Low; refers to a building used for work.",
+      "audit": {
+        "id": "c13-08-y-15",
+        "missing_aliases": [
+          "office block"
+        ],
+        "reason": "The definition is clear and accurate for an office building. The noun is not a synonym, alias, direct hypernym, or direct hyponym of church.",
+        "verdict": "pass"
+      },
+      "category": "建築物",
+      "clarity": "High; its workplace function is clear.",
+      "concreteness": "Very high; refers to a physical structure.",
+      "definition": "An office building is a structure containing spaces where people do administrative or professional work.",
+      "dxy": 0.6315429210662842,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "High; widely known.",
+      "generation_rank": 15,
+      "id": "c13-08-y-15",
+      "name": "office building",
+      "pair_id": "c13-08-15",
+      "pos": "noun",
+      "rank": 12,
+      "token_diff": 1,
+      "x_id": "c13-08",
+      "x_tokens": 1,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [
+        "industrial plant",
+        "plant"
+      ],
+      "ambiguity": "Low; usually refers to an industrial production site.",
+      "audit": {
+        "id": "c13-08-y-16",
+        "missing_aliases": [
+          "plant",
+          "industrial plant"
+        ],
+        "reason": "The definition clearly and accurately describes a factory, including one that occupies multiple buildings. The noun is distinct from church in the stated sense.",
+        "verdict": "pass"
+      },
+      "category": "建築物",
+      "clarity": "High; its manufacturing purpose is clear.",
+      "concreteness": "Very high; commonly refers to physical buildings.",
+      "definition": "A factory is a building or group of buildings where goods are made.",
+      "dxy": 0.7806820869445801,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": true,
+      "familiarity": "High; widely known.",
+      "generation_rank": 16,
+      "id": "c13-08-y-16",
+      "name": "factory",
+      "pair_id": "c13-08-16",
+      "pos": "noun",
+      "rank": 1,
+      "token_diff": 0,
+      "x_id": "c13-08",
+      "x_tokens": 1,
+      "y_tokens": 1
+    },
+    {
+      "aliases": [
+        "railroad station",
+        "railway station"
+      ],
+      "ambiguity": "Low; refers to a passenger stop for trains.",
+      "audit": {
+        "id": "c13-08-y-17",
+        "missing_aliases": [
+          "railroad station"
+        ],
+        "reason": "The definition clearly and accurately describes a passenger train station. The noun is not a synonym, alias, direct hypernym, or direct hyponym of church.",
+        "verdict": "pass"
+      },
+      "category": "建築物",
+      "clarity": "High; its transport function is clear.",
+      "concreteness": "High; usually refers to a physical place.",
+      "definition": "A train station is a place where passengers board and leave trains.",
+      "dxy": 0.7273465991020203,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Very high; commonly encountered.",
+      "generation_rank": 17,
+      "id": "c13-08-y-17",
+      "name": "train station",
+      "pair_id": "c13-08-17",
+      "pos": "noun",
+      "rank": 8,
+      "token_diff": 1,
+      "x_id": "c13-08",
+      "x_tokens": 1,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Low; refers to an aircraft transport facility.",
+      "audit": {
+        "id": "c13-08-y-18",
+        "missing_aliases": [],
+        "reason": "The definition is clear and accurate for the familiar passenger-serving airport sense. The noun is distinct from church in the stated sense.",
+        "verdict": "pass"
+      },
+      "category": "建築物",
+      "clarity": "High; its aviation function is clear.",
+      "concreteness": "Very high; refers to a physical facility.",
+      "definition": "An airport is a place where aircraft take off, land, and serve passengers.",
+      "dxy": 0.7770613431930542,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": true,
+      "familiarity": "Very high; commonly encountered.",
+      "generation_rank": 18,
+      "id": "c13-08-y-18",
+      "name": "airport",
+      "pair_id": "c13-08-18",
+      "pos": "noun",
+      "rank": 2,
+      "token_diff": 0,
+      "x_id": "c13-08",
+      "x_tokens": 1,
+      "y_tokens": 1
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Moderate; it can also refer to nonstructural things such as a card-game hand.",
+      "audit": {
+        "id": "c13-08-y-19",
+        "missing_aliases": [],
+        "reason": "The definition clearly and accurately describes a bridge, while recognizing that it is a structure rather than necessarily a building. The noun is distinct from church in the stated sense.",
+        "verdict": "pass"
+      },
+      "category": "建築物",
+      "clarity": "High; its connecting function is clear.",
+      "concreteness": "Very high; refers to a physical structure.",
+      "definition": "A bridge is a structure built to carry a path or roadway over an obstacle.",
+      "dxy": 0.7580161094665527,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": true,
+      "familiarity": "Very high; commonly encountered.",
+      "generation_rank": 19,
+      "id": "c13-08-y-19",
+      "name": "bridge",
+      "pair_id": "c13-08-19",
+      "pos": "noun",
+      "rank": 3,
+      "token_diff": 0,
+      "x_id": "c13-08",
+      "x_tokens": 1,
+      "y_tokens": 1
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Low; usually refers to a coastal navigation tower.",
+      "audit": {
+        "id": "c13-08-y-20",
+        "missing_aliases": [],
+        "reason": "The definition is clear and accurate for a coastal lighthouse. The noun is not a synonym, alias, direct hypernym, or direct hyponym of church.",
+        "verdict": "pass"
+      },
+      "category": "建築物",
+      "clarity": "High; its navigational purpose is clear.",
+      "concreteness": "Very high; refers to a physical structure.",
+      "definition": "A lighthouse is a tower with a powerful light that guides ships near a coast.",
+      "dxy": 0.718721330165863,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "High; widely recognized.",
+      "generation_rank": 20,
+      "id": "c13-08-y-20",
+      "name": "lighthouse",
+      "pair_id": "c13-08-20",
+      "pos": "noun",
+      "rank": 9,
+      "token_diff": 1,
+      "x_id": "c13-08",
+      "x_tokens": 1,
+      "y_tokens": 2
+    }
+  ]
+}
