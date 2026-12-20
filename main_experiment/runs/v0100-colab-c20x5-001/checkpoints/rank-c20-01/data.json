@@ -1,0 +1,675 @@
+{
+  "models": {
+    "api": {
+      "model": "gpt-6-luna",
+      "reasoning_effort": "medium",
+      "temperature": null
+    },
+    "embedding": {
+      "id": "sentence-transformers/all-mpnet-base-v2",
+      "revision": "e8c3b32edf5434bc2275fc9bab85f82640a19130"
+    },
+    "models": {
+      "0.5B": {
+        "hidden_size": 896,
+        "id": "Qwen/Qwen2.5-0.5B-Instruct",
+        "layers": 24,
+        "revision": "7ae557604adf67be50417f59c2c2f167def9a775"
+      },
+      "1.5B": {
+        "id": "Qwen/Qwen2.5-1.5B-Instruct",
+        "revision": null
+      },
+      "3B": {
+        "id": "Qwen/Qwen2.5-3B-Instruct",
+        "revision": null
+      },
+      "7B": {
+        "id": "Qwen/Qwen2.5-7B-Instruct",
+        "revision": null
+      }
+    },
+    "primary": "0.5B"
+  },
+  "x": {
+    "aliases": [
+      "dinner plate"
+    ],
+    "ambiguity": "Low; usually refers to tableware.",
+    "audit": {
+      "id": "c20-01",
+      "missing_aliases": [],
+      "reason": "The definition is clear and accurate for the common tableware sense. The noun is familiar and the stated ambiguity is reasonable.",
+      "verdict": "pass"
+    },
+    "category": "食器",
+    "clarity": "Clear and easy to picture.",
+    "concreteness": "High; a tangible object.",
+    "definition": "A plate is a flat dish used for serving or eating food.",
+    "excluded_reasons": [],
+    "familiarity": "Very familiar in everyday life.",
+    "generation_rank": 1,
+    "id": "c20-01",
+    "name": "Plate",
+    "pos": "noun"
+  },
+  "y_candidates": [
+    {
+      "aliases": [],
+      "ambiguity": "Low; usually refers to a food container.",
+      "audit": {
+        "id": "c20-01-y-01",
+        "missing_aliases": [],
+        "reason": "“Bowl” is a familiar noun, and the definition clearly and accurately describes its common food-container sense. It is not synonymous with, nor a direct hypernym or hyponym of, “plate.”",
+        "verdict": "pass"
+      },
+      "category": "食器",
+      "clarity": "Clear and easy to picture.",
+      "concreteness": "High; a tangible object.",
+      "definition": "A bowl is a deep, rounded dish used for holding food or liquid.",
+      "dxy": 0.4595218896865845,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Very familiar in everyday life.",
+      "generation_rank": 1,
+      "id": "c20-01-y-01",
+      "name": "Bowl",
+      "pair_id": "c20-01-01",
+      "pos": "noun",
+      "rank": 14,
+      "token_diff": 1,
+      "x_id": "c20-01",
+      "x_tokens": 1,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Low; the drinking-container sense is common.",
+      "audit": {
+        "id": "c20-01-y-02",
+        "missing_aliases": [],
+        "reason": "“Cup” is a familiar noun, and the definition clearly describes common drinking and measuring uses. It is not synonymous with, nor a direct hypernym or hyponym of, “plate.”",
+        "verdict": "pass"
+      },
+      "category": "食器",
+      "clarity": "Clear and easy to picture.",
+      "concreteness": "High; a tangible object.",
+      "definition": "A cup is a small container used for drinking or measuring liquids.",
+      "dxy": 0.6408362984657288,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Very familiar in everyday life.",
+      "generation_rank": 2,
+      "id": "c20-01-y-02",
+      "name": "Cup",
+      "pair_id": "c20-01-02",
+      "pos": "noun",
+      "rank": 10,
+      "token_diff": 1,
+      "x_id": "c20-01",
+      "x_tokens": 1,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Low; usually refers to an eating utensil.",
+      "audit": {
+        "id": "c20-01-y-03",
+        "missing_aliases": [],
+        "reason": "“Fork” is a familiar noun, and the definition clearly and accurately describes the common eating utensil. It is not synonymous with, nor a direct hypernym or hyponym of, “plate.”",
+        "verdict": "pass"
+      },
+      "category": "食器",
+      "clarity": "Clear and easy to picture.",
+      "concreteness": "High; a tangible object.",
+      "definition": "A fork is an eating utensil with a handle and several pointed prongs.",
+      "dxy": 0.4405757188796997,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Very familiar in everyday life.",
+      "generation_rank": 3,
+      "id": "c20-01-y-03",
+      "name": "Fork",
+      "pair_id": "c20-01-03",
+      "pos": "noun",
+      "rank": 15,
+      "token_diff": 1,
+      "x_id": "c20-01",
+      "x_tokens": 1,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [
+        "serviette"
+      ],
+      "ambiguity": "Low; usually refers to an item used during meals.",
+      "audit": {
+        "id": "c20-01-y-04",
+        "missing_aliases": [],
+        "reason": "“Napkin” is a familiar noun, and the definition clearly and accurately describes its common meal-use sense. “Serviette” is already listed as an alternate name. It is not synonymous with, nor a direct hypernym or hyponym of, “plate.”",
+        "verdict": "pass"
+      },
+      "category": "食器",
+      "clarity": "Clear and easy to picture.",
+      "concreteness": "High; a tangible object.",
+      "definition": "A napkin is a piece of cloth or paper used to wipe the mouth and hands while eating.",
+      "dxy": 0.4382060766220093,
+      "eligible": false,
+      "excluded_reasons": [
+        "token_difference"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "Very familiar in everyday life.",
+      "generation_rank": 4,
+      "id": "c20-01-y-04",
+      "name": "Napkin",
+      "pair_id": "c20-01-04",
+      "pos": "noun",
+      "rank": null,
+      "token_diff": 2,
+      "x_id": "c20-01",
+      "x_tokens": 1,
+      "y_tokens": 3
+    },
+    {
+      "aliases": [
+        "tray"
+      ],
+      "ambiguity": "Low; usually refers to a platform for carrying items.",
+      "audit": {
+        "id": "c20-01-y-05",
+        "missing_aliases": [],
+        "reason": "“Serving tray” is a clear noun phrase, and the definition accurately describes its common use. “Tray” is already listed as an alternate name. It is not synonymous with, nor a direct hypernym or hyponym of, “plate.”",
+        "verdict": "pass"
+      },
+      "category": "食器",
+      "clarity": "Clear and easy to picture.",
+      "concreteness": "High; a tangible object.",
+      "definition": "A serving tray is a flat object used to carry food and drinks.",
+      "dxy": 0.32233476638793945,
+      "eligible": false,
+      "excluded_reasons": [
+        "token_difference"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "Familiar in homes and restaurants.",
+      "generation_rank": 5,
+      "id": "c20-01-y-05",
+      "name": "Serving tray",
+      "pair_id": "c20-01-05",
+      "pos": "noun",
+      "rank": null,
+      "token_diff": 2,
+      "x_id": "c20-01",
+      "x_tokens": 1,
+      "y_tokens": 3
+    },
+    {
+      "aliases": [
+        "place mat"
+      ],
+      "ambiguity": "Low; usually refers to a table covering.",
+      "audit": {
+        "id": "c20-01-y-06",
+        "missing_aliases": [
+          "place mat"
+        ],
+        "reason": "“Placemat” is a familiar noun, and the definition clearly and accurately describes its use at a table. It is not synonymous with, nor a direct hypernym or hyponym of, “plate.”",
+        "verdict": "pass"
+      },
+      "category": "食器",
+      "clarity": "Clear and easy to picture.",
+      "concreteness": "High; a tangible object.",
+      "definition": "A placemat is a flat covering placed beneath dishes at a table.",
+      "dxy": 0.4433208107948303,
+      "eligible": false,
+      "excluded_reasons": [
+        "token_difference"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "Familiar in many homes.",
+      "generation_rank": 6,
+      "id": "c20-01-y-06",
+      "name": "Placemat",
+      "pair_id": "c20-01-06",
+      "pos": "noun",
+      "rank": null,
+      "token_diff": 2,
+      "x_id": "c20-01",
+      "x_tokens": 1,
+      "y_tokens": 3
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Moderate; it can also refer to an arrangement of information.",
+      "audit": {
+        "id": "c20-01-y-07",
+        "missing_aliases": [],
+        "reason": "“Table” is a familiar noun, and the definition clearly describes the common furniture sense; the noted alternate sense does not make it unclear. It is not synonymous with, nor a direct hypernym or hyponym of, “plate.”",
+        "verdict": "pass"
+      },
+      "category": "食器",
+      "clarity": "Clear in its furniture sense.",
+      "concreteness": "High; a tangible object.",
+      "definition": "A table is a piece of furniture with a flat top supported by legs.",
+      "dxy": 0.563042938709259,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Very familiar in everyday life.",
+      "generation_rank": 7,
+      "id": "c20-01-y-07",
+      "name": "Table",
+      "pair_id": "c20-01-07",
+      "pos": "noun",
+      "rank": 12,
+      "token_diff": 0,
+      "x_id": "c20-01",
+      "x_tokens": 1,
+      "y_tokens": 1
+    },
+    {
+      "aliases": [
+        "eatery"
+      ],
+      "ambiguity": "Low; usually refers to a place serving meals.",
+      "audit": {
+        "id": "c20-01-y-08",
+        "missing_aliases": [
+          "eatery"
+        ],
+        "reason": "“Restaurant” is a familiar noun, and the definition clearly and accurately describes the common business sense. It is not synonymous with, nor a direct hypernym or hyponym of, “plate.”",
+        "verdict": "pass"
+      },
+      "category": "食器",
+      "clarity": "Clear and easy to picture.",
+      "concreteness": "High; a physical place.",
+      "definition": "A restaurant is a business where people can buy and eat prepared meals.",
+      "dxy": 0.5193273425102234,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Very familiar in everyday life.",
+      "generation_rank": 8,
+      "id": "c20-01-y-08",
+      "name": "Restaurant",
+      "pair_id": "c20-01-08",
+      "pos": "noun",
+      "rank": 13,
+      "token_diff": 0,
+      "x_id": "c20-01",
+      "x_tokens": 1,
+      "y_tokens": 1
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Low; usually refers to a prepared food.",
+      "audit": {
+        "id": "c20-01-y-09",
+        "missing_aliases": [],
+        "reason": "“Sandwich” is a familiar noun, and the definition clearly captures the common food concept. It is not synonymous with, nor a direct hypernym or hyponym of, “plate.”",
+        "verdict": "pass"
+      },
+      "category": "食器",
+      "clarity": "Clear and easy to picture.",
+      "concreteness": "High; a tangible food.",
+      "definition": "A sandwich is food made by placing a filling between pieces of bread.",
+      "dxy": 0.6696802377700806,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Very familiar in everyday life.",
+      "generation_rank": 9,
+      "id": "c20-01-y-09",
+      "name": "Sandwich",
+      "pair_id": "c20-01-09",
+      "pos": "noun",
+      "rank": 9,
+      "token_diff": 1,
+      "x_id": "c20-01",
+      "x_tokens": 1,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Low; usually refers to cooking instructions.",
+      "audit": {
+        "id": "c20-01-y-10",
+        "missing_aliases": [],
+        "reason": "“Recipe” is a familiar noun, and the definition clearly and accurately describes instructions for preparing food or drink. It is not synonymous with, nor a direct hypernym or hyponym of, “plate.”",
+        "verdict": "pass"
+      },
+      "category": "食器",
+      "clarity": "Clear and easy to understand.",
+      "concreteness": "Low; it is primarily a set of information.",
+      "definition": "A recipe is a set of instructions for preparing a particular food or drink.",
+      "dxy": 0.7129929661750793,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Very familiar in everyday life.",
+      "generation_rank": 10,
+      "id": "c20-01-y-10",
+      "name": "Recipe",
+      "pair_id": "c20-01-10",
+      "pos": "noun",
+      "rank": 6,
+      "token_diff": 0,
+      "x_id": "c20-01",
+      "x_tokens": 1,
+      "y_tokens": 1
+    },
+    {
+      "aliases": [
+        "dishwashing machine"
+      ],
+      "ambiguity": "Moderate; it can also refer to a person who washes dishes.",
+      "audit": {
+        "id": "c20-01-y-11",
+        "missing_aliases": [
+          "dishwashing machine"
+        ],
+        "reason": "“Dishwasher” is a familiar noun, and the definition clearly describes the machine sense while acknowledging the person sense. It is not synonymous with, nor a direct hypernym or hyponym of, “plate.”",
+        "verdict": "pass"
+      },
+      "category": "食器",
+      "clarity": "Clear in its machine sense.",
+      "concreteness": "High; a tangible machine.",
+      "definition": "A dishwasher is a machine that washes dishes and cooking utensils.",
+      "dxy": 0.5176768898963928,
+      "eligible": false,
+      "excluded_reasons": [
+        "token_difference"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "Familiar in many homes.",
+      "generation_rank": 11,
+      "id": "c20-01-y-11",
+      "name": "Dishwasher",
+      "pair_id": "c20-01-11",
+      "pos": "noun",
+      "rank": null,
+      "token_diff": 2,
+      "x_id": "c20-01",
+      "x_tokens": 1,
+      "y_tokens": 3
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Low; usually refers to a room in a home or building.",
+      "audit": {
+        "id": "c20-01-y-12",
+        "missing_aliases": [],
+        "reason": "“Kitchen” is a familiar noun, and the definition clearly and accurately describes its common room sense. It is not synonymous with, nor a direct hypernym or hyponym of, “plate.”",
+        "verdict": "pass"
+      },
+      "category": "食器",
+      "clarity": "Clear and easy to picture.",
+      "concreteness": "High; a physical place.",
+      "definition": "A kitchen is a room used for preparing and cooking food.",
+      "dxy": 0.5883988738059998,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Very familiar in everyday life.",
+      "generation_rank": 12,
+      "id": "c20-01-y-12",
+      "name": "Kitchen",
+      "pair_id": "c20-01-12",
+      "pos": "noun",
+      "rank": 11,
+      "token_diff": 0,
+      "x_id": "c20-01",
+      "x_tokens": 1,
+      "y_tokens": 1
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Low; usually refers to a way of organizing dates.",
+      "audit": {
+        "id": "c20-01-y-13",
+        "missing_aliases": [],
+        "reason": "“Calendar” is a familiar noun, and the definition clearly and accurately describes its common date-organizing sense. It is not synonymous with, nor a direct hypernym or hyponym of, “plate.”",
+        "verdict": "pass"
+      },
+      "category": "食器",
+      "clarity": "Clear and easy to understand.",
+      "concreteness": "Moderate; it can be printed or digital.",
+      "definition": "A calendar is a chart or system that organizes days, weeks, and months.",
+      "dxy": 0.799464762210846,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": true,
+      "familiarity": "Very familiar in everyday life.",
+      "generation_rank": 13,
+      "id": "c20-01-y-13",
+      "name": "Calendar",
+      "pair_id": "c20-01-13",
+      "pos": "noun",
+      "rank": 1,
+      "token_diff": 0,
+      "x_id": "c20-01",
+      "x_tokens": 1,
+      "y_tokens": 1
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Moderate; it can also mean a digital or reserved collection.",
+      "audit": {
+        "id": "c20-01-y-14",
+        "missing_aliases": [],
+        "reason": "“Book” is a familiar noun, and the definition clearly describes the common bound, printed form; the acknowledged digital sense does not make that definition unclear. It is not synonymous with, nor a direct hypernym or hyponym of, “plate.”",
+        "verdict": "pass"
+      },
+      "category": "食器",
+      "clarity": "Clear in its printed form.",
+      "concreteness": "High; a tangible object in its printed form.",
+      "definition": "A book is a set of written or printed pages bound together.",
+      "dxy": 0.7391090393066406,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": true,
+      "familiarity": "Very familiar in everyday life.",
+      "generation_rank": 14,
+      "id": "c20-01-y-14",
+      "name": "Book",
+      "pair_id": "c20-01-14",
+      "pos": "noun",
+      "rank": 5,
+      "token_diff": 0,
+      "x_id": "c20-01",
+      "x_tokens": 1,
+      "y_tokens": 1
+    },
+    {
+      "aliases": [
+        "bike"
+      ],
+      "ambiguity": "Low; usually refers to a pedal-powered vehicle.",
+      "audit": {
+        "id": "c20-01-y-15",
+        "missing_aliases": [],
+        "reason": "“Bicycle” is a familiar noun, and the definition clearly and accurately describes the common pedal-powered vehicle. “Bike” is already listed as an alternate name. It is not synonymous with, nor a direct hypernym or hyponym of, “plate.”",
+        "verdict": "pass"
+      },
+      "category": "食器",
+      "clarity": "Clear and easy to picture.",
+      "concreteness": "High; a tangible object.",
+      "definition": "A bicycle is a two-wheeled vehicle propelled by pedals.",
+      "dxy": 0.9018852710723877,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Very familiar in everyday life.",
+      "generation_rank": 15,
+      "id": "c20-01-y-15",
+      "name": "Bicycle",
+      "pair_id": "c20-01-15",
+      "pos": "noun",
+      "rank": 7,
+      "token_diff": 1,
+      "x_id": "c20-01",
+      "x_tokens": 1,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Moderate; it can also refer to online computing services.",
+      "audit": {
+        "id": "c20-01-y-16",
+        "missing_aliases": [],
+        "reason": "“Cloud” is a familiar noun, and the definition clearly and accurately describes its common weather sense. It is not synonymous with, nor a direct hypernym or hyponym of, “plate.”",
+        "verdict": "pass"
+      },
+      "category": "食器",
+      "clarity": "Clear in its weather sense.",
+      "concreteness": "Moderate; visible but not solid.",
+      "definition": "A cloud is a visible mass of tiny water droplets or ice crystals in the sky.",
+      "dxy": 0.7483540773391724,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": true,
+      "familiarity": "Very familiar in everyday life.",
+      "generation_rank": 16,
+      "id": "c20-01-y-16",
+      "name": "Cloud",
+      "pair_id": "c20-01-16",
+      "pos": "noun",
+      "rank": 4,
+      "token_diff": 0,
+      "x_id": "c20-01",
+      "x_tokens": 1,
+      "y_tokens": 1
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Low; usually refers to a cultivated outdoor area.",
+      "audit": {
+        "id": "c20-01-y-17",
+        "missing_aliases": [],
+        "reason": "“Garden” is a familiar noun, and the definition clearly and accurately describes a common cultivated area. It is not synonymous with, nor a direct hypernym or hyponym of, “plate.”",
+        "verdict": "pass"
+      },
+      "category": "食器",
+      "clarity": "Clear and easy to picture.",
+      "concreteness": "High; a physical place.",
+      "definition": "A garden is an area where flowers, vegetables, or other plants are grown.",
+      "dxy": 0.7984827756881714,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Very familiar in everyday life.",
+      "generation_rank": 17,
+      "id": "c20-01-y-17",
+      "name": "Garden",
+      "pair_id": "c20-01-17",
+      "pos": "noun",
+      "rank": 8,
+      "token_diff": 1,
+      "x_id": "c20-01",
+      "x_tokens": 1,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Low; usually refers to a landform.",
+      "audit": {
+        "id": "c20-01-y-18",
+        "missing_aliases": [],
+        "reason": "“Mountain” is a familiar noun, and the definition clearly and accurately describes the common landform. It is not synonymous with, nor a direct hypernym or hyponym of, “plate.”",
+        "verdict": "pass"
+      },
+      "category": "食器",
+      "clarity": "Clear and easy to picture.",
+      "concreteness": "High; a physical landform.",
+      "definition": "A mountain is a large natural elevation of the earth's surface.",
+      "dxy": 0.7579706907272339,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": true,
+      "familiarity": "Very familiar as a natural feature.",
+      "generation_rank": 18,
+      "id": "c20-01-y-18",
+      "name": "Mountain",
+      "pair_id": "c20-01-18",
+      "pos": "noun",
+      "rank": 3,
+      "token_diff": 0,
+      "x_id": "c20-01",
+      "x_tokens": 1,
+      "y_tokens": 1
+    },
+    {
+      "aliases": [
+        "timepiece"
+      ],
+      "ambiguity": "Low; usually refers to a timekeeping device.",
+      "audit": {
+        "id": "c20-01-y-19",
+        "missing_aliases": [
+          "timepiece"
+        ],
+        "reason": "“Clock” is a familiar noun, and the definition clearly and accurately describes its common timekeeping sense. It is not synonymous with, nor a direct hypernym or hyponym of, “plate.”",
+        "verdict": "pass"
+      },
+      "category": "食器",
+      "clarity": "Clear and easy to picture.",
+      "concreteness": "High; a tangible object in its common form.",
+      "definition": "A clock is a device that shows or measures the time.",
+      "dxy": 0.7816591858863831,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": true,
+      "familiarity": "Very familiar in everyday life.",
+      "generation_rank": 19,
+      "id": "c20-01-y-19",
+      "name": "Clock",
+      "pair_id": "c20-01-19",
+      "pos": "noun",
+      "rank": 2,
+      "token_diff": 0,
+      "x_id": "c20-01",
+      "x_tokens": 1,
+      "y_tokens": 1
+    },
+    {
+      "aliases": [
+        "brolly"
+      ],
+      "ambiguity": "Low; usually refers to a portable protective canopy.",
+      "audit": {
+        "id": "c20-01-y-20",
+        "missing_aliases": [
+          "brolly"
+        ],
+        "reason": "“Umbrella” is a familiar noun and is unrelated to “plate,” but the definition is too narrow: umbrellas are not necessarily folding, so this is not an accurate general definition.",
+        "verdict": "fail"
+      },
+      "category": "食器",
+      "clarity": "Clear and easy to picture.",
+      "concreteness": "High; a tangible object.",
+      "definition": "An umbrella is a folding canopy used for protection from rain or sun.",
+      "dxy": 0.6800801753997803,
+      "eligible": false,
+      "excluded_reasons": [
+        "concept_audit_fail",
+        "token_difference"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "Very familiar in everyday life.",
+      "generation_rank": 20,
+      "id": "c20-01-y-20",
+      "name": "Umbrella",
+      "pair_id": "c20-01-20",
+      "pos": "noun",
+      "rank": null,
+      "token_diff": 2,
+      "x_id": "c20-01",
+      "x_tokens": 1,
+      "y_tokens": 3
+    }
+  ]
+}

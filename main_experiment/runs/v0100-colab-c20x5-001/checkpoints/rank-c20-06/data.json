@@ -1,0 +1,734 @@
+{
+  "models": {
+    "api": {
+      "model": "gpt-6-luna",
+      "reasoning_effort": "medium",
+      "temperature": null
+    },
+    "embedding": {
+      "id": "sentence-transformers/all-mpnet-base-v2",
+      "revision": "e8c3b32edf5434bc2275fc9bab85f82640a19130"
+    },
+    "models": {
+      "0.5B": {
+        "hidden_size": 896,
+        "id": "Qwen/Qwen2.5-0.5B-Instruct",
+        "layers": 24,
+        "revision": "7ae557604adf67be50417f59c2c2f167def9a775"
+      },
+      "1.5B": {
+        "id": "Qwen/Qwen2.5-1.5B-Instruct",
+        "revision": null
+      },
+      "3B": {
+        "id": "Qwen/Qwen2.5-3B-Instruct",
+        "revision": null
+      },
+      "7B": {
+        "id": "Qwen/Qwen2.5-7B-Instruct",
+        "revision": null
+      }
+    },
+    "primary": "0.5B"
+  },
+  "x": {
+    "aliases": [
+      "dinner knife",
+      "table knife"
+    ],
+    "ambiguity": "Moderate; it can also refer to other kinds of knives.",
+    "audit": {
+      "id": "c20-06",
+      "missing_aliases": [],
+      "reason": "The definition clearly describes a table knife, an eating utensil used for cutting food. The noun is familiar; the definition appropriately specifies the tableware sense.",
+      "verdict": "pass"
+    },
+    "category": "食器",
+    "clarity": "Clear when specified as tableware.",
+    "concreteness": "High; a tangible object.",
+    "definition": "A table knife is an eating utensil with a blade used for cutting food.",
+    "excluded_reasons": [
+      "duplicate_X_name_or_alias"
+    ],
+    "familiarity": "Very familiar in everyday life.",
+    "generation_rank": 6,
+    "id": "c20-06",
+    "name": "Knife",
+    "pos": "noun"
+  },
+  "y_candidates": [
+    {
+      "aliases": [
+        "dinner fork",
+        "table fork"
+      ],
+      "ambiguity": "Low; clearly refers to the eating utensil.",
+      "audit": {
+        "id": "c20-06-y-01",
+        "missing_aliases": [
+          "dinner fork",
+          "table fork"
+        ],
+        "reason": "Fork is a familiar noun, and the definition clearly and accurately describes the eating utensil. It is distinct from knife and has the same part of speech as X.",
+        "verdict": "pass"
+      },
+      "category": "食器",
+      "clarity": "Clear and easily distinguished.",
+      "concreteness": "High; a tangible object.",
+      "definition": "A fork is an eating utensil with prongs used for lifting or holding food.",
+      "dxy": 0.3665209412574768,
+      "eligible": false,
+      "excluded_reasons": [
+        "X_ineligible"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "Very familiar in everyday life.",
+      "generation_rank": 1,
+      "id": "c20-06-y-01",
+      "name": "Fork",
+      "pair_id": "c20-06-01",
+      "pos": "noun",
+      "rank": null,
+      "token_diff": 1,
+      "x_id": "c20-06",
+      "x_tokens": 1,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Low; clearly refers to the utensil.",
+      "audit": {
+        "id": "c20-06-y-02",
+        "missing_aliases": [],
+        "reason": "Spoon is a familiar noun, and the definition clearly describes its common eating and serving uses. It is distinct from knife and has the same part of speech as X.",
+        "verdict": "pass"
+      },
+      "category": "食器",
+      "clarity": "Clear and easily distinguished.",
+      "concreteness": "High; a tangible object.",
+      "definition": "A spoon is an eating utensil with a shallow bowl used for holding or serving food.",
+      "dxy": 0.4218953847885132,
+      "eligible": false,
+      "excluded_reasons": [
+        "X_ineligible"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "Very familiar in everyday life.",
+      "generation_rank": 2,
+      "id": "c20-06-y-02",
+      "name": "Spoon",
+      "pair_id": "c20-06-02",
+      "pos": "noun",
+      "rank": null,
+      "token_diff": 1,
+      "x_id": "c20-06",
+      "x_tokens": 1,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Low; commonly refers to the eating utensil.",
+      "audit": {
+        "id": "c20-06-y-03",
+        "missing_aliases": [],
+        "reason": "Chopsticks is a familiar plural noun for a pair of eating utensils; the definition is clear and accurate. It is distinct from knife and has the same part of speech as X.",
+        "verdict": "pass"
+      },
+      "category": "食器",
+      "clarity": "Clear from the definition.",
+      "concreteness": "High; a tangible pair of objects.",
+      "definition": "Chopsticks are a pair of slender sticks used for picking up food.",
+      "dxy": 0.4592629075050354,
+      "eligible": false,
+      "excluded_reasons": [
+        "X_ineligible",
+        "token_difference"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "Familiar to many people.",
+      "generation_rank": 3,
+      "id": "c20-06-y-03",
+      "name": "Chopsticks",
+      "pair_id": "c20-06-03",
+      "pos": "noun",
+      "rank": null,
+      "token_diff": 2,
+      "x_id": "c20-06",
+      "x_tokens": 1,
+      "y_tokens": 3
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Low; the tableware sense is clear.",
+      "audit": {
+        "id": "c20-06-y-04",
+        "missing_aliases": [],
+        "reason": "Plate is a familiar noun, and the definition clearly describes the tableware sense. It is distinct from knife and has the same part of speech as X.",
+        "verdict": "pass"
+      },
+      "category": "食器",
+      "clarity": "Clear and easily distinguished.",
+      "concreteness": "High; a tangible object.",
+      "definition": "A plate is a flat dish on which food is served or eaten.",
+      "dxy": 0.4942083954811096,
+      "eligible": false,
+      "excluded_reasons": [
+        "X_ineligible"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "Very familiar in everyday life.",
+      "generation_rank": 4,
+      "id": "c20-06-y-04",
+      "name": "Plate",
+      "pair_id": "c20-06-04",
+      "pos": "noun",
+      "rank": null,
+      "token_diff": 0,
+      "x_id": "c20-06",
+      "x_tokens": 1,
+      "y_tokens": 1
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Moderate; the word has other common meanings.",
+      "audit": {
+        "id": "c20-06-y-05",
+        "missing_aliases": [],
+        "reason": "Bowl is a familiar noun, and the definition accurately describes a common food container. Its other meanings do not make the definition unclear. It is distinct from knife and has the same part of speech as X.",
+        "verdict": "pass"
+      },
+      "category": "食器",
+      "clarity": "Clear when described as tableware.",
+      "concreteness": "High; a tangible object.",
+      "definition": "A bowl is a round, deep dish used for holding food or liquid.",
+      "dxy": 0.6274902820587158,
+      "eligible": false,
+      "excluded_reasons": [
+        "X_ineligible"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "Very familiar in everyday life.",
+      "generation_rank": 5,
+      "id": "c20-06-y-05",
+      "name": "Bowl",
+      "pair_id": "c20-06-05",
+      "pos": "noun",
+      "rank": null,
+      "token_diff": 1,
+      "x_id": "c20-06",
+      "x_tokens": 1,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [
+        "glass",
+        "tumbler",
+        "water glass"
+      ],
+      "ambiguity": "Moderate; glass can also name a material.",
+      "audit": {
+        "id": "c20-06-y-06",
+        "missing_aliases": [
+          "water glass"
+        ],
+        "reason": "Drinking glass is a familiar noun, and the definition clearly identifies its use. The listed aliases cover common names; it is distinct from knife and has the same part of speech as X.",
+        "verdict": "pass"
+      },
+      "category": "食器",
+      "clarity": "Clear when specified as drinkware.",
+      "concreteness": "High; a tangible object.",
+      "definition": "A drinking glass is a container used for drinking beverages.",
+      "dxy": 0.6658952832221985,
+      "eligible": false,
+      "excluded_reasons": [
+        "X_ineligible",
+        "token_difference"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "Very familiar in everyday life.",
+      "generation_rank": 6,
+      "id": "c20-06-y-06",
+      "name": "Drinking glass",
+      "pair_id": "c20-06-06",
+      "pos": "noun",
+      "rank": null,
+      "token_diff": 2,
+      "x_id": "c20-06",
+      "x_tokens": 1,
+      "y_tokens": 3
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Moderate; the word has unrelated informal meanings.",
+      "audit": {
+        "id": "c20-06-y-07",
+        "missing_aliases": [],
+        "reason": "Mug is a familiar noun, and the definition accurately describes a common drinkware sense. Its informal meanings do not make the definition unclear. It is distinct from knife and has the same part of speech as X.",
+        "verdict": "pass"
+      },
+      "category": "食器",
+      "clarity": "Clear in the drinkware sense.",
+      "concreteness": "High; a tangible object.",
+      "definition": "A mug is a sturdy cup with a handle, used for drinking hot beverages.",
+      "dxy": 0.6394091248512268,
+      "eligible": false,
+      "excluded_reasons": [
+        "X_ineligible"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "Very familiar in everyday life.",
+      "generation_rank": 7,
+      "id": "c20-06-y-07",
+      "name": "Mug",
+      "pair_id": "c20-06-07",
+      "pos": "noun",
+      "rank": null,
+      "token_diff": 1,
+      "x_id": "c20-06",
+      "x_tokens": 1,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [
+        "serviette"
+      ],
+      "ambiguity": "Low; the dining sense is common.",
+      "audit": {
+        "id": "c20-06-y-08",
+        "missing_aliases": [],
+        "reason": "Napkin is a familiar noun, and the definition clearly and accurately describes its dining use. The listed alias is appropriate; it is distinct from knife and has the same part of speech as X.",
+        "verdict": "pass"
+      },
+      "category": "食器",
+      "clarity": "Clear and easily distinguished.",
+      "concreteness": "High; a tangible object.",
+      "definition": "A napkin is a piece of cloth or paper used to wipe the mouth and hands during a meal.",
+      "dxy": 0.44311344623565674,
+      "eligible": false,
+      "excluded_reasons": [
+        "X_ineligible",
+        "token_difference"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "Very familiar in everyday life.",
+      "generation_rank": 8,
+      "id": "c20-06-y-08",
+      "name": "Napkin",
+      "pair_id": "c20-06-08",
+      "pos": "noun",
+      "rank": null,
+      "token_diff": 2,
+      "x_id": "c20-06",
+      "x_tokens": 1,
+      "y_tokens": 3
+    },
+    {
+      "aliases": [
+        "place mat"
+      ],
+      "ambiguity": "Low; refers to a specific dining item.",
+      "audit": {
+        "id": "c20-06-y-09",
+        "missing_aliases": [
+          "place mat"
+        ],
+        "reason": "Placemat is a familiar noun, and the definition clearly describes the item and its use. It is distinct from knife and has the same part of speech as X.",
+        "verdict": "pass"
+      },
+      "category": "食器",
+      "clarity": "Clear from the definition.",
+      "concreteness": "High; a tangible object.",
+      "definition": "A placemat is a small mat placed beneath a dish at a table.",
+      "dxy": 0.5149874687194824,
+      "eligible": false,
+      "excluded_reasons": [
+        "X_ineligible",
+        "token_difference"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "Familiar in many households.",
+      "generation_rank": 9,
+      "id": "c20-06-y-09",
+      "name": "Placemat",
+      "pair_id": "c20-06-09",
+      "pos": "noun",
+      "rank": null,
+      "token_diff": 2,
+      "x_id": "c20-06",
+      "x_tokens": 1,
+      "y_tokens": 3
+    },
+    {
+      "aliases": [
+        "tray"
+      ],
+      "ambiguity": "Low; its serving use is clear.",
+      "audit": {
+        "id": "c20-06-y-10",
+        "missing_aliases": [],
+        "reason": "Serving tray is a familiar noun, and the definition clearly describes its carrying use. The listed alias is appropriate; it is distinct from knife and has the same part of speech as X.",
+        "verdict": "pass"
+      },
+      "category": "食器",
+      "clarity": "Clear and easily distinguished.",
+      "concreteness": "High; a tangible object.",
+      "definition": "A serving tray is a flat, portable surface used for carrying food and drinks.",
+      "dxy": 0.4971168041229248,
+      "eligible": false,
+      "excluded_reasons": [
+        "X_ineligible",
+        "token_difference"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "Familiar in homes and restaurants.",
+      "generation_rank": 10,
+      "id": "c20-06-y-10",
+      "name": "Serving tray",
+      "pair_id": "c20-06-10",
+      "pos": "noun",
+      "rank": null,
+      "token_diff": 2,
+      "x_id": "c20-06",
+      "x_tokens": 1,
+      "y_tokens": 3
+    },
+    {
+      "aliases": [
+        "chopping board"
+      ],
+      "ambiguity": "Low; refers to a specific kitchen tool.",
+      "audit": {
+        "id": "c20-06-y-11",
+        "missing_aliases": [],
+        "reason": "Cutting board is a familiar noun, and the definition clearly and accurately describes its use. The listed alias is appropriate; it is distinct from knife and has the same part of speech as X.",
+        "verdict": "pass"
+      },
+      "category": "食器",
+      "clarity": "Clear and easily distinguished.",
+      "concreteness": "High; a tangible object.",
+      "definition": "A cutting board is a flat surface on which food is cut or chopped.",
+      "dxy": 0.3613262176513672,
+      "eligible": false,
+      "excluded_reasons": [
+        "X_ineligible",
+        "token_difference"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "Very familiar to people who cook.",
+      "generation_rank": 11,
+      "id": "c20-06-y-11",
+      "name": "Cutting board",
+      "pair_id": "c20-06-11",
+      "pos": "noun",
+      "rank": null,
+      "token_diff": 2,
+      "x_id": "c20-06",
+      "x_tokens": 1,
+      "y_tokens": 3
+    },
+    {
+      "aliases": [
+        "potato peeler",
+        "vegetable peeler"
+      ],
+      "ambiguity": "Moderate; the word can also refer to a person or other tool.",
+      "audit": {
+        "id": "c20-06-y-12",
+        "missing_aliases": [
+          "potato peeler"
+        ],
+        "reason": "Peeler is a familiar noun, and the definition clearly identifies the kitchen-tool sense and its use. The listed alias is appropriate; it is distinct from knife and has the same part of speech as X.",
+        "verdict": "pass"
+      },
+      "category": "食器",
+      "clarity": "Clear when specified as a kitchen tool.",
+      "concreteness": "High; a tangible object.",
+      "definition": "A peeler is a kitchen tool used to remove the skin from fruits and vegetables.",
+      "dxy": 0.5758576393127441,
+      "eligible": false,
+      "excluded_reasons": [
+        "X_ineligible"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "Familiar to many people who cook.",
+      "generation_rank": 12,
+      "id": "c20-06-y-12",
+      "name": "Peeler",
+      "pair_id": "c20-06-12",
+      "pos": "noun",
+      "rank": null,
+      "token_diff": 1,
+      "x_id": "c20-06",
+      "x_tokens": 1,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [
+        "cheese grater",
+        "food grater"
+      ],
+      "ambiguity": "Low; the kitchen-tool sense is clear.",
+      "audit": {
+        "id": "c20-06-y-13",
+        "missing_aliases": [
+          "cheese grater"
+        ],
+        "reason": "Grater is a familiar noun, and the definition clearly and accurately describes a common kitchen tool. It is distinct from knife and has the same part of speech as X.",
+        "verdict": "pass"
+      },
+      "category": "食器",
+      "clarity": "Clear and easily distinguished.",
+      "concreteness": "High; a tangible object.",
+      "definition": "A grater is a kitchen tool with rough-edged holes used to shred food into small pieces.",
+      "dxy": 0.5160486102104187,
+      "eligible": false,
+      "excluded_reasons": [
+        "X_ineligible"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "Familiar to many people who cook.",
+      "generation_rank": 13,
+      "id": "c20-06-y-13",
+      "name": "Grater",
+      "pair_id": "c20-06-13",
+      "pos": "noun",
+      "rank": null,
+      "token_diff": 1,
+      "x_id": "c20-06",
+      "x_tokens": 1,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [
+        "turner"
+      ],
+      "ambiguity": "Moderate; the word refers to several kinds of tool.",
+      "audit": {
+        "id": "c20-06-y-14",
+        "missing_aliases": [
+          "turner"
+        ],
+        "reason": "Spatula is a familiar noun, and the definition clearly describes common kitchen uses despite the word’s other tool senses. It is distinct from knife and has the same part of speech as X.",
+        "verdict": "pass"
+      },
+      "category": "食器",
+      "clarity": "Clear when described by its kitchen use.",
+      "concreteness": "High; a tangible object.",
+      "definition": "A spatula is a broad, flat kitchen tool used for lifting, turning, or spreading food.",
+      "dxy": 0.5495532751083374,
+      "eligible": false,
+      "excluded_reasons": [
+        "X_ineligible",
+        "token_difference"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "Familiar in kitchens.",
+      "generation_rank": 14,
+      "id": "c20-06-y-14",
+      "name": "Spatula",
+      "pair_id": "c20-06-14",
+      "pos": "noun",
+      "rank": null,
+      "token_diff": 2,
+      "x_id": "c20-06",
+      "x_tokens": 1,
+      "y_tokens": 3
+    },
+    {
+      "aliases": [
+        "soup ladle"
+      ],
+      "ambiguity": "Low; refers to a specific serving utensil.",
+      "audit": {
+        "id": "c20-06-y-15",
+        "missing_aliases": [
+          "soup ladle"
+        ],
+        "reason": "Ladle is a familiar noun, and the definition clearly and accurately describes the serving utensil. It is distinct from knife and has the same part of speech as X.",
+        "verdict": "pass"
+      },
+      "category": "食器",
+      "clarity": "Clear and easily distinguished.",
+      "concreteness": "High; a tangible object.",
+      "definition": "A ladle is a long-handled utensil with a deep bowl used for serving liquids.",
+      "dxy": 0.5612396001815796,
+      "eligible": false,
+      "excluded_reasons": [
+        "X_ineligible"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "Familiar in homes and kitchens.",
+      "generation_rank": 15,
+      "id": "c20-06-y-15",
+      "name": "Ladle",
+      "pair_id": "c20-06-15",
+      "pos": "noun",
+      "rank": null,
+      "token_diff": 1,
+      "x_id": "c20-06",
+      "x_tokens": 1,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [
+        "tin opener"
+      ],
+      "ambiguity": "Low; refers to a specific kitchen device.",
+      "audit": {
+        "id": "c20-06-y-16",
+        "missing_aliases": [],
+        "reason": "Can opener is a familiar noun, and the definition clearly describes its purpose. The listed alias is appropriate; it is distinct from knife and has the same part of speech as X.",
+        "verdict": "pass"
+      },
+      "category": "食器",
+      "clarity": "Clear and easily distinguished.",
+      "concreteness": "High; a tangible object.",
+      "definition": "A can opener is a device used to cut open the lids of metal cans.",
+      "dxy": 0.6446917653083801,
+      "eligible": false,
+      "excluded_reasons": [
+        "X_ineligible"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "Very familiar in everyday life.",
+      "generation_rank": 16,
+      "id": "c20-06-y-16",
+      "name": "Can opener",
+      "pair_id": "c20-06-16",
+      "pos": "noun",
+      "rank": null,
+      "token_diff": 1,
+      "x_id": "c20-06",
+      "x_tokens": 1,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Low; commonly refers to the hand tool.",
+      "audit": {
+        "id": "c20-06-y-17",
+        "missing_aliases": [],
+        "reason": "Scissors is a familiar noun, and the definition accurately describes the hand tool. Its plural form is still a noun, matching X’s part of speech; it is distinct from knife.",
+        "verdict": "pass"
+      },
+      "category": "食器",
+      "clarity": "Clear and easily distinguished.",
+      "concreteness": "High; a tangible object.",
+      "definition": "Scissors are a cutting tool made of two pivoted blades with handles.",
+      "dxy": 0.5261562466621399,
+      "eligible": false,
+      "excluded_reasons": [
+        "X_ineligible"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "Very familiar in everyday life.",
+      "generation_rank": 17,
+      "id": "c20-06-y-17",
+      "name": "Scissors",
+      "pair_id": "c20-06-17",
+      "pos": "noun",
+      "rank": null,
+      "token_diff": 1,
+      "x_id": "c20-06",
+      "x_tokens": 1,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Low; clearly refers to cookware.",
+      "audit": {
+        "id": "c20-06-y-18",
+        "missing_aliases": [],
+        "reason": "Saucepan is a familiar noun, and the definition clearly and accurately describes the cookware. It is distinct from knife and has the same part of speech as X.",
+        "verdict": "pass"
+      },
+      "category": "食器",
+      "clarity": "Clear and easily distinguished.",
+      "concreteness": "High; a tangible object.",
+      "definition": "A saucepan is a deep cooking pan with a long handle, used for heating food or liquid.",
+      "dxy": 0.5825796127319336,
+      "eligible": false,
+      "excluded_reasons": [
+        "X_ineligible",
+        "token_difference"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "Very familiar in everyday life.",
+      "generation_rank": 18,
+      "id": "c20-06-y-18",
+      "name": "Saucepan",
+      "pair_id": "c20-06-18",
+      "pos": "noun",
+      "rank": null,
+      "token_diff": 2,
+      "x_id": "c20-06",
+      "x_tokens": 1,
+      "y_tokens": 3
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Low; the food sense is clear.",
+      "audit": {
+        "id": "c20-06-y-19",
+        "missing_aliases": [],
+        "reason": "Sandwich is a familiar noun, and the definition clearly describes the common food concept. It is distinct from knife and has the same part of speech as X.",
+        "verdict": "pass"
+      },
+      "category": "食器",
+      "clarity": "Clear and easily distinguished.",
+      "concreteness": "High; a tangible item of food.",
+      "definition": "A sandwich is food consisting of a filling placed between or inside pieces of bread.",
+      "dxy": 0.6812542676925659,
+      "eligible": false,
+      "excluded_reasons": [
+        "X_ineligible"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "Very familiar in everyday life.",
+      "generation_rank": 19,
+      "id": "c20-06-y-19",
+      "name": "Sandwich",
+      "pair_id": "c20-06-19",
+      "pos": "noun",
+      "rank": null,
+      "token_diff": 1,
+      "x_id": "c20-06",
+      "x_tokens": 1,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [
+        "dinner table"
+      ],
+      "ambiguity": "Low; its purpose is explicit.",
+      "audit": {
+        "id": "c20-06-y-20",
+        "missing_aliases": [],
+        "reason": "Dining table is a familiar noun, and the definition clearly describes its purpose. The listed alias is appropriate; it is distinct from knife and has the same part of speech as X.",
+        "verdict": "pass"
+      },
+      "category": "食器",
+      "clarity": "Clear and easily distinguished.",
+      "concreteness": "High; a tangible object.",
+      "definition": "A dining table is a table used for serving and eating meals.",
+      "dxy": 0.3654182553291321,
+      "eligible": false,
+      "excluded_reasons": [
+        "X_ineligible",
+        "token_difference"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "Very familiar in everyday life.",
+      "generation_rank": 20,
+      "id": "c20-06-y-20",
+      "name": "Dining table",
+      "pair_id": "c20-06-20",
+      "pos": "noun",
+      "rank": null,
+      "token_diff": 2,
+      "x_id": "c20-06",
+      "x_tokens": 1,
+      "y_tokens": 3
+    }
+  ]
+}
