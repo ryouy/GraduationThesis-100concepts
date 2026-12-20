@@ -1,0 +1,691 @@
+{
+  "models": {
+    "api": {
+      "model": "gpt-6-luna",
+      "reasoning_effort": "medium",
+      "temperature": null
+    },
+    "embedding": {
+      "id": "sentence-transformers/all-mpnet-base-v2",
+      "revision": "e8c3b32edf5434bc2275fc9bab85f82640a19130"
+    },
+    "models": {
+      "0.5B": {
+        "hidden_size": 896,
+        "id": "Qwen/Qwen2.5-0.5B-Instruct",
+        "layers": 24,
+        "revision": "7ae557604adf67be50417f59c2c2f167def9a775"
+      },
+      "1.5B": {
+        "id": "Qwen/Qwen2.5-1.5B-Instruct",
+        "revision": null
+      },
+      "3B": {
+        "id": "Qwen/Qwen2.5-3B-Instruct",
+        "revision": null
+      },
+      "7B": {
+        "id": "Qwen/Qwen2.5-7B-Instruct",
+        "revision": null
+      }
+    },
+    "primary": "0.5B"
+  },
+  "x": {
+    "aliases": [
+      "microwave"
+    ],
+    "ambiguity": "Low; commonly refers to the kitchen appliance.",
+    "audit": {
+      "id": "c16-10",
+      "missing_aliases": [],
+      "reason": "The definition is clear and accurate, “microwave” is a standard shortened alternate name, and the noun part of speech is correct.",
+      "verdict": "pass"
+    },
+    "category": "電子機器",
+    "clarity": "Clear and widely understood.",
+    "concreteness": "A concrete household appliance.",
+    "definition": "A microwave oven is an electronic appliance that heats food using microwaves.",
+    "excluded_reasons": [],
+    "familiarity": "Familiar to most people.",
+    "generation_rank": 10,
+    "id": "c16-10",
+    "name": "microwave oven",
+    "pos": "noun"
+  },
+  "y_candidates": [
+    {
+      "aliases": [
+        "bread toaster"
+      ],
+      "ambiguity": "Low; commonly refers to a bread-toasting appliance.",
+      "audit": {
+        "id": "c16-10-y-01",
+        "missing_aliases": [
+          "bread toaster"
+        ],
+        "reason": "The definition is clear and accurate, and the familiar appliance is a noun. It is not a synonym, alias, direct hypernym, or direct hyponym of the reference concept.",
+        "verdict": "pass"
+      },
+      "category": "電子機器",
+      "clarity": "Clear and widely understood.",
+      "concreteness": "A tangible kitchen appliance.",
+      "definition": "A toaster is an appliance that browns slices of bread using heat.",
+      "dxy": 0.41876477003097534,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Familiar to most people.",
+      "generation_rank": 1,
+      "id": "c16-10-y-01",
+      "name": "toaster",
+      "pair_id": "c16-10-01",
+      "pos": "noun",
+      "rank": 16,
+      "token_diff": 1,
+      "x_id": "c16-10",
+      "x_tokens": 3,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [
+        "fridge",
+        "icebox"
+      ],
+      "ambiguity": "Low; commonly refers to a household cooling appliance.",
+      "audit": {
+        "id": "c16-10-y-02",
+        "missing_aliases": [
+          "icebox"
+        ],
+        "reason": "The definition is clear and accurate, and the familiar appliance is a noun. It is not a synonym, alias, direct hypernym, or direct hyponym of the reference concept.",
+        "verdict": "pass"
+      },
+      "category": "電子機器",
+      "clarity": "Clear and widely understood.",
+      "concreteness": "A large, tangible household appliance.",
+      "definition": "A refrigerator is an appliance that keeps food cool.",
+      "dxy": 0.49195897579193115,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Familiar to most people.",
+      "generation_rank": 2,
+      "id": "c16-10-y-02",
+      "name": "refrigerator",
+      "pair_id": "c16-10-02",
+      "pos": "noun",
+      "rank": 6,
+      "token_diff": 0,
+      "x_id": "c16-10",
+      "x_tokens": 3,
+      "y_tokens": 3
+    },
+    {
+      "aliases": [
+        "kettle"
+      ],
+      "ambiguity": "Low; usually refers to an appliance for boiling water.",
+      "audit": {
+        "id": "c16-10-y-03",
+        "missing_aliases": [],
+        "reason": "The definition is clear and accurate, and the familiar appliance is a noun. It is not a synonym, alias, direct hypernym, or direct hyponym of the reference concept.",
+        "verdict": "pass"
+      },
+      "category": "電子機器",
+      "clarity": "Clear and easy to understand.",
+      "concreteness": "A tangible countertop appliance.",
+      "definition": "An electric kettle is a vessel that heats water using electricity.",
+      "dxy": 0.5154023170471191,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Familiar to many people.",
+      "generation_rank": 3,
+      "id": "c16-10-y-03",
+      "name": "electric kettle",
+      "pair_id": "c16-10-03",
+      "pos": "noun",
+      "rank": 11,
+      "token_diff": 1,
+      "x_id": "c16-10",
+      "x_tokens": 3,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [
+        "liquidizer"
+      ],
+      "ambiguity": "Low; commonly refers to a kitchen appliance.",
+      "audit": {
+        "id": "c16-10-y-04",
+        "missing_aliases": [
+          "liquidizer"
+        ],
+        "reason": "The definition is clear and accurate, and the familiar appliance is a noun. It is not a synonym, alias, direct hypernym, or direct hyponym of the reference concept.",
+        "verdict": "pass"
+      },
+      "category": "電子機器",
+      "clarity": "Clear and widely understood.",
+      "concreteness": "A tangible kitchen appliance.",
+      "definition": "A blender is an appliance that mixes or purées ingredients with rotating blades.",
+      "dxy": 0.5426971912384033,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Familiar to most people.",
+      "generation_rank": 4,
+      "id": "c16-10-y-04",
+      "name": "blender",
+      "pair_id": "c16-10-04",
+      "pos": "noun",
+      "rank": 10,
+      "token_diff": 1,
+      "x_id": "c16-10",
+      "x_tokens": 3,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [
+        "dishwashing machine"
+      ],
+      "ambiguity": "Low; commonly refers to a dish-cleaning appliance.",
+      "audit": {
+        "id": "c16-10-y-05",
+        "missing_aliases": [
+          "dishwashing machine"
+        ],
+        "reason": "The definition is clear and accurate as a general description, and the familiar appliance is a noun. It is not a synonym, alias, direct hypernym, or direct hyponym of the reference concept.",
+        "verdict": "pass"
+      },
+      "category": "電子機器",
+      "clarity": "Clear and widely understood.",
+      "concreteness": "A tangible household appliance.",
+      "definition": "A dishwasher is an appliance that cleans dishes by spraying them with water.",
+      "dxy": 0.5843276977539062,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Familiar to most people.",
+      "generation_rank": 5,
+      "id": "c16-10-y-05",
+      "name": "dishwasher",
+      "pair_id": "c16-10-05",
+      "pos": "noun",
+      "rank": 7,
+      "token_diff": 1,
+      "x_id": "c16-10",
+      "x_tokens": 3,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [
+        "coffee machine"
+      ],
+      "ambiguity": "Low; commonly refers to a coffee-brewing appliance.",
+      "audit": {
+        "id": "c16-10-y-06",
+        "missing_aliases": [],
+        "reason": "The definition is clear and broadly accurate, and the familiar appliance is a noun. It is not a synonym, alias, direct hypernym, or direct hyponym of the reference concept.",
+        "verdict": "pass"
+      },
+      "category": "電子機器",
+      "clarity": "Clear and easy to understand.",
+      "concreteness": "A tangible kitchen device.",
+      "definition": "A coffee maker is a device that brews coffee from ground beans and water.",
+      "dxy": 0.5790519118309021,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Familiar to most people.",
+      "generation_rank": 6,
+      "id": "c16-10-y-06",
+      "name": "coffee maker",
+      "pair_id": "c16-10-06",
+      "pos": "noun",
+      "rank": 9,
+      "token_diff": 1,
+      "x_id": "c16-10",
+      "x_tokens": 3,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Low; commonly refers to a kitchen appliance.",
+      "audit": {
+        "id": "c16-10-y-07",
+        "missing_aliases": [],
+        "reason": "The definition is clear and accurate, and the familiar appliance is a noun. It is not a synonym, alias, direct hypernym, or direct hyponym of the reference concept.",
+        "verdict": "pass"
+      },
+      "category": "電子機器",
+      "clarity": "Clear and easy to understand.",
+      "concreteness": "A tangible countertop appliance.",
+      "definition": "A rice cooker is an appliance that cooks rice using controlled heat.",
+      "dxy": 0.4937707185745239,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Familiar to many people.",
+      "generation_rank": 7,
+      "id": "c16-10-y-07",
+      "name": "rice cooker",
+      "pair_id": "c16-10-07",
+      "pos": "noun",
+      "rank": 13,
+      "token_diff": 1,
+      "x_id": "c16-10",
+      "x_tokens": 3,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Low; commonly refers to a countertop cooking appliance.",
+      "audit": {
+        "id": "c16-10-y-08",
+        "missing_aliases": [],
+        "reason": "The definition is clear and accurate, and the familiar appliance is a noun. It is not a synonym, alias, direct hypernym, or direct hyponym of the reference concept.",
+        "verdict": "pass"
+      },
+      "category": "電子機器",
+      "clarity": "Clear and widely understood.",
+      "concreteness": "A tangible kitchen appliance.",
+      "definition": "An air fryer is an appliance that cooks food by circulating hot air.",
+      "dxy": 0.51613450050354,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": true,
+      "familiarity": "Familiar to many people.",
+      "generation_rank": 8,
+      "id": "c16-10-y-08",
+      "name": "air fryer",
+      "pair_id": "c16-10-08",
+      "pos": "noun",
+      "rank": 5,
+      "token_diff": 0,
+      "x_id": "c16-10",
+      "x_tokens": 3,
+      "y_tokens": 3
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Low; commonly refers to things eaten for nourishment.",
+      "audit": {
+        "id": "c16-10-y-09",
+        "missing_aliases": [],
+        "reason": "The definition is clear and accurate, and the familiar concept is a noun. It is not a synonym, alias, direct hypernym, or direct hyponym of the reference concept.",
+        "verdict": "pass"
+      },
+      "category": "電子機器",
+      "clarity": "Clear and widely understood.",
+      "concreteness": "Usually refers to tangible substances.",
+      "definition": "Food is any substance that people or animals eat to provide nourishment.",
+      "dxy": 0.66023188829422,
+      "eligible": false,
+      "excluded_reasons": [
+        "token_difference"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "Familiar to everyone.",
+      "generation_rank": 9,
+      "id": "c16-10-y-09",
+      "name": "food",
+      "pair_id": "c16-10-09",
+      "pos": "noun",
+      "rank": null,
+      "token_diff": 2,
+      "x_id": "c16-10",
+      "x_tokens": 3,
+      "y_tokens": 1
+    },
+    {
+      "aliases": [
+        "popped corn"
+      ],
+      "ambiguity": "Low; commonly refers to the snack made from popped corn.",
+      "audit": {
+        "id": "c16-10-y-10",
+        "missing_aliases": [
+          "popped corn"
+        ],
+        "reason": "The definition describes the corn and its characteristic popping when heated; the familiar food name is a noun. It is not a synonym, alias, direct hypernym, or direct hyponym of the reference concept.",
+        "verdict": "pass"
+      },
+      "category": "電子機器",
+      "clarity": "Clear and widely understood.",
+      "concreteness": "A tangible food.",
+      "definition": "Popcorn is a type of corn whose kernels expand and burst when heated.",
+      "dxy": 0.648173451423645,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": true,
+      "familiarity": "Familiar to most people.",
+      "generation_rank": 10,
+      "id": "c16-10-y-10",
+      "name": "popcorn",
+      "pair_id": "c16-10-10",
+      "pos": "noun",
+      "rank": 3,
+      "token_diff": 1,
+      "x_id": "c16-10",
+      "x_tokens": 3,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [
+        "plate"
+      ],
+      "ambiguity": "Low; commonly refers to a large plate for meals.",
+      "audit": {
+        "id": "c16-10-y-11",
+        "missing_aliases": [
+          "plate"
+        ],
+        "reason": "The definition is clear and accurate, and the familiar object is a noun. It is not a synonym, alias, direct hypernym, or direct hyponym of the reference concept.",
+        "verdict": "pass"
+      },
+      "category": "電子機器",
+      "clarity": "Clear and easy to understand.",
+      "concreteness": "A tangible household object.",
+      "definition": "A dinner plate is a flat dish used for serving a main meal.",
+      "dxy": 0.5930968523025513,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": true,
+      "familiarity": "Familiar to most people.",
+      "generation_rank": 11,
+      "id": "c16-10-y-11",
+      "name": "dinner plate",
+      "pair_id": "c16-10-11",
+      "pos": "noun",
+      "rank": 4,
+      "token_diff": 0,
+      "x_id": "c16-10",
+      "x_tokens": 3,
+      "y_tokens": 3
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Low; commonly refers to a place for preparing food.",
+      "audit": {
+        "id": "c16-10-y-12",
+        "missing_aliases": [],
+        "reason": "The definition is clear and accurate, and the familiar place is a noun. It is not a synonym, alias, direct hypernym, or direct hyponym of the reference concept.",
+        "verdict": "pass"
+      },
+      "category": "電子機器",
+      "clarity": "Clear and widely understood.",
+      "concreteness": "A physical room or area.",
+      "definition": "A kitchen is a room or area where food is prepared and cooked.",
+      "dxy": 0.4858616590499878,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Familiar to everyone.",
+      "generation_rank": 12,
+      "id": "c16-10-y-12",
+      "name": "kitchen",
+      "pair_id": "c16-10-12",
+      "pos": "noun",
+      "rank": 14,
+      "token_diff": 1,
+      "x_id": "c16-10",
+      "x_tokens": 3,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [
+        "electric power"
+      ],
+      "ambiguity": "Low; commonly refers to electrical energy.",
+      "audit": {
+        "id": "c16-10-y-13",
+        "missing_aliases": [
+          "electric power"
+        ],
+        "reason": "The definition is accurate and clear, and the familiar abstract concept is a noun. It is not a synonym, alias, direct hypernym, or direct hyponym of the reference concept.",
+        "verdict": "pass"
+      },
+      "category": "電子機器",
+      "clarity": "Clear, though the scientific concept is abstract.",
+      "concreteness": "An invisible physical phenomenon.",
+      "definition": "Electricity is a form of energy associated with the movement of electric charge.",
+      "dxy": 0.6669699549674988,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": true,
+      "familiarity": "Familiar to most people.",
+      "generation_rank": 13,
+      "id": "c16-10-y-13",
+      "name": "electricity",
+      "pair_id": "c16-10-13",
+      "pos": "noun",
+      "rank": 2,
+      "token_diff": 1,
+      "x_id": "c16-10",
+      "x_tokens": 3,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [
+        "radiofrequency wave"
+      ],
+      "ambiguity": "Low; refers to a type of electromagnetic wave.",
+      "audit": {
+        "id": "c16-10-y-14",
+        "missing_aliases": [],
+        "reason": "The definition is clear and broadly accurate, and the familiar scientific term is a noun. It is not a synonym, alias, direct hypernym, or direct hyponym of the reference concept.",
+        "verdict": "pass"
+      },
+      "category": "電子機器",
+      "clarity": "Clear with basic scientific knowledge.",
+      "concreteness": "An invisible physical phenomenon.",
+      "definition": "A radio wave is an electromagnetic wave used to transmit signals through space.",
+      "dxy": 0.5797063112258911,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "The term is familiar to many people.",
+      "generation_rank": 14,
+      "id": "c16-10-y-14",
+      "name": "radio wave",
+      "pair_id": "c16-10-14",
+      "pos": "noun",
+      "rank": 8,
+      "token_diff": 1,
+      "x_id": "c16-10",
+      "x_tokens": 3,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Low; refers to a specific electronic component.",
+      "audit": {
+        "id": "c16-10-y-15",
+        "missing_aliases": [],
+        "reason": "The definition is clear and accurate, and the term is a noun, but a magnetron is a specialized component unfamiliar to many general readers. It is not a synonym, alias, direct hypernym, or direct hyponym of the reference concept.",
+        "verdict": "uncertain"
+      },
+      "category": "電子機器",
+      "clarity": "Clear with basic electronics knowledge.",
+      "concreteness": "A tangible electronic component.",
+      "definition": "A magnetron is a vacuum tube that generates microwave-frequency electromagnetic energy.",
+      "dxy": 0.49229079484939575,
+      "eligible": false,
+      "excluded_reasons": [
+        "concept_audit_uncertain"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "Unfamiliar to many people.",
+      "generation_rank": 15,
+      "id": "c16-10-y-15",
+      "name": "magnetron",
+      "pair_id": "c16-10-15",
+      "pos": "noun",
+      "rank": null,
+      "token_diff": 0,
+      "x_id": "c16-10",
+      "x_tokens": 3,
+      "y_tokens": 3
+    },
+    {
+      "aliases": [
+        "temperature gauge"
+      ],
+      "ambiguity": "Low; commonly refers to a temperature-measuring instrument.",
+      "audit": {
+        "id": "c16-10-y-16",
+        "missing_aliases": [
+          "temperature gauge"
+        ],
+        "reason": "The definition is clear and accurate, and the familiar instrument is a noun. It is not a synonym, alias, direct hypernym, or direct hyponym of the reference concept.",
+        "verdict": "pass"
+      },
+      "category": "電子機器",
+      "clarity": "Clear and widely understood.",
+      "concreteness": "A tangible instrument.",
+      "definition": "A thermometer is an instrument that measures temperature.",
+      "dxy": 0.6226403713226318,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": true,
+      "familiarity": "Familiar to most people.",
+      "generation_rank": 16,
+      "id": "c16-10-y-16",
+      "name": "thermometer",
+      "pair_id": "c16-10-16",
+      "pos": "noun",
+      "rank": 1,
+      "token_diff": 0,
+      "x_id": "c16-10",
+      "x_tokens": 3,
+      "y_tokens": 3
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Moderate; it can refer to a device or a person who keeps time.",
+      "audit": {
+        "id": "c16-10-y-17",
+        "missing_aliases": [],
+        "reason": "The definition clearly specifies the device sense of this familiar noun and is accurate. It is not a synonym, alias, direct hypernym, or direct hyponym of the reference concept.",
+        "verdict": "pass"
+      },
+      "category": "電子機器",
+      "clarity": "Clear in the context of household devices.",
+      "concreteness": "Often a tangible device.",
+      "definition": "A timer is a device that measures a set period of time.",
+      "dxy": 0.6860323548316956,
+      "eligible": false,
+      "excluded_reasons": [
+        "token_difference"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "Familiar to most people.",
+      "generation_rank": 17,
+      "id": "c16-10-y-17",
+      "name": "timer",
+      "pair_id": "c16-10-17",
+      "pos": "noun",
+      "rank": null,
+      "token_diff": 2,
+      "x_id": "c16-10",
+      "x_tokens": 3,
+      "y_tokens": 1
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Moderate; it can also refer informally to hot conditions.",
+      "audit": {
+        "id": "c16-10-y-18",
+        "missing_aliases": [],
+        "reason": "The definition gives the standard scientific meaning of this familiar noun; its other everyday sense does not make the definition unclear. It is not a synonym, alias, direct hypernym, or direct hyponym of the reference concept.",
+        "verdict": "pass"
+      },
+      "category": "電子機器",
+      "clarity": "Clear, though the scientific meaning is abstract.",
+      "concreteness": "An invisible physical process or form of energy.",
+      "definition": "Heat is energy transferred between objects because of a temperature difference.",
+      "dxy": 0.5678378343582153,
+      "eligible": false,
+      "excluded_reasons": [
+        "token_difference"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "Familiar to everyone.",
+      "generation_rank": 18,
+      "id": "c16-10-y-18",
+      "name": "heat",
+      "pair_id": "c16-10-18",
+      "pos": "noun",
+      "rank": null,
+      "token_diff": 2,
+      "x_id": "c16-10",
+      "x_tokens": 3,
+      "y_tokens": 1
+    },
+    {
+      "aliases": [
+        "cooktop"
+      ],
+      "ambiguity": "Low; commonly refers to the cooking surface of a stove.",
+      "audit": {
+        "id": "c16-10-y-19",
+        "missing_aliases": [],
+        "reason": "The definition is clear and accurate, and the familiar fixture is a noun. It is not a synonym, alias, direct hypernym, or direct hyponym of the reference concept.",
+        "verdict": "pass"
+      },
+      "category": "電子機器",
+      "clarity": "Clear and widely understood.",
+      "concreteness": "A tangible kitchen fixture.",
+      "definition": "A stovetop is the upper surface of a stove where pots and pans are heated.",
+      "dxy": 0.514480471611023,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Familiar to most people.",
+      "generation_rank": 19,
+      "id": "c16-10-y-19",
+      "name": "stovetop",
+      "pair_id": "c16-10-19",
+      "pos": "noun",
+      "rank": 12,
+      "token_diff": 1,
+      "x_id": "c16-10",
+      "x_tokens": 3,
+      "y_tokens": 4
+    },
+    {
+      "aliases": [
+        "cookery"
+      ],
+      "ambiguity": "Low; commonly refers to preparing food with heat.",
+      "audit": {
+        "id": "c16-10-y-20",
+        "missing_aliases": [
+          "cookery"
+        ],
+        "reason": "The definition is clear and accurate, and the familiar activity is expressed as a noun. It is not a synonym, alias, direct hypernym, or direct hyponym of the reference concept.",
+        "verdict": "pass"
+      },
+      "category": "電子機器",
+      "clarity": "Clear and widely understood.",
+      "concreteness": "An everyday activity.",
+      "definition": "Cooking is the preparation of food by applying heat.",
+      "dxy": 0.43770647048950195,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Familiar to everyone.",
+      "generation_rank": 20,
+      "id": "c16-10-y-20",
+      "name": "cooking",
+      "pair_id": "c16-10-20",
+      "pos": "noun",
+      "rank": 15,
+      "token_diff": 1,
+      "x_id": "c16-10",
+      "x_tokens": 3,
+      "y_tokens": 2
+    }
+  ]
+}

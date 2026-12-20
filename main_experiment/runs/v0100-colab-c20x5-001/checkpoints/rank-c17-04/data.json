@@ -1,0 +1,723 @@
+{
+  "models": {
+    "api": {
+      "model": "gpt-6-luna",
+      "reasoning_effort": "medium",
+      "temperature": null
+    },
+    "embedding": {
+      "id": "sentence-transformers/all-mpnet-base-v2",
+      "revision": "e8c3b32edf5434bc2275fc9bab85f82640a19130"
+    },
+    "models": {
+      "0.5B": {
+        "hidden_size": 896,
+        "id": "Qwen/Qwen2.5-0.5B-Instruct",
+        "layers": 24,
+        "revision": "7ae557604adf67be50417f59c2c2f167def9a775"
+      },
+      "1.5B": {
+        "id": "Qwen/Qwen2.5-1.5B-Instruct",
+        "revision": null
+      },
+      "3B": {
+        "id": "Qwen/Qwen2.5-3B-Instruct",
+        "revision": null
+      },
+      "7B": {
+        "id": "Qwen/Qwen2.5-7B-Instruct",
+        "revision": null
+      }
+    },
+    "primary": "0.5B"
+  },
+  "x": {
+    "aliases": [
+      "dale",
+      "vale"
+    ],
+    "ambiguity": "Low; usually refers to low land between higher areas.",
+    "audit": {
+      "id": "c17-04",
+      "missing_aliases": [
+        "vale"
+      ],
+      "reason": "The definition is clear, but valleys need not be between hills or mountains, and a river is not required. “Dale” is an established alternate name. X is null, so comparison to X does not apply.",
+      "verdict": "uncertain"
+    },
+    "category": "自然地形",
+    "clarity": "Clear and easy to recognize.",
+    "concreteness": "Very high; a visible physical feature.",
+    "definition": "A valley is a low area of land between hills or mountains, often with a river running through it.",
+    "excluded_reasons": [
+      "concept_audit_uncertain"
+    ],
+    "familiarity": "Very familiar.",
+    "generation_rank": 4,
+    "id": "c17-04",
+    "name": "valley",
+    "pos": "noun"
+  },
+  "y_candidates": [
+    {
+      "aliases": [
+        "tableland"
+      ],
+      "ambiguity": "Low; a raised, level landform.",
+      "audit": {
+        "id": "c17-04-y-01",
+        "missing_aliases": [],
+        "reason": "Clear, accurate definition of a familiar noun. It is not a synonym, alias, or direct hypernym or hyponym of valley.",
+        "verdict": "pass"
+      },
+      "category": "自然地形",
+      "clarity": "Clear and easy to recognize.",
+      "concreteness": "Very high; a visible landform.",
+      "definition": "A plateau is a broad area of high, mostly level land.",
+      "dxy": 0.43702471256256104,
+      "eligible": false,
+      "excluded_reasons": [
+        "X_ineligible"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "Familiar.",
+      "generation_rank": 1,
+      "id": "c17-04-y-01",
+      "name": "plateau",
+      "pair_id": "c17-04-01",
+      "pos": "noun",
+      "rank": null,
+      "token_diff": 0,
+      "x_id": "c17-04",
+      "x_tokens": 2,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [
+        "flatland"
+      ],
+      "ambiguity": "Low; a broad, level area of land.",
+      "audit": {
+        "id": "c17-04-y-02",
+        "missing_aliases": [],
+        "reason": "Clear, accurate definition of a familiar noun. It is not a synonym, alias, or direct hypernym or hyponym of valley.",
+        "verdict": "pass"
+      },
+      "category": "自然地形",
+      "clarity": "Clear and easy to recognize.",
+      "concreteness": "Very high; a visible landform.",
+      "definition": "A plain is a large area of mostly level land.",
+      "dxy": 0.45362621545791626,
+      "eligible": false,
+      "excluded_reasons": [
+        "X_ineligible"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "Very familiar.",
+      "generation_rank": 2,
+      "id": "c17-04-y-02",
+      "name": "plain",
+      "pair_id": "c17-04-02",
+      "pos": "noun",
+      "rank": null,
+      "token_diff": 1,
+      "x_id": "c17-04",
+      "x_tokens": 2,
+      "y_tokens": 1
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Medium; the word has several common meanings.",
+      "audit": {
+        "id": "c17-04-y-03",
+        "missing_aliases": [],
+        "reason": "The definition clearly gives the geographic sense of basin despite the word's other common meanings. It is not a synonym, alias, or direct hypernym or hyponym of valley.",
+        "verdict": "pass"
+      },
+      "category": "自然地形",
+      "clarity": "Clear in a geographic context.",
+      "concreteness": "High; a visible landform or container.",
+      "definition": "A basin is a large area of land whose surface slopes toward a lower center.",
+      "dxy": 0.33992868661880493,
+      "eligible": false,
+      "excluded_reasons": [
+        "X_ineligible"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "Very familiar.",
+      "generation_rank": 3,
+      "id": "c17-04-y-03",
+      "name": "basin",
+      "pair_id": "c17-04-03",
+      "pos": "noun",
+      "rank": null,
+      "token_diff": 0,
+      "x_id": "c17-04",
+      "x_tokens": 2,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [
+        "knoll"
+      ],
+      "ambiguity": "Low; a small raised landform.",
+      "audit": {
+        "id": "c17-04-y-04",
+        "missing_aliases": [
+          "knoll"
+        ],
+        "reason": "Clear, familiar noun definition; the comparison with a mountain is a useful general distinction. A hill is not a direct hypernym or hyponym of valley.",
+        "verdict": "pass"
+      },
+      "category": "自然地形",
+      "clarity": "Clear and easy to recognize.",
+      "concreteness": "Very high; a visible landform.",
+      "definition": "A hill is a naturally raised area of land that is lower than a mountain.",
+      "dxy": 0.3714808225631714,
+      "eligible": false,
+      "excluded_reasons": [
+        "X_ineligible"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "Very familiar.",
+      "generation_rank": 4,
+      "id": "c17-04-y-04",
+      "name": "hill",
+      "pair_id": "c17-04-04",
+      "pos": "noun",
+      "rank": null,
+      "token_diff": 1,
+      "x_id": "c17-04",
+      "x_tokens": 2,
+      "y_tokens": 1
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Low; a prominent high landform.",
+      "audit": {
+        "id": "c17-04-y-05",
+        "missing_aliases": [],
+        "reason": "Clear, accurate definition of a familiar noun. It is not a synonym, alias, or direct hypernym or hyponym of valley.",
+        "verdict": "pass"
+      },
+      "category": "自然地形",
+      "clarity": "Clear and easy to recognize.",
+      "concreteness": "Very high; a visible landform.",
+      "definition": "A mountain is a high, steep area of land that rises above its surroundings.",
+      "dxy": 0.40058571100234985,
+      "eligible": false,
+      "excluded_reasons": [
+        "X_ineligible"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "Very familiar.",
+      "generation_rank": 5,
+      "id": "c17-04-y-05",
+      "name": "mountain",
+      "pair_id": "c17-04-05",
+      "pos": "noun",
+      "rank": null,
+      "token_diff": 0,
+      "x_id": "c17-04",
+      "x_tokens": 2,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [
+        "crest"
+      ],
+      "ambiguity": "Low; a narrow raised landform.",
+      "audit": {
+        "id": "c17-04-y-06",
+        "missing_aliases": [
+          "crest"
+        ],
+        "reason": "Clear, accurate definition of a familiar noun. It is not a synonym, alias, or direct hypernym or hyponym of valley.",
+        "verdict": "pass"
+      },
+      "category": "自然地形",
+      "clarity": "Clear and easy to recognize.",
+      "concreteness": "Very high; a visible landform.",
+      "definition": "A ridge is a long, narrow area of raised land.",
+      "dxy": 0.4853750467300415,
+      "eligible": false,
+      "excluded_reasons": [
+        "X_ineligible"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "Familiar.",
+      "generation_rank": 6,
+      "id": "c17-04-y-06",
+      "name": "ridge",
+      "pair_id": "c17-04-06",
+      "pos": "noun",
+      "rank": null,
+      "token_diff": 1,
+      "x_id": "c17-04",
+      "x_tokens": 2,
+      "y_tokens": 1
+    },
+    {
+      "aliases": [
+        "precipice"
+      ],
+      "ambiguity": "Low; a steep face of land.",
+      "audit": {
+        "id": "c17-04-y-07",
+        "missing_aliases": [
+          "precipice"
+        ],
+        "reason": "Clear, accurate definition of a familiar noun. It is not a synonym, alias, or direct hypernym or hyponym of valley.",
+        "verdict": "pass"
+      },
+      "category": "自然地形",
+      "clarity": "Clear and easy to recognize.",
+      "concreteness": "Very high; a visible landform.",
+      "definition": "A cliff is a high, steep face of rock or earth.",
+      "dxy": 0.5096508860588074,
+      "eligible": false,
+      "excluded_reasons": [
+        "X_ineligible"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "Very familiar.",
+      "generation_rank": 7,
+      "id": "c17-04-y-07",
+      "name": "cliff",
+      "pair_id": "c17-04-07",
+      "pos": "noun",
+      "rank": null,
+      "token_diff": 0,
+      "x_id": "c17-04",
+      "x_tokens": 2,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [
+        "isle"
+      ],
+      "ambiguity": "Low; land enclosed by water.",
+      "audit": {
+        "id": "c17-04-y-08",
+        "missing_aliases": [
+          "isle"
+        ],
+        "reason": "Clear, accurate definition of a familiar noun. It is not a synonym, alias, or direct hypernym or hyponym of valley.",
+        "verdict": "pass"
+      },
+      "category": "自然地形",
+      "clarity": "Clear and easy to recognize.",
+      "concreteness": "Very high; a visible landform.",
+      "definition": "An island is an area of land surrounded by water.",
+      "dxy": 0.5517594814300537,
+      "eligible": false,
+      "excluded_reasons": [
+        "X_ineligible"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "Very familiar.",
+      "generation_rank": 8,
+      "id": "c17-04-y-08",
+      "name": "island",
+      "pair_id": "c17-04-08",
+      "pos": "noun",
+      "rank": null,
+      "token_diff": 0,
+      "x_id": "c17-04",
+      "x_tokens": 2,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Low; land partly enclosed by water.",
+      "audit": {
+        "id": "c17-04-y-09",
+        "missing_aliases": [],
+        "reason": "Clear, accurate definition of a familiar noun. It is not a synonym, alias, or direct hypernym or hyponym of valley.",
+        "verdict": "pass"
+      },
+      "category": "自然地形",
+      "clarity": "Clear and easy to recognize.",
+      "concreteness": "Very high; a visible landform.",
+      "definition": "A peninsula is an area of land surrounded by water on most sides and joined to a larger land area.",
+      "dxy": 0.5093967914581299,
+      "eligible": false,
+      "excluded_reasons": [
+        "X_ineligible"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "Familiar.",
+      "generation_rank": 9,
+      "id": "c17-04-y-09",
+      "name": "peninsula",
+      "pair_id": "c17-04-09",
+      "pos": "noun",
+      "rank": null,
+      "token_diff": 0,
+      "x_id": "c17-04",
+      "x_tokens": 2,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Low; a very dry region.",
+      "audit": {
+        "id": "c17-04-y-10",
+        "missing_aliases": [],
+        "reason": "Clear and accurate general definition of a familiar noun. It is not a synonym, alias, or direct hypernym or hyponym of valley.",
+        "verdict": "pass"
+      },
+      "category": "自然地形",
+      "clarity": "Clear and easy to recognize.",
+      "concreteness": "Very high; a visible landscape.",
+      "definition": "A desert is a dry region that receives very little rain.",
+      "dxy": 0.5825846195220947,
+      "eligible": false,
+      "excluded_reasons": [
+        "X_ineligible"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "Very familiar.",
+      "generation_rank": 10,
+      "id": "c17-04-y-10",
+      "name": "desert",
+      "pair_id": "c17-04-10",
+      "pos": "noun",
+      "rank": null,
+      "token_diff": 0,
+      "x_id": "c17-04",
+      "x_tokens": 2,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [
+        "woods"
+      ],
+      "ambiguity": "Low; a tree-covered area.",
+      "audit": {
+        "id": "c17-04-y-11",
+        "missing_aliases": [
+          "woods"
+        ],
+        "reason": "Clear, accurate definition of a familiar noun. It is not a synonym, alias, or direct hypernym or hyponym of valley.",
+        "verdict": "pass"
+      },
+      "category": "自然地形",
+      "clarity": "Clear and easy to recognize.",
+      "concreteness": "Very high; a visible landscape.",
+      "definition": "A forest is a large area of land covered mainly with trees.",
+      "dxy": 0.6249991059303284,
+      "eligible": false,
+      "excluded_reasons": [
+        "X_ineligible"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "Very familiar.",
+      "generation_rank": 11,
+      "id": "c17-04-y-11",
+      "name": "forest",
+      "pair_id": "c17-04-11",
+      "pos": "noun",
+      "rank": null,
+      "token_diff": 1,
+      "x_id": "c17-04",
+      "x_tokens": 2,
+      "y_tokens": 1
+    },
+    {
+      "aliases": [
+        "watercourse"
+      ],
+      "ambiguity": "Low; a flowing natural body of water.",
+      "audit": {
+        "id": "c17-04-y-12",
+        "missing_aliases": [
+          "watercourse"
+        ],
+        "reason": "Clear, accurate general definition of a familiar noun. It is not a synonym, alias, or direct hypernym or hyponym of valley.",
+        "verdict": "pass"
+      },
+      "category": "自然地形",
+      "clarity": "Clear and easy to recognize.",
+      "concreteness": "Very high; a visible natural feature.",
+      "definition": "A river is a large natural stream of water that flows across land.",
+      "dxy": 0.42933189868927,
+      "eligible": false,
+      "excluded_reasons": [
+        "X_ineligible"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "Very familiar.",
+      "generation_rank": 12,
+      "id": "c17-04-y-12",
+      "name": "river",
+      "pair_id": "c17-04-12",
+      "pos": "noun",
+      "rank": null,
+      "token_diff": 1,
+      "x_id": "c17-04",
+      "x_tokens": 2,
+      "y_tokens": 1
+    },
+    {
+      "aliases": [
+        "loch"
+      ],
+      "ambiguity": "Low; inland water surrounded by land.",
+      "audit": {
+        "id": "c17-04-y-13",
+        "missing_aliases": [
+          "loch"
+        ],
+        "reason": "Clear, accurate definition of a familiar noun. It is not a synonym, alias, or direct hypernym or hyponym of valley.",
+        "verdict": "pass"
+      },
+      "category": "自然地形",
+      "clarity": "Clear and easy to recognize.",
+      "concreteness": "Very high; a visible natural feature.",
+      "definition": "A lake is a large body of water surrounded by land.",
+      "dxy": 0.6234809160232544,
+      "eligible": false,
+      "excluded_reasons": [
+        "X_ineligible"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "Very familiar.",
+      "generation_rank": 13,
+      "id": "c17-04-y-13",
+      "name": "lake",
+      "pair_id": "c17-04-13",
+      "pos": "noun",
+      "rank": null,
+      "token_diff": 1,
+      "x_id": "c17-04",
+      "x_tokens": 2,
+      "y_tokens": 1
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Low; a moving mass of ice.",
+      "audit": {
+        "id": "c17-04-y-14",
+        "missing_aliases": [],
+        "reason": "Clear, accurate definition of a familiar noun. It is not a synonym, alias, or direct hypernym or hyponym of valley.",
+        "verdict": "pass"
+      },
+      "category": "自然地形",
+      "clarity": "Clear and easy to recognize.",
+      "concreteness": "Very high; a visible natural feature.",
+      "definition": "A glacier is a large mass of ice that moves slowly over land.",
+      "dxy": 0.6001991033554077,
+      "eligible": false,
+      "excluded_reasons": [
+        "X_ineligible"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "Familiar.",
+      "generation_rank": 14,
+      "id": "c17-04-y-14",
+      "name": "glacier",
+      "pair_id": "c17-04-14",
+      "pos": "noun",
+      "rank": null,
+      "token_diff": 0,
+      "x_id": "c17-04",
+      "x_tokens": 2,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Low; a landform that can release volcanic material.",
+      "audit": {
+        "id": "c17-04-y-15",
+        "missing_aliases": [],
+        "reason": "The definition gives a recognized sense of volcano as an opening through which volcanic material can escape. It is not a synonym, alias, or direct hypernym or hyponym of valley.",
+        "verdict": "pass"
+      },
+      "category": "自然地形",
+      "clarity": "Clear and easy to recognize.",
+      "concreteness": "Very high; a visible landform.",
+      "definition": "A volcano is an opening in Earth's crust through which lava, ash, and gases can escape.",
+      "dxy": 0.5992143154144287,
+      "eligible": false,
+      "excluded_reasons": [
+        "X_ineligible"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "Very familiar.",
+      "generation_rank": 15,
+      "id": "c17-04-y-15",
+      "name": "volcano",
+      "pair_id": "c17-04-15",
+      "pos": "noun",
+      "rank": null,
+      "token_diff": 0,
+      "x_id": "c17-04",
+      "x_tokens": 2,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Low; an open grassy area.",
+      "audit": {
+        "id": "c17-04-y-16",
+        "missing_aliases": [],
+        "reason": "Clear and accurate definition of a familiar noun; wildflowers are appropriately presented as common rather than required. It is not a synonym, alias, or direct hypernym or hyponym of valley.",
+        "verdict": "pass"
+      },
+      "category": "自然地形",
+      "clarity": "Clear and easy to recognize.",
+      "concreteness": "Very high; a visible landscape.",
+      "definition": "A meadow is an open area of grassland, often filled with wildflowers.",
+      "dxy": 0.5245233774185181,
+      "eligible": false,
+      "excluded_reasons": [
+        "X_ineligible"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "Familiar.",
+      "generation_rank": 16,
+      "id": "c17-04-y-16",
+      "name": "meadow",
+      "pair_id": "c17-04-16",
+      "pos": "noun",
+      "rank": null,
+      "token_diff": 0,
+      "x_id": "c17-04",
+      "x_tokens": 2,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [
+        "cavern"
+      ],
+      "ambiguity": "Low; a natural underground hollow.",
+      "audit": {
+        "id": "c17-04-y-17",
+        "missing_aliases": [
+          "cavern"
+        ],
+        "reason": "Clear, accurate definition of a familiar noun. It is not a synonym, alias, or direct hypernym or hyponym of valley.",
+        "verdict": "pass"
+      },
+      "category": "自然地形",
+      "clarity": "Clear and easy to recognize.",
+      "concreteness": "Very high; a physical place.",
+      "definition": "A cave is a hollow space in rock or underground that is large enough to enter.",
+      "dxy": 0.5549445748329163,
+      "eligible": false,
+      "excluded_reasons": [
+        "X_ineligible"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "Very familiar.",
+      "generation_rank": 17,
+      "id": "c17-04-y-17",
+      "name": "cave",
+      "pair_id": "c17-04-17",
+      "pos": "noun",
+      "rank": null,
+      "token_diff": 0,
+      "x_id": "c17-04",
+      "x_tokens": 2,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Low; a structure that crosses an obstacle.",
+      "audit": {
+        "id": "c17-04-y-18",
+        "missing_aliases": [],
+        "reason": "Clear, accurate definition of a familiar noun. It is not a synonym, alias, or direct hypernym or hyponym of valley.",
+        "verdict": "pass"
+      },
+      "category": "自然地形",
+      "clarity": "Clear and easy to recognize.",
+      "concreteness": "Very high; a visible structure.",
+      "definition": "A bridge is a structure built to carry people or vehicles across an obstacle.",
+      "dxy": 0.7811335921287537,
+      "eligible": false,
+      "excluded_reasons": [
+        "X_ineligible"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "Very familiar.",
+      "generation_rank": 18,
+      "id": "c17-04-y-18",
+      "name": "bridge",
+      "pair_id": "c17-04-18",
+      "pos": "noun",
+      "rank": null,
+      "token_diff": 1,
+      "x_id": "c17-04",
+      "x_tokens": 2,
+      "y_tokens": 1
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Low; a small rural community.",
+      "audit": {
+        "id": "c17-04-y-19",
+        "missing_aliases": [],
+        "reason": "Clear, accurate definition of a familiar noun. It is not a synonym, alias, or direct hypernym or hyponym of valley.",
+        "verdict": "pass"
+      },
+      "category": "自然地形",
+      "clarity": "Clear and easy to recognize.",
+      "concreteness": "High; a recognizable settlement.",
+      "definition": "A village is a small settlement in the countryside.",
+      "dxy": 0.6004632711410522,
+      "eligible": false,
+      "excluded_reasons": [
+        "X_ineligible"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "Very familiar.",
+      "generation_rank": 19,
+      "id": "c17-04-y-19",
+      "name": "village",
+      "pair_id": "c17-04-19",
+      "pos": "noun",
+      "rank": null,
+      "token_diff": 0,
+      "x_id": "c17-04",
+      "x_tokens": 2,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [
+        "roadway"
+      ],
+      "ambiguity": "Low; a route for travel over land.",
+      "audit": {
+        "id": "c17-04-y-20",
+        "missing_aliases": [
+          "roadway"
+        ],
+        "reason": "Clear, accurate definition of a familiar noun. It is not a synonym, alias, or direct hypernym or hyponym of valley.",
+        "verdict": "pass"
+      },
+      "category": "自然地形",
+      "clarity": "Clear and easy to recognize.",
+      "concreteness": "Very high; a visible feature.",
+      "definition": "A road is a prepared route on land for people and vehicles to travel along.",
+      "dxy": 0.6841158866882324,
+      "eligible": false,
+      "excluded_reasons": [
+        "X_ineligible"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "Very familiar.",
+      "generation_rank": 20,
+      "id": "c17-04-y-20",
+      "name": "road",
+      "pair_id": "c17-04-20",
+      "pos": "noun",
+      "rank": null,
+      "token_diff": 1,
+      "x_id": "c17-04",
+      "x_tokens": 2,
+      "y_tokens": 1
+    }
+  ]
+}
