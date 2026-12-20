@@ -1,0 +1,675 @@
+{
+  "models": {
+    "api": {
+      "model": "gpt-6-luna",
+      "reasoning_effort": "medium",
+      "temperature": null
+    },
+    "embedding": {
+      "id": "sentence-transformers/all-mpnet-base-v2",
+      "revision": "e8c3b32edf5434bc2275fc9bab85f82640a19130"
+    },
+    "models": {
+      "0.5B": {
+        "hidden_size": 896,
+        "id": "Qwen/Qwen2.5-0.5B-Instruct",
+        "layers": 24,
+        "revision": "7ae557604adf67be50417f59c2c2f167def9a775"
+      },
+      "1.5B": {
+        "id": "Qwen/Qwen2.5-1.5B-Instruct",
+        "revision": null
+      },
+      "3B": {
+        "id": "Qwen/Qwen2.5-3B-Instruct",
+        "revision": null
+      },
+      "7B": {
+        "id": "Qwen/Qwen2.5-7B-Instruct",
+        "revision": null
+      }
+    },
+    "primary": "0.5B"
+  },
+  "x": {
+    "aliases": [
+      "jelly",
+      "sea jelly"
+    ],
+    "ambiguity": "Low; clearly refers to a group of marine animals.",
+    "audit": {
+      "id": "c02-07",
+      "missing_aliases": [
+        "jelly"
+      ],
+      "reason": "The definition is clear and broadly representative of jellyfish. “Sea jelly” is already included as an alternate name.",
+      "verdict": "pass"
+    },
+    "category": "海洋動物",
+    "clarity": "Clear; its shape and tentacles are distinctive.",
+    "concreteness": "High; a visible, physical animal.",
+    "definition": "A jellyfish is a soft-bodied marine animal with a bell-shaped body and trailing tentacles.",
+    "excluded_reasons": [],
+    "familiarity": "High; widely recognized.",
+    "generation_rank": 7,
+    "id": "c02-07",
+    "name": "jellyfish",
+    "pos": "noun"
+  },
+  "y_candidates": [
+    {
+      "aliases": [],
+      "ambiguity": "Low; clearly refers to a marine animal.",
+      "audit": {
+        "id": "c02-07-y-01",
+        "missing_aliases": [],
+        "reason": "The definition is clear and accurate for a familiar marine animal. It is a noun and neither a synonym nor a direct hypernym or hyponym of jellyfish.",
+        "verdict": "pass"
+      },
+      "category": "海洋動物",
+      "clarity": "Clear; its eight arms are distinctive.",
+      "concreteness": "High; a visible, physical animal.",
+      "definition": "An octopus is a marine animal with a soft body and eight flexible arms.",
+      "dxy": 0.3474431037902832,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "High; widely recognized.",
+      "generation_rank": 1,
+      "id": "c02-07-y-01",
+      "name": "octopus",
+      "pair_id": "c02-07-01",
+      "pos": "noun",
+      "rank": 19,
+      "token_diff": 1,
+      "x_id": "c02-07",
+      "x_tokens": 3,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [
+        "calamari"
+      ],
+      "ambiguity": "Low; clearly refers to a marine animal.",
+      "audit": {
+        "id": "c02-07-y-02",
+        "missing_aliases": [
+          "calamari"
+        ],
+        "reason": "The definition gives recognizable features of a squid and is clear. It is a noun and has no direct synonym, hypernym, or hyponym relation to jellyfish.",
+        "verdict": "pass"
+      },
+      "category": "海洋動物",
+      "clarity": "Clear; its elongated body and arms are recognizable.",
+      "concreteness": "High; a visible, physical animal.",
+      "definition": "A squid is a marine animal with an elongated body, fins, and several arms.",
+      "dxy": 0.3264274597167969,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "High; commonly known.",
+      "generation_rank": 2,
+      "id": "c02-07-y-02",
+      "name": "squid",
+      "pair_id": "c02-07-02",
+      "pos": "noun",
+      "rank": 20,
+      "token_diff": 1,
+      "x_id": "c02-07",
+      "x_tokens": 3,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [
+        "anemone"
+      ],
+      "ambiguity": "Low; the full name identifies a marine animal.",
+      "audit": {
+        "id": "c02-07-y-03",
+        "missing_aliases": [
+          "anemone"
+        ],
+        "reason": "The definition is clear and broadly accurate. It is a noun and names a distinct animal, not a synonym or direct hypernym or hyponym of jellyfish.",
+        "verdict": "pass"
+      },
+      "category": "海洋動物",
+      "clarity": "Clear; its tentacled shape is distinctive.",
+      "concreteness": "High; a visible, physical animal.",
+      "definition": "A sea anemone is a stationary marine animal with a cylindrical body and a ring of tentacles.",
+      "dxy": 0.3611219525337219,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Moderate; commonly encountered in nature topics.",
+      "generation_rank": 3,
+      "id": "c02-07-y-03",
+      "name": "sea anemone",
+      "pair_id": "c02-07-03",
+      "pos": "noun",
+      "rank": 18,
+      "token_diff": 1,
+      "x_id": "c02-07",
+      "x_tokens": 3,
+      "y_tokens": 4
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Moderate; it can also refer to the material or color.",
+      "audit": {
+        "id": "c02-07-y-04",
+        "missing_aliases": [],
+        "reason": "The definition is broadly accurate and the context identifies the animal sense of coral. It is a noun and is not a synonym or direct hypernym or hyponym of jellyfish.",
+        "verdict": "pass"
+      },
+      "category": "海洋動物",
+      "clarity": "Clear; reef-building colonies are distinctive.",
+      "concreteness": "High; visible reef structures are tangible.",
+      "definition": "Coral is a marine invertebrate that often forms colonies of tiny animals with hard skeletons.",
+      "dxy": 0.4107409119606018,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "High; widely known from reefs.",
+      "generation_rank": 4,
+      "id": "c02-07-y-04",
+      "name": "coral",
+      "pair_id": "c02-07-04",
+      "pos": "noun",
+      "rank": 14,
+      "token_diff": 1,
+      "x_id": "c02-07",
+      "x_tokens": 3,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [
+        "starfish"
+      ],
+      "ambiguity": "Low; clearly refers to a marine animal.",
+      "audit": {
+        "id": "c02-07-y-05",
+        "missing_aliases": [],
+        "reason": "The definition is clear and accurate for a sea star. It is a noun and is unrelated to jellyfish by synonymy or direct hypernymy or hyponymy; the included alias is appropriate.",
+        "verdict": "pass"
+      },
+      "category": "海洋動物",
+      "clarity": "Clear; its star-shaped body is distinctive.",
+      "concreteness": "High; a visible, physical animal.",
+      "definition": "A sea star is a marine animal with a central body and usually five radiating arms.",
+      "dxy": 0.4692037105560303,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "High; widely recognized.",
+      "generation_rank": 5,
+      "id": "c02-07-y-05",
+      "name": "sea star",
+      "pair_id": "c02-07-05",
+      "pos": "noun",
+      "rank": 11,
+      "token_diff": 1,
+      "x_id": "c02-07",
+      "x_tokens": 3,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [
+        "sea hedgehog"
+      ],
+      "ambiguity": "Low; clearly refers to a marine animal.",
+      "audit": {
+        "id": "c02-07-y-06",
+        "missing_aliases": [
+          "sea hedgehog"
+        ],
+        "reason": "The definition is clear and broadly accurate for a familiar marine animal. It is a noun and is not a synonym or direct hypernym or hyponym of jellyfish.",
+        "verdict": "pass"
+      },
+      "category": "海洋動物",
+      "clarity": "Clear; its spiny body is distinctive.",
+      "concreteness": "High; a visible, physical animal.",
+      "definition": "A sea urchin is a round marine animal covered with movable spines.",
+      "dxy": 0.40895599126815796,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Moderate; commonly known from coastal settings.",
+      "generation_rank": 6,
+      "id": "c02-07-y-06",
+      "name": "sea urchin",
+      "pair_id": "c02-07-06",
+      "pos": "noun",
+      "rank": 15,
+      "token_diff": 1,
+      "x_id": "c02-07",
+      "x_tokens": 3,
+      "y_tokens": 4
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Moderate; it can also mean a household cleaning tool.",
+      "audit": {
+        "id": "c02-07-y-07",
+        "missing_aliases": [],
+        "reason": "Although sponge has other common meanings, the definition clearly specifies the animal sense and is accurate. It is a noun and is not a synonym or direct hypernym or hyponym of jellyfish.",
+        "verdict": "pass"
+      },
+      "category": "海洋動物",
+      "clarity": "Moderate; the animal meaning may need context.",
+      "concreteness": "High; a physical organism or object.",
+      "definition": "A sponge is a simple aquatic animal with a porous body that filters water.",
+      "dxy": 0.44983839988708496,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "High; the word is widely known.",
+      "generation_rank": 7,
+      "id": "c02-07-y-07",
+      "name": "sponge",
+      "pair_id": "c02-07-07",
+      "pos": "noun",
+      "rank": 12,
+      "token_diff": 1,
+      "x_id": "c02-07",
+      "x_tokens": 3,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Low; clearly refers to an animal.",
+      "audit": {
+        "id": "c02-07-y-08",
+        "missing_aliases": [],
+        "reason": "The definition is clear and broadly accurate for a crab. It is a noun and has no direct synonym, hypernym, or hyponym relation to jellyfish.",
+        "verdict": "pass"
+      },
+      "category": "海洋動物",
+      "clarity": "Clear; its shell and pincers are distinctive.",
+      "concreteness": "High; a visible, physical animal.",
+      "definition": "A crab is a crustacean with a broad shell, stalked eyes, and a pair of pincers.",
+      "dxy": 0.4450452923774719,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "High; widely recognized.",
+      "generation_rank": 8,
+      "id": "c02-07-y-08",
+      "name": "crab",
+      "pair_id": "c02-07-08",
+      "pos": "noun",
+      "rank": 13,
+      "token_diff": 1,
+      "x_id": "c02-07",
+      "x_tokens": 3,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Low; clearly refers to a marine animal.",
+      "audit": {
+        "id": "c02-07-y-09",
+        "missing_aliases": [],
+        "reason": "The definition is clear and accurate for a familiar lobster. It is a noun and is not a synonym or direct hypernym or hyponym of jellyfish.",
+        "verdict": "pass"
+      },
+      "category": "海洋動物",
+      "clarity": "Clear; its large claws are distinctive.",
+      "concreteness": "High; a visible, physical animal.",
+      "definition": "A lobster is a large marine crustacean with a hard shell and strong claws.",
+      "dxy": 0.3693711757659912,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "High; widely recognized as food and wildlife.",
+      "generation_rank": 9,
+      "id": "c02-07-y-09",
+      "name": "lobster",
+      "pair_id": "c02-07-09",
+      "pos": "noun",
+      "rank": 17,
+      "token_diff": 1,
+      "x_id": "c02-07",
+      "x_tokens": 3,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [
+        "prawn"
+      ],
+      "ambiguity": "Low; commonly refers to a small crustacean.",
+      "audit": {
+        "id": "c02-07-y-10",
+        "missing_aliases": [
+          "prawn"
+        ],
+        "reason": "The definition is clear and broadly accurate for shrimp. It is a noun and is not a synonym or direct hypernym or hyponym of jellyfish.",
+        "verdict": "pass"
+      },
+      "category": "海洋動物",
+      "clarity": "Clear; its small curved body is recognizable.",
+      "concreteness": "High; a physical animal.",
+      "definition": "A shrimp is a small swimming crustacean with a curved body and a segmented shell.",
+      "dxy": 0.4035690426826477,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "High; widely known as food and wildlife.",
+      "generation_rank": 10,
+      "id": "c02-07-y-10",
+      "name": "shrimp",
+      "pair_id": "c02-07-10",
+      "pos": "noun",
+      "rank": 16,
+      "token_diff": 1,
+      "x_id": "c02-07",
+      "x_tokens": 3,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [
+        "sea horse"
+      ],
+      "ambiguity": "Low; clearly refers to a marine animal.",
+      "audit": {
+        "id": "c02-07-y-11",
+        "missing_aliases": [
+          "sea horse"
+        ],
+        "reason": "The definition is clear and accurate for a familiar seahorse. It is a noun and has no direct synonym, hypernym, or hyponym relation to jellyfish.",
+        "verdict": "pass"
+      },
+      "category": "海洋動物",
+      "clarity": "Clear; its upright shape and curled tail are distinctive.",
+      "concreteness": "High; a visible, physical animal.",
+      "definition": "A seahorse is a small fish with an upright body, a long snout, and a curled tail.",
+      "dxy": 0.49578583240509033,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": true,
+      "familiarity": "High; widely recognized.",
+      "generation_rank": 11,
+      "id": "c02-07-y-11",
+      "name": "seahorse",
+      "pair_id": "c02-07-11",
+      "pos": "noun",
+      "rank": 3,
+      "token_diff": 0,
+      "x_id": "c02-07",
+      "x_tokens": 3,
+      "y_tokens": 3
+    },
+    {
+      "aliases": [
+        "sting ray"
+      ],
+      "ambiguity": "Low; clearly refers to a marine animal.",
+      "audit": {
+        "id": "c02-07-y-12",
+        "missing_aliases": [
+          "sting ray"
+        ],
+        "reason": "The definition is clear and accurate for a stingray. It is a noun and is not a synonym or direct hypernym or hyponym of jellyfish.",
+        "verdict": "pass"
+      },
+      "category": "海洋動物",
+      "clarity": "Clear; its flat body and broad fins are distinctive.",
+      "concreteness": "High; a visible, physical animal.",
+      "definition": "A stingray is a flat-bodied marine fish with broad fins and a long tail.",
+      "dxy": 0.42456185817718506,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": true,
+      "familiarity": "High; widely known.",
+      "generation_rank": 12,
+      "id": "c02-07-y-12",
+      "name": "stingray",
+      "pair_id": "c02-07-12",
+      "pos": "noun",
+      "rank": 5,
+      "token_diff": 0,
+      "x_id": "c02-07",
+      "x_tokens": 3,
+      "y_tokens": 3
+    },
+    {
+      "aliases": [
+        "marine turtle"
+      ],
+      "ambiguity": "Low; clearly refers to a marine reptile.",
+      "audit": {
+        "id": "c02-07-y-13",
+        "missing_aliases": [
+          "marine turtle"
+        ],
+        "reason": "The definition is clear and accurate for a sea turtle. It is a noun and has no direct synonym, hypernym, or hyponym relation to jellyfish.",
+        "verdict": "pass"
+      },
+      "category": "海洋動物",
+      "clarity": "Clear; its shell and flippers are distinctive.",
+      "concreteness": "High; a visible, physical animal.",
+      "definition": "A sea turtle is a marine reptile with flippers and a protective shell.",
+      "dxy": 0.5093571543693542,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "High; widely recognized.",
+      "generation_rank": 13,
+      "id": "c02-07-y-13",
+      "name": "sea turtle",
+      "pair_id": "c02-07-13",
+      "pos": "noun",
+      "rank": 10,
+      "token_diff": 1,
+      "x_id": "c02-07",
+      "x_tokens": 3,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Low; commonly refers to a marine mammal.",
+      "audit": {
+        "id": "c02-07-y-14",
+        "missing_aliases": [],
+        "reason": "The definition is clear and broadly accurate for a familiar dolphin. It is a noun and is distinct from jellyfish, with no direct hypernym or hyponym relation.",
+        "verdict": "pass"
+      },
+      "category": "海洋動物",
+      "clarity": "Clear; its shape and behavior are recognizable.",
+      "concreteness": "High; a visible, physical animal.",
+      "definition": "A dolphin is an intelligent marine mammal with a streamlined body and a long snout.",
+      "dxy": 0.47636890411376953,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": true,
+      "familiarity": "High; widely recognized.",
+      "generation_rank": 14,
+      "id": "c02-07-y-14",
+      "name": "dolphin",
+      "pair_id": "c02-07-14",
+      "pos": "noun",
+      "rank": 4,
+      "token_diff": 0,
+      "x_id": "c02-07",
+      "x_tokens": 3,
+      "y_tokens": 3
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Low; commonly refers to a marine mammal.",
+      "audit": {
+        "id": "c02-07-y-15",
+        "missing_aliases": [],
+        "reason": "The definition is clear and accurate for a whale. It is a noun and is not a synonym or direct hypernym or hyponym of jellyfish.",
+        "verdict": "pass"
+      },
+      "category": "海洋動物",
+      "clarity": "Clear; its size and blowhole are distinctive.",
+      "concreteness": "High; a physical animal, though often seen at a distance.",
+      "definition": "A whale is a large marine mammal that breathes air through blowholes.",
+      "dxy": 0.5350003242492676,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "High; widely recognized.",
+      "generation_rank": 15,
+      "id": "c02-07-y-15",
+      "name": "whale",
+      "pair_id": "c02-07-15",
+      "pos": "noun",
+      "rank": 9,
+      "token_diff": 1,
+      "x_id": "c02-07",
+      "x_tokens": 3,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Low; commonly refers to a fish.",
+      "audit": {
+        "id": "c02-07-y-16",
+        "missing_aliases": [],
+        "reason": "The definition is clear and describes a familiar, typical feature of salmon. It is a noun and is not a synonym or direct hypernym or hyponym of jellyfish.",
+        "verdict": "pass"
+      },
+      "category": "海洋動物",
+      "clarity": "Clear; its migration is a defining feature.",
+      "concreteness": "High; a visible, physical animal.",
+      "definition": "A salmon is a fish that migrates between the sea and freshwater to reproduce.",
+      "dxy": 0.5968706011772156,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "High; widely known as food and wildlife.",
+      "generation_rank": 16,
+      "id": "c02-07-y-16",
+      "name": "salmon",
+      "pair_id": "c02-07-16",
+      "pos": "noun",
+      "rank": 6,
+      "token_diff": 1,
+      "x_id": "c02-07",
+      "x_tokens": 3,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Low; clearly refers to an insect.",
+      "audit": {
+        "id": "c02-07-y-17",
+        "missing_aliases": [],
+        "reason": "The definition is clear and accurate for a butterfly. It is a noun and has no direct synonym, hypernym, or hyponym relation to jellyfish.",
+        "verdict": "pass"
+      },
+      "category": "海洋動物",
+      "clarity": "Clear; its colorful wings are distinctive.",
+      "concreteness": "High; a visible, physical animal.",
+      "definition": "A butterfly is an insect with four broad wings covered in tiny scales.",
+      "dxy": 0.6312803030014038,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": true,
+      "familiarity": "High; widely recognized.",
+      "generation_rank": 17,
+      "id": "c02-07-y-17",
+      "name": "butterfly",
+      "pair_id": "c02-07-17",
+      "pos": "noun",
+      "rank": 2,
+      "token_diff": 0,
+      "x_id": "c02-07",
+      "x_tokens": 3,
+      "y_tokens": 3
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Low; clearly refers to an animal.",
+      "audit": {
+        "id": "c02-07-y-18",
+        "missing_aliases": [],
+        "reason": "The definition is clear and broadly accurate for a familiar snail. It is a noun and is not a synonym or direct hypernym or hyponym of jellyfish.",
+        "verdict": "pass"
+      },
+      "category": "海洋動物",
+      "clarity": "Clear; its shell and slow movement are familiar.",
+      "concreteness": "High; a visible, physical animal.",
+      "definition": "A snail is a slow-moving mollusk that usually carries a spiral shell.",
+      "dxy": 0.5776405334472656,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "High; widely recognized.",
+      "generation_rank": 18,
+      "id": "c02-07-y-18",
+      "name": "snail",
+      "pair_id": "c02-07-18",
+      "pos": "noun",
+      "rank": 7,
+      "token_diff": 1,
+      "x_id": "c02-07",
+      "x_tokens": 3,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [
+        "toadstool"
+      ],
+      "ambiguity": "Low; commonly refers to a visible fungus.",
+      "audit": {
+        "id": "c02-07-y-19",
+        "missing_aliases": [
+          "toadstool"
+        ],
+        "reason": "The definition accurately identifies a mushroom as a fungus’s spore-producing structure. It is a noun and has no direct synonym, hypernym, or hyponym relation to jellyfish.",
+        "verdict": "pass"
+      },
+      "category": "海洋動物",
+      "clarity": "Clear; its cap-and-stalk form is familiar.",
+      "concreteness": "High; a tangible organism structure.",
+      "definition": "A mushroom is the spore-producing structure of a fungus, often with a stalk and cap.",
+      "dxy": 0.6569503545761108,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": true,
+      "familiarity": "High; widely recognized.",
+      "generation_rank": 19,
+      "id": "c02-07-y-19",
+      "name": "mushroom",
+      "pair_id": "c02-07-19",
+      "pos": "noun",
+      "rank": 1,
+      "token_diff": 0,
+      "x_id": "c02-07",
+      "x_tokens": 3,
+      "y_tokens": 3
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Low; commonly refers to an inflatable object.",
+      "audit": {
+        "id": "c02-07-y-20",
+        "missing_aliases": [],
+        "reason": "The definition is clear and accurate for a familiar balloon. It is a noun and is not a synonym or direct hypernym or hyponym of jellyfish.",
+        "verdict": "pass"
+      },
+      "category": "海洋動物",
+      "clarity": "Clear; its inflated shape is easy to identify.",
+      "concreteness": "High; a tangible everyday object.",
+      "definition": "A balloon is a flexible container that expands when filled with air or gas.",
+      "dxy": 0.5709121227264404,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "High; widely encountered.",
+      "generation_rank": 20,
+      "id": "c02-07-y-20",
+      "name": "balloon",
+      "pair_id": "c02-07-20",
+      "pos": "noun",
+      "rank": 8,
+      "token_diff": 1,
+      "x_id": "c02-07",
+      "x_tokens": 3,
+      "y_tokens": 2
+    }
+  ]
+}

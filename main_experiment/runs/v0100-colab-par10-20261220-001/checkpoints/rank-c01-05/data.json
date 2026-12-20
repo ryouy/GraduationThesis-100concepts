@@ -1,0 +1,670 @@
+{
+  "models": {
+    "api": {
+      "model": "gpt-6-luna",
+      "reasoning_effort": "medium",
+      "temperature": null
+    },
+    "embedding": {
+      "id": "sentence-transformers/all-mpnet-base-v2",
+      "revision": "e8c3b32edf5434bc2275fc9bab85f82640a19130"
+    },
+    "models": {
+      "0.5B": {
+        "hidden_size": 896,
+        "id": "Qwen/Qwen2.5-0.5B-Instruct",
+        "layers": 24,
+        "revision": "7ae557604adf67be50417f59c2c2f167def9a775"
+      },
+      "1.5B": {
+        "id": "Qwen/Qwen2.5-1.5B-Instruct",
+        "revision": null
+      },
+      "3B": {
+        "id": "Qwen/Qwen2.5-3B-Instruct",
+        "revision": null
+      },
+      "7B": {
+        "id": "Qwen/Qwen2.5-7B-Instruct",
+        "revision": null
+      }
+    },
+    "primary": "0.5B"
+  },
+  "x": {
+    "aliases": [
+      "aeroplane",
+      "plane"
+    ],
+    "ambiguity": "Low; usually a powered fixed-wing aircraft.",
+    "audit": {
+      "id": "c01-05",
+      "missing_aliases": [],
+      "reason": "Clear, familiar, and broadly accurate for the ordinary noun sense; the part of speech is correctly given as a noun. “Airplane,” “aeroplane,” and “plane” are covered.",
+      "verdict": "pass"
+    },
+    "category": "乗り物",
+    "clarity": "Very clear and widely understood.",
+    "concreteness": "Highly tangible and easy to picture.",
+    "definition": "A powered vehicle with wings that flies through the air.",
+    "excluded_reasons": [],
+    "familiarity": "Extremely familiar.",
+    "generation_rank": 5,
+    "id": "c01-05",
+    "name": "airplane",
+    "pos": "noun"
+  },
+  "y_candidates": [
+    {
+      "aliases": [
+        "aerodrome",
+        "airfield"
+      ],
+      "ambiguity": "Low; clearly refers to an aviation facility.",
+      "audit": {
+        "id": "c01-05-y-01",
+        "missing_aliases": [
+          "airfield",
+          "aerodrome"
+        ],
+        "reason": "A familiar noun with a clear, broadly accurate definition. It is neither a synonym nor a direct hypernym or hyponym of airplane.",
+        "verdict": "pass"
+      },
+      "category": "乗り物",
+      "clarity": "Very clear and widely understood.",
+      "concreteness": "A tangible place with visible buildings and paved surfaces.",
+      "definition": "An airport is a place where aircraft take off and land.",
+      "dxy": 0.6515601277351379,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Extremely familiar.",
+      "generation_rank": 1,
+      "id": "c01-05-y-01",
+      "name": "airport",
+      "pair_id": "c01-05-01",
+      "pos": "noun",
+      "rank": 10,
+      "token_diff": 1,
+      "x_id": "c01-05",
+      "x_tokens": 2,
+      "y_tokens": 1
+    },
+    {
+      "aliases": [
+        "airstrip",
+        "landing strip"
+      ],
+      "ambiguity": "Low in an aviation context.",
+      "audit": {
+        "id": "c01-05-y-02",
+        "missing_aliases": [
+          "airstrip",
+          "landing strip"
+        ],
+        "reason": "A familiar noun with a clear, accurate definition of an aircraft takeoff and landing surface. It is not a synonym or direct hypernym or hyponym of airplane.",
+        "verdict": "pass"
+      },
+      "category": "乗り物",
+      "clarity": "Clear and easy to picture.",
+      "concreteness": "A tangible paved or prepared surface.",
+      "definition": "A runway is a long, level surface used by aircraft for takeoff and landing.",
+      "dxy": 0.7350032329559326,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": true,
+      "familiarity": "Very familiar.",
+      "generation_rank": 2,
+      "id": "c01-05-y-02",
+      "name": "runway",
+      "pair_id": "c01-05-02",
+      "pos": "noun",
+      "rank": 2,
+      "token_diff": 0,
+      "x_id": "c01-05",
+      "x_tokens": 2,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Low; the aviation meaning is common.",
+      "audit": {
+        "id": "c01-05-y-03",
+        "missing_aliases": [],
+        "reason": "A familiar noun; the definition accurately describes the occupation and is clear. It is not a synonym or direct hypernym or hyponym of airplane.",
+        "verdict": "pass"
+      },
+      "category": "乗り物",
+      "clarity": "Very clear and widely understood.",
+      "concreteness": "A person who can be directly seen and identified.",
+      "definition": "A pilot is a person trained to operate an aircraft.",
+      "dxy": 0.6559220552444458,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": true,
+      "familiarity": "Extremely familiar.",
+      "generation_rank": 3,
+      "id": "c01-05-y-03",
+      "name": "pilot",
+      "pair_id": "c01-05-03",
+      "pos": "noun",
+      "rank": 5,
+      "token_diff": 0,
+      "x_id": "c01-05",
+      "x_tokens": 2,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Low; the meaning is widely understood.",
+      "audit": {
+        "id": "c01-05-y-04",
+        "missing_aliases": [],
+        "reason": "A familiar noun with a clear, broadly accurate definition. It is not a synonym or direct hypernym or hyponym of airplane.",
+        "verdict": "pass"
+      },
+      "category": "乗り物",
+      "clarity": "Very clear and widely understood.",
+      "concreteness": "A person who can be directly seen and identified.",
+      "definition": "A passenger is a person traveling in a vehicle without operating it.",
+      "dxy": 0.715675413608551,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": true,
+      "familiarity": "Extremely familiar.",
+      "generation_rank": 4,
+      "id": "c01-05-y-04",
+      "name": "passenger",
+      "pair_id": "c01-05-04",
+      "pos": "noun",
+      "rank": 3,
+      "token_diff": 0,
+      "x_id": "c01-05",
+      "x_tokens": 2,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Moderate; the word has several other established meanings.",
+      "audit": {
+        "id": "c01-05-y-05",
+        "missing_aliases": [],
+        "reason": "A familiar noun. Though flight has other established senses, the definition clearly gives a common air-travel sense and is broadly accurate. It is not a synonym or direct hypernym or hyponym of airplane.",
+        "verdict": "pass"
+      },
+      "category": "乗り物",
+      "clarity": "Clear in an air-travel context.",
+      "concreteness": "An event or journey that can be experienced but not held.",
+      "definition": "A flight is a journey made through the air in an aircraft.",
+      "dxy": 0.4756578207015991,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Extremely familiar.",
+      "generation_rank": 5,
+      "id": "c01-05-y-05",
+      "name": "flight",
+      "pair_id": "c01-05-05",
+      "pos": "noun",
+      "rank": 18,
+      "token_diff": 1,
+      "x_id": "c01-05",
+      "x_tokens": 2,
+      "y_tokens": 1
+    },
+    {
+      "aliases": [
+        "air traffic control officer"
+      ],
+      "ambiguity": "Low; it names a specific occupation.",
+      "audit": {
+        "id": "c01-05-y-06",
+        "missing_aliases": [],
+        "reason": "A fairly familiar noun with a clear, broadly accurate definition of the occupation. It is not a synonym or direct hypernym or hyponym of airplane.",
+        "verdict": "pass"
+      },
+      "category": "乗り物",
+      "clarity": "Clear with a short explanation.",
+      "concreteness": "A person performing a recognizable job.",
+      "definition": "An air traffic controller is a person who directs aircraft movements from the ground.",
+      "dxy": 0.6996769309043884,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Fairly familiar.",
+      "generation_rank": 6,
+      "id": "c01-05-y-06",
+      "name": "air traffic controller",
+      "pair_id": "c01-05-06",
+      "pos": "noun",
+      "rank": 8,
+      "token_diff": 1,
+      "x_id": "c01-05",
+      "x_tokens": 2,
+      "y_tokens": 3
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Low in an aviation context.",
+      "audit": {
+        "id": "c01-05-y-07",
+        "missing_aliases": [],
+        "reason": "A clear and accurate definition of a familiar aviation-related noun. It is not a synonym or direct hypernym or hyponym of airplane.",
+        "verdict": "pass"
+      },
+      "category": "乗り物",
+      "clarity": "Clear and easy to picture.",
+      "concreteness": "A tangible building, often large and enclosed.",
+      "definition": "A hangar is a large building used to store or maintain aircraft.",
+      "dxy": 0.7396726608276367,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": true,
+      "familiarity": "Fairly familiar.",
+      "generation_rank": 7,
+      "id": "c01-05-y-07",
+      "name": "hangar",
+      "pair_id": "c01-05-07",
+      "pos": "noun",
+      "rank": 1,
+      "token_diff": 0,
+      "x_id": "c01-05",
+      "x_tokens": 2,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [
+        "airscrew",
+        "prop"
+      ],
+      "ambiguity": "Low; its mechanical meaning is common.",
+      "audit": {
+        "id": "c01-05-y-08",
+        "missing_aliases": [
+          "airscrew"
+        ],
+        "reason": "A familiar noun with a clear, accurate definition that covers propellers used in air or water. It is not a synonym or direct hypernym or hyponym of airplane.",
+        "verdict": "pass"
+      },
+      "category": "乗り物",
+      "clarity": "Clear and easy to picture.",
+      "concreteness": "A tangible mechanical device.",
+      "definition": "A propeller is a rotating device with blades that moves a vehicle through air or water.",
+      "dxy": 0.49314093589782715,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Very familiar.",
+      "generation_rank": 8,
+      "id": "c01-05-y-08",
+      "name": "propeller",
+      "pair_id": "c01-05-08",
+      "pos": "noun",
+      "rank": 15,
+      "token_diff": 0,
+      "x_id": "c01-05",
+      "x_tokens": 2,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Moderate; it can refer to parts of different things.",
+      "audit": {
+        "id": "c01-05-y-09",
+        "missing_aliases": [],
+        "reason": "A familiar noun with a clear definition of a common sense; wings can help aircraft or animals generate lift. It is not a synonym or direct hypernym or hyponym of airplane.",
+        "verdict": "pass"
+      },
+      "category": "乗り物",
+      "clarity": "Clear in an aviation context.",
+      "concreteness": "A tangible structure with a recognizable shape.",
+      "definition": "A wing is a structure that helps an aircraft or animal generate lift.",
+      "dxy": 0.3999166488647461,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Extremely familiar.",
+      "generation_rank": 9,
+      "id": "c01-05-y-09",
+      "name": "wing",
+      "pair_id": "c01-05-09",
+      "pos": "noun",
+      "rank": 19,
+      "token_diff": 1,
+      "x_id": "c01-05",
+      "x_tokens": 2,
+      "y_tokens": 1
+    },
+    {
+      "aliases": [
+        "flight deck"
+      ],
+      "ambiguity": "Low in an aviation context.",
+      "audit": {
+        "id": "c01-05-y-10",
+        "missing_aliases": [],
+        "reason": "A familiar noun with a clear, accurate definition of a vehicle-control compartment. It is not a synonym or direct hypernym or hyponym of airplane.",
+        "verdict": "pass"
+      },
+      "category": "乗り物",
+      "clarity": "Clear and easy to picture.",
+      "concreteness": "A tangible enclosed space containing controls.",
+      "definition": "A cockpit is the compartment where a vehicle is controlled by its operator.",
+      "dxy": 0.6993474960327148,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": true,
+      "familiarity": "Very familiar.",
+      "generation_rank": 10,
+      "id": "c01-05-y-10",
+      "name": "cockpit",
+      "pair_id": "c01-05-10",
+      "pos": "noun",
+      "rank": 4,
+      "token_diff": 0,
+      "x_id": "c01-05",
+      "x_tokens": 2,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Low; it refers to a familiar kind of animal.",
+      "audit": {
+        "id": "c01-05-y-11",
+        "missing_aliases": [],
+        "reason": "An extremely familiar noun with a clear, broadly accurate definition. It is not a synonym or direct hypernym or hyponym of airplane.",
+        "verdict": "pass"
+      },
+      "category": "乗り物",
+      "clarity": "Very clear and widely understood.",
+      "concreteness": "A tangible living animal.",
+      "definition": "A bird is a warm-blooded animal with feathers, wings, and a beak.",
+      "dxy": 0.6789775490760803,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Extremely familiar.",
+      "generation_rank": 11,
+      "id": "c01-05-y-11",
+      "name": "bird",
+      "pair_id": "c01-05-11",
+      "pos": "noun",
+      "rank": 9,
+      "token_diff": 1,
+      "x_id": "c01-05",
+      "x_tokens": 2,
+      "y_tokens": 1
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Low; the flying toy is a familiar meaning.",
+      "audit": {
+        "id": "c01-05-y-12",
+        "missing_aliases": [],
+        "reason": "A familiar noun with a clear definition of the flying toy sense. It is not a synonym or direct hypernym or hyponym of airplane.",
+        "verdict": "pass"
+      },
+      "category": "乗り物",
+      "clarity": "Clear and easy to picture.",
+      "concreteness": "A tangible object with a distinctive shape.",
+      "definition": "A kite is a light frame covered with material that flies when held against the wind on a line.",
+      "dxy": 0.5203361511230469,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Very familiar.",
+      "generation_rank": 12,
+      "id": "c01-05-y-12",
+      "name": "kite",
+      "pair_id": "c01-05-12",
+      "pos": "noun",
+      "rank": 14,
+      "token_diff": 0,
+      "x_id": "c01-05",
+      "x_tokens": 2,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Low; it names a specific type of balloon.",
+      "audit": {
+        "id": "c01-05-y-13",
+        "missing_aliases": [],
+        "reason": "The noun is familiar, but the definition describes the fabric envelope, which is only one component of a hot-air balloon, rather than the balloon as a whole. It is not a synonym or direct hypernym or hyponym of airplane.",
+        "verdict": "fail"
+      },
+      "category": "乗り物",
+      "clarity": "Clear and easy to picture.",
+      "concreteness": "A large, visible vehicle.",
+      "definition": "A hot-air balloon is a large fabric envelope that rises when the air inside it is heated.",
+      "dxy": 0.661261796951294,
+      "eligible": false,
+      "excluded_reasons": [
+        "concept_audit_fail"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "Very familiar.",
+      "generation_rank": 13,
+      "id": "c01-05-y-13",
+      "name": "hot-air balloon",
+      "pair_id": "c01-05-13",
+      "pos": "noun",
+      "rank": null,
+      "token_diff": 1,
+      "x_id": "c01-05",
+      "x_tokens": 2,
+      "y_tokens": 3
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Low; the vehicle meaning is common.",
+      "audit": {
+        "id": "c01-05-y-14",
+        "missing_aliases": [],
+        "reason": "A familiar noun with a clear, broadly accurate definition of a rocket vehicle. It is not a synonym or direct hypernym or hyponym of airplane.",
+        "verdict": "pass"
+      },
+      "category": "乗り物",
+      "clarity": "Very clear and widely understood.",
+      "concreteness": "A tangible vehicle with a distinctive shape.",
+      "definition": "A rocket is a vehicle propelled by the force of gases expelled from its engine.",
+      "dxy": 0.5139307975769043,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Extremely familiar.",
+      "generation_rank": 14,
+      "id": "c01-05-y-14",
+      "name": "rocket",
+      "pair_id": "c01-05-14",
+      "pos": "noun",
+      "rank": 17,
+      "token_diff": 1,
+      "x_id": "c01-05",
+      "x_tokens": 2,
+      "y_tokens": 1
+    },
+    {
+      "aliases": [
+        "automobile"
+      ],
+      "ambiguity": "Low; it refers to a familiar road vehicle.",
+      "audit": {
+        "id": "c01-05-y-15",
+        "missing_aliases": [],
+        "reason": "A familiar noun with a clear, broadly accurate definition of a common road vehicle. It is not a synonym or direct hypernym or hyponym of airplane.",
+        "verdict": "pass"
+      },
+      "category": "乗り物",
+      "clarity": "Very clear and widely understood.",
+      "concreteness": "A tangible vehicle encountered in everyday life.",
+      "definition": "A car is a road vehicle with an engine and seats for a small number of people.",
+      "dxy": 0.5633879899978638,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Extremely familiar.",
+      "generation_rank": 15,
+      "id": "c01-05-y-15",
+      "name": "car",
+      "pair_id": "c01-05-15",
+      "pos": "noun",
+      "rank": 16,
+      "token_diff": 1,
+      "x_id": "c01-05",
+      "x_tokens": 2,
+      "y_tokens": 1
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Low; the transport meaning is common.",
+      "audit": {
+        "id": "c01-05-y-16",
+        "missing_aliases": [],
+        "reason": "A familiar noun with a clear, broadly accurate definition of the common train sense. It is not a synonym or direct hypernym or hyponym of airplane.",
+        "verdict": "pass"
+      },
+      "category": "乗り物",
+      "clarity": "Very clear and widely understood.",
+      "concreteness": "A tangible vehicle or connected set of vehicles.",
+      "definition": "A train is a series of connected rail vehicles pulled or pushed along a track.",
+      "dxy": 0.6499090194702148,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Extremely familiar.",
+      "generation_rank": 16,
+      "id": "c01-05-y-16",
+      "name": "train",
+      "pair_id": "c01-05-16",
+      "pos": "noun",
+      "rank": 11,
+      "token_diff": 1,
+      "x_id": "c01-05",
+      "x_tokens": 2,
+      "y_tokens": 1
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Low; it refers to a watercraft.",
+      "audit": {
+        "id": "c01-05-y-17",
+        "missing_aliases": [],
+        "reason": "A familiar noun with a clear, accurate definition of a common sense of ship. It is not a synonym or direct hypernym or hyponym of airplane.",
+        "verdict": "pass"
+      },
+      "category": "乗り物",
+      "clarity": "Very clear and widely understood.",
+      "concreteness": "A tangible, often very large vessel.",
+      "definition": "A ship is a large vessel designed to travel on water.",
+      "dxy": 0.629023551940918,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Extremely familiar.",
+      "generation_rank": 17,
+      "id": "c01-05-y-17",
+      "name": "ship",
+      "pair_id": "c01-05-17",
+      "pos": "noun",
+      "rank": 12,
+      "token_diff": 1,
+      "x_id": "c01-05",
+      "x_tokens": 2,
+      "y_tokens": 1
+    },
+    {
+      "aliases": [
+        "bike"
+      ],
+      "ambiguity": "Low; it refers to a familiar vehicle.",
+      "audit": {
+        "id": "c01-05-y-18",
+        "missing_aliases": [],
+        "reason": "A familiar noun with a clear, broadly accurate definition. It is not a synonym or direct hypernym or hyponym of airplane.",
+        "verdict": "pass"
+      },
+      "category": "乗り物",
+      "clarity": "Very clear and widely understood.",
+      "concreteness": "A tangible vehicle with a distinctive shape.",
+      "definition": "A bicycle is a two-wheeled vehicle moved by pedaling.",
+      "dxy": 0.5763024091720581,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Extremely familiar.",
+      "generation_rank": 18,
+      "id": "c01-05-y-18",
+      "name": "bicycle",
+      "pair_id": "c01-05-18",
+      "pos": "noun",
+      "rank": 13,
+      "token_diff": 0,
+      "x_id": "c01-05",
+      "x_tokens": 2,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [
+        "roadway"
+      ],
+      "ambiguity": "Low; the transport meaning is common.",
+      "audit": {
+        "id": "c01-05-y-19",
+        "missing_aliases": [
+          "roadway"
+        ],
+        "reason": "A familiar noun with a clear, broadly accurate definition of the vehicle-route sense. It is not a synonym or direct hypernym or hyponym of airplane.",
+        "verdict": "pass"
+      },
+      "category": "乗り物",
+      "clarity": "Very clear and widely understood.",
+      "concreteness": "A tangible, usually paved route.",
+      "definition": "A road is a prepared route on land for vehicles to travel along.",
+      "dxy": 0.713615894317627,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Extremely familiar.",
+      "generation_rank": 19,
+      "id": "c01-05-y-19",
+      "name": "road",
+      "pair_id": "c01-05-19",
+      "pos": "noun",
+      "rank": 7,
+      "token_diff": 1,
+      "x_id": "c01-05",
+      "x_tokens": 2,
+      "y_tokens": 1
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Low; the weather meaning is familiar.",
+      "audit": {
+        "id": "c01-05-y-20",
+        "missing_aliases": [],
+        "reason": "An extremely familiar noun with a clear, broadly accurate definition. It is not a synonym or direct hypernym or hyponym of airplane.",
+        "verdict": "pass"
+      },
+      "category": "乗り物",
+      "clarity": "Very clear and widely understood.",
+      "concreteness": "A visible natural feature, though not solid.",
+      "definition": "A cloud is a visible mass of tiny water droplets or ice crystals in the sky.",
+      "dxy": 0.7735563516616821,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Extremely familiar.",
+      "generation_rank": 20,
+      "id": "c01-05-y-20",
+      "name": "cloud",
+      "pair_id": "c01-05-20",
+      "pos": "noun",
+      "rank": 6,
+      "token_diff": 1,
+      "x_id": "c01-05",
+      "x_tokens": 2,
+      "y_tokens": 1
+    }
+  ]
+}

@@ -1,0 +1,237 @@
+[
+  {
+    "aliases": [
+      "automobile",
+      "motorcar"
+    ],
+    "ambiguity": "Low; usually a passenger road vehicle.",
+    "audit": {
+      "id": "c01-01",
+      "missing_aliases": [
+        "motorcar"
+      ],
+      "reason": "Clear, familiar, and broadly accurate for the ordinary noun sense; the part of speech is correctly given as a noun.",
+      "verdict": "pass"
+    },
+    "category": "乗り物",
+    "clarity": "Very clear and widely understood.",
+    "concreteness": "Highly tangible and easy to picture.",
+    "definition": "A road vehicle with an engine that carries a small number of people.",
+    "excluded_reasons": [],
+    "familiarity": "Extremely familiar.",
+    "generation_rank": 1,
+    "id": "c01-01",
+    "name": "car",
+    "pos": "noun"
+  },
+  {
+    "aliases": [
+      "motorbus"
+    ],
+    "ambiguity": "Low; usually a passenger vehicle on a fixed route.",
+    "audit": {
+      "id": "c01-02",
+      "missing_aliases": [],
+      "reason": "Clear, familiar, and broadly accurate; the part of speech is correctly given as a noun. “Motorbus” is an alternate name, though dated.",
+      "verdict": "pass"
+    },
+    "category": "乗り物",
+    "clarity": "Very clear and widely understood.",
+    "concreteness": "Highly tangible and easy to picture.",
+    "definition": "A large road vehicle that carries many passengers.",
+    "excluded_reasons": [],
+    "familiarity": "Extremely familiar.",
+    "generation_rank": 2,
+    "id": "c01-02",
+    "name": "bus",
+    "pos": "noun"
+  },
+  {
+    "aliases": [],
+    "ambiguity": "Low; usually a vehicle that travels on rails.",
+    "audit": {
+      "id": "c01-03",
+      "missing_aliases": [],
+      "reason": "The definition is clear but too narrow: many trains, including electric multiple-unit trains, are self-propelled rather than pulled by an engine. The part of speech is correctly given as a noun.",
+      "verdict": "fail"
+    },
+    "category": "乗り物",
+    "clarity": "Very clear and widely understood.",
+    "concreteness": "Highly tangible and easy to picture.",
+    "definition": "A series of connected rail vehicles pulled by an engine.",
+    "excluded_reasons": [
+      "concept_audit_fail"
+    ],
+    "familiarity": "Extremely familiar.",
+    "generation_rank": 3,
+    "id": "c01-03",
+    "name": "train",
+    "pos": "noun"
+  },
+  {
+    "aliases": [
+      "bike",
+      "cycle"
+    ],
+    "ambiguity": "Low; bike can also refer to a motorcycle.",
+    "audit": {
+      "id": "c01-04",
+      "missing_aliases": [
+        "cycle"
+      ],
+      "reason": "Clear, familiar, and broadly accurate; the part of speech is correctly given as a noun. “Bike” is a common but potentially ambiguous alternate name.",
+      "verdict": "pass"
+    },
+    "category": "乗り物",
+    "clarity": "Very clear and widely understood.",
+    "concreteness": "Highly tangible and easy to picture.",
+    "definition": "A two-wheeled vehicle moved by pedaling.",
+    "excluded_reasons": [],
+    "familiarity": "Extremely familiar.",
+    "generation_rank": 4,
+    "id": "c01-04",
+    "name": "bicycle",
+    "pos": "noun"
+  },
+  {
+    "aliases": [
+      "aeroplane",
+      "plane"
+    ],
+    "ambiguity": "Low; usually a powered fixed-wing aircraft.",
+    "audit": {
+      "id": "c01-05",
+      "missing_aliases": [],
+      "reason": "Clear, familiar, and broadly accurate for the ordinary noun sense; the part of speech is correctly given as a noun. “Airplane,” “aeroplane,” and “plane” are covered.",
+      "verdict": "pass"
+    },
+    "category": "乗り物",
+    "clarity": "Very clear and widely understood.",
+    "concreteness": "Highly tangible and easy to picture.",
+    "definition": "A powered vehicle with wings that flies through the air.",
+    "excluded_reasons": [],
+    "familiarity": "Extremely familiar.",
+    "generation_rank": 5,
+    "id": "c01-05",
+    "name": "airplane",
+    "pos": "noun"
+  },
+  {
+    "aliases": [
+      "lorry"
+    ],
+    "ambiguity": "Low; lorry is the common British English equivalent.",
+    "audit": {
+      "id": "c01-06",
+      "missing_aliases": [],
+      "reason": "Clear, familiar, and broadly accurate; the part of speech is correctly given as a noun. “Lorry” is the standard British English equivalent.",
+      "verdict": "pass"
+    },
+    "category": "乗り物",
+    "clarity": "Very clear and widely understood.",
+    "concreteness": "Highly tangible and easy to picture.",
+    "definition": "A large motor vehicle used for carrying goods.",
+    "excluded_reasons": [],
+    "familiarity": "Very familiar.",
+    "generation_rank": 6,
+    "id": "c01-06",
+    "name": "truck",
+    "pos": "noun"
+  },
+  {
+    "aliases": [
+      "cab",
+      "taxicab"
+    ],
+    "ambiguity": "Low; usually a hired passenger car.",
+    "audit": {
+      "id": "c01-07",
+      "missing_aliases": [
+        "taxicab"
+      ],
+      "reason": "Clear, familiar, and broadly accurate; the part of speech is correctly given as a noun. “Cab” is a common alternate name.",
+      "verdict": "pass"
+    },
+    "category": "乗り物",
+    "clarity": "Very clear and widely understood.",
+    "concreteness": "Highly tangible and easy to picture.",
+    "definition": "A car that carries passengers for a fare.",
+    "excluded_reasons": [],
+    "familiarity": "Very familiar.",
+    "generation_rank": 7,
+    "id": "c01-07",
+    "name": "taxi",
+    "pos": "noun"
+  },
+  {
+    "aliases": [
+      "bike",
+      "motorbike"
+    ],
+    "ambiguity": "Low; usually a two-wheeled powered road vehicle.",
+    "audit": {
+      "id": "c01-08",
+      "missing_aliases": [
+        "bike"
+      ],
+      "reason": "Clear, familiar, and broadly accurate; the part of speech is correctly given as a noun. “Motorbike” is a standard alternate name.",
+      "verdict": "pass"
+    },
+    "category": "乗り物",
+    "clarity": "Very clear and widely understood.",
+    "concreteness": "Highly tangible and easy to picture.",
+    "definition": "A two-wheeled motor vehicle that is ridden by one or two people.",
+    "excluded_reasons": [
+      "duplicate_X_name_or_alias"
+    ],
+    "familiarity": "Very familiar.",
+    "generation_rank": 8,
+    "id": "c01-08",
+    "name": "motorcycle",
+    "pos": "noun"
+  },
+  {
+    "aliases": [],
+    "ambiguity": "Moderate; the word can cover several kinds of small watercraft.",
+    "audit": {
+      "id": "c01-09",
+      "missing_aliases": [],
+      "reason": "Clear and familiar, and broadly accurate in ordinary use; the size distinction from a ship is inherently somewhat vague. The part of speech is correctly given as a noun.",
+      "verdict": "pass"
+    },
+    "category": "乗り物",
+    "clarity": "Clear in ordinary use.",
+    "concreteness": "Highly tangible and easy to picture.",
+    "definition": "A small vessel used for traveling on water.",
+    "excluded_reasons": [],
+    "familiarity": "Very familiar.",
+    "generation_rank": 9,
+    "id": "c01-09",
+    "name": "boat",
+    "pos": "noun"
+  },
+  {
+    "aliases": [
+      "vessel"
+    ],
+    "ambiguity": "Low; usually a large seagoing watercraft.",
+    "audit": {
+      "id": "c01-10",
+      "missing_aliases": [],
+      "reason": "The definition is broadly clear and accurate, but “vessel” is a broader category that includes boats and other watercraft, not an alternate name specific to a ship. The part of speech is correctly given as a noun.",
+      "verdict": "fail"
+    },
+    "category": "乗り物",
+    "clarity": "Very clear and widely understood.",
+    "concreteness": "Highly tangible and easy to picture.",
+    "definition": "A large vessel used for traveling or carrying goods on water.",
+    "excluded_reasons": [
+      "concept_audit_fail"
+    ],
+    "familiarity": "Very familiar.",
+    "generation_rank": 10,
+    "id": "c01-10",
+    "name": "ship",
+    "pos": "noun"
+  }
+]

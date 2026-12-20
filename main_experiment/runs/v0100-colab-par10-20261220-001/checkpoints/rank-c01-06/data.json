@@ -1,0 +1,688 @@
+{
+  "models": {
+    "api": {
+      "model": "gpt-6-luna",
+      "reasoning_effort": "medium",
+      "temperature": null
+    },
+    "embedding": {
+      "id": "sentence-transformers/all-mpnet-base-v2",
+      "revision": "e8c3b32edf5434bc2275fc9bab85f82640a19130"
+    },
+    "models": {
+      "0.5B": {
+        "hidden_size": 896,
+        "id": "Qwen/Qwen2.5-0.5B-Instruct",
+        "layers": 24,
+        "revision": "7ae557604adf67be50417f59c2c2f167def9a775"
+      },
+      "1.5B": {
+        "id": "Qwen/Qwen2.5-1.5B-Instruct",
+        "revision": null
+      },
+      "3B": {
+        "id": "Qwen/Qwen2.5-3B-Instruct",
+        "revision": null
+      },
+      "7B": {
+        "id": "Qwen/Qwen2.5-7B-Instruct",
+        "revision": null
+      }
+    },
+    "primary": "0.5B"
+  },
+  "x": {
+    "aliases": [
+      "lorry"
+    ],
+    "ambiguity": "Low; lorry is the common British English equivalent.",
+    "audit": {
+      "id": "c01-06",
+      "missing_aliases": [],
+      "reason": "Clear, familiar, and broadly accurate; the part of speech is correctly given as a noun. “Lorry” is the standard British English equivalent.",
+      "verdict": "pass"
+    },
+    "category": "乗り物",
+    "clarity": "Very clear and widely understood.",
+    "concreteness": "Highly tangible and easy to picture.",
+    "definition": "A large motor vehicle used for carrying goods.",
+    "excluded_reasons": [],
+    "familiarity": "Very familiar.",
+    "generation_rank": 6,
+    "id": "c01-06",
+    "name": "truck",
+    "pos": "noun"
+  },
+  "y_candidates": [
+    {
+      "aliases": [
+        "auto",
+        "automobile",
+        "motorcar"
+      ],
+      "ambiguity": "Low; the common meaning is clear.",
+      "audit": {
+        "id": "c01-06-y-01",
+        "missing_aliases": [
+          "auto",
+          "motorcar"
+        ],
+        "reason": "Clear and accurate for the common meaning of car; noun, and neither a synonym nor a direct hypernym or hyponym of truck.",
+        "verdict": "pass"
+      },
+      "category": "乗り物",
+      "clarity": "Very clear and widely understood.",
+      "concreteness": "Highly tangible and easy to picture.",
+      "definition": "A road vehicle with an engine, usually designed to carry a small number of people.",
+      "dxy": 0.26066458225250244,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Extremely familiar.",
+      "generation_rank": 1,
+      "id": "c01-06-y-01",
+      "name": "car",
+      "pair_id": "c01-06-01",
+      "pos": "noun",
+      "rank": 9,
+      "token_diff": 0,
+      "x_id": "c01-06",
+      "x_tokens": 1,
+      "y_tokens": 1
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Low; the passenger vehicle meaning is common.",
+      "audit": {
+        "id": "c01-06-y-02",
+        "missing_aliases": [],
+        "reason": "Clear and accurate; noun, and distinct from truck rather than a synonym or direct hypernym or hyponym.",
+        "verdict": "pass"
+      },
+      "category": "乗り物",
+      "clarity": "Very clear and widely understood.",
+      "concreteness": "Highly tangible and easy to picture.",
+      "definition": "A large road vehicle that carries many passengers.",
+      "dxy": 0.2416543960571289,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Extremely familiar.",
+      "generation_rank": 2,
+      "id": "c01-06-y-02",
+      "name": "bus",
+      "pair_id": "c01-06-02",
+      "pos": "noun",
+      "rank": 10,
+      "token_diff": 0,
+      "x_id": "c01-06",
+      "x_tokens": 1,
+      "y_tokens": 1
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Low; the vehicle meaning is common.",
+      "audit": {
+        "id": "c01-06-y-03",
+        "missing_aliases": [],
+        "reason": "Clear and broadly accurate for a van; noun, and not a synonym or direct hypernym or hyponym of truck.",
+        "verdict": "pass"
+      },
+      "category": "乗り物",
+      "clarity": "Clear and widely understood.",
+      "concreteness": "Highly tangible and easy to picture.",
+      "definition": "A road vehicle with an enclosed space for carrying people or goods.",
+      "dxy": 0.210746169090271,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Very familiar.",
+      "generation_rank": 3,
+      "id": "c01-06-y-03",
+      "name": "van",
+      "pair_id": "c01-06-03",
+      "pos": "noun",
+      "rank": 11,
+      "token_diff": 0,
+      "x_id": "c01-06",
+      "x_tokens": 1,
+      "y_tokens": 1
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Low; the vehicle meaning is familiar.",
+      "audit": {
+        "id": "c01-06-y-04",
+        "missing_aliases": [],
+        "reason": "Clear and accurate for a tractor; noun, and distinct from truck rather than a synonym or direct hypernym or hyponym.",
+        "verdict": "pass"
+      },
+      "category": "乗り物",
+      "clarity": "Clear and widely understood.",
+      "concreteness": "Highly tangible and easy to picture.",
+      "definition": "A powerful vehicle designed to pull farm equipment or other loads.",
+      "dxy": 0.27506154775619507,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Very familiar.",
+      "generation_rank": 4,
+      "id": "c01-06-y-04",
+      "name": "tractor",
+      "pair_id": "c01-06-04",
+      "pos": "noun",
+      "rank": 8,
+      "token_diff": 0,
+      "x_id": "c01-06",
+      "x_tokens": 1,
+      "y_tokens": 1
+    },
+    {
+      "aliases": [
+        "fork truck",
+        "lift truck"
+      ],
+      "ambiguity": "Low; the warehouse vehicle meaning is clear.",
+      "audit": {
+        "id": "c01-06-y-05",
+        "missing_aliases": [
+          "lift truck"
+        ],
+        "reason": "Clear and accurate for a forklift; noun, and not a synonym or direct hypernym or hyponym of truck.",
+        "verdict": "pass"
+      },
+      "category": "乗り物",
+      "clarity": "Clear with a little context.",
+      "concreteness": "Highly tangible and easy to picture.",
+      "definition": "A small powered vehicle with lifting forks used to move heavy loads.",
+      "dxy": 0.30002838373184204,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Fairly familiar.",
+      "generation_rank": 5,
+      "id": "c01-06-y-05",
+      "name": "forklift",
+      "pair_id": "c01-06-05",
+      "pos": "noun",
+      "rank": 17,
+      "token_diff": 1,
+      "x_id": "c01-06",
+      "x_tokens": 1,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [
+        "bike",
+        "motorbike"
+      ],
+      "ambiguity": "Low; the vehicle meaning is common.",
+      "audit": {
+        "id": "c01-06-y-06",
+        "missing_aliases": [
+          "bike"
+        ],
+        "reason": "Clear and accurate; noun, and distinct from truck rather than a synonym or direct hypernym or hyponym.",
+        "verdict": "pass"
+      },
+      "category": "乗り物",
+      "clarity": "Very clear and widely understood.",
+      "concreteness": "Highly tangible and easy to picture.",
+      "definition": "A two-wheeled motor vehicle ridden by one or two people.",
+      "dxy": 0.38475173711776733,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Very familiar.",
+      "generation_rank": 6,
+      "id": "c01-06-y-06",
+      "name": "motorcycle",
+      "pair_id": "c01-06-06",
+      "pos": "noun",
+      "rank": 15,
+      "token_diff": 1,
+      "x_id": "c01-06",
+      "x_tokens": 1,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [
+        "bike",
+        "cycle"
+      ],
+      "ambiguity": "Low; the common meaning is clear.",
+      "audit": {
+        "id": "c01-06-y-07",
+        "missing_aliases": [
+          "cycle"
+        ],
+        "reason": "Clear and accurate; noun, and not a synonym or direct hypernym or hyponym of truck.",
+        "verdict": "pass"
+      },
+      "category": "乗り物",
+      "clarity": "Very clear and widely understood.",
+      "concreteness": "Highly tangible and easy to picture.",
+      "definition": "A two-wheeled vehicle propelled by a rider turning pedals.",
+      "dxy": 0.5585589408874512,
+      "eligible": false,
+      "excluded_reasons": [
+        "duplicate_Y_alias"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "Extremely familiar.",
+      "generation_rank": 7,
+      "id": "c01-06-y-07",
+      "name": "bicycle",
+      "pair_id": "c01-06-07",
+      "pos": "noun",
+      "rank": null,
+      "token_diff": 1,
+      "x_id": "c01-06",
+      "x_tokens": 1,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Low; the railway meaning is common.",
+      "audit": {
+        "id": "c01-06-y-08",
+        "missing_aliases": [],
+        "reason": "Clear and broadly accurate; noun, and distinct from truck rather than a synonym or direct hypernym or hyponym.",
+        "verdict": "pass"
+      },
+      "category": "乗り物",
+      "clarity": "Very clear and widely understood.",
+      "concreteness": "Highly tangible and easy to picture.",
+      "definition": "A series of connected vehicles that travels along railway tracks.",
+      "dxy": 0.4764273166656494,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": true,
+      "familiarity": "Extremely familiar.",
+      "generation_rank": 8,
+      "id": "c01-06-y-08",
+      "name": "train",
+      "pair_id": "c01-06-08",
+      "pos": "noun",
+      "rank": 5,
+      "token_diff": 0,
+      "x_id": "c01-06",
+      "x_tokens": 1,
+      "y_tokens": 1
+    },
+    {
+      "aliases": [
+        "aeroplane",
+        "plane"
+      ],
+      "ambiguity": "Low; the common meaning is clear.",
+      "audit": {
+        "id": "c01-06-y-09",
+        "missing_aliases": [],
+        "reason": "Clear and accurate; noun, and not a synonym or direct hypernym or hyponym of truck.",
+        "verdict": "pass"
+      },
+      "category": "乗り物",
+      "clarity": "Very clear and widely understood.",
+      "concreteness": "Highly tangible and easy to picture.",
+      "definition": "A powered aircraft with wings that carries people or goods through the air.",
+      "dxy": 0.38782620429992676,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Extremely familiar.",
+      "generation_rank": 9,
+      "id": "c01-06-y-09",
+      "name": "airplane",
+      "pair_id": "c01-06-09",
+      "pos": "noun",
+      "rank": 14,
+      "token_diff": 1,
+      "x_id": "c01-06",
+      "x_tokens": 1,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [
+        "vessel"
+      ],
+      "ambiguity": "Low; the watercraft meaning is common.",
+      "audit": {
+        "id": "c01-06-y-10",
+        "missing_aliases": [],
+        "reason": "Clear and accurate for the common meaning of ship; noun, and distinct from truck rather than a synonym or direct hypernym or hyponym.",
+        "verdict": "pass"
+      },
+      "category": "乗り物",
+      "clarity": "Clear and widely understood.",
+      "concreteness": "Highly tangible and easy to picture.",
+      "definition": "A large vessel that travels on water and carries people or goods.",
+      "dxy": 0.294758141040802,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Very familiar.",
+      "generation_rank": 10,
+      "id": "c01-06-y-10",
+      "name": "ship",
+      "pair_id": "c01-06-10",
+      "pos": "noun",
+      "rank": 7,
+      "token_diff": 0,
+      "x_id": "c01-06",
+      "x_tokens": 1,
+      "y_tokens": 1
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Moderate; it can also mean a preview of a film.",
+      "audit": {
+        "id": "c01-06-y-11",
+        "missing_aliases": [],
+        "reason": "The vehicle sense is clearly defined and the alternate film sense is noted; noun, and not a synonym or direct hypernym or hyponym of truck.",
+        "verdict": "pass"
+      },
+      "category": "乗り物",
+      "clarity": "Clear when the vehicle sense is specified.",
+      "concreteness": "Highly tangible and easy to picture.",
+      "definition": "A wheeled vehicle designed to be pulled by another vehicle.",
+      "dxy": 0.3452284336090088,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Very familiar.",
+      "generation_rank": 11,
+      "id": "c01-06-y-11",
+      "name": "trailer",
+      "pair_id": "c01-06-11",
+      "pos": "noun",
+      "rank": 16,
+      "token_diff": 1,
+      "x_id": "c01-06",
+      "x_tokens": 1,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [
+        "roadway"
+      ],
+      "ambiguity": "Low; the route meaning is common.",
+      "audit": {
+        "id": "c01-06-y-12",
+        "missing_aliases": [],
+        "reason": "Clear and accurate; noun, and distinct from truck rather than a synonym or direct hypernym or hyponym.",
+        "verdict": "pass"
+      },
+      "category": "乗り物",
+      "clarity": "Very clear and widely understood.",
+      "concreteness": "Tangible and easy to picture.",
+      "definition": "A prepared route on land for vehicles to travel along.",
+      "dxy": 0.5232686400413513,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": true,
+      "familiarity": "Extremely familiar.",
+      "generation_rank": 12,
+      "id": "c01-06-y-12",
+      "name": "road",
+      "pair_id": "c01-06-12",
+      "pos": "noun",
+      "rank": 3,
+      "token_diff": 0,
+      "x_id": "c01-06",
+      "x_tokens": 1,
+      "y_tokens": 1
+    },
+    {
+      "aliases": [
+        "storehouse"
+      ],
+      "ambiguity": "Low; the storage-building meaning is clear.",
+      "audit": {
+        "id": "c01-06-y-13",
+        "missing_aliases": [],
+        "reason": "Clear and accurate; noun, and not a synonym or direct hypernym or hyponym of truck.",
+        "verdict": "pass"
+      },
+      "category": "乗り物",
+      "clarity": "Clear and widely understood.",
+      "concreteness": "Tangible and easy to picture.",
+      "definition": "A large building used for storing goods.",
+      "dxy": 0.5020716190338135,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": true,
+      "familiarity": "Very familiar.",
+      "generation_rank": 13,
+      "id": "c01-06-y-13",
+      "name": "warehouse",
+      "pair_id": "c01-06-13",
+      "pos": "noun",
+      "rank": 4,
+      "token_diff": 0,
+      "x_id": "c01-06",
+      "x_tokens": 1,
+      "y_tokens": 1
+    },
+    {
+      "aliases": [
+        "cargo container",
+        "intermodal container"
+      ],
+      "ambiguity": "Low; the freight container meaning is clear.",
+      "audit": {
+        "id": "c01-06-y-14",
+        "missing_aliases": [
+          "intermodal container"
+        ],
+        "reason": "Clear and accurate; noun, and distinct from truck rather than a synonym or direct hypernym or hyponym.",
+        "verdict": "pass"
+      },
+      "category": "乗り物",
+      "clarity": "Clear with ordinary context.",
+      "concreteness": "Highly tangible and easy to picture.",
+      "definition": "A large sturdy container used to transport goods by ship, train, or truck.",
+      "dxy": 0.2555112838745117,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Fairly familiar.",
+      "generation_rank": 14,
+      "id": "c01-06-y-14",
+      "name": "shipping container",
+      "pair_id": "c01-06-14",
+      "pos": "noun",
+      "rank": 18,
+      "token_diff": 1,
+      "x_id": "c01-06",
+      "x_tokens": 1,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [
+        "skid"
+      ],
+      "ambiguity": "Moderate; the word has other meanings in different contexts.",
+      "audit": {
+        "id": "c01-06-y-15",
+        "missing_aliases": [
+          "skid"
+        ],
+        "reason": "Clear and accurate for the goods-handling sense; noun, and not a synonym or direct hypernym or hyponym of truck.",
+        "verdict": "pass"
+      },
+      "category": "乗り物",
+      "clarity": "Clear when the goods-handling sense is specified.",
+      "concreteness": "Highly tangible and easy to picture.",
+      "definition": "A flat platform used to store or move goods.",
+      "dxy": 0.4402431845664978,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Fairly familiar.",
+      "generation_rank": 15,
+      "id": "c01-06-y-15",
+      "name": "pallet",
+      "pair_id": "c01-06-15",
+      "pos": "noun",
+      "rank": 13,
+      "token_diff": 1,
+      "x_id": "c01-06",
+      "x_tokens": 1,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [
+        "motor"
+      ],
+      "ambiguity": "Moderate; it can refer to several kinds of machine.",
+      "audit": {
+        "id": "c01-06-y-16",
+        "missing_aliases": [],
+        "reason": "Clear and broadly accurate; noun, and distinct from truck rather than a synonym or direct hypernym or hyponym.",
+        "verdict": "pass"
+      },
+      "category": "乗り物",
+      "clarity": "Clear in a mechanical context.",
+      "concreteness": "Tangible and easy to picture.",
+      "definition": "A machine that converts energy into motion or power.",
+      "dxy": 0.5640088319778442,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": true,
+      "familiarity": "Extremely familiar.",
+      "generation_rank": 16,
+      "id": "c01-06-y-16",
+      "name": "engine",
+      "pair_id": "c01-06-16",
+      "pos": "noun",
+      "rank": 2,
+      "token_diff": 0,
+      "x_id": "c01-06",
+      "x_tokens": 1,
+      "y_tokens": 1
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Moderate; it has several related uses.",
+      "audit": {
+        "id": "c01-06-y-17",
+        "missing_aliases": [],
+        "reason": "Clear and broadly accurate; noun, and not a synonym or direct hypernym or hyponym of truck.",
+        "verdict": "pass"
+      },
+      "category": "乗り物",
+      "clarity": "Clear and widely understood.",
+      "concreteness": "Highly tangible and easy to picture.",
+      "definition": "A circular object that turns around an axle and helps a vehicle move.",
+      "dxy": 0.4284072518348694,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Extremely familiar.",
+      "generation_rank": 17,
+      "id": "c01-06-y-17",
+      "name": "wheel",
+      "pair_id": "c01-06-17",
+      "pos": "noun",
+      "rank": 6,
+      "token_diff": 0,
+      "x_id": "c01-06",
+      "x_tokens": 1,
+      "y_tokens": 1
+    },
+    {
+      "aliases": [
+        "fridge"
+      ],
+      "ambiguity": "Low; the household appliance meaning is common.",
+      "audit": {
+        "id": "c01-06-y-18",
+        "missing_aliases": [],
+        "reason": "Clear and accurate; noun, and distinct from truck rather than a synonym or direct hypernym or hyponym.",
+        "verdict": "pass"
+      },
+      "category": "乗り物",
+      "clarity": "Very clear and widely understood.",
+      "concreteness": "Highly tangible and easy to picture.",
+      "definition": "An appliance that keeps food and drinks cold.",
+      "dxy": 0.5927344560623169,
+      "eligible": false,
+      "excluded_reasons": [
+        "token_difference"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "Extremely familiar.",
+      "generation_rank": 18,
+      "id": "c01-06-y-18",
+      "name": "refrigerator",
+      "pair_id": "c01-06-18",
+      "pos": "noun",
+      "rank": null,
+      "token_diff": 2,
+      "x_id": "c01-06",
+      "x_tokens": 1,
+      "y_tokens": 3
+    },
+    {
+      "aliases": [
+        "couch"
+      ],
+      "ambiguity": "Low; the furniture meaning is common.",
+      "audit": {
+        "id": "c01-06-y-19",
+        "missing_aliases": [],
+        "reason": "Clear and accurate; noun, and not a synonym or direct hypernym or hyponym of truck.",
+        "verdict": "pass"
+      },
+      "category": "乗り物",
+      "clarity": "Very clear and widely understood.",
+      "concreteness": "Highly tangible and easy to picture.",
+      "definition": "A long upholstered seat designed for several people.",
+      "dxy": 0.5792033672332764,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Extremely familiar.",
+      "generation_rank": 19,
+      "id": "c01-06-y-19",
+      "name": "sofa",
+      "pair_id": "c01-06-19",
+      "pos": "noun",
+      "rank": 12,
+      "token_diff": 1,
+      "x_id": "c01-06",
+      "x_tokens": 1,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Low; the plant meaning is common.",
+      "audit": {
+        "id": "c01-06-y-20",
+        "missing_aliases": [],
+        "reason": "Clear and accurate; noun, and distinct from truck rather than a synonym or direct hypernym or hyponym.",
+        "verdict": "pass"
+      },
+      "category": "乗り物",
+      "clarity": "Very clear and widely understood.",
+      "concreteness": "Highly tangible and easy to picture.",
+      "definition": "A tall plant with a woody trunk, branches, and leaves.",
+      "dxy": 0.64853835105896,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": true,
+      "familiarity": "Extremely familiar.",
+      "generation_rank": 20,
+      "id": "c01-06-y-20",
+      "name": "tree",
+      "pair_id": "c01-06-20",
+      "pos": "noun",
+      "rank": 1,
+      "token_diff": 0,
+      "x_id": "c01-06",
+      "x_tokens": 1,
+      "y_tokens": 1
+    }
+  ]
+}

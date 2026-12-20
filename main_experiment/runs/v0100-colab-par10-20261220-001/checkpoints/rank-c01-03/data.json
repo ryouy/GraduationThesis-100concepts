@@ -1,0 +1,735 @@
+{
+  "models": {
+    "api": {
+      "model": "gpt-6-luna",
+      "reasoning_effort": "medium",
+      "temperature": null
+    },
+    "embedding": {
+      "id": "sentence-transformers/all-mpnet-base-v2",
+      "revision": "e8c3b32edf5434bc2275fc9bab85f82640a19130"
+    },
+    "models": {
+      "0.5B": {
+        "hidden_size": 896,
+        "id": "Qwen/Qwen2.5-0.5B-Instruct",
+        "layers": 24,
+        "revision": "7ae557604adf67be50417f59c2c2f167def9a775"
+      },
+      "1.5B": {
+        "id": "Qwen/Qwen2.5-1.5B-Instruct",
+        "revision": null
+      },
+      "3B": {
+        "id": "Qwen/Qwen2.5-3B-Instruct",
+        "revision": null
+      },
+      "7B": {
+        "id": "Qwen/Qwen2.5-7B-Instruct",
+        "revision": null
+      }
+    },
+    "primary": "0.5B"
+  },
+  "x": {
+    "aliases": [],
+    "ambiguity": "Low; usually a vehicle that travels on rails.",
+    "audit": {
+      "id": "c01-03",
+      "missing_aliases": [],
+      "reason": "The definition is clear but too narrow: many trains, including electric multiple-unit trains, are self-propelled rather than pulled by an engine. The part of speech is correctly given as a noun.",
+      "verdict": "fail"
+    },
+    "category": "乗り物",
+    "clarity": "Very clear and widely understood.",
+    "concreteness": "Highly tangible and easy to picture.",
+    "definition": "A series of connected rail vehicles pulled by an engine.",
+    "excluded_reasons": [
+      "concept_audit_fail"
+    ],
+    "familiarity": "Extremely familiar.",
+    "generation_rank": 3,
+    "id": "c01-03",
+    "name": "train",
+    "pos": "noun"
+  },
+  "y_candidates": [
+    {
+      "aliases": [
+        "omnibus"
+      ],
+      "ambiguity": "Low; usually a passenger-carrying road vehicle.",
+      "audit": {
+        "id": "c01-03-y-01",
+        "missing_aliases": [
+          "omnibus"
+        ],
+        "reason": "“Bus” is a familiar noun, and the definition is clear and broadly accurate. It is not a synonym, alias, direct hypernym, or direct hyponym of “train.”",
+        "verdict": "pass"
+      },
+      "category": "乗り物",
+      "clarity": "Very clear and widely understood.",
+      "concreteness": "Highly tangible and easy to picture.",
+      "definition": "A large road vehicle that carries passengers.",
+      "dxy": 0.46349406242370605,
+      "eligible": false,
+      "excluded_reasons": [
+        "X_ineligible"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "Extremely familiar.",
+      "generation_rank": 1,
+      "id": "c01-03-y-01",
+      "name": "bus",
+      "pair_id": "c01-03-01",
+      "pos": "noun",
+      "rank": null,
+      "token_diff": 0,
+      "x_id": "c01-03",
+      "x_tokens": 1,
+      "y_tokens": 1
+    },
+    {
+      "aliases": [
+        "auto",
+        "automobile",
+        "motorcar"
+      ],
+      "ambiguity": "Low; usually a passenger vehicle for roads.",
+      "audit": {
+        "id": "c01-03-y-02",
+        "missing_aliases": [
+          "auto",
+          "motorcar"
+        ],
+        "reason": "“Car” is a familiar noun, and the definition is clear and broadly accurate. It is not a synonym, alias, direct hypernym, or direct hyponym of “train.”",
+        "verdict": "pass"
+      },
+      "category": "乗り物",
+      "clarity": "Very clear and widely understood.",
+      "concreteness": "Highly tangible and easy to picture.",
+      "definition": "A road vehicle with an engine that carries a small number of people.",
+      "dxy": 0.45575833320617676,
+      "eligible": false,
+      "excluded_reasons": [
+        "X_ineligible"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "Extremely familiar.",
+      "generation_rank": 2,
+      "id": "c01-03-y-02",
+      "name": "car",
+      "pair_id": "c01-03-02",
+      "pos": "noun",
+      "rank": null,
+      "token_diff": 0,
+      "x_id": "c01-03",
+      "x_tokens": 1,
+      "y_tokens": 1
+    },
+    {
+      "aliases": [
+        "bike",
+        "cycle"
+      ],
+      "ambiguity": "Low; usually a pedal-powered two-wheeled vehicle.",
+      "audit": {
+        "id": "c01-03-y-03",
+        "missing_aliases": [
+          "cycle"
+        ],
+        "reason": "“Bicycle” is a familiar noun, and the definition is clear and accurate. It is not a synonym, alias, direct hypernym, or direct hyponym of “train.”",
+        "verdict": "pass"
+      },
+      "category": "乗り物",
+      "clarity": "Very clear and widely understood.",
+      "concreteness": "Highly tangible and easy to picture.",
+      "definition": "A two-wheeled vehicle that a rider moves by pedaling.",
+      "dxy": 0.651456356048584,
+      "eligible": false,
+      "excluded_reasons": [
+        "X_ineligible"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "Extremely familiar.",
+      "generation_rank": 3,
+      "id": "c01-03-y-03",
+      "name": "bicycle",
+      "pair_id": "c01-03-03",
+      "pos": "noun",
+      "rank": null,
+      "token_diff": 1,
+      "x_id": "c01-03",
+      "x_tokens": 1,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [
+        "aeroplane",
+        "plane"
+      ],
+      "ambiguity": "Low; usually a powered aircraft with fixed wings.",
+      "audit": {
+        "id": "c01-03-y-04",
+        "missing_aliases": [],
+        "reason": "“Airplane” is a familiar noun, and the definition is clear and broadly accurate. It is not a synonym, alias, direct hypernym, or direct hyponym of “train.”",
+        "verdict": "pass"
+      },
+      "category": "乗り物",
+      "clarity": "Very clear and widely understood.",
+      "concreteness": "Highly tangible and easy to picture.",
+      "definition": "A powered vehicle with wings that flies through the air.",
+      "dxy": 0.5696671605110168,
+      "eligible": false,
+      "excluded_reasons": [
+        "X_ineligible"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "Extremely familiar.",
+      "generation_rank": 4,
+      "id": "c01-03-y-04",
+      "name": "airplane",
+      "pair_id": "c01-03-04",
+      "pos": "noun",
+      "rank": null,
+      "token_diff": 1,
+      "x_id": "c01-03",
+      "x_tokens": 1,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Low; usually a large watercraft.",
+      "audit": {
+        "id": "c01-03-y-05",
+        "missing_aliases": [],
+        "reason": "“Ship” is a familiar noun, and the definition is clear and broadly accurate. It is not a synonym, alias, direct hypernym, or direct hyponym of “train.”",
+        "verdict": "pass"
+      },
+      "category": "乗り物",
+      "clarity": "Very clear and widely understood.",
+      "concreteness": "Highly tangible and easy to picture.",
+      "definition": "A large vessel that travels across water.",
+      "dxy": 0.5744602084159851,
+      "eligible": false,
+      "excluded_reasons": [
+        "X_ineligible"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "Extremely familiar.",
+      "generation_rank": 5,
+      "id": "c01-03-y-05",
+      "name": "ship",
+      "pair_id": "c01-03-05",
+      "pos": "noun",
+      "rank": null,
+      "token_diff": 0,
+      "x_id": "c01-03",
+      "x_tokens": 1,
+      "y_tokens": 1
+    },
+    {
+      "aliases": [
+        "engine",
+        "loco"
+      ],
+      "ambiguity": "Low; usually the powered vehicle at the front of a train.",
+      "audit": {
+        "id": "c01-03-y-06",
+        "missing_aliases": [
+          "loco"
+        ],
+        "reason": "“Locomotive” is a familiar noun, and the definition is clear and accurate. It is related to trains but is not their synonym, alias, or direct hypernym or hyponym.",
+        "verdict": "pass"
+      },
+      "category": "乗り物",
+      "clarity": "Clear and easy to understand.",
+      "concreteness": "Highly tangible and easy to picture.",
+      "definition": "A powered rail vehicle that pulls or pushes other rail vehicles.",
+      "dxy": 0.2200000286102295,
+      "eligible": false,
+      "excluded_reasons": [
+        "X_ineligible",
+        "token_difference"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "Familiar to most people.",
+      "generation_rank": 6,
+      "id": "c01-03-y-06",
+      "name": "locomotive",
+      "pair_id": "c01-03-06",
+      "pos": "noun",
+      "rank": null,
+      "token_diff": 2,
+      "x_id": "c01-03",
+      "x_tokens": 1,
+      "y_tokens": 3
+    },
+    {
+      "aliases": [
+        "railroad"
+      ],
+      "ambiguity": "Low; usually a route or system for rail transport.",
+      "audit": {
+        "id": "c01-03-y-07",
+        "missing_aliases": [],
+        "reason": "“Railway” is a familiar noun, and the definition is clear and broadly accurate. A railway is related to trains but is not their synonym, alias, or direct hypernym or hyponym.",
+        "verdict": "pass"
+      },
+      "category": "乗り物",
+      "clarity": "Clear and easy to understand.",
+      "concreteness": "Tangible, though it can refer to a large system.",
+      "definition": "A system of tracks and facilities used by trains.",
+      "dxy": 0.40257978439331055,
+      "eligible": false,
+      "excluded_reasons": [
+        "X_ineligible"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "Extremely familiar.",
+      "generation_rank": 7,
+      "id": "c01-03-y-07",
+      "name": "railway",
+      "pair_id": "c01-03-07",
+      "pos": "noun",
+      "rank": null,
+      "token_diff": 1,
+      "x_id": "c01-03",
+      "x_tokens": 1,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [
+        "rail station",
+        "station",
+        "train station"
+      ],
+      "ambiguity": "Low; usually a passenger stop on a railway.",
+      "audit": {
+        "id": "c01-03-y-08",
+        "missing_aliases": [
+          "station"
+        ],
+        "reason": "“Railway station” is a familiar noun, and the definition is clear and accurate for its usual passenger context. It is not a synonym, alias, direct hypernym, or direct hyponym of “train.”",
+        "verdict": "pass"
+      },
+      "category": "乗り物",
+      "clarity": "Very clear and widely understood.",
+      "concreteness": "Highly tangible and easy to picture.",
+      "definition": "A place where trains stop so passengers can board or leave.",
+      "dxy": 0.4764963388442993,
+      "eligible": false,
+      "excluded_reasons": [
+        "X_ineligible",
+        "token_difference"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "Extremely familiar.",
+      "generation_rank": 8,
+      "id": "c01-03-y-08",
+      "name": "railway station",
+      "pair_id": "c01-03-08",
+      "pos": "noun",
+      "rank": null,
+      "token_diff": 2,
+      "x_id": "c01-03",
+      "x_tokens": 1,
+      "y_tokens": 3
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Moderate; the word has several common meanings.",
+      "audit": {
+        "id": "c01-03-y-09",
+        "missing_aliases": [],
+        "reason": "“Platform” is a familiar noun. The definition is clear in its railway sense, and the noted ambiguity with other common meanings is appropriate. It is not a synonym, alias, direct hypernym, or direct hyponym of “train.”",
+        "verdict": "pass"
+      },
+      "category": "乗り物",
+      "clarity": "Clear in a railway context.",
+      "concreteness": "Highly tangible and easy to picture.",
+      "definition": "A raised area beside a railway track where passengers wait for trains.",
+      "dxy": 0.572293758392334,
+      "eligible": false,
+      "excluded_reasons": [
+        "X_ineligible"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "Extremely familiar.",
+      "generation_rank": 9,
+      "id": "c01-03-y-09",
+      "name": "platform",
+      "pair_id": "c01-03-09",
+      "pos": "noun",
+      "rank": null,
+      "token_diff": 0,
+      "x_id": "c01-03",
+      "x_tokens": 1,
+      "y_tokens": 1
+    },
+    {
+      "aliases": [
+        "rail track",
+        "railroad track",
+        "track"
+      ],
+      "ambiguity": "Low; usually the rails on which trains travel.",
+      "audit": {
+        "id": "c01-03-y-10",
+        "missing_aliases": [
+          "track",
+          "railroad track"
+        ],
+        "reason": "“Railway track” is a familiar noun, and the definition is clear and accurate. It is related to trains but is not their synonym, alias, or direct hypernym or hyponym.",
+        "verdict": "pass"
+      },
+      "category": "乗り物",
+      "clarity": "Very clear and widely understood.",
+      "concreteness": "Highly tangible and easy to picture.",
+      "definition": "A pair of rails that guides the wheels of rail vehicles.",
+      "dxy": 0.40897661447525024,
+      "eligible": false,
+      "excluded_reasons": [
+        "X_ineligible",
+        "token_difference"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "Extremely familiar.",
+      "generation_rank": 10,
+      "id": "c01-03-y-10",
+      "name": "railway track",
+      "pair_id": "c01-03-10",
+      "pos": "noun",
+      "rank": null,
+      "token_diff": 2,
+      "x_id": "c01-03",
+      "x_tokens": 1,
+      "y_tokens": 3
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Moderate; tickets can grant entry or authorize travel.",
+      "audit": {
+        "id": "c01-03-y-11",
+        "missing_aliases": [],
+        "reason": "“Ticket” is a familiar noun, and the definition is clear and accurate for a travel ticket; its broader uses are reflected in the ambiguity note. It is not a synonym, alias, direct hypernym, or direct hyponym of “train.”",
+        "verdict": "pass"
+      },
+      "category": "乗り物",
+      "clarity": "Clear and easy to understand.",
+      "concreteness": "Tangible or visible on a screen.",
+      "definition": "A document or digital record that gives someone permission to travel.",
+      "dxy": 0.9186497926712036,
+      "eligible": false,
+      "excluded_reasons": [
+        "X_ineligible"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "Extremely familiar.",
+      "generation_rank": 11,
+      "id": "c01-03-y-11",
+      "name": "ticket",
+      "pair_id": "c01-03-11",
+      "pos": "noun",
+      "rank": null,
+      "token_diff": 0,
+      "x_id": "c01-03",
+      "x_tokens": 1,
+      "y_tokens": 1
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Low; usually someone being transported.",
+      "audit": {
+        "id": "c01-03-y-12",
+        "missing_aliases": [],
+        "reason": "“Passenger” is a familiar noun, and the definition is clear and accurate. It is not a synonym, alias, direct hypernym, or direct hyponym of “train.”",
+        "verdict": "pass"
+      },
+      "category": "乗り物",
+      "clarity": "Very clear and widely understood.",
+      "concreteness": "A person is tangible and easy to picture.",
+      "definition": "A person who travels in a vehicle without operating it.",
+      "dxy": 0.6852353811264038,
+      "eligible": false,
+      "excluded_reasons": [
+        "X_ineligible"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "Extremely familiar.",
+      "generation_rank": 12,
+      "id": "c01-03-y-12",
+      "name": "passenger",
+      "pair_id": "c01-03-12",
+      "pos": "noun",
+      "rank": null,
+      "token_diff": 1,
+      "x_id": "c01-03",
+      "x_tokens": 1,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [
+        "train guard"
+      ],
+      "ambiguity": "Moderate; the word also has musical and scientific meanings.",
+      "audit": {
+        "id": "c01-03-y-13",
+        "missing_aliases": [
+          "train guard"
+        ],
+        "reason": "“Conductor” is a familiar noun, and the definition is clear and broadly accurate for a public-transport conductor. Its other common meanings are appropriately noted. It is not a synonym, alias, direct hypernym, or direct hyponym of “train.”",
+        "verdict": "pass"
+      },
+      "category": "乗り物",
+      "clarity": "Clear in a public transport context.",
+      "concreteness": "A person is tangible and easy to picture.",
+      "definition": "A person who checks tickets and assists passengers on public transport.",
+      "dxy": 0.692969560623169,
+      "eligible": false,
+      "excluded_reasons": [
+        "X_ineligible"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "Familiar to most people.",
+      "generation_rank": 13,
+      "id": "c01-03-y-13",
+      "name": "conductor",
+      "pair_id": "c01-03-13",
+      "pos": "noun",
+      "rank": null,
+      "token_diff": 1,
+      "x_id": "c01-03",
+      "x_tokens": 1,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [
+        "schedule"
+      ],
+      "ambiguity": "Low; usually a schedule of transport services.",
+      "audit": {
+        "id": "c01-03-y-14",
+        "missing_aliases": [],
+        "reason": "“Timetable” is a familiar noun, and the definition is clear and accurate. It is not a synonym, alias, direct hypernym, or direct hyponym of “train.”",
+        "verdict": "pass"
+      },
+      "category": "乗り物",
+      "clarity": "Very clear and widely understood.",
+      "concreteness": "Visible as a printed or digital list.",
+      "definition": "A list showing the times when scheduled services depart or arrive.",
+      "dxy": 0.7101500034332275,
+      "eligible": false,
+      "excluded_reasons": [
+        "X_ineligible"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "Extremely familiar.",
+      "generation_rank": 14,
+      "id": "c01-03-y-14",
+      "name": "timetable",
+      "pair_id": "c01-03-14",
+      "pos": "noun",
+      "rank": null,
+      "token_diff": 1,
+      "x_id": "c01-03",
+      "x_tokens": 1,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Low; usually an enclosed passage through land or under an obstacle.",
+      "audit": {
+        "id": "c01-03-y-15",
+        "missing_aliases": [],
+        "reason": "“Tunnel” is a familiar noun, and the definition is clear and broadly accurate. It is not a synonym, alias, direct hypernym, or direct hyponym of “train.”",
+        "verdict": "pass"
+      },
+      "category": "乗り物",
+      "clarity": "Very clear and widely understood.",
+      "concreteness": "Highly tangible and easy to picture.",
+      "definition": "An underground or enclosed passage through which people or vehicles can travel.",
+      "dxy": 0.6954964995384216,
+      "eligible": false,
+      "excluded_reasons": [
+        "X_ineligible"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "Extremely familiar.",
+      "generation_rank": 15,
+      "id": "c01-03-y-15",
+      "name": "tunnel",
+      "pair_id": "c01-03-15",
+      "pos": "noun",
+      "rank": null,
+      "token_diff": 1,
+      "x_id": "c01-03",
+      "x_tokens": 1,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Moderate; the word has several unrelated meanings.",
+      "audit": {
+        "id": "c01-03-y-16",
+        "missing_aliases": [],
+        "reason": "“Bridge” is a familiar noun, and the definition is clear and broadly accurate. It is not a synonym, alias, direct hypernym, or direct hyponym of “train.”",
+        "verdict": "pass"
+      },
+      "category": "乗り物",
+      "clarity": "Clear in its structural sense.",
+      "concreteness": "Highly tangible and easy to picture.",
+      "definition": "A structure built over an obstacle to let people or vehicles cross it.",
+      "dxy": 0.712562084197998,
+      "eligible": false,
+      "excluded_reasons": [
+        "X_ineligible"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "Extremely familiar.",
+      "generation_rank": 16,
+      "id": "c01-03-y-16",
+      "name": "bridge",
+      "pair_id": "c01-03-16",
+      "pos": "noun",
+      "rank": null,
+      "token_diff": 0,
+      "x_id": "c01-03",
+      "x_tokens": 1,
+      "y_tokens": 1
+    },
+    {
+      "aliases": [
+        "airfield"
+      ],
+      "ambiguity": "Low; usually a facility for air travel.",
+      "audit": {
+        "id": "c01-03-y-17",
+        "missing_aliases": [],
+        "reason": "“Airport” is a familiar noun, and the definition is clear and accurate. It is not a synonym, alias, direct hypernym, or direct hyponym of “train.”",
+        "verdict": "pass"
+      },
+      "category": "乗り物",
+      "clarity": "Very clear and widely understood.",
+      "concreteness": "Highly tangible and easy to picture.",
+      "definition": "A place with facilities for aircraft to take off and land.",
+      "dxy": 0.7778481841087341,
+      "eligible": false,
+      "excluded_reasons": [
+        "X_ineligible"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "Extremely familiar.",
+      "generation_rank": 17,
+      "id": "c01-03-y-17",
+      "name": "airport",
+      "pair_id": "c01-03-17",
+      "pos": "noun",
+      "rank": null,
+      "token_diff": 0,
+      "x_id": "c01-03",
+      "x_tokens": 1,
+      "y_tokens": 1
+    },
+    {
+      "aliases": [
+        "harbour"
+      ],
+      "ambiguity": "Low; usually a protected place for vessels.",
+      "audit": {
+        "id": "c01-03-y-18",
+        "missing_aliases": [],
+        "reason": "“Harbor” is a familiar noun, and the definition is clear and accurate for its usual sheltered-water sense. It is not a synonym, alias, direct hypernym, or direct hyponym of “train.”",
+        "verdict": "pass"
+      },
+      "category": "乗り物",
+      "clarity": "Clear and easy to understand.",
+      "concreteness": "Highly tangible and easy to picture.",
+      "definition": "A sheltered area of water where boats and ships can anchor.",
+      "dxy": 0.8688282370567322,
+      "eligible": false,
+      "excluded_reasons": [
+        "X_ineligible"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "Familiar to most people.",
+      "generation_rank": 18,
+      "id": "c01-03-y-18",
+      "name": "harbor",
+      "pair_id": "c01-03-18",
+      "pos": "noun",
+      "rank": null,
+      "token_diff": 1,
+      "x_id": "c01-03",
+      "x_tokens": 1,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [
+        "lift"
+      ],
+      "ambiguity": "Low; usually a device for moving people between building levels.",
+      "audit": {
+        "id": "c01-03-y-19",
+        "missing_aliases": [],
+        "reason": "“Elevator” is a familiar noun, and the definition is clear and accurate. It is not a synonym, alias, direct hypernym, or direct hyponym of “train.”",
+        "verdict": "pass"
+      },
+      "category": "乗り物",
+      "clarity": "Very clear and widely understood.",
+      "concreteness": "Highly tangible and easy to picture.",
+      "definition": "A powered platform or compartment that carries people between floors of a building.",
+      "dxy": 0.6470587253570557,
+      "eligible": false,
+      "excluded_reasons": [
+        "X_ineligible"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "Extremely familiar.",
+      "generation_rank": 19,
+      "id": "c01-03-y-19",
+      "name": "elevator",
+      "pair_id": "c01-03-19",
+      "pos": "noun",
+      "rank": null,
+      "token_diff": 1,
+      "x_id": "c01-03",
+      "x_tokens": 1,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [
+        "conveyor"
+      ],
+      "ambiguity": "Low; usually a mechanical system for moving materials.",
+      "audit": {
+        "id": "c01-03-y-20",
+        "missing_aliases": [],
+        "reason": "“Conveyor belt” is a familiar noun, and the definition is clear and accurate. It is not a synonym, alias, direct hypernym, or direct hyponym of “train.”",
+        "verdict": "pass"
+      },
+      "category": "乗り物",
+      "clarity": "Clear and easy to understand.",
+      "concreteness": "Highly tangible and easy to picture.",
+      "definition": "A moving belt that carries objects from one place to another.",
+      "dxy": 0.6478129625320435,
+      "eligible": false,
+      "excluded_reasons": [
+        "X_ineligible",
+        "token_difference"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "Familiar to most people.",
+      "generation_rank": 20,
+      "id": "c01-03-y-20",
+      "name": "conveyor belt",
+      "pair_id": "c01-03-20",
+      "pos": "noun",
+      "rank": null,
+      "token_diff": 2,
+      "x_id": "c01-03",
+      "x_tokens": 1,
+      "y_tokens": 3
+    }
+  ]
+}

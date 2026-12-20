@@ -1,0 +1,707 @@
+{
+  "models": {
+    "api": {
+      "model": "gpt-6-luna",
+      "reasoning_effort": "medium",
+      "temperature": null
+    },
+    "embedding": {
+      "id": "sentence-transformers/all-mpnet-base-v2",
+      "revision": "e8c3b32edf5434bc2275fc9bab85f82640a19130"
+    },
+    "models": {
+      "0.5B": {
+        "hidden_size": 896,
+        "id": "Qwen/Qwen2.5-0.5B-Instruct",
+        "layers": 24,
+        "revision": "7ae557604adf67be50417f59c2c2f167def9a775"
+      },
+      "1.5B": {
+        "id": "Qwen/Qwen2.5-1.5B-Instruct",
+        "revision": null
+      },
+      "3B": {
+        "id": "Qwen/Qwen2.5-3B-Instruct",
+        "revision": null
+      },
+      "7B": {
+        "id": "Qwen/Qwen2.5-7B-Instruct",
+        "revision": null
+      }
+    },
+    "primary": "0.5B"
+  },
+  "x": {
+    "aliases": [],
+    "ambiguity": "Low; clearly refers to a marine crustacean.",
+    "audit": {
+      "id": "c02-08",
+      "missing_aliases": [],
+      "reason": "The definition is too narrow: spiny and slipper lobsters are lobsters but do not have the defining pair of large claws described here.",
+      "verdict": "fail"
+    },
+    "category": "海洋動物",
+    "clarity": "Clear; its shell and claws are distinctive.",
+    "concreteness": "High; a visible, physical animal.",
+    "definition": "A lobster is a large marine crustacean with a hard shell and a pair of claws.",
+    "excluded_reasons": [
+      "concept_audit_fail"
+    ],
+    "familiarity": "High; commonly known as food and wildlife.",
+    "generation_rank": 8,
+    "id": "c02-08",
+    "name": "lobster",
+    "pos": "noun"
+  },
+  "y_candidates": [
+    {
+      "aliases": [],
+      "ambiguity": "Low; clearly refers to a familiar crustacean.",
+      "audit": {
+        "id": "c02-08-y-01",
+        "missing_aliases": [],
+        "reason": "A familiar noun with a clear, broadly accurate definition. It is neither synonymous with nor a direct hypernym or hyponym of lobster.",
+        "verdict": "pass"
+      },
+      "category": "海洋動物",
+      "clarity": "Clear; its shell and pincers are distinctive.",
+      "concreteness": "High; a visible animal.",
+      "definition": "A crab is a marine or freshwater crustacean with a broad shell and two pincers.",
+      "dxy": 0.26327067613601685,
+      "eligible": false,
+      "excluded_reasons": [
+        "X_ineligible"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "High; widely known.",
+      "generation_rank": 1,
+      "id": "c02-08-y-01",
+      "name": "crab",
+      "pair_id": "c02-08-01",
+      "pos": "noun",
+      "rank": null,
+      "token_diff": 0,
+      "x_id": "c02-08",
+      "x_tokens": 2,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [
+        "prawn"
+      ],
+      "ambiguity": "Low; clearly refers to a small crustacean.",
+      "audit": {
+        "id": "c02-08-y-02",
+        "missing_aliases": [
+          "prawn"
+        ],
+        "reason": "A familiar noun with a clear, broadly accurate description. It is neither synonymous with nor a direct hypernym or hyponym of lobster.",
+        "verdict": "pass"
+      },
+      "category": "海洋動物",
+      "clarity": "Clear; its small size and shape are distinctive.",
+      "concreteness": "High; a visible animal.",
+      "definition": "A shrimp is a small aquatic crustacean with a slender body and long antennae.",
+      "dxy": 0.3602778911590576,
+      "eligible": false,
+      "excluded_reasons": [
+        "X_ineligible"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "High; commonly eaten and widely known.",
+      "generation_rank": 2,
+      "id": "c02-08-y-02",
+      "name": "shrimp",
+      "pair_id": "c02-08-02",
+      "pos": "noun",
+      "rank": null,
+      "token_diff": 0,
+      "x_id": "c02-08",
+      "x_tokens": 2,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Low; clearly refers to a shellfish.",
+      "audit": {
+        "id": "c02-08-y-03",
+        "missing_aliases": [],
+        "reason": "A familiar food and animal name; the definition is clear and broadly accurate. It has no direct synonym or hypernym/hyponym relation to lobster.",
+        "verdict": "pass"
+      },
+      "category": "海洋動物",
+      "clarity": "Clear; its rough shell is distinctive.",
+      "concreteness": "High; a physical marine animal.",
+      "definition": "An oyster is a marine mollusk that lives inside a rough, hinged shell.",
+      "dxy": 0.3958965539932251,
+      "eligible": false,
+      "excluded_reasons": [
+        "X_ineligible"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "High; commonly known as food.",
+      "generation_rank": 3,
+      "id": "c02-08-y-03",
+      "name": "oyster",
+      "pair_id": "c02-08-03",
+      "pos": "noun",
+      "rank": null,
+      "token_diff": 0,
+      "x_id": "c02-08",
+      "x_tokens": 2,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Low; clearly refers to a shellfish.",
+      "audit": {
+        "id": "c02-08-y-04",
+        "missing_aliases": [],
+        "reason": "A reasonably familiar noun with a clear, accurate description. It has no direct synonym or hypernym/hyponym relation to lobster.",
+        "verdict": "pass"
+      },
+      "category": "海洋動物",
+      "clarity": "Clear; its dark, narrow shell is characteristic.",
+      "concreteness": "High; a physical marine animal.",
+      "definition": "A mussel is a bivalve mollusk with a dark, elongated shell.",
+      "dxy": 0.4901660680770874,
+      "eligible": false,
+      "excluded_reasons": [
+        "X_ineligible"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "Medium; familiar as seafood.",
+      "generation_rank": 4,
+      "id": "c02-08-y-04",
+      "name": "mussel",
+      "pair_id": "c02-08-04",
+      "pos": "noun",
+      "rank": null,
+      "token_diff": 1,
+      "x_id": "c02-08",
+      "x_tokens": 2,
+      "y_tokens": 3
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Low; clearly refers to a shellfish.",
+      "audit": {
+        "id": "c02-08-y-05",
+        "missing_aliases": [],
+        "reason": "A familiar noun with a clear, accurate definition. It has no direct synonym or hypernym/hyponym relation to lobster.",
+        "verdict": "pass"
+      },
+      "category": "海洋動物",
+      "clarity": "Clear; its paired shell is easy to recognize.",
+      "concreteness": "High; a physical animal.",
+      "definition": "A clam is a bivalve mollusk that lives in a two-part shell.",
+      "dxy": 0.4111309051513672,
+      "eligible": false,
+      "excluded_reasons": [
+        "X_ineligible"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "High; commonly known as food.",
+      "generation_rank": 5,
+      "id": "c02-08-y-05",
+      "name": "clam",
+      "pair_id": "c02-08-05",
+      "pos": "noun",
+      "rank": null,
+      "token_diff": 0,
+      "x_id": "c02-08",
+      "x_tokens": 2,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Low; clearly refers to a marine mollusk.",
+      "audit": {
+        "id": "c02-08-y-06",
+        "missing_aliases": [],
+        "reason": "A familiar seafood noun with a clear, broadly accurate definition. It has no direct synonym or hypernym/hyponym relation to lobster.",
+        "verdict": "pass"
+      },
+      "category": "海洋動物",
+      "clarity": "Clear; its fan-shaped shell is distinctive.",
+      "concreteness": "High; a physical animal.",
+      "definition": "A scallop is a marine bivalve with a fan-shaped shell.",
+      "dxy": 0.5061652660369873,
+      "eligible": false,
+      "excluded_reasons": [
+        "X_ineligible"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "Medium; familiar as seafood.",
+      "generation_rank": 6,
+      "id": "c02-08-y-06",
+      "name": "scallop",
+      "pair_id": "c02-08-06",
+      "pos": "noun",
+      "rank": null,
+      "token_diff": 0,
+      "x_id": "c02-08",
+      "x_tokens": 2,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [
+        "calamari"
+      ],
+      "ambiguity": "Low; clearly refers to a marine animal.",
+      "audit": {
+        "id": "c02-08-y-07",
+        "missing_aliases": [
+          "calamari"
+        ],
+        "reason": "A familiar noun; the description is clear and accurate for squid. It has no direct synonym or hypernym/hyponym relation to lobster.",
+        "verdict": "pass"
+      },
+      "category": "海洋動物",
+      "clarity": "Clear; its elongated body and tentacles are distinctive.",
+      "concreteness": "High; a visible animal.",
+      "definition": "A squid is a marine mollusk with a long body, eight arms, and two tentacles.",
+      "dxy": 0.39701664447784424,
+      "eligible": false,
+      "excluded_reasons": [
+        "X_ineligible"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "High; widely known.",
+      "generation_rank": 7,
+      "id": "c02-08-y-07",
+      "name": "squid",
+      "pair_id": "c02-08-07",
+      "pos": "noun",
+      "rank": null,
+      "token_diff": 0,
+      "x_id": "c02-08",
+      "x_tokens": 2,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Low; clearly refers to a marine animal.",
+      "audit": {
+        "id": "c02-08-y-08",
+        "missing_aliases": [],
+        "reason": "A familiar noun with a clear, accurate definition. It has no direct synonym or hypernym/hyponym relation to lobster.",
+        "verdict": "pass"
+      },
+      "category": "海洋動物",
+      "clarity": "Clear; its eight arms are distinctive.",
+      "concreteness": "High; a visible animal.",
+      "definition": "An octopus is a marine mollusk with eight arms and a soft body.",
+      "dxy": 0.40073537826538086,
+      "eligible": false,
+      "excluded_reasons": [
+        "X_ineligible"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "High; widely known.",
+      "generation_rank": 8,
+      "id": "c02-08-y-08",
+      "name": "octopus",
+      "pair_id": "c02-08-08",
+      "pos": "noun",
+      "rank": null,
+      "token_diff": 0,
+      "x_id": "c02-08",
+      "x_tokens": 2,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [
+        "jelly"
+      ],
+      "ambiguity": "Low; clearly refers to a marine animal.",
+      "audit": {
+        "id": "c02-08-y-09",
+        "missing_aliases": [
+          "jelly"
+        ],
+        "reason": "A familiar noun with a clear, broadly accurate description. It has no direct synonym or hypernym/hyponym relation to lobster.",
+        "verdict": "pass"
+      },
+      "category": "海洋動物",
+      "clarity": "Clear; its bell and tentacles are recognizable.",
+      "concreteness": "High; a visible animal.",
+      "definition": "A jellyfish is a soft-bodied marine animal with a bell-shaped body and trailing tentacles.",
+      "dxy": 0.3726280927658081,
+      "eligible": false,
+      "excluded_reasons": [
+        "X_ineligible"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "High; widely known.",
+      "generation_rank": 9,
+      "id": "c02-08-y-09",
+      "name": "jellyfish",
+      "pair_id": "c02-08-09",
+      "pos": "noun",
+      "rank": null,
+      "token_diff": 1,
+      "x_id": "c02-08",
+      "x_tokens": 2,
+      "y_tokens": 3
+    },
+    {
+      "aliases": [
+        "urchin"
+      ],
+      "ambiguity": "Low; clearly refers to a spiny marine animal.",
+      "audit": {
+        "id": "c02-08-y-10",
+        "missing_aliases": [
+          "urchin"
+        ],
+        "reason": "A recognizable noun with a clear, accurate definition. It has no direct synonym or hypernym/hyponym relation to lobster.",
+        "verdict": "pass"
+      },
+      "category": "海洋動物",
+      "clarity": "Clear; its spines are distinctive.",
+      "concreteness": "High; a physical animal.",
+      "definition": "A sea urchin is a round marine animal covered in movable spines.",
+      "dxy": 0.43007421493530273,
+      "eligible": false,
+      "excluded_reasons": [
+        "X_ineligible",
+        "token_difference"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "Medium; recognizable but less commonly encountered.",
+      "generation_rank": 10,
+      "id": "c02-08-y-10",
+      "name": "sea urchin",
+      "pair_id": "c02-08-10",
+      "pos": "noun",
+      "rank": null,
+      "token_diff": 2,
+      "x_id": "c02-08",
+      "x_tokens": 2,
+      "y_tokens": 4
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Low; clearly refers to an attached marine animal.",
+      "audit": {
+        "id": "c02-08-y-11",
+        "missing_aliases": [],
+        "reason": "A recognizable noun with a clear, accurate definition. Although it is a crustacean, it is not a direct hypernym or hyponym of lobster and is not a synonym.",
+        "verdict": "pass"
+      },
+      "category": "海洋動物",
+      "clarity": "Clear; its hard attachment to surfaces is characteristic.",
+      "concreteness": "High; a physical animal.",
+      "definition": "A barnacle is a small marine crustacean that attaches itself to hard surfaces.",
+      "dxy": 0.43972939252853394,
+      "eligible": false,
+      "excluded_reasons": [
+        "X_ineligible"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "Medium; commonly seen on boats and rocks.",
+      "generation_rank": 11,
+      "id": "c02-08-y-11",
+      "name": "barnacle",
+      "pair_id": "c02-08-11",
+      "pos": "noun",
+      "rank": null,
+      "token_diff": 1,
+      "x_id": "c02-08",
+      "x_tokens": 2,
+      "y_tokens": 3
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Medium; it can refer to an animal or its structure.",
+      "audit": {
+        "id": "c02-08-y-12",
+        "missing_aliases": [],
+        "reason": "A familiar noun. The definition identifies the marine animal, though coral can also refer to the structures it forms; this is not materially confusing here. It has no direct synonym or hypernym/hyponym relation to lobster.",
+        "verdict": "pass"
+      },
+      "category": "海洋動物",
+      "clarity": "Clear; it is known for forming reef structures.",
+      "concreteness": "High; visible marine growth.",
+      "definition": "Coral is a marine animal that forms hard structures from calcium carbonate.",
+      "dxy": 0.46531474590301514,
+      "eligible": false,
+      "excluded_reasons": [
+        "X_ineligible"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "High; commonly associated with reefs.",
+      "generation_rank": 12,
+      "id": "c02-08-y-12",
+      "name": "coral",
+      "pair_id": "c02-08-12",
+      "pos": "noun",
+      "rank": null,
+      "token_diff": 0,
+      "x_id": "c02-08",
+      "x_tokens": 2,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Low; clearly refers to a fish.",
+      "audit": {
+        "id": "c02-08-y-13",
+        "missing_aliases": [],
+        "reason": "The definition is too narrow: not all salmon live in the sea and swim upriver to spawn, so it does not accurately cover the whole concept. It is a noun and has no direct synonym or hypernym/hyponym relation to lobster.",
+        "verdict": "fail"
+      },
+      "category": "海洋動物",
+      "clarity": "Clear; its migration is characteristic.",
+      "concreteness": "High; a visible animal.",
+      "definition": "A salmon is a migratory fish that lives in the sea and swims upriver to spawn.",
+      "dxy": 0.668674111366272,
+      "eligible": false,
+      "excluded_reasons": [
+        "concept_audit_fail",
+        "X_ineligible"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "High; commonly known as food and wildlife.",
+      "generation_rank": 13,
+      "id": "c02-08-y-13",
+      "name": "salmon",
+      "pair_id": "c02-08-13",
+      "pos": "noun",
+      "rank": null,
+      "token_diff": 0,
+      "x_id": "c02-08",
+      "x_tokens": 2,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Low; clearly refers to a marine mammal.",
+      "audit": {
+        "id": "c02-08-y-14",
+        "missing_aliases": [],
+        "reason": "The definition overstates a long snout as a defining feature; some dolphins, including orcas, do not have one. It is a noun and has no direct synonym or hypernym/hyponym relation to lobster.",
+        "verdict": "fail"
+      },
+      "category": "海洋動物",
+      "clarity": "Clear; its shape and behavior are distinctive.",
+      "concreteness": "High; a visible animal.",
+      "definition": "A dolphin is an intelligent marine mammal with a streamlined body and a long snout.",
+      "dxy": 0.5866175889968872,
+      "eligible": false,
+      "excluded_reasons": [
+        "concept_audit_fail",
+        "X_ineligible"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "High; widely known.",
+      "generation_rank": 14,
+      "id": "c02-08-y-14",
+      "name": "dolphin",
+      "pair_id": "c02-08-14",
+      "pos": "noun",
+      "rank": null,
+      "token_diff": 1,
+      "x_id": "c02-08",
+      "x_tokens": 2,
+      "y_tokens": 3
+    },
+    {
+      "aliases": [
+        "marine turtle"
+      ],
+      "ambiguity": "Low; clearly refers to a marine reptile.",
+      "audit": {
+        "id": "c02-08-y-15",
+        "missing_aliases": [],
+        "reason": "A familiar noun with a clear, accurate definition. The supplied alternate name is adequate, and it has no direct synonym or hypernym/hyponym relation to lobster.",
+        "verdict": "pass"
+      },
+      "category": "海洋動物",
+      "clarity": "Clear; its shell and flippers are distinctive.",
+      "concreteness": "High; a visible animal.",
+      "definition": "A sea turtle is a marine reptile with flippers and a protective shell.",
+      "dxy": 0.442455530166626,
+      "eligible": false,
+      "excluded_reasons": [
+        "X_ineligible"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "High; widely known.",
+      "generation_rank": 15,
+      "id": "c02-08-y-15",
+      "name": "sea turtle",
+      "pair_id": "c02-08-15",
+      "pos": "noun",
+      "rank": null,
+      "token_diff": 0,
+      "x_id": "c02-08",
+      "x_tokens": 2,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Low; clearly refers to marine algae.",
+      "audit": {
+        "id": "c02-08-y-16",
+        "missing_aliases": [],
+        "reason": "A recognizable noun with a clear description of the common concept; the underwater-forest wording is characteristic rather than universal. It has no direct synonym or hypernym/hyponym relation to lobster.",
+        "verdict": "pass"
+      },
+      "category": "海洋動物",
+      "clarity": "Clear; its size and underwater habitat are characteristic.",
+      "concreteness": "High; visible underwater growth.",
+      "definition": "Kelp is a large brown seaweed that grows in underwater forests.",
+      "dxy": 0.658525824546814,
+      "eligible": false,
+      "excluded_reasons": [
+        "X_ineligible"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "Medium; familiar from coastal habitats and food.",
+      "generation_rank": 16,
+      "id": "c02-08-y-16",
+      "name": "kelp",
+      "pair_id": "c02-08-16",
+      "pos": "noun",
+      "rank": null,
+      "token_diff": 0,
+      "x_id": "c02-08",
+      "x_tokens": 2,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [
+        "fishing vessel"
+      ],
+      "ambiguity": "Low; clearly refers to a working vessel.",
+      "audit": {
+        "id": "c02-08-y-17",
+        "missing_aliases": [
+          "fishing vessel"
+        ],
+        "reason": "A familiar noun with a clear and accurate definition. It has no direct synonym or hypernym/hyponym relation to lobster.",
+        "verdict": "pass"
+      },
+      "category": "海洋動物",
+      "clarity": "Clear; its purpose is straightforward.",
+      "concreteness": "High; a physical object.",
+      "definition": "A fishing boat is a vessel used to catch fish and other seafood.",
+      "dxy": 0.6715655326843262,
+      "eligible": false,
+      "excluded_reasons": [
+        "X_ineligible"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "High; a common kind of boat.",
+      "generation_rank": 17,
+      "id": "c02-08-y-17",
+      "name": "fishing boat",
+      "pair_id": "c02-08-17",
+      "pos": "noun",
+      "rank": null,
+      "token_diff": 1,
+      "x_id": "c02-08",
+      "x_tokens": 2,
+      "y_tokens": 3
+    },
+    {
+      "aliases": [
+        "fish tank"
+      ],
+      "ambiguity": "Medium; it can mean a tank or a public facility.",
+      "audit": {
+        "id": "c02-08-y-18",
+        "missing_aliases": [
+          "fish tank"
+        ],
+        "reason": "A familiar noun with two common senses, both covered by the definition, so the ambiguity is manageable. It has no direct synonym or hypernym/hyponym relation to lobster.",
+        "verdict": "pass"
+      },
+      "category": "海洋動物",
+      "clarity": "Clear; it is associated with displaying aquatic life.",
+      "concreteness": "High; a physical container or place.",
+      "definition": "An aquarium is a tank or building where aquatic animals are kept for display.",
+      "dxy": 0.6939674615859985,
+      "eligible": false,
+      "excluded_reasons": [
+        "X_ineligible"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "High; commonly visited and widely known.",
+      "generation_rank": 18,
+      "id": "c02-08-y-18",
+      "name": "aquarium",
+      "pair_id": "c02-08-18",
+      "pos": "noun",
+      "rank": null,
+      "token_diff": 0,
+      "x_id": "c02-08",
+      "x_tokens": 2,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Low; clearly refers to a fishing tool.",
+      "audit": {
+        "id": "c02-08-y-19",
+        "missing_aliases": [],
+        "reason": "A familiar noun with a clear, accurate definition. It has no direct synonym or hypernym/hyponym relation to lobster.",
+        "verdict": "pass"
+      },
+      "category": "海洋動物",
+      "clarity": "Clear; its mesh and purpose are recognizable.",
+      "concreteness": "High; a tangible object.",
+      "definition": "A fishing net is a mesh tool used to catch fish and other aquatic animals.",
+      "dxy": 0.7129958271980286,
+      "eligible": false,
+      "excluded_reasons": [
+        "X_ineligible"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "High; a widely recognized tool.",
+      "generation_rank": 19,
+      "id": "c02-08-y-19",
+      "name": "fishing net",
+      "pair_id": "c02-08-19",
+      "pos": "noun",
+      "rank": null,
+      "token_diff": 1,
+      "x_id": "c02-08",
+      "x_tokens": 2,
+      "y_tokens": 3
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Low; clearly refers to a cooking ingredient.",
+      "audit": {
+        "id": "c02-08-y-20",
+        "missing_aliases": [],
+        "reason": "A highly familiar noun with a clear, accurate definition. It has no direct synonym or hypernym/hyponym relation to lobster.",
+        "verdict": "pass"
+      },
+      "category": "海洋動物",
+      "clarity": "Clear; its strong flavor and smell are characteristic.",
+      "concreteness": "High; a physical food.",
+      "definition": "Garlic is a pungent edible bulb used to flavor food.",
+      "dxy": 0.715533435344696,
+      "eligible": false,
+      "excluded_reasons": [
+        "X_ineligible"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "High; commonly used in cooking.",
+      "generation_rank": 20,
+      "id": "c02-08-y-20",
+      "name": "garlic",
+      "pair_id": "c02-08-20",
+      "pos": "noun",
+      "rank": null,
+      "token_diff": 0,
+      "x_id": "c02-08",
+      "x_tokens": 2,
+      "y_tokens": 2
+    }
+  ]
+}

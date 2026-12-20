@@ -1,0 +1,673 @@
+{
+  "models": {
+    "api": {
+      "model": "gpt-6-luna",
+      "reasoning_effort": "medium",
+      "temperature": null
+    },
+    "embedding": {
+      "id": "sentence-transformers/all-mpnet-base-v2",
+      "revision": "e8c3b32edf5434bc2275fc9bab85f82640a19130"
+    },
+    "models": {
+      "0.5B": {
+        "hidden_size": 896,
+        "id": "Qwen/Qwen2.5-0.5B-Instruct",
+        "layers": 24,
+        "revision": "7ae557604adf67be50417f59c2c2f167def9a775"
+      },
+      "1.5B": {
+        "id": "Qwen/Qwen2.5-1.5B-Instruct",
+        "revision": null
+      },
+      "3B": {
+        "id": "Qwen/Qwen2.5-3B-Instruct",
+        "revision": null
+      },
+      "7B": {
+        "id": "Qwen/Qwen2.5-7B-Instruct",
+        "revision": null
+      }
+    },
+    "primary": "0.5B"
+  },
+  "x": {
+    "aliases": [
+      "violoncello"
+    ],
+    "ambiguity": "Low; usually refers to the bowed string instrument.",
+    "audit": {
+      "id": "c03-08",
+      "missing_aliases": [],
+      "reason": "A clearly defined, recognizable instrument; the definition is accurate, and “violoncello” is included as an alternate name. The part of speech is correctly identified as a noun. No X was supplied for comparison.",
+      "verdict": "pass"
+    },
+    "category": "楽器",
+    "clarity": "Clear; its size and low sound distinguish it.",
+    "concreteness": "Very concrete; a physical instrument.",
+    "definition": "A cello is a large, low-pitched stringed instrument played with a bow.",
+    "excluded_reasons": [],
+    "familiarity": "Moderately high; well known from orchestras.",
+    "generation_rank": 8,
+    "id": "c03-08",
+    "name": "cello",
+    "pos": "noun"
+  },
+  "y_candidates": [
+    {
+      "aliases": [
+        "fiddle"
+      ],
+      "ambiguity": "Low; usually refers to the bowed string instrument.",
+      "audit": {
+        "id": "c03-08-y-01",
+        "missing_aliases": [
+          "fiddle"
+        ],
+        "reason": "A familiar, clearly defined bowed string instrument. The definition is accurate, the part of speech is noun, and it is not a synonym, alias, or direct hypernym or hyponym of the reference concept.",
+        "verdict": "pass"
+      },
+      "category": "楽器",
+      "clarity": "Clear; its small size and high sound distinguish it.",
+      "concreteness": "Very concrete; a physical instrument.",
+      "definition": "A violin is a small, high-pitched string instrument played with a bow.",
+      "dxy": 0.19833922386169434,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "High; widely recognized from classical and popular music.",
+      "generation_rank": 1,
+      "id": "c03-08-y-01",
+      "name": "violin",
+      "pair_id": "c03-08-01",
+      "pos": "noun",
+      "rank": 14,
+      "token_diff": 0,
+      "x_id": "c03-08",
+      "x_tokens": 2,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Low; usually refers to the bowed string instrument.",
+      "audit": {
+        "id": "c03-08-y-02",
+        "missing_aliases": [],
+        "reason": "A clearly defined orchestral string instrument; its relative size and pitch are accurately described. The part of speech is noun, with no synonym or direct hypernym or hyponym relation to the reference concept.",
+        "verdict": "pass"
+      },
+      "category": "楽器",
+      "clarity": "Clear; it is larger and lower-pitched than a violin.",
+      "concreteness": "Very concrete; a physical instrument.",
+      "definition": "A viola is a bowed string instrument slightly larger and lower in pitch than a violin.",
+      "dxy": 0.3551241159439087,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Moderate; commonly encountered in orchestras.",
+      "generation_rank": 2,
+      "id": "c03-08-y-02",
+      "name": "viola",
+      "pair_id": "c03-08-02",
+      "pos": "noun",
+      "rank": 13,
+      "token_diff": 0,
+      "x_id": "c03-08",
+      "x_tokens": 2,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [
+        "contrabass",
+        "string bass",
+        "upright bass"
+      ],
+      "ambiguity": "Low; usually refers to the large orchestral instrument.",
+      "audit": {
+        "id": "c03-08-y-03",
+        "missing_aliases": [
+          "upright bass",
+          "string bass"
+        ],
+        "reason": "A familiar orchestral instrument with an accurate definition. The part of speech is noun, and it is not a synonym, alias, or direct hypernym or hyponym of the reference concept.",
+        "verdict": "pass"
+      },
+      "category": "楽器",
+      "clarity": "Clear; its exceptional size and low register stand out.",
+      "concreteness": "Very concrete; a physical instrument.",
+      "definition": "A double bass is the largest and lowest-pitched bowed string instrument in a standard orchestra.",
+      "dxy": 0.42188817262649536,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Moderate; recognizable from orchestras and jazz bands.",
+      "generation_rank": 3,
+      "id": "c03-08-y-03",
+      "name": "double bass",
+      "pair_id": "c03-08-03",
+      "pos": "noun",
+      "rank": 12,
+      "token_diff": 0,
+      "x_id": "c03-08",
+      "x_tokens": 2,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Low; usually refers to the musical instrument.",
+      "audit": {
+        "id": "c03-08-y-04",
+        "missing_aliases": [],
+        "reason": "A familiar, clearly defined string instrument. The definition is accurate, the part of speech is noun, and there is no synonym or direct hypernym or hyponym relation to the reference concept.",
+        "verdict": "pass"
+      },
+      "category": "楽器",
+      "clarity": "Clear; its upright frame and plucked strings are distinctive.",
+      "concreteness": "Very concrete; a physical instrument.",
+      "definition": "A harp is a string instrument whose strings are plucked with the fingers.",
+      "dxy": 0.4635530114173889,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Moderately high; known for its distinctive frame and sound.",
+      "generation_rank": 4,
+      "id": "c03-08-y-04",
+      "name": "harp",
+      "pair_id": "c03-08-04",
+      "pos": "noun",
+      "rank": 10,
+      "token_diff": 0,
+      "x_id": "c03-08",
+      "x_tokens": 2,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Low; usually refers to the musical instrument.",
+      "audit": {
+        "id": "c03-08-y-05",
+        "missing_aliases": [],
+        "reason": "A very familiar instrument with a clear, accurate definition. The part of speech is noun, and it is not a synonym, alias, or direct hypernym or hyponym of the reference concept.",
+        "verdict": "pass"
+      },
+      "category": "楽器",
+      "clarity": "Clear; its fretted neck and strummed strings are familiar.",
+      "concreteness": "Very concrete; a physical instrument.",
+      "definition": "A guitar is a string instrument played by plucking or strumming its strings.",
+      "dxy": 0.45669031143188477,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Very high; common in many styles of music.",
+      "generation_rank": 5,
+      "id": "c03-08-y-05",
+      "name": "guitar",
+      "pair_id": "c03-08-05",
+      "pos": "noun",
+      "rank": 11,
+      "token_diff": 0,
+      "x_id": "c03-08",
+      "x_tokens": 2,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [
+        "pianoforte"
+      ],
+      "ambiguity": "Low; usually refers to the musical instrument.",
+      "audit": {
+        "id": "c03-08-y-06",
+        "missing_aliases": [],
+        "reason": "A very familiar, clearly defined keyboard instrument. The definition is accurate, the part of speech is noun, and it has no synonym or direct hypernym or hyponym relation to the reference concept.",
+        "verdict": "pass"
+      },
+      "category": "楽器",
+      "clarity": "Clear; its keyboard and broad range are readily recognizable.",
+      "concreteness": "Very concrete; a physical instrument.",
+      "definition": "A piano is a keyboard instrument that produces sound when hammers strike strings.",
+      "dxy": 0.4990910291671753,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Very high; widely used in homes and music venues.",
+      "generation_rank": 6,
+      "id": "c03-08-y-06",
+      "name": "piano",
+      "pair_id": "c03-08-06",
+      "pos": "noun",
+      "rank": 7,
+      "token_diff": 0,
+      "x_id": "c03-08",
+      "x_tokens": 2,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Low; usually refers to the musical instrument.",
+      "audit": {
+        "id": "c03-08-y-07",
+        "missing_aliases": [],
+        "reason": "A familiar woodwind instrument with a clear, broadly accurate definition. The part of speech is noun, and it is not a synonym, alias, or direct hypernym or hyponym of the reference concept.",
+        "verdict": "pass"
+      },
+      "category": "楽器",
+      "clarity": "Clear; it is a slender instrument with a bright tone.",
+      "concreteness": "Very concrete; a physical instrument.",
+      "definition": "A flute is a woodwind instrument played by blowing across an opening.",
+      "dxy": 0.48633384704589844,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "High; common in bands and orchestras.",
+      "generation_rank": 7,
+      "id": "c03-08-y-07",
+      "name": "flute",
+      "pair_id": "c03-08-07",
+      "pos": "noun",
+      "rank": 8,
+      "token_diff": 0,
+      "x_id": "c03-08",
+      "x_tokens": 2,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Low; usually refers to the musical instrument.",
+      "audit": {
+        "id": "c03-08-y-08",
+        "missing_aliases": [],
+        "reason": "A familiar, clearly defined woodwind instrument. The definition is accurate, the part of speech is noun, and there is no synonym or direct hypernym or hyponym relation to the reference concept.",
+        "verdict": "pass"
+      },
+      "category": "楽器",
+      "clarity": "Clear; its single reed and dark, tubular shape are distinctive.",
+      "concreteness": "Very concrete; a physical instrument.",
+      "definition": "A clarinet is a woodwind instrument with a single reed and a cylindrical body.",
+      "dxy": 0.46649277210235596,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Moderately high; common in bands and orchestras.",
+      "generation_rank": 8,
+      "id": "c03-08-y-08",
+      "name": "clarinet",
+      "pair_id": "c03-08-08",
+      "pos": "noun",
+      "rank": 9,
+      "token_diff": 0,
+      "x_id": "c03-08",
+      "x_tokens": 2,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Low; usually refers to the musical instrument.",
+      "audit": {
+        "id": "c03-08-y-09",
+        "missing_aliases": [],
+        "reason": "A familiar brass instrument with an accurate, clear definition. The part of speech is noun, and it is not a synonym, alias, or direct hypernym or hyponym of the reference concept.",
+        "verdict": "pass"
+      },
+      "category": "楽器",
+      "clarity": "Clear; its bright sound and flared bell make it recognizable.",
+      "concreteness": "Very concrete; a physical instrument.",
+      "definition": "A trumpet is a brass instrument with a flared bell and valves for changing notes.",
+      "dxy": 0.540099024772644,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "High; widely heard in orchestras, bands, and jazz.",
+      "generation_rank": 9,
+      "id": "c03-08-y-09",
+      "name": "trumpet",
+      "pair_id": "c03-08-09",
+      "pos": "noun",
+      "rank": 16,
+      "token_diff": 1,
+      "x_id": "c03-08",
+      "x_tokens": 2,
+      "y_tokens": 3
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Low; usually refers to the musical instrument.",
+      "audit": {
+        "id": "c03-08-y-10",
+        "missing_aliases": [],
+        "reason": "A familiar brass instrument with a clear and accurate definition. The part of speech is noun, and there is no synonym or direct hypernym or hyponym relation to the reference concept.",
+        "verdict": "pass"
+      },
+      "category": "楽器",
+      "clarity": "Clear; its long sliding tube is distinctive.",
+      "concreteness": "Very concrete; a physical instrument.",
+      "definition": "A trombone is a brass instrument whose pitch is changed by moving a sliding tube.",
+      "dxy": 0.5655587911605835,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Moderately high; often seen in bands and orchestras.",
+      "generation_rank": 10,
+      "id": "c03-08-y-10",
+      "name": "trombone",
+      "pair_id": "c03-08-10",
+      "pos": "noun",
+      "rank": 15,
+      "token_diff": 1,
+      "x_id": "c03-08",
+      "x_tokens": 2,
+      "y_tokens": 3
+    },
+    {
+      "aliases": [
+        "hautboy"
+      ],
+      "ambiguity": "Low; usually refers to the musical instrument.",
+      "audit": {
+        "id": "c03-08-y-11",
+        "missing_aliases": [
+          "hautboy"
+        ],
+        "reason": "A clearly defined orchestral woodwind instrument; the definition is accurate and the term is recognizable. The part of speech is noun, with no synonym or direct hypernym or hyponym relation to the reference concept.",
+        "verdict": "pass"
+      },
+      "category": "楽器",
+      "clarity": "Clear; its double reed gives it a distinctive tone.",
+      "concreteness": "Very concrete; a physical instrument.",
+      "definition": "An oboe is a woodwind instrument that produces sound through a double reed.",
+      "dxy": 0.5162481069564819,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Moderate; especially familiar to classical music listeners.",
+      "generation_rank": 11,
+      "id": "c03-08-y-11",
+      "name": "oboe",
+      "pair_id": "c03-08-11",
+      "pos": "noun",
+      "rank": 6,
+      "token_diff": 0,
+      "x_id": "c03-08",
+      "x_tokens": 2,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Low; usually refers to the musical instrument.",
+      "audit": {
+        "id": "c03-08-y-12",
+        "missing_aliases": [],
+        "reason": "A clearly defined orchestral woodwind instrument. The definition is accurate, the part of speech is noun, and it is not a synonym, alias, or direct hypernym or hyponym of the reference concept.",
+        "verdict": "pass"
+      },
+      "category": "楽器",
+      "clarity": "Clear; its folded shape and low sound distinguish it.",
+      "concreteness": "Very concrete; a physical instrument.",
+      "definition": "A bassoon is a large woodwind instrument with a double reed and a low register.",
+      "dxy": 0.44028204679489136,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Moderate; commonly found in orchestras.",
+      "generation_rank": 12,
+      "id": "c03-08-y-12",
+      "name": "bassoon",
+      "pair_id": "c03-08-12",
+      "pos": "noun",
+      "rank": 20,
+      "token_diff": 1,
+      "x_id": "c03-08",
+      "x_tokens": 2,
+      "y_tokens": 3
+    },
+    {
+      "aliases": [
+        "sax"
+      ],
+      "ambiguity": "Low; usually refers to the musical instrument.",
+      "audit": {
+        "id": "c03-08-y-13",
+        "missing_aliases": [],
+        "reason": "A familiar wind instrument with a clear, accurate definition. The part of speech is noun, and there is no synonym or direct hypernym or hyponym relation to the reference concept.",
+        "verdict": "pass"
+      },
+      "category": "楽器",
+      "clarity": "Clear; its curved body and bold tone are recognizable.",
+      "concreteness": "Very concrete; a physical instrument.",
+      "definition": "A saxophone is a single-reed wind instrument with a curved metal body.",
+      "dxy": 0.5132238864898682,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "High; strongly associated with jazz and popular music.",
+      "generation_rank": 13,
+      "id": "c03-08-y-13",
+      "name": "saxophone",
+      "pair_id": "c03-08-13",
+      "pos": "noun",
+      "rank": 17,
+      "token_diff": 1,
+      "x_id": "c03-08",
+      "x_tokens": 2,
+      "y_tokens": 3
+    },
+    {
+      "aliases": [
+        "kettle drums",
+        "kettledrums"
+      ],
+      "ambiguity": "Low; usually refers to the orchestral drums.",
+      "audit": {
+        "id": "c03-08-y-14",
+        "missing_aliases": [
+          "kettle drums"
+        ],
+        "reason": "A clearly defined orchestral percussion instrument. The definition is accurate, the plural noun part of speech is appropriate, and it is not a synonym, alias, or direct hypernym or hyponym of the reference concept.",
+        "verdict": "pass"
+      },
+      "category": "楽器",
+      "clarity": "Clear; their bowl-shaped bodies and tuned tones are distinctive.",
+      "concreteness": "Very concrete; physical musical instruments.",
+      "definition": "Timpani are large kettle-shaped drums that can be tuned to specific pitches.",
+      "dxy": 0.4906216263771057,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Moderate; often seen in orchestras.",
+      "generation_rank": 14,
+      "id": "c03-08-y-14",
+      "name": "timpani",
+      "pair_id": "c03-08-14",
+      "pos": "noun",
+      "rank": 18,
+      "token_diff": 1,
+      "x_id": "c03-08",
+      "x_tokens": 2,
+      "y_tokens": 3
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Low; usually refers to the musical timing device.",
+      "audit": {
+        "id": "c03-08-y-15",
+        "missing_aliases": [],
+        "reason": "A familiar, clearly defined musical timing device. The definition is accurate, the part of speech is noun, and it has no synonym or direct hypernym or hyponym relation to the reference concept.",
+        "verdict": "pass"
+      },
+      "category": "楽器",
+      "clarity": "Clear; its regular beats help musicians keep time.",
+      "concreteness": "Very concrete; a physical device.",
+      "definition": "A metronome is a device that marks a steady beat at a chosen speed.",
+      "dxy": 0.7633171081542969,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": true,
+      "familiarity": "Moderately high; commonly used for music practice.",
+      "generation_rank": 15,
+      "id": "c03-08-y-15",
+      "name": "metronome",
+      "pair_id": "c03-08-15",
+      "pos": "noun",
+      "rank": 4,
+      "token_diff": 1,
+      "x_id": "c03-08",
+      "x_tokens": 2,
+      "y_tokens": 3
+    },
+    {
+      "aliases": [
+        "music rest"
+      ],
+      "ambiguity": "Low; usually refers to the stand used by musicians.",
+      "audit": {
+        "id": "c03-08-y-16",
+        "missing_aliases": [],
+        "reason": "A familiar, clearly defined support for sheet music. The definition is accurate, the part of speech is noun, and it is not a synonym, alias, or direct hypernym or hyponym of the reference concept.",
+        "verdict": "pass"
+      },
+      "category": "楽器",
+      "clarity": "Clear; it holds printed music for a performer.",
+      "concreteness": "Very concrete; a physical object.",
+      "definition": "A music stand is a support that holds sheet music at a readable height.",
+      "dxy": 0.6547438502311707,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": true,
+      "familiarity": "High; common in rehearsal and performance spaces.",
+      "generation_rank": 16,
+      "id": "c03-08-y-16",
+      "name": "music stand",
+      "pair_id": "c03-08-16",
+      "pos": "noun",
+      "rank": 2,
+      "token_diff": 0,
+      "x_id": "c03-08",
+      "x_tokens": 2,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [
+        "music score",
+        "score",
+        "written music"
+      ],
+      "ambiguity": "Low; usually refers to printed musical notation.",
+      "audit": {
+        "id": "c03-08-y-17",
+        "missing_aliases": [
+          "score",
+          "music score"
+        ],
+        "reason": "A familiar and clearly defined music-related document. Printed notation is a common form of sheet music; the part of speech is noun, and there is no synonym or direct hypernym or hyponym relation to the reference concept.",
+        "verdict": "pass"
+      },
+      "category": "楽器",
+      "clarity": "Clear; it represents music using notes and symbols.",
+      "concreteness": "Concrete; a printed or written document.",
+      "definition": "Sheet music is printed notation that shows how a piece of music is to be performed.",
+      "dxy": 0.630821704864502,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": true,
+      "familiarity": "High among musicians and music students.",
+      "generation_rank": 17,
+      "id": "c03-08-y-17",
+      "name": "sheet music",
+      "pair_id": "c03-08-17",
+      "pos": "noun",
+      "rank": 3,
+      "token_diff": 0,
+      "x_id": "c03-08",
+      "x_tokens": 2,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Low; usually refers to a musical ensemble.",
+      "audit": {
+        "id": "c03-08-y-18",
+        "missing_aliases": [],
+        "reason": "A familiar, clearly defined musical ensemble. The definition is accurate, the part of speech is noun, and it is not a synonym, alias, or direct hypernym or hyponym of the reference concept.",
+        "verdict": "pass"
+      },
+      "category": "楽器",
+      "clarity": "Clear; it is a coordinated group of instrumentalists.",
+      "concreteness": "Concrete; a group of people performing together.",
+      "definition": "An orchestra is a large ensemble of musicians who perform together, often using string, wind, and percussion instruments.",
+      "dxy": 0.4691837430000305,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "High; widely associated with concert music.",
+      "generation_rank": 18,
+      "id": "c03-08-y-18",
+      "name": "orchestra",
+      "pair_id": "c03-08-18",
+      "pos": "noun",
+      "rank": 19,
+      "token_diff": 1,
+      "x_id": "c03-08",
+      "x_tokens": 2,
+      "y_tokens": 3
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Low; usually refers to someone who writes music.",
+      "audit": {
+        "id": "c03-08-y-19",
+        "missing_aliases": [],
+        "reason": "A familiar, clearly defined role with an accurate definition. The part of speech is noun, and there is no synonym or direct hypernym or hyponym relation to the reference concept.",
+        "verdict": "pass"
+      },
+      "category": "楽器",
+      "clarity": "Clear; the term describes the creator of a musical work.",
+      "concreteness": "Concrete; a person with a creative profession.",
+      "definition": "A composer is a person who creates music.",
+      "dxy": 0.6315604448318481,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": true,
+      "familiarity": "High; a common role in music and the arts.",
+      "generation_rank": 19,
+      "id": "c03-08-y-19",
+      "name": "composer",
+      "pair_id": "c03-08-19",
+      "pos": "noun",
+      "rank": 5,
+      "token_diff": 1,
+      "x_id": "c03-08",
+      "x_tokens": 2,
+      "y_tokens": 1
+    },
+    {
+      "aliases": [
+        "bike"
+      ],
+      "ambiguity": "Low; usually refers to the human-powered vehicle.",
+      "audit": {
+        "id": "c03-08-y-20",
+        "missing_aliases": [],
+        "reason": "A very familiar vehicle with a clear, accurate definition. The part of speech is noun, and it is not a synonym, alias, or direct hypernym or hyponym of the reference concept.",
+        "verdict": "pass"
+      },
+      "category": "楽器",
+      "clarity": "Clear; its two wheels and pedals are familiar.",
+      "concreteness": "Very concrete; a physical vehicle.",
+      "definition": "A bicycle is a two-wheeled vehicle propelled by pedals.",
+      "dxy": 0.8342042565345764,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": true,
+      "familiarity": "Very high; widely used for transport and recreation.",
+      "generation_rank": 20,
+      "id": "c03-08-y-20",
+      "name": "bicycle",
+      "pair_id": "c03-08-20",
+      "pos": "noun",
+      "rank": 1,
+      "token_diff": 0,
+      "x_id": "c03-08",
+      "x_tokens": 2,
+      "y_tokens": 2
+    }
+  ]
+}
