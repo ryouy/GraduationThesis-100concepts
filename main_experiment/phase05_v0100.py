@@ -44,6 +44,7 @@ def plan(xs,ranks,decisions,probe_ready=(),limit=None,strict=False):
     scale=concept_scale()
     if limit is None: limit=scale["pairs_per_category"]
     initial_n=scale["initial_x_per_category"]
+    max_x_per_category=initial_n+config("experiment").get("reserve_x_per_category",0)
     if len({x["id"] for x in xs})!=len(xs): raise ValueError("duplicate X")
     active=[]; passed=[]; missing=[]; exhausted=[]; complete=True
     categories=sorted({x["category"] for x in xs})
@@ -51,9 +52,9 @@ def plan(xs,ranks,decisions,probe_ready=(),limit=None,strict=False):
         count=0
         group=sorted((x for x in xs if x["category"]==cat),key=lambda x:(x["generation_rank"],x["id"]))
         initial=[x for x in group if x["generation_rank"]<=initial_n]
-        reserve=[x for x in group if initial_n<x["generation_rank"]<=20]
-        if strict and [x["generation_rank"] for x in group]!=list(range(1,21)): raise ValueError("incomplete X ranks")
-        if len(group)>20 or any(not 1<=x["generation_rank"]<=20 for x in group): raise ValueError("X limit")
+        reserve=[x for x in group if initial_n<x["generation_rank"]<=max_x_per_category]
+        if strict and [x["generation_rank"] for x in group]!=list(range(1,max_x_per_category+1)): raise ValueError("incomplete X ranks")
+        if len(group)>max_x_per_category or any(not 1<=x["generation_rank"]<=max_x_per_category for x in group): raise ValueError("X limit")
         unresolved_initial=False
         pending=0
         for x in initial+reserve:
@@ -163,7 +164,8 @@ def run(cp,origins,*,remote_storage=None,cue_origin=None,freeze=False,confirm_or
     if "provisional" in cp.manifest["run_id"] and not provisional: raise ValueError("provisional source")
     xs=get(cp,"x-fixed")
     if not xs: raise ValueError("missing x-fixed")
-    if not provisional and (len(xs)!=100 or len({x["category"] for x in xs})!=5):
+    scale=concept_scale()
+    if not provisional and (len(xs)!=scale["x_total"] or len({x["category"] for x in xs})!=scale["categories"]):
         raise ValueError("incomplete fixed X scope")
     ranks={}
     for x in xs:
