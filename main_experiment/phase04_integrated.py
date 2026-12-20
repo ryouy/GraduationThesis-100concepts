@@ -77,7 +77,7 @@ def _extract(storage, stage, is_demo, variant, source_ref, action, gpu_factory, 
         cp, groups, source = demo.prepare(storage, stage, PIN03, config_digest(), variant=variant)
     else:
         cp, groups, source = gpu.prepare_production(storage, stage, PIN03, config_digest(),
-                                                   source_ref=source["source_commit"])
+                                                   source_ref=source["source_commit"],source_run=FORMAL_RUN)
     if cp.manifest["run_id"] != run:
         raise ValueError("GPU run identity")
     blocks = _blocks(groups)
