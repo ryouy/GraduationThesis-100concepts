@@ -1,0 +1,688 @@
+{
+  "models": {
+    "api": {
+      "model": "gpt-6-luna",
+      "reasoning_effort": "medium",
+      "temperature": null
+    },
+    "embedding": {
+      "id": "sentence-transformers/all-mpnet-base-v2",
+      "revision": "e8c3b32edf5434bc2275fc9bab85f82640a19130"
+    },
+    "models": {
+      "0.5B": {
+        "hidden_size": 896,
+        "id": "Qwen/Qwen2.5-0.5B-Instruct",
+        "layers": 24,
+        "revision": "7ae557604adf67be50417f59c2c2f167def9a775"
+      },
+      "1.5B": {
+        "id": "Qwen/Qwen2.5-1.5B-Instruct",
+        "revision": null
+      },
+      "3B": {
+        "id": "Qwen/Qwen2.5-3B-Instruct",
+        "revision": null
+      },
+      "7B": {
+        "id": "Qwen/Qwen2.5-7B-Instruct",
+        "revision": null
+      }
+    },
+    "primary": "0.5B"
+  },
+  "x": {
+    "aliases": [
+      "mozzie",
+      "skeeter"
+    ],
+    "ambiguity": "Low; clearly refers to an insect.",
+    "audit": {
+      "id": "c07-05",
+      "missing_aliases": [
+        "skeeter"
+      ],
+      "reason": "A very familiar noun, but the definition overgeneralizes: females of some mosquito species do not feed on blood. “Skeeter” is also a colloquial alternate name.",
+      "verdict": "fail"
+    },
+    "category": "昆虫",
+    "clarity": "Very clear.",
+    "concreteness": "High; readily seen and recognized.",
+    "definition": "A small flying insect whose female feeds on the blood of animals.",
+    "excluded_reasons": [
+      "concept_audit_fail"
+    ],
+    "familiarity": "Very familiar.",
+    "generation_rank": 5,
+    "id": "c07-05",
+    "name": "mosquito",
+    "pos": "noun"
+  },
+  "y_candidates": [
+    {
+      "aliases": [],
+      "ambiguity": "Low; usually refers to the common insect.",
+      "audit": {
+        "id": "c07-05-y-01",
+        "missing_aliases": [],
+        "reason": "A familiar noun. The definition clearly describes a common fly and is broadly accurate; it is not a synonym or direct hypernym or hyponym of mosquito.",
+        "verdict": "pass"
+      },
+      "category": "昆虫",
+      "clarity": "Clear and specific.",
+      "concreteness": "High; readily seen.",
+      "definition": "A small winged insect with two wings that often feeds on decaying matter.",
+      "dxy": 0.2582674026489258,
+      "eligible": false,
+      "excluded_reasons": [
+        "X_ineligible"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "Very familiar.",
+      "generation_rank": 1,
+      "id": "c07-05-y-01",
+      "name": "fly",
+      "pair_id": "c07-05-01",
+      "pos": "noun",
+      "rank": null,
+      "token_diff": 1,
+      "x_id": "c07-05",
+      "x_tokens": 2,
+      "y_tokens": 1
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Low; clearly refers to the insect.",
+      "audit": {
+        "id": "c07-05-y-02",
+        "missing_aliases": [],
+        "reason": "A familiar noun, but the definition overgeneralizes honey production: most bee species do not produce honey. It is not a synonym or direct hypernym or hyponym of mosquito.",
+        "verdict": "fail"
+      },
+      "category": "昆虫",
+      "clarity": "Clear and specific.",
+      "concreteness": "High; readily seen.",
+      "definition": "A flying insect that gathers nectar and pollen and often produces honey.",
+      "dxy": 0.2531338930130005,
+      "eligible": false,
+      "excluded_reasons": [
+        "concept_audit_fail",
+        "X_ineligible"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "Very familiar.",
+      "generation_rank": 2,
+      "id": "c07-05-y-02",
+      "name": "bee",
+      "pair_id": "c07-05-02",
+      "pos": "noun",
+      "rank": null,
+      "token_diff": 1,
+      "x_id": "c07-05",
+      "x_tokens": 2,
+      "y_tokens": 1
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Low; clearly refers to the insect.",
+      "audit": {
+        "id": "c07-05-y-03",
+        "missing_aliases": [],
+        "reason": "A familiar noun. The definition is clear and gives recognizable typical features, though wing size and color vary; it is not a synonym or direct hypernym or hyponym of mosquito.",
+        "verdict": "pass"
+      },
+      "category": "昆虫",
+      "clarity": "Clear and specific.",
+      "concreteness": "High; readily seen.",
+      "definition": "A flying insect with large colorful wings.",
+      "dxy": 0.43901365995407104,
+      "eligible": false,
+      "excluded_reasons": [
+        "X_ineligible"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "Very familiar.",
+      "generation_rank": 3,
+      "id": "c07-05-y-03",
+      "name": "butterfly",
+      "pair_id": "c07-05-03",
+      "pos": "noun",
+      "rank": null,
+      "token_diff": 1,
+      "x_id": "c07-05",
+      "x_tokens": 2,
+      "y_tokens": 3
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Low; clearly refers to the animal.",
+      "audit": {
+        "id": "c07-05-y-04",
+        "missing_aliases": [],
+        "reason": "A familiar noun. The definition is clear and accurate; it is not a synonym or direct hypernym or hyponym of mosquito.",
+        "verdict": "pass"
+      },
+      "category": "昆虫",
+      "clarity": "Clear and specific.",
+      "concreteness": "High; readily seen.",
+      "definition": "A small animal with eight legs that often spins a web.",
+      "dxy": 0.5783002376556396,
+      "eligible": false,
+      "excluded_reasons": [
+        "X_ineligible"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "Very familiar.",
+      "generation_rank": 4,
+      "id": "c07-05-y-04",
+      "name": "spider",
+      "pair_id": "c07-05-04",
+      "pos": "noun",
+      "rank": null,
+      "token_diff": 0,
+      "x_id": "c07-05",
+      "x_tokens": 2,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Low; clearly refers to the parasite.",
+      "audit": {
+        "id": "c07-05-y-05",
+        "missing_aliases": [],
+        "reason": "A familiar noun. The definition clearly and accurately describes a tick; it is not a synonym or direct hypernym or hyponym of mosquito.",
+        "verdict": "pass"
+      },
+      "category": "昆虫",
+      "clarity": "Clear and specific.",
+      "concreteness": "High; can be seen up close.",
+      "definition": "A small arachnid that attaches to animals to feed on their blood.",
+      "dxy": 0.2274649739265442,
+      "eligible": false,
+      "excluded_reasons": [
+        "X_ineligible"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "Familiar.",
+      "generation_rank": 5,
+      "id": "c07-05-y-05",
+      "name": "tick",
+      "pair_id": "c07-05-05",
+      "pos": "noun",
+      "rank": null,
+      "token_diff": 1,
+      "x_id": "c07-05",
+      "x_tokens": 2,
+      "y_tokens": 1
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Low; clearly refers to the insect.",
+      "audit": {
+        "id": "c07-05-y-06",
+        "missing_aliases": [],
+        "reason": "A familiar noun. The definition is clear and accurate; it is not a synonym or direct hypernym or hyponym of mosquito.",
+        "verdict": "pass"
+      },
+      "category": "昆虫",
+      "clarity": "Clear and specific.",
+      "concreteness": "High; readily seen.",
+      "definition": "A small social insect that lives in organized colonies.",
+      "dxy": 0.33371973037719727,
+      "eligible": false,
+      "excluded_reasons": [
+        "X_ineligible"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "Very familiar.",
+      "generation_rank": 6,
+      "id": "c07-05-y-06",
+      "name": "ant",
+      "pair_id": "c07-05-06",
+      "pos": "noun",
+      "rank": null,
+      "token_diff": 1,
+      "x_id": "c07-05",
+      "x_tokens": 2,
+      "y_tokens": 1
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Low; clearly refers to the insect.",
+      "audit": {
+        "id": "c07-05-y-07",
+        "missing_aliases": [],
+        "reason": "A familiar noun. The definition is clear and gives characteristic features; it is not a synonym or direct hypernym or hyponym of mosquito.",
+        "verdict": "pass"
+      },
+      "category": "昆虫",
+      "clarity": "Clear and specific.",
+      "concreteness": "High; readily seen.",
+      "definition": "A large flying insect with a long body and two pairs of clear wings.",
+      "dxy": 0.4197016954421997,
+      "eligible": false,
+      "excluded_reasons": [
+        "X_ineligible"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "Familiar.",
+      "generation_rank": 7,
+      "id": "c07-05-y-07",
+      "name": "dragonfly",
+      "pair_id": "c07-05-07",
+      "pos": "noun",
+      "rank": null,
+      "token_diff": 0,
+      "x_id": "c07-05",
+      "x_tokens": 2,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Low; clearly refers to the insect.",
+      "audit": {
+        "id": "c07-05-y-08",
+        "missing_aliases": [],
+        "reason": "A familiar noun. The definition is clear and broadly accurate; it is not a synonym or direct hypernym or hyponym of mosquito.",
+        "verdict": "pass"
+      },
+      "category": "昆虫",
+      "clarity": "Clear and specific.",
+      "concreteness": "High; readily seen.",
+      "definition": "A mostly nocturnal insect with wings covered in fine scales.",
+      "dxy": 0.3795112371444702,
+      "eligible": false,
+      "excluded_reasons": [
+        "X_ineligible"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "Familiar.",
+      "generation_rank": 8,
+      "id": "c07-05-y-08",
+      "name": "moth",
+      "pair_id": "c07-05-08",
+      "pos": "noun",
+      "rank": null,
+      "token_diff": 1,
+      "x_id": "c07-05",
+      "x_tokens": 2,
+      "y_tokens": 1
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Low; clearly refers to the insect.",
+      "audit": {
+        "id": "c07-05-y-09",
+        "missing_aliases": [],
+        "reason": "A familiar noun. The definition clearly describes the characteristic wing cases of beetles; it is not a synonym or direct hypernym or hyponym of mosquito.",
+        "verdict": "pass"
+      },
+      "category": "昆虫",
+      "clarity": "Clear and specific.",
+      "concreteness": "High; readily seen.",
+      "definition": "An insect with hard wing cases that cover its flying wings.",
+      "dxy": 0.44647055864334106,
+      "eligible": false,
+      "excluded_reasons": [
+        "X_ineligible"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "Very familiar.",
+      "generation_rank": 9,
+      "id": "c07-05-y-09",
+      "name": "beetle",
+      "pair_id": "c07-05-09",
+      "pos": "noun",
+      "rank": null,
+      "token_diff": 1,
+      "x_id": "c07-05",
+      "x_tokens": 2,
+      "y_tokens": 3
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Low; the animal is the usual meaning.",
+      "audit": {
+        "id": "c07-05-y-10",
+        "missing_aliases": [],
+        "reason": "A familiar noun. The definition is clear and broadly accurate for bats; it is not a synonym or direct hypernym or hyponym of mosquito.",
+        "verdict": "pass"
+      },
+      "category": "昆虫",
+      "clarity": "Clear and specific.",
+      "concreteness": "High; readily seen.",
+      "definition": "A mammal with wings that is active mainly at night.",
+      "dxy": 0.35684287548065186,
+      "eligible": false,
+      "excluded_reasons": [
+        "X_ineligible"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "Very familiar.",
+      "generation_rank": 10,
+      "id": "c07-05-y-10",
+      "name": "bat",
+      "pair_id": "c07-05-10",
+      "pos": "noun",
+      "rank": null,
+      "token_diff": 1,
+      "x_id": "c07-05",
+      "x_tokens": 2,
+      "y_tokens": 1
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Low; clearly refers to the animal.",
+      "audit": {
+        "id": "c07-05-y-11",
+        "missing_aliases": [],
+        "reason": "A familiar noun. The definition gives recognizable typical frog features; it is not a synonym or direct hypernym or hyponym of mosquito.",
+        "verdict": "pass"
+      },
+      "category": "昆虫",
+      "clarity": "Clear and specific.",
+      "concreteness": "High; readily seen.",
+      "definition": "A small amphibian with long hind legs that can jump and swim.",
+      "dxy": 0.5464643239974976,
+      "eligible": false,
+      "excluded_reasons": [
+        "X_ineligible"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "Very familiar.",
+      "generation_rank": 11,
+      "id": "c07-05-y-11",
+      "name": "frog",
+      "pair_id": "c07-05-11",
+      "pos": "noun",
+      "rank": null,
+      "token_diff": 1,
+      "x_id": "c07-05",
+      "x_tokens": 2,
+      "y_tokens": 1
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Low; clearly refers to the bird.",
+      "audit": {
+        "id": "c07-05-y-12",
+        "missing_aliases": [],
+        "reason": "A familiar noun. The definition clearly describes a common sparrow; it is not a synonym or direct hypernym or hyponym of mosquito.",
+        "verdict": "pass"
+      },
+      "category": "昆虫",
+      "clarity": "Clear and specific.",
+      "concreteness": "High; readily seen.",
+      "definition": "A small brown or gray songbird commonly found near people.",
+      "dxy": 0.45473039150238037,
+      "eligible": false,
+      "excluded_reasons": [
+        "X_ineligible"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "Familiar.",
+      "generation_rank": 12,
+      "id": "c07-05-y-12",
+      "name": "sparrow",
+      "pair_id": "c07-05-12",
+      "pos": "noun",
+      "rank": null,
+      "token_diff": 0,
+      "x_id": "c07-05",
+      "x_tokens": 2,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Low; clearly refers to the fish.",
+      "audit": {
+        "id": "c07-05-y-13",
+        "missing_aliases": [],
+        "reason": "A familiar noun. The definition clearly and accurately describes a goldfish; it is not a synonym or direct hypernym or hyponym of mosquito.",
+        "verdict": "pass"
+      },
+      "category": "昆虫",
+      "clarity": "Clear and specific.",
+      "concreteness": "High; readily seen.",
+      "definition": "A small ornamental freshwater fish often kept in a bowl or aquarium.",
+      "dxy": 0.5297605991363525,
+      "eligible": false,
+      "excluded_reasons": [
+        "X_ineligible"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "Very familiar.",
+      "generation_rank": 13,
+      "id": "c07-05-y-13",
+      "name": "goldfish",
+      "pair_id": "c07-05-13",
+      "pos": "noun",
+      "rank": null,
+      "token_diff": 0,
+      "x_id": "c07-05",
+      "x_tokens": 2,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Low; clearly refers to the animal.",
+      "audit": {
+        "id": "c07-05-y-14",
+        "missing_aliases": [],
+        "reason": "A very familiar noun. The definition is clear and accurate; it is not a synonym or direct hypernym or hyponym of mosquito.",
+        "verdict": "pass"
+      },
+      "category": "昆虫",
+      "clarity": "Clear and specific.",
+      "concreteness": "High; readily seen.",
+      "definition": "A domesticated mammal commonly kept as a pet or working animal.",
+      "dxy": 0.5040390491485596,
+      "eligible": false,
+      "excluded_reasons": [
+        "X_ineligible"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "Very familiar.",
+      "generation_rank": 14,
+      "id": "c07-05-y-14",
+      "name": "dog",
+      "pair_id": "c07-05-14",
+      "pos": "noun",
+      "rank": null,
+      "token_diff": 1,
+      "x_id": "c07-05",
+      "x_tokens": 2,
+      "y_tokens": 1
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Low; the fruit is the usual meaning.",
+      "audit": {
+        "id": "c07-05-y-15",
+        "missing_aliases": [],
+        "reason": "A very familiar noun. The definition clearly describes the fruit and is broadly accurate; it is not a synonym or direct hypernym or hyponym of mosquito.",
+        "verdict": "pass"
+      },
+      "category": "昆虫",
+      "clarity": "Clear and specific.",
+      "concreteness": "High; easily handled.",
+      "definition": "A round fruit with firm flesh and a core containing seeds.",
+      "dxy": 0.7289078831672668,
+      "eligible": false,
+      "excluded_reasons": [
+        "X_ineligible"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "Very familiar.",
+      "generation_rank": 15,
+      "id": "c07-05-y-15",
+      "name": "apple",
+      "pair_id": "c07-05-15",
+      "pos": "noun",
+      "rank": null,
+      "token_diff": 1,
+      "x_id": "c07-05",
+      "x_tokens": 2,
+      "y_tokens": 1
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Low; the weather meaning is clear.",
+      "audit": {
+        "id": "c07-05-y-16",
+        "missing_aliases": [],
+        "reason": "A very familiar noun. The definition clearly describes the weather meaning; it is not a synonym or direct hypernym or hyponym of mosquito.",
+        "verdict": "pass"
+      },
+      "category": "昆虫",
+      "clarity": "Clear and specific.",
+      "concreteness": "High; readily observed.",
+      "definition": "A visible mass of tiny water droplets or ice crystals in the sky.",
+      "dxy": 0.7223819494247437,
+      "eligible": false,
+      "excluded_reasons": [
+        "X_ineligible"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "Very familiar.",
+      "generation_rank": 16,
+      "id": "c07-05-y-16",
+      "name": "cloud",
+      "pair_id": "c07-05-16",
+      "pos": "noun",
+      "rank": null,
+      "token_diff": 1,
+      "x_id": "c07-05",
+      "x_tokens": 2,
+      "y_tokens": 1
+    },
+    {
+      "aliases": [
+        "aeroplane"
+      ],
+      "ambiguity": "Low; clearly refers to the aircraft.",
+      "audit": {
+        "id": "c07-05-y-17",
+        "missing_aliases": [],
+        "reason": "A very familiar noun. The definition is clear and accurate, and the listed alternate name “aeroplane” is appropriate; it is not a synonym or direct hypernym or hyponym of mosquito.",
+        "verdict": "pass"
+      },
+      "category": "昆虫",
+      "clarity": "Clear and specific.",
+      "concreteness": "High; readily seen.",
+      "definition": "A powered vehicle with fixed wings that flies through the air.",
+      "dxy": 0.6076261401176453,
+      "eligible": false,
+      "excluded_reasons": [
+        "X_ineligible"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "Very familiar.",
+      "generation_rank": 17,
+      "id": "c07-05-y-17",
+      "name": "airplane",
+      "pair_id": "c07-05-17",
+      "pos": "noun",
+      "rank": null,
+      "token_diff": 0,
+      "x_id": "c07-05",
+      "x_tokens": 2,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Moderate; it has several common uses.",
+      "audit": {
+        "id": "c07-05-y-18",
+        "missing_aliases": [],
+        "reason": "A very familiar noun. The definition covers two common kinds of needle and is clear despite the word’s other uses; it is not a synonym or direct hypernym or hyponym of mosquito.",
+        "verdict": "pass"
+      },
+      "category": "昆虫",
+      "clarity": "Clear, though the uses vary.",
+      "concreteness": "High; easily handled.",
+      "definition": "A slender pointed tool used for sewing or giving injections.",
+      "dxy": 0.6258599162101746,
+      "eligible": false,
+      "excluded_reasons": [
+        "X_ineligible"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "Very familiar.",
+      "generation_rank": 18,
+      "id": "c07-05-y-18",
+      "name": "needle",
+      "pair_id": "c07-05-18",
+      "pos": "noun",
+      "rank": null,
+      "token_diff": 1,
+      "x_id": "c07-05",
+      "x_tokens": 2,
+      "y_tokens": 1
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Low; clearly refers to precipitation.",
+      "audit": {
+        "id": "c07-05-y-19",
+        "missing_aliases": [],
+        "reason": "A very familiar noun. The definition clearly describes rain; it is not a synonym or direct hypernym or hyponym of mosquito.",
+        "verdict": "pass"
+      },
+      "category": "昆虫",
+      "clarity": "Clear and specific.",
+      "concreteness": "High; directly experienced.",
+      "definition": "Water that falls from clouds in separate drops.",
+      "dxy": 0.806659460067749,
+      "eligible": false,
+      "excluded_reasons": [
+        "X_ineligible"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "Very familiar.",
+      "generation_rank": 19,
+      "id": "c07-05-y-19",
+      "name": "rain",
+      "pair_id": "c07-05-19",
+      "pos": "noun",
+      "rank": null,
+      "token_diff": 1,
+      "x_id": "c07-05",
+      "x_tokens": 2,
+      "y_tokens": 1
+    },
+    {
+      "aliases": [
+        "torch"
+      ],
+      "ambiguity": "Low; the portable light is clear in context.",
+      "audit": {
+        "id": "c07-05-y-20",
+        "missing_aliases": [],
+        "reason": "A very familiar noun. The definition clearly describes a portable battery-powered light, and “torch” is an appropriate alternate name; it is not a synonym or direct hypernym or hyponym of mosquito.",
+        "verdict": "pass"
+      },
+      "category": "昆虫",
+      "clarity": "Clear and specific.",
+      "concreteness": "High; easily handled.",
+      "definition": "A portable battery-powered light that can be switched on by hand.",
+      "dxy": 0.757835865020752,
+      "eligible": false,
+      "excluded_reasons": [
+        "X_ineligible"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "Very familiar.",
+      "generation_rank": 20,
+      "id": "c07-05-y-20",
+      "name": "flashlight",
+      "pair_id": "c07-05-20",
+      "pos": "noun",
+      "rank": null,
+      "token_diff": 0,
+      "x_id": "c07-05",
+      "x_tokens": 2,
+      "y_tokens": 2
+    }
+  ]
+}

@@ -1,0 +1,719 @@
+{
+  "models": {
+    "api": {
+      "model": "gpt-6-luna",
+      "reasoning_effort": "medium",
+      "temperature": null
+    },
+    "embedding": {
+      "id": "sentence-transformers/all-mpnet-base-v2",
+      "revision": "e8c3b32edf5434bc2275fc9bab85f82640a19130"
+    },
+    "models": {
+      "0.5B": {
+        "hidden_size": 896,
+        "id": "Qwen/Qwen2.5-0.5B-Instruct",
+        "layers": 24,
+        "revision": "7ae557604adf67be50417f59c2c2f167def9a775"
+      },
+      "1.5B": {
+        "id": "Qwen/Qwen2.5-1.5B-Instruct",
+        "revision": null
+      },
+      "3B": {
+        "id": "Qwen/Qwen2.5-3B-Instruct",
+        "revision": null
+      },
+      "7B": {
+        "id": "Qwen/Qwen2.5-7B-Instruct",
+        "revision": null
+      }
+    },
+    "primary": "0.5B"
+  },
+  "x": {
+    "aliases": [
+      "bloom",
+      "blossom"
+    ],
+    "ambiguity": "Medium; can refer to a bloom or, informally, a flowering plant.",
+    "audit": {
+      "id": "c05-03",
+      "missing_aliases": [
+        "bloom"
+      ],
+      "reason": "A familiar noun, but the definition is inaccurate as a general definition: flowers need not be colorful, and the flower is the reproductive structure in which seeds develop rather than simply a “seed-producing part.” “Bloom” is also an obvious alternate name not listed.",
+      "verdict": "fail"
+    },
+    "category": "植物",
+    "clarity": "Very clear; it usually means a plant's bloom.",
+    "concreteness": "High; flowers are visible physical structures.",
+    "definition": "A flower is the colorful seed-producing part of a flowering plant.",
+    "excluded_reasons": [
+      "concept_audit_fail"
+    ],
+    "familiarity": "Very high; a common everyday word.",
+    "generation_rank": 3,
+    "id": "c05-03",
+    "name": "flower",
+    "pos": "noun"
+  },
+  "y_candidates": [
+    {
+      "aliases": [],
+      "ambiguity": "Low; usually a plant organ.",
+      "audit": {
+        "id": "c05-03-y-01",
+        "missing_aliases": [],
+        "reason": "A familiar, clear noun, but the definition is too restrictive: many leaves, such as needle-shaped or scale-like leaves, are not flat. It is a noun and is not a synonym, alias, direct hypernym, or direct hyponym of X.",
+        "verdict": "fail"
+      },
+      "category": "植物",
+      "clarity": "Very clear; it usually refers to a plant organ.",
+      "concreteness": "High; visible and tangible.",
+      "definition": "A leaf is a flat plant organ that captures sunlight for photosynthesis.",
+      "dxy": 0.5426872968673706,
+      "eligible": false,
+      "excluded_reasons": [
+        "concept_audit_fail",
+        "X_ineligible"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "Very high; an everyday word.",
+      "generation_rank": 1,
+      "id": "c05-03-y-01",
+      "name": "leaf",
+      "pair_id": "c05-03-01",
+      "pos": "noun",
+      "rank": null,
+      "token_diff": 0,
+      "x_id": "c05-03",
+      "x_tokens": 1,
+      "y_tokens": 1
+    },
+    {
+      "aliases": [
+        "stalk"
+      ],
+      "ambiguity": "Low; usually a plant structure.",
+      "audit": {
+        "id": "c05-03-y-02",
+        "missing_aliases": [
+          "stalk"
+        ],
+        "reason": "A familiar, clear noun with an accurate general definition. It is not a synonym, alias, direct hypernym, or direct hyponym of X.",
+        "verdict": "pass"
+      },
+      "category": "植物",
+      "clarity": "Very clear; its plant meaning is familiar.",
+      "concreteness": "High; visible and tangible.",
+      "definition": "A stem is the main plant structure that supports leaves and carries water and nutrients.",
+      "dxy": 0.6159906387329102,
+      "eligible": false,
+      "excluded_reasons": [
+        "X_ineligible"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "High; a common word.",
+      "generation_rank": 2,
+      "id": "c05-03-y-02",
+      "name": "stem",
+      "pair_id": "c05-03-02",
+      "pos": "noun",
+      "rank": null,
+      "token_diff": 0,
+      "x_id": "c05-03",
+      "x_tokens": 1,
+      "y_tokens": 1
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Medium; it also has non-plant meanings.",
+      "audit": {
+        "id": "c05-03-y-03",
+        "missing_aliases": [],
+        "reason": "A familiar noun; the definition is clear and accurate as a general description, with “usually” appropriately allowing exceptions. It is not a synonym, alias, direct hypernym, or direct hyponym of X.",
+        "verdict": "pass"
+      },
+      "category": "植物",
+      "clarity": "Clear; the plant meaning is familiar.",
+      "concreteness": "High; plant roots are physical structures.",
+      "definition": "A root is the part of a plant that usually grows underground and absorbs water and nutrients.",
+      "dxy": 0.6673399209976196,
+      "eligible": false,
+      "excluded_reasons": [
+        "X_ineligible"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "Very high; an everyday word.",
+      "generation_rank": 3,
+      "id": "c05-03-y-03",
+      "name": "root",
+      "pair_id": "c05-03-03",
+      "pos": "noun",
+      "rank": null,
+      "token_diff": 0,
+      "x_id": "c05-03",
+      "x_tokens": 1,
+      "y_tokens": 1
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Medium; it can refer to food or a botanical structure.",
+      "audit": {
+        "id": "c05-03-y-04",
+        "missing_aliases": [],
+        "reason": "A very familiar noun with a clear, broadly accurate botanical definition. It is not a synonym, alias, direct hypernym, or direct hyponym of X.",
+        "verdict": "pass"
+      },
+      "category": "植物",
+      "clarity": "Clear; its common meaning is familiar.",
+      "concreteness": "High; usually visible and tangible.",
+      "definition": "A fruit is the mature structure of a flowering plant that contains or bears seeds.",
+      "dxy": 0.3586461544036865,
+      "eligible": false,
+      "excluded_reasons": [
+        "X_ineligible"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "Very high; an everyday word.",
+      "generation_rank": 4,
+      "id": "c05-03-y-04",
+      "name": "fruit",
+      "pair_id": "c05-03-04",
+      "pos": "noun",
+      "rank": null,
+      "token_diff": 0,
+      "x_id": "c05-03",
+      "x_tokens": 1,
+      "y_tokens": 1
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Medium; it also appears in figurative expressions.",
+      "audit": {
+        "id": "c05-03-y-05",
+        "missing_aliases": [],
+        "reason": "A very familiar, clear noun with an accurate general definition. It is not a synonym, alias, direct hypernym, or direct hyponym of X.",
+        "verdict": "pass"
+      },
+      "category": "植物",
+      "clarity": "Very clear; its basic meaning is familiar.",
+      "concreteness": "High; seeds are physical objects.",
+      "definition": "A seed is a plant structure that can grow into a new plant.",
+      "dxy": 0.37834954261779785,
+      "eligible": false,
+      "excluded_reasons": [
+        "X_ineligible"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "Very high; an everyday word.",
+      "generation_rank": 5,
+      "id": "c05-03-y-05",
+      "name": "seed",
+      "pair_id": "c05-03-05",
+      "pos": "noun",
+      "rank": null,
+      "token_diff": 0,
+      "x_id": "c05-03",
+      "x_tokens": 1,
+      "y_tokens": 1
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Low; it usually refers to plant material.",
+      "audit": {
+        "id": "c05-03-y-06",
+        "missing_aliases": [],
+        "reason": "A familiar noun with a clear, broadly accurate definition. It is not a synonym, alias, direct hypernym, or direct hyponym of X.",
+        "verdict": "pass"
+      },
+      "category": "植物",
+      "clarity": "Clear; its role in plant reproduction is familiar.",
+      "concreteness": "Medium; it is physical but often seen as dust.",
+      "definition": "Pollen is the fine powder produced by plants that helps fertilize their reproductive structures.",
+      "dxy": 0.4006044864654541,
+      "eligible": false,
+      "excluded_reasons": [
+        "X_ineligible"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "High; a common word.",
+      "generation_rank": 6,
+      "id": "c05-03-y-06",
+      "name": "pollen",
+      "pair_id": "c05-03-06",
+      "pos": "noun",
+      "rank": null,
+      "token_diff": 1,
+      "x_id": "c05-03",
+      "x_tokens": 1,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [
+        "honey bee"
+      ],
+      "ambiguity": "Low; it usually names an insect.",
+      "audit": {
+        "id": "c05-03-y-07",
+        "missing_aliases": [],
+        "reason": "A very familiar noun; the definition is clear and broadly accurate. “Honey bee” is narrower than “bee,” not a full synonym. It is not a synonym, alias, direct hypernym, or direct hyponym of X.",
+        "verdict": "pass"
+      },
+      "category": "植物",
+      "clarity": "Very clear; it usually refers to a familiar insect.",
+      "concreteness": "High; bees are visible animals.",
+      "definition": "A bee is a flying insect that feeds on nectar and often carries pollen between plants.",
+      "dxy": 0.568476140499115,
+      "eligible": false,
+      "excluded_reasons": [
+        "X_ineligible"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "Very high; a common word.",
+      "generation_rank": 7,
+      "id": "c05-03-y-07",
+      "name": "bee",
+      "pair_id": "c05-03-07",
+      "pos": "noun",
+      "rank": null,
+      "token_diff": 0,
+      "x_id": "c05-03",
+      "x_tokens": 1,
+      "y_tokens": 1
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Low; it usually refers to a place for growing plants.",
+      "audit": {
+        "id": "c05-03-y-08",
+        "missing_aliases": [],
+        "reason": "A very familiar, clear noun with an accurate general definition. It is not a synonym, alias, direct hypernym, or direct hyponym of X.",
+        "verdict": "pass"
+      },
+      "category": "植物",
+      "clarity": "Very clear; its usual meaning is familiar.",
+      "concreteness": "High; a garden is a physical place.",
+      "definition": "A garden is a plot of land where plants are grown.",
+      "dxy": 0.5310598611831665,
+      "eligible": false,
+      "excluded_reasons": [
+        "X_ineligible"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "Very high; an everyday word.",
+      "generation_rank": 8,
+      "id": "c05-03-y-08",
+      "name": "garden",
+      "pair_id": "c05-03-08",
+      "pos": "noun",
+      "rank": null,
+      "token_diff": 1,
+      "x_id": "c05-03",
+      "x_tokens": 1,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Low; it usually refers to a container.",
+      "audit": {
+        "id": "c05-03-y-09",
+        "missing_aliases": [],
+        "reason": "A familiar noun with a clear, accurate definition. It is not a synonym, alias, direct hypernym, or direct hyponym of X.",
+        "verdict": "pass"
+      },
+      "category": "植物",
+      "clarity": "Very clear; it usually means a flower-holding container.",
+      "concreteness": "High; a vase is a tangible object.",
+      "definition": "A vase is a container, often decorative, used for holding flowers or other objects.",
+      "dxy": 0.5566518306732178,
+      "eligible": false,
+      "excluded_reasons": [
+        "X_ineligible"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "High; a common household word.",
+      "generation_rank": 9,
+      "id": "c05-03-y-09",
+      "name": "vase",
+      "pair_id": "c05-03-09",
+      "pos": "noun",
+      "rank": null,
+      "token_diff": 1,
+      "x_id": "c05-03",
+      "x_tokens": 1,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Low; it usually refers to a woody plant.",
+      "audit": {
+        "id": "c05-03-y-10",
+        "missing_aliases": [],
+        "reason": "A very familiar, clear noun with an accurate general definition. It is not a synonym, alias, direct hypernym, or direct hyponym of X.",
+        "verdict": "pass"
+      },
+      "category": "植物",
+      "clarity": "Very clear; its usual meaning is familiar.",
+      "concreteness": "High; trees are visible physical objects.",
+      "definition": "A tree is a large woody plant with a trunk and branches.",
+      "dxy": 0.6875858306884766,
+      "eligible": false,
+      "excluded_reasons": [
+        "X_ineligible"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "Very high; an everyday word.",
+      "generation_rank": 10,
+      "id": "c05-03-y-10",
+      "name": "tree",
+      "pair_id": "c05-03-10",
+      "pos": "noun",
+      "rank": null,
+      "token_diff": 0,
+      "x_id": "c05-03",
+      "x_tokens": 1,
+      "y_tokens": 1
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Low; it usually refers to a common plant.",
+      "audit": {
+        "id": "c05-03-y-11",
+        "missing_aliases": [],
+        "reason": "A very familiar noun with a clear, broadly accurate definition. It is not a synonym, alias, direct hypernym, or direct hyponym of X.",
+        "verdict": "pass"
+      },
+      "category": "植物",
+      "clarity": "Very clear; its usual meaning is familiar.",
+      "concreteness": "High; grass is visible and tangible.",
+      "definition": "Grass is a plant with narrow leaves that often forms a covering over the ground.",
+      "dxy": 0.6144877672195435,
+      "eligible": false,
+      "excluded_reasons": [
+        "X_ineligible"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "Very high; an everyday word.",
+      "generation_rank": 11,
+      "id": "c05-03-y-11",
+      "name": "grass",
+      "pair_id": "c05-03-11",
+      "pos": "noun",
+      "rank": null,
+      "token_diff": 0,
+      "x_id": "c05-03",
+      "x_tokens": 1,
+      "y_tokens": 1
+    },
+    {
+      "aliases": [
+        "toadstool"
+      ],
+      "ambiguity": "Low; it usually refers to a fungus.",
+      "audit": {
+        "id": "c05-03-y-12",
+        "missing_aliases": [
+          "toadstool"
+        ],
+        "reason": "A very familiar noun; the definition is clear and accurate for the usual fungal meaning. It is not a synonym, alias, direct hypernym, or direct hyponym of X.",
+        "verdict": "pass"
+      },
+      "category": "植物",
+      "clarity": "Clear; it usually means a familiar fungus.",
+      "concreteness": "High; mushrooms are visible physical structures.",
+      "definition": "A mushroom is the visible spore-bearing structure of certain fungi.",
+      "dxy": 0.6839953660964966,
+      "eligible": false,
+      "excluded_reasons": [
+        "X_ineligible",
+        "token_difference"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "Very high; an everyday word.",
+      "generation_rank": 12,
+      "id": "c05-03-y-12",
+      "name": "mushroom",
+      "pair_id": "c05-03-12",
+      "pos": "noun",
+      "rank": null,
+      "token_diff": 2,
+      "x_id": "c05-03",
+      "x_tokens": 1,
+      "y_tokens": 3
+    },
+    {
+      "aliases": [
+        "veg"
+      ],
+      "ambiguity": "Medium; everyday and botanical uses differ.",
+      "audit": {
+        "id": "c05-03-y-13",
+        "missing_aliases": [
+          "veg"
+        ],
+        "reason": "A very familiar noun with a clear, accurate everyday definition. It is not a synonym, alias, direct hypernym, or direct hyponym of X.",
+        "verdict": "pass"
+      },
+      "category": "植物",
+      "clarity": "Clear; its food meaning is familiar.",
+      "concreteness": "High; vegetables are tangible foods.",
+      "definition": "A vegetable is an edible plant or plant part used as food.",
+      "dxy": 0.5349522829055786,
+      "eligible": false,
+      "excluded_reasons": [
+        "X_ineligible"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "Very high; an everyday word.",
+      "generation_rank": 13,
+      "id": "c05-03-y-13",
+      "name": "vegetable",
+      "pair_id": "c05-03-13",
+      "pos": "noun",
+      "rank": null,
+      "token_diff": 1,
+      "x_id": "c05-03",
+      "x_tokens": 1,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [
+        "fragrance"
+      ],
+      "ambiguity": "Medium; it can refer to a product or its scent.",
+      "audit": {
+        "id": "c05-03-y-14",
+        "missing_aliases": [
+          "fragrance"
+        ],
+        "reason": "A very familiar noun with a clear, accurate definition. It is not a synonym, alias, direct hypernym, or direct hyponym of X.",
+        "verdict": "pass"
+      },
+      "category": "植物",
+      "clarity": "Clear; its usual meaning is familiar.",
+      "concreteness": "Medium; it is a physical liquid with a scent.",
+      "definition": "Perfume is a fragrant liquid applied to the body or used to scent the air.",
+      "dxy": 0.6641945242881775,
+      "eligible": false,
+      "excluded_reasons": [
+        "X_ineligible"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "Very high; a common word.",
+      "generation_rank": 14,
+      "id": "c05-03-y-14",
+      "name": "perfume",
+      "pair_id": "c05-03-14",
+      "pos": "noun",
+      "rank": null,
+      "token_diff": 1,
+      "x_id": "c05-03",
+      "x_tokens": 1,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [
+        "bunch of flowers",
+        "posy"
+      ],
+      "ambiguity": "Medium; it can also mean a wine's aroma.",
+      "audit": {
+        "id": "c05-03-y-15",
+        "missing_aliases": [
+          "posy"
+        ],
+        "reason": "A familiar noun with a clear, accurate definition. It is not a synonym, alias, direct hypernym, or direct hyponym of X.",
+        "verdict": "pass"
+      },
+      "category": "植物",
+      "clarity": "Clear; it usually refers to arranged flowers.",
+      "concreteness": "High; it is a physical arrangement.",
+      "definition": "A bouquet is an arranged bunch of cut flowers.",
+      "dxy": 0.49181652069091797,
+      "eligible": false,
+      "excluded_reasons": [
+        "X_ineligible",
+        "token_difference"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "High; a common word.",
+      "generation_rank": 15,
+      "id": "c05-03-y-15",
+      "name": "bouquet",
+      "pair_id": "c05-03-15",
+      "pos": "noun",
+      "rank": null,
+      "token_diff": 2,
+      "x_id": "c05-03",
+      "x_tokens": 1,
+      "y_tokens": 3
+    },
+    {
+      "aliases": [
+        "springtime"
+      ],
+      "ambiguity": "High; it also names a coil or a source of water.",
+      "audit": {
+        "id": "c05-03-y-16",
+        "missing_aliases": [
+          "springtime"
+        ],
+        "reason": "A very familiar noun with a clear, accurate seasonal definition; its other meanings do not make this definition unclear. It is not a synonym, alias, direct hypernym, or direct hyponym of X.",
+        "verdict": "pass"
+      },
+      "category": "植物",
+      "clarity": "Clear in seasonal contexts, but the word has several meanings.",
+      "concreteness": "Low; it is a period of the year.",
+      "definition": "Spring is the season between winter and summer.",
+      "dxy": 0.7142568826675415,
+      "eligible": false,
+      "excluded_reasons": [
+        "X_ineligible"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "Very high; an everyday word.",
+      "generation_rank": 16,
+      "id": "c05-03-y-16",
+      "name": "spring",
+      "pair_id": "c05-03-16",
+      "pos": "noun",
+      "rank": null,
+      "token_diff": 0,
+      "x_id": "c05-03",
+      "x_tokens": 1,
+      "y_tokens": 1
+    },
+    {
+      "aliases": [
+        "colour"
+      ],
+      "ambiguity": "Medium; it can also mean a pigment or visual quality.",
+      "audit": {
+        "id": "c05-03-y-17",
+        "missing_aliases": [],
+        "reason": "A very familiar, clear noun with an accurate definition. The listed “colour” is a spelling variant. It is not a synonym, alias, direct hypernym, or direct hyponym of X.",
+        "verdict": "pass"
+      },
+      "category": "植物",
+      "clarity": "Clear; its basic visual meaning is familiar.",
+      "concreteness": "Medium; it is perceived visually rather than handled.",
+      "definition": "Color is the visual quality by which objects appear red, blue, green, or another hue.",
+      "dxy": 0.6313642263412476,
+      "eligible": false,
+      "excluded_reasons": [
+        "X_ineligible"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "Very high; an everyday word.",
+      "generation_rank": 17,
+      "id": "c05-03-y-17",
+      "name": "color",
+      "pair_id": "c05-03-17",
+      "pos": "noun",
+      "rank": null,
+      "token_diff": 0,
+      "x_id": "c05-03",
+      "x_tokens": 1,
+      "y_tokens": 1
+    },
+    {
+      "aliases": [
+        "nuptials"
+      ],
+      "ambiguity": "Low; it usually refers to a marriage ceremony.",
+      "audit": {
+        "id": "c05-03-y-18",
+        "missing_aliases": [
+          "nuptials"
+        ],
+        "reason": "A very familiar noun with a clear, accurate definition. It is not a synonym, alias, direct hypernym, or direct hyponym of X.",
+        "verdict": "pass"
+      },
+      "category": "植物",
+      "clarity": "Very clear; its usual meaning is familiar.",
+      "concreteness": "Medium; it is an event rather than an object.",
+      "definition": "A wedding is a ceremony in which two people are married.",
+      "dxy": 0.7327841520309448,
+      "eligible": false,
+      "excluded_reasons": [
+        "X_ineligible"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "Very high; a common word.",
+      "generation_rank": 18,
+      "id": "c05-03-y-18",
+      "name": "wedding",
+      "pair_id": "c05-03-18",
+      "pos": "noun",
+      "rank": null,
+      "token_diff": 1,
+      "x_id": "c05-03",
+      "x_tokens": 1,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Medium; it can refer to an artwork or the act of applying paint.",
+      "audit": {
+        "id": "c05-03-y-19",
+        "missing_aliases": [],
+        "reason": "A very familiar noun with a clear, accurate definition of the artwork sense. It is not a synonym, alias, direct hypernym, or direct hyponym of X.",
+        "verdict": "pass"
+      },
+      "category": "植物",
+      "clarity": "Clear; it usually refers to an artwork.",
+      "concreteness": "High; it is a visible physical artwork.",
+      "definition": "A painting is a picture made by applying pigment to a surface.",
+      "dxy": 0.6588142514228821,
+      "eligible": false,
+      "excluded_reasons": [
+        "X_ineligible"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "Very high; a common word.",
+      "generation_rank": 19,
+      "id": "c05-03-y-19",
+      "name": "painting",
+      "pair_id": "c05-03-19",
+      "pos": "noun",
+      "rank": null,
+      "token_diff": 1,
+      "x_id": "c05-03",
+      "x_tokens": 1,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Medium; it can also mean sunlight or exposure to it.",
+      "audit": {
+        "id": "c05-03-y-20",
+        "missing_aliases": [],
+        "reason": "A very familiar noun with a clear, accurate definition. It is not a synonym, alias, direct hypernym, or direct hyponym of X.",
+        "verdict": "pass"
+      },
+      "category": "植物",
+      "clarity": "Very clear; it usually refers to the star.",
+      "concreteness": "High; it is a physical celestial object.",
+      "definition": "The sun is the star at the center of the solar system.",
+      "dxy": 0.7116864919662476,
+      "eligible": false,
+      "excluded_reasons": [
+        "X_ineligible"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "Very high; an everyday word.",
+      "generation_rank": 20,
+      "id": "c05-03-y-20",
+      "name": "sun",
+      "pair_id": "c05-03-20",
+      "pos": "noun",
+      "rank": null,
+      "token_diff": 0,
+      "x_id": "c05-03",
+      "x_tokens": 1,
+      "y_tokens": 1
+    }
+  ]
+}

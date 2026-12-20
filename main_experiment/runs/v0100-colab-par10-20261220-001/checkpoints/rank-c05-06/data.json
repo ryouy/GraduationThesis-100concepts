@@ -1,0 +1,679 @@
+{
+  "models": {
+    "api": {
+      "model": "gpt-6-luna",
+      "reasoning_effort": "medium",
+      "temperature": null
+    },
+    "embedding": {
+      "id": "sentence-transformers/all-mpnet-base-v2",
+      "revision": "e8c3b32edf5434bc2275fc9bab85f82640a19130"
+    },
+    "models": {
+      "0.5B": {
+        "hidden_size": 896,
+        "id": "Qwen/Qwen2.5-0.5B-Instruct",
+        "layers": 24,
+        "revision": "7ae557604adf67be50417f59c2c2f167def9a775"
+      },
+      "1.5B": {
+        "id": "Qwen/Qwen2.5-1.5B-Instruct",
+        "revision": null
+      },
+      "3B": {
+        "id": "Qwen/Qwen2.5-3B-Instruct",
+        "revision": null
+      },
+      "7B": {
+        "id": "Qwen/Qwen2.5-7B-Instruct",
+        "revision": null
+      }
+    },
+    "primary": "0.5B"
+  },
+  "x": {
+    "aliases": [
+      "cacti"
+    ],
+    "ambiguity": "Low; usually refers to a member of the cactus family.",
+    "audit": {
+      "id": "c05-06",
+      "missing_aliases": [],
+      "reason": "A familiar noun with a broadly accurate definition. The listed “cacti” is a plural form rather than a separate alternate name.",
+      "verdict": "pass"
+    },
+    "category": "植物",
+    "clarity": "Clear; its typical shape is distinctive.",
+    "concreteness": "High; cacti are visible physical plants.",
+    "definition": "A cactus is a thick-stemmed plant adapted to dry conditions, often with spines.",
+    "excluded_reasons": [],
+    "familiarity": "High; a widely recognized plant type.",
+    "generation_rank": 6,
+    "id": "c05-06",
+    "name": "cactus",
+    "pos": "noun"
+  },
+  "y_candidates": [
+    {
+      "aliases": [],
+      "ambiguity": "Low; commonly refers to a member of the aloe genus.",
+      "audit": {
+        "id": "c05-06-y-01",
+        "missing_aliases": [],
+        "reason": "A familiar noun with a clear, broadly accurate definition. It is neither a synonym nor a direct hypernym or hyponym of cactus.",
+        "verdict": "pass"
+      },
+      "category": "植物",
+      "clarity": "Clear; its thick leaves are distinctive.",
+      "concreteness": "High; an aloe is a visible physical plant.",
+      "definition": "An aloe is a succulent plant with thick leaves that often contain a clear gel.",
+      "dxy": 0.5045019388198853,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "High; many people recognize aloe plants.",
+      "generation_rank": 1,
+      "id": "c05-06-y-01",
+      "name": "aloe",
+      "pair_id": "c05-06-01",
+      "pos": "noun",
+      "rank": 17,
+      "token_diff": 0,
+      "x_id": "c05-06",
+      "x_tokens": 2,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Low; commonly refers to a group of plants.",
+      "audit": {
+        "id": "c05-06-y-02",
+        "missing_aliases": [],
+        "reason": "A clear noun definition that accurately describes agaves in general. It is neither a synonym nor a direct hypernym or hyponym of cactus.",
+        "verdict": "pass"
+      },
+      "category": "植物",
+      "clarity": "Clear; its large pointed leaves are distinctive.",
+      "concreteness": "High; an agave is a visible physical plant.",
+      "definition": "An agave is a plant with a rosette of thick, pointed leaves.",
+      "dxy": 0.5517925024032593,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Medium; it is familiar to many gardeners.",
+      "generation_rank": 2,
+      "id": "c05-06-y-02",
+      "name": "agave",
+      "pair_id": "c05-06-02",
+      "pos": "noun",
+      "rank": 15,
+      "token_diff": 0,
+      "x_id": "c05-06",
+      "x_tokens": 2,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [
+        "spurge"
+      ],
+      "ambiguity": "Medium; the name covers a large group of plants.",
+      "audit": {
+        "id": "c05-06-y-03",
+        "missing_aliases": [
+          "spurge"
+        ],
+        "reason": "The definition conflates the common noun “a euphorbia,” meaning a plant, with Euphorbia, the genus; it also overgeneralizes milky sap across the genus. It is a noun and is not directly taxonomically related to cactus.",
+        "verdict": "fail"
+      },
+      "category": "植物",
+      "clarity": "Clear; it names a recognizable plant group.",
+      "concreteness": "High; a euphorbia is a visible physical plant.",
+      "definition": "A euphorbia is a plant genus that includes many species with milky sap.",
+      "dxy": 0.6339161396026611,
+      "eligible": false,
+      "excluded_reasons": [
+        "concept_audit_fail",
+        "token_difference"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "Medium; some species are commonly grown.",
+      "generation_rank": 3,
+      "id": "c05-06-y-03",
+      "name": "euphorbia",
+      "pair_id": "c05-06-03",
+      "pos": "noun",
+      "rank": null,
+      "token_diff": 2,
+      "x_id": "c05-06",
+      "x_tokens": 2,
+      "y_tokens": 4
+    },
+    {
+      "aliases": [
+        "pine"
+      ],
+      "ambiguity": "Low; usually refers to a tree in the pine family.",
+      "audit": {
+        "id": "c05-06-y-04",
+        "missing_aliases": [],
+        "reason": "A familiar noun with a clear, accurate definition. The listed alias “pine” is apt; it is neither a synonym nor a direct hypernym or hyponym of cactus.",
+        "verdict": "pass"
+      },
+      "category": "植物",
+      "clarity": "Clear; its needles and cones are distinctive.",
+      "concreteness": "High; a pine tree is a visible physical plant.",
+      "definition": "A pine tree is an evergreen tree with needle-shaped leaves and woody cones.",
+      "dxy": 0.5621993541717529,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "High; pine trees are widely recognized.",
+      "generation_rank": 4,
+      "id": "c05-06-y-04",
+      "name": "pine tree",
+      "pair_id": "c05-06-04",
+      "pos": "noun",
+      "rank": 13,
+      "token_diff": 0,
+      "x_id": "c05-06",
+      "x_tokens": 2,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [
+        "rosebush"
+      ],
+      "ambiguity": "Low; commonly refers to the flowering plant.",
+      "audit": {
+        "id": "c05-06-y-05",
+        "missing_aliases": [
+          "rosebush"
+        ],
+        "reason": "A familiar noun with a clear, broadly accurate description of a rose. It is neither a synonym nor a direct hypernym or hyponym of cactus.",
+        "verdict": "pass"
+      },
+      "category": "植物",
+      "clarity": "Clear; its flowers and prickly stems are familiar.",
+      "concreteness": "High; a rose is a visible physical plant.",
+      "definition": "A rose is a flowering shrub known for its fragrant blooms and prickly stems.",
+      "dxy": 0.5232140421867371,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "High; roses are widely known.",
+      "generation_rank": 5,
+      "id": "c05-06-y-05",
+      "name": "rose",
+      "pair_id": "c05-06-05",
+      "pos": "noun",
+      "rank": 19,
+      "token_diff": 1,
+      "x_id": "c05-06",
+      "x_tokens": 2,
+      "y_tokens": 1
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Low; commonly refers to a familiar group of plants.",
+      "audit": {
+        "id": "c05-06-y-06",
+        "missing_aliases": [],
+        "reason": "A familiar noun with a clear and accurate definition. It is neither a synonym nor a direct hypernym or hyponym of cactus.",
+        "verdict": "pass"
+      },
+      "category": "植物",
+      "clarity": "Clear; its divided leaves are distinctive.",
+      "concreteness": "High; a fern is a visible physical plant.",
+      "definition": "A fern is a leafy plant that reproduces by spores rather than seeds.",
+      "dxy": 0.667454719543457,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "High; ferns are commonly seen in gardens and forests.",
+      "generation_rank": 6,
+      "id": "c05-06-y-06",
+      "name": "fern",
+      "pair_id": "c05-06-06",
+      "pos": "noun",
+      "rank": 7,
+      "token_diff": 1,
+      "x_id": "c05-06",
+      "x_tokens": 2,
+      "y_tokens": 1
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Low; usually refers to the familiar flowering plant.",
+      "audit": {
+        "id": "c05-06-y-07",
+        "missing_aliases": [],
+        "reason": "A familiar noun with a clear, broadly accurate definition. It is neither a synonym nor a direct hypernym or hyponym of cactus.",
+        "verdict": "pass"
+      },
+      "category": "植物",
+      "clarity": "Clear; its large flower head is distinctive.",
+      "concreteness": "High; a sunflower is a visible physical plant.",
+      "definition": "A sunflower is a tall flowering plant with a large flower head that produces seeds.",
+      "dxy": 0.6722732782363892,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": true,
+      "familiarity": "High; sunflowers are widely recognized.",
+      "generation_rank": 7,
+      "id": "c05-06-y-07",
+      "name": "sunflower",
+      "pair_id": "c05-06-07",
+      "pos": "noun",
+      "rank": 2,
+      "token_diff": 0,
+      "x_id": "c05-06",
+      "x_tokens": 2,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Medium; the word can refer to many kinds of fungi.",
+      "audit": {
+        "id": "c05-06-y-08",
+        "missing_aliases": [],
+        "reason": "A familiar noun with an accurate definition of the spore-producing fungal structure. It is neither a synonym nor a direct hypernym or hyponym of cactus.",
+        "verdict": "pass"
+      },
+      "category": "植物",
+      "clarity": "Clear; its cap and stalk are familiar features.",
+      "concreteness": "High; a mushroom is a visible physical organism.",
+      "definition": "A mushroom is the spore-producing fruiting body of a fungus.",
+      "dxy": 0.7097882628440857,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": true,
+      "familiarity": "High; mushrooms are commonly encountered.",
+      "generation_rank": 8,
+      "id": "c05-06-y-08",
+      "name": "mushroom",
+      "pair_id": "c05-06-08",
+      "pos": "noun",
+      "rank": 5,
+      "token_diff": 1,
+      "x_id": "c05-06",
+      "x_tokens": 2,
+      "y_tokens": 3
+    },
+    {
+      "aliases": [
+        "quill pig"
+      ],
+      "ambiguity": "Low; commonly refers to a quill-covered rodent.",
+      "audit": {
+        "id": "c05-06-y-09",
+        "missing_aliases": [
+          "quill pig"
+        ],
+        "reason": "A familiar noun with a clear, accurate definition. It is neither a synonym nor a direct hypernym or hyponym of cactus.",
+        "verdict": "pass"
+      },
+      "category": "植物",
+      "clarity": "Clear; its defensive quills are distinctive.",
+      "concreteness": "High; a porcupine is a visible animal.",
+      "definition": "A porcupine is a rodent covered with sharp defensive quills.",
+      "dxy": 0.7057632803916931,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "High; its quills make it well known.",
+      "generation_rank": 9,
+      "id": "c05-06-y-09",
+      "name": "porcupine",
+      "pair_id": "c05-06-09",
+      "pos": "noun",
+      "rank": 6,
+      "token_diff": 1,
+      "x_id": "c05-06",
+      "x_tokens": 2,
+      "y_tokens": 3
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Low; commonly refers to a familiar group of reptiles.",
+      "audit": {
+        "id": "c05-06-y-10",
+        "missing_aliases": [],
+        "reason": "A familiar noun with a clear, appropriately qualified general definition. It is neither a synonym nor a direct hypernym or hyponym of cactus.",
+        "verdict": "pass"
+      },
+      "category": "植物",
+      "clarity": "Clear; its body shape is familiar.",
+      "concreteness": "High; a lizard is a visible animal.",
+      "definition": "A lizard is a reptile with a long body, a tail, and usually four legs.",
+      "dxy": 0.5858961343765259,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "High; lizards are widely recognized.",
+      "generation_rank": 10,
+      "id": "c05-06-y-10",
+      "name": "lizard",
+      "pair_id": "c05-06-10",
+      "pos": "noun",
+      "rank": 12,
+      "token_diff": 0,
+      "x_id": "c05-06",
+      "x_tokens": 2,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Low; commonly refers to a familiar desert animal.",
+      "audit": {
+        "id": "c05-06-y-11",
+        "missing_aliases": [],
+        "reason": "A familiar noun with a clear, accurate definition. It is neither a synonym nor a direct hypernym or hyponym of cactus.",
+        "verdict": "pass"
+      },
+      "category": "植物",
+      "clarity": "Clear; its humps are distinctive.",
+      "concreteness": "High; a camel is a visible animal.",
+      "definition": "A camel is a large desert mammal with one or two humps on its back.",
+      "dxy": 0.5924077033996582,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "High; camels are widely known.",
+      "generation_rank": 11,
+      "id": "c05-06-y-11",
+      "name": "camel",
+      "pair_id": "c05-06-11",
+      "pos": "noun",
+      "rank": 18,
+      "token_diff": 1,
+      "x_id": "c05-06",
+      "x_tokens": 2,
+      "y_tokens": 1
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Low; usually refers to a dry landscape.",
+      "audit": {
+        "id": "c05-06-y-12",
+        "missing_aliases": [],
+        "reason": "A familiar noun with a clear, broadly accurate definition. It is neither a synonym nor a direct hypernym or hyponym of cactus.",
+        "verdict": "pass"
+      },
+      "category": "植物",
+      "clarity": "Clear; dryness is its defining feature.",
+      "concreteness": "High; a desert is a visible landscape.",
+      "definition": "A desert is a dry region that receives very little precipitation.",
+      "dxy": 0.5430207848548889,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "High; deserts are widely known.",
+      "generation_rank": 12,
+      "id": "c05-06-y-12",
+      "name": "desert",
+      "pair_id": "c05-06-12",
+      "pos": "noun",
+      "rank": 16,
+      "token_diff": 0,
+      "x_id": "c05-06",
+      "x_tokens": 2,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Low; commonly refers to a water-rich place in a desert.",
+      "audit": {
+        "id": "c05-06-y-13",
+        "missing_aliases": [],
+        "reason": "A familiar noun with a clear, accurate definition. It is neither a synonym nor a direct hypernym or hyponym of cactus.",
+        "verdict": "pass"
+      },
+      "category": "植物",
+      "clarity": "Clear; it contrasts with the surrounding dry land.",
+      "concreteness": "High; an oasis is a visible place.",
+      "definition": "An oasis is a fertile place in a desert where water is available.",
+      "dxy": 0.599946141242981,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "High; the concept is widely recognized.",
+      "generation_rank": 13,
+      "id": "c05-06-y-13",
+      "name": "oasis",
+      "pair_id": "c05-06-13",
+      "pos": "noun",
+      "rank": 10,
+      "token_diff": 0,
+      "x_id": "c05-06",
+      "x_tokens": 2,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [
+        "dune"
+      ],
+      "ambiguity": "Low; commonly refers to a wind-shaped mound of sand.",
+      "audit": {
+        "id": "c05-06-y-14",
+        "missing_aliases": [],
+        "reason": "A familiar noun with a clear, accurate definition. The listed alias “dune” is apt; it is neither a synonym nor a direct hypernym or hyponym of cactus.",
+        "verdict": "pass"
+      },
+      "category": "植物",
+      "clarity": "Clear; its mound shape is distinctive.",
+      "concreteness": "High; a sand dune is a visible landform.",
+      "definition": "A sand dune is a mound of sand shaped by the wind.",
+      "dxy": 0.6365638971328735,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "High; dunes are familiar coastal and desert features.",
+      "generation_rank": 14,
+      "id": "c05-06-y-14",
+      "name": "sand dune",
+      "pair_id": "c05-06-14",
+      "pos": "noun",
+      "rank": 9,
+      "token_diff": 1,
+      "x_id": "c05-06",
+      "x_tokens": 2,
+      "y_tokens": 3
+    },
+    {
+      "aliases": [
+        "dry spell"
+      ],
+      "ambiguity": "Low; commonly refers to an extended lack of rainfall.",
+      "audit": {
+        "id": "c05-06-y-15",
+        "missing_aliases": [
+          "dry spell"
+        ],
+        "reason": "A familiar noun with a clear, broadly accurate definition of a drought. It is neither a synonym nor a direct hypernym or hyponym of cactus.",
+        "verdict": "pass"
+      },
+      "category": "植物",
+      "clarity": "Clear; it describes an extended shortage of rain.",
+      "concreteness": "Medium; its effects are visible, though it is a condition.",
+      "definition": "A drought is a long period with much less rain than usual.",
+      "dxy": 0.6459869146347046,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": true,
+      "familiarity": "High; drought is a widely known weather condition.",
+      "generation_rank": 15,
+      "id": "c05-06-y-15",
+      "name": "drought",
+      "pair_id": "c05-06-15",
+      "pos": "noun",
+      "rank": 3,
+      "token_diff": 0,
+      "x_id": "c05-06",
+      "x_tokens": 2,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [
+        "spine"
+      ],
+      "ambiguity": "Low; commonly refers to a sharp plant growth.",
+      "audit": {
+        "id": "c05-06-y-16",
+        "missing_aliases": [
+          "spine"
+        ],
+        "reason": "A familiar noun with a clear, broadly accurate definition in common English. It is neither a synonym nor a direct hypernym or hyponym of cactus.",
+        "verdict": "pass"
+      },
+      "category": "植物",
+      "clarity": "Clear; its sharp point is distinctive.",
+      "concreteness": "High; a thorn is a visible physical structure.",
+      "definition": "A thorn is a sharp, pointed growth on a plant.",
+      "dxy": 0.5532029867172241,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "High; thorns are commonly encountered.",
+      "generation_rank": 16,
+      "id": "c05-06-y-16",
+      "name": "thorn",
+      "pair_id": "c05-06-16",
+      "pos": "noun",
+      "rank": 14,
+      "token_diff": 0,
+      "x_id": "c05-06",
+      "x_tokens": 2,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [
+        "garden can"
+      ],
+      "ambiguity": "Low; commonly refers to a garden watering container.",
+      "audit": {
+        "id": "c05-06-y-17",
+        "missing_aliases": [
+          "garden can"
+        ],
+        "reason": "A familiar noun with a clear, accurate definition. It is neither a synonym nor a direct hypernym or hyponym of cactus.",
+        "verdict": "pass"
+      },
+      "category": "植物",
+      "clarity": "Clear; its purpose and shape are familiar.",
+      "concreteness": "High; a watering can is a physical object.",
+      "definition": "A watering can is a portable container used to pour water onto plants.",
+      "dxy": 0.6421241760253906,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "High; it is a common gardening tool.",
+      "generation_rank": 17,
+      "id": "c05-06-y-17",
+      "name": "watering can",
+      "pair_id": "c05-06-17",
+      "pos": "noun",
+      "rank": 8,
+      "token_diff": 1,
+      "x_id": "c05-06",
+      "x_tokens": 2,
+      "y_tokens": 3
+    },
+    {
+      "aliases": [
+        "plant pot"
+      ],
+      "ambiguity": "Low; commonly refers to a container for plants.",
+      "audit": {
+        "id": "c05-06-y-18",
+        "missing_aliases": [],
+        "reason": "A familiar noun with a clear, accurate definition. The listed alias “plant pot” is apt; it is neither a synonym nor a direct hypernym or hyponym of cactus.",
+        "verdict": "pass"
+      },
+      "category": "植物",
+      "clarity": "Clear; its use for holding plants is familiar.",
+      "concreteness": "High; a flowerpot is a physical object.",
+      "definition": "A flowerpot is a container used for growing plants.",
+      "dxy": 0.686741828918457,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": true,
+      "familiarity": "High; flowerpots are commonly seen in homes and gardens.",
+      "generation_rank": 18,
+      "id": "c05-06-y-18",
+      "name": "flowerpot",
+      "pair_id": "c05-06-18",
+      "pos": "noun",
+      "rank": 1,
+      "token_diff": 0,
+      "x_id": "c05-06",
+      "x_tokens": 2,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [
+        "glasshouse"
+      ],
+      "ambiguity": "Low; commonly refers to a plant-growing structure.",
+      "audit": {
+        "id": "c05-06-y-19",
+        "missing_aliases": [
+          "glasshouse"
+        ],
+        "reason": "A familiar noun with a clear, accurate definition. It is neither a synonym nor a direct hypernym or hyponym of cactus.",
+        "verdict": "pass"
+      },
+      "category": "植物",
+      "clarity": "Clear; its transparent walls and growing purpose are recognizable.",
+      "concreteness": "High; a greenhouse is a visible physical structure.",
+      "definition": "A greenhouse is a glass or plastic structure used for growing plants in a controlled environment.",
+      "dxy": 0.5938559770584106,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "High; greenhouses are widely known.",
+      "generation_rank": 19,
+      "id": "c05-06-y-19",
+      "name": "greenhouse",
+      "pair_id": "c05-06-19",
+      "pos": "noun",
+      "rank": 11,
+      "token_diff": 0,
+      "x_id": "c05-06",
+      "x_tokens": 2,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [
+        "waterhole"
+      ],
+      "ambiguity": "Medium; it can also refer informally to a bar.",
+      "audit": {
+        "id": "c05-06-y-20",
+        "missing_aliases": [
+          "waterhole"
+        ],
+        "reason": "A clear noun definition of the wildlife sense; the separate informal meaning is acknowledged. It is neither a synonym nor a direct hypernym or hyponym of cactus.",
+        "verdict": "pass"
+      },
+      "category": "植物",
+      "clarity": "Clear; in its wildlife sense, it describes a shared source of water.",
+      "concreteness": "High; a watering hole is a physical place.",
+      "definition": "A watering hole is a place where animals come to drink.",
+      "dxy": 0.7656906843185425,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": true,
+      "familiarity": "Medium; the wildlife meaning is widely understood.",
+      "generation_rank": 20,
+      "id": "c05-06-y-20",
+      "name": "watering hole",
+      "pair_id": "c05-06-20",
+      "pos": "noun",
+      "rank": 4,
+      "token_diff": 1,
+      "x_id": "c05-06",
+      "x_tokens": 2,
+      "y_tokens": 3
+    }
+  ]
+}

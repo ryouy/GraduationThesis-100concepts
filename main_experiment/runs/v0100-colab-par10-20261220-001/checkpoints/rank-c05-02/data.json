@@ -1,0 +1,671 @@
+{
+  "models": {
+    "api": {
+      "model": "gpt-6-luna",
+      "reasoning_effort": "medium",
+      "temperature": null
+    },
+    "embedding": {
+      "id": "sentence-transformers/all-mpnet-base-v2",
+      "revision": "e8c3b32edf5434bc2275fc9bab85f82640a19130"
+    },
+    "models": {
+      "0.5B": {
+        "hidden_size": 896,
+        "id": "Qwen/Qwen2.5-0.5B-Instruct",
+        "layers": 24,
+        "revision": "7ae557604adf67be50417f59c2c2f167def9a775"
+      },
+      "1.5B": {
+        "id": "Qwen/Qwen2.5-1.5B-Instruct",
+        "revision": null
+      },
+      "3B": {
+        "id": "Qwen/Qwen2.5-3B-Instruct",
+        "revision": null
+      },
+      "7B": {
+        "id": "Qwen/Qwen2.5-7B-Instruct",
+        "revision": null
+      }
+    },
+    "primary": "0.5B"
+  },
+  "x": {
+    "aliases": [],
+    "ambiguity": "Low; usually refers to a woody plant.",
+    "audit": {
+      "id": "c05-02",
+      "missing_aliases": [],
+      "reason": "A familiar, clear noun. The definition is a reasonable general description of a tree.",
+      "verdict": "pass"
+    },
+    "category": "植物",
+    "clarity": "Very clear; its form is easy to recognize.",
+    "concreteness": "High; trees are visible physical objects.",
+    "definition": "A tree is a tall woody plant with a trunk and branches.",
+    "excluded_reasons": [],
+    "familiarity": "Very high; a common everyday word.",
+    "generation_rank": 2,
+    "id": "c05-02",
+    "name": "tree",
+    "pos": "noun"
+  },
+  "y_candidates": [
+    {
+      "aliases": [
+        "blossom"
+      ],
+      "ambiguity": "Low; usually refers to a plant’s bloom.",
+      "audit": {
+        "id": "c05-02-y-01",
+        "missing_aliases": [
+          "blossom"
+        ],
+        "reason": "A familiar, clear noun, but flowers are not necessarily colorful; the definition is too restrictive. It is not synonymous with or a direct hypernym or hyponym of tree.",
+        "verdict": "fail"
+      },
+      "category": "植物",
+      "clarity": "Very clear; its form is easy to recognize.",
+      "concreteness": "High; flowers are visible physical objects.",
+      "definition": "A flower is the colorful part of a plant that produces seeds.",
+      "dxy": 0.6904064416885376,
+      "eligible": false,
+      "excluded_reasons": [
+        "concept_audit_fail"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "Very high; a common everyday word.",
+      "generation_rank": 1,
+      "id": "c05-02-y-01",
+      "name": "flower",
+      "pair_id": "c05-02-01",
+      "pos": "noun",
+      "rank": null,
+      "token_diff": 0,
+      "x_id": "c05-02",
+      "x_tokens": 1,
+      "y_tokens": 1
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Low; usually refers to the familiar plant.",
+      "audit": {
+        "id": "c05-02-y-02",
+        "missing_aliases": [],
+        "reason": "A familiar, clear noun with a reasonable general definition. Grass is not synonymous with or a direct hypernym or hyponym of tree.",
+        "verdict": "pass"
+      },
+      "category": "植物",
+      "clarity": "Very clear; it is easy to recognize.",
+      "concreteness": "High; grass is visible and tangible.",
+      "definition": "Grass is a common plant with narrow leaves that grows close to the ground.",
+      "dxy": 0.6136751770973206,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Very high; a common everyday word.",
+      "generation_rank": 2,
+      "id": "c05-02-y-02",
+      "name": "grass",
+      "pair_id": "c05-02-02",
+      "pos": "noun",
+      "rank": 7,
+      "token_diff": 0,
+      "x_id": "c05-02",
+      "x_tokens": 1,
+      "y_tokens": 1
+    },
+    {
+      "aliases": [
+        "climber"
+      ],
+      "ambiguity": "Low; usually refers to a climbing plant.",
+      "audit": {
+        "id": "c05-02-y-03",
+        "missing_aliases": [
+          "climber"
+        ],
+        "reason": "A clear, familiar noun with an accurate general definition. A vine is not synonymous with or a direct hypernym or hyponym of tree.",
+        "verdict": "pass"
+      },
+      "category": "植物",
+      "clarity": "Clear; its growth habit is distinctive.",
+      "concreteness": "High; vines are visible physical plants.",
+      "definition": "A vine is a plant with a long, thin stem that climbs or trails.",
+      "dxy": 0.614294171333313,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "High; a commonly encountered word.",
+      "generation_rank": 3,
+      "id": "c05-02-y-03",
+      "name": "vine",
+      "pair_id": "c05-02-03",
+      "pos": "noun",
+      "rank": 6,
+      "token_diff": 0,
+      "x_id": "c05-02",
+      "x_tokens": 1,
+      "y_tokens": 1
+    },
+    {
+      "aliases": [
+        "toadstool"
+      ],
+      "ambiguity": "Low; usually refers to the familiar fungus.",
+      "audit": {
+        "id": "c05-02-y-04",
+        "missing_aliases": [
+          "toadstool"
+        ],
+        "reason": "A familiar, clear noun; the definition gives a reasonable description of a mushroom’s usual role and form. It is not synonymous with or a direct hypernym or hyponym of tree.",
+        "verdict": "pass"
+      },
+      "category": "植物",
+      "clarity": "Very clear; its usual shape is recognizable.",
+      "concreteness": "High; mushrooms are visible physical objects.",
+      "definition": "A mushroom is the spore-producing part of a fungus, often shaped like a cap on a stem.",
+      "dxy": 0.7530377507209778,
+      "eligible": false,
+      "excluded_reasons": [
+        "token_difference"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "Very high; a common everyday word.",
+      "generation_rank": 4,
+      "id": "c05-02-y-04",
+      "name": "mushroom",
+      "pair_id": "c05-02-04",
+      "pos": "noun",
+      "rank": null,
+      "token_diff": 2,
+      "x_id": "c05-02",
+      "x_tokens": 1,
+      "y_tokens": 3
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Low; usually refers to a plant part.",
+      "audit": {
+        "id": "c05-02-y-05",
+        "missing_aliases": [],
+        "reason": "A familiar, clear noun with a reasonable simplified definition. A leaf is not synonymous with or a direct hypernym or hyponym of tree.",
+        "verdict": "pass"
+      },
+      "category": "植物",
+      "clarity": "Very clear; its form is easy to recognize.",
+      "concreteness": "High; leaves are visible and tangible.",
+      "definition": "A leaf is a flat part of a plant that makes food using sunlight.",
+      "dxy": 0.5388059616088867,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Very high; a common everyday word.",
+      "generation_rank": 5,
+      "id": "c05-02-y-05",
+      "name": "leaf",
+      "pair_id": "c05-02-05",
+      "pos": "noun",
+      "rank": 14,
+      "token_diff": 0,
+      "x_id": "c05-02",
+      "x_tokens": 1,
+      "y_tokens": 1
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Medium; the word has several common meanings.",
+      "audit": {
+        "id": "c05-02-y-06",
+        "missing_aliases": [],
+        "reason": "A familiar noun with a clear, appropriately qualified general definition. Root is not synonymous with or a direct hypernym or hyponym of tree.",
+        "verdict": "pass"
+      },
+      "category": "植物",
+      "clarity": "Clear; the plant meaning is familiar.",
+      "concreteness": "High; plant roots are physical structures.",
+      "definition": "A root is the part of a plant that usually grows underground and absorbs water.",
+      "dxy": 0.5991913080215454,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Very high; a common everyday word.",
+      "generation_rank": 6,
+      "id": "c05-02-y-06",
+      "name": "root",
+      "pair_id": "c05-02-06",
+      "pos": "noun",
+      "rank": 11,
+      "token_diff": 0,
+      "x_id": "c05-02",
+      "x_tokens": 1,
+      "y_tokens": 1
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Low; usually refers to a plant structure.",
+      "audit": {
+        "id": "c05-02-y-07",
+        "missing_aliases": [],
+        "reason": "A familiar, clear noun with an accurate general definition. Seed is not synonymous with or a direct hypernym or hyponym of tree.",
+        "verdict": "pass"
+      },
+      "category": "植物",
+      "clarity": "Very clear; its role is easy to understand.",
+      "concreteness": "High; seeds are small physical objects.",
+      "definition": "A seed is a small part of a plant that can grow into a new plant.",
+      "dxy": 0.608269453048706,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Very high; a common everyday word.",
+      "generation_rank": 7,
+      "id": "c05-02-y-07",
+      "name": "seed",
+      "pair_id": "c05-02-07",
+      "pos": "noun",
+      "rank": 8,
+      "token_diff": 0,
+      "x_id": "c05-02",
+      "x_tokens": 1,
+      "y_tokens": 1
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Low; usually refers to cultivated land.",
+      "audit": {
+        "id": "c05-02-y-08",
+        "missing_aliases": [],
+        "reason": "A familiar, clear noun with a reasonable general definition. Garden is not synonymous with or a direct hypernym or hyponym of tree.",
+        "verdict": "pass"
+      },
+      "category": "植物",
+      "clarity": "Very clear; it names a familiar place.",
+      "concreteness": "High; gardens are visible places.",
+      "definition": "A garden is a piece of land where plants are grown.",
+      "dxy": 0.5853983163833618,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Very high; a common everyday word.",
+      "generation_rank": 8,
+      "id": "c05-02-y-08",
+      "name": "garden",
+      "pair_id": "c05-02-08",
+      "pos": "noun",
+      "rank": 17,
+      "token_diff": 1,
+      "x_id": "c05-02",
+      "x_tokens": 1,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [
+        "woods"
+      ],
+      "ambiguity": "Low; usually refers to a wooded area.",
+      "audit": {
+        "id": "c05-02-y-09",
+        "missing_aliases": [
+          "woods"
+        ],
+        "reason": "A familiar, clear noun with an accurate general definition. Forest is not synonymous with or a direct hypernym or hyponym of tree.",
+        "verdict": "pass"
+      },
+      "category": "植物",
+      "clarity": "Very clear; it names a familiar landscape.",
+      "concreteness": "High; forests are visible physical places.",
+      "definition": "A forest is a large area of land covered mainly with trees.",
+      "dxy": 0.3202550411224365,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Very high; a common everyday word.",
+      "generation_rank": 9,
+      "id": "c05-02-y-09",
+      "name": "forest",
+      "pair_id": "c05-02-09",
+      "pos": "noun",
+      "rank": 16,
+      "token_diff": 0,
+      "x_id": "c05-02",
+      "x_tokens": 1,
+      "y_tokens": 1
+    },
+    {
+      "aliases": [
+        "lumber",
+        "timber"
+      ],
+      "ambiguity": "Medium; it can also refer to a wooded area.",
+      "audit": {
+        "id": "c05-02-y-10",
+        "missing_aliases": [
+          "lumber"
+        ],
+        "reason": "A familiar noun; the definition clearly describes wood as a material, though it is simplified. Wood is not synonymous with or a direct hypernym or hyponym of tree.",
+        "verdict": "pass"
+      },
+      "category": "植物",
+      "clarity": "Clear; its material meaning is familiar.",
+      "concreteness": "High; wood is a tangible material.",
+      "definition": "Wood is the hard material that forms the trunks and branches of trees.",
+      "dxy": 0.3824053406715393,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Very high; a common everyday word.",
+      "generation_rank": 10,
+      "id": "c05-02-y-10",
+      "name": "wood",
+      "pair_id": "c05-02-10",
+      "pos": "noun",
+      "rank": 15,
+      "token_diff": 0,
+      "x_id": "c05-02",
+      "x_tokens": 1,
+      "y_tokens": 1
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Low; usually refers to a type of seat.",
+      "audit": {
+        "id": "c05-02-y-11",
+        "missing_aliases": [],
+        "reason": "A familiar, clear noun with an accurate definition. Bench is not synonymous with or a direct hypernym or hyponym of tree.",
+        "verdict": "pass"
+      },
+      "category": "植物",
+      "clarity": "Very clear; its use and form are familiar.",
+      "concreteness": "High; benches are solid physical objects.",
+      "definition": "A bench is a long seat for two or more people.",
+      "dxy": 0.7500002980232239,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": true,
+      "familiarity": "Very high; a common everyday word.",
+      "generation_rank": 11,
+      "id": "c05-02-y-11",
+      "name": "bench",
+      "pair_id": "c05-02-11",
+      "pos": "noun",
+      "rank": 2,
+      "token_diff": 0,
+      "x_id": "c05-02",
+      "x_tokens": 1,
+      "y_tokens": 1
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Medium; the word has several unrelated meanings.",
+      "audit": {
+        "id": "c05-02-y-12",
+        "missing_aliases": [],
+        "reason": "A familiar noun with a clear general definition. Pole is not synonymous with or a direct hypernym or hyponym of tree.",
+        "verdict": "pass"
+      },
+      "category": "植物",
+      "clarity": "Clear; the physical object is easy to picture.",
+      "concreteness": "High; a pole is a solid physical object.",
+      "definition": "A pole is a long, slender piece of wood, metal, or another material.",
+      "dxy": 0.5731492042541504,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "High; a commonly encountered word.",
+      "generation_rank": 12,
+      "id": "c05-02-y-12",
+      "name": "pole",
+      "pair_id": "c05-02-12",
+      "pos": "noun",
+      "rank": 13,
+      "token_diff": 0,
+      "x_id": "c05-02",
+      "x_tokens": 1,
+      "y_tokens": 1
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Low; usually refers to climbing equipment.",
+      "audit": {
+        "id": "c05-02-y-13",
+        "missing_aliases": [],
+        "reason": "A familiar, clear noun with an accurate definition. Ladder is not synonymous with or a direct hypernym or hyponym of tree.",
+        "verdict": "pass"
+      },
+      "category": "植物",
+      "clarity": "Very clear; its form and use are familiar.",
+      "concreteness": "High; ladders are solid physical objects.",
+      "definition": "A ladder is a frame with steps or rungs used for climbing.",
+      "dxy": 0.7931912541389465,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Very high; a common everyday word.",
+      "generation_rank": 13,
+      "id": "c05-02-y-13",
+      "name": "ladder",
+      "pair_id": "c05-02-13",
+      "pos": "noun",
+      "rank": 9,
+      "token_diff": 1,
+      "x_id": "c05-02",
+      "x_tokens": 1,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Low; usually refers to a tall structure.",
+      "audit": {
+        "id": "c05-02-y-14",
+        "missing_aliases": [],
+        "reason": "A familiar, clear noun with a reasonable definition. Tower is not synonymous with or a direct hypernym or hyponym of tree.",
+        "verdict": "pass"
+      },
+      "category": "植物",
+      "clarity": "Very clear; its shape is easy to picture.",
+      "concreteness": "High; towers are visible physical structures.",
+      "definition": "A tower is a tall, narrow structure that stands apart or forms part of a building.",
+      "dxy": 0.5842493176460266,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Very high; a common everyday word.",
+      "generation_rank": 14,
+      "id": "c05-02-y-14",
+      "name": "tower",
+      "pair_id": "c05-02-14",
+      "pos": "noun",
+      "rank": 12,
+      "token_diff": 0,
+      "x_id": "c05-02",
+      "x_tokens": 1,
+      "y_tokens": 1
+    },
+    {
+      "aliases": [
+        "home"
+      ],
+      "ambiguity": "Low; usually refers to a place of residence.",
+      "audit": {
+        "id": "c05-02-y-15",
+        "missing_aliases": [
+          "home"
+        ],
+        "reason": "A familiar, clear noun with a reasonable general definition. House is not synonymous with or a direct hypernym or hyponym of tree.",
+        "verdict": "pass"
+      },
+      "category": "植物",
+      "clarity": "Very clear; it names a familiar building.",
+      "concreteness": "High; houses are visible physical structures.",
+      "definition": "A house is a building where people live.",
+      "dxy": 0.7124515771865845,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": true,
+      "familiarity": "Very high; a common everyday word.",
+      "generation_rank": 15,
+      "id": "c05-02-y-15",
+      "name": "house",
+      "pair_id": "c05-02-15",
+      "pos": "noun",
+      "rank": 4,
+      "token_diff": 0,
+      "x_id": "c05-02",
+      "x_tokens": 1,
+      "y_tokens": 1
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Low; usually refers to a natural waterway.",
+      "audit": {
+        "id": "c05-02-y-16",
+        "missing_aliases": [],
+        "reason": "A familiar, clear noun with a reasonable general definition. River is not synonymous with or a direct hypernym or hyponym of tree.",
+        "verdict": "pass"
+      },
+      "category": "植物",
+      "clarity": "Very clear; it names a familiar landform.",
+      "concreteness": "High; rivers are visible physical features.",
+      "definition": "A river is a large natural stream of flowing water.",
+      "dxy": 0.6697572469711304,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": true,
+      "familiarity": "Very high; a common everyday word.",
+      "generation_rank": 16,
+      "id": "c05-02-y-16",
+      "name": "river",
+      "pair_id": "c05-02-16",
+      "pos": "noun",
+      "rank": 5,
+      "token_diff": 0,
+      "x_id": "c05-02",
+      "x_tokens": 1,
+      "y_tokens": 1
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Low; usually refers to a high landform.",
+      "audit": {
+        "id": "c05-02-y-17",
+        "missing_aliases": [],
+        "reason": "A familiar, clear noun with a conventional general definition. Mountain is not synonymous with or a direct hypernym or hyponym of tree.",
+        "verdict": "pass"
+      },
+      "category": "植物",
+      "clarity": "Very clear; its shape is easy to recognize.",
+      "concreteness": "High; mountains are visible physical features.",
+      "definition": "A mountain is a very high natural area of land with steep sides.",
+      "dxy": 0.7103009819984436,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Very high; a common everyday word.",
+      "generation_rank": 17,
+      "id": "c05-02-y-17",
+      "name": "mountain",
+      "pair_id": "c05-02-17",
+      "pos": "noun",
+      "rank": 10,
+      "token_diff": 1,
+      "x_id": "c05-02",
+      "x_tokens": 1,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Medium; the word also has common technical meanings.",
+      "audit": {
+        "id": "c05-02-y-18",
+        "missing_aliases": [],
+        "reason": "A familiar noun; the definition clearly identifies its everyday meaning despite other uses of the word. Cloud is not synonymous with or a direct hypernym or hyponym of tree.",
+        "verdict": "pass"
+      },
+      "category": "植物",
+      "clarity": "Very clear; its everyday meaning is familiar.",
+      "concreteness": "High; clouds are visible natural phenomena.",
+      "definition": "A cloud is a visible mass of tiny water droplets or ice crystals in the sky.",
+      "dxy": 0.7714470028877258,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": true,
+      "familiarity": "Very high; a common everyday word.",
+      "generation_rank": 18,
+      "id": "c05-02-y-18",
+      "name": "cloud",
+      "pair_id": "c05-02-18",
+      "pos": "noun",
+      "rank": 1,
+      "token_diff": 0,
+      "x_id": "c05-02",
+      "x_tokens": 1,
+      "y_tokens": 1
+    },
+    {
+      "aliases": [
+        "creature"
+      ],
+      "ambiguity": "Low; usually refers to a nonhuman living creature.",
+      "audit": {
+        "id": "c05-02-y-19",
+        "missing_aliases": [
+          "creature"
+        ],
+        "reason": "A familiar, clear noun, but the definition is inaccurate as a general definition: some animals do not move from place to place, so movement is not a defining feature. Animal is not synonymous with or a direct hypernym or hyponym of tree.",
+        "verdict": "fail"
+      },
+      "category": "植物",
+      "clarity": "Clear; its general meaning is widely understood.",
+      "concreteness": "High; animals are visible living beings.",
+      "definition": "An animal is a living creature that can move and sense its surroundings.",
+      "dxy": 0.7238080501556396,
+      "eligible": false,
+      "excluded_reasons": [
+        "concept_audit_fail"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "Very high; a common everyday word.",
+      "generation_rank": 19,
+      "id": "c05-02-y-19",
+      "name": "animal",
+      "pair_id": "c05-02-19",
+      "pos": "noun",
+      "rank": null,
+      "token_diff": 0,
+      "x_id": "c05-02",
+      "x_tokens": 1,
+      "y_tokens": 1
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Low; usually refers to a feathered animal.",
+      "audit": {
+        "id": "c05-02-y-20",
+        "missing_aliases": [],
+        "reason": "A familiar, clear noun with an accurate general definition. Bird is not synonymous with or a direct hypernym or hyponym of tree.",
+        "verdict": "pass"
+      },
+      "category": "植物",
+      "clarity": "Very clear; its features are easy to recognize.",
+      "concreteness": "High; birds are visible living creatures.",
+      "definition": "A bird is a warm-blooded animal with feathers, wings, and a beak.",
+      "dxy": 0.7127410173416138,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": true,
+      "familiarity": "Very high; a common everyday word.",
+      "generation_rank": 20,
+      "id": "c05-02-y-20",
+      "name": "bird",
+      "pair_id": "c05-02-20",
+      "pos": "noun",
+      "rank": 3,
+      "token_diff": 0,
+      "x_id": "c05-02",
+      "x_tokens": 1,
+      "y_tokens": 1
+    }
+  ]
+}

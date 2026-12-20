@@ -1,0 +1,675 @@
+{
+  "models": {
+    "api": {
+      "model": "gpt-6-luna",
+      "reasoning_effort": "medium",
+      "temperature": null
+    },
+    "embedding": {
+      "id": "sentence-transformers/all-mpnet-base-v2",
+      "revision": "e8c3b32edf5434bc2275fc9bab85f82640a19130"
+    },
+    "models": {
+      "0.5B": {
+        "hidden_size": 896,
+        "id": "Qwen/Qwen2.5-0.5B-Instruct",
+        "layers": 24,
+        "revision": "7ae557604adf67be50417f59c2c2f167def9a775"
+      },
+      "1.5B": {
+        "id": "Qwen/Qwen2.5-1.5B-Instruct",
+        "revision": null
+      },
+      "3B": {
+        "id": "Qwen/Qwen2.5-3B-Instruct",
+        "revision": null
+      },
+      "7B": {
+        "id": "Qwen/Qwen2.5-7B-Instruct",
+        "revision": null
+      }
+    },
+    "primary": "0.5B"
+  },
+  "x": {
+    "aliases": [
+      "cupboard"
+    ],
+    "ambiguity": "Medium; it can also refer to a group of government ministers.",
+    "audit": {
+      "id": "c04-06",
+      "missing_aliases": [],
+      "reason": "A familiar noun with a clear, accurate definition of its usual furniture sense. Cupboard is an obvious alternate name and is included; the noted non-furniture meaning is reasonable. X is null, so pairwise relation checks do not apply.",
+      "verdict": "pass"
+    },
+    "category": "家具",
+    "clarity": "Clear; its storage function is familiar.",
+    "concreteness": "High; a physical object.",
+    "definition": "A cabinet is a piece of furniture with shelves or compartments, usually enclosed by doors.",
+    "excluded_reasons": [],
+    "familiarity": "High; common for storing household items.",
+    "generation_rank": 6,
+    "id": "c04-06",
+    "name": "cabinet",
+    "pos": "noun"
+  },
+  "y_candidates": [
+    {
+      "aliases": [],
+      "ambiguity": "Low; the furniture meaning is familiar.",
+      "audit": {
+        "id": "c04-06-y-01",
+        "missing_aliases": [],
+        "reason": "The definition is clear and accurate for the familiar furniture sense. It is a noun and is not a synonym, alias, or direct hypernym or hyponym of cabinet.",
+        "verdict": "pass"
+      },
+      "category": "家具",
+      "clarity": "Clear; its shape and use are familiar.",
+      "concreteness": "High; a physical object.",
+      "definition": "A table is a piece of furniture with a flat top and one or more legs.",
+      "dxy": 0.5542358160018921,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "High; common household furniture.",
+      "generation_rank": 1,
+      "id": "c04-06-y-01",
+      "name": "table",
+      "pair_id": "c04-06-01",
+      "pos": "noun",
+      "rank": 18,
+      "token_diff": 1,
+      "x_id": "c04-06",
+      "x_tokens": 2,
+      "y_tokens": 1
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Low; the ordinary furniture meaning is clear.",
+      "audit": {
+        "id": "c04-06-y-02",
+        "missing_aliases": [],
+        "reason": "The definition is clear and accurate; “usually” appropriately allows for chairs with different designs. It is a noun and is not a synonym, alias, or direct hypernym or hyponym of cabinet.",
+        "verdict": "pass"
+      },
+      "category": "家具",
+      "clarity": "Clear; its purpose is familiar.",
+      "concreteness": "High; a physical object.",
+      "definition": "A chair is a seat for one person, usually with a back and four legs.",
+      "dxy": 0.6075538396835327,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "High; common household furniture.",
+      "generation_rank": 2,
+      "id": "c04-06-y-02",
+      "name": "chair",
+      "pair_id": "c04-06-02",
+      "pos": "noun",
+      "rank": 12,
+      "token_diff": 1,
+      "x_id": "c04-06",
+      "x_tokens": 2,
+      "y_tokens": 1
+    },
+    {
+      "aliases": [
+        "writing desk"
+      ],
+      "ambiguity": "Low; its furniture meaning is familiar.",
+      "audit": {
+        "id": "c04-06-y-03",
+        "missing_aliases": [
+          "writing desk"
+        ],
+        "reason": "The definition is clear and accurate for the familiar furniture sense. It is a noun and is not a synonym, alias, or direct hypernym or hyponym of cabinet.",
+        "verdict": "pass"
+      },
+      "category": "家具",
+      "clarity": "Clear; its typical use is easy to understand.",
+      "concreteness": "High; a physical object.",
+      "definition": "A desk is a piece of furniture with a flat surface for writing or working.",
+      "dxy": 0.5228016972541809,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "High; common in homes and workplaces.",
+      "generation_rank": 3,
+      "id": "c04-06-y-03",
+      "name": "desk",
+      "pair_id": "c04-06-03",
+      "pos": "noun",
+      "rank": 19,
+      "token_diff": 1,
+      "x_id": "c04-06",
+      "x_tokens": 2,
+      "y_tokens": 1
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Low; the usual meaning is clear.",
+      "audit": {
+        "id": "c04-06-y-04",
+        "missing_aliases": [],
+        "reason": "The definition is clear and accurate for the familiar furniture sense. It is a noun and is not a synonym, alias, or direct hypernym or hyponym of cabinet.",
+        "verdict": "pass"
+      },
+      "category": "家具",
+      "clarity": "Clear; its purpose is familiar.",
+      "concreteness": "High; a physical object.",
+      "definition": "A bed is a piece of furniture used for sleeping or resting.",
+      "dxy": 0.5600547790527344,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "High; a common household item.",
+      "generation_rank": 4,
+      "id": "c04-06-y-04",
+      "name": "bed",
+      "pair_id": "c04-06-04",
+      "pos": "noun",
+      "rank": 16,
+      "token_diff": 1,
+      "x_id": "c04-06",
+      "x_tokens": 2,
+      "y_tokens": 1
+    },
+    {
+      "aliases": [
+        "couch"
+      ],
+      "ambiguity": "Low; the furniture meaning is familiar.",
+      "audit": {
+        "id": "c04-06-y-05",
+        "missing_aliases": [],
+        "reason": "The definition is clear and accurate, and the listed alias is appropriate. It is a noun and is not a synonym, alias, or direct hypernym or hyponym of cabinet.",
+        "verdict": "pass"
+      },
+      "category": "家具",
+      "clarity": "Clear; its form and use are familiar.",
+      "concreteness": "High; a physical object.",
+      "definition": "A sofa is a long upholstered seat for several people.",
+      "dxy": 0.7820615172386169,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": true,
+      "familiarity": "High; common household furniture.",
+      "generation_rank": 5,
+      "id": "c04-06-y-05",
+      "name": "sofa",
+      "pair_id": "c04-06-05",
+      "pos": "noun",
+      "rank": 1,
+      "token_diff": 0,
+      "x_id": "c04-06",
+      "x_tokens": 2,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Medium; it can also refer to a small amount of waste.",
+      "audit": {
+        "id": "c04-06-y-06",
+        "missing_aliases": [],
+        "reason": "The definition is clear and accurate for the familiar seat sense. The other noted meaning is reasonable. It is a noun and is not a synonym, alias, or direct hypernym or hyponym of cabinet.",
+        "verdict": "pass"
+      },
+      "category": "家具",
+      "clarity": "Clear; the furniture meaning is easy to recognize.",
+      "concreteness": "High; a physical object in its furniture sense.",
+      "definition": "A stool is a seat without a back or arms.",
+      "dxy": 0.5666769742965698,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "High; a common kind of seat.",
+      "generation_rank": 6,
+      "id": "c04-06-y-06",
+      "name": "stool",
+      "pair_id": "c04-06-06",
+      "pos": "noun",
+      "rank": 13,
+      "token_diff": 0,
+      "x_id": "c04-06",
+      "x_tokens": 2,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Low; the everyday object is familiar.",
+      "audit": {
+        "id": "c04-06-y-07",
+        "missing_aliases": [],
+        "reason": "The definition is accurate, though broad enough to cover different kinds of light-producing lamps. It is a familiar noun and is not a synonym, alias, or direct hypernym or hyponym of cabinet.",
+        "verdict": "pass"
+      },
+      "category": "家具",
+      "clarity": "Clear; its function is familiar.",
+      "concreteness": "High; a physical object.",
+      "definition": "A lamp is a device that produces light.",
+      "dxy": 0.6981531977653503,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "High; common in homes and workplaces.",
+      "generation_rank": 7,
+      "id": "c04-06-y-07",
+      "name": "lamp",
+      "pair_id": "c04-06-07",
+      "pos": "noun",
+      "rank": 8,
+      "token_diff": 1,
+      "x_id": "c04-06",
+      "x_tokens": 2,
+      "y_tokens": 1
+    },
+    {
+      "aliases": [
+        "carpet"
+      ],
+      "ambiguity": "Low; the household meaning is familiar.",
+      "audit": {
+        "id": "c04-06-y-08",
+        "missing_aliases": [
+          "carpet"
+        ],
+        "reason": "The definition is clear and accurate for the usual floor-covering sense. It is a noun and is not a synonym, alias, or direct hypernym or hyponym of cabinet.",
+        "verdict": "pass"
+      },
+      "category": "家具",
+      "clarity": "Clear; its use is easy to understand.",
+      "concreteness": "High; a physical object.",
+      "definition": "A rug is a thick piece of material used to cover part of a floor.",
+      "dxy": 0.6683393716812134,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "High; common household furnishing.",
+      "generation_rank": 8,
+      "id": "c04-06-y-08",
+      "name": "rug",
+      "pair_id": "c04-06-08",
+      "pos": "noun",
+      "rank": 9,
+      "token_diff": 1,
+      "x_id": "c04-06",
+      "x_tokens": 2,
+      "y_tokens": 1
+    },
+    {
+      "aliases": [
+        "looking glass"
+      ],
+      "ambiguity": "Low; the everyday object is familiar.",
+      "audit": {
+        "id": "c04-06-y-09",
+        "missing_aliases": [
+          "looking glass"
+        ],
+        "reason": "The definition is clear and accurate for the familiar reflective object. It is a noun and is not a synonym, alias, or direct hypernym or hyponym of cabinet.",
+        "verdict": "pass"
+      },
+      "category": "家具",
+      "clarity": "Clear; its function is familiar.",
+      "concreteness": "High; a physical object.",
+      "definition": "A mirror is a smooth surface that reflects images.",
+      "dxy": 0.7076866626739502,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "High; common in homes and public places.",
+      "generation_rank": 9,
+      "id": "c04-06-y-09",
+      "name": "mirror",
+      "pair_id": "c04-06-09",
+      "pos": "noun",
+      "rank": 7,
+      "token_diff": 1,
+      "x_id": "c04-06",
+      "x_tokens": 2,
+      "y_tokens": 1
+    },
+    {
+      "aliases": [
+        "fridge"
+      ],
+      "ambiguity": "Low; the appliance meaning is familiar.",
+      "audit": {
+        "id": "c04-06-y-10",
+        "missing_aliases": [],
+        "reason": "The definition is clear and accurate, and the listed alias is appropriate. It is a noun and is not a synonym, alias, or direct hypernym or hyponym of cabinet.",
+        "verdict": "pass"
+      },
+      "category": "家具",
+      "clarity": "Clear; its purpose is familiar.",
+      "concreteness": "High; a physical object.",
+      "definition": "A refrigerator is an appliance that keeps food and drink cold.",
+      "dxy": 0.554943323135376,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "High; common household appliance.",
+      "generation_rank": 10,
+      "id": "c04-06-y-10",
+      "name": "refrigerator",
+      "pair_id": "c04-06-10",
+      "pos": "noun",
+      "rank": 17,
+      "token_diff": 1,
+      "x_id": "c04-06",
+      "x_tokens": 2,
+      "y_tokens": 3
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Low; the household appliance meaning is clear.",
+      "audit": {
+        "id": "c04-06-y-11",
+        "missing_aliases": [],
+        "reason": "The definition is clear and accurate for the common appliance sense. It is a noun and is not a synonym, alias, or direct hypernym or hyponym of cabinet.",
+        "verdict": "pass"
+      },
+      "category": "家具",
+      "clarity": "Clear; its function is familiar.",
+      "concreteness": "High; a physical object.",
+      "definition": "An oven is an enclosed appliance used for cooking or heating food.",
+      "dxy": 0.6313120126724243,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "High; common kitchen appliance.",
+      "generation_rank": 11,
+      "id": "c04-06-y-11",
+      "name": "oven",
+      "pair_id": "c04-06-11",
+      "pos": "noun",
+      "rank": 10,
+      "token_diff": 1,
+      "x_id": "c04-06",
+      "x_tokens": 2,
+      "y_tokens": 1
+    },
+    {
+      "aliases": [
+        "washer"
+      ],
+      "ambiguity": "Low; the appliance meaning is familiar.",
+      "audit": {
+        "id": "c04-06-y-12",
+        "missing_aliases": [],
+        "reason": "The definition is clear and accurate for the usual laundry appliance sense, and the listed alias is appropriate. It is a noun and is not a synonym, alias, or direct hypernym or hyponym of cabinet.",
+        "verdict": "pass"
+      },
+      "category": "家具",
+      "clarity": "Clear; its purpose is easy to understand.",
+      "concreteness": "High; a physical object.",
+      "definition": "A washing machine is an appliance that cleans clothes in water.",
+      "dxy": 0.7705222964286804,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": true,
+      "familiarity": "High; common household appliance.",
+      "generation_rank": 12,
+      "id": "c04-06-y-12",
+      "name": "washing machine",
+      "pair_id": "c04-06-12",
+      "pos": "noun",
+      "rank": 2,
+      "token_diff": 0,
+      "x_id": "c04-06",
+      "x_tokens": 2,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [
+        "valise"
+      ],
+      "ambiguity": "Low; the travel item meaning is familiar.",
+      "audit": {
+        "id": "c04-06-y-13",
+        "missing_aliases": [],
+        "reason": "The definition is clear and accurate for the familiar travel item, and the listed alias is appropriate. It is a noun and is not a synonym, alias, or direct hypernym or hyponym of cabinet.",
+        "verdict": "pass"
+      },
+      "category": "家具",
+      "clarity": "Clear; its purpose is familiar.",
+      "concreteness": "High; a physical object.",
+      "definition": "A suitcase is a portable case used for carrying clothes and belongings while travelling.",
+      "dxy": 0.5176315903663635,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "High; commonly used for travel.",
+      "generation_rank": 13,
+      "id": "c04-06-y-13",
+      "name": "suitcase",
+      "pair_id": "c04-06-13",
+      "pos": "noun",
+      "rank": 14,
+      "token_diff": 0,
+      "x_id": "c04-06",
+      "x_tokens": 2,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [
+        "tool chest"
+      ],
+      "ambiguity": "Low; the ordinary object is clear.",
+      "audit": {
+        "id": "c04-06-y-14",
+        "missing_aliases": [],
+        "reason": "The definition is clear and accurate, and the listed alternate name is appropriate. It is a noun and is not a synonym, alias, or direct hypernym or hyponym of cabinet.",
+        "verdict": "pass"
+      },
+      "category": "家具",
+      "clarity": "Clear; its function is easy to understand.",
+      "concreteness": "High; a physical object.",
+      "definition": "A toolbox is a container used for storing and carrying tools.",
+      "dxy": 0.6179603338241577,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "High; familiar to people who use or store tools.",
+      "generation_rank": 14,
+      "id": "c04-06-y-14",
+      "name": "toolbox",
+      "pair_id": "c04-06-14",
+      "pos": "noun",
+      "rank": 11,
+      "token_diff": 1,
+      "x_id": "c04-06",
+      "x_tokens": 2,
+      "y_tokens": 1
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Medium; it can refer to different kinds of containers.",
+      "audit": {
+        "id": "c04-06-y-15",
+        "missing_aliases": [],
+        "reason": "The definition is clear and accurate for the familiar container sense. Its noted ambiguity is reasonable. It is a noun and is not a synonym, alias, or direct hypernym or hyponym of cabinet.",
+        "verdict": "pass"
+      },
+      "category": "家具",
+      "clarity": "Clear; its basic form and use are familiar.",
+      "concreteness": "High; a physical object.",
+      "definition": "A basket is a container made from woven material or another flexible substance.",
+      "dxy": 0.7114822864532471,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "High; common in homes and shops.",
+      "generation_rank": 15,
+      "id": "c04-06-y-15",
+      "name": "basket",
+      "pair_id": "c04-06-15",
+      "pos": "noun",
+      "rank": 6,
+      "token_diff": 1,
+      "x_id": "c04-06",
+      "x_tokens": 2,
+      "y_tokens": 1
+    },
+    {
+      "aliases": [
+        "strongbox"
+      ],
+      "ambiguity": "High; it can also mean a person or thing free from danger.",
+      "audit": {
+        "id": "c04-06-y-16",
+        "missing_aliases": [],
+        "reason": "The definition is clear and accurate for the security container sense, and the listed alternate name is appropriate. The other noted meaning is reasonable. It is a noun and is not a synonym, alias, or direct hypernym or hyponym of cabinet.",
+        "verdict": "pass"
+      },
+      "category": "家具",
+      "clarity": "Clear; the container meaning is easy to identify in context.",
+      "concreteness": "High; a physical object in its container sense.",
+      "definition": "A safe is a strong locked container for protecting valuables.",
+      "dxy": 0.5675323009490967,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "High; a familiar security object.",
+      "generation_rank": 16,
+      "id": "c04-06-y-16",
+      "name": "safe",
+      "pair_id": "c04-06-16",
+      "pos": "noun",
+      "rank": 15,
+      "token_diff": 1,
+      "x_id": "c04-06",
+      "x_tokens": 2,
+      "y_tokens": 1
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Low; the instrument meaning is familiar.",
+      "audit": {
+        "id": "c04-06-y-17",
+        "missing_aliases": [],
+        "reason": "The noun is familiar, but the definition is mechanically inaccurate: the keys operate hammers that strike the strings; the keys do not strike the strings themselves. It is not a synonym, alias, or direct hypernym or hyponym of cabinet.",
+        "verdict": "fail"
+      },
+      "category": "家具",
+      "clarity": "Clear; its form and purpose are familiar.",
+      "concreteness": "High; a physical object.",
+      "definition": "A piano is a musical instrument played by pressing keys that strike strings.",
+      "dxy": 0.705813467502594,
+      "eligible": false,
+      "excluded_reasons": [
+        "concept_audit_fail"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "High; a widely known musical instrument.",
+      "generation_rank": 17,
+      "id": "c04-06-y-17",
+      "name": "piano",
+      "pair_id": "c04-06-17",
+      "pos": "noun",
+      "rank": null,
+      "token_diff": 0,
+      "x_id": "c04-06",
+      "x_tokens": 2,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [
+        "TV",
+        "TV set"
+      ],
+      "ambiguity": "Medium; it can also refer to the broadcast medium.",
+      "audit": {
+        "id": "c04-06-y-18",
+        "missing_aliases": [
+          "TV set"
+        ],
+        "reason": "The definition is clear and accurate for the familiar device sense, and the listed alias is appropriate. The broadcast-medium meaning is a reasonable ambiguity to note. It is a noun and is not a synonym, alias, or direct hypernym or hyponym of cabinet.",
+        "verdict": "pass"
+      },
+      "category": "家具",
+      "clarity": "Clear; the device meaning is familiar.",
+      "concreteness": "High; a physical object in its device sense.",
+      "definition": "A television is an electronic device that displays moving images and sound.",
+      "dxy": 0.6787176132202148,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": true,
+      "familiarity": "High; common in homes.",
+      "generation_rank": 18,
+      "id": "c04-06-y-18",
+      "name": "television",
+      "pair_id": "c04-06-18",
+      "pos": "noun",
+      "rank": 4,
+      "token_diff": 0,
+      "x_id": "c04-06",
+      "x_tokens": 2,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [
+        "flower vase"
+      ],
+      "ambiguity": "Low; the household object meaning is clear.",
+      "audit": {
+        "id": "c04-06-y-19",
+        "missing_aliases": [
+          "flower vase"
+        ],
+        "reason": "The definition is clear and accurate for the familiar container sense. It is a noun and is not a synonym, alias, or direct hypernym or hyponym of cabinet.",
+        "verdict": "pass"
+      },
+      "category": "家具",
+      "clarity": "Clear; its usual use is easy to understand.",
+      "concreteness": "High; a physical object.",
+      "definition": "A vase is an open container, often decorative, used for holding flowers.",
+      "dxy": 0.6275317668914795,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": true,
+      "familiarity": "High; a familiar decorative item.",
+      "generation_rank": 19,
+      "id": "c04-06-y-19",
+      "name": "vase",
+      "pair_id": "c04-06-19",
+      "pos": "noun",
+      "rank": 5,
+      "token_diff": 0,
+      "x_id": "c04-06",
+      "x_tokens": 2,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [
+        "rucksack"
+      ],
+      "ambiguity": "Low; the everyday item meaning is familiar.",
+      "audit": {
+        "id": "c04-06-y-20",
+        "missing_aliases": [],
+        "reason": "The definition is clear and accurate for the familiar bag, and the listed alternate name is appropriate. It is a noun and is not a synonym, alias, or direct hypernym or hyponym of cabinet.",
+        "verdict": "pass"
+      },
+      "category": "家具",
+      "clarity": "Clear; its form and use are familiar.",
+      "concreteness": "High; a physical object.",
+      "definition": "A backpack is a bag carried on the back with shoulder straps.",
+      "dxy": 0.7156717777252197,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": true,
+      "familiarity": "High; commonly used for school, work, or travel.",
+      "generation_rank": 20,
+      "id": "c04-06-y-20",
+      "name": "backpack",
+      "pair_id": "c04-06-20",
+      "pos": "noun",
+      "rank": 3,
+      "token_diff": 0,
+      "x_id": "c04-06",
+      "x_tokens": 2,
+      "y_tokens": 2
+    }
+  ]
+}

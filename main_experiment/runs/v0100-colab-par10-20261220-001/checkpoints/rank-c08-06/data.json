@@ -1,0 +1,703 @@
+{
+  "models": {
+    "api": {
+      "model": "gpt-6-luna",
+      "reasoning_effort": "medium",
+      "temperature": null
+    },
+    "embedding": {
+      "id": "sentence-transformers/all-mpnet-base-v2",
+      "revision": "e8c3b32edf5434bc2275fc9bab85f82640a19130"
+    },
+    "models": {
+      "0.5B": {
+        "hidden_size": 896,
+        "id": "Qwen/Qwen2.5-0.5B-Instruct",
+        "layers": 24,
+        "revision": "7ae557604adf67be50417f59c2c2f167def9a775"
+      },
+      "1.5B": {
+        "id": "Qwen/Qwen2.5-1.5B-Instruct",
+        "revision": null
+      },
+      "3B": {
+        "id": "Qwen/Qwen2.5-3B-Instruct",
+        "revision": null
+      },
+      "7B": {
+        "id": "Qwen/Qwen2.5-7B-Instruct",
+        "revision": null
+      }
+    },
+    "primary": "0.5B"
+  },
+  "x": {
+    "aliases": [],
+    "ambiguity": "Low; usually refers to the fruit.",
+    "audit": {
+      "id": "c08-06",
+      "missing_aliases": [],
+      "reason": "Watermelon is a familiar noun, but the definition describes it as round; watermelons can also be distinctly oblong, so this is too restrictive.",
+      "verdict": "fail"
+    },
+    "category": "果物",
+    "clarity": "Clear and easy to recognize.",
+    "concreteness": "High; a tangible fruit.",
+    "definition": "A watermelon is a large, round fruit with sweet, watery flesh and a thick rind.",
+    "excluded_reasons": [
+      "concept_audit_fail"
+    ],
+    "familiarity": "Very familiar in everyday English.",
+    "generation_rank": 6,
+    "id": "c08-06",
+    "name": "watermelon",
+    "pos": "noun"
+  },
+  "y_candidates": [
+    {
+      "aliases": [
+        "muskmelon",
+        "rockmelon"
+      ],
+      "ambiguity": "Usually refers to the familiar orange-fleshed fruit.",
+      "audit": {
+        "id": "c08-06-y-01",
+        "missing_aliases": [
+          "muskmelon",
+          "rockmelon"
+        ],
+        "reason": "Cantaloupe is a familiar noun, and the definition accurately describes the common netted, orange-fleshed melon. It is not a synonym, alias, or direct hypernym or hyponym of watermelon.",
+        "verdict": "pass"
+      },
+      "category": "果物",
+      "clarity": "Easy to recognize.",
+      "concreteness": "High; a tangible food.",
+      "definition": "A cantaloupe is a round fruit with sweet orange flesh and a rough, netted rind.",
+      "dxy": 0.3480870723724365,
+      "eligible": false,
+      "excluded_reasons": [
+        "X_ineligible",
+        "token_difference"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "Common in grocery stores and everyday conversation.",
+      "generation_rank": 1,
+      "id": "c08-06-y-01",
+      "name": "cantaloupe",
+      "pair_id": "c08-06-01",
+      "pos": "noun",
+      "rank": null,
+      "token_diff": 2,
+      "x_id": "c08-06",
+      "x_tokens": 2,
+      "y_tokens": 4
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Usually refers to the fruit.",
+      "audit": {
+        "id": "c08-06-y-02",
+        "missing_aliases": [],
+        "reason": "Pineapple is familiar, and the definition clearly and accurately describes the fruit. It is not a synonym, alias, or direct hypernym or hyponym of watermelon.",
+        "verdict": "pass"
+      },
+      "category": "果物",
+      "clarity": "Clear and easy to recognize.",
+      "concreteness": "High; a tangible food.",
+      "definition": "A pineapple is a tropical fruit with sweet yellow flesh and a tough, scaly skin.",
+      "dxy": 0.4524109959602356,
+      "eligible": false,
+      "excluded_reasons": [
+        "X_ineligible"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "Very familiar in everyday English.",
+      "generation_rank": 2,
+      "id": "c08-06-y-02",
+      "name": "pineapple",
+      "pair_id": "c08-06-02",
+      "pos": "noun",
+      "rank": null,
+      "token_diff": 0,
+      "x_id": "c08-06",
+      "x_tokens": 2,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [
+        "cuke"
+      ],
+      "ambiguity": "Usually refers to the edible vegetable.",
+      "audit": {
+        "id": "c08-06-y-03",
+        "missing_aliases": [
+          "cuke"
+        ],
+        "reason": "Cucumber is familiar, and the definition accurately describes it in common culinary usage. It is not a synonym, alias, or direct hypernym or hyponym of watermelon.",
+        "verdict": "pass"
+      },
+      "category": "果物",
+      "clarity": "Clear and easy to recognize.",
+      "concreteness": "High; a tangible food.",
+      "definition": "A cucumber is a long, green vegetable with crisp, watery flesh.",
+      "dxy": 0.42952263355255127,
+      "eligible": false,
+      "excluded_reasons": [
+        "X_ineligible"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "Very familiar in everyday English.",
+      "generation_rank": 3,
+      "id": "c08-06-y-03",
+      "name": "cucumber",
+      "pair_id": "c08-06-03",
+      "pos": "noun",
+      "rank": null,
+      "token_diff": 0,
+      "x_id": "c08-06",
+      "x_tokens": 2,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Usually refers to the familiar orange food or decoration.",
+      "audit": {
+        "id": "c08-06-y-04",
+        "missing_aliases": [],
+        "reason": "Pumpkin is familiar and the definition is clear, but describing it as round and orange is too restrictive: pumpkins can be distinctly elongated or other colors. It is not a synonym, alias, or direct hypernym or hyponym of watermelon.",
+        "verdict": "fail"
+      },
+      "category": "果物",
+      "clarity": "Clear and easy to recognize.",
+      "concreteness": "High; a tangible object.",
+      "definition": "A pumpkin is a large, round orange fruit with a hard rind and edible seeds.",
+      "dxy": 0.45426619052886963,
+      "eligible": false,
+      "excluded_reasons": [
+        "concept_audit_fail",
+        "X_ineligible"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "Very familiar, especially around autumn.",
+      "generation_rank": 4,
+      "id": "c08-06-y-04",
+      "name": "pumpkin",
+      "pair_id": "c08-06-04",
+      "pos": "noun",
+      "rank": null,
+      "token_diff": 1,
+      "x_id": "c08-06",
+      "x_tokens": 2,
+      "y_tokens": 3
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Usually refers to the edible fruit.",
+      "audit": {
+        "id": "c08-06-y-05",
+        "missing_aliases": [],
+        "reason": "Strawberry is familiar, and the definition accurately gives its characteristic appearance; the small structures on the surface are commonly called seeds. It is not a synonym, alias, or direct hypernym or hyponym of watermelon.",
+        "verdict": "pass"
+      },
+      "category": "果物",
+      "clarity": "Clear and easy to recognize.",
+      "concreteness": "High; a tangible food.",
+      "definition": "A strawberry is a small red fruit with tiny seeds on its outer surface.",
+      "dxy": 0.4759565591812134,
+      "eligible": false,
+      "excluded_reasons": [
+        "X_ineligible"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "Very familiar in everyday English.",
+      "generation_rank": 5,
+      "id": "c08-06-y-05",
+      "name": "strawberry",
+      "pair_id": "c08-06-05",
+      "pos": "noun",
+      "rank": null,
+      "token_diff": 1,
+      "x_id": "c08-06",
+      "x_tokens": 2,
+      "y_tokens": 3
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Usually refers to the fruit or its edible contents.",
+      "audit": {
+        "id": "c08-06-y-06",
+        "missing_aliases": [],
+        "reason": "Coconut is familiar, and the definition clearly describes the fruit and its commonly recognized features. It is not a synonym, alias, or direct hypernym or hyponym of watermelon.",
+        "verdict": "pass"
+      },
+      "category": "果物",
+      "clarity": "Easy to recognize.",
+      "concreteness": "High; a tangible food.",
+      "definition": "A coconut is a large tropical fruit with a hard shell, white flesh, and liquid inside.",
+      "dxy": 0.38968127965927124,
+      "eligible": false,
+      "excluded_reasons": [
+        "X_ineligible"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "Very familiar in everyday English.",
+      "generation_rank": 6,
+      "id": "c08-06-y-06",
+      "name": "coconut",
+      "pair_id": "c08-06-06",
+      "pos": "noun",
+      "rank": null,
+      "token_diff": 0,
+      "x_id": "c08-06",
+      "x_tokens": 2,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [],
+      "ambiguity": "May refer to the food or the plant that produces it.",
+      "audit": {
+        "id": "c08-06-y-07",
+        "missing_aliases": [],
+        "reason": "Tomato is familiar, and the definition describes a common tomato and its uses clearly. It is not a synonym, alias, or direct hypernym or hyponym of watermelon.",
+        "verdict": "pass"
+      },
+      "category": "果物",
+      "clarity": "Clear in common food contexts.",
+      "concreteness": "High; a tangible food or plant.",
+      "definition": "A tomato is a soft, juicy red food commonly used in salads and sauces.",
+      "dxy": 0.5239400267601013,
+      "eligible": false,
+      "excluded_reasons": [
+        "X_ineligible"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "Very familiar in everyday English.",
+      "generation_rank": 7,
+      "id": "c08-06-y-07",
+      "name": "tomato",
+      "pair_id": "c08-06-07",
+      "pos": "noun",
+      "rank": null,
+      "token_diff": 0,
+      "x_id": "c08-06",
+      "x_tokens": 2,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Usually refers to the small edible fruit.",
+      "audit": {
+        "id": "c08-06-y-08",
+        "missing_aliases": [],
+        "reason": "Grape is familiar, and the definition accurately describes the fruit and how it grows. It is not a synonym, alias, or direct hypernym or hyponym of watermelon.",
+        "verdict": "pass"
+      },
+      "category": "果物",
+      "clarity": "Clear and easy to recognize.",
+      "concreteness": "High; a tangible food.",
+      "definition": "A grape is a small, round fruit that grows in clusters on a vine.",
+      "dxy": 0.4385817050933838,
+      "eligible": false,
+      "excluded_reasons": [
+        "X_ineligible"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "Very familiar in everyday English.",
+      "generation_rank": 8,
+      "id": "c08-06-y-08",
+      "name": "grape",
+      "pair_id": "c08-06-08",
+      "pos": "noun",
+      "rank": null,
+      "token_diff": 0,
+      "x_id": "c08-06",
+      "x_tokens": 2,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Usually refers to the edible fruit.",
+      "audit": {
+        "id": "c08-06-y-09",
+        "missing_aliases": [],
+        "reason": "Peach is familiar, and the definition clearly and accurately describes its typical skin, flesh, and stone. It is not a synonym, alias, or direct hypernym or hyponym of watermelon.",
+        "verdict": "pass"
+      },
+      "category": "果物",
+      "clarity": "Clear and easy to recognize.",
+      "concreteness": "High; a tangible food.",
+      "definition": "A peach is a soft, sweet fruit with fuzzy skin and a hard central stone.",
+      "dxy": 0.42820262908935547,
+      "eligible": false,
+      "excluded_reasons": [
+        "X_ineligible"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "Very familiar in everyday English.",
+      "generation_rank": 9,
+      "id": "c08-06-y-09",
+      "name": "peach",
+      "pair_id": "c08-06-09",
+      "pos": "noun",
+      "rank": null,
+      "token_diff": 0,
+      "x_id": "c08-06",
+      "x_tokens": 2,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Usually refers to the fruit, though it can also mean a faulty product.",
+      "audit": {
+        "id": "c08-06-y-10",
+        "missing_aliases": [],
+        "reason": "Lemon is familiar, and the definition accurately describes the common fruit and its characteristic taste and peel. It is not a synonym, alias, or direct hypernym or hyponym of watermelon.",
+        "verdict": "pass"
+      },
+      "category": "果物",
+      "clarity": "Clear in a food context.",
+      "concreteness": "High; a tangible food.",
+      "definition": "A lemon is a yellow citrus fruit with a sour taste and fragrant peel.",
+      "dxy": 0.45144909620285034,
+      "eligible": false,
+      "excluded_reasons": [
+        "X_ineligible"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "Very familiar in everyday English.",
+      "generation_rank": 10,
+      "id": "c08-06-y-10",
+      "name": "lemon",
+      "pair_id": "c08-06-10",
+      "pos": "noun",
+      "rank": null,
+      "token_diff": 0,
+      "x_id": "c08-06",
+      "x_tokens": 2,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Can refer to the fruit or to a company name.",
+      "audit": {
+        "id": "c08-06-y-11",
+        "missing_aliases": [],
+        "reason": "Apple is extremely familiar, and the definition clearly describes its typical form and structure. It is not a synonym, alias, or direct hypernym or hyponym of watermelon.",
+        "verdict": "pass"
+      },
+      "category": "果物",
+      "clarity": "Clear in a food context.",
+      "concreteness": "High; a tangible food.",
+      "definition": "An apple is a firm, round fruit that grows on a tree and has a central core.",
+      "dxy": 0.48925507068634033,
+      "eligible": false,
+      "excluded_reasons": [
+        "X_ineligible"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "Extremely familiar in everyday English.",
+      "generation_rank": 11,
+      "id": "c08-06-y-11",
+      "name": "apple",
+      "pair_id": "c08-06-11",
+      "pos": "noun",
+      "rank": null,
+      "token_diff": 1,
+      "x_id": "c08-06",
+      "x_tokens": 2,
+      "y_tokens": 1
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Usually refers to the edible fruit.",
+      "audit": {
+        "id": "c08-06-y-12",
+        "missing_aliases": [],
+        "reason": "Pear is familiar, and the wording accurately presents its common shape without implying that every pear has it. It is not a synonym, alias, or direct hypernym or hyponym of watermelon.",
+        "verdict": "pass"
+      },
+      "category": "果物",
+      "clarity": "Clear and easy to recognize.",
+      "concreteness": "High; a tangible food.",
+      "definition": "A pear is a sweet fruit, often wider at the bottom than at the top.",
+      "dxy": 0.4231948256492615,
+      "eligible": false,
+      "excluded_reasons": [
+        "X_ineligible"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "Common and widely recognized.",
+      "generation_rank": 12,
+      "id": "c08-06-y-12",
+      "name": "pear",
+      "pair_id": "c08-06-12",
+      "pos": "noun",
+      "rank": null,
+      "token_diff": 1,
+      "x_id": "c08-06",
+      "x_tokens": 2,
+      "y_tokens": 1
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Usually refers to the edible fruit.",
+      "audit": {
+        "id": "c08-06-y-13",
+        "missing_aliases": [],
+        "reason": "Mango is familiar, and the definition clearly describes a common type of mango. It is not a synonym, alias, or direct hypernym or hyponym of watermelon.",
+        "verdict": "pass"
+      },
+      "category": "果物",
+      "clarity": "Clear and easy to recognize.",
+      "concreteness": "High; a tangible food.",
+      "definition": "A mango is a tropical fruit with sweet orange flesh and a large flat seed.",
+      "dxy": 0.3944270610809326,
+      "eligible": false,
+      "excluded_reasons": [
+        "X_ineligible"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "Common in many cuisines and grocery stores.",
+      "generation_rank": 13,
+      "id": "c08-06-y-13",
+      "name": "mango",
+      "pair_id": "c08-06-13",
+      "pos": "noun",
+      "rank": null,
+      "token_diff": 0,
+      "x_id": "c08-06",
+      "x_tokens": 2,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [
+        "pawpaw"
+      ],
+      "ambiguity": "Usually refers to the edible fruit.",
+      "audit": {
+        "id": "c08-06-y-14",
+        "missing_aliases": [
+          "pawpaw"
+        ],
+        "reason": "Papaya is recognizable, and the definition accurately describes its common size, flesh, and seeds. It is not a synonym, alias, or direct hypernym or hyponym of watermelon.",
+        "verdict": "pass"
+      },
+      "category": "果物",
+      "clarity": "Clear in a food context.",
+      "concreteness": "High; a tangible food.",
+      "definition": "A papaya is a large tropical fruit with soft orange flesh and many black seeds.",
+      "dxy": 0.4733021855354309,
+      "eligible": false,
+      "excluded_reasons": [
+        "X_ineligible"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "Recognized by many English speakers.",
+      "generation_rank": 14,
+      "id": "c08-06-y-14",
+      "name": "papaya",
+      "pair_id": "c08-06-14",
+      "pos": "noun",
+      "rank": null,
+      "token_diff": 1,
+      "x_id": "c08-06",
+      "x_tokens": 2,
+      "y_tokens": 3
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Can refer to the plant, its fruit, or a sport.",
+      "audit": {
+        "id": "c08-06-y-15",
+        "missing_aliases": [],
+        "reason": "Squash is familiar, but the definition presents it only as a plant, whereas the unqualified noun commonly refers to the edible fruit itself. That leaves a central everyday sense inadequately defined. It is not a synonym, alias, or direct hypernym or hyponym of watermelon.",
+        "verdict": "fail"
+      },
+      "category": "果物",
+      "clarity": "Clear in a food context.",
+      "concreteness": "High; a tangible food or plant.",
+      "definition": "A squash is a plant with edible fruits that are often cooked as vegetables.",
+      "dxy": 0.4546038508415222,
+      "eligible": false,
+      "excluded_reasons": [
+        "concept_audit_fail",
+        "X_ineligible"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "Common in cooking and gardening.",
+      "generation_rank": 15,
+      "id": "c08-06-y-15",
+      "name": "squash",
+      "pair_id": "c08-06-15",
+      "pos": "noun",
+      "rank": null,
+      "token_diff": 0,
+      "x_id": "c08-06",
+      "x_tokens": 2,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Usually refers to the edible leaves or the plant.",
+      "audit": {
+        "id": "c08-06-y-16",
+        "missing_aliases": [],
+        "reason": "Lettuce is very familiar, and the definition accurately describes the plant and its commonly eaten leaves. It is not a synonym, alias, or direct hypernym or hyponym of watermelon.",
+        "verdict": "pass"
+      },
+      "category": "果物",
+      "clarity": "Clear and easy to recognize.",
+      "concreteness": "High; a tangible food or plant.",
+      "definition": "Lettuce is a leafy plant whose leaves are commonly eaten raw in salads.",
+      "dxy": 0.6615233421325684,
+      "eligible": false,
+      "excluded_reasons": [
+        "X_ineligible"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "Very familiar in everyday English.",
+      "generation_rank": 16,
+      "id": "c08-06-y-16",
+      "name": "lettuce",
+      "pair_id": "c08-06-16",
+      "pos": "noun",
+      "rank": null,
+      "token_diff": 0,
+      "x_id": "c08-06",
+      "x_tokens": 2,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [
+        "maize"
+      ],
+      "ambiguity": "Can refer to the crop, its kernels, or grain in general.",
+      "audit": {
+        "id": "c08-06-y-17",
+        "missing_aliases": [
+          "maize"
+        ],
+        "reason": "Corn is very familiar, and the definition accurately describes the cereal plant and its kernels. It is not a synonym, alias, or direct hypernym or hyponym of watermelon.",
+        "verdict": "pass"
+      },
+      "category": "果物",
+      "clarity": "Clear in a food context.",
+      "concreteness": "High; a tangible plant and food.",
+      "definition": "Corn is a tall cereal plant that produces rows of edible kernels on an ear.",
+      "dxy": 0.659455418586731,
+      "eligible": false,
+      "excluded_reasons": [
+        "X_ineligible"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "Very familiar in everyday English.",
+      "generation_rank": 17,
+      "id": "c08-06-y-17",
+      "name": "corn",
+      "pair_id": "c08-06-17",
+      "pos": "noun",
+      "rank": null,
+      "token_diff": 1,
+      "x_id": "c08-06",
+      "x_tokens": 2,
+      "y_tokens": 1
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Usually refers to the colorful inflatable toy.",
+      "audit": {
+        "id": "c08-06-y-18",
+        "missing_aliases": [],
+        "reason": "Beach ball is familiar, and the definition is clear and accurate. It is a noun and is not a synonym, alias, or direct hypernym or hyponym of watermelon.",
+        "verdict": "pass"
+      },
+      "category": "果物",
+      "clarity": "Clear and easy to picture.",
+      "concreteness": "High; a tangible object.",
+      "definition": "A beach ball is a large, lightweight inflatable ball used for play.",
+      "dxy": 0.738538384437561,
+      "eligible": false,
+      "excluded_reasons": [
+        "X_ineligible"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "Common and widely recognized.",
+      "generation_rank": 18,
+      "id": "c08-06-y-18",
+      "name": "beach ball",
+      "pair_id": "c08-06-18",
+      "pos": "noun",
+      "rank": null,
+      "token_diff": 1,
+      "x_id": "c08-06",
+      "x_tokens": 2,
+      "y_tokens": 3
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Usually refers to an outdoor meal or gathering.",
+      "audit": {
+        "id": "c08-06-y-19",
+        "missing_aliases": [],
+        "reason": "Picnic is very familiar, and the definition accurately describes the common event or meal. It is a noun and is not a synonym, alias, or direct hypernym or hyponym of watermelon.",
+        "verdict": "pass"
+      },
+      "category": "果物",
+      "clarity": "Clear and easy to understand.",
+      "concreteness": "Moderate; an event involving food and people.",
+      "definition": "A picnic is a meal eaten outdoors, often in a park or other open place.",
+      "dxy": 0.6895554661750793,
+      "eligible": false,
+      "excluded_reasons": [
+        "X_ineligible"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "Very familiar in everyday English.",
+      "generation_rank": 19,
+      "id": "c08-06-y-19",
+      "name": "picnic",
+      "pair_id": "c08-06-19",
+      "pos": "noun",
+      "rank": null,
+      "token_diff": 0,
+      "x_id": "c08-06",
+      "x_tokens": 2,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [
+        "pool"
+      ],
+      "ambiguity": "Usually refers to a structure containing water for swimming.",
+      "audit": {
+        "id": "c08-06-y-20",
+        "missing_aliases": [
+          "pool"
+        ],
+        "reason": "Swimming pool is very familiar, and the definition is clear and accurate. It is a noun and is not a synonym, alias, or direct hypernym or hyponym of watermelon.",
+        "verdict": "pass"
+      },
+      "category": "果物",
+      "clarity": "Clear and easy to picture.",
+      "concreteness": "High; a tangible place.",
+      "definition": "A swimming pool is a large basin filled with water for swimming and recreation.",
+      "dxy": 0.7220397591590881,
+      "eligible": false,
+      "excluded_reasons": [
+        "X_ineligible"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "Very familiar in everyday English.",
+      "generation_rank": 20,
+      "id": "c08-06-y-20",
+      "name": "swimming pool",
+      "pair_id": "c08-06-20",
+      "pos": "noun",
+      "rank": null,
+      "token_diff": 1,
+      "x_id": "c08-06",
+      "x_tokens": 2,
+      "y_tokens": 3
+    }
+  ]
+}

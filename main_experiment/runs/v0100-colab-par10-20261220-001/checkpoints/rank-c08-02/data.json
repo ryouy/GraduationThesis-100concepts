@@ -1,0 +1,668 @@
+{
+  "models": {
+    "api": {
+      "model": "gpt-6-luna",
+      "reasoning_effort": "medium",
+      "temperature": null
+    },
+    "embedding": {
+      "id": "sentence-transformers/all-mpnet-base-v2",
+      "revision": "e8c3b32edf5434bc2275fc9bab85f82640a19130"
+    },
+    "models": {
+      "0.5B": {
+        "hidden_size": 896,
+        "id": "Qwen/Qwen2.5-0.5B-Instruct",
+        "layers": 24,
+        "revision": "7ae557604adf67be50417f59c2c2f167def9a775"
+      },
+      "1.5B": {
+        "id": "Qwen/Qwen2.5-1.5B-Instruct",
+        "revision": null
+      },
+      "3B": {
+        "id": "Qwen/Qwen2.5-3B-Instruct",
+        "revision": null
+      },
+      "7B": {
+        "id": "Qwen/Qwen2.5-7B-Instruct",
+        "revision": null
+      }
+    },
+    "primary": "0.5B"
+  },
+  "x": {
+    "aliases": [],
+    "ambiguity": "Low; usually refers to the fruit.",
+    "audit": {
+      "id": "c08-02",
+      "missing_aliases": [],
+      "reason": "Banana is a familiar noun, and the definition accurately describes a typical ripe banana. No obvious alternate English name is missing.",
+      "verdict": "pass"
+    },
+    "category": "果物",
+    "clarity": "Clear and easy to recognize.",
+    "concreteness": "High; a tangible fruit.",
+    "definition": "A banana is a long, curved fruit with soft flesh and a yellow peel when ripe.",
+    "excluded_reasons": [],
+    "familiarity": "Very familiar in everyday English.",
+    "generation_rank": 2,
+    "id": "c08-02",
+    "name": "banana",
+    "pos": "noun"
+  },
+  "y_candidates": [
+    {
+      "aliases": [],
+      "ambiguity": "Low; usually refers to the fruit.",
+      "audit": {
+        "id": "c08-02-y-01",
+        "missing_aliases": [],
+        "reason": "Apple is a very familiar noun. The definition is clear and accurate for a common apple, while allowing for skin-color variation. It is not synonymous with, an alias of, or a direct hypernym or hyponym of banana.",
+        "verdict": "pass"
+      },
+      "category": "果物",
+      "clarity": "Clear and easy to recognize.",
+      "concreteness": "High; a tangible fruit.",
+      "definition": "An apple is a round fruit with crisp flesh and skin that may be red, green, or yellow.",
+      "dxy": 0.47761070728302,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Very familiar in everyday English.",
+      "generation_rank": 1,
+      "id": "c08-02-y-01",
+      "name": "apple",
+      "pair_id": "c08-02-01",
+      "pos": "noun",
+      "rank": 7,
+      "token_diff": 0,
+      "x_id": "c08-02",
+      "x_tokens": 1,
+      "y_tokens": 1
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Low; usually refers to the fruit.",
+      "audit": {
+        "id": "c08-02-y-02",
+        "missing_aliases": [],
+        "reason": "Pear is a very familiar noun. The definition is clear and broadly accurate, though pear shapes vary. It is not synonymous with, an alias of, or a direct hypernym or hyponym of banana.",
+        "verdict": "pass"
+      },
+      "category": "果物",
+      "clarity": "Clear and easy to recognize.",
+      "concreteness": "High; a tangible fruit.",
+      "definition": "A pear is a sweet fruit that is typically wider at the bottom than at the top.",
+      "dxy": 0.43602144718170166,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Very familiar in everyday English.",
+      "generation_rank": 2,
+      "id": "c08-02-y-02",
+      "name": "pear",
+      "pair_id": "c08-02-02",
+      "pos": "noun",
+      "rank": 8,
+      "token_diff": 0,
+      "x_id": "c08-02",
+      "x_tokens": 1,
+      "y_tokens": 1
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Low; usually refers to the fruit.",
+      "audit": {
+        "id": "c08-02-y-03",
+        "missing_aliases": [],
+        "reason": "Mango is a familiar noun. The definition is clear and accurate. It is not synonymous with, an alias of, or a direct hypernym or hyponym of banana.",
+        "verdict": "pass"
+      },
+      "category": "果物",
+      "clarity": "Clear and easy to recognize.",
+      "concreteness": "High; a tangible fruit.",
+      "definition": "A mango is a sweet tropical fruit with juicy flesh and a large flat seed.",
+      "dxy": 0.4279016852378845,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Familiar to many English speakers.",
+      "generation_rank": 3,
+      "id": "c08-02-y-03",
+      "name": "mango",
+      "pair_id": "c08-02-03",
+      "pos": "noun",
+      "rank": 16,
+      "token_diff": 1,
+      "x_id": "c08-02",
+      "x_tokens": 1,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [
+        "ananas"
+      ],
+      "ambiguity": "Low; usually refers to the fruit.",
+      "audit": {
+        "id": "c08-02-y-04",
+        "missing_aliases": [
+          "ananas"
+        ],
+        "reason": "Pineapple is a very familiar noun. The definition is clear and accurate. It is not synonymous with, an alias of, or a direct hypernym or hyponym of banana.",
+        "verdict": "pass"
+      },
+      "category": "果物",
+      "clarity": "Clear and easy to recognize.",
+      "concreteness": "High; a tangible fruit.",
+      "definition": "A pineapple is a tropical fruit with tough patterned skin and sweet yellow flesh.",
+      "dxy": 0.41688990592956543,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Very familiar in everyday English.",
+      "generation_rank": 4,
+      "id": "c08-02-y-04",
+      "name": "pineapple",
+      "pair_id": "c08-02-04",
+      "pos": "noun",
+      "rank": 17,
+      "token_diff": 1,
+      "x_id": "c08-02",
+      "x_tokens": 1,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Low; usually refers to the fruit.",
+      "audit": {
+        "id": "c08-02-y-05",
+        "missing_aliases": [],
+        "reason": "Grape is a very familiar noun. The definition is clear and accurate. It is not synonymous with, an alias of, or a direct hypernym or hyponym of banana.",
+        "verdict": "pass"
+      },
+      "category": "果物",
+      "clarity": "Clear and easy to recognize.",
+      "concreteness": "High; a tangible fruit.",
+      "definition": "A grape is a small round fruit that grows in clusters on a vine.",
+      "dxy": 0.5403306484222412,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Very familiar in everyday English.",
+      "generation_rank": 5,
+      "id": "c08-02-y-05",
+      "name": "grape",
+      "pair_id": "c08-02-05",
+      "pos": "noun",
+      "rank": 10,
+      "token_diff": 1,
+      "x_id": "c08-02",
+      "x_tokens": 1,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Low; usually refers to the fruit.",
+      "audit": {
+        "id": "c08-02-y-06",
+        "missing_aliases": [],
+        "reason": "Peach is a very familiar noun. The definition is clear and accurate for a typical peach. It is not synonymous with, an alias of, or a direct hypernym or hyponym of banana.",
+        "verdict": "pass"
+      },
+      "category": "果物",
+      "clarity": "Clear and easy to recognize.",
+      "concreteness": "High; a tangible fruit.",
+      "definition": "A peach is a soft, juicy fruit with fuzzy skin and a large stone.",
+      "dxy": 0.4285855293273926,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Very familiar in everyday English.",
+      "generation_rank": 6,
+      "id": "c08-02-y-06",
+      "name": "peach",
+      "pair_id": "c08-02-06",
+      "pos": "noun",
+      "rank": 15,
+      "token_diff": 1,
+      "x_id": "c08-02",
+      "x_tokens": 1,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [
+        "water melon"
+      ],
+      "ambiguity": "Low; usually refers to the fruit.",
+      "audit": {
+        "id": "c08-02-y-07",
+        "missing_aliases": [
+          "water melon"
+        ],
+        "reason": "Watermelon is a very familiar noun. The definition is clear and accurate, though flesh color can vary. It is not synonymous with, an alias of, or a direct hypernym or hyponym of banana.",
+        "verdict": "pass"
+      },
+      "category": "果物",
+      "clarity": "Clear and easy to recognize.",
+      "concreteness": "High; a tangible fruit.",
+      "definition": "A watermelon is a large fruit with a green rind and watery pink or red flesh.",
+      "dxy": 0.46880030632019043,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Very familiar in everyday English.",
+      "generation_rank": 7,
+      "id": "c08-02-y-07",
+      "name": "watermelon",
+      "pair_id": "c08-02-07",
+      "pos": "noun",
+      "rank": 14,
+      "token_diff": 1,
+      "x_id": "c08-02",
+      "x_tokens": 1,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [
+        "alligator pear",
+        "avocado pear"
+      ],
+      "ambiguity": "Low; usually refers to the fruit.",
+      "audit": {
+        "id": "c08-02-y-08",
+        "missing_aliases": [
+          "alligator pear",
+          "avocado pear"
+        ],
+        "reason": "Avocado is a familiar noun. The definition is clear and accurate. It is not synonymous with, an alias of, or a direct hypernym or hyponym of banana.",
+        "verdict": "pass"
+      },
+      "category": "果物",
+      "clarity": "Clear and easy to recognize.",
+      "concreteness": "High; a tangible fruit.",
+      "definition": "An avocado is a pear-shaped fruit with creamy green flesh and a large central seed.",
+      "dxy": 0.4159024953842163,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Familiar to many English speakers.",
+      "generation_rank": 8,
+      "id": "c08-02-y-08",
+      "name": "avocado",
+      "pair_id": "c08-02-08",
+      "pos": "noun",
+      "rank": 18,
+      "token_diff": 1,
+      "x_id": "c08-02",
+      "x_tokens": 1,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Low; usually refers to the fruit.",
+      "audit": {
+        "id": "c08-02-y-09",
+        "missing_aliases": [],
+        "reason": "Coconut is a very familiar noun. The definition is clear and broadly accurate; the liquid is commonly called coconut water. It is not synonymous with, an alias of, or a direct hypernym or hyponym of banana.",
+        "verdict": "pass"
+      },
+      "category": "果物",
+      "clarity": "Clear and easy to recognize.",
+      "concreteness": "High; a tangible fruit.",
+      "definition": "A coconut is a large tropical fruit with a hard shell, white flesh, and liquid inside.",
+      "dxy": 0.38607287406921387,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Very familiar in everyday English.",
+      "generation_rank": 9,
+      "id": "c08-02-y-09",
+      "name": "coconut",
+      "pair_id": "c08-02-09",
+      "pos": "noun",
+      "rank": 19,
+      "token_diff": 1,
+      "x_id": "c08-02",
+      "x_tokens": 1,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Low; usually refers to the fruit.",
+      "audit": {
+        "id": "c08-02-y-10",
+        "missing_aliases": [],
+        "reason": "Lemon is a very familiar noun. The definition is clear and accurate. It is not synonymous with, an alias of, or a direct hypernym or hyponym of banana.",
+        "verdict": "pass"
+      },
+      "category": "果物",
+      "clarity": "Clear and easy to recognize.",
+      "concreteness": "High; a tangible fruit.",
+      "definition": "A lemon is a yellow citrus fruit with sour juice and a fragrant peel.",
+      "dxy": 0.49576449394226074,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Very familiar in everyday English.",
+      "generation_rank": 10,
+      "id": "c08-02-y-10",
+      "name": "lemon",
+      "pair_id": "c08-02-10",
+      "pos": "noun",
+      "rank": 12,
+      "token_diff": 1,
+      "x_id": "c08-02",
+      "x_tokens": 1,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Low; usually refers to the vegetable.",
+      "audit": {
+        "id": "c08-02-y-11",
+        "missing_aliases": [],
+        "reason": "Carrot is a very familiar noun. The definition is clear and accurate. It is not synonymous with, an alias of, or a direct hypernym or hyponym of banana.",
+        "verdict": "pass"
+      },
+      "category": "果物",
+      "clarity": "Clear and easy to recognize.",
+      "concreteness": "High; a tangible food plant.",
+      "definition": "A carrot is a crisp edible root that is usually orange.",
+      "dxy": 0.5567514300346375,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Very familiar in everyday English.",
+      "generation_rank": 11,
+      "id": "c08-02-y-11",
+      "name": "carrot",
+      "pair_id": "c08-02-11",
+      "pos": "noun",
+      "rank": 9,
+      "token_diff": 1,
+      "x_id": "c08-02",
+      "x_tokens": 1,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [
+        "cuke"
+      ],
+      "ambiguity": "Low; usually refers to the vegetable.",
+      "audit": {
+        "id": "c08-02-y-12",
+        "missing_aliases": [
+          "cuke"
+        ],
+        "reason": "Cucumber is a very familiar noun. The definition is clear and accurate. It is not synonymous with, an alias of, or a direct hypernym or hyponym of banana.",
+        "verdict": "pass"
+      },
+      "category": "果物",
+      "clarity": "Clear and easy to recognize.",
+      "concreteness": "High; a tangible food plant.",
+      "definition": "A cucumber is a long green vegetable with crisp, watery flesh.",
+      "dxy": 0.5293527841567993,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Very familiar in everyday English.",
+      "generation_rank": 12,
+      "id": "c08-02-y-12",
+      "name": "cucumber",
+      "pair_id": "c08-02-12",
+      "pos": "noun",
+      "rank": 11,
+      "token_diff": 1,
+      "x_id": "c08-02",
+      "x_tokens": 1,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [
+        "spud",
+        "tater"
+      ],
+      "ambiguity": "Low; usually refers to the edible tuber.",
+      "audit": {
+        "id": "c08-02-y-13",
+        "missing_aliases": [
+          "spud",
+          "tater"
+        ],
+        "reason": "Potato is a very familiar noun. The definition is clear and accurate. It is not synonymous with, an alias of, or a direct hypernym or hyponym of banana.",
+        "verdict": "pass"
+      },
+      "category": "果物",
+      "clarity": "Clear and easy to recognize.",
+      "concreteness": "High; a tangible food.",
+      "definition": "A potato is a starchy underground tuber that is widely eaten as food.",
+      "dxy": 0.4879399538040161,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Very familiar in everyday English.",
+      "generation_rank": 13,
+      "id": "c08-02-y-13",
+      "name": "potato",
+      "pair_id": "c08-02-13",
+      "pos": "noun",
+      "rank": 13,
+      "token_diff": 1,
+      "x_id": "c08-02",
+      "x_tokens": 1,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Low; usually refers to the baked food.",
+      "audit": {
+        "id": "c08-02-y-14",
+        "missing_aliases": [],
+        "reason": "Bread is a very familiar noun. The definition is clear and accurate; bread can be made without yeast, as indicated by “often.” It is not synonymous with, an alias of, or a direct hypernym or hyponym of banana.",
+        "verdict": "pass"
+      },
+      "category": "果物",
+      "clarity": "Clear and easy to recognize.",
+      "concreteness": "High; a tangible food.",
+      "definition": "Bread is a baked food made from flour and water, often with yeast.",
+      "dxy": 0.7451329231262207,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": true,
+      "familiarity": "Very familiar in everyday English.",
+      "generation_rank": 14,
+      "id": "c08-02-y-14",
+      "name": "bread",
+      "pair_id": "c08-02-14",
+      "pos": "noun",
+      "rank": 2,
+      "token_diff": 0,
+      "x_id": "c08-02",
+      "x_tokens": 1,
+      "y_tokens": 1
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Medium; it can refer to eggs from different animals.",
+      "audit": {
+        "id": "c08-02-y-15",
+        "missing_aliases": [],
+        "reason": "Egg is a very familiar noun. The definition clearly gives the common food sense, though the word can refer to eggs from other animals too. It is not synonymous with, an alias of, or a direct hypernym or hyponym of banana.",
+        "verdict": "pass"
+      },
+      "category": "果物",
+      "clarity": "Clear in its common food sense.",
+      "concreteness": "High; a tangible food.",
+      "definition": "An egg is an oval object laid by a bird and commonly eaten as food.",
+      "dxy": 0.6825061440467834,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": true,
+      "familiarity": "Very familiar in everyday English.",
+      "generation_rank": 15,
+      "id": "c08-02-y-15",
+      "name": "egg",
+      "pair_id": "c08-02-15",
+      "pos": "noun",
+      "rank": 3,
+      "token_diff": 0,
+      "x_id": "c08-02",
+      "x_tokens": 1,
+      "y_tokens": 1
+    },
+    {
+      "aliases": [
+        "bike"
+      ],
+      "ambiguity": "Low; usually refers to the vehicle.",
+      "audit": {
+        "id": "c08-02-y-16",
+        "missing_aliases": [],
+        "reason": "Bicycle is a very familiar noun. The definition is clear and accurate, and the listed alias “bike” is appropriate. It is not synonymous with, an alias of, or a direct hypernym or hyponym of banana.",
+        "verdict": "pass"
+      },
+      "category": "果物",
+      "clarity": "Clear and easy to recognize.",
+      "concreteness": "High; a tangible object.",
+      "definition": "A bicycle is a two-wheeled vehicle that a rider propels by turning pedals.",
+      "dxy": 0.7739535570144653,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": true,
+      "familiarity": "Very familiar in everyday English.",
+      "generation_rank": 16,
+      "id": "c08-02-y-16",
+      "name": "bicycle",
+      "pair_id": "c08-02-16",
+      "pos": "noun",
+      "rank": 4,
+      "token_diff": 1,
+      "x_id": "c08-02",
+      "x_tokens": 1,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [
+        "brolly"
+      ],
+      "ambiguity": "Low; usually refers to the portable cover.",
+      "audit": {
+        "id": "c08-02-y-17",
+        "missing_aliases": [
+          "brolly"
+        ],
+        "reason": "Umbrella is a very familiar noun. The definition is clear and accurate. It is not synonymous with, an alias of, or a direct hypernym or hyponym of banana.",
+        "verdict": "pass"
+      },
+      "category": "果物",
+      "clarity": "Clear and easy to recognize.",
+      "concreteness": "High; a tangible object.",
+      "definition": "An umbrella is a folding cover held above a person to protect them from rain or sun.",
+      "dxy": 0.7366571426391602,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": true,
+      "familiarity": "Very familiar in everyday English.",
+      "generation_rank": 17,
+      "id": "c08-02-y-17",
+      "name": "umbrella",
+      "pair_id": "c08-02-17",
+      "pos": "noun",
+      "rank": 5,
+      "token_diff": 1,
+      "x_id": "c08-02",
+      "x_tokens": 1,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Low; usually refers to the musical instrument.",
+      "audit": {
+        "id": "c08-02-y-18",
+        "missing_aliases": [],
+        "reason": "Guitar is a very familiar noun. The definition is clear and accurate. It is not synonymous with, an alias of, or a direct hypernym or hyponym of banana.",
+        "verdict": "pass"
+      },
+      "category": "果物",
+      "clarity": "Clear and easy to recognize.",
+      "concreteness": "High; a tangible object.",
+      "definition": "A guitar is a stringed musical instrument played by plucking or strumming its strings.",
+      "dxy": 0.734628438949585,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Very familiar in everyday English.",
+      "generation_rank": 18,
+      "id": "c08-02-y-18",
+      "name": "guitar",
+      "pair_id": "c08-02-18",
+      "pos": "noun",
+      "rank": 6,
+      "token_diff": 1,
+      "x_id": "c08-02",
+      "x_tokens": 1,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Low; usually refers to the marine mammal.",
+      "audit": {
+        "id": "c08-02-y-19",
+        "missing_aliases": [],
+        "reason": "Dolphin is a very familiar noun. The definition is clear and broadly accurate, although dolphin species vary in snout shape. It is not synonymous with, an alias of, or a direct hypernym or hyponym of banana.",
+        "verdict": "pass"
+      },
+      "category": "果物",
+      "clarity": "Clear and easy to recognize.",
+      "concreteness": "High; a tangible animal.",
+      "definition": "A dolphin is an intelligent marine mammal with a streamlined body and a long snout.",
+      "dxy": 0.7562713623046875,
+      "eligible": false,
+      "excluded_reasons": [
+        "token_difference"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "Very familiar in everyday English.",
+      "generation_rank": 19,
+      "id": "c08-02-y-19",
+      "name": "dolphin",
+      "pair_id": "c08-02-19",
+      "pos": "noun",
+      "rank": null,
+      "token_diff": 2,
+      "x_id": "c08-02",
+      "x_tokens": 1,
+      "y_tokens": 3
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Medium; it can also refer to online data storage.",
+      "audit": {
+        "id": "c08-02-y-20",
+        "missing_aliases": [],
+        "reason": "Cloud is a very familiar noun. The definition clearly describes its weather-related sense, distinct from its other uses. It is not synonymous with, an alias of, or a direct hypernym or hyponym of banana.",
+        "verdict": "pass"
+      },
+      "category": "果物",
+      "clarity": "Clear in its weather-related sense.",
+      "concreteness": "Moderate; visible but not solid.",
+      "definition": "A cloud is a visible mass of tiny water droplets or ice crystals in the sky.",
+      "dxy": 0.8172701001167297,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": true,
+      "familiarity": "Very familiar in everyday English.",
+      "generation_rank": 20,
+      "id": "c08-02-y-20",
+      "name": "cloud",
+      "pair_id": "c08-02-20",
+      "pos": "noun",
+      "rank": 1,
+      "token_diff": 0,
+      "x_id": "c08-02",
+      "x_tokens": 1,
+      "y_tokens": 1
+    }
+  ]
+}

@@ -1,0 +1,666 @@
+{
+  "models": {
+    "api": {
+      "model": "gpt-6-luna",
+      "reasoning_effort": "medium",
+      "temperature": null
+    },
+    "embedding": {
+      "id": "sentence-transformers/all-mpnet-base-v2",
+      "revision": "e8c3b32edf5434bc2275fc9bab85f82640a19130"
+    },
+    "models": {
+      "0.5B": {
+        "hidden_size": 896,
+        "id": "Qwen/Qwen2.5-0.5B-Instruct",
+        "layers": 24,
+        "revision": "7ae557604adf67be50417f59c2c2f167def9a775"
+      },
+      "1.5B": {
+        "id": "Qwen/Qwen2.5-1.5B-Instruct",
+        "revision": null
+      },
+      "3B": {
+        "id": "Qwen/Qwen2.5-3B-Instruct",
+        "revision": null
+      },
+      "7B": {
+        "id": "Qwen/Qwen2.5-7B-Instruct",
+        "revision": null
+      }
+    },
+    "primary": "0.5B"
+  },
+  "x": {
+    "aliases": [
+      "shrub"
+    ],
+    "ambiguity": "Low; usually refers to a small woody plant.",
+    "audit": {
+      "id": "c05-05",
+      "missing_aliases": [],
+      "reason": "A familiar, clear noun, and the definition accurately describes a typical bush. “Shrub” is already listed as an alternate name.",
+      "verdict": "pass"
+    },
+    "category": "植物",
+    "clarity": "Clear; it describes a recognizable plant form.",
+    "concreteness": "High; bushes are visible physical plants.",
+    "definition": "A bush is a woody plant smaller than a tree, usually with several stems.",
+    "excluded_reasons": [],
+    "familiarity": "High; a familiar garden and landscape word.",
+    "generation_rank": 5,
+    "id": "c05-05",
+    "name": "bush",
+    "pos": "noun"
+  },
+  "y_candidates": [
+    {
+      "aliases": [],
+      "ambiguity": "Low; usually refers to a large woody plant.",
+      "audit": {
+        "id": "c05-05-y-01",
+        "missing_aliases": [],
+        "reason": "A familiar, clear noun with an accurate definition. It is not a synonym, alias, or direct hypernym or hyponym of bush.",
+        "verdict": "pass"
+      },
+      "category": "植物",
+      "clarity": "Clear; it describes a recognizable plant form.",
+      "concreteness": "High; a visible physical plant.",
+      "definition": "A tree is a tall woody plant with a single main trunk.",
+      "dxy": 0.3848515748977661,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "High; a common everyday word.",
+      "generation_rank": 1,
+      "id": "c05-05-y-01",
+      "name": "tree",
+      "pair_id": "c05-05-01",
+      "pos": "noun",
+      "rank": 19,
+      "token_diff": 1,
+      "x_id": "c05-05",
+      "x_tokens": 2,
+      "y_tokens": 1
+    },
+    {
+      "aliases": [
+        "hedgerow"
+      ],
+      "ambiguity": "Low; usually refers to a planted boundary.",
+      "audit": {
+        "id": "c05-05-y-02",
+        "missing_aliases": [
+          "hedgerow"
+        ],
+        "reason": "A familiar, clear noun with an accurate definition. It names a planted boundary, not a synonym, alias, or direct hypernym or hyponym of bush.",
+        "verdict": "pass"
+      },
+      "category": "植物",
+      "clarity": "Clear; it describes a recognizable planted feature.",
+      "concreteness": "High; a visible landscape feature.",
+      "definition": "A hedge is a row of closely planted shrubs that forms a boundary.",
+      "dxy": 0.5262486934661865,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "High; common in gardens and yards.",
+      "generation_rank": 2,
+      "id": "c05-05-y-02",
+      "name": "hedge",
+      "pair_id": "c05-05-02",
+      "pos": "noun",
+      "rank": 11,
+      "token_diff": 0,
+      "x_id": "c05-05",
+      "x_tokens": 2,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [
+        "creeper"
+      ],
+      "ambiguity": "Low; usually refers to a climbing or trailing plant.",
+      "audit": {
+        "id": "c05-05-y-03",
+        "missing_aliases": [
+          "creeper"
+        ],
+        "reason": "A familiar, clear noun with an accurate definition. It is not a synonym, alias, or direct hypernym or hyponym of bush.",
+        "verdict": "pass"
+      },
+      "category": "植物",
+      "clarity": "Clear; it describes a recognizable growth form.",
+      "concreteness": "High; a visible physical plant.",
+      "definition": "A vine is a plant with a long stem that climbs or trails.",
+      "dxy": 0.5475158095359802,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "High; a common garden and nature word.",
+      "generation_rank": 3,
+      "id": "c05-05-y-03",
+      "name": "vine",
+      "pair_id": "c05-05-03",
+      "pos": "noun",
+      "rank": 17,
+      "token_diff": 1,
+      "x_id": "c05-05",
+      "x_tokens": 2,
+      "y_tokens": 1
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Moderate; it can refer to culinary or medicinal plants.",
+      "audit": {
+        "id": "c05-05-y-04",
+        "missing_aliases": [],
+        "reason": "A familiar noun; the definition is clear and broadly accurate, though herbs can also be valued for medicinal uses. It is not a synonym, alias, or direct hypernym or hyponym of bush.",
+        "verdict": "pass"
+      },
+      "category": "植物",
+      "clarity": "Clear; it describes a familiar kind of useful plant.",
+      "concreteness": "High; a visible physical plant.",
+      "definition": "An herb is a small plant with soft stems that is valued for flavor or scent.",
+      "dxy": 0.4391782879829407,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "High; common in cooking and gardening.",
+      "generation_rank": 4,
+      "id": "c05-05-y-04",
+      "name": "herb",
+      "pair_id": "c05-05-04",
+      "pos": "noun",
+      "rank": 13,
+      "token_diff": 0,
+      "x_id": "c05-05",
+      "x_tokens": 2,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [
+        "bloom",
+        "blossom"
+      ],
+      "ambiguity": "Moderate; it can mean a plant's bloom or the whole flowering plant.",
+      "audit": {
+        "id": "c05-05-y-05",
+        "missing_aliases": [
+          "blossom",
+          "bloom"
+        ],
+        "reason": "A familiar noun with an accurate definition. The term can refer to the bloom or the flowering plant, but the definition makes its intended sense clear. It is not a synonym, alias, or direct hypernym or hyponym of bush.",
+        "verdict": "pass"
+      },
+      "category": "植物",
+      "clarity": "Clear; it describes a familiar plant structure.",
+      "concreteness": "High; a visible physical plant part.",
+      "definition": "A flower is the seed-producing part of a plant, often with colorful petals.",
+      "dxy": 0.6021323800086975,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "High; a common everyday word.",
+      "generation_rank": 5,
+      "id": "c05-05-y-05",
+      "name": "flower",
+      "pair_id": "c05-05-05",
+      "pos": "noun",
+      "rank": 9,
+      "token_diff": 1,
+      "x_id": "c05-05",
+      "x_tokens": 2,
+      "y_tokens": 1
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Low; usually refers to a common family of plants.",
+      "audit": {
+        "id": "c05-05-y-06",
+        "missing_aliases": [],
+        "reason": "A familiar, clear noun with an accurate definition. It is not a synonym, alias, or direct hypernym or hyponym of bush.",
+        "verdict": "pass"
+      },
+      "category": "植物",
+      "clarity": "Clear; it describes a familiar kind of plant.",
+      "concreteness": "High; visible plants growing close to the ground.",
+      "definition": "Grass is a plant with narrow leaves that often grows in lawns and fields.",
+      "dxy": 0.5919230580329895,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "High; a common landscape word.",
+      "generation_rank": 6,
+      "id": "c05-05-y-06",
+      "name": "grass",
+      "pair_id": "c05-05-06",
+      "pos": "noun",
+      "rank": 14,
+      "token_diff": 1,
+      "x_id": "c05-05",
+      "x_tokens": 2,
+      "y_tokens": 1
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Low; usually refers to a recognizable leafy plant.",
+      "audit": {
+        "id": "c05-05-y-07",
+        "missing_aliases": [],
+        "reason": "A familiar, clear noun with an accurate definition. It is not a synonym, alias, or direct hypernym or hyponym of bush.",
+        "verdict": "pass"
+      },
+      "category": "植物",
+      "clarity": "Clear; it describes a distinct kind of plant.",
+      "concreteness": "High; a visible physical plant.",
+      "definition": "A fern is a leafy plant that reproduces by spores rather than seeds.",
+      "dxy": 0.6687415242195129,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "High; commonly seen indoors and outdoors.",
+      "generation_rank": 7,
+      "id": "c05-05-y-07",
+      "name": "fern",
+      "pair_id": "c05-05-07",
+      "pos": "noun",
+      "rank": 8,
+      "token_diff": 1,
+      "x_id": "c05-05",
+      "x_tokens": 2,
+      "y_tokens": 1
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Low; usually refers to a desert-adapted plant.",
+      "audit": {
+        "id": "c05-05-y-08",
+        "missing_aliases": [],
+        "reason": "A familiar, clear noun with an accurate definition; “usually” appropriately allows for exceptions. It is not a synonym, alias, or direct hypernym or hyponym of bush.",
+        "verdict": "pass"
+      },
+      "category": "植物",
+      "clarity": "Clear; it describes a distinctive kind of plant.",
+      "concreteness": "High; a visible physical plant.",
+      "definition": "A cactus is a usually spiny plant adapted to dry conditions.",
+      "dxy": 0.6209751963615417,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": true,
+      "familiarity": "High; a widely recognized plant.",
+      "generation_rank": 8,
+      "id": "c05-05-y-08",
+      "name": "cactus",
+      "pair_id": "c05-05-08",
+      "pos": "noun",
+      "rank": 4,
+      "token_diff": 0,
+      "x_id": "c05-05",
+      "x_tokens": 2,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Low; usually refers to the tall grass used for building and gardening.",
+      "audit": {
+        "id": "c05-05-y-09",
+        "missing_aliases": [],
+        "reason": "A familiar, clear noun with an accurate definition. It is not a synonym, alias, or direct hypernym or hyponym of bush.",
+        "verdict": "pass"
+      },
+      "category": "植物",
+      "clarity": "Clear; it describes a distinctive plant.",
+      "concreteness": "High; a visible physical plant.",
+      "definition": "Bamboo is a tall grass with hard, hollow, jointed stems.",
+      "dxy": 0.46125829219818115,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "High; a common plant and material word.",
+      "generation_rank": 9,
+      "id": "c05-05-y-09",
+      "name": "bamboo",
+      "pair_id": "c05-05-09",
+      "pos": "noun",
+      "rank": 12,
+      "token_diff": 0,
+      "x_id": "c05-05",
+      "x_tokens": 2,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Low; usually refers to a small patch-forming plant.",
+      "audit": {
+        "id": "c05-05-y-10",
+        "missing_aliases": [],
+        "reason": "A familiar, clear noun with a broadly accurate definition; “flowerless” distinguishes moss from flowering plants. It is not a synonym, alias, or direct hypernym or hyponym of bush.",
+        "verdict": "pass"
+      },
+      "category": "植物",
+      "clarity": "Clear; it describes a recognizable small plant.",
+      "concreteness": "High; visible growth on soil, stone, or wood.",
+      "definition": "Moss is a small flowerless plant that grows in soft green patches.",
+      "dxy": 0.6341067552566528,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": true,
+      "familiarity": "High; commonly encountered outdoors.",
+      "generation_rank": 10,
+      "id": "c05-05-y-10",
+      "name": "moss",
+      "pair_id": "c05-05-10",
+      "pos": "noun",
+      "rank": 3,
+      "token_diff": 0,
+      "x_id": "c05-05",
+      "x_tokens": 2,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Moderate; gardens can be designed for different purposes.",
+      "audit": {
+        "id": "c05-05-y-11",
+        "missing_aliases": [],
+        "reason": "A familiar, clear noun with an accurate, broad definition. It is not a synonym, alias, or direct hypernym or hyponym of bush.",
+        "verdict": "pass"
+      },
+      "category": "植物",
+      "clarity": "Clear; it describes a recognizable planted space.",
+      "concreteness": "High; a visible area of land.",
+      "definition": "A garden is a plot of land where plants are grown.",
+      "dxy": 0.5530977249145508,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "High; a common home and landscape word.",
+      "generation_rank": 11,
+      "id": "c05-05-y-11",
+      "name": "garden",
+      "pair_id": "c05-05-11",
+      "pos": "noun",
+      "rank": 10,
+      "token_diff": 0,
+      "x_id": "c05-05",
+      "x_tokens": 2,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [
+        "dirt"
+      ],
+      "ambiguity": "Low; usually refers to the material covering the ground.",
+      "audit": {
+        "id": "c05-05-y-12",
+        "missing_aliases": [],
+        "reason": "A familiar, clear noun with an accurate definition. The obvious alternate name “dirt” is already listed. It is not a synonym, alias, or direct hypernym or hyponym of bush.",
+        "verdict": "pass"
+      },
+      "category": "植物",
+      "clarity": "Clear; it describes familiar ground material.",
+      "concreteness": "High; a physical substance.",
+      "definition": "Soil is the loose upper layer of earth in which plants can grow.",
+      "dxy": 0.6516204476356506,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": true,
+      "familiarity": "High; a common gardening and outdoor word.",
+      "generation_rank": 12,
+      "id": "c05-05-y-12",
+      "name": "soil",
+      "pair_id": "c05-05-12",
+      "pos": "noun",
+      "rank": 2,
+      "token_diff": 0,
+      "x_id": "c05-05",
+      "x_tokens": 2,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Low; usually refers to a plant's means of reproduction.",
+      "audit": {
+        "id": "c05-05-y-13",
+        "missing_aliases": [],
+        "reason": "A familiar, clear noun with an accurate definition. It is not a synonym, alias, or direct hypernym or hyponym of bush.",
+        "verdict": "pass"
+      },
+      "category": "植物",
+      "clarity": "Clear; it describes a familiar plant structure.",
+      "concreteness": "High; a small physical object.",
+      "definition": "A seed is a plant structure that can grow into a new plant.",
+      "dxy": 0.5382185578346252,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "High; a common gardening and food word.",
+      "generation_rank": 13,
+      "id": "c05-05-y-13",
+      "name": "seed",
+      "pair_id": "c05-05-13",
+      "pos": "noun",
+      "rank": 18,
+      "token_diff": 1,
+      "x_id": "c05-05",
+      "x_tokens": 2,
+      "y_tokens": 1
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Moderate; the word also has meanings outside botany.",
+      "audit": {
+        "id": "c05-05-y-14",
+        "missing_aliases": [],
+        "reason": "A familiar noun with a clear, accurate plant-related definition. Its other common meanings do not make the definition unclear. It is not a synonym, alias, or direct hypernym or hyponym of bush.",
+        "verdict": "pass"
+      },
+      "category": "植物",
+      "clarity": "Clear; the plant meaning is easy to identify in context.",
+      "concreteness": "High; a physical plant part, often underground.",
+      "definition": "A root is the part of a plant that usually anchors it and absorbs water.",
+      "dxy": 0.5620362758636475,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "High; a common word with several uses.",
+      "generation_rank": 14,
+      "id": "c05-05-y-14",
+      "name": "root",
+      "pair_id": "c05-05-14",
+      "pos": "noun",
+      "rank": 16,
+      "token_diff": 1,
+      "x_id": "c05-05",
+      "x_tokens": 2,
+      "y_tokens": 1
+    },
+    {
+      "aliases": [
+        "limb"
+      ],
+      "ambiguity": "Moderate; the word also refers to divisions of organizations or systems.",
+      "audit": {
+        "id": "c05-05-y-15",
+        "missing_aliases": [
+          "limb"
+        ],
+        "reason": "A familiar noun with a clear, accurate definition. Its other meanings do not make the plant sense unclear. It is not a synonym, alias, or direct hypernym or hyponym of bush.",
+        "verdict": "pass"
+      },
+      "category": "植物",
+      "clarity": "Clear; it describes a recognizable part of a woody plant.",
+      "concreteness": "High; a visible physical plant part.",
+      "definition": "A branch is a woody part that grows out from a tree or large shrub.",
+      "dxy": 0.35500138998031616,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "High; a common everyday word.",
+      "generation_rank": 15,
+      "id": "c05-05-y-15",
+      "name": "branch",
+      "pair_id": "c05-05-15",
+      "pos": "noun",
+      "rank": 20,
+      "token_diff": 1,
+      "x_id": "c05-05",
+      "x_tokens": 2,
+      "y_tokens": 1
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Moderate; the word can also refer to a sheet or panel.",
+      "audit": {
+        "id": "c05-05-y-16",
+        "missing_aliases": [],
+        "reason": "A familiar noun with a clear, accurate definition. Its other meanings do not make the plant sense unclear. It is not a synonym, alias, or direct hypernym or hyponym of bush.",
+        "verdict": "pass"
+      },
+      "category": "植物",
+      "clarity": "Clear; it describes a familiar plant structure.",
+      "concreteness": "High; a visible physical plant part.",
+      "definition": "A leaf is a flat plant part that captures light for making food.",
+      "dxy": 0.589850902557373,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "High; a common nature word.",
+      "generation_rank": 16,
+      "id": "c05-05-y-16",
+      "name": "leaf",
+      "pair_id": "c05-05-16",
+      "pos": "noun",
+      "rank": 15,
+      "token_diff": 1,
+      "x_id": "c05-05",
+      "x_tokens": 2,
+      "y_tokens": 1
+    },
+    {
+      "aliases": [
+        "watering pot"
+      ],
+      "ambiguity": "Low; usually refers to a gardening container.",
+      "audit": {
+        "id": "c05-05-y-17",
+        "missing_aliases": [
+          "watering pot"
+        ],
+        "reason": "A familiar, clear noun with an accurate definition. It is not a synonym, alias, or direct hypernym or hyponym of bush.",
+        "verdict": "pass"
+      },
+      "category": "植物",
+      "clarity": "Clear; its shape and purpose are recognizable.",
+      "concreteness": "High; a tangible household or garden object.",
+      "definition": "A watering can is a handled container with a spout used to water plants.",
+      "dxy": 0.723045825958252,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "High; a common gardening tool.",
+      "generation_rank": 17,
+      "id": "c05-05-y-17",
+      "name": "watering can",
+      "pair_id": "c05-05-17",
+      "pos": "noun",
+      "rank": 6,
+      "token_diff": 1,
+      "x_id": "c05-05",
+      "x_tokens": 2,
+      "y_tokens": 3
+    },
+    {
+      "aliases": [
+        "lawnmower"
+      ],
+      "ambiguity": "Low; usually refers to a grass-cutting machine.",
+      "audit": {
+        "id": "c05-05-y-18",
+        "missing_aliases": [
+          "lawnmower"
+        ],
+        "reason": "A familiar, clear noun with an accurate definition. It is not a synonym, alias, or direct hypernym or hyponym of bush.",
+        "verdict": "pass"
+      },
+      "category": "植物",
+      "clarity": "Clear; its purpose is easy to recognize.",
+      "concreteness": "High; a tangible outdoor machine.",
+      "definition": "A lawn mower is a machine used to cut grass to an even height.",
+      "dxy": 0.7303531765937805,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": true,
+      "familiarity": "High; common in homes with lawns.",
+      "generation_rank": 18,
+      "id": "c05-05-y-18",
+      "name": "lawn mower",
+      "pair_id": "c05-05-18",
+      "pos": "noun",
+      "rank": 5,
+      "token_diff": 1,
+      "x_id": "c05-05",
+      "x_tokens": 2,
+      "y_tokens": 3
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Low; usually refers to a physical boundary.",
+      "audit": {
+        "id": "c05-05-y-19",
+        "missing_aliases": [],
+        "reason": "A familiar, clear noun with an accurate definition. It is not a synonym, alias, or direct hypernym or hyponym of bush.",
+        "verdict": "pass"
+      },
+      "category": "植物",
+      "clarity": "Clear; it describes a recognizable boundary structure.",
+      "concreteness": "High; a visible built structure.",
+      "definition": "A fence is a barrier built to enclose or divide an area of land.",
+      "dxy": 0.7079233527183533,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": true,
+      "familiarity": "High; a common feature of yards and fields.",
+      "generation_rank": 19,
+      "id": "c05-05-y-19",
+      "name": "fence",
+      "pair_id": "c05-05-19",
+      "pos": "noun",
+      "rank": 1,
+      "token_diff": 0,
+      "x_id": "c05-05",
+      "x_tokens": 2,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Low; usually refers to a feathered animal.",
+      "audit": {
+        "id": "c05-05-y-20",
+        "missing_aliases": [],
+        "reason": "A familiar, clear noun with an accurate definition. It is not a synonym, alias, or direct hypernym or hyponym of bush.",
+        "verdict": "pass"
+      },
+      "category": "植物",
+      "clarity": "Clear; it describes a recognizable group of animals.",
+      "concreteness": "High; a visible living animal.",
+      "definition": "A bird is a warm-blooded animal with feathers, wings, and a beak.",
+      "dxy": 0.6783239841461182,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "High; a common nature word.",
+      "generation_rank": 20,
+      "id": "c05-05-y-20",
+      "name": "bird",
+      "pair_id": "c05-05-20",
+      "pos": "noun",
+      "rank": 7,
+      "token_diff": 1,
+      "x_id": "c05-05",
+      "x_tokens": 2,
+      "y_tokens": 1
+    }
+  ]
+}

@@ -1,0 +1,675 @@
+{
+  "models": {
+    "api": {
+      "model": "gpt-6-luna",
+      "reasoning_effort": "medium",
+      "temperature": null
+    },
+    "embedding": {
+      "id": "sentence-transformers/all-mpnet-base-v2",
+      "revision": "e8c3b32edf5434bc2275fc9bab85f82640a19130"
+    },
+    "models": {
+      "0.5B": {
+        "hidden_size": 896,
+        "id": "Qwen/Qwen2.5-0.5B-Instruct",
+        "layers": 24,
+        "revision": "7ae557604adf67be50417f59c2c2f167def9a775"
+      },
+      "1.5B": {
+        "id": "Qwen/Qwen2.5-1.5B-Instruct",
+        "revision": null
+      },
+      "3B": {
+        "id": "Qwen/Qwen2.5-3B-Instruct",
+        "revision": null
+      },
+      "7B": {
+        "id": "Qwen/Qwen2.5-7B-Instruct",
+        "revision": null
+      }
+    },
+    "primary": "0.5B"
+  },
+  "x": {
+    "aliases": [
+      "ladybird"
+    ],
+    "ambiguity": "Low; clearly refers to a beetle.",
+    "audit": {
+      "id": "c07-04",
+      "missing_aliases": [],
+      "reason": "A very familiar noun with a clear, accurate description. “Ladybird” is already supplied as an alternate name.",
+      "verdict": "pass"
+    },
+    "category": "昆虫",
+    "clarity": "Very clear.",
+    "concreteness": "High; readily seen and recognized.",
+    "definition": "A small, rounded beetle, often red with black spots.",
+    "excluded_reasons": [],
+    "familiarity": "Very familiar.",
+    "generation_rank": 4,
+    "id": "c07-04",
+    "name": "ladybug",
+    "pos": "noun"
+  },
+  "y_candidates": [
+    {
+      "aliases": [],
+      "ambiguity": "Low; clearly refers to a winged insect.",
+      "audit": {
+        "id": "c07-04-y-01",
+        "missing_aliases": [],
+        "reason": "The definition is too broad to identify a butterfly: many insects have large, brightly colored wings, and the description does not distinguish butterflies from moths.",
+        "verdict": "fail"
+      },
+      "category": "昆虫",
+      "clarity": "Very clear.",
+      "concreteness": "High; readily seen and recognized.",
+      "definition": "An insect with large, often brightly colored wings.",
+      "dxy": 0.3384822607040405,
+      "eligible": false,
+      "excluded_reasons": [
+        "concept_audit_fail"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "Very familiar.",
+      "generation_rank": 1,
+      "id": "c07-04-y-01",
+      "name": "butterfly",
+      "pair_id": "c07-04-01",
+      "pos": "noun",
+      "rank": null,
+      "token_diff": 0,
+      "x_id": "c07-04",
+      "x_tokens": 3,
+      "y_tokens": 3
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Low; clearly refers to a winged insect.",
+      "audit": {
+        "id": "c07-04-y-02",
+        "missing_aliases": [],
+        "reason": "The definition is broadly accurate but not sufficiently distinguishing: wing scales are also found on butterfly wings, and being active at night is not unique to moths.",
+        "verdict": "fail"
+      },
+      "category": "昆虫",
+      "clarity": "Very clear.",
+      "concreteness": "High; readily seen and recognized.",
+      "definition": "An insect with wings covered in fine scales, often active at night.",
+      "dxy": 0.32052427530288696,
+      "eligible": false,
+      "excluded_reasons": [
+        "concept_audit_fail",
+        "token_difference"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "Very familiar.",
+      "generation_rank": 2,
+      "id": "c07-04-y-02",
+      "name": "moth",
+      "pair_id": "c07-04-02",
+      "pos": "noun",
+      "rank": null,
+      "token_diff": 2,
+      "x_id": "c07-04",
+      "x_tokens": 3,
+      "y_tokens": 1
+    },
+    {
+      "aliases": [
+        "lightning bug"
+      ],
+      "ambiguity": "Low; clearly refers to a light-producing insect.",
+      "audit": {
+        "id": "c07-04-y-03",
+        "missing_aliases": [],
+        "reason": "A familiar noun with a clear, broadly accurate definition. “Lightning bug” is already supplied as an alternate name; it is not synonymous with or directly taxonomically related to ladybug.",
+        "verdict": "pass"
+      },
+      "category": "昆虫",
+      "clarity": "Very clear.",
+      "concreteness": "High; readily seen and recognized.",
+      "definition": "A beetle that produces light from its body.",
+      "dxy": 0.24572479724884033,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Very familiar.",
+      "generation_rank": 3,
+      "id": "c07-04-y-03",
+      "name": "firefly",
+      "pair_id": "c07-04-03",
+      "pos": "noun",
+      "rank": 13,
+      "token_diff": 1,
+      "x_id": "c07-04",
+      "x_tokens": 3,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Low; clearly refers to a flying insect.",
+      "audit": {
+        "id": "c07-04-y-04",
+        "missing_aliases": [],
+        "reason": "A familiar noun with a clear, accurate description of a dragonfly. It is distinct from ladybug and has the same part of speech.",
+        "verdict": "pass"
+      },
+      "category": "昆虫",
+      "clarity": "Very clear.",
+      "concreteness": "High; readily seen and recognized.",
+      "definition": "A large insect with a long body and two pairs of clear wings.",
+      "dxy": 0.44457364082336426,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Very familiar.",
+      "generation_rank": 4,
+      "id": "c07-04-y-04",
+      "name": "dragonfly",
+      "pair_id": "c07-04-04",
+      "pos": "noun",
+      "rank": 10,
+      "token_diff": 1,
+      "x_id": "c07-04",
+      "x_tokens": 3,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Low; clearly refers to a familiar insect.",
+      "audit": {
+        "id": "c07-04-y-05",
+        "missing_aliases": [],
+        "reason": "The definition misleadingly suggests that bees generally make honey; honey production is characteristic of only some bees, especially honeybees. It is also not synonymous with or directly taxonomically related to ladybug.",
+        "verdict": "fail"
+      },
+      "category": "昆虫",
+      "clarity": "Very clear.",
+      "concreteness": "High; readily seen and recognized.",
+      "definition": "A winged insect that gathers nectar and often makes honey.",
+      "dxy": 0.4113001823425293,
+      "eligible": false,
+      "excluded_reasons": [
+        "concept_audit_fail",
+        "token_difference"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "Very familiar.",
+      "generation_rank": 5,
+      "id": "c07-04-y-05",
+      "name": "bee",
+      "pair_id": "c07-04-05",
+      "pos": "noun",
+      "rank": null,
+      "token_diff": 2,
+      "x_id": "c07-04",
+      "x_tokens": 3,
+      "y_tokens": 1
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Low; clearly refers to a familiar insect.",
+      "audit": {
+        "id": "c07-04-y-06",
+        "missing_aliases": [],
+        "reason": "A familiar noun with a clear, accurate description of ants. It is distinct from ladybug and has the same part of speech.",
+        "verdict": "pass"
+      },
+      "category": "昆虫",
+      "clarity": "Very clear.",
+      "concreteness": "High; readily seen and recognized.",
+      "definition": "A small social insect that lives in organized colonies.",
+      "dxy": 0.3553122282028198,
+      "eligible": false,
+      "excluded_reasons": [
+        "token_difference"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "Very familiar.",
+      "generation_rank": 6,
+      "id": "c07-04-y-06",
+      "name": "ant",
+      "pair_id": "c07-04-06",
+      "pos": "noun",
+      "rank": null,
+      "token_diff": 2,
+      "x_id": "c07-04",
+      "x_tokens": 3,
+      "y_tokens": 1
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Low; clearly refers to a familiar insect.",
+      "audit": {
+        "id": "c07-04-y-07",
+        "missing_aliases": [],
+        "reason": "A familiar noun with a clear, accurate description of a grasshopper. It is distinct from ladybug and has the same part of speech.",
+        "verdict": "pass"
+      },
+      "category": "昆虫",
+      "clarity": "Very clear.",
+      "concreteness": "High; readily seen and recognized.",
+      "definition": "A jumping insect with strong hind legs and chewing mouthparts.",
+      "dxy": 0.4626472592353821,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": true,
+      "familiarity": "Very familiar.",
+      "generation_rank": 7,
+      "id": "c07-04-y-07",
+      "name": "grasshopper",
+      "pair_id": "c07-04-07",
+      "pos": "noun",
+      "rank": 4,
+      "token_diff": 0,
+      "x_id": "c07-04",
+      "x_tokens": 3,
+      "y_tokens": 3
+    },
+    {
+      "aliases": [
+        "skeeter"
+      ],
+      "ambiguity": "Low; clearly refers to a biting insect.",
+      "audit": {
+        "id": "c07-04-y-08",
+        "missing_aliases": [
+          "skeeter"
+        ],
+        "reason": "A familiar noun with a clear, accurate description; the qualification about females correctly describes the biting behavior. It is distinct from ladybug and has the same part of speech.",
+        "verdict": "pass"
+      },
+      "category": "昆虫",
+      "clarity": "Very clear.",
+      "concreteness": "High; readily seen and recognized.",
+      "definition": "A small flying insect whose females often bite people and animals.",
+      "dxy": 0.3417602777481079,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Very familiar.",
+      "generation_rank": 8,
+      "id": "c07-04-y-08",
+      "name": "mosquito",
+      "pair_id": "c07-04-08",
+      "pos": "noun",
+      "rank": 11,
+      "token_diff": 1,
+      "x_id": "c07-04",
+      "x_tokens": 3,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Low; clearly refers to a familiar insect.",
+      "audit": {
+        "id": "c07-04-y-09",
+        "missing_aliases": [],
+        "reason": "A familiar noun with a broadly accurate description. The traits are not unique to wasps, but together provide a reasonable basic definition. It is distinct from ladybug and has the same part of speech.",
+        "verdict": "pass"
+      },
+      "category": "昆虫",
+      "clarity": "Very clear.",
+      "concreteness": "High; readily seen and recognized.",
+      "definition": "A slender flying insect that can sting and often has a narrow waist.",
+      "dxy": 0.3330838084220886,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Very familiar.",
+      "generation_rank": 9,
+      "id": "c07-04-y-09",
+      "name": "wasp",
+      "pair_id": "c07-04-09",
+      "pos": "noun",
+      "rank": 12,
+      "token_diff": 1,
+      "x_id": "c07-04",
+      "x_tokens": 3,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Low; clearly refers to an insect larva.",
+      "audit": {
+        "id": "c07-04-y-10",
+        "missing_aliases": [],
+        "reason": "A familiar noun with a clear, accurate definition of the larval stage of butterflies and moths. It is distinct from ladybug and has the same part of speech.",
+        "verdict": "pass"
+      },
+      "category": "昆虫",
+      "clarity": "Very clear.",
+      "concreteness": "High; readily seen and recognized.",
+      "definition": "The soft, elongated larva of a butterfly or moth.",
+      "dxy": 0.3726741075515747,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Very familiar.",
+      "generation_rank": 10,
+      "id": "c07-04-y-10",
+      "name": "caterpillar",
+      "pair_id": "c07-04-10",
+      "pos": "noun",
+      "rank": 6,
+      "token_diff": 0,
+      "x_id": "c07-04",
+      "x_tokens": 3,
+      "y_tokens": 3
+    },
+    {
+      "aliases": [
+        "locust"
+      ],
+      "ambiguity": "Low; clearly refers to a sound-making insect.",
+      "audit": {
+        "id": "c07-04-y-11",
+        "missing_aliases": [
+          "locust"
+        ],
+        "reason": "A familiar noun with a broadly accurate, understandable description. It is distinct from ladybug and has the same part of speech.",
+        "verdict": "pass"
+      },
+      "category": "昆虫",
+      "clarity": "Very clear.",
+      "concreteness": "High; often heard and sometimes seen.",
+      "definition": "An insect that makes a loud, buzzing sound in warm weather.",
+      "dxy": 0.3994797468185425,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": true,
+      "familiarity": "Familiar.",
+      "generation_rank": 11,
+      "id": "c07-04-y-11",
+      "name": "cicada",
+      "pair_id": "c07-04-11",
+      "pos": "noun",
+      "rank": 5,
+      "token_diff": 0,
+      "x_id": "c07-04",
+      "x_tokens": 3,
+      "y_tokens": 3
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Low; clearly refers to an eight-legged animal.",
+      "audit": {
+        "id": "c07-04-y-12",
+        "missing_aliases": [],
+        "reason": "A familiar noun with a clear, accurate description. Although a spider is not an insect, it is distinct from ladybug and has the same part of speech.",
+        "verdict": "pass"
+      },
+      "category": "昆虫",
+      "clarity": "Very clear.",
+      "concreteness": "High; readily seen and recognized.",
+      "definition": "A small animal with eight legs that often spins a web.",
+      "dxy": 0.6403771638870239,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": true,
+      "familiarity": "Very familiar.",
+      "generation_rank": 12,
+      "id": "c07-04-y-12",
+      "name": "spider",
+      "pair_id": "c07-04-12",
+      "pos": "noun",
+      "rank": 2,
+      "token_diff": 1,
+      "x_id": "c07-04",
+      "x_tokens": 3,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Low; clearly refers to a shelled animal.",
+      "audit": {
+        "id": "c07-04-y-13",
+        "missing_aliases": [],
+        "reason": "A familiar noun with a clear description of a typical snail. It is distinct from ladybug and has the same part of speech.",
+        "verdict": "pass"
+      },
+      "category": "昆虫",
+      "clarity": "Very clear.",
+      "concreteness": "High; readily seen and recognized.",
+      "definition": "A slow-moving animal with a soft body and usually a coiled shell.",
+      "dxy": 0.5839105248451233,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Very familiar.",
+      "generation_rank": 13,
+      "id": "c07-04-y-13",
+      "name": "snail",
+      "pair_id": "c07-04-13",
+      "pos": "noun",
+      "rank": 9,
+      "token_diff": 1,
+      "x_id": "c07-04",
+      "x_tokens": 3,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [
+        "angleworm"
+      ],
+      "ambiguity": "Low; clearly refers to a soil-dwelling worm.",
+      "audit": {
+        "id": "c07-04-y-14",
+        "missing_aliases": [
+          "angleworm"
+        ],
+        "reason": "A familiar noun with a clear, broadly accurate description. It is distinct from ladybug and has the same part of speech.",
+        "verdict": "pass"
+      },
+      "category": "昆虫",
+      "clarity": "Very clear.",
+      "concreteness": "High; readily seen and recognized.",
+      "definition": "A long, soft-bodied animal that lives in soil.",
+      "dxy": 0.5891184210777283,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Very familiar.",
+      "generation_rank": 14,
+      "id": "c07-04-y-14",
+      "name": "earthworm",
+      "pair_id": "c07-04-14",
+      "pos": "noun",
+      "rank": 8,
+      "token_diff": 1,
+      "x_id": "c07-04",
+      "x_tokens": 3,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [
+        "bloom",
+        "blossom"
+      ],
+      "ambiguity": "Low; clearly refers to a plant structure.",
+      "audit": {
+        "id": "c07-04-y-15",
+        "missing_aliases": [
+          "blossom",
+          "bloom"
+        ],
+        "reason": "The definition is misleading: flowers are reproductive structures, not simply the colorful part of a plant, and many flowers are not colorful. It is distinct from ladybug and has the same part of speech.",
+        "verdict": "fail"
+      },
+      "category": "昆虫",
+      "clarity": "Very clear.",
+      "concreteness": "High; readily seen and recognized.",
+      "definition": "The colorful part of a plant that produces seeds.",
+      "dxy": 0.6619901061058044,
+      "eligible": false,
+      "excluded_reasons": [
+        "concept_audit_fail",
+        "token_difference"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "Very familiar.",
+      "generation_rank": 15,
+      "id": "c07-04-y-15",
+      "name": "flower",
+      "pair_id": "c07-04-15",
+      "pos": "noun",
+      "rank": null,
+      "token_diff": 2,
+      "x_id": "c07-04",
+      "x_tokens": 3,
+      "y_tokens": 1
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Low; clearly refers to a common fruit.",
+      "audit": {
+        "id": "c07-04-y-16",
+        "missing_aliases": [],
+        "reason": "A familiar noun with a clear description of a typical apple. It is distinct from ladybug and has the same part of speech.",
+        "verdict": "pass"
+      },
+      "category": "昆虫",
+      "clarity": "Very clear.",
+      "concreteness": "High; readily seen and recognized.",
+      "definition": "A round, edible fruit that grows on a tree.",
+      "dxy": 0.6535804271697998,
+      "eligible": false,
+      "excluded_reasons": [
+        "token_difference"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "Very familiar.",
+      "generation_rank": 16,
+      "id": "c07-04-y-16",
+      "name": "apple",
+      "pair_id": "c07-04-16",
+      "pos": "noun",
+      "rank": null,
+      "token_diff": 2,
+      "x_id": "c07-04",
+      "x_tokens": 3,
+      "y_tokens": 1
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Low; clearly refers to a familiar fruit.",
+      "audit": {
+        "id": "c07-04-y-17",
+        "missing_aliases": [],
+        "reason": "A familiar noun with a clear description of a typical strawberry. It is distinct from ladybug and has the same part of speech.",
+        "verdict": "pass"
+      },
+      "category": "昆虫",
+      "clarity": "Very clear.",
+      "concreteness": "High; readily seen and recognized.",
+      "definition": "A small, sweet red fruit with tiny seeds on its surface.",
+      "dxy": 0.5893001556396484,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": true,
+      "familiarity": "Very familiar.",
+      "generation_rank": 17,
+      "id": "c07-04-y-17",
+      "name": "strawberry",
+      "pair_id": "c07-04-17",
+      "pos": "noun",
+      "rank": 3,
+      "token_diff": 0,
+      "x_id": "c07-04",
+      "x_tokens": 3,
+      "y_tokens": 3
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Low; clearly refers to a toy ball.",
+      "audit": {
+        "id": "c07-04-y-18",
+        "missing_aliases": [],
+        "reason": "A familiar noun with a clear, accurate definition of the toy. It is distinct from ladybug and has the same part of speech.",
+        "verdict": "pass"
+      },
+      "category": "昆虫",
+      "clarity": "Very clear.",
+      "concreteness": "High; readily seen and handled.",
+      "definition": "A small, hard glass ball used in children's games.",
+      "dxy": 0.5895653367042542,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Very familiar.",
+      "generation_rank": 18,
+      "id": "c07-04-y-18",
+      "name": "marble",
+      "pair_id": "c07-04-18",
+      "pos": "noun",
+      "rank": 7,
+      "token_diff": 1,
+      "x_id": "c07-04",
+      "x_tokens": 3,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Low; clearly refers to a clothing fastener.",
+      "audit": {
+        "id": "c07-04-y-19",
+        "missing_aliases": [],
+        "reason": "A familiar noun with a clear description of a common clothing button. It is distinct from ladybug and has the same part of speech.",
+        "verdict": "pass"
+      },
+      "category": "昆虫",
+      "clarity": "Very clear.",
+      "concreteness": "High; readily seen and handled.",
+      "definition": "A small, flat object sewn onto clothing to fasten it.",
+      "dxy": 0.6584768295288086,
+      "eligible": false,
+      "excluded_reasons": [
+        "token_difference"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "Very familiar.",
+      "generation_rank": 19,
+      "id": "c07-04-y-19",
+      "name": "button",
+      "pair_id": "c07-04-19",
+      "pos": "noun",
+      "rank": null,
+      "token_diff": 2,
+      "x_id": "c07-04",
+      "x_tokens": 3,
+      "y_tokens": 1
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Low; clearly refers to a familiar fungus.",
+      "audit": {
+        "id": "c07-04-y-20",
+        "missing_aliases": [],
+        "reason": "A familiar noun with a clear, broadly accurate description of a mushroom. It is distinct from ladybug and has the same part of speech.",
+        "verdict": "pass"
+      },
+      "category": "昆虫",
+      "clarity": "Very clear.",
+      "concreteness": "High; readily seen and recognized.",
+      "definition": "The fleshy, spore-producing part of certain fungi.",
+      "dxy": 0.6214916110038757,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": true,
+      "familiarity": "Very familiar.",
+      "generation_rank": 20,
+      "id": "c07-04-y-20",
+      "name": "mushroom",
+      "pair_id": "c07-04-20",
+      "pos": "noun",
+      "rank": 1,
+      "token_diff": 0,
+      "x_id": "c07-04",
+      "x_tokens": 3,
+      "y_tokens": 3
+    }
+  ]
+}
