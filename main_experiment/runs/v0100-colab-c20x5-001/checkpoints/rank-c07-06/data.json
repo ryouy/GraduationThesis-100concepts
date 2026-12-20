@@ -1,0 +1,697 @@
+{
+  "models": {
+    "api": {
+      "model": "gpt-6-luna",
+      "reasoning_effort": "medium",
+      "temperature": null
+    },
+    "embedding": {
+      "id": "sentence-transformers/all-mpnet-base-v2",
+      "revision": "e8c3b32edf5434bc2275fc9bab85f82640a19130"
+    },
+    "models": {
+      "0.5B": {
+        "hidden_size": 896,
+        "id": "Qwen/Qwen2.5-0.5B-Instruct",
+        "layers": 24,
+        "revision": "7ae557604adf67be50417f59c2c2f167def9a775"
+      },
+      "1.5B": {
+        "id": "Qwen/Qwen2.5-1.5B-Instruct",
+        "revision": null
+      },
+      "3B": {
+        "id": "Qwen/Qwen2.5-3B-Instruct",
+        "revision": null
+      },
+      "7B": {
+        "id": "Qwen/Qwen2.5-7B-Instruct",
+        "revision": null
+      }
+    },
+    "primary": "0.5B"
+  },
+  "x": {
+    "aliases": [],
+    "ambiguity": "Medium: the word also names the action of flying.",
+    "audit": {
+      "id": "c07-06",
+      "missing_aliases": [],
+      "reason": "The definition is too restrictive: flies are not all small, although one pair of wings is characteristic of true flies. The noun is familiar but also has common verb uses.",
+      "verdict": "fail"
+    },
+    "category": "昆虫",
+    "clarity": "High: clear in an insect context.",
+    "concreteness": "High: a visible animal.",
+    "definition": "A fly is a small flying insect with one pair of wings.",
+    "excluded_reasons": [
+      "concept_audit_fail"
+    ],
+    "familiarity": "Very high: commonly encountered.",
+    "generation_rank": 6,
+    "id": "c07-06",
+    "name": "fly",
+    "pos": "noun"
+  },
+  "y_candidates": [
+    {
+      "aliases": [
+        "mozzie",
+        "skeeter"
+      ],
+      "ambiguity": "Low: clearly names an insect.",
+      "audit": {
+        "id": "c07-06-y-01",
+        "missing_aliases": [
+          "skeeter",
+          "mozzie"
+        ],
+        "reason": "The definition is clear and familiar, and the noun matches X's part of speech. However, mosquitoes belong to the order Diptera, the true flies, making mosquito a kind of fly; this violates the required absence of a direct hyponym relation to X.",
+        "verdict": "fail"
+      },
+      "category": "昆虫",
+      "clarity": "High: easy to identify in an insect context.",
+      "concreteness": "High: a visible animal.",
+      "definition": "A mosquito is a slender insect whose females often bite people and animals.",
+      "dxy": 0.476612389087677,
+      "eligible": false,
+      "excluded_reasons": [
+        "concept_audit_fail",
+        "X_ineligible"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "Very high: commonly encountered.",
+      "generation_rank": 1,
+      "id": "c07-06-y-01",
+      "name": "mosquito",
+      "pair_id": "c07-06-01",
+      "pos": "noun",
+      "rank": null,
+      "token_diff": 1,
+      "x_id": "c07-06",
+      "x_tokens": 1,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Low: clearly names an insect.",
+      "audit": {
+        "id": "c07-06-y-02",
+        "missing_aliases": [],
+        "reason": "Bee is a familiar, clear noun, and the definition gives a reasonable general description. It is neither a synonym nor a direct hypernym or hyponym of fly.",
+        "verdict": "pass"
+      },
+      "category": "昆虫",
+      "clarity": "High: a familiar, distinct insect.",
+      "concreteness": "High: a visible animal.",
+      "definition": "A bee is a flying insect that gathers nectar and pollen.",
+      "dxy": 0.44367533922195435,
+      "eligible": false,
+      "excluded_reasons": [
+        "X_ineligible"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "Very high: widely known.",
+      "generation_rank": 2,
+      "id": "c07-06-y-02",
+      "name": "bee",
+      "pair_id": "c07-06-02",
+      "pos": "noun",
+      "rank": null,
+      "token_diff": 0,
+      "x_id": "c07-06",
+      "x_tokens": 1,
+      "y_tokens": 1
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Low: clearly names an insect.",
+      "audit": {
+        "id": "c07-06-y-03",
+        "missing_aliases": [],
+        "reason": "Butterfly is a familiar, clear noun, and the definition is broadly accurate. It is neither a synonym nor a direct hypernym or hyponym of fly.",
+        "verdict": "pass"
+      },
+      "category": "昆虫",
+      "clarity": "High: easy to distinguish by its wings.",
+      "concreteness": "High: a visible animal.",
+      "definition": "A butterfly is an insect with large wings that are often brightly colored.",
+      "dxy": 0.4077494144439697,
+      "eligible": false,
+      "excluded_reasons": [
+        "X_ineligible",
+        "token_difference"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "Very high: widely recognized.",
+      "generation_rank": 3,
+      "id": "c07-06-y-03",
+      "name": "butterfly",
+      "pair_id": "c07-06-03",
+      "pos": "noun",
+      "rank": null,
+      "token_diff": 2,
+      "x_id": "c07-06",
+      "x_tokens": 1,
+      "y_tokens": 3
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Low: clearly names an insect.",
+      "audit": {
+        "id": "c07-06-y-04",
+        "missing_aliases": [],
+        "reason": "Moth is a familiar noun, and the definition is clear and broadly accurate; “usually” appropriately allows for moths active at other times. It is neither a synonym nor a direct hypernym or hyponym of fly.",
+        "verdict": "pass"
+      },
+      "category": "昆虫",
+      "clarity": "High: a familiar kind of winged insect.",
+      "concreteness": "High: a visible animal.",
+      "definition": "A moth is an insect with wings that is usually active at night.",
+      "dxy": 0.4390568733215332,
+      "eligible": false,
+      "excluded_reasons": [
+        "X_ineligible"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "High: commonly known.",
+      "generation_rank": 4,
+      "id": "c07-06-y-04",
+      "name": "moth",
+      "pair_id": "c07-06-04",
+      "pos": "noun",
+      "rank": null,
+      "token_diff": 0,
+      "x_id": "c07-06",
+      "x_tokens": 1,
+      "y_tokens": 1
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Low: clearly names an insect.",
+      "audit": {
+        "id": "c07-06-y-05",
+        "missing_aliases": [],
+        "reason": "Beetle is a familiar noun, and the hard outer wings covering the hind wings are a clear, characteristic description. It is neither a synonym nor a direct hypernym or hyponym of fly.",
+        "verdict": "pass"
+      },
+      "category": "昆虫",
+      "clarity": "High: its hard outer wings are distinctive.",
+      "concreteness": "High: a visible animal.",
+      "definition": "A beetle is an insect with hard outer wings that cover its flight wings.",
+      "dxy": 0.4207523465156555,
+      "eligible": false,
+      "excluded_reasons": [
+        "X_ineligible",
+        "token_difference"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "High: a common insect group.",
+      "generation_rank": 5,
+      "id": "c07-06-y-05",
+      "name": "beetle",
+      "pair_id": "c07-06-05",
+      "pos": "noun",
+      "rank": null,
+      "token_diff": 2,
+      "x_id": "c07-06",
+      "x_tokens": 1,
+      "y_tokens": 3
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Low: clearly names an insect.",
+      "audit": {
+        "id": "c07-06-y-06",
+        "missing_aliases": [],
+        "reason": "Ant is a very familiar, clear noun, and the definition is broadly accurate. It is neither a synonym nor a direct hypernym or hyponym of fly.",
+        "verdict": "pass"
+      },
+      "category": "昆虫",
+      "clarity": "High: a familiar insect with distinctive social behavior.",
+      "concreteness": "High: a visible animal.",
+      "definition": "An ant is a small social insect that lives in a colony.",
+      "dxy": 0.5160475969314575,
+      "eligible": false,
+      "excluded_reasons": [
+        "X_ineligible"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "Very high: commonly encountered.",
+      "generation_rank": 6,
+      "id": "c07-06-y-06",
+      "name": "ant",
+      "pair_id": "c07-06-06",
+      "pos": "noun",
+      "rank": null,
+      "token_diff": 0,
+      "x_id": "c07-06",
+      "x_tokens": 1,
+      "y_tokens": 1
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Low: clearly names an insect.",
+      "audit": {
+        "id": "c07-06-y-07",
+        "missing_aliases": [],
+        "reason": "Wasp is a familiar noun, but the definition is too restrictive: not all wasps are slender or flying, so it does not accurately cover the group. It is neither a synonym nor a direct hypernym or hyponym of fly.",
+        "verdict": "fail"
+      },
+      "category": "昆虫",
+      "clarity": "High: readily distinguished from many other insects.",
+      "concreteness": "High: a visible animal.",
+      "definition": "A wasp is a slender flying insect that can sting.",
+      "dxy": 0.46584630012512207,
+      "eligible": false,
+      "excluded_reasons": [
+        "concept_audit_fail",
+        "X_ineligible"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "High: commonly known.",
+      "generation_rank": 7,
+      "id": "c07-06-y-07",
+      "name": "wasp",
+      "pair_id": "c07-06-07",
+      "pos": "noun",
+      "rank": null,
+      "token_diff": 1,
+      "x_id": "c07-06",
+      "x_tokens": 1,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Low: clearly names an insect.",
+      "audit": {
+        "id": "c07-06-y-08",
+        "missing_aliases": [],
+        "reason": "Dragonfly is a familiar, clear noun, and its long body and two pairs of typically transparent wings make the definition broadly accurate. It is neither a synonym nor a direct hypernym or hyponym of fly.",
+        "verdict": "pass"
+      },
+      "category": "昆虫",
+      "clarity": "High: its body shape and wings are distinctive.",
+      "concreteness": "High: a visible animal.",
+      "definition": "A dragonfly is a long-bodied insect with two pairs of clear wings.",
+      "dxy": 0.38980627059936523,
+      "eligible": false,
+      "excluded_reasons": [
+        "X_ineligible"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "High: widely recognized.",
+      "generation_rank": 8,
+      "id": "c07-06-y-08",
+      "name": "dragonfly",
+      "pair_id": "c07-06-08",
+      "pos": "noun",
+      "rank": null,
+      "token_diff": 1,
+      "x_id": "c07-06",
+      "x_tokens": 1,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Low: clearly names an insect.",
+      "audit": {
+        "id": "c07-06-y-09",
+        "missing_aliases": [],
+        "reason": "Grasshopper is a familiar, clear noun, and the definition describes its usual diet and distinctive jumping legs. It is neither a synonym nor a direct hypernym or hyponym of fly.",
+        "verdict": "pass"
+      },
+      "category": "昆虫",
+      "clarity": "High: its jumping legs make it easy to recognize.",
+      "concreteness": "High: a visible animal.",
+      "definition": "A grasshopper is a plant-eating insect with powerful hind legs for jumping.",
+      "dxy": 0.5144128799438477,
+      "eligible": false,
+      "excluded_reasons": [
+        "X_ineligible",
+        "token_difference"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "High: commonly known.",
+      "generation_rank": 9,
+      "id": "c07-06-y-09",
+      "name": "grasshopper",
+      "pair_id": "c07-06-09",
+      "pos": "noun",
+      "rank": null,
+      "token_diff": 2,
+      "x_id": "c07-06",
+      "x_tokens": 1,
+      "y_tokens": 3
+    },
+    {
+      "aliases": [
+        "roach"
+      ],
+      "ambiguity": "Low: clearly names an insect.",
+      "audit": {
+        "id": "c07-06-y-10",
+        "missing_aliases": [
+          "roach"
+        ],
+        "reason": "Cockroach is a familiar, clear noun, and the definition gives recognizable features. It is neither a synonym nor a direct hypernym or hyponym of fly.",
+        "verdict": "pass"
+      },
+      "category": "昆虫",
+      "clarity": "High: a recognizable household insect.",
+      "concreteness": "High: a visible animal.",
+      "definition": "A cockroach is a flat-bodied insect with long antennae.",
+      "dxy": 0.5295578837394714,
+      "eligible": false,
+      "excluded_reasons": [
+        "X_ineligible"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "High: widely known.",
+      "generation_rank": 10,
+      "id": "c07-06-y-10",
+      "name": "cockroach",
+      "pair_id": "c07-06-10",
+      "pos": "noun",
+      "rank": null,
+      "token_diff": 1,
+      "x_id": "c07-06",
+      "x_tokens": 1,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Low: clearly names an animal.",
+      "audit": {
+        "id": "c07-06-y-11",
+        "missing_aliases": [],
+        "reason": "Spider is a very familiar noun, and the definition is clear and broadly accurate. It is neither a synonym nor a direct hypernym or hyponym of fly.",
+        "verdict": "pass"
+      },
+      "category": "昆虫",
+      "clarity": "High: its eight legs distinguish it from insects.",
+      "concreteness": "High: a visible animal.",
+      "definition": "A spider is an eight-legged animal that often catches prey in a web.",
+      "dxy": 0.6055401563644409,
+      "eligible": false,
+      "excluded_reasons": [
+        "X_ineligible"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "Very high: commonly encountered.",
+      "generation_rank": 11,
+      "id": "c07-06-y-11",
+      "name": "spider",
+      "pair_id": "c07-06-11",
+      "pos": "noun",
+      "rank": null,
+      "token_diff": 1,
+      "x_id": "c07-06",
+      "x_tokens": 1,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Medium: the word can refer to several kinds of animal.",
+      "audit": {
+        "id": "c07-06-y-12",
+        "missing_aliases": [],
+        "reason": "Worm is a familiar noun with several possible referents, but the definition is clear for the ordinary sense and gives a broadly accurate description. It is neither a synonym nor a direct hypernym or hyponym of fly.",
+        "verdict": "pass"
+      },
+      "category": "昆虫",
+      "clarity": "High: the basic shape is easy to understand.",
+      "concreteness": "High: often visible in soil or water.",
+      "definition": "A worm is a long, soft-bodied animal without legs.",
+      "dxy": 0.6149060130119324,
+      "eligible": false,
+      "excluded_reasons": [
+        "X_ineligible"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "Very high: commonly known.",
+      "generation_rank": 12,
+      "id": "c07-06-y-12",
+      "name": "worm",
+      "pair_id": "c07-06-12",
+      "pos": "noun",
+      "rank": null,
+      "token_diff": 0,
+      "x_id": "c07-06",
+      "x_tokens": 1,
+      "y_tokens": 1
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Low: clearly names an animal group.",
+      "audit": {
+        "id": "c07-06-y-13",
+        "missing_aliases": [],
+        "reason": "Bird is a very familiar noun, and the definition is clear and accurate for the group. It is neither a synonym nor a direct hypernym or hyponym of fly.",
+        "verdict": "pass"
+      },
+      "category": "昆虫",
+      "clarity": "High: its feathers and beak are distinctive.",
+      "concreteness": "High: a visible animal.",
+      "definition": "A bird is a warm-blooded animal with feathers, wings, and a beak.",
+      "dxy": 0.5309686064720154,
+      "eligible": false,
+      "excluded_reasons": [
+        "X_ineligible"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "Very high: commonly encountered.",
+      "generation_rank": 13,
+      "id": "c07-06-y-13",
+      "name": "bird",
+      "pair_id": "c07-06-13",
+      "pos": "noun",
+      "rank": null,
+      "token_diff": 0,
+      "x_id": "c07-06",
+      "x_tokens": 1,
+      "y_tokens": 1
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Medium: it can also refer to a piece of sports equipment.",
+      "audit": {
+        "id": "c07-06-y-14",
+        "missing_aliases": [],
+        "reason": "Bat is a familiar noun with a common unrelated equipment sense; the animal meaning is clear in the definition, which is broadly accurate. It is neither a synonym nor a direct hypernym or hyponym of fly.",
+        "verdict": "pass"
+      },
+      "category": "昆虫",
+      "clarity": "High: the animal meaning is clear in context.",
+      "concreteness": "High: a visible animal.",
+      "definition": "A bat is a flying mammal with wings made of skin stretched over long fingers.",
+      "dxy": 0.4362633228302002,
+      "eligible": false,
+      "excluded_reasons": [
+        "X_ineligible"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "High: widely known.",
+      "generation_rank": 14,
+      "id": "c07-06-y-14",
+      "name": "bat",
+      "pair_id": "c07-06-14",
+      "pos": "noun",
+      "rank": null,
+      "token_diff": 0,
+      "x_id": "c07-06",
+      "x_tokens": 1,
+      "y_tokens": 1
+    },
+    {
+      "aliases": [
+        "aeroplane",
+        "plane"
+      ],
+      "ambiguity": "Low: clearly names a flying vehicle.",
+      "audit": {
+        "id": "c07-06-y-15",
+        "missing_aliases": [],
+        "reason": "Airplane is a very familiar noun, and the definition is clear and broadly accurate. The listed alternatives “aeroplane” and “plane” cover the obvious English variants. It is neither a synonym nor a direct hypernym or hyponym of fly.",
+        "verdict": "pass"
+      },
+      "category": "昆虫",
+      "clarity": "High: a familiar kind of aircraft.",
+      "concreteness": "High: a visible, physical object.",
+      "definition": "An airplane is a powered vehicle with wings that carries people or goods through the air.",
+      "dxy": 0.4626121520996094,
+      "eligible": false,
+      "excluded_reasons": [
+        "X_ineligible"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "Very high: widely used and recognized.",
+      "generation_rank": 15,
+      "id": "c07-06-y-15",
+      "name": "airplane",
+      "pair_id": "c07-06-15",
+      "pos": "noun",
+      "rank": null,
+      "token_diff": 1,
+      "x_id": "c07-06",
+      "x_tokens": 1,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Low: clearly names an aircraft.",
+      "audit": {
+        "id": "c07-06-y-16",
+        "missing_aliases": [],
+        "reason": "Helicopter is a very familiar, clear noun, and the definition accurately describes its lift and movement. It is neither a synonym nor a direct hypernym or hyponym of fly.",
+        "verdict": "pass"
+      },
+      "category": "昆虫",
+      "clarity": "High: its rotating blades are distinctive.",
+      "concreteness": "High: a visible, physical object.",
+      "definition": "A helicopter is an aircraft lifted and moved by rotating blades.",
+      "dxy": 0.681710958480835,
+      "eligible": false,
+      "excluded_reasons": [
+        "X_ineligible"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "Very high: widely recognized.",
+      "generation_rank": 16,
+      "id": "c07-06-y-16",
+      "name": "helicopter",
+      "pair_id": "c07-06-16",
+      "pos": "noun",
+      "rank": null,
+      "token_diff": 1,
+      "x_id": "c07-06",
+      "x_tokens": 1,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Medium: the word also names a bird of prey.",
+      "audit": {
+        "id": "c07-06-y-17",
+        "missing_aliases": [],
+        "reason": "Kite is a familiar noun with another common animal sense; the toy meaning is clear in the definition, which is broadly accurate. It is neither a synonym nor a direct hypernym or hyponym of fly.",
+        "verdict": "pass"
+      },
+      "category": "昆虫",
+      "clarity": "High: the toy meaning is clear in context.",
+      "concreteness": "High: a visible, physical object.",
+      "definition": "A kite is a light frame covered with material that flies on a string in the wind.",
+      "dxy": 0.5614372491836548,
+      "eligible": false,
+      "excluded_reasons": [
+        "X_ineligible"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "High: a common toy.",
+      "generation_rank": 17,
+      "id": "c07-06-y-17",
+      "name": "kite",
+      "pair_id": "c07-06-17",
+      "pos": "noun",
+      "rank": null,
+      "token_diff": 1,
+      "x_id": "c07-06",
+      "x_tokens": 1,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Low: clearly names a body covering.",
+      "audit": {
+        "id": "c07-06-y-18",
+        "missing_aliases": [],
+        "reason": "Feather is a very familiar noun, but the definition inaccurately characterizes all feathers as soft; many feathers, especially flight feathers, are firm. It is neither a synonym nor a direct hypernym or hyponym of fly.",
+        "verdict": "fail"
+      },
+      "category": "昆虫",
+      "clarity": "High: a familiar part of a bird.",
+      "concreteness": "High: a tangible object.",
+      "definition": "A feather is one of the soft structures that cover a bird's body.",
+      "dxy": 0.6029503345489502,
+      "eligible": false,
+      "excluded_reasons": [
+        "concept_audit_fail",
+        "X_ineligible"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "Very high: commonly seen.",
+      "generation_rank": 18,
+      "id": "c07-06-y-18",
+      "name": "feather",
+      "pair_id": "c07-06-18",
+      "pos": "noun",
+      "rank": null,
+      "token_diff": 1,
+      "x_id": "c07-06",
+      "x_tokens": 1,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Medium: the word also has figurative uses.",
+      "audit": {
+        "id": "c07-06-y-19",
+        "missing_aliases": [],
+        "reason": "Window is a very familiar noun with figurative uses, but the physical meaning is clear and the definition is broadly accurate. It is neither a synonym nor a direct hypernym or hyponym of fly.",
+        "verdict": "pass"
+      },
+      "category": "昆虫",
+      "clarity": "High: the ordinary physical meaning is clear.",
+      "concreteness": "High: a tangible part of a building or vehicle.",
+      "definition": "A window is an opening in a wall or vehicle fitted with glass or another clear material.",
+      "dxy": 0.7799880504608154,
+      "eligible": false,
+      "excluded_reasons": [
+        "X_ineligible"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "Very high: found in everyday surroundings.",
+      "generation_rank": 19,
+      "id": "c07-06-y-19",
+      "name": "window",
+      "pair_id": "c07-06-19",
+      "pos": "noun",
+      "rank": null,
+      "token_diff": 0,
+      "x_id": "c07-06",
+      "x_tokens": 1,
+      "y_tokens": 1
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Medium: the word has several uses beyond a catching tool.",
+      "audit": {
+        "id": "c07-06-y-20",
+        "missing_aliases": [],
+        "reason": "Net is a familiar noun with several uses, but the catching-tool meaning is clear and the definition is broadly accurate. It is neither a synonym nor a direct hypernym or hyponym of fly.",
+        "verdict": "pass"
+      },
+      "category": "昆虫",
+      "clarity": "High: the catching-tool meaning is easy to understand.",
+      "concreteness": "High: a tangible object.",
+      "definition": "A net is a mesh of knotted or woven material used to catch or hold things.",
+      "dxy": 0.6918774247169495,
+      "eligible": false,
+      "excluded_reasons": [
+        "X_ineligible"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "High: commonly used in sports and fishing.",
+      "generation_rank": 20,
+      "id": "c07-06-y-20",
+      "name": "net",
+      "pair_id": "c07-06-20",
+      "pos": "noun",
+      "rank": null,
+      "token_diff": 0,
+      "x_id": "c07-06",
+      "x_tokens": 1,
+      "y_tokens": 1
+    }
+  ]
+}

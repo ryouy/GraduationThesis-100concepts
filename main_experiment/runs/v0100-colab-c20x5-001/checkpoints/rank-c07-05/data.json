@@ -1,0 +1,698 @@
+{
+  "models": {
+    "api": {
+      "model": "gpt-6-luna",
+      "reasoning_effort": "medium",
+      "temperature": null
+    },
+    "embedding": {
+      "id": "sentence-transformers/all-mpnet-base-v2",
+      "revision": "e8c3b32edf5434bc2275fc9bab85f82640a19130"
+    },
+    "models": {
+      "0.5B": {
+        "hidden_size": 896,
+        "id": "Qwen/Qwen2.5-0.5B-Instruct",
+        "layers": 24,
+        "revision": "7ae557604adf67be50417f59c2c2f167def9a775"
+      },
+      "1.5B": {
+        "id": "Qwen/Qwen2.5-1.5B-Instruct",
+        "revision": null
+      },
+      "3B": {
+        "id": "Qwen/Qwen2.5-3B-Instruct",
+        "revision": null
+      },
+      "7B": {
+        "id": "Qwen/Qwen2.5-7B-Instruct",
+        "revision": null
+      }
+    },
+    "primary": "0.5B"
+  },
+  "x": {
+    "aliases": [
+      "lady beetle",
+      "ladybird",
+      "ladybird beetle"
+    ],
+    "ambiguity": "Low: usually refers to the beetle.",
+    "audit": {
+      "id": "c07-05",
+      "missing_aliases": [
+        "lady beetle",
+        "ladybird beetle"
+      ],
+      "reason": "A familiar noun with a clear, accurate definition. “Ladybird” is already supplied as an alias.",
+      "verdict": "pass"
+    },
+    "category": "昆虫",
+    "clarity": "Very high: a distinctive, familiar beetle.",
+    "concreteness": "High: a visible animal.",
+    "definition": "A ladybug is a small, rounded beetle often marked with spots.",
+    "excluded_reasons": [],
+    "familiarity": "High: widely recognized.",
+    "generation_rank": 5,
+    "id": "c07-05",
+    "name": "ladybug",
+    "pos": "noun"
+  },
+  "y_candidates": [
+    {
+      "aliases": [],
+      "ambiguity": "Low: clearly refers to the winged insect.",
+      "audit": {
+        "id": "c07-05-y-01",
+        "missing_aliases": [],
+        "reason": "A familiar noun with a clear, broadly accurate definition. It has the same part of speech as X and is neither a synonym nor a direct hypernym or hyponym of X.",
+        "verdict": "pass"
+      },
+      "category": "昆虫",
+      "clarity": "High: a distinctive flying insect.",
+      "concreteness": "High: a visible animal.",
+      "definition": "A butterfly is an insect with large, often colorful wings.",
+      "dxy": 0.5102635025978088,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": true,
+      "familiarity": "High: widely recognized.",
+      "generation_rank": 1,
+      "id": "c07-05-y-01",
+      "name": "butterfly",
+      "pair_id": "c07-05-01",
+      "pos": "noun",
+      "rank": 5,
+      "token_diff": 0,
+      "x_id": "c07-05",
+      "x_tokens": 3,
+      "y_tokens": 3
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Low: clearly refers to the insect.",
+      "audit": {
+        "id": "c07-05-y-02",
+        "missing_aliases": [],
+        "reason": "A familiar noun with a clear definition; “often” appropriately avoids implying all moths are nocturnal. It has the same part of speech as X and is neither a synonym nor a direct hypernym or hyponym of X.",
+        "verdict": "pass"
+      },
+      "category": "昆虫",
+      "clarity": "High: a familiar winged insect.",
+      "concreteness": "High: a visible animal.",
+      "definition": "A moth is a winged insect that is often active at night.",
+      "dxy": 0.5438528060913086,
+      "eligible": false,
+      "excluded_reasons": [
+        "token_difference"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "High: widely recognized.",
+      "generation_rank": 2,
+      "id": "c07-05-y-02",
+      "name": "moth",
+      "pair_id": "c07-05-02",
+      "pos": "noun",
+      "rank": null,
+      "token_diff": 2,
+      "x_id": "c07-05",
+      "x_tokens": 3,
+      "y_tokens": 1
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Low: clearly refers to the insect.",
+      "audit": {
+        "id": "c07-05-y-03",
+        "missing_aliases": [],
+        "reason": "A familiar noun with a clear, broadly accurate definition of typical bee behavior. It has the same part of speech as X and is neither a synonym nor a direct hypernym or hyponym of X.",
+        "verdict": "pass"
+      },
+      "category": "昆虫",
+      "clarity": "High: a familiar pollinating insect.",
+      "concreteness": "High: a visible animal.",
+      "definition": "A bee is a flying insect that often collects nectar and pollen.",
+      "dxy": 0.5419267416000366,
+      "eligible": false,
+      "excluded_reasons": [
+        "token_difference"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "High: widely recognized.",
+      "generation_rank": 3,
+      "id": "c07-05-y-03",
+      "name": "bee",
+      "pair_id": "c07-05-03",
+      "pos": "noun",
+      "rank": null,
+      "token_diff": 2,
+      "x_id": "c07-05",
+      "x_tokens": 3,
+      "y_tokens": 1
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Low: clearly refers to the insect.",
+      "audit": {
+        "id": "c07-05-y-04",
+        "missing_aliases": [],
+        "reason": "A familiar noun with a clear, accurate general definition. It has the same part of speech as X and is neither a synonym nor a direct hypernym or hyponym of X.",
+        "verdict": "pass"
+      },
+      "category": "昆虫",
+      "clarity": "High: a familiar colony-dwelling insect.",
+      "concreteness": "High: a visible animal.",
+      "definition": "An ant is a small social insect that lives in a colony.",
+      "dxy": 0.5307652354240417,
+      "eligible": false,
+      "excluded_reasons": [
+        "token_difference"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "High: widely recognized.",
+      "generation_rank": 4,
+      "id": "c07-05-y-04",
+      "name": "ant",
+      "pair_id": "c07-05-04",
+      "pos": "noun",
+      "rank": null,
+      "token_diff": 2,
+      "x_id": "c07-05",
+      "x_tokens": 3,
+      "y_tokens": 1
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Low: clearly refers to the insect.",
+      "audit": {
+        "id": "c07-05-y-05",
+        "missing_aliases": [],
+        "reason": "A familiar noun, but “often a sting” is awkward and imprecise: it could mean a wasp bears a sting, though not all wasps do. It has the same part of speech as X and is neither a synonym nor a direct hypernym or hyponym of X.",
+        "verdict": "uncertain"
+      },
+      "category": "昆虫",
+      "clarity": "High: a distinctive flying insect.",
+      "concreteness": "High: a visible animal.",
+      "definition": "A wasp is a flying insect with a narrow waist and often a sting.",
+      "dxy": 0.5556639432907104,
+      "eligible": false,
+      "excluded_reasons": [
+        "concept_audit_uncertain"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "High: widely recognized.",
+      "generation_rank": 5,
+      "id": "c07-05-y-05",
+      "name": "wasp",
+      "pair_id": "c07-05-05",
+      "pos": "noun",
+      "rank": null,
+      "token_diff": 1,
+      "x_id": "c07-05",
+      "x_tokens": 3,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [
+        "darning needle"
+      ],
+      "ambiguity": "Low: clearly refers to the insect.",
+      "audit": {
+        "id": "c07-05-y-06",
+        "missing_aliases": [
+          "darning needle"
+        ],
+        "reason": "A familiar noun with a clear, accurate definition. “Darning needle” is a common alternate name. It has the same part of speech as X and is neither a synonym nor a direct hypernym or hyponym of X.",
+        "verdict": "pass"
+      },
+      "category": "昆虫",
+      "clarity": "High: a distinctive flying insect.",
+      "concreteness": "High: a visible animal.",
+      "definition": "A dragonfly is a long-bodied insect with two pairs of large wings.",
+      "dxy": 0.5348469018936157,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "High: widely recognized.",
+      "generation_rank": 6,
+      "id": "c07-05-y-06",
+      "name": "dragonfly",
+      "pair_id": "c07-05-06",
+      "pos": "noun",
+      "rank": 8,
+      "token_diff": 1,
+      "x_id": "c07-05",
+      "x_tokens": 3,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Low: clearly refers to the insect.",
+      "audit": {
+        "id": "c07-05-y-07",
+        "missing_aliases": [],
+        "reason": "A familiar noun with a clear, broadly accurate definition. It has the same part of speech as X and is neither a synonym nor a direct hypernym or hyponym of X.",
+        "verdict": "pass"
+      },
+      "category": "昆虫",
+      "clarity": "High: a recognizable jumping insect.",
+      "concreteness": "High: a visible animal.",
+      "definition": "A grasshopper is a plant-eating insect with long hind legs for jumping.",
+      "dxy": 0.5503219366073608,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": true,
+      "familiarity": "High: widely recognized.",
+      "generation_rank": 7,
+      "id": "c07-05-y-07",
+      "name": "grasshopper",
+      "pair_id": "c07-05-07",
+      "pos": "noun",
+      "rank": 4,
+      "token_diff": 0,
+      "x_id": "c07-05",
+      "x_tokens": 3,
+      "y_tokens": 3
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Medium: the word can also refer to a sport.",
+      "audit": {
+        "id": "c07-05-y-08",
+        "missing_aliases": [],
+        "reason": "A familiar noun with a clear definition of the usual chirping behavior; the wording does not imply every cricket chirps. It has the same part of speech as X and is neither a synonym nor a direct hypernym or hyponym of X.",
+        "verdict": "pass"
+      },
+      "category": "昆虫",
+      "clarity": "High: a familiar chirping insect.",
+      "concreteness": "High: a visible animal.",
+      "definition": "A cricket is an insect that makes a chirping sound by rubbing its wings.",
+      "dxy": 0.5584142208099365,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "High: widely recognized.",
+      "generation_rank": 8,
+      "id": "c07-05-y-08",
+      "name": "cricket",
+      "pair_id": "c07-05-08",
+      "pos": "noun",
+      "rank": 6,
+      "token_diff": 1,
+      "x_id": "c07-05",
+      "x_tokens": 3,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [
+        "lightning bug"
+      ],
+      "ambiguity": "Low: clearly refers to the glowing insect.",
+      "audit": {
+        "id": "c07-05-y-09",
+        "missing_aliases": [],
+        "reason": "A familiar noun with a clear, broadly accurate definition; “lightning bug” is already supplied as an alias. It has the same part of speech as X and is neither a synonym nor a direct hypernym or hyponym of X.",
+        "verdict": "pass"
+      },
+      "category": "昆虫",
+      "clarity": "High: a distinctive glowing beetle.",
+      "concreteness": "High: a visible animal.",
+      "definition": "A firefly is a beetle that produces light from its abdomen.",
+      "dxy": 0.4447306990623474,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "High: widely recognized.",
+      "generation_rank": 9,
+      "id": "c07-05-y-09",
+      "name": "firefly",
+      "pair_id": "c07-05-09",
+      "pos": "noun",
+      "rank": 9,
+      "token_diff": 1,
+      "x_id": "c07-05",
+      "x_tokens": 3,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [
+        "greenfly",
+        "plant louse"
+      ],
+      "ambiguity": "Low: clearly refers to the plant-feeding insect.",
+      "audit": {
+        "id": "c07-05-y-10",
+        "missing_aliases": [
+          "greenfly",
+          "plant louse"
+        ],
+        "reason": "A clear and accurate noun definition; the term is especially familiar to gardeners. “Greenfly” and “plant louse” are common alternate names for aphids. It has the same part of speech as X and is neither a synonym nor a direct hypernym or hyponym of X.",
+        "verdict": "pass"
+      },
+      "category": "昆虫",
+      "clarity": "High: a small plant-feeding insect.",
+      "concreteness": "High: a visible, though tiny, animal.",
+      "definition": "An aphid is a tiny insect that feeds on plant sap.",
+      "dxy": 0.5519798994064331,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Medium: familiar to gardeners.",
+      "generation_rank": 10,
+      "id": "c07-05-y-10",
+      "name": "aphid",
+      "pair_id": "c07-05-10",
+      "pos": "noun",
+      "rank": 7,
+      "token_diff": 1,
+      "x_id": "c07-05",
+      "x_tokens": 3,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [
+        "spiderweb maker"
+      ],
+      "ambiguity": "Low: clearly refers to the arachnid.",
+      "audit": {
+        "id": "c07-05-y-11",
+        "missing_aliases": [
+          "spiderweb maker"
+        ],
+        "reason": "A familiar noun with an accurate definition; “often” appropriately allows for spiders that do not spin webs. It has the same part of speech as X and is neither a synonym nor a direct hypernym or hyponym of X.",
+        "verdict": "pass"
+      },
+      "category": "昆虫",
+      "clarity": "High: a distinctive eight-legged animal.",
+      "concreteness": "High: a visible animal.",
+      "definition": "A spider is an eight-legged animal that often spins silk webs.",
+      "dxy": 0.6235528588294983,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": true,
+      "familiarity": "High: widely recognized.",
+      "generation_rank": 11,
+      "id": "c07-05-y-11",
+      "name": "spider",
+      "pair_id": "c07-05-11",
+      "pos": "noun",
+      "rank": 2,
+      "token_diff": 1,
+      "x_id": "c07-05",
+      "x_tokens": 3,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Low: clearly refers to an insect larva.",
+      "audit": {
+        "id": "c07-05-y-12",
+        "missing_aliases": [],
+        "reason": "A familiar noun with a clear, accurate definition of the larval stage of butterflies and moths. It has the same part of speech as X and is neither a synonym nor a direct hypernym or hyponym of X.",
+        "verdict": "pass"
+      },
+      "category": "昆虫",
+      "clarity": "High: a familiar plant-crawling larva.",
+      "concreteness": "High: a visible animal.",
+      "definition": "A caterpillar is the soft-bodied larval stage of a butterfly or moth.",
+      "dxy": 0.5688074231147766,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": true,
+      "familiarity": "High: widely recognized.",
+      "generation_rank": 12,
+      "id": "c07-05-y-12",
+      "name": "caterpillar",
+      "pair_id": "c07-05-12",
+      "pos": "noun",
+      "rank": 3,
+      "token_diff": 0,
+      "x_id": "c07-05",
+      "x_tokens": 3,
+      "y_tokens": 3
+    },
+    {
+      "aliases": [
+        "bloom",
+        "blossom"
+      ],
+      "ambiguity": "Low: clearly refers to a plant structure.",
+      "audit": {
+        "id": "c07-05-y-13",
+        "missing_aliases": [
+          "blossom",
+          "bloom"
+        ],
+        "reason": "A familiar noun with a broadly accurate definition. “Blossom” and “bloom” are common alternate names in this sense. It has the same part of speech as X and is neither a synonym nor a direct hypernym or hyponym of X.",
+        "verdict": "pass"
+      },
+      "category": "昆虫",
+      "clarity": "High: a familiar, often colorful plant part.",
+      "concreteness": "High: a visible object.",
+      "definition": "A flower is the part of a plant that produces seeds and often has petals.",
+      "dxy": 0.7272655963897705,
+      "eligible": false,
+      "excluded_reasons": [
+        "token_difference"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "High: widely recognized.",
+      "generation_rank": 13,
+      "id": "c07-05-y-13",
+      "name": "flower",
+      "pair_id": "c07-05-13",
+      "pos": "noun",
+      "rank": null,
+      "token_diff": 2,
+      "x_id": "c07-05",
+      "x_tokens": 3,
+      "y_tokens": 1
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Low: clearly refers to a plant part.",
+      "audit": {
+        "id": "c07-05-y-14",
+        "missing_aliases": [],
+        "reason": "A familiar noun with a clear, broadly accurate definition. It has the same part of speech as X and is neither a synonym nor a direct hypernym or hyponym of X.",
+        "verdict": "pass"
+      },
+      "category": "昆虫",
+      "clarity": "High: a familiar flat part of a plant.",
+      "concreteness": "High: a visible object.",
+      "definition": "A leaf is a flat plant part that usually gathers sunlight.",
+      "dxy": 0.766133189201355,
+      "eligible": false,
+      "excluded_reasons": [
+        "token_difference"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "High: widely recognized.",
+      "generation_rank": 14,
+      "id": "c07-05-y-14",
+      "name": "leaf",
+      "pair_id": "c07-05-14",
+      "pos": "noun",
+      "rank": null,
+      "token_diff": 2,
+      "x_id": "c07-05",
+      "x_tokens": 3,
+      "y_tokens": 1
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Low: clearly refers to a planted outdoor space.",
+      "audit": {
+        "id": "c07-05-y-15",
+        "missing_aliases": [],
+        "reason": "A familiar noun with a clear, accurate general definition. It has the same part of speech as X and is neither a synonym nor a direct hypernym or hyponym of X.",
+        "verdict": "pass"
+      },
+      "category": "昆虫",
+      "clarity": "High: a familiar place for growing plants.",
+      "concreteness": "High: a visible place.",
+      "definition": "A garden is a piece of land where plants are grown.",
+      "dxy": 0.8829656839370728,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": true,
+      "familiarity": "High: widely recognized.",
+      "generation_rank": 15,
+      "id": "c07-05-y-15",
+      "name": "garden",
+      "pair_id": "c07-05-15",
+      "pos": "noun",
+      "rank": 1,
+      "token_diff": 1,
+      "x_id": "c07-05",
+      "x_tokens": 3,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Low: clearly refers to the animal.",
+      "audit": {
+        "id": "c07-05-y-16",
+        "missing_aliases": [],
+        "reason": "A familiar noun with a clear, accurate general definition. It has the same part of speech as X and is neither a synonym nor a direct hypernym or hyponym of X.",
+        "verdict": "pass"
+      },
+      "category": "昆虫",
+      "clarity": "High: a familiar feathered animal.",
+      "concreteness": "High: a visible animal.",
+      "definition": "A bird is a warm-blooded animal with feathers, wings, and a beak.",
+      "dxy": 0.7740824222564697,
+      "eligible": false,
+      "excluded_reasons": [
+        "token_difference"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "High: widely recognized.",
+      "generation_rank": 16,
+      "id": "c07-05-y-16",
+      "name": "bird",
+      "pair_id": "c07-05-16",
+      "pos": "noun",
+      "rank": null,
+      "token_diff": 2,
+      "x_id": "c07-05",
+      "x_tokens": 3,
+      "y_tokens": 1
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Low: clearly refers to the amphibian.",
+      "audit": {
+        "id": "c07-05-y-17",
+        "missing_aliases": [],
+        "reason": "The familiar noun is clear, but defining frogs as smooth-skinned is inaccurate as a general definition: many frogs have rough or warty skin. It has the same part of speech as X and is neither a synonym nor a direct hypernym or hyponym of X.",
+        "verdict": "fail"
+      },
+      "category": "昆虫",
+      "clarity": "High: a recognizable jumping amphibian.",
+      "concreteness": "High: a visible animal.",
+      "definition": "A frog is a smooth-skinned amphibian with long hind legs for jumping.",
+      "dxy": 0.6165409088134766,
+      "eligible": false,
+      "excluded_reasons": [
+        "concept_audit_fail",
+        "token_difference"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "High: widely recognized.",
+      "generation_rank": 17,
+      "id": "c07-05-y-17",
+      "name": "frog",
+      "pair_id": "c07-05-17",
+      "pos": "noun",
+      "rank": null,
+      "token_diff": 2,
+      "x_id": "c07-05",
+      "x_tokens": 3,
+      "y_tokens": 1
+    },
+    {
+      "aliases": [
+        "spider's web",
+        "spiderweb"
+      ],
+      "ambiguity": "Medium: the word can also refer to the internet.",
+      "audit": {
+        "id": "c07-05-y-18",
+        "missing_aliases": [
+          "spiderweb",
+          "spider's web"
+        ],
+        "reason": "A familiar noun with a clear definition of a spider's web; the word has other senses, but the definition specifies this one. “Spiderweb” is a common alternate form. It has the same part of speech as X and is neither a synonym nor a direct hypernym or hyponym of X.",
+        "verdict": "pass"
+      },
+      "category": "昆虫",
+      "clarity": "High: a delicate thread structure.",
+      "concreteness": "High: a visible structure.",
+      "definition": "A web is a fine network of threads spun by a spider.",
+      "dxy": 0.6916791200637817,
+      "eligible": false,
+      "excluded_reasons": [
+        "token_difference"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "High: widely recognized.",
+      "generation_rank": 18,
+      "id": "c07-05-y-18",
+      "name": "web",
+      "pair_id": "c07-05-18",
+      "pos": "noun",
+      "rank": null,
+      "token_diff": 2,
+      "x_id": "c07-05",
+      "x_tokens": 3,
+      "y_tokens": 1
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Medium: the word can also refer to a company.",
+      "audit": {
+        "id": "c07-05-y-19",
+        "missing_aliases": [],
+        "reason": "A familiar noun with a clear, broadly accurate description of the common fruit; the company sense creates some ambiguity but does not obscure the definition. It has the same part of speech as X and is neither a synonym nor a direct hypernym or hyponym of X.",
+        "verdict": "pass"
+      },
+      "category": "昆虫",
+      "clarity": "High: a familiar edible fruit.",
+      "concreteness": "High: a tangible fruit.",
+      "definition": "An apple is a round fruit with firm flesh and a core of seeds.",
+      "dxy": 0.7431519627571106,
+      "eligible": false,
+      "excluded_reasons": [
+        "token_difference"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "High: widely recognized.",
+      "generation_rank": 19,
+      "id": "c07-05-y-19",
+      "name": "apple",
+      "pair_id": "c07-05-19",
+      "pos": "noun",
+      "rank": null,
+      "token_diff": 2,
+      "x_id": "c07-05",
+      "x_tokens": 3,
+      "y_tokens": 1
+    },
+    {
+      "aliases": [
+        "plaything"
+      ],
+      "ambiguity": "Low: clearly refers to a plaything.",
+      "audit": {
+        "id": "c07-05-y-20",
+        "missing_aliases": [
+          "plaything"
+        ],
+        "reason": "A familiar noun with a clear, accurate general definition, though it emphasizes the common child-directed sense. “Plaything” is an obvious alternate name. It has the same part of speech as X and is neither a synonym nor a direct hypernym or hyponym of X.",
+        "verdict": "pass"
+      },
+      "category": "昆虫",
+      "clarity": "High: a familiar object used for play.",
+      "concreteness": "High: a tangible object.",
+      "definition": "A toy is an object made for a child to play with.",
+      "dxy": 0.8301125764846802,
+      "eligible": false,
+      "excluded_reasons": [
+        "token_difference"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "High: widely recognized.",
+      "generation_rank": 20,
+      "id": "c07-05-y-20",
+      "name": "toy",
+      "pair_id": "c07-05-20",
+      "pos": "noun",
+      "rank": null,
+      "token_diff": 2,
+      "x_id": "c07-05",
+      "x_tokens": 3,
+      "y_tokens": 1
+    }
+  ]
+}
