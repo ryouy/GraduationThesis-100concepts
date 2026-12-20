@@ -17,6 +17,7 @@ import os
 import re
 import time
 import uuid
+from concurrent.futures import ThreadPoolExecutor, as_completed
 from datetime import datetime, timezone
 from difflib import SequenceMatcher
 from pathlib import Path
@@ -573,7 +574,7 @@ def run(*, github_token, api_key=None, state_dir,
         idle_confirmed=False, max_new_requests=24, pair_limit=None,
         model=MODEL_DEFAULT, recover_response_id=None,
         input_price_per_million=None, output_price_per_million=None,
-        max_run_usd=20.0, sync_every=12):
+        max_run_usd=20.0, sync_every=12, api_workers=20):
     """Local-authoritative append-only work, batched verified GitHub backups.
 
     A committed local intent is never resent automatically, even if GitHub was
@@ -582,6 +583,8 @@ def run(*, github_token, api_key=None, state_dir,
     """
     if type(max_new_requests) is not int or max_new_requests < 0:
         raise ValueError("MAX_NEW_REQUESTS must be >= 0 (0 means no request-count cap)")
+    if type(api_workers) is not int or not 1 <= api_workers <= 50:
+        raise ValueError("API_WORKERS must be 1..50")
     if type(sync_every) is not int or not 1 <= sync_every <= 40:
         raise ValueError("SYNC_EVERY must be 1..40")
     if not dry_run and not (allow_paid and other_writers_stopped):
@@ -641,95 +644,154 @@ def run(*, github_token, api_key=None, state_dir,
     synced_entries=0
     sync_files = sync_every * 2
 
+    # Different concept pairs are independent. Groups WITHIN the same pair
+    # remain ordered because validate_rows compares against preceding groups.
+    # Only the HTTP POST runs in worker threads. Journals, budget and GitHub
+    # writes stay on the caller thread (single writer).
+    states = [{"pair": pair, "groups": groups(pair["pair_id"]),
+               "index": 0, "previous": [], "blocked": False} for pair in pairs]
+    halted = False
+    outstanding_ceiling = 0.0
+
+    def consume(state, group, want, response, *, input_upper=0):
+        key = group["key"]
+        if response.get("metadata", {}).get("group") not in (None, key):
+            raise SafeStop("OpenAI応答metadataのgroup不一致: " + key)
+        record = consume_response(state["pair"], group, want, response, state["previous"])
+        local.save("results", key, stable_bytes(record))
+        if record["status"] == "quarantined":
+            state["blocked"] = True
+            blocked.append(key + " quarantined; 07/手動診断待ち")
+            return False
+        state["previous"].extend(record["rows"])
+        state["index"] += 1
+        print("locally saved", key, "%d/%d" % (len(state["previous"]), 140), flush=True)
+        return True
+
+    def sync_if_needed():
+        return sum((kind, key) not in local.synced
+                   for kind, key, _ in local.all_entries()) >= sync_files
+
     try:
-        for pair in pairs:
-            previous=[]
-            for group in groups(pair["pair_id"]):
-                key=group["key"]
-                question=prompt(pair,group)
-                fingerprint=sha256(question.encode("utf-8"))
-                want={"schema":VERSION,"pair_id":pair["pair_id"],
-                      "pair_sha256":sha256(stable_bytes(pair)),
-                      "group":group,"prompt":question,"prompt_sha256":fingerprint,
-                      "model":model,"reasoning_effort":REASONING,
-                      "max_output_tokens":4000,"source_sha256":SOURCE_SHA256}
-                expected=stable_bytes(want)
-                prior_intent=local.read("intents",key)
-                prior_result=local.read("results",key)
-                if prior_intent is not None and prior_intent != expected:
-                    raise SafeStop("固定06リクエストが既存intentと不一致: "+key)
-                if prior_result is not None:
-                    if prior_intent is None:
-                        raise SafeStop("06結果は存在するが送信intentがありません: "+key)
-                    record=json.loads(prior_result)
-                    if (record.get("schema")!=VERSION or
-                        record.get("group")!=group or
-                        record.get("prompt_sha256")!=fingerprint or
-                        record.get("source_sha256")!=SOURCE_SHA256):
-                        raise SafeStop("保存済み06チェックポイント契約不一致: "+key)
-                    usage=record.get("raw_response",{}).get("usage") or {}
-                    cost+=(usage.get("input_tokens",len(question.encode("utf-8"))+256)*
-                           input_price_per_million+
-                           usage.get("output_tokens",4000)*
-                           output_price_per_million)/1_000_000
-                    if record["status"]=="quarantined":
-                        quarantined+=1
-                        blocked.append(key+" quarantined")
-                        break
-                    if record["status"]!="generated" or len(record.get("rows",[]))!=group["count"]:
-                        raise SafeStop("保存済み06結果の文数不一致: "+key)
-                    previous.extend(record["rows"])
-                    completed+=1
-                    continue
+        with ThreadPoolExecutor(max_workers=api_workers) as pool:
+            while True:
+                tasks = []
+                progressed = False
+                reservations = 0.0
+                for state in states:
+                    if state["blocked"] or state["index"] >= len(state["groups"]):
+                        continue
+                    pair = state["pair"]
+                    group = state["groups"][state["index"]]
+                    key = group["key"]
+                    question = prompt(pair, group)
+                    fingerprint = sha256(question.encode("utf-8"))
+                    want = {"schema": VERSION, "pair_id": pair["pair_id"],
+                            "pair_sha256": sha256(stable_bytes(pair)),
+                            "group": group, "prompt": question, "prompt_sha256": fingerprint,
+                            "model": model, "reasoning_effort": REASONING,
+                            "max_output_tokens": 4000, "source_sha256": SOURCE_SHA256}
+                    expected = stable_bytes(want)
+                    prior_intent = local.read("intents", key)
+                    prior_result = local.read("results", key)
+                    if prior_intent is not None and prior_intent != expected:
+                        raise SafeStop("固定06リクエストが既存intentと不一致: " + key)
+                    if prior_result is not None:
+                        if prior_intent is None:
+                            raise SafeStop("06結果は存在するが送信intentがありません: " + key)
+                        record = json.loads(prior_result)
+                        if (record.get("schema") != VERSION or record.get("group") != group or
+                            record.get("prompt_sha256") != fingerprint or
+                            record.get("source_sha256") != SOURCE_SHA256):
+                            raise SafeStop("保存済み06チェックポイント契約不一致: " + key)
+                        usage = record.get("raw_response", {}).get("usage") or {}
+                        cost += (usage.get("input_tokens", len(question.encode("utf-8")) + 256)
+                                 * input_price_per_million +
+                                 usage.get("output_tokens", 4000) * output_price_per_million) / 1_000_000
+                        progressed = True
+                        if record["status"] == "quarantined":
+                            state["blocked"] = True
+                            blocked.append(key + " quarantined")
+                        elif record["status"] != "generated" or len(record.get("rows", [])) != group["count"]:
+                            raise SafeStop("保存済み06結果の文数不一致: " + key)
+                        else:
+                            state["previous"].extend(record["rows"])
+                            state["index"] += 1
+                            completed += 1
+                        continue
 
-                outbox=state_dir/"outbox"/(key+".json")
-                if prior_intent is not None:
-                    # Never submit again. Resolve from outbox or explicit Response ID.
-                    if outbox.exists():
-                        response=json.loads(outbox.read_text(encoding="utf-8"))
-                    elif recover_response_id:
-                        response=retrieve(api_key,recover_response_id)
-                        if response.get("metadata",{}).get("group") != key:
-                            raise SafeStop("回収Responseのgroup ID不一致: "+key)
-                        atomic_write(outbox,stable_bytes(response))
-                    else:
-                        blocked.append(key+" intent without response: manual recovery required")
-                        break
-                else:
-                    if max_new_requests and sent>=max_new_requests:
-                        break
-                    input_upper=len(question.encode("utf-8"))+256
-                    reserved=(input_upper*input_price_per_million+
-                              4000*output_price_per_million)/1_000_000
-                    if cost+reserved>max_run_usd:
-                        raise SafeStop("06の費用予約上限超過。既存費用と単価を再確認")
-                    # Local intent fsync MUST precede any billable network POST.
-                    local.save("intents",key,expected)
-                    response=send_once(api_key,want,model=model)
-                    atomic_write(outbox,stable_bytes(response))
-                    sent+=1
-                    usage=response.get("usage") or {}
-                    cost+=(usage.get("input_tokens",input_upper)*input_price_per_million+
-                           usage.get("output_tokens",4000)*output_price_per_million)/1_000_000
+                    outbox = state_dir / "outbox" / (key + ".json")
+                    if prior_intent is not None:
+                        if outbox.exists():
+                            response = json.loads(outbox.read_text(encoding="utf-8"))
+                        elif recover_response_id:
+                            response = retrieve(api_key, recover_response_id)
+                            if response.get("metadata", {}).get("group") != key:
+                                raise SafeStop("回収Responseのgroup ID不一致: " + key)
+                            atomic_write(outbox, stable_bytes(response))
+                        else:
+                            state["blocked"] = True
+                            blocked.append(key + " intent without response: manual recovery required")
+                            continue
+                        if consume(state, group, want, response):
+                            completed += 1
+                        progressed = True
+                        continue
 
-                if response.get("metadata",{}).get("group") not in (None,key):
-                    raise SafeStop("OpenAI応答metadataのgroup不一致: "+key)
-                record=consume_response(pair,group,want,response,previous)
-                local.save("results",key,stable_bytes(record))
-                if record["status"]=="quarantined":
-                    quarantined+=1
-                    blocked.append(key+" quarantined; 07/手動診断待ち")
+                    if halted or len(tasks) >= api_workers:
+                        continue
+                    if max_new_requests and sent + len(tasks) >= max_new_requests:
+                        halted = True
+                        continue
+                    input_upper = len(question.encode("utf-8")) + 256
+                    ceiling = (input_upper * input_price_per_million +
+                               4000 * output_price_per_million) / 1_000_000
+                    if cost + reservations + ceiling > max_run_usd:
+                        halted = True
+                        continue
+                    tasks.append((state, group, want, expected, outbox, input_upper, ceiling))
+                    reservations += ceiling
+
+                if tasks:
+                    # Persist each intent BEFORE launching any paid network call.
+                    for state, group, want, expected, outbox, input_upper, ceiling in tasks:
+                        local.save("intents", group["key"], expected)
+                    futures = {
+                        pool.submit(send_once, api_key, want, model=model):
+                            (state, group, want, outbox, input_upper)
+                        for state, group, want, expected, outbox, input_upper, ceiling in tasks
+                    }
+                    sent += len(tasks)
+                    errors = []
+                    for future in as_completed(futures):
+                        state, group, want, outbox, input_upper = futures[future]
+                        try:
+                            response = future.result()
+                            # The raw provider response is durable before validation.
+                            atomic_write(outbox, stable_bytes(response))
+                            usage = response.get("usage") or {}
+                            cost += (usage.get("input_tokens", input_upper) * input_price_per_million +
+                                     usage.get("output_tokens", 4000) * output_price_per_million) / 1_000_000
+                            if consume(state, group, want, response):
+                                completed += 1
+                        except Exception as exc:
+                            state["blocked"] = True
+                            errors.append(group["key"] + ": " + str(exc))
+                    if errors:
+                        blocked.extend(errors)
+                        halted = True
+                    progressed = True
+
+                if sync_if_needed():
+                    synced_entries += local.flush(gh, root, batch_files=sync_files)
+                    print("GitHub batched ZIP sync:", synced_entries, "journal entries")
+
+                if blocked or (halted and not tasks):
                     break
-                completed+=1
-                previous.extend(record["rows"])
-                print("locally saved",key,"%d/%d"%(len(previous),140),flush=True)
-                unsynced=sum((kind,key) not in local.synced
-                             for kind,key,_ in local.all_entries())
-                if unsynced>=sync_files:
-                    synced_entries+=local.flush(gh,root,batch_files=sync_files)
-                    print("GitHub batched ZIP sync:",synced_entries,"journal entries")
-            if (max_new_requests and sent>=max_new_requests) or blocked:
-                break
+                if all(st["index"] >= len(st["groups"]) for st in states):
+                    break
+                if not progressed:
+                    break
     finally:
         # Keep CSV and JSON on disk even when GitHub rate limits are exhausted.
         csv_count=local.export_csv()
