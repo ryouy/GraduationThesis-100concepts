@@ -1,0 +1,704 @@
+{
+  "models": {
+    "api": {
+      "model": "gpt-6-luna",
+      "reasoning_effort": "medium",
+      "temperature": null
+    },
+    "embedding": {
+      "id": "sentence-transformers/all-mpnet-base-v2",
+      "revision": "e8c3b32edf5434bc2275fc9bab85f82640a19130"
+    },
+    "models": {
+      "0.5B": {
+        "hidden_size": 896,
+        "id": "Qwen/Qwen2.5-0.5B-Instruct",
+        "layers": 24,
+        "revision": "7ae557604adf67be50417f59c2c2f167def9a775"
+      },
+      "1.5B": {
+        "id": "Qwen/Qwen2.5-1.5B-Instruct",
+        "revision": null
+      },
+      "3B": {
+        "id": "Qwen/Qwen2.5-3B-Instruct",
+        "revision": null
+      },
+      "7B": {
+        "id": "Qwen/Qwen2.5-7B-Instruct",
+        "revision": null
+      }
+    },
+    "primary": "0.5B"
+  },
+  "x": {
+    "aliases": [
+      "dwelling",
+      "home",
+      "residence"
+    ],
+    "ambiguity": "Low; usually a place of residence.",
+    "audit": {
+      "id": "c13-01",
+      "missing_aliases": [
+        "residence"
+      ],
+      "reason": "“House” is a familiar noun, and the definition is clear and accurate for the ordinary residential-building sense. X is null, so pairwise relation checks are not applicable.",
+      "verdict": "pass"
+    },
+    "category": "建築物",
+    "clarity": "Clear and widely understood.",
+    "concreteness": "Very concrete; a physical building.",
+    "definition": "A house is a building where people live.",
+    "excluded_reasons": [],
+    "familiarity": "Very familiar.",
+    "generation_rank": 1,
+    "id": "c13-01",
+    "name": "House",
+    "pos": "noun"
+  },
+  "y_candidates": [
+    {
+      "aliases": [
+        "apartment block",
+        "block of flats"
+      ],
+      "ambiguity": "Low; a building containing multiple apartments.",
+      "audit": {
+        "id": "c13-01-y-01",
+        "missing_aliases": [
+          "block of flats"
+        ],
+        "reason": "“Apartment building” is a familiar noun, and the definition clearly and accurately describes a building with separate residences for multiple households. It is distinct from a house and is not its synonym, alias, or direct hypernym or hyponym.",
+        "verdict": "pass"
+      },
+      "category": "建築物",
+      "clarity": "Clear and widely understood.",
+      "concreteness": "Very concrete; a physical building.",
+      "definition": "An apartment building is a building divided into separate homes for multiple households.",
+      "dxy": 0.31331586837768555,
+      "eligible": false,
+      "excluded_reasons": [
+        "token_difference"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "Very familiar.",
+      "generation_rank": 1,
+      "id": "c13-01-y-01",
+      "name": "Apartment building",
+      "pair_id": "c13-01-01",
+      "pos": "noun",
+      "rank": null,
+      "token_diff": 2,
+      "x_id": "c13-01",
+      "x_tokens": 1,
+      "y_tokens": 3
+    },
+    {
+      "aliases": [
+        "chamber"
+      ],
+      "ambiguity": "Low; usually an enclosed space in a building.",
+      "audit": {
+        "id": "c13-01-y-02",
+        "missing_aliases": [
+          "chamber"
+        ],
+        "reason": "“Room” is a very familiar noun, and the definition is clear and accurate for its usual sense. A room is not a house or a direct hypernym or hyponym of one.",
+        "verdict": "pass"
+      },
+      "category": "建築物",
+      "clarity": "Clear and widely understood.",
+      "concreteness": "Very concrete; a physical space.",
+      "definition": "A room is an enclosed space within a building.",
+      "dxy": 0.46342021226882935,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Very familiar.",
+      "generation_rank": 2,
+      "id": "c13-01-y-02",
+      "name": "Room",
+      "pair_id": "c13-01-02",
+      "pos": "noun",
+      "rank": 12,
+      "token_diff": 0,
+      "x_id": "c13-01",
+      "x_tokens": 1,
+      "y_tokens": 1
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Low; usually the covering at the top of a building.",
+      "audit": {
+        "id": "c13-01-y-03",
+        "missing_aliases": [],
+        "reason": "“Roof” is a very familiar noun, and the definition clearly and accurately describes the covering structure at the top of a building. It is not a synonym, alias, or direct hypernym or hyponym of “house.”",
+        "verdict": "pass"
+      },
+      "category": "建築物",
+      "clarity": "Clear and widely understood.",
+      "concreteness": "Very concrete; a physical structure.",
+      "definition": "A roof is the structure that covers the top of a building.",
+      "dxy": 0.48043346405029297,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Very familiar.",
+      "generation_rank": 3,
+      "id": "c13-01-y-03",
+      "name": "Roof",
+      "pair_id": "c13-01-03",
+      "pos": "noun",
+      "rank": 18,
+      "token_diff": 1,
+      "x_id": "c13-01",
+      "x_tokens": 1,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Low; usually a place where food is prepared.",
+      "audit": {
+        "id": "c13-01-y-04",
+        "missing_aliases": [],
+        "reason": "“Kitchen” is a very familiar noun, and the definition is clear and accurate. A kitchen is distinct from a house and is not its synonym, alias, or direct hypernym or hyponym.",
+        "verdict": "pass"
+      },
+      "category": "建築物",
+      "clarity": "Clear and widely understood.",
+      "concreteness": "Very concrete; a physical room or area.",
+      "definition": "A kitchen is a room or area used for preparing and cooking food.",
+      "dxy": 0.5185493230819702,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Very familiar.",
+      "generation_rank": 4,
+      "id": "c13-01-y-04",
+      "name": "Kitchen",
+      "pair_id": "c13-01-04",
+      "pos": "noun",
+      "rank": 11,
+      "token_diff": 0,
+      "x_id": "c13-01",
+      "x_tokens": 1,
+      "y_tokens": 1
+    },
+    {
+      "aliases": [
+        "sleeping room"
+      ],
+      "ambiguity": "Low; usually a room for sleeping.",
+      "audit": {
+        "id": "c13-01-y-05",
+        "missing_aliases": [
+          "sleeping room"
+        ],
+        "reason": "“Bedroom” is a very familiar noun, and the definition clearly and accurately describes a room mainly used for sleeping. It is not a synonym, alias, or direct hypernym or hyponym of “house.”",
+        "verdict": "pass"
+      },
+      "category": "建築物",
+      "clarity": "Clear and widely understood.",
+      "concreteness": "Very concrete; a physical room.",
+      "definition": "A bedroom is a room used mainly for sleeping.",
+      "dxy": 0.5375711917877197,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Very familiar.",
+      "generation_rank": 5,
+      "id": "c13-01-y-05",
+      "name": "Bedroom",
+      "pair_id": "c13-01-05",
+      "pos": "noun",
+      "rank": 15,
+      "token_diff": 1,
+      "x_id": "c13-01",
+      "x_tokens": 1,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Low; usually a place for keeping vehicles.",
+      "audit": {
+        "id": "c13-01-y-06",
+        "missing_aliases": [],
+        "reason": "“Garage” is a very familiar noun, and the definition accurately covers both a separate building and an enclosed space used to store vehicles. It is not a synonym, alias, or direct hypernym or hyponym of “house.”",
+        "verdict": "pass"
+      },
+      "category": "建築物",
+      "clarity": "Clear and widely understood.",
+      "concreteness": "Very concrete; a physical structure or space.",
+      "definition": "A garage is a building or enclosed space used for storing vehicles.",
+      "dxy": 0.6544691324234009,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Very familiar.",
+      "generation_rank": 6,
+      "id": "c13-01-y-06",
+      "name": "Garage",
+      "pair_id": "c13-01-06",
+      "pos": "noun",
+      "rank": 8,
+      "token_diff": 1,
+      "x_id": "c13-01",
+      "x_tokens": 1,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Low; usually an area cultivated with plants.",
+      "audit": {
+        "id": "c13-01-y-07",
+        "missing_aliases": [],
+        "reason": "“Garden” is a very familiar noun, and the definition clearly describes land where plants are grown. It is distinct from “house” and is not its synonym, alias, or direct hypernym or hyponym.",
+        "verdict": "pass"
+      },
+      "category": "建築物",
+      "clarity": "Clear and widely understood.",
+      "concreteness": "Very concrete; a physical outdoor space.",
+      "definition": "A garden is a piece of land where plants are grown.",
+      "dxy": 0.6809334754943848,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Very familiar.",
+      "generation_rank": 7,
+      "id": "c13-01-y-07",
+      "name": "Garden",
+      "pair_id": "c13-01-07",
+      "pos": "noun",
+      "rank": 7,
+      "token_diff": 1,
+      "x_id": "c13-01",
+      "x_tokens": 1,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [
+        "district",
+        "neighbourhood"
+      ],
+      "ambiguity": "Low; usually a local residential area.",
+      "audit": {
+        "id": "c13-01-y-08",
+        "missing_aliases": [
+          "district"
+        ],
+        "reason": "“Neighborhood” is a familiar noun, and the definition accurately describes an area within a town or city where people live. It is not a synonym, alias, or direct hypernym or hyponym of “house.”",
+        "verdict": "pass"
+      },
+      "category": "建築物",
+      "clarity": "Clear and widely understood.",
+      "concreteness": "Concrete; a recognizable geographic area.",
+      "definition": "A neighborhood is a district or area within a town or city where people live.",
+      "dxy": 0.559152364730835,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Very familiar.",
+      "generation_rank": 8,
+      "id": "c13-01-y-08",
+      "name": "Neighborhood",
+      "pair_id": "c13-01-08",
+      "pos": "noun",
+      "rank": 14,
+      "token_diff": 1,
+      "x_id": "c13-01",
+      "x_tokens": 1,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [
+        "landlady",
+        "lessor"
+      ],
+      "ambiguity": "Low; usually someone who rents out property.",
+      "audit": {
+        "id": "c13-01-y-09",
+        "missing_aliases": [
+          "lessor"
+        ],
+        "reason": "“Landlord” is a very familiar noun, and the definition clearly and accurately describes someone who rents out property they own. It is a person, not a synonym, alias, or direct hypernym or hyponym of “house.”",
+        "verdict": "pass"
+      },
+      "category": "建築物",
+      "clarity": "Clear and widely understood.",
+      "concreteness": "Very concrete; a person.",
+      "definition": "A landlord is a person who owns property and rents it to someone else.",
+      "dxy": 0.6026660203933716,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Very familiar.",
+      "generation_rank": 9,
+      "id": "c13-01-y-09",
+      "name": "Landlord",
+      "pair_id": "c13-01-09",
+      "pos": "noun",
+      "rank": 9,
+      "token_diff": 1,
+      "x_id": "c13-01",
+      "x_tokens": 1,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [
+        "lessee",
+        "renter"
+      ],
+      "ambiguity": "Low; usually a person renting a home or other property.",
+      "audit": {
+        "id": "c13-01-y-10",
+        "missing_aliases": [
+          "lessee"
+        ],
+        "reason": "“Tenant” is a very familiar noun, and the definition accurately describes a person who pays to use another person’s property. It is not a synonym, alias, or direct hypernym or hyponym of “house.”",
+        "verdict": "pass"
+      },
+      "category": "建築物",
+      "clarity": "Clear and widely understood.",
+      "concreteness": "Very concrete; a person.",
+      "definition": "A tenant is a person who pays to use property owned by someone else.",
+      "dxy": 0.5960257053375244,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Very familiar.",
+      "generation_rank": 10,
+      "id": "c13-01-y-10",
+      "name": "Tenant",
+      "pair_id": "c13-01-10",
+      "pos": "noun",
+      "rank": 10,
+      "token_diff": 0,
+      "x_id": "c13-01",
+      "x_tokens": 1,
+      "y_tokens": 1
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Moderate; the word can refer to different kinds of related groups.",
+      "audit": {
+        "id": "c13-01-y-11",
+        "missing_aliases": [],
+        "reason": "“Family” is a very familiar noun, and the definition is clear and accurate for a common sense, though it does not cover every broader use of the word. It is not a synonym, alias, or direct hypernym or hyponym of “house.”",
+        "verdict": "pass"
+      },
+      "category": "建築物",
+      "clarity": "Clear and widely understood.",
+      "concreteness": "Concrete; a group of people.",
+      "definition": "A family is a group of people related by birth, marriage, or adoption.",
+      "dxy": 0.6927117109298706,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": true,
+      "familiarity": "Very familiar.",
+      "generation_rank": 11,
+      "id": "c13-01-y-11",
+      "name": "Family",
+      "pair_id": "c13-01-11",
+      "pos": "noun",
+      "rank": 2,
+      "token_diff": 0,
+      "x_id": "c13-01",
+      "x_tokens": 1,
+      "y_tokens": 1
+    },
+    {
+      "aliases": [
+        "furnishings"
+      ],
+      "ambiguity": "Low; household or workplace furnishings.",
+      "audit": {
+        "id": "c13-01-y-12",
+        "missing_aliases": [
+          "furnishings"
+        ],
+        "reason": "“Furniture” is a very familiar noun, and the definition clearly and accurately describes movable equipment used in living or working spaces. It is not a synonym, alias, or direct hypernym or hyponym of “house.”",
+        "verdict": "pass"
+      },
+      "category": "建築物",
+      "clarity": "Clear and widely understood.",
+      "concreteness": "Very concrete; physical objects.",
+      "definition": "Furniture is movable equipment used to make a room suitable for living or working.",
+      "dxy": 0.5078981518745422,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Very familiar.",
+      "generation_rank": 12,
+      "id": "c13-01-y-12",
+      "name": "Furniture",
+      "pair_id": "c13-01-12",
+      "pos": "noun",
+      "rank": 16,
+      "token_diff": 1,
+      "x_id": "c13-01",
+      "x_tokens": 1,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [
+        "mailing address",
+        "street address"
+      ],
+      "ambiguity": "Moderate; it can also mean a formal speech or a way of speaking to someone.",
+      "audit": {
+        "id": "c13-01-y-13",
+        "missing_aliases": [
+          "mailing address"
+        ],
+        "reason": "“Address” is a very familiar noun, and the definition clearly and accurately describes the location-identifying sense. The word has other senses, but that does not make this definition inaccurate; it is not a synonym, alias, or direct hypernym or hyponym of “house.”",
+        "verdict": "pass"
+      },
+      "category": "建築物",
+      "clarity": "Clear in the location sense.",
+      "concreteness": "Somewhat abstract; it identifies a physical location.",
+      "definition": "An address is information that identifies the location of a place.",
+      "dxy": 0.6010136604309082,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Very familiar.",
+      "generation_rank": 13,
+      "id": "c13-01-y-13",
+      "name": "Address",
+      "pair_id": "c13-01-13",
+      "pos": "noun",
+      "rank": 6,
+      "token_diff": 0,
+      "x_id": "c13-01",
+      "x_tokens": 1,
+      "y_tokens": 1
+    },
+    {
+      "aliases": [
+        "home loan"
+      ],
+      "ambiguity": "Low; usually a loan secured against property.",
+      "audit": {
+        "id": "c13-01-y-14",
+        "missing_aliases": [
+          "home loan"
+        ],
+        "reason": "“Mortgage” is a very familiar noun, and the definition clearly and accurately describes a property-secured loan used to buy property. It is not a synonym, alias, or direct hypernym or hyponym of “house.”",
+        "verdict": "pass"
+      },
+      "category": "建築物",
+      "clarity": "Clear and widely understood.",
+      "concreteness": "Abstract; a financial agreement.",
+      "definition": "A mortgage is a loan used to buy property that is secured by that property.",
+      "dxy": 0.5791813135147095,
+      "eligible": false,
+      "excluded_reasons": [
+        "token_difference"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "Very familiar.",
+      "generation_rank": 14,
+      "id": "c13-01-y-14",
+      "name": "Mortgage",
+      "pair_id": "c13-01-14",
+      "pos": "noun",
+      "rank": null,
+      "token_diff": 2,
+      "x_id": "c13-01",
+      "x_tokens": 1,
+      "y_tokens": 3
+    },
+    {
+      "aliases": [
+        "rental payment"
+      ],
+      "ambiguity": "Moderate; it can also refer to the act of leasing property.",
+      "audit": {
+        "id": "c13-01-y-15",
+        "missing_aliases": [
+          "rental payment"
+        ],
+        "reason": "“Rent” is a very familiar noun, and the definition accurately describes money paid regularly to use another person’s property. The word has other senses, but the payment sense is clear and is not a synonym, alias, or direct hypernym or hyponym of “house.”",
+        "verdict": "pass"
+      },
+      "category": "建築物",
+      "clarity": "Clear in the payment sense.",
+      "concreteness": "Abstract; a recurring payment.",
+      "definition": "Rent is money paid regularly to use property owned by someone else.",
+      "dxy": 0.6344250440597534,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": true,
+      "familiarity": "Very familiar.",
+      "generation_rank": 15,
+      "id": "c13-01-y-15",
+      "name": "Rent",
+      "pair_id": "c13-01-15",
+      "pos": "noun",
+      "rank": 5,
+      "token_diff": 0,
+      "x_id": "c13-01",
+      "x_tokens": 1,
+      "y_tokens": 1
+    },
+    {
+      "aliases": [
+        "real property"
+      ],
+      "ambiguity": "Low; land and buildings considered as property.",
+      "audit": {
+        "id": "c13-01-y-16",
+        "missing_aliases": [],
+        "reason": "“Real estate” is a familiar noun, and the definition accurately describes land and permanent structures on it. The supplied alias already gives a common alternate name; the concept is not a synonym, alias, or direct hypernym or hyponym of “house.”",
+        "verdict": "pass"
+      },
+      "category": "建築物",
+      "clarity": "Clear and widely understood.",
+      "concreteness": "Concrete; land and physical structures.",
+      "definition": "Real estate is land and the permanent structures built on it.",
+      "dxy": 0.4999736547470093,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Very familiar.",
+      "generation_rank": 16,
+      "id": "c13-01-y-16",
+      "name": "Real estate",
+      "pair_id": "c13-01-16",
+      "pos": "noun",
+      "rank": 17,
+      "token_diff": 1,
+      "x_id": "c13-01",
+      "x_tokens": 1,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Low; usually a place offering paid temporary lodging.",
+      "audit": {
+        "id": "c13-01-y-17",
+        "missing_aliases": [],
+        "reason": "“Hotel” is a very familiar noun, and the definition clearly and accurately describes a business providing temporary guest accommodation. It is not a synonym, alias, or direct hypernym or hyponym of “house.”",
+        "verdict": "pass"
+      },
+      "category": "建築物",
+      "clarity": "Clear and widely understood.",
+      "concreteness": "Very concrete; a physical building and business.",
+      "definition": "A hotel is a business that provides rooms for guests to stay in temporarily.",
+      "dxy": 0.6491410732269287,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": true,
+      "familiarity": "Very familiar.",
+      "generation_rank": 17,
+      "id": "c13-01-y-17",
+      "name": "Hotel",
+      "pair_id": "c13-01-17",
+      "pos": "noun",
+      "rank": 3,
+      "token_diff": 0,
+      "x_id": "c13-01",
+      "x_tokens": 1,
+      "y_tokens": 1
+    },
+    {
+      "aliases": [
+        "educational institution"
+      ],
+      "ambiguity": "Moderate; it can refer to an institution or its building.",
+      "audit": {
+        "id": "c13-01-y-18",
+        "missing_aliases": [
+          "educational institution"
+        ],
+        "reason": "“School” is a very familiar noun, and the definition accurately describes the educational-institution sense. The word can also refer to a building, but the stated sense is clear and is not a synonym, alias, or direct hypernym or hyponym of “house.”",
+        "verdict": "pass"
+      },
+      "category": "建築物",
+      "clarity": "Clear and widely understood.",
+      "concreteness": "Concrete; an institution usually associated with a physical place.",
+      "definition": "A school is an institution where children or adults receive education.",
+      "dxy": 0.7158083319664001,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": true,
+      "familiarity": "Very familiar.",
+      "generation_rank": 18,
+      "id": "c13-01-y-18",
+      "name": "School",
+      "pair_id": "c13-01-18",
+      "pos": "noun",
+      "rank": 1,
+      "token_diff": 0,
+      "x_id": "c13-01",
+      "x_tokens": 1,
+      "y_tokens": 1
+    },
+    {
+      "aliases": [
+        "office block"
+      ],
+      "ambiguity": "Low; a building containing workplaces.",
+      "audit": {
+        "id": "c13-01-y-19",
+        "missing_aliases": [],
+        "reason": "“Office building” is a familiar noun, and the definition clearly and accurately describes a building mainly used for business and professional work. It is not a synonym, alias, or direct hypernym or hyponym of “house.”",
+        "verdict": "pass"
+      },
+      "category": "建築物",
+      "clarity": "Clear and widely understood.",
+      "concreteness": "Very concrete; a physical building.",
+      "definition": "An office building is a building used mainly for businesses and professional work.",
+      "dxy": 0.5667591691017151,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Very familiar.",
+      "generation_rank": 19,
+      "id": "c13-01-y-19",
+      "name": "Office building",
+      "pair_id": "c13-01-19",
+      "pos": "noun",
+      "rank": 13,
+      "token_diff": 1,
+      "x_id": "c13-01",
+      "x_tokens": 1,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [
+        "household move",
+        "relocation"
+      ],
+      "ambiguity": "Moderate; it can also mean physical motion generally.",
+      "audit": {
+        "id": "c13-01-y-20",
+        "missing_aliases": [
+          "household move"
+        ],
+        "reason": "“Moving” is a familiar noun in the relocation sense, and the definition clearly and accurately describes transferring belongings to a new place to live. It is not a synonym, alias, or direct hypernym or hyponym of “house.”",
+        "verdict": "pass"
+      },
+      "category": "建築物",
+      "clarity": "Clear in the relocation sense.",
+      "concreteness": "Somewhat concrete; an activity involving people and belongings.",
+      "definition": "Moving is the process of transferring a person's belongings to a different place to live.",
+      "dxy": 0.6451619863510132,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": true,
+      "familiarity": "Very familiar.",
+      "generation_rank": 20,
+      "id": "c13-01-y-20",
+      "name": "Moving",
+      "pair_id": "c13-01-20",
+      "pos": "noun",
+      "rank": 4,
+      "token_diff": 0,
+      "x_id": "c13-01",
+      "x_tokens": 1,
+      "y_tokens": 1
+    }
+  ]
+}

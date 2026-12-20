@@ -1,0 +1,721 @@
+{
+  "models": {
+    "api": {
+      "model": "gpt-6-luna",
+      "reasoning_effort": "medium",
+      "temperature": null
+    },
+    "embedding": {
+      "id": "sentence-transformers/all-mpnet-base-v2",
+      "revision": "e8c3b32edf5434bc2275fc9bab85f82640a19130"
+    },
+    "models": {
+      "0.5B": {
+        "hidden_size": 896,
+        "id": "Qwen/Qwen2.5-0.5B-Instruct",
+        "layers": 24,
+        "revision": "7ae557604adf67be50417f59c2c2f167def9a775"
+      },
+      "1.5B": {
+        "id": "Qwen/Qwen2.5-1.5B-Instruct",
+        "revision": null
+      },
+      "3B": {
+        "id": "Qwen/Qwen2.5-3B-Instruct",
+        "revision": null
+      },
+      "7B": {
+        "id": "Qwen/Qwen2.5-7B-Instruct",
+        "revision": null
+      }
+    },
+    "primary": "0.5B"
+  },
+  "x": {
+    "aliases": [
+      "apartment block",
+      "block of flats"
+    ],
+    "ambiguity": "Low; usually a multi-unit residence.",
+    "audit": {
+      "id": "c13-07",
+      "missing_aliases": [],
+      "reason": "“Apartment building” is a familiar noun phrase, and the definition is clear and accurate. X is null, so pairwise relation checks are not applicable.",
+      "verdict": "pass"
+    },
+    "category": "建築物",
+    "clarity": "Clear and easy to understand.",
+    "concreteness": "Very concrete; a physical building.",
+    "definition": "An apartment building is a building divided into separate homes for several households.",
+    "excluded_reasons": [],
+    "familiarity": "Familiar to most people.",
+    "generation_rank": 7,
+    "id": "c13-07",
+    "name": "Apartment Building",
+    "pos": "noun"
+  },
+  "y_candidates": [
+    {
+      "aliases": [
+        "detached home",
+        "single-detached house",
+        "single-family house",
+        "standalone house"
+      ],
+      "ambiguity": "Low; a house separated from neighboring buildings.",
+      "audit": {
+        "id": "c13-07-y-01",
+        "missing_aliases": [
+          "detached home",
+          "single-detached house"
+        ],
+        "reason": "“Detached house” is a familiar noun phrase, and the definition is clear and accurate. It is distinct from an apartment building and is not its direct synonym, alias, hypernym, or hyponym.",
+        "verdict": "pass"
+      },
+      "category": "建築物",
+      "clarity": "Clear and easy to understand.",
+      "concreteness": "Very concrete; a physical home.",
+      "definition": "A detached house is a home that stands separately from other buildings.",
+      "dxy": 0.4243285655975342,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Familiar to most people.",
+      "generation_rank": 1,
+      "id": "c13-07-y-01",
+      "name": "Detached House",
+      "pair_id": "c13-07-01",
+      "pos": "noun",
+      "rank": 6,
+      "token_diff": 0,
+      "x_id": "c13-07",
+      "x_tokens": 3,
+      "y_tokens": 3
+    },
+    {
+      "aliases": [
+        "row house",
+        "terraced house",
+        "town home"
+      ],
+      "ambiguity": "Low; a home attached to neighboring homes.",
+      "audit": {
+        "id": "c13-07-y-02",
+        "missing_aliases": [
+          "town home",
+          "terraced house"
+        ],
+        "reason": "“Townhouse” is a familiar noun, and the definition clearly describes a common attached-home type. It is distinct from an apartment building and is not its direct synonym, alias, hypernym, or hyponym.",
+        "verdict": "pass"
+      },
+      "category": "建築物",
+      "clarity": "Clear and easy to understand.",
+      "concreteness": "Very concrete; a physical home.",
+      "definition": "A townhouse is a narrow home that shares one or more walls with neighboring homes.",
+      "dxy": 0.4389907121658325,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Familiar to many people.",
+      "generation_rank": 2,
+      "id": "c13-07-y-02",
+      "name": "Townhouse",
+      "pair_id": "c13-07-02",
+      "pos": "noun",
+      "rank": 9,
+      "token_diff": 1,
+      "x_id": "c13-07",
+      "x_tokens": 3,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [
+        "dorm",
+        "residence hall",
+        "student residence"
+      ],
+      "ambiguity": "Low; a student residence.",
+      "audit": {
+        "id": "c13-07-y-03",
+        "missing_aliases": [
+          "student residence"
+        ],
+        "reason": "“Dormitory” is a familiar noun, and the definition is clear and accurate. It is a distinct type of residence, not a direct synonym, alias, hypernym, or hyponym of apartment building.",
+        "verdict": "pass"
+      },
+      "category": "建築物",
+      "clarity": "Clear and easy to understand.",
+      "concreteness": "Very concrete; a physical building.",
+      "definition": "A dormitory is a building where students live while attending school or college.",
+      "dxy": 0.5097719430923462,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": true,
+      "familiarity": "Familiar to many people.",
+      "generation_rank": 3,
+      "id": "c13-07-y-03",
+      "name": "Dormitory",
+      "pair_id": "c13-07-03",
+      "pos": "noun",
+      "rank": 5,
+      "token_diff": 0,
+      "x_id": "c13-07",
+      "x_tokens": 3,
+      "y_tokens": 3
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Low; a place offering temporary lodging.",
+      "audit": {
+        "id": "c13-07-y-04",
+        "missing_aliases": [],
+        "reason": "“Hotel” is a familiar noun, and the definition clearly describes temporary guest lodging. It is distinct from an apartment building and has no direct synonym, alias, hypernym, or hyponym relation to it.",
+        "verdict": "pass"
+      },
+      "category": "建築物",
+      "clarity": "Clear and easy to understand.",
+      "concreteness": "Very concrete; a physical building.",
+      "definition": "A hotel is a building that provides rooms for guests to stay in temporarily.",
+      "dxy": 0.5120871663093567,
+      "eligible": false,
+      "excluded_reasons": [
+        "token_difference"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "Familiar to most people.",
+      "generation_rank": 4,
+      "id": "c13-07-y-04",
+      "name": "Hotel",
+      "pair_id": "c13-07-04",
+      "pos": "noun",
+      "rank": null,
+      "token_diff": 2,
+      "x_id": "c13-07",
+      "x_tokens": 3,
+      "y_tokens": 1
+    },
+    {
+      "aliases": [
+        "office block"
+      ],
+      "ambiguity": "Low; a building used mainly for office work.",
+      "audit": {
+        "id": "c13-07-y-05",
+        "missing_aliases": [],
+        "reason": "“Office building” is a familiar noun phrase, and the definition is clear and accurate. It is distinct from an apartment building and has no direct synonym, alias, hypernym, or hyponym relation to it.",
+        "verdict": "pass"
+      },
+      "category": "建築物",
+      "clarity": "Clear and easy to understand.",
+      "concreteness": "Very concrete; a physical building.",
+      "definition": "An office building is a building where people work in offices.",
+      "dxy": 0.5395708680152893,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Familiar to most people.",
+      "generation_rank": 5,
+      "id": "c13-07-y-05",
+      "name": "Office Building",
+      "pair_id": "c13-07-05",
+      "pos": "noun",
+      "rank": 8,
+      "token_diff": 1,
+      "x_id": "c13-07",
+      "x_tokens": 3,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [
+        "mall",
+        "shopping center",
+        "shopping centre"
+      ],
+      "ambiguity": "Low; a place with many shops.",
+      "audit": {
+        "id": "c13-07-y-06",
+        "missing_aliases": [
+          "shopping centre"
+        ],
+        "reason": "“Shopping mall” is a familiar noun phrase, and the definition is clear and accurate. It is distinct from an apartment building and has no direct synonym, alias, hypernym, or hyponym relation to it.",
+        "verdict": "pass"
+      },
+      "category": "建築物",
+      "clarity": "Clear and easy to understand.",
+      "concreteness": "Very concrete; a physical place.",
+      "definition": "A shopping mall is a large building or group of buildings containing many shops.",
+      "dxy": 0.6776559948921204,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": true,
+      "familiarity": "Familiar to most people.",
+      "generation_rank": 6,
+      "id": "c13-07-y-06",
+      "name": "Shopping Mall",
+      "pair_id": "c13-07-06",
+      "pos": "noun",
+      "rank": 3,
+      "token_diff": 1,
+      "x_id": "c13-07",
+      "x_tokens": 3,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Low; a medical care facility.",
+      "audit": {
+        "id": "c13-07-y-07",
+        "missing_aliases": [],
+        "reason": "“Hospital” is a familiar noun, and the definition clearly describes a place providing medical care. It is distinct from an apartment building and has no direct synonym, alias, hypernym, or hyponym relation to it.",
+        "verdict": "pass"
+      },
+      "category": "建築物",
+      "clarity": "Clear and easy to understand.",
+      "concreteness": "Very concrete; a physical place.",
+      "definition": "A hospital is a place where sick or injured people receive medical care.",
+      "dxy": 0.7699698209762573,
+      "eligible": false,
+      "excluded_reasons": [
+        "token_difference"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "Familiar to most people.",
+      "generation_rank": 7,
+      "id": "c13-07-y-07",
+      "name": "Hospital",
+      "pair_id": "c13-07-07",
+      "pos": "noun",
+      "rank": null,
+      "token_diff": 2,
+      "x_id": "c13-07",
+      "x_tokens": 3,
+      "y_tokens": 1
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Medium; can refer to an institution or its buildings.",
+      "audit": {
+        "id": "c13-07-y-08",
+        "missing_aliases": [],
+        "reason": "“School” is a familiar noun, and the definition is clear and broadly accurate. The word can refer to an institution as well as a place, but that ambiguity does not make the definition misleading. It is distinct from an apartment building.",
+        "verdict": "pass"
+      },
+      "category": "建築物",
+      "clarity": "Clear and easy to understand.",
+      "concreteness": "Concrete; often refers to a physical place.",
+      "definition": "A school is a place where children or adults go to learn.",
+      "dxy": 0.7971487045288086,
+      "eligible": false,
+      "excluded_reasons": [
+        "token_difference"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "Familiar to most people.",
+      "generation_rank": 8,
+      "id": "c13-07-y-08",
+      "name": "School",
+      "pair_id": "c13-07-08",
+      "pos": "noun",
+      "rank": null,
+      "token_diff": 2,
+      "x_id": "c13-07",
+      "x_tokens": 3,
+      "y_tokens": 1
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Low; a place providing books and other materials.",
+      "audit": {
+        "id": "c13-07-y-09",
+        "missing_aliases": [],
+        "reason": "“Library” is a familiar noun, and the definition is clear and accurate. It is distinct from an apartment building and has no direct synonym, alias, hypernym, or hyponym relation to it.",
+        "verdict": "pass"
+      },
+      "category": "建築物",
+      "clarity": "Clear and easy to understand.",
+      "concreteness": "Concrete; often refers to a physical place.",
+      "definition": "A library is a place where people can read, borrow, or use books and other materials.",
+      "dxy": 0.8222490549087524,
+      "eligible": false,
+      "excluded_reasons": [
+        "token_difference"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "Familiar to most people.",
+      "generation_rank": 9,
+      "id": "c13-07-y-09",
+      "name": "Library",
+      "pair_id": "c13-07-09",
+      "pos": "noun",
+      "rank": null,
+      "token_diff": 2,
+      "x_id": "c13-07",
+      "x_tokens": 3,
+      "y_tokens": 1
+    },
+    {
+      "aliases": [
+        "car park",
+        "parking deck",
+        "parking structure"
+      ],
+      "ambiguity": "Low; a multilevel place for parking vehicles.",
+      "audit": {
+        "id": "c13-07-y-10",
+        "missing_aliases": [
+          "parking deck"
+        ],
+        "reason": "“Parking garage” is a familiar noun phrase, but the definition overstates that it must have multiple levels; parking garages can be single-level. “Car park” is also broader and does not necessarily mean a garage. The concept is distinct from an apartment building.",
+        "verdict": "fail"
+      },
+      "category": "建築物",
+      "clarity": "Clear and easy to understand.",
+      "concreteness": "Very concrete; a physical structure.",
+      "definition": "A parking garage is a building where vehicles can be parked on multiple levels.",
+      "dxy": 0.6634339094161987,
+      "eligible": false,
+      "excluded_reasons": [
+        "concept_audit_fail"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "Familiar to many people.",
+      "generation_rank": 10,
+      "id": "c13-07-y-10",
+      "name": "Parking Garage",
+      "pair_id": "c13-07-10",
+      "pos": "noun",
+      "rank": null,
+      "token_diff": 1,
+      "x_id": "c13-07",
+      "x_tokens": 3,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [
+        "storehouse"
+      ],
+      "ambiguity": "Low; a building used for storage.",
+      "audit": {
+        "id": "c13-07-y-11",
+        "missing_aliases": [
+          "storehouse"
+        ],
+        "reason": "“Warehouse” is a familiar noun, and the definition is clear and accurate. It is distinct from an apartment building and has no direct synonym, alias, hypernym, or hyponym relation to it.",
+        "verdict": "pass"
+      },
+      "category": "建築物",
+      "clarity": "Clear and easy to understand.",
+      "concreteness": "Very concrete; a physical building.",
+      "definition": "A warehouse is a large building used for storing goods.",
+      "dxy": 0.6490335464477539,
+      "eligible": false,
+      "excluded_reasons": [
+        "token_difference"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "Familiar to most people.",
+      "generation_rank": 11,
+      "id": "c13-07-y-11",
+      "name": "Warehouse",
+      "pair_id": "c13-07-11",
+      "pos": "noun",
+      "rank": null,
+      "token_diff": 2,
+      "x_id": "c13-07",
+      "x_tokens": 3,
+      "y_tokens": 1
+    },
+    {
+      "aliases": [
+        "manufacturing plant",
+        "plant"
+      ],
+      "ambiguity": "Low; a place where goods are produced.",
+      "audit": {
+        "id": "c13-07-y-12",
+        "missing_aliases": [
+          "plant"
+        ],
+        "reason": "“Factory” is a familiar noun, and the definition is clear and accurate, including factories made up of multiple buildings. It is distinct from an apartment building.",
+        "verdict": "pass"
+      },
+      "category": "建築物",
+      "clarity": "Clear and easy to understand.",
+      "concreteness": "Very concrete; a physical place.",
+      "definition": "A factory is a building or group of buildings where goods are made.",
+      "dxy": 0.6656206846237183,
+      "eligible": false,
+      "excluded_reasons": [
+        "token_difference"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "Familiar to most people.",
+      "generation_rank": 12,
+      "id": "c13-07-y-12",
+      "name": "Factory",
+      "pair_id": "c13-07-12",
+      "pos": "noun",
+      "rank": null,
+      "token_diff": 2,
+      "x_id": "c13-07",
+      "x_tokens": 3,
+      "y_tokens": 1
+    },
+    {
+      "aliases": [
+        "railroad station",
+        "railway station"
+      ],
+      "ambiguity": "Low; a stopping place for passenger trains.",
+      "audit": {
+        "id": "c13-07-y-13",
+        "missing_aliases": [],
+        "reason": "“Train station” is a familiar noun phrase, and the definition is clear and accurate. It is distinct from an apartment building and has no direct synonym, alias, hypernym, or hyponym relation to it.",
+        "verdict": "pass"
+      },
+      "category": "建築物",
+      "clarity": "Clear and easy to understand.",
+      "concreteness": "Very concrete; a physical place.",
+      "definition": "A train station is a place where trains stop to pick up and drop off passengers.",
+      "dxy": 0.806290328502655,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": true,
+      "familiarity": "Familiar to most people.",
+      "generation_rank": 13,
+      "id": "c13-07-y-13",
+      "name": "Train Station",
+      "pair_id": "c13-07-13",
+      "pos": "noun",
+      "rank": 1,
+      "token_diff": 1,
+      "x_id": "c13-07",
+      "x_tokens": 3,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [
+        "chapel",
+        "church building"
+      ],
+      "ambiguity": "Medium; can refer to a building or a religious group.",
+      "audit": {
+        "id": "c13-07-y-14",
+        "missing_aliases": [
+          "church building"
+        ],
+        "reason": "“Church” is a familiar noun, and the definition clearly describes a Christian place of worship. However, “chapel” is not generally an alias for “church”; it can be a distinct or subordinate kind of worship space. The concept is distinct from an apartment building.",
+        "verdict": "fail"
+      },
+      "category": "建築物",
+      "clarity": "Clear and easy to understand.",
+      "concreteness": "Concrete when referring to a building.",
+      "definition": "A church is a building where Christians gather for worship.",
+      "dxy": 0.7008873224258423,
+      "eligible": false,
+      "excluded_reasons": [
+        "concept_audit_fail",
+        "token_difference"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "Familiar to most people.",
+      "generation_rank": 14,
+      "id": "c13-07-y-14",
+      "name": "Church",
+      "pair_id": "c13-07-14",
+      "pos": "noun",
+      "rank": null,
+      "token_diff": 2,
+      "x_id": "c13-07",
+      "x_tokens": 3,
+      "y_tokens": 1
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Low; a structure that provides a crossing.",
+      "audit": {
+        "id": "c13-07-y-15",
+        "missing_aliases": [],
+        "reason": "“Bridge” is a familiar noun, and the definition is clear and accurate. It is distinct from an apartment building and has no direct synonym, alias, hypernym, or hyponym relation to it.",
+        "verdict": "pass"
+      },
+      "category": "建築物",
+      "clarity": "Clear and easy to understand.",
+      "concreteness": "Very concrete; a physical structure.",
+      "definition": "A bridge is a structure built over an obstacle so people or vehicles can cross.",
+      "dxy": 0.7760677337646484,
+      "eligible": false,
+      "excluded_reasons": [
+        "token_difference"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "Familiar to most people.",
+      "generation_rank": 15,
+      "id": "c13-07-y-15",
+      "name": "Bridge",
+      "pair_id": "c13-07-15",
+      "pos": "noun",
+      "rank": null,
+      "token_diff": 2,
+      "x_id": "c13-07",
+      "x_tokens": 3,
+      "y_tokens": 1
+    },
+    {
+      "aliases": [
+        "lift"
+      ],
+      "ambiguity": "Low; a machine for vertical transport.",
+      "audit": {
+        "id": "c13-07-y-16",
+        "missing_aliases": [],
+        "reason": "“Elevator” is a familiar noun, and the definition is clear and accurate. “Lift” is an established alternate name. It is distinct from an apartment building.",
+        "verdict": "pass"
+      },
+      "category": "建築物",
+      "clarity": "Clear and easy to understand.",
+      "concreteness": "Very concrete; a physical machine.",
+      "definition": "An elevator is a machine that carries people or goods between floors of a building.",
+      "dxy": 0.6932617425918579,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": true,
+      "familiarity": "Familiar to most people.",
+      "generation_rank": 16,
+      "id": "c13-07-y-16",
+      "name": "Elevator",
+      "pair_id": "c13-07-16",
+      "pos": "noun",
+      "rank": 2,
+      "token_diff": 1,
+      "x_id": "c13-07",
+      "x_tokens": 3,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Low; an outdoor platform attached to a building.",
+      "audit": {
+        "id": "c13-07-y-17",
+        "missing_aliases": [],
+        "reason": "“Balcony” is a familiar noun, and the definition is clear and accurate. It is a building feature, not an apartment building or its direct synonym, alias, hypernym, or hyponym.",
+        "verdict": "pass"
+      },
+      "category": "建築物",
+      "clarity": "Clear and easy to understand.",
+      "concreteness": "Very concrete; a physical structure.",
+      "definition": "A balcony is a platform that projects from an upper floor of a building.",
+      "dxy": 0.5759353041648865,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": true,
+      "familiarity": "Familiar to most people.",
+      "generation_rank": 17,
+      "id": "c13-07-y-17",
+      "name": "Balcony",
+      "pair_id": "c13-07-17",
+      "pos": "noun",
+      "rank": 4,
+      "token_diff": 0,
+      "x_id": "c13-07",
+      "x_tokens": 3,
+      "y_tokens": 3
+    },
+    {
+      "aliases": [
+        "lessee",
+        "renter"
+      ],
+      "ambiguity": "Low; a person renting property.",
+      "audit": {
+        "id": "c13-07-y-18",
+        "missing_aliases": [],
+        "reason": "“Tenant” is a familiar noun, and the definition is clear and broadly accurate. It names a person rather than a building, so it is distinct from apartment building.",
+        "verdict": "pass"
+      },
+      "category": "建築物",
+      "clarity": "Clear and easy to understand.",
+      "concreteness": "Concrete; a person.",
+      "definition": "A tenant is a person who pays to live in or use property owned by someone else.",
+      "dxy": 0.5039792060852051,
+      "eligible": false,
+      "excluded_reasons": [
+        "token_difference"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "Familiar to most people.",
+      "generation_rank": 18,
+      "id": "c13-07-y-18",
+      "name": "Tenant",
+      "pair_id": "c13-07-18",
+      "pos": "noun",
+      "rank": null,
+      "token_diff": 2,
+      "x_id": "c13-07",
+      "x_tokens": 3,
+      "y_tokens": 1
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Medium; can also refer to the act of renting.",
+      "audit": {
+        "id": "c13-07-y-19",
+        "missing_aliases": [],
+        "reason": "“Rent” is a familiar noun, and the definition clearly describes a common sense of the word. It names a payment rather than a building and is distinct from apartment building.",
+        "verdict": "pass"
+      },
+      "category": "建築物",
+      "clarity": "Clear and easy to understand.",
+      "concreteness": "Abstract; a recurring payment.",
+      "definition": "Rent is money paid regularly for the use of property owned by someone else.",
+      "dxy": 0.5244472622871399,
+      "eligible": false,
+      "excluded_reasons": [
+        "token_difference"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "Familiar to most people.",
+      "generation_rank": 19,
+      "id": "c13-07-y-19",
+      "name": "Rent",
+      "pair_id": "c13-07-19",
+      "pos": "noun",
+      "rank": null,
+      "token_diff": 2,
+      "x_id": "c13-07",
+      "x_tokens": 3,
+      "y_tokens": 1
+    },
+    {
+      "aliases": [
+        "neighbourhood"
+      ],
+      "ambiguity": "Low; a local residential area.",
+      "audit": {
+        "id": "c13-07-y-20",
+        "missing_aliases": [],
+        "reason": "“Neighborhood” is a familiar noun, and the definition is clear and accurate. It names an area, not a building, and is distinct from apartment building.",
+        "verdict": "pass"
+      },
+      "category": "建築物",
+      "clarity": "Clear and easy to understand.",
+      "concreteness": "Somewhat concrete; a defined place.",
+      "definition": "A neighborhood is an area of a town or city where people live.",
+      "dxy": 0.5886300206184387,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Familiar to most people.",
+      "generation_rank": 20,
+      "id": "c13-07-y-20",
+      "name": "Neighborhood",
+      "pair_id": "c13-07-20",
+      "pos": "noun",
+      "rank": 7,
+      "token_diff": 1,
+      "x_id": "c13-07",
+      "x_tokens": 3,
+      "y_tokens": 2
+    }
+  ]
+}

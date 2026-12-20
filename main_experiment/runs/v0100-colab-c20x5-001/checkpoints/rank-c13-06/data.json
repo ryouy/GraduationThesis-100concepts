@@ -1,0 +1,687 @@
+{
+  "models": {
+    "api": {
+      "model": "gpt-6-luna",
+      "reasoning_effort": "medium",
+      "temperature": null
+    },
+    "embedding": {
+      "id": "sentence-transformers/all-mpnet-base-v2",
+      "revision": "e8c3b32edf5434bc2275fc9bab85f82640a19130"
+    },
+    "models": {
+      "0.5B": {
+        "hidden_size": 896,
+        "id": "Qwen/Qwen2.5-0.5B-Instruct",
+        "layers": 24,
+        "revision": "7ae557604adf67be50417f59c2c2f167def9a775"
+      },
+      "1.5B": {
+        "id": "Qwen/Qwen2.5-1.5B-Instruct",
+        "revision": null
+      },
+      "3B": {
+        "id": "Qwen/Qwen2.5-3B-Instruct",
+        "revision": null
+      },
+      "7B": {
+        "id": "Qwen/Qwen2.5-7B-Instruct",
+        "revision": null
+      }
+    },
+    "primary": "0.5B"
+  },
+  "x": {
+    "aliases": [
+      "church building"
+    ],
+    "ambiguity": "Low; usually a place of Christian worship.",
+    "audit": {
+      "id": "c13-06",
+      "missing_aliases": [],
+      "reason": "“Church” is a familiar noun, and the definition clearly describes the common Christian-worship building sense. X is null, so pairwise relation checks are not applicable.",
+      "verdict": "pass"
+    },
+    "category": "建築物",
+    "clarity": "Clear and widely understood.",
+    "concreteness": "Very concrete; a physical building.",
+    "definition": "A church is a building where Christians gather for worship.",
+    "excluded_reasons": [],
+    "familiarity": "Very familiar.",
+    "generation_rank": 6,
+    "id": "c13-06",
+    "name": "Church",
+    "pos": "noun"
+  },
+  "y_candidates": [
+    {
+      "aliases": [
+        "masjid"
+      ],
+      "ambiguity": "Low; commonly refers to a Muslim place of worship.",
+      "audit": {
+        "id": "c13-06-y-01",
+        "missing_aliases": [],
+        "reason": "“Mosque” is a familiar noun, and the definition clearly and accurately describes a Muslim place of prayer. It has the same part of speech as X and is neither a synonym, alias, nor direct hypernym or hyponym of X.",
+        "verdict": "pass"
+      },
+      "category": "建築物",
+      "clarity": "Clear and widely understood.",
+      "concreteness": "Very concrete; a physical building.",
+      "definition": "A mosque is a building where Muslims gather for prayer.",
+      "dxy": 0.45041555166244507,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Very familiar.",
+      "generation_rank": 1,
+      "id": "c13-06-y-01",
+      "name": "Mosque",
+      "pair_id": "c13-06-01",
+      "pos": "noun",
+      "rank": 17,
+      "token_diff": 1,
+      "x_id": "c13-06",
+      "x_tokens": 1,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [
+        "shul"
+      ],
+      "ambiguity": "Low; commonly refers to a Jewish place of worship.",
+      "audit": {
+        "id": "c13-06-y-02",
+        "missing_aliases": [],
+        "reason": "“Synagogue” is a familiar noun, and the definition accurately describes a Jewish place for worship and study. It has the same part of speech as X and is neither a synonym, alias, nor direct hypernym or hyponym of X.",
+        "verdict": "pass"
+      },
+      "category": "建築物",
+      "clarity": "Clear, though less common than some religious-building terms.",
+      "concreteness": "Very concrete; a physical building.",
+      "definition": "A synagogue is a building where Jewish people gather for worship and study.",
+      "dxy": 0.40950697660446167,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Familiar to most people.",
+      "generation_rank": 2,
+      "id": "c13-06-y-02",
+      "name": "Synagogue",
+      "pair_id": "c13-06-02",
+      "pos": "noun",
+      "rank": 18,
+      "token_diff": 1,
+      "x_id": "c13-06",
+      "x_tokens": 1,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Moderate; the word can refer to different religious traditions.",
+      "audit": {
+        "id": "c13-06-y-03",
+        "missing_aliases": [],
+        "reason": "“Temple” is a familiar noun, and the definition clearly gives a broad, accurate sense. The word is ambiguous across religious traditions, but the definition accommodates that breadth. It has the same part of speech as X and is neither a synonym, alias, nor direct hypernym or hyponym of X.",
+        "verdict": "pass"
+      },
+      "category": "建築物",
+      "clarity": "Clear in a religious context.",
+      "concreteness": "Very concrete; usually a physical building.",
+      "definition": "A temple is a building used for religious worship or ceremonies.",
+      "dxy": 0.45482897758483887,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Very familiar.",
+      "generation_rank": 3,
+      "id": "c13-06-y-03",
+      "name": "Temple",
+      "pair_id": "c13-06-03",
+      "pos": "noun",
+      "rank": 16,
+      "token_diff": 1,
+      "x_id": "c13-06",
+      "x_tokens": 1,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [
+        "monastic house"
+      ],
+      "ambiguity": "Low; usually refers to a religious community and its residence.",
+      "audit": {
+        "id": "c13-06-y-04",
+        "missing_aliases": [
+          "monastic house"
+        ],
+        "reason": "“Monastery” is a familiar noun, and the definition clearly describes a residence and workplace for a religious community. It has the same part of speech as X and is neither a synonym, alias, nor direct hypernym or hyponym of X.",
+        "verdict": "pass"
+      },
+      "category": "建築物",
+      "clarity": "Clear and widely understood.",
+      "concreteness": "Concrete; often a group of physical buildings.",
+      "definition": "A monastery is a residence where members of a religious community live and work.",
+      "dxy": 0.5178673267364502,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Familiar to most people.",
+      "generation_rank": 4,
+      "id": "c13-06-y-04",
+      "name": "Monastery",
+      "pair_id": "c13-06-04",
+      "pos": "noun",
+      "rank": 15,
+      "token_diff": 1,
+      "x_id": "c13-06",
+      "x_tokens": 1,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Low; commonly refers to an educational institution or its building.",
+      "audit": {
+        "id": "c13-06-y-05",
+        "missing_aliases": [],
+        "reason": "“School” is a very familiar noun, and the definition is clear and accurate for its common educational sense. It has the same part of speech as X and is neither a synonym, alias, nor direct hypernym or hyponym of X.",
+        "verdict": "pass"
+      },
+      "category": "建築物",
+      "clarity": "Clear and widely understood.",
+      "concreteness": "Concrete; often refers to a physical place.",
+      "definition": "A school is a place where students receive instruction.",
+      "dxy": 0.7500921487808228,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": true,
+      "familiarity": "Very familiar.",
+      "generation_rank": 5,
+      "id": "c13-06-y-05",
+      "name": "School",
+      "pair_id": "c13-06-05",
+      "pos": "noun",
+      "rank": 2,
+      "token_diff": 0,
+      "x_id": "c13-06",
+      "x_tokens": 1,
+      "y_tokens": 1
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Low; commonly refers to a public or institutional collection of materials.",
+      "audit": {
+        "id": "c13-06-y-06",
+        "missing_aliases": [],
+        "reason": "“Library” is a very familiar noun, and the definition clearly describes a place for accessing books and other materials. It has the same part of speech as X and is neither a synonym, alias, nor direct hypernym or hyponym of X.",
+        "verdict": "pass"
+      },
+      "category": "建築物",
+      "clarity": "Clear and widely understood.",
+      "concreteness": "Concrete; often a physical building.",
+      "definition": "A library is a place where people can read, borrow, or consult books and other materials.",
+      "dxy": 0.7454866170883179,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": true,
+      "familiarity": "Very familiar.",
+      "generation_rank": 6,
+      "id": "c13-06-y-06",
+      "name": "Library",
+      "pair_id": "c13-06-06",
+      "pos": "noun",
+      "rank": 3,
+      "token_diff": 0,
+      "x_id": "c13-06",
+      "x_tokens": 1,
+      "y_tokens": 1
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Low; usually refers to a place displaying collections.",
+      "audit": {
+        "id": "c13-06-y-07",
+        "missing_aliases": [],
+        "reason": "“Museum” is a very familiar noun, and the definition clearly describes a common function of museums. It has the same part of speech as X and is neither a synonym, alias, nor direct hypernym or hyponym of X.",
+        "verdict": "pass"
+      },
+      "category": "建築物",
+      "clarity": "Clear and widely understood.",
+      "concreteness": "Concrete; commonly a physical building.",
+      "definition": "A museum is a place where objects of historical, artistic, or scientific interest are displayed.",
+      "dxy": 0.7840141654014587,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Very familiar.",
+      "generation_rank": 7,
+      "id": "c13-06-y-07",
+      "name": "Museum",
+      "pair_id": "c13-06-07",
+      "pos": "noun",
+      "rank": 7,
+      "token_diff": 1,
+      "x_id": "c13-06",
+      "x_tokens": 1,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [
+        "theatre"
+      ],
+      "ambiguity": "Moderate; it can also mean the art of stage performance.",
+      "audit": {
+        "id": "c13-06-y-08",
+        "missing_aliases": [],
+        "reason": "“Theater” is a very familiar noun, and the definition accurately describes the performance-venue sense while acknowledging its other common sense. It has the same part of speech as X and is neither a synonym, alias, nor direct hypernym or hyponym of X.",
+        "verdict": "pass"
+      },
+      "category": "建築物",
+      "clarity": "Clear in the context of buildings and venues.",
+      "concreteness": "Concrete when referring to a venue.",
+      "definition": "A theater is a building or room where plays and other performances are presented.",
+      "dxy": 0.6536187529563904,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Very familiar.",
+      "generation_rank": 8,
+      "id": "c13-06-y-08",
+      "name": "Theater",
+      "pair_id": "c13-06-08",
+      "pos": "noun",
+      "rank": 12,
+      "token_diff": 1,
+      "x_id": "c13-06",
+      "x_tokens": 1,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Low; usually refers to a music performance venue.",
+      "audit": {
+        "id": "c13-06-y-09",
+        "missing_aliases": [],
+        "reason": "“Concert hall” is a familiar noun phrase, and the definition clearly and accurately describes a venue intended for musical performances. It has the same part of speech as X and is neither a synonym, alias, nor direct hypernym or hyponym of X.",
+        "verdict": "pass"
+      },
+      "category": "建築物",
+      "clarity": "Clear and widely understood.",
+      "concreteness": "Very concrete; a physical venue.",
+      "definition": "A concert hall is a venue designed for musical performances.",
+      "dxy": 0.6590222716331482,
+      "eligible": false,
+      "excluded_reasons": [
+        "token_difference"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "Familiar to most people.",
+      "generation_rank": 9,
+      "id": "c13-06-y-09",
+      "name": "Concert hall",
+      "pair_id": "c13-06-09",
+      "pos": "noun",
+      "rank": null,
+      "token_diff": 2,
+      "x_id": "c13-06",
+      "x_tokens": 1,
+      "y_tokens": 3
+    },
+    {
+      "aliases": [
+        "court house"
+      ],
+      "ambiguity": "Low; commonly refers to a court building.",
+      "audit": {
+        "id": "c13-06-y-10",
+        "missing_aliases": [
+          "court house"
+        ],
+        "reason": "“Courthouse” is a very familiar noun, and the definition clearly describes its common function. It has the same part of speech as X and is neither a synonym, alias, nor direct hypernym or hyponym of X.",
+        "verdict": "pass"
+      },
+      "category": "建築物",
+      "clarity": "Clear and widely understood.",
+      "concreteness": "Very concrete; a physical building.",
+      "definition": "A courthouse is a building where legal cases are heard and decided.",
+      "dxy": 0.6658815741539001,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Very familiar.",
+      "generation_rank": 10,
+      "id": "c13-06-y-10",
+      "name": "Courthouse",
+      "pair_id": "c13-06-10",
+      "pos": "noun",
+      "rank": 11,
+      "token_diff": 1,
+      "x_id": "c13-06",
+      "x_tokens": 1,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Low; commonly refers to a medical institution or its building.",
+      "audit": {
+        "id": "c13-06-y-11",
+        "missing_aliases": [],
+        "reason": "“Hospital” is a very familiar noun, and the definition clearly and accurately describes a place providing care to sick or injured people. It has the same part of speech as X and is neither a synonym, alias, nor direct hypernym or hyponym of X.",
+        "verdict": "pass"
+      },
+      "category": "建築物",
+      "clarity": "Clear and widely understood.",
+      "concreteness": "Concrete; usually a physical complex.",
+      "definition": "A hospital is a place where sick or injured people receive medical care.",
+      "dxy": 0.6579490900039673,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": true,
+      "familiarity": "Very familiar.",
+      "generation_rank": 11,
+      "id": "c13-06-y-11",
+      "name": "Hospital",
+      "pair_id": "c13-06-11",
+      "pos": "noun",
+      "rank": 4,
+      "token_diff": 0,
+      "x_id": "c13-06",
+      "x_tokens": 1,
+      "y_tokens": 1
+    },
+    {
+      "aliases": [
+        "firehouse"
+      ],
+      "ambiguity": "Low; commonly refers to a local base for firefighters.",
+      "audit": {
+        "id": "c13-06-y-12",
+        "missing_aliases": [
+          "firehouse"
+        ],
+        "reason": "“Fire station” is a very familiar noun phrase, and the definition clearly and accurately describes its purpose. It has the same part of speech as X and is neither a synonym, alias, nor direct hypernym or hyponym of X.",
+        "verdict": "pass"
+      },
+      "category": "建築物",
+      "clarity": "Clear and widely understood.",
+      "concreteness": "Very concrete; a physical building.",
+      "definition": "A fire station is a building where firefighters and their equipment are based.",
+      "dxy": 0.7149592638015747,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Very familiar.",
+      "generation_rank": 12,
+      "id": "c13-06-y-12",
+      "name": "Fire station",
+      "pair_id": "c13-06-12",
+      "pos": "noun",
+      "rank": 9,
+      "token_diff": 1,
+      "x_id": "c13-06",
+      "x_tokens": 1,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [
+        "city hall"
+      ],
+      "ambiguity": "Moderate; it can also refer to a public meeting.",
+      "audit": {
+        "id": "c13-06-y-13",
+        "missing_aliases": [
+          "city hall"
+        ],
+        "reason": "“Town hall” is a familiar noun phrase, and the definition clearly describes its local-government and public-meeting functions. Its other common sense is noted. It has the same part of speech as X and is neither a synonym, alias, nor direct hypernym or hyponym of X.",
+        "verdict": "pass"
+      },
+      "category": "建築物",
+      "clarity": "Clear in the context of civic buildings.",
+      "concreteness": "Concrete when referring to a building.",
+      "definition": "A town hall is a building used for local government offices and public meetings.",
+      "dxy": 0.5931279063224792,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Familiar to most people.",
+      "generation_rank": 13,
+      "id": "c13-06-y-13",
+      "name": "Town hall",
+      "pair_id": "c13-06-13",
+      "pos": "noun",
+      "rank": 14,
+      "token_diff": 1,
+      "x_id": "c13-06",
+      "x_tokens": 1,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Low; commonly refers to a postal service location.",
+      "audit": {
+        "id": "c13-06-y-14",
+        "missing_aliases": [],
+        "reason": "“Post office” is a very familiar noun phrase, and the definition clearly describes a place providing postal services. It has the same part of speech as X and is neither a synonym, alias, nor direct hypernym or hyponym of X.",
+        "verdict": "pass"
+      },
+      "category": "建築物",
+      "clarity": "Clear and widely understood.",
+      "concreteness": "Concrete; often a physical building.",
+      "definition": "A post office is a place where people send and receive mail and access postal services.",
+      "dxy": 0.815240740776062,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Very familiar.",
+      "generation_rank": 14,
+      "id": "c13-06-y-14",
+      "name": "Post office",
+      "pair_id": "c13-06-14",
+      "pos": "noun",
+      "rank": 6,
+      "token_diff": 1,
+      "x_id": "c13-06",
+      "x_tokens": 1,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [
+        "train station"
+      ],
+      "ambiguity": "Low; refers to a stop served by trains.",
+      "audit": {
+        "id": "c13-06-y-15",
+        "missing_aliases": [],
+        "reason": "“Railway station” is a very familiar noun phrase, and the definition clearly and accurately describes a passenger stop for trains. It has the same part of speech as X and is neither a synonym, alias, nor direct hypernym or hyponym of X.",
+        "verdict": "pass"
+      },
+      "category": "建築物",
+      "clarity": "Clear and widely understood.",
+      "concreteness": "Concrete; a physical transport facility.",
+      "definition": "A railway station is a place where passengers board and leave trains.",
+      "dxy": 0.7405065298080444,
+      "eligible": false,
+      "excluded_reasons": [
+        "token_difference"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "Very familiar.",
+      "generation_rank": 15,
+      "id": "c13-06-y-15",
+      "name": "Railway station",
+      "pair_id": "c13-06-15",
+      "pos": "noun",
+      "rank": null,
+      "token_diff": 2,
+      "x_id": "c13-06",
+      "x_tokens": 1,
+      "y_tokens": 3
+    },
+    {
+      "aliases": [
+        "air terminal"
+      ],
+      "ambiguity": "Low; commonly refers to a passenger building at an airport.",
+      "audit": {
+        "id": "c13-06-y-16",
+        "missing_aliases": [
+          "air terminal"
+        ],
+        "reason": "“Airport terminal” is a very familiar noun phrase, and the definition clearly describes a common passenger-terminal function. It has the same part of speech as X and is neither a synonym, alias, nor direct hypernym or hyponym of X.",
+        "verdict": "pass"
+      },
+      "category": "建築物",
+      "clarity": "Clear and widely understood.",
+      "concreteness": "Very concrete; a physical building.",
+      "definition": "An airport terminal is a building where air travelers check in and board flights.",
+      "dxy": 0.7576162219047546,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Very familiar.",
+      "generation_rank": 16,
+      "id": "c13-06-y-16",
+      "name": "Airport terminal",
+      "pair_id": "c13-06-16",
+      "pos": "noun",
+      "rank": 8,
+      "token_diff": 1,
+      "x_id": "c13-06",
+      "x_tokens": 1,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Low; usually refers to a large event venue.",
+      "audit": {
+        "id": "c13-06-y-17",
+        "missing_aliases": [],
+        "reason": "“Stadium” is a very familiar noun, and the definition clearly describes its common use as a large venue for sports and public gatherings. It has the same part of speech as X and is neither a synonym, alias, nor direct hypernym or hyponym of X.",
+        "verdict": "pass"
+      },
+      "category": "建築物",
+      "clarity": "Clear and widely understood.",
+      "concreteness": "Very concrete; a physical venue.",
+      "definition": "A stadium is a large venue where sporting events and other public gatherings take place.",
+      "dxy": 0.6457840204238892,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Very familiar.",
+      "generation_rank": 17,
+      "id": "c13-06-y-17",
+      "name": "Stadium",
+      "pair_id": "c13-06-17",
+      "pos": "noun",
+      "rank": 13,
+      "token_diff": 1,
+      "x_id": "c13-06",
+      "x_tokens": 1,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [
+        "manufacturing plant",
+        "plant"
+      ],
+      "ambiguity": "Low; commonly refers to a place of industrial production.",
+      "audit": {
+        "id": "c13-06-y-18",
+        "missing_aliases": [
+          "plant",
+          "manufacturing plant"
+        ],
+        "reason": "“Factory” is a very familiar noun, and the definition clearly describes a place where goods are made. It has the same part of speech as X and is neither a synonym, alias, nor direct hypernym or hyponym of X.",
+        "verdict": "pass"
+      },
+      "category": "建築物",
+      "clarity": "Clear and widely understood.",
+      "concreteness": "Very concrete; a physical industrial site.",
+      "definition": "A factory is a building or group of buildings where goods are made.",
+      "dxy": 0.817046046257019,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": true,
+      "familiarity": "Very familiar.",
+      "generation_rank": 18,
+      "id": "c13-06-y-18",
+      "name": "Factory",
+      "pair_id": "c13-06-18",
+      "pos": "noun",
+      "rank": 1,
+      "token_diff": 0,
+      "x_id": "c13-06",
+      "x_tokens": 1,
+      "y_tokens": 1
+    },
+    {
+      "aliases": [
+        "mall",
+        "shopping center",
+        "shopping centre"
+      ],
+      "ambiguity": "Low; commonly refers to a complex of retail stores.",
+      "audit": {
+        "id": "c13-06-y-19",
+        "missing_aliases": [
+          "mall",
+          "shopping centre"
+        ],
+        "reason": "“Shopping mall” is a very familiar noun phrase, and the definition clearly describes a retail complex. It has the same part of speech as X and is neither a synonym, alias, nor direct hypernym or hyponym of X.",
+        "verdict": "pass"
+      },
+      "category": "建築物",
+      "clarity": "Clear and widely understood.",
+      "concreteness": "Very concrete; a physical building or complex.",
+      "definition": "A shopping mall is a large building or complex containing many shops.",
+      "dxy": 0.7057337164878845,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Very familiar.",
+      "generation_rank": 19,
+      "id": "c13-06-y-19",
+      "name": "Shopping mall",
+      "pair_id": "c13-06-19",
+      "pos": "noun",
+      "rank": 10,
+      "token_diff": 1,
+      "x_id": "c13-06",
+      "x_tokens": 1,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [
+        "home"
+      ],
+      "ambiguity": "Low; commonly refers to a residential building.",
+      "audit": {
+        "id": "c13-06-y-20",
+        "missing_aliases": [
+          "home"
+        ],
+        "reason": "“House” is a very familiar noun, and the definition is clear and accurate for its common residential-building sense. It has the same part of speech as X and is neither a synonym, alias, nor direct hypernym or hyponym of X.",
+        "verdict": "pass"
+      },
+      "category": "建築物",
+      "clarity": "Clear and widely understood.",
+      "concreteness": "Very concrete; a physical building.",
+      "definition": "A house is a building where people live.",
+      "dxy": 0.6521373987197876,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": true,
+      "familiarity": "Very familiar.",
+      "generation_rank": 20,
+      "id": "c13-06-y-20",
+      "name": "House",
+      "pair_id": "c13-06-20",
+      "pos": "noun",
+      "rank": 5,
+      "token_diff": 0,
+      "x_id": "c13-06",
+      "x_tokens": 1,
+      "y_tokens": 1
+    }
+  ]
+}

@@ -1,0 +1,687 @@
+{
+  "models": {
+    "api": {
+      "model": "gpt-6-luna",
+      "reasoning_effort": "medium",
+      "temperature": null
+    },
+    "embedding": {
+      "id": "sentence-transformers/all-mpnet-base-v2",
+      "revision": "e8c3b32edf5434bc2275fc9bab85f82640a19130"
+    },
+    "models": {
+      "0.5B": {
+        "hidden_size": 896,
+        "id": "Qwen/Qwen2.5-0.5B-Instruct",
+        "layers": 24,
+        "revision": "7ae557604adf67be50417f59c2c2f167def9a775"
+      },
+      "1.5B": {
+        "id": "Qwen/Qwen2.5-1.5B-Instruct",
+        "revision": null
+      },
+      "3B": {
+        "id": "Qwen/Qwen2.5-3B-Instruct",
+        "revision": null
+      },
+      "7B": {
+        "id": "Qwen/Qwen2.5-7B-Instruct",
+        "revision": null
+      }
+    },
+    "primary": "0.5B"
+  },
+  "x": {
+    "aliases": [],
+    "ambiguity": "Low; usually means the paper-fastening tool.",
+    "audit": {
+      "id": "c12-10",
+      "missing_aliases": [],
+      "reason": "The definition accurately describes the familiar stationery tool. No obvious alternate name is missing.",
+      "verdict": "pass"
+    },
+    "category": "文房具",
+    "clarity": "Clear everyday meaning.",
+    "concreteness": "Highly tangible.",
+    "definition": "A stapler is a hand-operated tool that fastens sheets of paper with metal staples.",
+    "excluded_reasons": [],
+    "familiarity": "Very familiar.",
+    "generation_rank": 10,
+    "id": "c12-10",
+    "name": "stapler",
+    "pos": "noun"
+  },
+  "y_candidates": [
+    {
+      "aliases": [
+        "paperclip"
+      ],
+      "ambiguity": "Low; usually means the small wire fastener.",
+      "audit": {
+        "id": "c12-10-y-01",
+        "missing_aliases": [],
+        "reason": "A familiar, clearly defined paper fastener. It is a noun and is distinct from a stapler; the definition is accurate.",
+        "verdict": "pass"
+      },
+      "category": "文房具",
+      "clarity": "Clear everyday meaning.",
+      "concreteness": "Highly tangible.",
+      "definition": "A paper clip is a bent piece of wire used to hold sheets of paper together.",
+      "dxy": 0.44754964113235474,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Very familiar.",
+      "generation_rank": 1,
+      "id": "c12-10-y-01",
+      "name": "paper clip",
+      "pair_id": "c12-10-01",
+      "pos": "noun",
+      "rank": 14,
+      "token_diff": 1,
+      "x_id": "c12-10",
+      "x_tokens": 3,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [
+        "hole puncher",
+        "paper punch"
+      ],
+      "ambiguity": "Low; usually means a paper-punching tool.",
+      "audit": {
+        "id": "c12-10-y-02",
+        "missing_aliases": [],
+        "reason": "A familiar, clearly defined tool for making holes in paper. It is a noun and is distinct from a stapler; the definition is accurate.",
+        "verdict": "pass"
+      },
+      "category": "文房具",
+      "clarity": "Clear everyday meaning.",
+      "concreteness": "Highly tangible.",
+      "definition": "A hole punch is a hand-operated tool that makes holes in sheets of paper.",
+      "dxy": 0.5935696363449097,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Very familiar.",
+      "generation_rank": 2,
+      "id": "c12-10-y-02",
+      "name": "hole punch",
+      "pair_id": "c12-10-02",
+      "pos": "noun",
+      "rank": 10,
+      "token_diff": 1,
+      "x_id": "c12-10",
+      "x_tokens": 3,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [
+        "tape holder"
+      ],
+      "ambiguity": "Low; usually means a holder and cutter for tape.",
+      "audit": {
+        "id": "c12-10-y-03",
+        "missing_aliases": [
+          "tape holder"
+        ],
+        "reason": "A familiar, clearly defined device for holding and dispensing tape. It is a noun and is distinct from a stapler; the definition is accurate.",
+        "verdict": "pass"
+      },
+      "category": "文房具",
+      "clarity": "Clear everyday meaning.",
+      "concreteness": "Highly tangible.",
+      "definition": "A tape dispenser is a device that holds a roll of adhesive tape and helps cut off pieces.",
+      "dxy": 0.5005881190299988,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Very familiar.",
+      "generation_rank": 3,
+      "id": "c12-10-y-03",
+      "name": "tape dispenser",
+      "pair_id": "c12-10-03",
+      "pos": "noun",
+      "rank": 13,
+      "token_diff": 1,
+      "x_id": "c12-10",
+      "x_tokens": 3,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Low; usually means the familiar two-bladed cutting tool.",
+      "audit": {
+        "id": "c12-10-y-04",
+        "missing_aliases": [],
+        "reason": "A familiar cutting tool, accurately defined. The plural-form noun is the ordinary name for the tool and is distinct from a stapler.",
+        "verdict": "pass"
+      },
+      "category": "文房具",
+      "clarity": "Clear everyday meaning.",
+      "concreteness": "Highly tangible.",
+      "definition": "Scissors are a hand-operated tool with two blades used for cutting.",
+      "dxy": 0.5809188485145569,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Very familiar.",
+      "generation_rank": 4,
+      "id": "c12-10-y-04",
+      "name": "scissors",
+      "pair_id": "c12-10-04",
+      "pos": "noun",
+      "rank": 11,
+      "token_diff": 1,
+      "x_id": "c12-10",
+      "x_tokens": 3,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Low; usually means a solid glue applicator.",
+      "audit": {
+        "id": "c12-10-y-05",
+        "missing_aliases": [],
+        "reason": "A familiar solid adhesive applicator, accurately and clearly defined. It is a noun and is distinct from a stapler.",
+        "verdict": "pass"
+      },
+      "category": "文房具",
+      "clarity": "Clear everyday meaning.",
+      "concreteness": "Highly tangible.",
+      "definition": "A glue stick is a solid adhesive in a tube that can be spread by twisting it upward.",
+      "dxy": 0.647696852684021,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": true,
+      "familiarity": "Very familiar.",
+      "generation_rank": 5,
+      "id": "c12-10-y-05",
+      "name": "glue stick",
+      "pair_id": "c12-10-05",
+      "pos": "noun",
+      "rank": 1,
+      "token_diff": 0,
+      "x_id": "c12-10",
+      "x_tokens": 3,
+      "y_tokens": 3
+    },
+    {
+      "aliases": [
+        "lead pencil"
+      ],
+      "ambiguity": "Low; usually means a common graphite writing instrument.",
+      "audit": {
+        "id": "c12-10-y-06",
+        "missing_aliases": [
+          "lead pencil"
+        ],
+        "reason": "A familiar writing instrument, clearly and accurately defined. It is a noun and is distinct from a stapler.",
+        "verdict": "pass"
+      },
+      "category": "文房具",
+      "clarity": "Clear everyday meaning.",
+      "concreteness": "Highly tangible.",
+      "definition": "A pencil is a writing instrument with a graphite core that leaves marks on a surface.",
+      "dxy": 0.6496133804321289,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Very familiar.",
+      "generation_rank": 6,
+      "id": "c12-10-y-06",
+      "name": "pencil",
+      "pair_id": "c12-10-06",
+      "pos": "noun",
+      "rank": 6,
+      "token_diff": 1,
+      "x_id": "c12-10",
+      "x_tokens": 3,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [
+        "rule"
+      ],
+      "ambiguity": "Low; usually means a measuring tool.",
+      "audit": {
+        "id": "c12-10-y-07",
+        "missing_aliases": [
+          "rule"
+        ],
+        "reason": "A familiar measuring and drawing tool, accurately defined. It is a noun and is distinct from a stapler.",
+        "verdict": "pass"
+      },
+      "category": "文房具",
+      "clarity": "Clear everyday meaning.",
+      "concreteness": "Highly tangible.",
+      "definition": "A ruler is a straight, marked tool used to measure length or draw lines.",
+      "dxy": 0.6623369455337524,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": true,
+      "familiarity": "Very familiar.",
+      "generation_rank": 7,
+      "id": "c12-10-y-07",
+      "name": "ruler",
+      "pair_id": "c12-10-07",
+      "pos": "noun",
+      "rank": 5,
+      "token_diff": 1,
+      "x_id": "c12-10",
+      "x_tokens": 3,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Low; usually means a book of pages for notes.",
+      "audit": {
+        "id": "c12-10-y-08",
+        "missing_aliases": [],
+        "reason": "A familiar item for writing, clearly defined. It is a noun and is distinct from a stapler.",
+        "verdict": "pass"
+      },
+      "category": "文房具",
+      "clarity": "Clear everyday meaning.",
+      "concreteness": "Highly tangible.",
+      "definition": "A notebook is a set of blank or lined pages bound together for writing.",
+      "dxy": 0.5805842876434326,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Very familiar.",
+      "generation_rank": 8,
+      "id": "c12-10-y-08",
+      "name": "notebook",
+      "pair_id": "c12-10-08",
+      "pos": "noun",
+      "rank": 12,
+      "token_diff": 1,
+      "x_id": "c12-10",
+      "x_tokens": 3,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Low; usually means a paper mailing container.",
+      "audit": {
+        "id": "c12-10-y-09",
+        "missing_aliases": [],
+        "reason": "A familiar paper container, accurately and clearly defined. It is a noun and is distinct from a stapler.",
+        "verdict": "pass"
+      },
+      "category": "文房具",
+      "clarity": "Clear everyday meaning.",
+      "concreteness": "Highly tangible.",
+      "definition": "An envelope is a flat paper container used to enclose and send a letter or document.",
+      "dxy": 0.640923261642456,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Very familiar.",
+      "generation_rank": 9,
+      "id": "c12-10-y-09",
+      "name": "envelope",
+      "pair_id": "c12-10-09",
+      "pos": "noun",
+      "rank": 7,
+      "token_diff": 1,
+      "x_id": "c12-10",
+      "x_tokens": 3,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [
+        "binder",
+        "ring file"
+      ],
+      "ambiguity": "Low when specified as a ring binder.",
+      "audit": {
+        "id": "c12-10-y-10",
+        "missing_aliases": [
+          "ring file"
+        ],
+        "reason": "A familiar page-holding item, clearly and accurately defined. It is a noun and is distinct from a stapler.",
+        "verdict": "pass"
+      },
+      "category": "文房具",
+      "clarity": "Clear everyday meaning.",
+      "concreteness": "Highly tangible.",
+      "definition": "A ring binder is a cover with metal rings that hold punched pages together.",
+      "dxy": 0.6117808222770691,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Very familiar.",
+      "generation_rank": 10,
+      "id": "c12-10-y-10",
+      "name": "ring binder",
+      "pair_id": "c12-10-10",
+      "pos": "noun",
+      "rank": 8,
+      "token_diff": 1,
+      "x_id": "c12-10",
+      "x_tokens": 3,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [
+        "file folder"
+      ],
+      "ambiguity": "Low; usually means a paper document holder.",
+      "audit": {
+        "id": "c12-10-y-11",
+        "missing_aliases": [
+          "file folder"
+        ],
+        "reason": "A familiar paper organizer, clearly defined. The definition describes a common kind of folder; it is a noun and is distinct from a stapler.",
+        "verdict": "pass"
+      },
+      "category": "文房具",
+      "clarity": "Clear everyday meaning.",
+      "concreteness": "Highly tangible.",
+      "definition": "A folder is a folded cover used to store or organize sheets of paper.",
+      "dxy": 0.6148224472999573,
+      "eligible": false,
+      "excluded_reasons": [
+        "token_difference"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "Very familiar.",
+      "generation_rank": 11,
+      "id": "c12-10-y-11",
+      "name": "folder",
+      "pair_id": "c12-10-11",
+      "pos": "noun",
+      "rank": null,
+      "token_diff": 2,
+      "x_id": "c12-10",
+      "x_tokens": 3,
+      "y_tokens": 1
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Low; usually means a device for printing documents.",
+      "audit": {
+        "id": "c12-10-y-12",
+        "missing_aliases": [],
+        "reason": "A familiar machine for producing printed material, accurately defined. It is a noun and is distinct from a stapler.",
+        "verdict": "pass"
+      },
+      "category": "文房具",
+      "clarity": "Clear everyday meaning.",
+      "concreteness": "Highly tangible.",
+      "definition": "A printer is a machine that produces text or images on paper.",
+      "dxy": 0.565792441368103,
+      "eligible": false,
+      "excluded_reasons": [
+        "token_difference"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "Very familiar.",
+      "generation_rank": 12,
+      "id": "c12-10-y-12",
+      "name": "printer",
+      "pair_id": "c12-10-12",
+      "pos": "noun",
+      "rank": null,
+      "token_diff": 2,
+      "x_id": "c12-10",
+      "x_tokens": 3,
+      "y_tokens": 1
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Low; usually means a handheld or electronic computing device.",
+      "audit": {
+        "id": "c12-10-y-13",
+        "missing_aliases": [],
+        "reason": "A familiar device for mathematical operations, clearly and accurately defined. It is a noun and is distinct from a stapler.",
+        "verdict": "pass"
+      },
+      "category": "文房具",
+      "clarity": "Clear everyday meaning.",
+      "concreteness": "Highly tangible.",
+      "definition": "A calculator is a device used to perform mathematical operations.",
+      "dxy": 0.6629161238670349,
+      "eligible": false,
+      "excluded_reasons": [
+        "token_difference"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "Very familiar.",
+      "generation_rank": 13,
+      "id": "c12-10-y-13",
+      "name": "calculator",
+      "pair_id": "c12-10-13",
+      "pos": "noun",
+      "rank": null,
+      "token_diff": 2,
+      "x_id": "c12-10",
+      "x_tokens": 3,
+      "y_tokens": 1
+    },
+    {
+      "aliases": [
+        "shredder"
+      ],
+      "ambiguity": "Low; usually means a machine for destroying paper.",
+      "audit": {
+        "id": "c12-10-y-14",
+        "missing_aliases": [],
+        "reason": "A familiar paper-destroying machine, clearly and accurately defined. It is a noun and is distinct from a stapler.",
+        "verdict": "pass"
+      },
+      "category": "文房具",
+      "clarity": "Clear everyday meaning.",
+      "concreteness": "Highly tangible.",
+      "definition": "A paper shredder is a machine that cuts documents into narrow pieces.",
+      "dxy": 0.44267332553863525,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Familiar.",
+      "generation_rank": 14,
+      "id": "c12-10-y-14",
+      "name": "paper shredder",
+      "pair_id": "c12-10-14",
+      "pos": "noun",
+      "rank": 9,
+      "token_diff": 0,
+      "x_id": "c12-10",
+      "x_tokens": 3,
+      "y_tokens": 3
+    },
+    {
+      "aliases": [
+        "heavy-duty stapler"
+      ],
+      "ambiguity": "Low; usually means a manual fastening tool.",
+      "audit": {
+        "id": "c12-10-y-15",
+        "missing_aliases": [
+          "heavy-duty stapler"
+        ],
+        "reason": "The definition is clear and the term is a noun, but a staple gun is commonly a type of stapler (often called a heavy-duty stapler), making it a direct hyponym of X.",
+        "verdict": "fail"
+      },
+      "category": "文房具",
+      "clarity": "Clear everyday meaning.",
+      "concreteness": "Highly tangible.",
+      "definition": "A staple gun is a hand-operated tool that drives metal staples into materials.",
+      "dxy": 0.2059442400932312,
+      "eligible": false,
+      "excluded_reasons": [
+        "concept_audit_fail"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "Familiar.",
+      "generation_rank": 15,
+      "id": "c12-10-y-15",
+      "name": "staple gun",
+      "pair_id": "c12-10-15",
+      "pos": "noun",
+      "rank": null,
+      "token_diff": 1,
+      "x_id": "c12-10",
+      "x_tokens": 3,
+      "y_tokens": 4
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Low; usually means a work table.",
+      "audit": {
+        "id": "c12-10-y-16",
+        "missing_aliases": [],
+        "reason": "A familiar piece of furniture, accurately and clearly defined. It is a noun and is distinct from a stapler.",
+        "verdict": "pass"
+      },
+      "category": "文房具",
+      "clarity": "Clear everyday meaning.",
+      "concreteness": "Highly tangible.",
+      "definition": "A desk is a table with a flat surface used for working or writing.",
+      "dxy": 0.7002469897270203,
+      "eligible": false,
+      "excluded_reasons": [
+        "token_difference"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "Very familiar.",
+      "generation_rank": 16,
+      "id": "c12-10-y-16",
+      "name": "desk",
+      "pair_id": "c12-10-16",
+      "pos": "noun",
+      "rank": null,
+      "token_diff": 2,
+      "x_id": "c12-10",
+      "x_tokens": 3,
+      "y_tokens": 1
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Low; usually means a common striking tool.",
+      "audit": {
+        "id": "c12-10-y-17",
+        "missing_aliases": [],
+        "reason": "A familiar striking tool, accurately and clearly defined. It is a noun and is distinct from a stapler.",
+        "verdict": "pass"
+      },
+      "category": "文房具",
+      "clarity": "Clear everyday meaning.",
+      "concreteness": "Highly tangible.",
+      "definition": "A hammer is a hand tool with a heavy head used for striking objects.",
+      "dxy": 0.6980510354042053,
+      "eligible": false,
+      "excluded_reasons": [
+        "token_difference"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "Very familiar.",
+      "generation_rank": 17,
+      "id": "c12-10-y-17",
+      "name": "hammer",
+      "pair_id": "c12-10-17",
+      "pos": "noun",
+      "rank": null,
+      "token_diff": 2,
+      "x_id": "c12-10",
+      "x_tokens": 3,
+      "y_tokens": 1
+    },
+    {
+      "aliases": [
+        "torch"
+      ],
+      "ambiguity": "Low in American English; the word can mean a hand torch in other varieties.",
+      "audit": {
+        "id": "c12-10-y-18",
+        "missing_aliases": [],
+        "reason": "A familiar portable light, clearly defined. It is a noun and is distinct from a stapler; the regional alternative is already listed.",
+        "verdict": "pass"
+      },
+      "category": "文房具",
+      "clarity": "Clear everyday meaning.",
+      "concreteness": "Highly tangible.",
+      "definition": "A flashlight is a portable battery-powered light that can be directed by hand.",
+      "dxy": 0.7729383111000061,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": true,
+      "familiarity": "Very familiar.",
+      "generation_rank": 18,
+      "id": "c12-10-y-18",
+      "name": "flashlight",
+      "pair_id": "c12-10-18",
+      "pos": "noun",
+      "rank": 4,
+      "token_diff": 1,
+      "x_id": "c12-10",
+      "x_tokens": 3,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Low; usually means a handled drinking cup.",
+      "audit": {
+        "id": "c12-10-y-19",
+        "missing_aliases": [],
+        "reason": "A familiar drinking vessel, clearly and accurately defined. It is a noun and is distinct from a stapler.",
+        "verdict": "pass"
+      },
+      "category": "文房具",
+      "clarity": "Clear everyday meaning.",
+      "concreteness": "Highly tangible.",
+      "definition": "A mug is a sturdy cup with a handle used for drinking hot beverages.",
+      "dxy": 0.9412939548492432,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": true,
+      "familiarity": "Very familiar.",
+      "generation_rank": 19,
+      "id": "c12-10-y-19",
+      "name": "mug",
+      "pair_id": "c12-10-19",
+      "pos": "noun",
+      "rank": 2,
+      "token_diff": 1,
+      "x_id": "c12-10",
+      "x_tokens": 3,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [
+        "bike",
+        "cycle"
+      ],
+      "ambiguity": "Low; usually means a pedal-powered two-wheeled vehicle.",
+      "audit": {
+        "id": "c12-10-y-20",
+        "missing_aliases": [
+          "cycle"
+        ],
+        "reason": "A familiar pedal-powered vehicle, accurately and clearly defined. It is a noun and is distinct from a stapler.",
+        "verdict": "pass"
+      },
+      "category": "文房具",
+      "clarity": "Clear everyday meaning.",
+      "concreteness": "Highly tangible.",
+      "definition": "A bicycle is a two-wheeled vehicle propelled by pedals.",
+      "dxy": 0.8983139395713806,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": true,
+      "familiarity": "Very familiar.",
+      "generation_rank": 20,
+      "id": "c12-10-y-20",
+      "name": "bicycle",
+      "pair_id": "c12-10-20",
+      "pos": "noun",
+      "rank": 3,
+      "token_diff": 1,
+      "x_id": "c12-10",
+      "x_tokens": 3,
+      "y_tokens": 2
+    }
+  ]
+}
