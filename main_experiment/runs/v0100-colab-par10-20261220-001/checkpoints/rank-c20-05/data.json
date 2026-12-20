@@ -1,0 +1,747 @@
+{
+  "models": {
+    "api": {
+      "model": "gpt-6-luna",
+      "reasoning_effort": "medium",
+      "temperature": null
+    },
+    "embedding": {
+      "id": "sentence-transformers/all-mpnet-base-v2",
+      "revision": "e8c3b32edf5434bc2275fc9bab85f82640a19130"
+    },
+    "models": {
+      "0.5B": {
+        "hidden_size": 896,
+        "id": "Qwen/Qwen2.5-0.5B-Instruct",
+        "layers": 24,
+        "revision": "7ae557604adf67be50417f59c2c2f167def9a775"
+      },
+      "1.5B": {
+        "id": "Qwen/Qwen2.5-1.5B-Instruct",
+        "revision": null
+      },
+      "3B": {
+        "id": "Qwen/Qwen2.5-3B-Instruct",
+        "revision": null
+      },
+      "7B": {
+        "id": "Qwen/Qwen2.5-7B-Instruct",
+        "revision": null
+      }
+    },
+    "primary": "0.5B"
+  },
+  "x": {
+    "aliases": [
+      "eating spoon",
+      "table spoon"
+    ],
+    "ambiguity": "Low; usually means an eating utensil.",
+    "audit": {
+      "id": "c20-05",
+      "missing_aliases": [
+        "eating spoon"
+      ],
+      "reason": "The definition is clear and accurate, but the listed alias “table spoon” is nonstandard as a name for the utensil and may be confused with the measurement term. “Tablespoon” is the standard spelling, though it can also refer to a measure.",
+      "verdict": "fail"
+    },
+    "category": "食器",
+    "clarity": "Easy to picture and identify.",
+    "concreteness": "High; a tangible object.",
+    "definition": "A utensil with a small bowl-shaped end used for eating or serving food.",
+    "excluded_reasons": [
+      "concept_audit_fail"
+    ],
+    "familiarity": "Very familiar in everyday English.",
+    "generation_rank": 5,
+    "id": "c20-05",
+    "name": "spoon",
+    "pos": "noun"
+  },
+  "y_candidates": [
+    {
+      "aliases": [
+        "dinner fork",
+        "table fork"
+      ],
+      "ambiguity": "Low; commonly means an eating utensil.",
+      "audit": {
+        "id": "c20-05-y-01",
+        "missing_aliases": [
+          "table fork",
+          "dinner fork"
+        ],
+        "reason": "“Fork” is a familiar noun, and the definition accurately describes an eating fork. It is distinct from a spoon and has no direct hypernym or hyponym relation to it.",
+        "verdict": "pass"
+      },
+      "category": "食器",
+      "clarity": "Easy to picture and identify.",
+      "concreteness": "High; a tangible object.",
+      "definition": "A utensil with several prongs used for lifting food.",
+      "dxy": 0.20547348260879517,
+      "eligible": false,
+      "excluded_reasons": [
+        "X_ineligible"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "Very familiar in everyday life.",
+      "generation_rank": 1,
+      "id": "c20-05-y-01",
+      "name": "fork",
+      "pair_id": "c20-05-01",
+      "pos": "noun",
+      "rank": null,
+      "token_diff": 1,
+      "x_id": "c20-05",
+      "x_tokens": 2,
+      "y_tokens": 1
+    },
+    {
+      "aliases": [
+        "dining knife",
+        "dinner knife"
+      ],
+      "ambiguity": "Low; commonly means a dining utensil.",
+      "audit": {
+        "id": "c20-05-y-02",
+        "missing_aliases": [
+          "dining knife"
+        ],
+        "reason": "“Table knife” is a familiar noun, but the definition is imprecise: a dining knife commonly has a blunt tip, while its edge may be serrated or sharp enough to cut food. It is distinct from a spoon.",
+        "verdict": "fail"
+      },
+      "category": "食器",
+      "clarity": "Easy to picture and identify.",
+      "concreteness": "High; a tangible object.",
+      "definition": "A knife with a blunt edge used at meals.",
+      "dxy": 0.2798783779144287,
+      "eligible": false,
+      "excluded_reasons": [
+        "concept_audit_fail",
+        "X_ineligible"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "Very familiar in everyday life.",
+      "generation_rank": 2,
+      "id": "c20-05-y-02",
+      "name": "table knife",
+      "pair_id": "c20-05-02",
+      "pos": "noun",
+      "rank": null,
+      "token_diff": 0,
+      "x_id": "c20-05",
+      "x_tokens": 2,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Low; commonly means eating sticks.",
+      "audit": {
+        "id": "c20-05-y-03",
+        "missing_aliases": [],
+        "reason": "“Chopsticks” is a familiar noun, and the definition clearly and accurately describes the pair of sticks used for eating. It is distinct from a spoon.",
+        "verdict": "pass"
+      },
+      "category": "食器",
+      "clarity": "Easy to picture and identify.",
+      "concreteness": "High; a tangible object.",
+      "definition": "A pair of slender sticks used together to pick up food.",
+      "dxy": 0.32028794288635254,
+      "eligible": false,
+      "excluded_reasons": [
+        "X_ineligible"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "Familiar to many people.",
+      "generation_rank": 3,
+      "id": "c20-05-y-03",
+      "name": "chopsticks",
+      "pair_id": "c20-05-03",
+      "pos": "noun",
+      "rank": null,
+      "token_diff": 1,
+      "x_id": "c20-05",
+      "x_tokens": 2,
+      "y_tokens": 3
+    },
+    {
+      "aliases": [
+        "dinner plate"
+      ],
+      "ambiguity": "Low; the dish meaning is common.",
+      "audit": {
+        "id": "c20-05-y-04",
+        "missing_aliases": [
+          "dinner plate"
+        ],
+        "reason": "“Plate” is a familiar noun, and the definition accurately describes a common food-serving dish. It is distinct from a spoon.",
+        "verdict": "pass"
+      },
+      "category": "食器",
+      "clarity": "Easy to picture and identify.",
+      "concreteness": "High; a tangible object.",
+      "definition": "A flat dish on which food is served or eaten.",
+      "dxy": 0.2942023277282715,
+      "eligible": false,
+      "excluded_reasons": [
+        "X_ineligible"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "Very familiar in everyday life.",
+      "generation_rank": 4,
+      "id": "c20-05-y-04",
+      "name": "plate",
+      "pair_id": "c20-05-04",
+      "pos": "noun",
+      "rank": null,
+      "token_diff": 1,
+      "x_id": "c20-05",
+      "x_tokens": 2,
+      "y_tokens": 1
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Low; commonly means a food dish.",
+      "audit": {
+        "id": "c20-05-y-05",
+        "missing_aliases": [],
+        "reason": "“Bowl” is a familiar noun, and the definition clearly describes a common deep food dish. It is distinct from a spoon.",
+        "verdict": "pass"
+      },
+      "category": "食器",
+      "clarity": "Easy to picture and identify.",
+      "concreteness": "High; a tangible object.",
+      "definition": "A round dish with a deep hollow center used for food.",
+      "dxy": 0.25182074308395386,
+      "eligible": false,
+      "excluded_reasons": [
+        "X_ineligible"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "Very familiar in everyday life.",
+      "generation_rank": 5,
+      "id": "c20-05-y-05",
+      "name": "bowl",
+      "pair_id": "c20-05-05",
+      "pos": "noun",
+      "rank": null,
+      "token_diff": 0,
+      "x_id": "c20-05",
+      "x_tokens": 2,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [
+        "drinking cup"
+      ],
+      "ambiguity": "Medium; it can also name a measure or award.",
+      "audit": {
+        "id": "c20-05-y-06",
+        "missing_aliases": [
+          "drinking cup"
+        ],
+        "reason": "“Cup” is a familiar noun, and the definition accurately covers a small drinking or beverage-holding vessel. It is distinct from a spoon.",
+        "verdict": "pass"
+      },
+      "category": "食器",
+      "clarity": "Easy to picture and identify.",
+      "concreteness": "High; a tangible object.",
+      "definition": "A small container used for drinking or holding a drink.",
+      "dxy": 0.3527407646179199,
+      "eligible": false,
+      "excluded_reasons": [
+        "X_ineligible"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "Very familiar in everyday life.",
+      "generation_rank": 6,
+      "id": "c20-05-y-06",
+      "name": "cup",
+      "pair_id": "c20-05-06",
+      "pos": "noun",
+      "rank": null,
+      "token_diff": 1,
+      "x_id": "c20-05",
+      "x_tokens": 2,
+      "y_tokens": 1
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Low; commonly means a handled drinking vessel.",
+      "audit": {
+        "id": "c20-05-y-07",
+        "missing_aliases": [],
+        "reason": "“Mug” is a familiar noun, and the definition accurately describes the common handled drinking vessel. It is distinct from a spoon.",
+        "verdict": "pass"
+      },
+      "category": "食器",
+      "clarity": "Easy to picture and identify.",
+      "concreteness": "High; a tangible object.",
+      "definition": "A sturdy drinking cup with a handle.",
+      "dxy": 0.43810880184173584,
+      "eligible": false,
+      "excluded_reasons": [
+        "X_ineligible"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "Very familiar in everyday life.",
+      "generation_rank": 7,
+      "id": "c20-05-y-07",
+      "name": "mug",
+      "pair_id": "c20-05-07",
+      "pos": "noun",
+      "rank": null,
+      "token_diff": 0,
+      "x_id": "c20-05",
+      "x_tokens": 2,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [
+        "glass",
+        "tumbler"
+      ],
+      "ambiguity": "Medium; glass can also name the material.",
+      "audit": {
+        "id": "c20-05-y-08",
+        "missing_aliases": [
+          "tumbler"
+        ],
+        "reason": "“Drinking glass” is a familiar noun, and the definition clearly describes a vessel used for drinking. It is distinct from a spoon.",
+        "verdict": "pass"
+      },
+      "category": "食器",
+      "clarity": "Easy to picture and identify.",
+      "concreteness": "High; a tangible object.",
+      "definition": "A glass container used for drinking beverages.",
+      "dxy": 0.41226422786712646,
+      "eligible": false,
+      "excluded_reasons": [
+        "X_ineligible"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "Very familiar in everyday life.",
+      "generation_rank": 8,
+      "id": "c20-05-y-08",
+      "name": "drinking glass",
+      "pair_id": "c20-05-08",
+      "pos": "noun",
+      "rank": null,
+      "token_diff": 1,
+      "x_id": "c20-05",
+      "x_tokens": 2,
+      "y_tokens": 3
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Low; commonly means a cooking vessel.",
+      "audit": {
+        "id": "c20-05-y-09",
+        "missing_aliases": [],
+        "reason": "“Saucepan” is a familiar noun, and the definition accurately describes a deep, handled cooking pan. It is distinct from a spoon.",
+        "verdict": "pass"
+      },
+      "category": "食器",
+      "clarity": "Easy to picture and identify.",
+      "concreteness": "High; a tangible object.",
+      "definition": "A deep cooking pan with a long handle, used for heating food.",
+      "dxy": 0.30025535821914673,
+      "eligible": false,
+      "excluded_reasons": [
+        "X_ineligible"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "Very familiar in household kitchens.",
+      "generation_rank": 9,
+      "id": "c20-05-y-09",
+      "name": "saucepan",
+      "pair_id": "c20-05-09",
+      "pos": "noun",
+      "rank": null,
+      "token_diff": 1,
+      "x_id": "c20-05",
+      "x_tokens": 2,
+      "y_tokens": 3
+    },
+    {
+      "aliases": [
+        "frypan",
+        "skillet"
+      ],
+      "ambiguity": "Low; commonly means a cooking pan.",
+      "audit": {
+        "id": "c20-05-y-10",
+        "missing_aliases": [
+          "frypan"
+        ],
+        "reason": "“Frying pan” is a familiar noun, and the definition accurately describes a shallow handled pan used for frying. The listed alias “skillet” is appropriate. It is distinct from a spoon.",
+        "verdict": "pass"
+      },
+      "category": "食器",
+      "clarity": "Easy to picture and identify.",
+      "concreteness": "High; a tangible object.",
+      "definition": "A shallow pan with a long handle used for frying food.",
+      "dxy": 0.3160625696182251,
+      "eligible": false,
+      "excluded_reasons": [
+        "X_ineligible"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "Very familiar in household kitchens.",
+      "generation_rank": 10,
+      "id": "c20-05-y-10",
+      "name": "frying pan",
+      "pair_id": "c20-05-10",
+      "pos": "noun",
+      "rank": null,
+      "token_diff": 1,
+      "x_id": "c20-05",
+      "x_tokens": 2,
+      "y_tokens": 3
+    },
+    {
+      "aliases": [
+        "turner"
+      ],
+      "ambiguity": "Medium; the word can refer to different flat tools.",
+      "audit": {
+        "id": "c20-05-y-11",
+        "missing_aliases": [
+          "turner"
+        ],
+        "reason": "“Spatula” is a familiar noun with several kitchen-tool senses. The definition clearly describes the turner type, a common sense of the word; it is distinct from a spoon.",
+        "verdict": "pass"
+      },
+      "category": "食器",
+      "clarity": "Easy to picture and identify.",
+      "concreteness": "High; a tangible object.",
+      "definition": "A broad, flat tool used for turning or lifting food.",
+      "dxy": 0.28092658519744873,
+      "eligible": false,
+      "excluded_reasons": [
+        "X_ineligible"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "Familiar in household kitchens.",
+      "generation_rank": 11,
+      "id": "c20-05-y-11",
+      "name": "spatula",
+      "pair_id": "c20-05-11",
+      "pos": "noun",
+      "rank": null,
+      "token_diff": 1,
+      "x_id": "c20-05",
+      "x_tokens": 2,
+      "y_tokens": 3
+    },
+    {
+      "aliases": [
+        "egg whisk"
+      ],
+      "ambiguity": "Medium; it can also mean the action of moving quickly.",
+      "audit": {
+        "id": "c20-05-y-12",
+        "missing_aliases": [
+          "egg whisk"
+        ],
+        "reason": "“Whisk” is a familiar noun for this kitchen tool, and the definition accurately describes its looped wires and mixing use. It is distinct from a spoon.",
+        "verdict": "pass"
+      },
+      "category": "食器",
+      "clarity": "Easy to picture and identify.",
+      "concreteness": "High; a tangible object.",
+      "definition": "A kitchen tool with looped wires used to beat or mix ingredients.",
+      "dxy": 0.3647061586380005,
+      "eligible": false,
+      "excluded_reasons": [
+        "X_ineligible"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "Familiar to people who cook.",
+      "generation_rank": 12,
+      "id": "c20-05-y-12",
+      "name": "whisk",
+      "pair_id": "c20-05-12",
+      "pos": "noun",
+      "rank": null,
+      "token_diff": 0,
+      "x_id": "c20-05",
+      "x_tokens": 2,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [
+        "chopping board"
+      ],
+      "ambiguity": "Low; commonly means a kitchen work surface.",
+      "audit": {
+        "id": "c20-05-y-13",
+        "missing_aliases": [],
+        "reason": "“Cutting board” is a familiar noun, and the definition accurately describes its use as a food-cutting surface. The listed alias “chopping board” is appropriate. It is distinct from a spoon.",
+        "verdict": "pass"
+      },
+      "category": "食器",
+      "clarity": "Easy to picture and identify.",
+      "concreteness": "High; a tangible object.",
+      "definition": "A flat board used as a surface for cutting food.",
+      "dxy": 0.35179078578948975,
+      "eligible": false,
+      "excluded_reasons": [
+        "X_ineligible"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "Very familiar in household kitchens.",
+      "generation_rank": 13,
+      "id": "c20-05-y-13",
+      "name": "cutting board",
+      "pair_id": "c20-05-13",
+      "pos": "noun",
+      "rank": null,
+      "token_diff": 1,
+      "x_id": "c20-05",
+      "x_tokens": 2,
+      "y_tokens": 3
+    },
+    {
+      "aliases": [
+        "serviette"
+      ],
+      "ambiguity": "Low; commonly means a dining cloth or paper.",
+      "audit": {
+        "id": "c20-05-y-14",
+        "missing_aliases": [],
+        "reason": "“Napkin” is a familiar noun, and the definition accurately describes a cloth or paper item used during meals. The listed alias “serviette” is appropriate. It is distinct from a spoon.",
+        "verdict": "pass"
+      },
+      "category": "食器",
+      "clarity": "Easy to picture and identify.",
+      "concreteness": "High; a tangible object.",
+      "definition": "A piece of cloth or paper used to wipe the mouth and hands while eating.",
+      "dxy": 0.3145420551300049,
+      "eligible": false,
+      "excluded_reasons": [
+        "X_ineligible"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "Very familiar in everyday life.",
+      "generation_rank": 14,
+      "id": "c20-05-y-14",
+      "name": "napkin",
+      "pair_id": "c20-05-14",
+      "pos": "noun",
+      "rank": null,
+      "token_diff": 0,
+      "x_id": "c20-05",
+      "x_tokens": 2,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [
+        "table cover"
+      ],
+      "ambiguity": "Low; commonly means a covering for a table.",
+      "audit": {
+        "id": "c20-05-y-15",
+        "missing_aliases": [
+          "table cover"
+        ],
+        "reason": "“Tablecloth” is a familiar noun, and the definition clearly and accurately describes a cloth spread over a table. It is distinct from a spoon.",
+        "verdict": "pass"
+      },
+      "category": "食器",
+      "clarity": "Easy to picture and identify.",
+      "concreteness": "High; a tangible object.",
+      "definition": "A cloth spread over a table for protection or decoration.",
+      "dxy": 0.5894727110862732,
+      "eligible": false,
+      "excluded_reasons": [
+        "X_ineligible"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "Familiar in homes and restaurants.",
+      "generation_rank": 15,
+      "id": "c20-05-y-15",
+      "name": "tablecloth",
+      "pair_id": "c20-05-15",
+      "pos": "noun",
+      "rank": null,
+      "token_diff": 0,
+      "x_id": "c20-05",
+      "x_tokens": 2,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [
+        "tea pot"
+      ],
+      "ambiguity": "Low; commonly means a vessel for tea.",
+      "audit": {
+        "id": "c20-05-y-16",
+        "missing_aliases": [
+          "tea pot"
+        ],
+        "reason": "“Teapot” is a familiar noun, and the definition accurately describes a spouted pot used to brew and serve tea. It is distinct from a spoon.",
+        "verdict": "pass"
+      },
+      "category": "食器",
+      "clarity": "Easy to picture and identify.",
+      "concreteness": "High; a tangible object.",
+      "definition": "A pot with a spout used for brewing and serving tea.",
+      "dxy": 0.4628680944442749,
+      "eligible": false,
+      "excluded_reasons": [
+        "X_ineligible"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "Familiar in many households.",
+      "generation_rank": 16,
+      "id": "c20-05-y-16",
+      "name": "teapot",
+      "pair_id": "c20-05-16",
+      "pos": "noun",
+      "rank": null,
+      "token_diff": 0,
+      "x_id": "c20-05",
+      "x_tokens": 2,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [
+        "salt dispenser",
+        "saltcellar"
+      ],
+      "ambiguity": "Low; commonly means a container for seasoning.",
+      "audit": {
+        "id": "c20-05-y-17",
+        "missing_aliases": [
+          "salt dispenser"
+        ],
+        "reason": "“Salt shaker” is a familiar noun, and the definition accurately describes a shaker. However, the listed alias “saltcellar” is not reliably synonymous: a salt cellar is usually an open salt container, not a shaker with holes in its top. It is distinct from a spoon.",
+        "verdict": "fail"
+      },
+      "category": "食器",
+      "clarity": "Easy to picture and identify.",
+      "concreteness": "High; a tangible object.",
+      "definition": "A small container with holes in its top used for sprinkling salt.",
+      "dxy": 0.4154999256134033,
+      "eligible": false,
+      "excluded_reasons": [
+        "concept_audit_fail",
+        "X_ineligible"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "Familiar in homes and restaurants.",
+      "generation_rank": 17,
+      "id": "c20-05-y-17",
+      "name": "salt shaker",
+      "pair_id": "c20-05-17",
+      "pos": "noun",
+      "rank": null,
+      "token_diff": 1,
+      "x_id": "c20-05",
+      "x_tokens": 2,
+      "y_tokens": 3
+    },
+    {
+      "aliases": [
+        "cap opener"
+      ],
+      "ambiguity": "Low; commonly means a cap-removing tool.",
+      "audit": {
+        "id": "c20-05-y-18",
+        "missing_aliases": [
+          "cap opener"
+        ],
+        "reason": "“Bottle opener” is a familiar noun, and the definition accurately describes its common use. It is distinct from a spoon.",
+        "verdict": "pass"
+      },
+      "category": "食器",
+      "clarity": "Easy to picture and identify.",
+      "concreteness": "High; a tangible object.",
+      "definition": "A handheld tool used to remove bottle caps.",
+      "dxy": 0.47404778003692627,
+      "eligible": false,
+      "excluded_reasons": [
+        "X_ineligible"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "Familiar in many households.",
+      "generation_rank": 18,
+      "id": "c20-05-y-18",
+      "name": "bottle opener",
+      "pair_id": "c20-05-18",
+      "pos": "noun",
+      "rank": null,
+      "token_diff": 1,
+      "x_id": "c20-05",
+      "x_tokens": 2,
+      "y_tokens": 3
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Low; commonly means a personal hygiene tool.",
+      "audit": {
+        "id": "c20-05-y-19",
+        "missing_aliases": [],
+        "reason": "“Toothbrush” is a very familiar noun, and the definition is clear and accurate. It is distinct from a spoon.",
+        "verdict": "pass"
+      },
+      "category": "食器",
+      "clarity": "Easy to picture and identify.",
+      "concreteness": "High; a tangible object.",
+      "definition": "A small brush used to clean the teeth.",
+      "dxy": 0.43048417568206787,
+      "eligible": false,
+      "excluded_reasons": [
+        "X_ineligible"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "Very familiar in everyday life.",
+      "generation_rank": 19,
+      "id": "c20-05-y-19",
+      "name": "toothbrush",
+      "pair_id": "c20-05-19",
+      "pos": "noun",
+      "rank": null,
+      "token_diff": 1,
+      "x_id": "c20-05",
+      "x_tokens": 2,
+      "y_tokens": 3
+    },
+    {
+      "aliases": [
+        "lead pencil"
+      ],
+      "ambiguity": "Low; commonly means a tool for writing or drawing.",
+      "audit": {
+        "id": "c20-05-y-20",
+        "missing_aliases": [
+          "lead pencil"
+        ],
+        "reason": "“Pencil” is a very familiar noun, and the definition accurately describes a graphite-core writing instrument. It is distinct from a spoon.",
+        "verdict": "pass"
+      },
+      "category": "食器",
+      "clarity": "Easy to picture and identify.",
+      "concreteness": "High; a tangible object.",
+      "definition": "A writing instrument with a graphite core that leaves marks on paper.",
+      "dxy": 0.6016135215759277,
+      "eligible": false,
+      "excluded_reasons": [
+        "X_ineligible"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "Very familiar in everyday life.",
+      "generation_rank": 20,
+      "id": "c20-05-y-20",
+      "name": "pencil",
+      "pair_id": "c20-05-20",
+      "pos": "noun",
+      "rank": null,
+      "token_diff": 0,
+      "x_id": "c20-05",
+      "x_tokens": 2,
+      "y_tokens": 2
+    }
+  ]
+}

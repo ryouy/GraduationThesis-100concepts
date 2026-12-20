@@ -1,0 +1,674 @@
+{
+  "models": {
+    "api": {
+      "model": "gpt-6-luna",
+      "reasoning_effort": "medium",
+      "temperature": null
+    },
+    "embedding": {
+      "id": "sentence-transformers/all-mpnet-base-v2",
+      "revision": "e8c3b32edf5434bc2275fc9bab85f82640a19130"
+    },
+    "models": {
+      "0.5B": {
+        "hidden_size": 896,
+        "id": "Qwen/Qwen2.5-0.5B-Instruct",
+        "layers": 24,
+        "revision": "7ae557604adf67be50417f59c2c2f167def9a775"
+      },
+      "1.5B": {
+        "id": "Qwen/Qwen2.5-1.5B-Instruct",
+        "revision": null
+      },
+      "3B": {
+        "id": "Qwen/Qwen2.5-3B-Instruct",
+        "revision": null
+      },
+      "7B": {
+        "id": "Qwen/Qwen2.5-7B-Instruct",
+        "revision": null
+      }
+    },
+    "primary": "0.5B"
+  },
+  "x": {
+    "aliases": [
+      "drinking glass",
+      "tumbler"
+    ],
+    "ambiguity": "Moderate; it can also mean the material.",
+    "audit": {
+      "id": "c20-07",
+      "missing_aliases": [
+        "tumbler"
+      ],
+      "reason": "A familiar noun with an accurate definition of the drinking-vessel sense; the material sense is a genuine ambiguity, as noted. The listed alternate name is valid.",
+      "verdict": "pass"
+    },
+    "category": "食器",
+    "clarity": "Clear when used for a drinking vessel.",
+    "concreteness": "High; a tangible object.",
+    "definition": "A drinking vessel, usually made of glass.",
+    "excluded_reasons": [],
+    "familiarity": "Very familiar in everyday English.",
+    "generation_rank": 7,
+    "id": "c20-07",
+    "name": "glass",
+    "pos": "noun"
+  },
+  "y_candidates": [
+    {
+      "aliases": [],
+      "ambiguity": "Low; usually means a drinking vessel.",
+      "audit": {
+        "id": "c20-07-y-01",
+        "missing_aliases": [],
+        "reason": "A familiar noun with a clear, accurate definition. It is a drinking vessel but is not a synonym for or a direct hypernym or hyponym of glass; the part of speech matches.",
+        "verdict": "pass"
+      },
+      "category": "食器",
+      "clarity": "Clear as a handled drinking vessel.",
+      "concreteness": "High; a tangible object.",
+      "definition": "A sturdy drinking vessel with a handle.",
+      "dxy": 0.2727522850036621,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Very familiar in everyday English.",
+      "generation_rank": 1,
+      "id": "c20-07-y-01",
+      "name": "mug",
+      "pair_id": "c20-07-01",
+      "pos": "noun",
+      "rank": 16,
+      "token_diff": 1,
+      "x_id": "c20-07",
+      "x_tokens": 1,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Low; usually means a liquid container.",
+      "audit": {
+        "id": "c20-07-y-02",
+        "missing_aliases": [],
+        "reason": "A familiar noun, clearly and accurately defined as a liquid-storage container. It is not a synonym for or a direct hypernym or hyponym of glass; the part of speech matches.",
+        "verdict": "pass"
+      },
+      "category": "食器",
+      "clarity": "Clear as a container for liquids.",
+      "concreteness": "High; a tangible object.",
+      "definition": "A narrow-necked container used for storing liquids.",
+      "dxy": 0.2504994869232178,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Very familiar in everyday English.",
+      "generation_rank": 2,
+      "id": "c20-07-y-02",
+      "name": "bottle",
+      "pair_id": "c20-07-02",
+      "pos": "noun",
+      "rank": 18,
+      "token_diff": 1,
+      "x_id": "c20-07",
+      "x_tokens": 1,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [
+        "jug"
+      ],
+      "ambiguity": "Moderate; it can also refer to a baseball player.",
+      "audit": {
+        "id": "c20-07-y-03",
+        "missing_aliases": [
+          "jug"
+        ],
+        "reason": "A familiar noun with an accurate, clear definition of the pouring-container sense. The baseball sense is a genuine ambiguity, as noted. It is not a synonym for or a direct hypernym or hyponym of glass; the part of speech matches.",
+        "verdict": "pass"
+      },
+      "category": "食器",
+      "clarity": "Clear when used for a pouring container.",
+      "concreteness": "High; a tangible object.",
+      "definition": "A container with a handle and spout used for pouring liquids.",
+      "dxy": 0.2587127685546875,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Familiar in everyday English.",
+      "generation_rank": 3,
+      "id": "c20-07-y-03",
+      "name": "pitcher",
+      "pair_id": "c20-07-03",
+      "pos": "noun",
+      "rank": 17,
+      "token_diff": 1,
+      "x_id": "c20-07",
+      "x_tokens": 1,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [
+        "tea pot"
+      ],
+      "ambiguity": "Low; usually means a tea-making vessel.",
+      "audit": {
+        "id": "c20-07-y-04",
+        "missing_aliases": [
+          "tea pot"
+        ],
+        "reason": "A very familiar noun with a clear, accurate definition. It is not a synonym for or a direct hypernym or hyponym of glass; the part of speech matches.",
+        "verdict": "pass"
+      },
+      "category": "食器",
+      "clarity": "Clear as a vessel for tea.",
+      "concreteness": "High; a tangible object.",
+      "definition": "A vessel with a lid and spout used for brewing and serving tea.",
+      "dxy": 0.24579018354415894,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Very familiar in everyday English.",
+      "generation_rank": 4,
+      "id": "c20-07-y-04",
+      "name": "teapot",
+      "pair_id": "c20-07-04",
+      "pos": "noun",
+      "rank": 19,
+      "token_diff": 1,
+      "x_id": "c20-07",
+      "x_tokens": 1,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [
+        "vacuum bottle",
+        "vacuum flask"
+      ],
+      "ambiguity": "Low; usually means an insulated drink container.",
+      "audit": {
+        "id": "c20-07-y-05",
+        "missing_aliases": [
+          "vacuum bottle"
+        ],
+        "reason": "A familiar noun with a clear, accurate definition of the insulated-container sense. The supplied alternate name is valid; it is not a synonym for or a direct hypernym or hyponym of glass. The part of speech matches.",
+        "verdict": "pass"
+      },
+      "category": "食器",
+      "clarity": "Clear as an insulated container for drinks.",
+      "concreteness": "High; a tangible object.",
+      "definition": "An insulated container that keeps drinks hot or cold.",
+      "dxy": 0.27739280462265015,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Familiar in everyday English.",
+      "generation_rank": 5,
+      "id": "c20-07-y-05",
+      "name": "thermos",
+      "pair_id": "c20-07-05",
+      "pos": "noun",
+      "rank": 15,
+      "token_diff": 1,
+      "x_id": "c20-07",
+      "x_tokens": 1,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Moderate; it can also refer to a sports game or playing area.",
+      "audit": {
+        "id": "c20-07-y-06",
+        "missing_aliases": [],
+        "reason": "A very familiar noun with a clear, broadly accurate definition. The other senses noted are genuine ambiguities. It is not a synonym for or a direct hypernym or hyponym of glass; the part of speech matches.",
+        "verdict": "pass"
+      },
+      "category": "食器",
+      "clarity": "Clear when used for a food container.",
+      "concreteness": "High; a tangible object.",
+      "definition": "A round, open container used for holding food or liquid.",
+      "dxy": 0.2774132490158081,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Very familiar in everyday English.",
+      "generation_rank": 6,
+      "id": "c20-07-y-06",
+      "name": "bowl",
+      "pair_id": "c20-07-06",
+      "pos": "noun",
+      "rank": 14,
+      "token_diff": 1,
+      "x_id": "c20-07",
+      "x_tokens": 1,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Moderate; it can also mean a thin sheet or a vehicle registration tag.",
+      "audit": {
+        "id": "c20-07-y-07",
+        "missing_aliases": [],
+        "reason": "A very familiar noun with a clear, accurate definition of the tableware sense. The other senses noted are genuine ambiguities. It is not a synonym for or a direct hypernym or hyponym of glass; the part of speech matches.",
+        "verdict": "pass"
+      },
+      "category": "食器",
+      "clarity": "Clear when used for tableware.",
+      "concreteness": "High; a tangible object.",
+      "definition": "A flat dish used for serving or eating food.",
+      "dxy": 0.40608882904052734,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Very familiar in everyday English.",
+      "generation_rank": 7,
+      "id": "c20-07-y-07",
+      "name": "plate",
+      "pair_id": "c20-07-07",
+      "pos": "noun",
+      "rank": 7,
+      "token_diff": 0,
+      "x_id": "c20-07",
+      "x_tokens": 1,
+      "y_tokens": 1
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Low; usually means an eating utensil.",
+      "audit": {
+        "id": "c20-07-y-08",
+        "missing_aliases": [],
+        "reason": "A very familiar noun with a clear, accurate definition. It is not a synonym for or a direct hypernym or hyponym of glass; the part of speech matches.",
+        "verdict": "pass"
+      },
+      "category": "食器",
+      "clarity": "Clear as an eating utensil.",
+      "concreteness": "High; a tangible object.",
+      "definition": "A utensil with a small bowl-shaped end used for eating or stirring.",
+      "dxy": 0.41430407762527466,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Very familiar in everyday English.",
+      "generation_rank": 8,
+      "id": "c20-07-y-08",
+      "name": "spoon",
+      "pair_id": "c20-07-08",
+      "pos": "noun",
+      "rank": 11,
+      "token_diff": 1,
+      "x_id": "c20-07",
+      "x_tokens": 1,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Moderate; it can also mean a branching division or road junction.",
+      "audit": {
+        "id": "c20-07-y-09",
+        "missing_aliases": [],
+        "reason": "A very familiar noun with a clear, accurate definition. The other senses noted are genuine ambiguities. It is not a synonym for or a direct hypernym or hyponym of glass; the part of speech matches.",
+        "verdict": "pass"
+      },
+      "category": "食器",
+      "clarity": "Clear when used for an eating utensil.",
+      "concreteness": "High; a tangible object.",
+      "definition": "A utensil with prongs used for lifting or holding food.",
+      "dxy": 0.43849194049835205,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Very familiar in everyday English.",
+      "generation_rank": 9,
+      "id": "c20-07-y-09",
+      "name": "fork",
+      "pair_id": "c20-07-09",
+      "pos": "noun",
+      "rank": 6,
+      "token_diff": 0,
+      "x_id": "c20-07",
+      "x_tokens": 1,
+      "y_tokens": 1
+    },
+    {
+      "aliases": [
+        "drinking straw"
+      ],
+      "ambiguity": "Moderate; it can also mean dried plant stalks.",
+      "audit": {
+        "id": "c20-07-y-10",
+        "missing_aliases": [],
+        "reason": "A very familiar noun with a clear, accurate definition of the drinking sense. The supplied alternate name is valid, and the plant-material sense is a genuine ambiguity. It is not a synonym for or a direct hypernym or hyponym of glass; the part of speech matches.",
+        "verdict": "pass"
+      },
+      "category": "食器",
+      "clarity": "Clear when used for sipping a drink.",
+      "concreteness": "High; a tangible object.",
+      "definition": "A thin tube used for sipping a drink.",
+      "dxy": 0.30069446563720703,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Very familiar in everyday English.",
+      "generation_rank": 10,
+      "id": "c20-07-y-10",
+      "name": "straw",
+      "pair_id": "c20-07-10",
+      "pos": "noun",
+      "rank": 13,
+      "token_diff": 1,
+      "x_id": "c20-07",
+      "x_tokens": 1,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [
+        "drink mat"
+      ],
+      "ambiguity": "Moderate; it can also refer to a vehicle or amusement ride.",
+      "audit": {
+        "id": "c20-07-y-11",
+        "missing_aliases": [
+          "drink mat"
+        ],
+        "reason": "A familiar noun with a clear, accurate definition. The other senses noted are genuine ambiguities. It is not a synonym for or a direct hypernym or hyponym of glass; the part of speech matches.",
+        "verdict": "pass"
+      },
+      "category": "食器",
+      "clarity": "Clear when used as a drink mat.",
+      "concreteness": "High; a tangible object.",
+      "definition": "A small mat placed under a drink to protect a surface.",
+      "dxy": 0.4437524676322937,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Familiar in everyday English.",
+      "generation_rank": 11,
+      "id": "c20-07-y-11",
+      "name": "coaster",
+      "pair_id": "c20-07-11",
+      "pos": "noun",
+      "rank": 10,
+      "token_diff": 1,
+      "x_id": "c20-07",
+      "x_tokens": 1,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [
+        "serviette"
+      ],
+      "ambiguity": "Low; usually means a table or paper cloth.",
+      "audit": {
+        "id": "c20-07-y-12",
+        "missing_aliases": [],
+        "reason": "A very familiar noun with a clear, accurate definition. The supplied alternate name is valid. It is not a synonym for or a direct hypernym or hyponym of glass; the part of speech matches.",
+        "verdict": "pass"
+      },
+      "category": "食器",
+      "clarity": "Clear as an item used during meals.",
+      "concreteness": "High; a tangible object.",
+      "definition": "A piece of cloth or paper used to wipe the mouth and hands while eating.",
+      "dxy": 0.4950876235961914,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Very familiar in everyday English.",
+      "generation_rank": 12,
+      "id": "c20-07-y-12",
+      "name": "napkin",
+      "pair_id": "c20-07-12",
+      "pos": "noun",
+      "rank": 9,
+      "token_diff": 1,
+      "x_id": "c20-07",
+      "x_tokens": 1,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [
+        "basin"
+      ],
+      "ambiguity": "Moderate; it can also mean to descend below a surface.",
+      "audit": {
+        "id": "c20-07-y-13",
+        "missing_aliases": [
+          "basin"
+        ],
+        "reason": "A very familiar noun with a clear, accurate definition of the household-fixture sense. The verb sense is a genuine ambiguity. It is not a synonym for or a direct hypernym or hyponym of glass; the part of speech matches.",
+        "verdict": "pass"
+      },
+      "category": "食器",
+      "clarity": "Clear when used for a household fixture.",
+      "concreteness": "High; a tangible object.",
+      "definition": "A fixed basin with a water supply and drain.",
+      "dxy": 0.5742573738098145,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": true,
+      "familiarity": "Very familiar in everyday English.",
+      "generation_rank": 13,
+      "id": "c20-07-y-13",
+      "name": "sink",
+      "pair_id": "c20-07-13",
+      "pos": "noun",
+      "rank": 3,
+      "token_diff": 0,
+      "x_id": "c20-07",
+      "x_tokens": 1,
+      "y_tokens": 1
+    },
+    {
+      "aliases": [
+        "tap"
+      ],
+      "ambiguity": "Moderate; it can also refer to tapping or drawing from a source.",
+      "audit": {
+        "id": "c20-07-y-14",
+        "missing_aliases": [],
+        "reason": "A very familiar noun with a clear, accurate definition. The supplied alternate name is valid. It is not a synonym for or a direct hypernym or hyponym of glass; the part of speech matches.",
+        "verdict": "pass"
+      },
+      "category": "食器",
+      "clarity": "Clear as a water-control fixture.",
+      "concreteness": "High; a tangible object.",
+      "definition": "A device that controls the flow of water from a pipe.",
+      "dxy": 0.521208643913269,
+      "eligible": false,
+      "excluded_reasons": [
+        "token_difference"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "Very familiar in everyday English.",
+      "generation_rank": 14,
+      "id": "c20-07-y-14",
+      "name": "faucet",
+      "pair_id": "c20-07-14",
+      "pos": "noun",
+      "rank": null,
+      "token_diff": 2,
+      "x_id": "c20-07",
+      "x_tokens": 1,
+      "y_tokens": 3
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Low; usually means a flower container.",
+      "audit": {
+        "id": "c20-07-y-15",
+        "missing_aliases": [],
+        "reason": "A very familiar noun with a clear, accurate definition. It is not a synonym for or a direct hypernym or hyponym of glass; the part of speech matches.",
+        "verdict": "pass"
+      },
+      "category": "食器",
+      "clarity": "Clear as a container for flowers.",
+      "concreteness": "High; a tangible object.",
+      "definition": "A decorative container used for displaying flowers.",
+      "dxy": 0.3838133215904236,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Very familiar in everyday English.",
+      "generation_rank": 15,
+      "id": "c20-07-y-15",
+      "name": "vase",
+      "pair_id": "c20-07-15",
+      "pos": "noun",
+      "rank": 12,
+      "token_diff": 1,
+      "x_id": "c20-07",
+      "x_tokens": 1,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [
+        "looking glass"
+      ],
+      "ambiguity": "Moderate; it can also mean something that closely represents another thing.",
+      "audit": {
+        "id": "c20-07-y-16",
+        "missing_aliases": [
+          "looking glass"
+        ],
+        "reason": "A very familiar noun with a clear, accurate definition. The figurative sense noted is a genuine ambiguity. It is not a synonym for or a direct hypernym or hyponym of glass; the part of speech matches.",
+        "verdict": "pass"
+      },
+      "category": "食器",
+      "clarity": "Clear as a reflective surface.",
+      "concreteness": "High; a tangible object.",
+      "definition": "A smooth surface that reflects an image.",
+      "dxy": 0.7662022709846497,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": true,
+      "familiarity": "Very familiar in everyday English.",
+      "generation_rank": 16,
+      "id": "c20-07-y-16",
+      "name": "mirror",
+      "pair_id": "c20-07-16",
+      "pos": "noun",
+      "rank": 1,
+      "token_diff": 0,
+      "x_id": "c20-07",
+      "x_tokens": 1,
+      "y_tokens": 1
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Moderate; it can also mean a period or opportunity.",
+      "audit": {
+        "id": "c20-07-y-17",
+        "missing_aliases": [],
+        "reason": "A very familiar noun with a clear, conventional definition of the building-feature sense. The other sense noted is a genuine ambiguity. It is not a synonym for or a direct hypernym or hyponym of glass; the part of speech matches.",
+        "verdict": "pass"
+      },
+      "category": "食器",
+      "clarity": "Clear when used for a building feature.",
+      "concreteness": "High; a tangible feature of a building.",
+      "definition": "An opening in a wall fitted with glass to admit light or air.",
+      "dxy": 0.45515066385269165,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": true,
+      "familiarity": "Very familiar in everyday English.",
+      "generation_rank": 17,
+      "id": "c20-07-y-17",
+      "name": "window",
+      "pair_id": "c20-07-17",
+      "pos": "noun",
+      "rank": 5,
+      "token_diff": 0,
+      "x_id": "c20-07",
+      "x_tokens": 1,
+      "y_tokens": 1
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Low; usually means a wax light.",
+      "audit": {
+        "id": "c20-07-y-18",
+        "missing_aliases": [],
+        "reason": "A familiar noun with a clear, accurate definition of the common wax-candle sense. It is not a synonym for or a direct hypernym or hyponym of glass; the part of speech matches.",
+        "verdict": "pass"
+      },
+      "category": "食器",
+      "clarity": "Clear as a source of light.",
+      "concreteness": "High; a tangible object.",
+      "definition": "A stick of wax with a wick that gives light when burned.",
+      "dxy": 0.5681044459342957,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Very familiar in everyday English.",
+      "generation_rank": 18,
+      "id": "c20-07-y-18",
+      "name": "candle",
+      "pair_id": "c20-07-18",
+      "pos": "noun",
+      "rank": 8,
+      "token_diff": 1,
+      "x_id": "c20-07",
+      "x_tokens": 1,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Low; usually means a lighting device.",
+      "audit": {
+        "id": "c20-07-y-19",
+        "missing_aliases": [],
+        "reason": "A very familiar noun with a clear, broadly accurate definition. It is not a synonym for or a direct hypernym or hyponym of glass; the part of speech matches.",
+        "verdict": "pass"
+      },
+      "category": "食器",
+      "clarity": "Clear as a device for producing light.",
+      "concreteness": "High; a tangible object.",
+      "definition": "A device that produces light, usually using electricity.",
+      "dxy": 0.5578182339668274,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": true,
+      "familiarity": "Very familiar in everyday English.",
+      "generation_rank": 19,
+      "id": "c20-07-y-19",
+      "name": "lamp",
+      "pair_id": "c20-07-19",
+      "pos": "noun",
+      "rank": 4,
+      "token_diff": 0,
+      "x_id": "c20-07",
+      "x_tokens": 1,
+      "y_tokens": 1
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Moderate; it can also mean a record or a set of reservations.",
+      "audit": {
+        "id": "c20-07-y-20",
+        "missing_aliases": [],
+        "reason": "A very familiar noun with a clear, conventional definition of a physical book. The other senses noted are genuine ambiguities. It is not a synonym for or a direct hypernym or hyponym of glass; the part of speech matches.",
+        "verdict": "pass"
+      },
+      "category": "食器",
+      "clarity": "Clear when used for a bound written work.",
+      "concreteness": "High; a tangible object.",
+      "definition": "A set of written or printed pages bound together.",
+      "dxy": 0.6732475757598877,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": true,
+      "familiarity": "Very familiar in everyday English.",
+      "generation_rank": 20,
+      "id": "c20-07-y-20",
+      "name": "book",
+      "pair_id": "c20-07-20",
+      "pos": "noun",
+      "rank": 2,
+      "token_diff": 0,
+      "x_id": "c20-07",
+      "x_tokens": 1,
+      "y_tokens": 1
+    }
+  ]
+}

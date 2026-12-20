@@ -1,0 +1,693 @@
+{
+  "models": {
+    "api": {
+      "model": "gpt-6-luna",
+      "reasoning_effort": "medium",
+      "temperature": null
+    },
+    "embedding": {
+      "id": "sentence-transformers/all-mpnet-base-v2",
+      "revision": "e8c3b32edf5434bc2275fc9bab85f82640a19130"
+    },
+    "models": {
+      "0.5B": {
+        "hidden_size": 896,
+        "id": "Qwen/Qwen2.5-0.5B-Instruct",
+        "layers": 24,
+        "revision": "7ae557604adf67be50417f59c2c2f167def9a775"
+      },
+      "1.5B": {
+        "id": "Qwen/Qwen2.5-1.5B-Instruct",
+        "revision": null
+      },
+      "3B": {
+        "id": "Qwen/Qwen2.5-3B-Instruct",
+        "revision": null
+      },
+      "7B": {
+        "id": "Qwen/Qwen2.5-7B-Instruct",
+        "revision": null
+      }
+    },
+    "primary": "0.5B"
+  },
+  "x": {
+    "aliases": [
+      "the Red Planet"
+    ],
+    "ambiguity": "Low; usually refers to the planet.",
+    "audit": {
+      "id": "c18-06",
+      "missing_aliases": [],
+      "reason": "The definition accurately and clearly identifies Mars, and “The Red Planet” is a familiar alternate name. The proper-noun usage is appropriate.",
+      "verdict": "pass"
+    },
+    "category": "天体",
+    "clarity": "Very clear and specific.",
+    "concreteness": "High; a physical object in space.",
+    "definition": "The planet fourth from the Sun.",
+    "excluded_reasons": [],
+    "familiarity": "Very familiar.",
+    "generation_rank": 6,
+    "id": "c18-06",
+    "name": "Mars",
+    "pos": "proper noun"
+  },
+  "y_candidates": [
+    {
+      "aliases": [
+        "Terra",
+        "the Blue Planet",
+        "the World"
+      ],
+      "ambiguity": "Low; usually refers to the planet.",
+      "audit": {
+        "id": "c18-06-y-01",
+        "missing_aliases": [
+          "the World",
+          "Terra"
+        ],
+        "reason": "The definition clearly and accurately identifies Earth. It is a proper noun, like X, and is neither a synonym nor an alias of Mars, nor in a direct hypernym or hyponym relation to it.",
+        "verdict": "pass"
+      },
+      "category": "天体",
+      "clarity": "Very clear and specific.",
+      "concreteness": "High; a physical planet in space.",
+      "definition": "The planet third from the Sun.",
+      "dxy": 0.06134033203125,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Very familiar.",
+      "generation_rank": 1,
+      "id": "c18-06-y-01",
+      "name": "Earth",
+      "pair_id": "c18-06-01",
+      "pos": "proper noun",
+      "rank": 10,
+      "token_diff": 1,
+      "x_id": "c18-06",
+      "x_tokens": 2,
+      "y_tokens": 1
+    },
+    {
+      "aliases": [
+        "the Evening Star",
+        "the Morning Star"
+      ],
+      "ambiguity": "Low; usually refers to the planet.",
+      "audit": {
+        "id": "c18-06-y-02",
+        "missing_aliases": [
+          "the Morning Star",
+          "the Evening Star"
+        ],
+        "reason": "The definition clearly and accurately identifies Venus. It is a proper noun, like X, and is neither a synonym nor an alias of Mars, nor in a direct hypernym or hyponym relation to it.",
+        "verdict": "pass"
+      },
+      "category": "天体",
+      "clarity": "Very clear and specific.",
+      "concreteness": "High; a physical planet in space.",
+      "definition": "The planet second from the Sun.",
+      "dxy": 0.08644044399261475,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Very familiar.",
+      "generation_rank": 2,
+      "id": "c18-06-y-02",
+      "name": "Venus",
+      "pair_id": "c18-06-02",
+      "pos": "proper noun",
+      "rank": 6,
+      "token_diff": 0,
+      "x_id": "c18-06",
+      "x_tokens": 2,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [
+        "Jove"
+      ],
+      "ambiguity": "Low; usually refers to the planet.",
+      "audit": {
+        "id": "c18-06-y-03",
+        "missing_aliases": [
+          "Jove"
+        ],
+        "reason": "The definition clearly and accurately identifies Jupiter. It is a proper noun, like X, and is neither a synonym nor an alias of Mars, nor in a direct hypernym or hyponym relation to it.",
+        "verdict": "pass"
+      },
+      "category": "天体",
+      "clarity": "Very clear and specific.",
+      "concreteness": "High; a physical planet in space.",
+      "definition": "The largest planet in the Solar System.",
+      "dxy": 0.35493409633636475,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": true,
+      "familiarity": "Very familiar.",
+      "generation_rank": 3,
+      "id": "c18-06-y-03",
+      "name": "Jupiter",
+      "pair_id": "c18-06-03",
+      "pos": "proper noun",
+      "rank": 1,
+      "token_diff": 0,
+      "x_id": "c18-06",
+      "x_tokens": 2,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Low; usually refers to the planet.",
+      "audit": {
+        "id": "c18-06-y-04",
+        "missing_aliases": [],
+        "reason": "The definition accurately identifies Saturn by its position and prominent rings. It is a proper noun, like X, and is neither a synonym nor an alias of Mars, nor in a direct hypernym or hyponym relation to it.",
+        "verdict": "pass"
+      },
+      "category": "天体",
+      "clarity": "Very clear and specific.",
+      "concreteness": "High; a physical planet in space.",
+      "definition": "The sixth planet from the Sun, known for its prominent rings.",
+      "dxy": 0.34257185459136963,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": true,
+      "familiarity": "Very familiar.",
+      "generation_rank": 4,
+      "id": "c18-06-y-04",
+      "name": "Saturn",
+      "pair_id": "c18-06-04",
+      "pos": "proper noun",
+      "rank": 3,
+      "token_diff": 0,
+      "x_id": "c18-06",
+      "x_tokens": 2,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Moderate; it can also refer to a chemical element.",
+      "audit": {
+        "id": "c18-06-y-05",
+        "missing_aliases": [],
+        "reason": "The definition clearly and accurately identifies Mercury as the planet closest to the Sun. It is a proper noun, like X, and is neither a synonym nor an alias of Mars, nor in a direct hypernym or hyponym relation to it. The name also refers to the chemical element, but the definition resolves that ambiguity.",
+        "verdict": "pass"
+      },
+      "category": "天体",
+      "clarity": "Clear, though the name has other common meanings.",
+      "concreteness": "High; a physical planet in space.",
+      "definition": "The planet closest to the Sun.",
+      "dxy": 0.2243046760559082,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": true,
+      "familiarity": "Very familiar.",
+      "generation_rank": 5,
+      "id": "c18-06-y-05",
+      "name": "Mercury",
+      "pair_id": "c18-06-05",
+      "pos": "proper noun",
+      "rank": 4,
+      "token_diff": 0,
+      "x_id": "c18-06",
+      "x_tokens": 2,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Low; usually refers to the planet.",
+      "audit": {
+        "id": "c18-06-y-06",
+        "missing_aliases": [],
+        "reason": "The definition clearly and accurately identifies Neptune. It is a proper noun, like X, and is neither a synonym nor an alias of Mars, nor in a direct hypernym or hyponym relation to it.",
+        "verdict": "pass"
+      },
+      "category": "天体",
+      "clarity": "Very clear and specific.",
+      "concreteness": "High; a physical planet in space.",
+      "definition": "The eighth planet from the Sun.",
+      "dxy": 0.19550371170043945,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": true,
+      "familiarity": "Familiar.",
+      "generation_rank": 6,
+      "id": "c18-06-y-06",
+      "name": "Neptune",
+      "pair_id": "c18-06-06",
+      "pos": "proper noun",
+      "rank": 5,
+      "token_diff": 0,
+      "x_id": "c18-06",
+      "x_tokens": 2,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Low; usually refers to the planet.",
+      "audit": {
+        "id": "c18-06-y-07",
+        "missing_aliases": [],
+        "reason": "The definition clearly and accurately identifies Uranus. It is a proper noun, like X, and is neither a synonym nor an alias of Mars, nor in a direct hypernym or hyponym relation to it.",
+        "verdict": "pass"
+      },
+      "category": "天体",
+      "clarity": "Very clear and specific.",
+      "concreteness": "High; a physical planet in space.",
+      "definition": "The seventh planet from the Sun.",
+      "dxy": 0.17827588319778442,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Familiar.",
+      "generation_rank": 7,
+      "id": "c18-06-y-07",
+      "name": "Uranus",
+      "pair_id": "c18-06-07",
+      "pos": "proper noun",
+      "rank": 9,
+      "token_diff": 1,
+      "x_id": "c18-06",
+      "x_tokens": 2,
+      "y_tokens": 3
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Low; usually refers to the dwarf planet.",
+      "audit": {
+        "id": "c18-06-y-08",
+        "missing_aliases": [],
+        "reason": "The definition accurately identifies Pluto as a dwarf planet in the outer Solar System. It is a proper noun, like X, and is neither a synonym nor an alias of Mars, nor in a direct hypernym or hyponym relation to it.",
+        "verdict": "pass"
+      },
+      "category": "天体",
+      "clarity": "Very clear and specific.",
+      "concreteness": "High; a physical object in space.",
+      "definition": "A dwarf planet in the outer Solar System.",
+      "dxy": 0.3531864881515503,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": true,
+      "familiarity": "Very familiar.",
+      "generation_rank": 8,
+      "id": "c18-06-y-08",
+      "name": "Pluto",
+      "pair_id": "c18-06-08",
+      "pos": "proper noun",
+      "rank": 2,
+      "token_diff": 0,
+      "x_id": "c18-06",
+      "x_tokens": 2,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [
+        "Sol"
+      ],
+      "ambiguity": "Low; usually refers to Earth's star.",
+      "audit": {
+        "id": "c18-06-y-09",
+        "missing_aliases": [
+          "Sol"
+        ],
+        "reason": "The definition clearly and accurately identifies the Sun. It is a proper noun, like X, and is neither a synonym nor an alias of Mars, nor in a direct hypernym or hyponym relation to it.",
+        "verdict": "pass"
+      },
+      "category": "天体",
+      "clarity": "Very clear and specific.",
+      "concreteness": "High; a physical star in space.",
+      "definition": "The star at the center of the Solar System.",
+      "dxy": 0.37158942222595215,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Very familiar.",
+      "generation_rank": 9,
+      "id": "c18-06-y-09",
+      "name": "Sun",
+      "pair_id": "c18-06-09",
+      "pos": "proper noun",
+      "rank": 8,
+      "token_diff": 1,
+      "x_id": "c18-06",
+      "x_tokens": 2,
+      "y_tokens": 1
+    },
+    {
+      "aliases": [
+        "Luna"
+      ],
+      "ambiguity": "Moderate; it can also mean a natural satellite of another planet.",
+      "audit": {
+        "id": "c18-06-y-10",
+        "missing_aliases": [
+          "Luna"
+        ],
+        "reason": "The definition clearly identifies Earth's natural satellite. It is a proper noun, like X, and is neither a synonym nor an alias of Mars, nor in a direct hypernym or hyponym relation to it. The name can also refer generically to natural satellites, but the definition disambiguates it.",
+        "verdict": "pass"
+      },
+      "category": "天体",
+      "clarity": "Clear in its usual Earth-related sense.",
+      "concreteness": "High; a physical object in space.",
+      "definition": "The natural satellite that orbits Earth.",
+      "dxy": 0.4742649793624878,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Very familiar.",
+      "generation_rank": 10,
+      "id": "c18-06-y-10",
+      "name": "Moon",
+      "pair_id": "c18-06-10",
+      "pos": "proper noun",
+      "rank": 7,
+      "token_diff": 1,
+      "x_id": "c18-06",
+      "x_tokens": 2,
+      "y_tokens": 1
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Low; usually refers to a small Solar System body.",
+      "audit": {
+        "id": "c18-06-y-11",
+        "missing_aliases": [],
+        "reason": "The definition is broadly accurate, but “asteroid” is a common noun, unlike the proper noun X.",
+        "verdict": "fail"
+      },
+      "category": "天体",
+      "clarity": "Clear and specific.",
+      "concreteness": "High; a physical object in space.",
+      "definition": "A small rocky body that orbits the Sun.",
+      "dxy": 0.43005943298339844,
+      "eligible": false,
+      "excluded_reasons": [
+        "concept_audit_fail",
+        "part_of_speech"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "Familiar.",
+      "generation_rank": 11,
+      "id": "c18-06-y-11",
+      "name": "asteroid",
+      "pair_id": "c18-06-11",
+      "pos": "common noun",
+      "rank": null,
+      "token_diff": 0,
+      "x_id": "c18-06",
+      "x_tokens": 2,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Low; usually refers to an icy Solar System body.",
+      "audit": {
+        "id": "c18-06-y-12",
+        "missing_aliases": [],
+        "reason": "The definition is clear and broadly accurate, but “comet” is a common noun, unlike the proper noun X.",
+        "verdict": "fail"
+      },
+      "category": "天体",
+      "clarity": "Clear and specific.",
+      "concreteness": "High; a physical object in space.",
+      "definition": "A small icy body that can form a glowing tail near the Sun.",
+      "dxy": 0.6037545204162598,
+      "eligible": false,
+      "excluded_reasons": [
+        "concept_audit_fail",
+        "part_of_speech"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "Familiar.",
+      "generation_rank": 12,
+      "id": "c18-06-y-12",
+      "name": "comet",
+      "pair_id": "c18-06-12",
+      "pos": "common noun",
+      "rank": null,
+      "token_diff": 0,
+      "x_id": "c18-06",
+      "x_tokens": 2,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Low; usually refers to an astronomical system.",
+      "audit": {
+        "id": "c18-06-y-13",
+        "missing_aliases": [],
+        "reason": "The definition clearly and accurately describes a galaxy, but “galaxy” is a common noun, unlike the proper noun X.",
+        "verdict": "fail"
+      },
+      "category": "天体",
+      "clarity": "Clear and specific.",
+      "concreteness": "High; a physical structure in space.",
+      "definition": "A vast system of stars, gas, and dust held together by gravity.",
+      "dxy": 0.5898265242576599,
+      "eligible": false,
+      "excluded_reasons": [
+        "concept_audit_fail",
+        "part_of_speech"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "Familiar.",
+      "generation_rank": 13,
+      "id": "c18-06-y-13",
+      "name": "galaxy",
+      "pair_id": "c18-06-13",
+      "pos": "common noun",
+      "rank": null,
+      "token_diff": 0,
+      "x_id": "c18-06",
+      "x_tokens": 2,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Low; usually refers to an interstellar cloud.",
+      "audit": {
+        "id": "c18-06-y-14",
+        "missing_aliases": [],
+        "reason": "The definition clearly describes a nebula, though it is broad; “nebula” is a common noun, unlike the proper noun X.",
+        "verdict": "fail"
+      },
+      "category": "天体",
+      "clarity": "Clear and specific.",
+      "concreteness": "High; a physical cloud in space.",
+      "definition": "A cloud of gas and dust in space.",
+      "dxy": 0.6836094260215759,
+      "eligible": false,
+      "excluded_reasons": [
+        "concept_audit_fail",
+        "part_of_speech"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "Somewhat familiar.",
+      "generation_rank": 14,
+      "id": "c18-06-y-14",
+      "name": "nebula",
+      "pair_id": "c18-06-14",
+      "pos": "common noun",
+      "rank": null,
+      "token_diff": 1,
+      "x_id": "c18-06",
+      "x_tokens": 2,
+      "y_tokens": 3
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Low; usually refers to an optical instrument.",
+      "audit": {
+        "id": "c18-06-y-15",
+        "missing_aliases": [],
+        "reason": "The definition is clear but broad; “telescope” is a common noun, unlike the proper noun X.",
+        "verdict": "fail"
+      },
+      "category": "天体",
+      "clarity": "Clear and specific.",
+      "concreteness": "High; a tangible instrument.",
+      "definition": "An instrument used to observe distant objects.",
+      "dxy": 0.7110680937767029,
+      "eligible": false,
+      "excluded_reasons": [
+        "concept_audit_fail",
+        "part_of_speech"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "Very familiar.",
+      "generation_rank": 15,
+      "id": "c18-06-y-15",
+      "name": "telescope",
+      "pair_id": "c18-06-15",
+      "pos": "common noun",
+      "rank": null,
+      "token_diff": 0,
+      "x_id": "c18-06",
+      "x_tokens": 2,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Low; usually refers to a space traveler.",
+      "audit": {
+        "id": "c18-06-y-16",
+        "missing_aliases": [],
+        "reason": "The definition clearly and accurately describes an astronaut, but “astronaut” is a common noun, unlike the proper noun X.",
+        "verdict": "fail"
+      },
+      "category": "天体",
+      "clarity": "Clear and specific.",
+      "concreteness": "High; a person.",
+      "definition": "A person trained to travel and work in space.",
+      "dxy": 0.8157590627670288,
+      "eligible": false,
+      "excluded_reasons": [
+        "concept_audit_fail",
+        "part_of_speech"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "Very familiar.",
+      "generation_rank": 16,
+      "id": "c18-06-y-16",
+      "name": "astronaut",
+      "pair_id": "c18-06-16",
+      "pos": "common noun",
+      "rank": null,
+      "token_diff": 0,
+      "x_id": "c18-06",
+      "x_tokens": 2,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Moderate; it can also refer to a weapon or a plant.",
+      "audit": {
+        "id": "c18-06-y-17",
+        "missing_aliases": [],
+        "reason": "The definition broadly describes a rocket, but “rocket” is a common noun, unlike the proper noun X.",
+        "verdict": "fail"
+      },
+      "category": "天体",
+      "clarity": "Clear, though the word has other meanings.",
+      "concreteness": "High; a physical vehicle.",
+      "definition": "A vehicle powered by an engine that expels hot gases.",
+      "dxy": 0.8053380846977234,
+      "eligible": false,
+      "excluded_reasons": [
+        "concept_audit_fail",
+        "part_of_speech"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "Very familiar.",
+      "generation_rank": 17,
+      "id": "c18-06-y-17",
+      "name": "rocket",
+      "pair_id": "c18-06-17",
+      "pos": "common noun",
+      "rank": null,
+      "token_diff": 1,
+      "x_id": "c18-06",
+      "x_tokens": 2,
+      "y_tokens": 1
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Low; usually refers to a geological feature.",
+      "audit": {
+        "id": "c18-06-y-18",
+        "missing_aliases": [],
+        "reason": "The definition clearly and accurately describes a volcano, but “volcano” is a common noun, unlike the proper noun X.",
+        "verdict": "fail"
+      },
+      "category": "天体",
+      "clarity": "Clear and specific.",
+      "concreteness": "High; a physical landform.",
+      "definition": "An opening in Earth's crust through which molten rock and gases can escape.",
+      "dxy": 0.7047444581985474,
+      "eligible": false,
+      "excluded_reasons": [
+        "concept_audit_fail",
+        "part_of_speech"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "Very familiar.",
+      "generation_rank": 18,
+      "id": "c18-06-y-18",
+      "name": "volcano",
+      "pair_id": "c18-06-18",
+      "pos": "common noun",
+      "rank": null,
+      "token_diff": 0,
+      "x_id": "c18-06",
+      "x_tokens": 2,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Low; usually refers to a large body of seawater.",
+      "audit": {
+        "id": "c18-06-y-19",
+        "missing_aliases": [],
+        "reason": "The definition clearly and accurately describes an ocean, but “ocean” is a common noun, unlike the proper noun X.",
+        "verdict": "fail"
+      },
+      "category": "天体",
+      "clarity": "Clear and specific.",
+      "concreteness": "High; a physical body of water.",
+      "definition": "A vast body of salt water covering much of Earth's surface.",
+      "dxy": 0.6797121167182922,
+      "eligible": false,
+      "excluded_reasons": [
+        "concept_audit_fail",
+        "part_of_speech"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "Very familiar.",
+      "generation_rank": 19,
+      "id": "c18-06-y-19",
+      "name": "ocean",
+      "pair_id": "c18-06-19",
+      "pos": "common noun",
+      "rank": null,
+      "token_diff": 0,
+      "x_id": "c18-06",
+      "x_tokens": 2,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Low; usually refers to a dry landscape.",
+      "audit": {
+        "id": "c18-06-y-20",
+        "missing_aliases": [],
+        "reason": "The definition clearly and accurately describes a desert, but “desert” is a common noun, unlike the proper noun X.",
+        "verdict": "fail"
+      },
+      "category": "天体",
+      "clarity": "Clear and specific.",
+      "concreteness": "High; a physical landscape.",
+      "definition": "A dry region that receives very little precipitation.",
+      "dxy": 0.8234832286834717,
+      "eligible": false,
+      "excluded_reasons": [
+        "concept_audit_fail",
+        "part_of_speech"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "Very familiar.",
+      "generation_rank": 20,
+      "id": "c18-06-y-20",
+      "name": "desert",
+      "pair_id": "c18-06-20",
+      "pos": "common noun",
+      "rank": null,
+      "token_diff": 0,
+      "x_id": "c18-06",
+      "x_tokens": 2,
+      "y_tokens": 2
+    }
+  ]
+}

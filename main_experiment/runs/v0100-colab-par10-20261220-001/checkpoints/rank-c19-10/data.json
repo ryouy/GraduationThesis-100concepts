@@ -1,0 +1,713 @@
+{
+  "models": {
+    "api": {
+      "model": "gpt-6-luna",
+      "reasoning_effort": "medium",
+      "temperature": null
+    },
+    "embedding": {
+      "id": "sentence-transformers/all-mpnet-base-v2",
+      "revision": "e8c3b32edf5434bc2275fc9bab85f82640a19130"
+    },
+    "models": {
+      "0.5B": {
+        "hidden_size": 896,
+        "id": "Qwen/Qwen2.5-0.5B-Instruct",
+        "layers": 24,
+        "revision": "7ae557604adf67be50417f59c2c2f167def9a775"
+      },
+      "1.5B": {
+        "id": "Qwen/Qwen2.5-1.5B-Instruct",
+        "revision": null
+      },
+      "3B": {
+        "id": "Qwen/Qwen2.5-3B-Instruct",
+        "revision": null
+      },
+      "7B": {
+        "id": "Qwen/Qwen2.5-7B-Instruct",
+        "revision": null
+      }
+    },
+    "primary": "0.5B"
+  },
+  "x": {
+    "aliases": [
+      "motorist",
+      "vehicle operator"
+    ],
+    "ambiguity": "Moderate; can refer to professional or nonprofessional driving.",
+    "audit": {
+      "id": "c19-10",
+      "missing_aliases": [],
+      "reason": "The definition is clear and accurate for the common transport-related meaning of “driver.” The noun part of speech is correct; “motorist” is narrower in some uses, while “vehicle operator” is a reasonable descriptive alternative.",
+      "verdict": "pass"
+    },
+    "category": "職業",
+    "clarity": "Clear, though the job type may vary.",
+    "concreteness": "High; a person performing a recognizable activity.",
+    "definition": "A driver operates a vehicle to transport people or goods.",
+    "excluded_reasons": [],
+    "familiarity": "Very familiar to most people.",
+    "generation_rank": 10,
+    "id": "c19-10",
+    "name": "driver",
+    "pos": "noun"
+  },
+  "y_candidates": [
+    {
+      "aliases": [
+        "auto mechanic",
+        "motor mechanic"
+      ],
+      "ambiguity": "May work on vehicles or other machines.",
+      "audit": {
+        "id": "c19-10-y-01",
+        "missing_aliases": [
+          "motor mechanic"
+        ],
+        "reason": "The definition is clear and accurate for the common occupation. “Mechanic” is a familiar noun, and this machine-repairing role is not a synonym or direct hypernym or hyponym of “driver.”",
+        "verdict": "pass"
+      },
+      "category": "職業",
+      "clarity": "Clear occupation with a recognizable purpose.",
+      "concreteness": "High; a person performing hands-on work.",
+      "definition": "A mechanic repairs and maintains machines, especially vehicles.",
+      "dxy": 0.47059857845306396,
+      "eligible": false,
+      "excluded_reasons": [
+        "token_difference"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "Very familiar to most people.",
+      "generation_rank": 1,
+      "id": "c19-10-y-01",
+      "name": "mechanic",
+      "pair_id": "c19-10-01",
+      "pos": "noun",
+      "rank": null,
+      "token_diff": 2,
+      "x_id": "c19-10",
+      "x_tokens": 1,
+      "y_tokens": 3
+    },
+    {
+      "aliases": [
+        "rider",
+        "traveler"
+      ],
+      "ambiguity": "May travel by road, rail, air, or water.",
+      "audit": {
+        "id": "c19-10-y-02",
+        "missing_aliases": [
+          "rider"
+        ],
+        "reason": "The definition clearly distinguishes a passenger from the person operating the vehicle. “Passenger” is a familiar noun and is not a synonym or direct hypernym or hyponym of “driver.” “Traveler” is broader than “passenger.”",
+        "verdict": "pass"
+      },
+      "category": "職業",
+      "clarity": "Clear role in transportation.",
+      "concreteness": "High; a person traveling in a vehicle.",
+      "definition": "A passenger travels in a vehicle without operating it.",
+      "dxy": 0.36124712228775024,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Very familiar to most people.",
+      "generation_rank": 2,
+      "id": "c19-10-y-02",
+      "name": "passenger",
+      "pair_id": "c19-10-02",
+      "pos": "noun",
+      "rank": 13,
+      "token_diff": 1,
+      "x_id": "c19-10",
+      "x_tokens": 1,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [
+        "walker"
+      ],
+      "ambiguity": "Usually means someone walking in a public place.",
+      "audit": {
+        "id": "c19-10-y-03",
+        "missing_aliases": [],
+        "reason": "The definition is clear and accurate for the common meaning. “Pedestrian” is a familiar noun and is not a synonym or direct hypernym or hyponym of “driver.”",
+        "verdict": "pass"
+      },
+      "category": "職業",
+      "clarity": "Clear and distinct from vehicle travel.",
+      "concreteness": "High; a person moving on foot.",
+      "definition": "A pedestrian travels on foot, especially along streets or roads.",
+      "dxy": 0.6441237330436707,
+      "eligible": false,
+      "excluded_reasons": [
+        "token_difference"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "Very familiar to most people.",
+      "generation_rank": 3,
+      "id": "c19-10-y-03",
+      "name": "pedestrian",
+      "pair_id": "c19-10-03",
+      "pos": "noun",
+      "rank": null,
+      "token_diff": 2,
+      "x_id": "c19-10",
+      "x_tokens": 1,
+      "y_tokens": 3
+    },
+    {
+      "aliases": [
+        "bicyclist"
+      ],
+      "ambiguity": "May refer to a casual rider or a competitive athlete.",
+      "audit": {
+        "id": "c19-10-y-04",
+        "missing_aliases": [],
+        "reason": "The definition is clear and accurate. “Cyclist” is a familiar noun; riding a bicycle is distinct from the common meaning of “driver,” and the terms are not direct synonyms or hypernym/hyponym counterparts.",
+        "verdict": "pass"
+      },
+      "category": "職業",
+      "clarity": "Clear activity and role.",
+      "concreteness": "High; a person riding a bicycle.",
+      "definition": "A cyclist rides a bicycle.",
+      "dxy": 0.7337677478790283,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": true,
+      "familiarity": "Very familiar to most people.",
+      "generation_rank": 4,
+      "id": "c19-10-y-04",
+      "name": "cyclist",
+      "pair_id": "c19-10-04",
+      "pos": "noun",
+      "rank": 3,
+      "token_diff": 1,
+      "x_id": "c19-10",
+      "x_tokens": 1,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [
+        "traffic cop",
+        "traffic police officer"
+      ],
+      "ambiguity": "The title and duties vary by jurisdiction.",
+      "audit": {
+        "id": "c19-10-y-05",
+        "missing_aliases": [
+          "traffic police officer"
+        ],
+        "reason": "The definition is clear and broadly accurate, though duties and titles vary by jurisdiction. “Traffic officer” is a familiar noun and is not a synonym or direct hypernym or hyponym of “driver.”",
+        "verdict": "pass"
+      },
+      "category": "職業",
+      "clarity": "Clear public-safety role.",
+      "concreteness": "High; a person working in road enforcement.",
+      "definition": "A traffic officer enforces rules that govern road use.",
+      "dxy": 0.4741630554199219,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Familiar to most people.",
+      "generation_rank": 5,
+      "id": "c19-10-y-05",
+      "name": "traffic officer",
+      "pair_id": "c19-10-05",
+      "pos": "noun",
+      "rank": 11,
+      "token_diff": 1,
+      "x_id": "c19-10",
+      "x_tokens": 1,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [],
+      "ambiguity": "May work in transport, emergency services, or other fields.",
+      "audit": {
+        "id": "c19-10-y-06",
+        "missing_aliases": [],
+        "reason": "The definition accurately covers common transport and workforce-dispatch roles. “Dispatcher” is a noun and is not a synonym or direct hypernym or hyponym of “driver.”",
+        "verdict": "pass"
+      },
+      "category": "職業",
+      "clarity": "Clear role, though the workplace can vary.",
+      "concreteness": "Medium; a person coordinating activity, often remotely.",
+      "definition": "A dispatcher coordinates the movement of vehicles or the response of workers.",
+      "dxy": 0.4469949007034302,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Fairly familiar to most people.",
+      "generation_rank": 6,
+      "id": "c19-10-y-06",
+      "name": "dispatcher",
+      "pair_id": "c19-10-06",
+      "pos": "noun",
+      "rank": 7,
+      "token_diff": 0,
+      "x_id": "c19-10",
+      "x_tokens": 1,
+      "y_tokens": 1
+    },
+    {
+      "aliases": [],
+      "ambiguity": "May refer to a person or a navigation device.",
+      "audit": {
+        "id": "c19-10-y-07",
+        "missing_aliases": [],
+        "reason": "The definition is clear and accurate for a common meaning, although “navigator” can also refer to a device or have other specialized uses. It is a noun and is not a synonym or direct hypernym or hyponym of “driver.”",
+        "verdict": "pass"
+      },
+      "category": "職業",
+      "clarity": "Clear function, with some variation in use.",
+      "concreteness": "Medium; often a person guiding a journey.",
+      "definition": "A navigator plans or directs a route from one place to another.",
+      "dxy": 0.6356444954872131,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": true,
+      "familiarity": "Familiar to most people.",
+      "generation_rank": 7,
+      "id": "c19-10-y-07",
+      "name": "navigator",
+      "pair_id": "c19-10-07",
+      "pos": "noun",
+      "rank": 2,
+      "token_diff": 0,
+      "x_id": "c19-10",
+      "x_tokens": 1,
+      "y_tokens": 1
+    },
+    {
+      "aliases": [
+        "aircraft pilot",
+        "aviator"
+      ],
+      "ambiguity": "Can also refer to a test episode or a guiding person in other settings.",
+      "audit": {
+        "id": "c19-10-y-08",
+        "missing_aliases": [
+          "aircraft pilot"
+        ],
+        "reason": "The definition is clear and accurate for the aviation occupation. “Pilot” is a familiar noun; in its ordinary sense it is not a synonym or direct hypernym or hyponym of “driver.”",
+        "verdict": "pass"
+      },
+      "category": "職業",
+      "clarity": "Clear occupation in its aviation sense.",
+      "concreteness": "High; a person working with an aircraft.",
+      "definition": "A pilot operates and guides an aircraft.",
+      "dxy": 0.5308187007904053,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Very familiar to most people.",
+      "generation_rank": 8,
+      "id": "c19-10-y-08",
+      "name": "pilot",
+      "pair_id": "c19-10-08",
+      "pos": "noun",
+      "rank": 9,
+      "token_diff": 1,
+      "x_id": "c19-10",
+      "x_tokens": 1,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [
+        "mariner",
+        "seafarer",
+        "seaman"
+      ],
+      "ambiguity": "May describe a professional crew member or a recreational mariner.",
+      "audit": {
+        "id": "c19-10-y-09",
+        "missing_aliases": [
+          "mariner",
+          "seaman"
+        ],
+        "reason": "The definition is clear and accurate for the common occupation, while allowing for professional and recreational contexts. “Sailor” is a noun and is not a synonym or direct hypernym or hyponym of “driver.”",
+        "verdict": "pass"
+      },
+      "category": "職業",
+      "clarity": "Clear role associated with vessels.",
+      "concreteness": "High; a person working at sea.",
+      "definition": "A sailor works aboard a ship or other vessel.",
+      "dxy": 0.5926691293716431,
+      "eligible": false,
+      "excluded_reasons": [
+        "token_difference"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "Familiar to most people.",
+      "generation_rank": 9,
+      "id": "c19-10-y-09",
+      "name": "sailor",
+      "pair_id": "c19-10-09",
+      "pos": "noun",
+      "rank": null,
+      "token_diff": 2,
+      "x_id": "c19-10",
+      "x_tokens": 1,
+      "y_tokens": 3
+    },
+    {
+      "aliases": [
+        "train conductor"
+      ],
+      "ambiguity": "Can also mean a person leading an orchestra or an electrical material.",
+      "audit": {
+        "id": "c19-10-y-10",
+        "missing_aliases": [
+          "train conductor"
+        ],
+        "reason": "The definition describes a recognized transport meaning and is clear, though “conductor” has other common meanings. The noun is not a synonym or direct hypernym or hyponym of “driver.”",
+        "verdict": "pass"
+      },
+      "category": "職業",
+      "clarity": "Clear in a transport context, but the word has other meanings.",
+      "concreteness": "High; in transport, a person serving passengers.",
+      "definition": "A conductor collects fares or assists passengers on a train or bus.",
+      "dxy": 0.4487943649291992,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Familiar to most people.",
+      "generation_rank": 10,
+      "id": "c19-10-y-10",
+      "name": "conductor",
+      "pair_id": "c19-10-10",
+      "pos": "noun",
+      "rank": 12,
+      "token_diff": 1,
+      "x_id": "c19-10",
+      "x_tokens": 1,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [
+        "delivery person",
+        "messenger"
+      ],
+      "ambiguity": "May deliver items by foot, bicycle, or vehicle.",
+      "audit": {
+        "id": "c19-10-y-11",
+        "missing_aliases": [
+          "delivery person"
+        ],
+        "reason": "The definition is clear, but it is too restrictive: couriers deliver packages of varying sizes, not only small packages. “Courier” is a familiar noun and is not a synonym or direct hypernym or hyponym of “driver.”",
+        "verdict": "fail"
+      },
+      "category": "職業",
+      "clarity": "Clear occupation centered on delivery.",
+      "concreteness": "High; a person making deliveries.",
+      "definition": "A courier carries and delivers messages or small packages.",
+      "dxy": 0.46670931577682495,
+      "eligible": false,
+      "excluded_reasons": [
+        "concept_audit_fail"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "Familiar to most people.",
+      "generation_rank": 11,
+      "id": "c19-10-y-11",
+      "name": "courier",
+      "pair_id": "c19-10-11",
+      "pos": "noun",
+      "rank": null,
+      "token_diff": 1,
+      "x_id": "c19-10",
+      "x_tokens": 1,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [
+        "warehouse operative"
+      ],
+      "ambiguity": "Duties may include storage, packing, or inventory work.",
+      "audit": {
+        "id": "c19-10-y-12",
+        "missing_aliases": [],
+        "reason": "The definition is clear and accurate for the common occupation, with duties appropriately described broadly. “Warehouse worker” is a noun and is not a synonym or direct hypernym or hyponym of “driver.”",
+        "verdict": "pass"
+      },
+      "category": "職業",
+      "clarity": "Clear occupation tied to a specific workplace.",
+      "concreteness": "High; a person working with goods.",
+      "definition": "A warehouse worker handles, stores, or prepares goods in a warehouse.",
+      "dxy": 0.5252069234848022,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Familiar to most people.",
+      "generation_rank": 12,
+      "id": "c19-10-y-12",
+      "name": "warehouse worker",
+      "pair_id": "c19-10-12",
+      "pos": "noun",
+      "rank": 10,
+      "token_diff": 1,
+      "x_id": "c19-10",
+      "x_tokens": 1,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [
+        "petrol station attendant",
+        "service station attendant"
+      ],
+      "ambiguity": "Duties vary and may include fueling, sales, or basic vehicle care.",
+      "audit": {
+        "id": "c19-10-y-13",
+        "missing_aliases": [
+          "petrol station attendant"
+        ],
+        "reason": "The definition is clear and accurate for a common role, though attendants’ duties vary. “Gas station attendant” is a noun and is not a synonym or direct hypernym or hyponym of “driver.”",
+        "verdict": "pass"
+      },
+      "category": "職業",
+      "clarity": "Clear occupation in a recognizable setting.",
+      "concreteness": "High; a person serving customers at a station.",
+      "definition": "A gas station attendant serves customers at a fuel station.",
+      "dxy": 0.5169257521629333,
+      "eligible": false,
+      "excluded_reasons": [
+        "token_difference"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "Familiar to most people.",
+      "generation_rank": 13,
+      "id": "c19-10-y-13",
+      "name": "gas station attendant",
+      "pair_id": "c19-10-13",
+      "pos": "noun",
+      "rank": null,
+      "token_diff": 2,
+      "x_id": "c19-10",
+      "x_tokens": 1,
+      "y_tokens": 3
+    },
+    {
+      "aliases": [
+        "roadway"
+      ],
+      "ambiguity": "Can refer to a street, highway, or other route.",
+      "audit": {
+        "id": "c19-10-y-14",
+        "missing_aliases": [],
+        "reason": "The definition is clear and accurate for the common meaning of “road.” It is a familiar noun and is not a synonym or direct hypernym or hyponym of “driver.”",
+        "verdict": "pass"
+      },
+      "category": "職業",
+      "clarity": "Clear physical feature used for travel.",
+      "concreteness": "High; a visible route on land.",
+      "definition": "A road is a prepared route for people and vehicles to travel along.",
+      "dxy": 0.5318711996078491,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Very familiar to most people.",
+      "generation_rank": 14,
+      "id": "c19-10-y-14",
+      "name": "road",
+      "pair_id": "c19-10-14",
+      "pos": "noun",
+      "rank": 6,
+      "token_diff": 0,
+      "x_id": "c19-10",
+      "x_tokens": 1,
+      "y_tokens": 1
+    },
+    {
+      "aliases": [
+        "conveyance"
+      ],
+      "ambiguity": "Includes many kinds of transport, from cars to ships.",
+      "audit": {
+        "id": "c19-10-y-15",
+        "missing_aliases": [],
+        "reason": "The definition is clear and accurate for the common meaning. “Vehicle” is a familiar noun, not a person or a synonym or direct hypernym or hyponym of “driver.”",
+        "verdict": "pass"
+      },
+      "category": "職業",
+      "clarity": "Clear general term for transport machines.",
+      "concreteness": "High; a physical means of transport.",
+      "definition": "A vehicle is a machine used to transport people or goods.",
+      "dxy": 0.2938101291656494,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Very familiar to most people.",
+      "generation_rank": 15,
+      "id": "c19-10-y-15",
+      "name": "vehicle",
+      "pair_id": "c19-10-15",
+      "pos": "noun",
+      "rank": 8,
+      "token_diff": 0,
+      "x_id": "c19-10",
+      "x_tokens": 1,
+      "y_tokens": 1
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Found in many road vehicles, with designs that vary.",
+      "audit": {
+        "id": "c19-10-y-16",
+        "missing_aliases": [],
+        "reason": "The definition is clear and accurate. “Steering wheel” is a familiar noun for a vehicle control and is not a synonym or direct hypernym or hyponym of “driver.”",
+        "verdict": "pass"
+      },
+      "category": "職業",
+      "clarity": "Clear object with a specific function.",
+      "concreteness": "High; a tangible vehicle control.",
+      "definition": "A steering wheel is a control used to change the direction of a vehicle.",
+      "dxy": 0.5710376501083374,
+      "eligible": false,
+      "excluded_reasons": [
+        "token_difference"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "Very familiar to most people.",
+      "generation_rank": 16,
+      "id": "c19-10-y-16",
+      "name": "steering wheel",
+      "pair_id": "c19-10-16",
+      "pos": "noun",
+      "rank": null,
+      "token_diff": 2,
+      "x_id": "c19-10",
+      "x_tokens": 1,
+      "y_tokens": 3
+    },
+    {
+      "aliases": [
+        "car park"
+      ],
+      "ambiguity": "May be open-air or part of a larger structure.",
+      "audit": {
+        "id": "c19-10-y-17",
+        "missing_aliases": [],
+        "reason": "The definition is clear and accurate. “Parking lot” is a familiar noun and is not a synonym or direct hypernym or hyponym of “driver.”",
+        "verdict": "pass"
+      },
+      "category": "職業",
+      "clarity": "Clear place with a specific purpose.",
+      "concreteness": "High; a recognizable place for vehicles.",
+      "definition": "A parking lot is an area set aside for parking vehicles.",
+      "dxy": 0.6993381381034851,
+      "eligible": false,
+      "excluded_reasons": [
+        "token_difference"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "Very familiar to most people.",
+      "generation_rank": 17,
+      "id": "c19-10-y-17",
+      "name": "parking lot",
+      "pair_id": "c19-10-17",
+      "pos": "noun",
+      "rank": null,
+      "token_diff": 2,
+      "x_id": "c19-10",
+      "x_tokens": 1,
+      "y_tokens": 3
+    },
+    {
+      "aliases": [
+        "bus station"
+      ],
+      "ambiguity": "May be a simple roadside marker or a larger shelter.",
+      "audit": {
+        "id": "c19-10-y-18",
+        "missing_aliases": [],
+        "reason": "The definition is clear and accurate. “Bus stop” is a familiar noun and is not a synonym or direct hypernym or hyponym of “driver.” The listed alias “bus station” is not equivalent: a station is a different, typically larger facility.",
+        "verdict": "pass"
+      },
+      "category": "職業",
+      "clarity": "Clear feature of public transport.",
+      "concreteness": "High; a specific place used by passengers.",
+      "definition": "A bus stop is a designated place where buses pick up or set down passengers.",
+      "dxy": 0.6528385877609253,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": true,
+      "familiarity": "Very familiar to most people.",
+      "generation_rank": 18,
+      "id": "c19-10-y-18",
+      "name": "bus stop",
+      "pair_id": "c19-10-18",
+      "pos": "noun",
+      "rank": 4,
+      "token_diff": 1,
+      "x_id": "c19-10",
+      "x_tokens": 1,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [],
+      "ambiguity": "May be printed, digital, or designed for a particular subject.",
+      "audit": {
+        "id": "c19-10-y-19",
+        "missing_aliases": [],
+        "reason": "The definition is clear and accurate for the common meaning. “Map” is a familiar noun and is not a synonym or direct hypernym or hyponym of “driver.”",
+        "verdict": "pass"
+      },
+      "category": "職業",
+      "clarity": "Clear tool for understanding places and routes.",
+      "concreteness": "Medium; a physical or digital information display.",
+      "definition": "A map is a visual representation of an area that helps people understand locations and routes.",
+      "dxy": 0.8540183901786804,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": true,
+      "familiarity": "Very familiar to most people.",
+      "generation_rank": 19,
+      "id": "c19-10-y-19",
+      "name": "map",
+      "pair_id": "c19-10-19",
+      "pos": "noun",
+      "rank": 1,
+      "token_diff": 0,
+      "x_id": "c19-10",
+      "x_tokens": 1,
+      "y_tokens": 1
+    },
+    {
+      "aliases": [
+        "stoplight",
+        "traffic signal"
+      ],
+      "ambiguity": "Signal designs and rules vary by location.",
+      "audit": {
+        "id": "c19-10-y-20",
+        "missing_aliases": [
+          "stoplight"
+        ],
+        "reason": "The definition is clear and accurate for a common traffic light; signal designs and rules can vary. “Traffic light” is a familiar noun and is not a synonym or direct hypernym or hyponym of “driver.”",
+        "verdict": "pass"
+      },
+      "category": "職業",
+      "clarity": "Clear device with a recognizable purpose.",
+      "concreteness": "High; a visible roadside device.",
+      "definition": "A traffic light uses colored signals to control movement at a road junction.",
+      "dxy": 0.6252310276031494,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": true,
+      "familiarity": "Very familiar to most people.",
+      "generation_rank": 20,
+      "id": "c19-10-y-20",
+      "name": "traffic light",
+      "pair_id": "c19-10-20",
+      "pos": "noun",
+      "rank": 5,
+      "token_diff": 1,
+      "x_id": "c19-10",
+      "x_tokens": 1,
+      "y_tokens": 2
+    }
+  ]
+}

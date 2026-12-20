@@ -1,0 +1,765 @@
+{
+  "models": {
+    "api": {
+      "model": "gpt-6-luna",
+      "reasoning_effort": "medium",
+      "temperature": null
+    },
+    "embedding": {
+      "id": "sentence-transformers/all-mpnet-base-v2",
+      "revision": "e8c3b32edf5434bc2275fc9bab85f82640a19130"
+    },
+    "models": {
+      "0.5B": {
+        "hidden_size": 896,
+        "id": "Qwen/Qwen2.5-0.5B-Instruct",
+        "layers": 24,
+        "revision": "7ae557604adf67be50417f59c2c2f167def9a775"
+      },
+      "1.5B": {
+        "id": "Qwen/Qwen2.5-1.5B-Instruct",
+        "revision": null
+      },
+      "3B": {
+        "id": "Qwen/Qwen2.5-3B-Instruct",
+        "revision": null
+      },
+      "7B": {
+        "id": "Qwen/Qwen2.5-7B-Instruct",
+        "revision": null
+      }
+    },
+    "primary": "0.5B"
+  },
+  "x": {
+    "aliases": [
+      "agricultural worker",
+      "agriculturist"
+    ],
+    "ambiguity": "Low; usually means someone who works in agriculture.",
+    "audit": {
+      "id": "c19-07",
+      "missing_aliases": [
+        "agriculturist"
+      ],
+      "reason": "The definition is clear and broadly accurate, and the noun part of speech is correct. However, “agricultural worker” is broader than “farmer” and is not a reliable alternate name for it.",
+      "verdict": "fail"
+    },
+    "category": "職業",
+    "clarity": "Clear and specific.",
+    "concreteness": "High; a person with a recognizable role.",
+    "definition": "A farmer grows crops or raises animals for food and other products.",
+    "excluded_reasons": [
+      "concept_audit_fail"
+    ],
+    "familiarity": "Familiar to most people.",
+    "generation_rank": 7,
+    "id": "c19-07",
+    "name": "farmer",
+    "pos": "noun"
+  },
+  "y_candidates": [
+    {
+      "aliases": [
+        "horticulturist"
+      ],
+      "ambiguity": "Low; usually refers to someone who tends plants.",
+      "audit": {
+        "id": "c19-07-y-01",
+        "missing_aliases": [],
+        "reason": "The definition is clear and accurate, and the noun part of speech matches X. However, “horticulturist” is a related specialist role, not a reliable alternate name for every gardener.",
+        "verdict": "fail"
+      },
+      "category": "職業",
+      "clarity": "Clear and specific.",
+      "concreteness": "High; a person with a recognizable role.",
+      "definition": "A gardener grows and cares for plants.",
+      "dxy": 0.3713996410369873,
+      "eligible": false,
+      "excluded_reasons": [
+        "concept_audit_fail",
+        "X_ineligible"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "Familiar to most people.",
+      "generation_rank": 1,
+      "id": "c19-07-y-01",
+      "name": "gardener",
+      "pair_id": "c19-07-01",
+      "pos": "noun",
+      "rank": null,
+      "token_diff": 0,
+      "x_id": "c19-07",
+      "x_tokens": 2,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [
+        "agricultural scientist",
+        "crop scientist"
+      ],
+      "ambiguity": "Low; refers to a specialist in crop and soil science.",
+      "audit": {
+        "id": "c19-07-y-02",
+        "missing_aliases": [
+          "agricultural scientist",
+          "crop scientist"
+        ],
+        "reason": "The definition is clear and accurate for this specialized noun, and the part of speech matches X. It is neither synonymous with nor a direct hypernym or hyponym of farmer.",
+        "verdict": "pass"
+      },
+      "category": "職業",
+      "clarity": "Clear, with a technical meaning.",
+      "concreteness": "Medium; a person with a specialized professional role.",
+      "definition": "An agronomist studies the science of crop production and soil management.",
+      "dxy": 0.363692045211792,
+      "eligible": false,
+      "excluded_reasons": [
+        "X_ineligible",
+        "token_difference"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "Somewhat familiar, though the term is specialized.",
+      "generation_rank": 2,
+      "id": "c19-07-y-02",
+      "name": "agronomist",
+      "pair_id": "c19-07-02",
+      "pos": "noun",
+      "rank": null,
+      "token_diff": 2,
+      "x_id": "c19-07",
+      "x_tokens": 2,
+      "y_tokens": 4
+    },
+    {
+      "aliases": [
+        "vet",
+        "veterinary surgeon"
+      ],
+      "ambiguity": "Low; usually refers to an animal doctor.",
+      "audit": {
+        "id": "c19-07-y-03",
+        "missing_aliases": [
+          "veterinary surgeon"
+        ],
+        "reason": "The definition is clear and accurate, “vet” is a familiar alternate name, and the noun part of speech matches X. It is not a synonym or direct hypernym or hyponym of farmer.",
+        "verdict": "pass"
+      },
+      "category": "職業",
+      "clarity": "Clear and specific.",
+      "concreteness": "High; a person with a recognizable professional role.",
+      "definition": "A veterinarian diagnoses and treats illnesses in animals.",
+      "dxy": 0.5546249747276306,
+      "eligible": false,
+      "excluded_reasons": [
+        "X_ineligible",
+        "token_difference"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "Familiar to most people.",
+      "generation_rank": 3,
+      "id": "c19-07-y-03",
+      "name": "veterinarian",
+      "pair_id": "c19-07-03",
+      "pos": "noun",
+      "rank": null,
+      "token_diff": 2,
+      "x_id": "c19-07",
+      "x_tokens": 2,
+      "y_tokens": 4
+    },
+    {
+      "aliases": [
+        "fisherman",
+        "fisherperson",
+        "fisherwoman"
+      ],
+      "ambiguity": "Medium; can refer to a professional or recreational fisher.",
+      "audit": {
+        "id": "c19-07-y-04",
+        "missing_aliases": [
+          "fisherperson"
+        ],
+        "reason": "The definition is clear and describes the occupational sense of fisher; the noun part of speech matches X. The term can also include recreational fishers, as noted, but this does not make the definition inaccurate for the occupation. It is not a synonym or direct hypernym or hyponym of farmer.",
+        "verdict": "pass"
+      },
+      "category": "職業",
+      "clarity": "Clear, though the context can vary.",
+      "concreteness": "High; a person performing a recognizable activity.",
+      "definition": "A fisher catches fish for food or trade.",
+      "dxy": 0.543402910232544,
+      "eligible": false,
+      "excluded_reasons": [
+        "X_ineligible"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "Familiar to most people.",
+      "generation_rank": 4,
+      "id": "c19-07-y-04",
+      "name": "fisher",
+      "pair_id": "c19-07-04",
+      "pos": "noun",
+      "rank": null,
+      "token_diff": 0,
+      "x_id": "c19-07",
+      "x_tokens": 2,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [
+        "forest ranger"
+      ],
+      "ambiguity": "Medium; duties vary across forestry roles.",
+      "audit": {
+        "id": "c19-07-y-05",
+        "missing_aliases": [],
+        "reason": "The definition is clear and broadly accurate, and the noun part of speech matches X. However, a forest ranger has a related but distinct role and is not a reliable alternate name for a forester.",
+        "verdict": "fail"
+      },
+      "category": "職業",
+      "clarity": "Clear and specific.",
+      "concreteness": "High; a person with a recognizable role.",
+      "definition": "A forester manages and protects forests.",
+      "dxy": 0.5624125003814697,
+      "eligible": false,
+      "excluded_reasons": [
+        "concept_audit_fail",
+        "X_ineligible"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "Somewhat familiar to most people.",
+      "generation_rank": 5,
+      "id": "c19-07-y-05",
+      "name": "forester",
+      "pair_id": "c19-07-05",
+      "pos": "noun",
+      "rank": null,
+      "token_diff": 0,
+      "x_id": "c19-07",
+      "x_tokens": 2,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [
+        "cook",
+        "head chef"
+      ],
+      "ambiguity": "Low; usually refers to a professional cook.",
+      "audit": {
+        "id": "c19-07-y-06",
+        "missing_aliases": [
+          "head chef"
+        ],
+        "reason": "The definition is clear and broadly accurate, and the noun part of speech matches X. “Cook” is a broader everyday term but is a familiar alternate name in common usage; chef is not a synonym or direct hypernym or hyponym of farmer.",
+        "verdict": "pass"
+      },
+      "category": "職業",
+      "clarity": "Clear and specific.",
+      "concreteness": "High; a person with a recognizable role.",
+      "definition": "A chef prepares and oversees the cooking of food.",
+      "dxy": 0.7008413076400757,
+      "eligible": false,
+      "excluded_reasons": [
+        "X_ineligible"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "Familiar to most people.",
+      "generation_rank": 6,
+      "id": "c19-07-y-06",
+      "name": "chef",
+      "pair_id": "c19-07-06",
+      "pos": "noun",
+      "rank": null,
+      "token_diff": 1,
+      "x_id": "c19-07",
+      "x_tokens": 2,
+      "y_tokens": 1
+    },
+    {
+      "aliases": [
+        "bread baker"
+      ],
+      "ambiguity": "Low; usually refers to someone who makes baked goods.",
+      "audit": {
+        "id": "c19-07-y-07",
+        "missing_aliases": [
+          "bread baker"
+        ],
+        "reason": "The definition is clear and accurate, the term is familiar, and the noun part of speech matches X. Baker is not a synonym or direct hypernym or hyponym of farmer.",
+        "verdict": "pass"
+      },
+      "category": "職業",
+      "clarity": "Clear and specific.",
+      "concreteness": "High; a person with a recognizable role.",
+      "definition": "A baker makes bread, cakes, and other baked goods.",
+      "dxy": 0.635222852230072,
+      "eligible": false,
+      "excluded_reasons": [
+        "X_ineligible"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "Familiar to most people.",
+      "generation_rank": 7,
+      "id": "c19-07-y-07",
+      "name": "baker",
+      "pair_id": "c19-07-07",
+      "pos": "noun",
+      "rank": null,
+      "token_diff": 0,
+      "x_id": "c19-07",
+      "x_tokens": 2,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [
+        "meat cutter"
+      ],
+      "ambiguity": "Low; usually refers to a person who prepares or sells meat.",
+      "audit": {
+        "id": "c19-07-y-08",
+        "missing_aliases": [
+          "meat cutter"
+        ],
+        "reason": "The definition is clear and broadly accurate, the term is familiar, and the noun part of speech matches X. Butcher is not a synonym or direct hypernym or hyponym of farmer.",
+        "verdict": "pass"
+      },
+      "category": "職業",
+      "clarity": "Clear and specific.",
+      "concreteness": "High; a person with a recognizable role.",
+      "definition": "A butcher cuts and sells meat.",
+      "dxy": 0.5656074285507202,
+      "eligible": false,
+      "excluded_reasons": [
+        "X_ineligible"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "Familiar to most people.",
+      "generation_rank": 8,
+      "id": "c19-07-y-08",
+      "name": "butcher",
+      "pair_id": "c19-07-08",
+      "pos": "noun",
+      "rank": null,
+      "token_diff": 0,
+      "x_id": "c19-07",
+      "x_tokens": 2,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [
+        "lorry driver",
+        "trucker"
+      ],
+      "ambiguity": "Low; usually refers to someone who drives a truck for work.",
+      "audit": {
+        "id": "c19-07-y-09",
+        "missing_aliases": [
+          "trucker"
+        ],
+        "reason": "The definition is clear and broadly accurate, the term is familiar, and the noun part of speech matches X. Truck driver is not a synonym or direct hypernym or hyponym of farmer.",
+        "verdict": "pass"
+      },
+      "category": "職業",
+      "clarity": "Clear and specific.",
+      "concreteness": "High; a person with a recognizable role.",
+      "definition": "A truck driver operates a truck to transport goods or people.",
+      "dxy": 0.5711287260055542,
+      "eligible": false,
+      "excluded_reasons": [
+        "X_ineligible"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "Familiar to most people.",
+      "generation_rank": 9,
+      "id": "c19-07-y-09",
+      "name": "truck driver",
+      "pair_id": "c19-07-09",
+      "pos": "noun",
+      "rank": null,
+      "token_diff": 0,
+      "x_id": "c19-07",
+      "x_tokens": 2,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [
+        "joiner",
+        "woodworker"
+      ],
+      "ambiguity": "Low; usually refers to a skilled woodworker.",
+      "audit": {
+        "id": "c19-07-y-10",
+        "missing_aliases": [
+          "joiner"
+        ],
+        "reason": "The definition is clear and broadly accurate, and the noun part of speech matches X. However, “woodworker” is a broader term rather than a reliable alternate name for carpenter.",
+        "verdict": "fail"
+      },
+      "category": "職業",
+      "clarity": "Clear and specific.",
+      "concreteness": "High; a person with a recognizable trade.",
+      "definition": "A carpenter builds or repairs structures and objects made of wood.",
+      "dxy": 0.6134874820709229,
+      "eligible": false,
+      "excluded_reasons": [
+        "concept_audit_fail",
+        "X_ineligible"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "Familiar to most people.",
+      "generation_rank": 10,
+      "id": "c19-07-y-10",
+      "name": "carpenter",
+      "pair_id": "c19-07-10",
+      "pos": "noun",
+      "rank": null,
+      "token_diff": 1,
+      "x_id": "c19-07",
+      "x_tokens": 2,
+      "y_tokens": 3
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Low; usually refers to a tradesperson who works on plumbing.",
+      "audit": {
+        "id": "c19-07-y-11",
+        "missing_aliases": [],
+        "reason": "The definition is clear and accurate, the term is familiar, and the noun part of speech matches X. Plumber is not a synonym or direct hypernym or hyponym of farmer.",
+        "verdict": "pass"
+      },
+      "category": "職業",
+      "clarity": "Clear and specific.",
+      "concreteness": "High; a person with a recognizable trade.",
+      "definition": "A plumber installs and repairs water pipes and related equipment.",
+      "dxy": 0.698806643486023,
+      "eligible": false,
+      "excluded_reasons": [
+        "X_ineligible"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "Familiar to most people.",
+      "generation_rank": 11,
+      "id": "c19-07-y-11",
+      "name": "plumber",
+      "pair_id": "c19-07-11",
+      "pos": "noun",
+      "rank": null,
+      "token_diff": 0,
+      "x_id": "c19-07",
+      "x_tokens": 2,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [
+        "educator",
+        "instructor"
+      ],
+      "ambiguity": "Low; usually refers to someone who teaches.",
+      "audit": {
+        "id": "c19-07-y-12",
+        "missing_aliases": [
+          "instructor"
+        ],
+        "reason": "The definition is clear and accurate, and the noun part of speech matches X. However, “educator” is broader than teacher and is not a reliable alternate name for it.",
+        "verdict": "fail"
+      },
+      "category": "職業",
+      "clarity": "Clear and specific.",
+      "concreteness": "High; a person with a recognizable role.",
+      "definition": "A teacher helps students learn knowledge and skills.",
+      "dxy": 0.7452321648597717,
+      "eligible": false,
+      "excluded_reasons": [
+        "concept_audit_fail",
+        "X_ineligible"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "Familiar to most people.",
+      "generation_rank": 12,
+      "id": "c19-07-y-12",
+      "name": "teacher",
+      "pair_id": "c19-07-12",
+      "pos": "noun",
+      "rank": null,
+      "token_diff": 1,
+      "x_id": "c19-07",
+      "x_tokens": 2,
+      "y_tokens": 1
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Low; usually refers to a healthcare professional.",
+      "audit": {
+        "id": "c19-07-y-13",
+        "missing_aliases": [],
+        "reason": "The definition is clear and broadly accurate, the term is familiar, and the noun part of speech matches X. Nurse is not a synonym or direct hypernym or hyponym of farmer.",
+        "verdict": "pass"
+      },
+      "category": "職業",
+      "clarity": "Clear and specific.",
+      "concreteness": "High; a person with a recognizable professional role.",
+      "definition": "A nurse cares for people who are ill or injured.",
+      "dxy": 0.8329843878746033,
+      "eligible": false,
+      "excluded_reasons": [
+        "X_ineligible"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "Familiar to most people.",
+      "generation_rank": 13,
+      "id": "c19-07-y-13",
+      "name": "nurse",
+      "pair_id": "c19-07-13",
+      "pos": "noun",
+      "rank": null,
+      "token_diff": 0,
+      "x_id": "c19-07",
+      "x_tokens": 2,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Medium; the term covers many fields of research.",
+      "audit": {
+        "id": "c19-07-y-14",
+        "missing_aliases": [],
+        "reason": "The definition is clear and accurate for a broad professional term, and the noun part of speech matches X. Scientist is not a synonym or direct hypernym or hyponym of farmer.",
+        "verdict": "pass"
+      },
+      "category": "職業",
+      "clarity": "Clear, though the field can vary.",
+      "concreteness": "Medium; a person with a broad professional role.",
+      "definition": "A scientist studies the natural or social world through research.",
+      "dxy": 0.6528514623641968,
+      "eligible": false,
+      "excluded_reasons": [
+        "X_ineligible"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "Familiar to most people.",
+      "generation_rank": 14,
+      "id": "c19-07-y-14",
+      "name": "scientist",
+      "pair_id": "c19-07-14",
+      "pos": "noun",
+      "rank": null,
+      "token_diff": 0,
+      "x_id": "c19-07",
+      "x_tokens": 2,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [
+        "shop owner",
+        "storekeeper"
+      ],
+      "ambiguity": "Low; usually refers to someone who runs a shop.",
+      "audit": {
+        "id": "c19-07-y-15",
+        "missing_aliases": [
+          "shop owner"
+        ],
+        "reason": "The definition is clear and broadly accurate, the term is familiar, and the noun part of speech matches X. Shopkeeper is not a synonym or direct hypernym or hyponym of farmer.",
+        "verdict": "pass"
+      },
+      "category": "職業",
+      "clarity": "Clear and specific.",
+      "concreteness": "High; a person with a recognizable role.",
+      "definition": "A shopkeeper owns or manages a small retail shop.",
+      "dxy": 0.7048028707504272,
+      "eligible": false,
+      "excluded_reasons": [
+        "X_ineligible"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "Familiar to most people.",
+      "generation_rank": 15,
+      "id": "c19-07-y-15",
+      "name": "shopkeeper",
+      "pair_id": "c19-07-15",
+      "pos": "noun",
+      "rank": null,
+      "token_diff": 0,
+      "x_id": "c19-07",
+      "x_tokens": 2,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Low; usually refers to someone who takes photographs.",
+      "audit": {
+        "id": "c19-07-y-16",
+        "missing_aliases": [],
+        "reason": "The definition is clear and accurate, though it includes hobbyists as well as professionals. The noun part of speech matches X, and photographer is not a synonym or direct hypernym or hyponym of farmer.",
+        "verdict": "pass"
+      },
+      "category": "職業",
+      "clarity": "Clear and specific.",
+      "concreteness": "High; a person performing a recognizable activity.",
+      "definition": "A photographer takes photographs as a profession or hobby.",
+      "dxy": 0.655849039554596,
+      "eligible": false,
+      "excluded_reasons": [
+        "X_ineligible"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "Familiar to most people.",
+      "generation_rank": 16,
+      "id": "c19-07-y-16",
+      "name": "photographer",
+      "pair_id": "c19-07-16",
+      "pos": "noun",
+      "rank": null,
+      "token_diff": 0,
+      "x_id": "c19-07",
+      "x_tokens": 2,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [
+        "aircraft pilot",
+        "aviator"
+      ],
+      "ambiguity": "Medium; the term can also refer to operators of some boats or spacecraft.",
+      "audit": {
+        "id": "c19-07-y-17",
+        "missing_aliases": [
+          "aircraft pilot"
+        ],
+        "reason": "The definition accurately gives the common aircraft sense of pilot, and the noun part of speech matches X. The noted broader uses do not make it unclear; pilot is not a synonym or direct hypernym or hyponym of farmer.",
+        "verdict": "pass"
+      },
+      "category": "職業",
+      "clarity": "Clear, with more than one possible context.",
+      "concreteness": "High; a person with a recognizable professional role.",
+      "definition": "A pilot operates an aircraft.",
+      "dxy": 0.7952709197998047,
+      "eligible": false,
+      "excluded_reasons": [
+        "X_ineligible"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "Familiar to most people.",
+      "generation_rank": 17,
+      "id": "c19-07-y-17",
+      "name": "pilot",
+      "pair_id": "c19-07-17",
+      "pos": "noun",
+      "rank": null,
+      "token_diff": 0,
+      "x_id": "c19-07",
+      "x_tokens": 2,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [
+        "manufacturing plant",
+        "works"
+      ],
+      "ambiguity": "Low; usually refers to a place where products are manufactured.",
+      "audit": {
+        "id": "c19-07-y-18",
+        "missing_aliases": [
+          "works"
+        ],
+        "reason": "The definition is clear and accurate, and factory is a noun like X. However, a factory is a place, not an occupation, so the listed profession category is incorrect.",
+        "verdict": "fail"
+      },
+      "category": "職業",
+      "clarity": "Clear and specific.",
+      "concreteness": "High; a physical place with a recognizable purpose.",
+      "definition": "A factory is a building where goods are made using machinery.",
+      "dxy": 0.6742033362388611,
+      "eligible": false,
+      "excluded_reasons": [
+        "concept_audit_fail",
+        "X_ineligible"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "Familiar to most people.",
+      "generation_rank": 18,
+      "id": "c19-07-y-18",
+      "name": "factory",
+      "pair_id": "c19-07-18",
+      "pos": "noun",
+      "rank": null,
+      "token_diff": 1,
+      "x_id": "c19-07",
+      "x_tokens": 2,
+      "y_tokens": 1
+    },
+    {
+      "aliases": [
+        "farm tractor"
+      ],
+      "ambiguity": "Low; usually refers to a heavy work vehicle.",
+      "audit": {
+        "id": "c19-07-y-19",
+        "missing_aliases": [
+          "farm tractor"
+        ],
+        "reason": "The definition is clear and accurate, and tractor is a noun like X. However, a tractor is a vehicle, not an occupation, so the listed profession category is incorrect.",
+        "verdict": "fail"
+      },
+      "category": "職業",
+      "clarity": "Clear and specific.",
+      "concreteness": "High; a tangible machine with a recognizable purpose.",
+      "definition": "A tractor is a powerful vehicle used to pull equipment or loads.",
+      "dxy": 0.4928357005119324,
+      "eligible": false,
+      "excluded_reasons": [
+        "concept_audit_fail",
+        "X_ineligible"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "Familiar to most people.",
+      "generation_rank": 19,
+      "id": "c19-07-y-19",
+      "name": "tractor",
+      "pair_id": "c19-07-19",
+      "pos": "noun",
+      "rank": null,
+      "token_diff": 1,
+      "x_id": "c19-07",
+      "x_tokens": 2,
+      "y_tokens": 1
+    },
+    {
+      "aliases": [
+        "bazaar",
+        "marketplace"
+      ],
+      "ambiguity": "Medium; it can mean a physical place or a system of trade.",
+      "audit": {
+        "id": "c19-07-y-20",
+        "missing_aliases": [
+          "bazaar"
+        ],
+        "reason": "The definition is clear and accurate, and market is a noun like X. However, a market is a place or system of trade, not an occupation, so the listed profession category is incorrect.",
+        "verdict": "fail"
+      },
+      "category": "職業",
+      "clarity": "Clear, though the meaning depends on context.",
+      "concreteness": "Medium; it may refer to a physical place or an abstract system.",
+      "definition": "A market is a place or system where people buy and sell goods.",
+      "dxy": 0.6979197263717651,
+      "eligible": false,
+      "excluded_reasons": [
+        "concept_audit_fail",
+        "X_ineligible"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "Familiar to most people.",
+      "generation_rank": 20,
+      "id": "c19-07-y-20",
+      "name": "market",
+      "pair_id": "c19-07-20",
+      "pos": "noun",
+      "rank": null,
+      "token_diff": 1,
+      "x_id": "c19-07",
+      "x_tokens": 2,
+      "y_tokens": 1
+    }
+  ]
+}

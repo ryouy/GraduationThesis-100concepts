@@ -1,0 +1,666 @@
+{
+  "models": {
+    "api": {
+      "model": "gpt-6-luna",
+      "reasoning_effort": "medium",
+      "temperature": null
+    },
+    "embedding": {
+      "id": "sentence-transformers/all-mpnet-base-v2",
+      "revision": "e8c3b32edf5434bc2275fc9bab85f82640a19130"
+    },
+    "models": {
+      "0.5B": {
+        "hidden_size": 896,
+        "id": "Qwen/Qwen2.5-0.5B-Instruct",
+        "layers": 24,
+        "revision": "7ae557604adf67be50417f59c2c2f167def9a775"
+      },
+      "1.5B": {
+        "id": "Qwen/Qwen2.5-1.5B-Instruct",
+        "revision": null
+      },
+      "3B": {
+        "id": "Qwen/Qwen2.5-3B-Instruct",
+        "revision": null
+      },
+      "7B": {
+        "id": "Qwen/Qwen2.5-7B-Instruct",
+        "revision": null
+      }
+    },
+    "primary": "0.5B"
+  },
+  "x": {
+    "aliases": [
+      "cup saucer"
+    ],
+    "ambiguity": "Low; its use with a cup is clear.",
+    "audit": {
+      "id": "c20-10",
+      "missing_aliases": [],
+      "reason": "A familiar noun with a clear, accurate definition of a typical saucer. The listed phrase is understandable but less idiomatic than “saucer”; no important alternate name is missing.",
+      "verdict": "pass"
+    },
+    "category": "食器",
+    "clarity": "Easy to picture and distinguish.",
+    "concreteness": "High; a tangible object.",
+    "definition": "A small, shallow dish placed under a cup.",
+    "excluded_reasons": [],
+    "familiarity": "Commonly known in everyday English.",
+    "generation_rank": 10,
+    "id": "c20-10",
+    "name": "saucer",
+    "pos": "noun"
+  },
+  "y_candidates": [
+    {
+      "aliases": [
+        "tea cup"
+      ],
+      "ambiguity": "Low; its purpose is clear.",
+      "audit": {
+        "id": "c20-10-y-01",
+        "missing_aliases": [],
+        "reason": "A familiar noun with a clear, accurate definition. It is not a synonym, alias, direct hypernym, or direct hyponym of saucer.",
+        "verdict": "pass"
+      },
+      "category": "食器",
+      "clarity": "Easy to picture and distinguish.",
+      "concreteness": "High; a tangible object.",
+      "definition": "A small cup used for drinking tea.",
+      "dxy": 0.2753424048423767,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Commonly known in everyday English.",
+      "generation_rank": 1,
+      "id": "c20-10-y-01",
+      "name": "teacup",
+      "pair_id": "c20-10-01",
+      "pos": "noun",
+      "rank": 19,
+      "token_diff": 1,
+      "x_id": "c20-10",
+      "x_tokens": 2,
+      "y_tokens": 3
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Low; its meaning is clear.",
+      "audit": {
+        "id": "c20-10-y-02",
+        "missing_aliases": [],
+        "reason": "A familiar noun; the definition clearly describes a typical mug. It is not a synonym, alias, direct hypernym, or direct hyponym of saucer.",
+        "verdict": "pass"
+      },
+      "category": "食器",
+      "clarity": "Easy to picture and distinguish.",
+      "concreteness": "High; a tangible object.",
+      "definition": "A sturdy cup with a handle, used for hot drinks.",
+      "dxy": 0.28274738788604736,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Commonly known in everyday English.",
+      "generation_rank": 2,
+      "id": "c20-10-y-02",
+      "name": "mug",
+      "pair_id": "c20-10-02",
+      "pos": "noun",
+      "rank": 8,
+      "token_diff": 0,
+      "x_id": "c20-10",
+      "x_tokens": 2,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Low; its use is clear.",
+      "audit": {
+        "id": "c20-10-y-03",
+        "missing_aliases": [],
+        "reason": "A familiar noun with a clear, accurate definition of a dinner plate. It is not a synonym, alias, direct hypernym, or direct hyponym of saucer.",
+        "verdict": "pass"
+      },
+      "category": "食器",
+      "clarity": "Easy to picture and distinguish.",
+      "concreteness": "High; a tangible object.",
+      "definition": "A large, flat plate used for serving a meal.",
+      "dxy": 0.34224915504455566,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Commonly known in everyday English.",
+      "generation_rank": 3,
+      "id": "c20-10-y-03",
+      "name": "dinner plate",
+      "pair_id": "c20-10-03",
+      "pos": "noun",
+      "rank": 16,
+      "token_diff": 1,
+      "x_id": "c20-10",
+      "x_tokens": 2,
+      "y_tokens": 3
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Low; its use is clear.",
+      "audit": {
+        "id": "c20-10-y-04",
+        "missing_aliases": [],
+        "reason": "A familiar noun with a clear definition; the use for cereal is typical, though not exclusive. It is not a synonym, alias, direct hypernym, or direct hyponym of saucer.",
+        "verdict": "pass"
+      },
+      "category": "食器",
+      "clarity": "Easy to picture and distinguish.",
+      "concreteness": "High; a tangible object.",
+      "definition": "A bowl used for serving cereal.",
+      "dxy": 0.3928443193435669,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Commonly known in everyday English.",
+      "generation_rank": 4,
+      "id": "c20-10-y-04",
+      "name": "cereal bowl",
+      "pair_id": "c20-10-04",
+      "pos": "noun",
+      "rank": 15,
+      "token_diff": 1,
+      "x_id": "c20-10",
+      "x_tokens": 2,
+      "y_tokens": 3
+    },
+    {
+      "aliases": [
+        "platter"
+      ],
+      "ambiguity": "Low; its use is clear.",
+      "audit": {
+        "id": "c20-10-y-05",
+        "missing_aliases": [],
+        "reason": "A familiar noun with a clear, accurate definition. The listed alias “platter” is appropriate; it is not a synonym, alias, direct hypernym, or direct hyponym of saucer.",
+        "verdict": "pass"
+      },
+      "category": "食器",
+      "clarity": "Easy to picture and distinguish.",
+      "concreteness": "High; a tangible object.",
+      "definition": "A large, flat dish used for presenting food at a meal.",
+      "dxy": 0.3151886463165283,
+      "eligible": false,
+      "excluded_reasons": [
+        "token_difference"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "Commonly known in everyday English.",
+      "generation_rank": 5,
+      "id": "c20-10-y-05",
+      "name": "serving platter",
+      "pair_id": "c20-10-05",
+      "pos": "noun",
+      "rank": null,
+      "token_diff": 2,
+      "x_id": "c20-10",
+      "x_tokens": 2,
+      "y_tokens": 4
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Low; its meaning is clear.",
+      "audit": {
+        "id": "c20-10-y-06",
+        "missing_aliases": [],
+        "reason": "A familiar noun; the definition accurately covers both a small spoon and its measuring use. It is not a synonym, alias, direct hypernym, or direct hyponym of saucer.",
+        "verdict": "pass"
+      },
+      "category": "食器",
+      "clarity": "Easy to picture and distinguish.",
+      "concreteness": "High; a tangible object.",
+      "definition": "A small spoon used for stirring drinks or measuring ingredients.",
+      "dxy": 0.3001449704170227,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Commonly known in everyday English.",
+      "generation_rank": 6,
+      "id": "c20-10-y-06",
+      "name": "teaspoon",
+      "pair_id": "c20-10-06",
+      "pos": "noun",
+      "rank": 17,
+      "token_diff": 1,
+      "x_id": "c20-10",
+      "x_tokens": 2,
+      "y_tokens": 3
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Low; its purpose is clear.",
+      "audit": {
+        "id": "c20-10-y-07",
+        "missing_aliases": [],
+        "reason": "A familiar noun with a clear, accurate definition of a sugar bowl. It is not a synonym, alias, direct hypernym, or direct hyponym of saucer.",
+        "verdict": "pass"
+      },
+      "category": "食器",
+      "clarity": "Easy to picture and distinguish.",
+      "concreteness": "High; a tangible object.",
+      "definition": "A small container used for holding sugar at the table.",
+      "dxy": 0.28528815507888794,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Commonly known in everyday English.",
+      "generation_rank": 7,
+      "id": "c20-10-y-07",
+      "name": "sugar bowl",
+      "pair_id": "c20-10-07",
+      "pos": "noun",
+      "rank": 18,
+      "token_diff": 1,
+      "x_id": "c20-10",
+      "x_tokens": 2,
+      "y_tokens": 3
+    },
+    {
+      "aliases": [
+        "cream jug",
+        "cream pitcher"
+      ],
+      "ambiguity": "Low; its use is clear.",
+      "audit": {
+        "id": "c20-10-y-08",
+        "missing_aliases": [
+          "cream pitcher"
+        ],
+        "reason": "A familiar noun with a clear, accurate definition. “Cream pitcher” is another obvious English name; it is not a synonym, alias, direct hypernym, or direct hyponym of saucer.",
+        "verdict": "pass"
+      },
+      "category": "食器",
+      "clarity": "Easy to picture and distinguish.",
+      "concreteness": "High; a tangible object.",
+      "definition": "A small pitcher used for serving cream with tea or coffee.",
+      "dxy": 0.35676109790802,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Commonly known in everyday English.",
+      "generation_rank": 8,
+      "id": "c20-10-y-08",
+      "name": "creamer",
+      "pair_id": "c20-10-08",
+      "pos": "noun",
+      "rank": 7,
+      "token_diff": 0,
+      "x_id": "c20-10",
+      "x_tokens": 2,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [
+        "tea pot"
+      ],
+      "ambiguity": "Low; its purpose is clear.",
+      "audit": {
+        "id": "c20-10-y-09",
+        "missing_aliases": [
+          "tea pot"
+        ],
+        "reason": "A familiar noun with a clear, accurate definition. “Tea pot” is a common spelling variant; it is not a synonym, alias, direct hypernym, or direct hyponym of saucer.",
+        "verdict": "pass"
+      },
+      "category": "食器",
+      "clarity": "Easy to picture and distinguish.",
+      "concreteness": "High; a tangible object.",
+      "definition": "A pot with a spout used for brewing and pouring tea.",
+      "dxy": 0.41264522075653076,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Commonly known in everyday English.",
+      "generation_rank": 9,
+      "id": "c20-10-y-09",
+      "name": "teapot",
+      "pair_id": "c20-10-09",
+      "pos": "noun",
+      "rank": 6,
+      "token_diff": 0,
+      "x_id": "c20-10",
+      "x_tokens": 2,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [
+        "drink coaster"
+      ],
+      "ambiguity": "Low; its use is clear.",
+      "audit": {
+        "id": "c20-10-y-10",
+        "missing_aliases": [],
+        "reason": "A familiar noun with a clear, accurate definition. It is not a synonym, alias, direct hypernym, or direct hyponym of saucer.",
+        "verdict": "pass"
+      },
+      "category": "食器",
+      "clarity": "Easy to picture and distinguish.",
+      "concreteness": "High; a tangible object.",
+      "definition": "A small flat object placed under a drink to protect a surface.",
+      "dxy": 0.2724294662475586,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Commonly known in everyday English.",
+      "generation_rank": 10,
+      "id": "c20-10-y-10",
+      "name": "coaster",
+      "pair_id": "c20-10-10",
+      "pos": "noun",
+      "rank": 9,
+      "token_diff": 0,
+      "x_id": "c20-10",
+      "x_tokens": 2,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [
+        "table cloth"
+      ],
+      "ambiguity": "Low; its meaning is clear.",
+      "audit": {
+        "id": "c20-10-y-11",
+        "missing_aliases": [],
+        "reason": "A familiar noun with a clear, accurate definition. The listed spelling variant is appropriate; it is not a synonym, alias, direct hypernym, or direct hyponym of saucer.",
+        "verdict": "pass"
+      },
+      "category": "食器",
+      "clarity": "Easy to picture and distinguish.",
+      "concreteness": "High; a tangible object.",
+      "definition": "A cloth spread over a table to protect or decorate it.",
+      "dxy": 0.5475610494613647,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": true,
+      "familiarity": "Commonly known in everyday English.",
+      "generation_rank": 11,
+      "id": "c20-10-y-11",
+      "name": "tablecloth",
+      "pair_id": "c20-10-11",
+      "pos": "noun",
+      "rank": 3,
+      "token_diff": 0,
+      "x_id": "c20-10",
+      "x_tokens": 2,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [
+        "serviette"
+      ],
+      "ambiguity": "Low; its use at meals is clear.",
+      "audit": {
+        "id": "c20-10-y-12",
+        "missing_aliases": [],
+        "reason": "A familiar noun with a clear, accurate definition. The listed alias “serviette” is appropriate; it is not a synonym, alias, direct hypernym, or direct hyponym of saucer.",
+        "verdict": "pass"
+      },
+      "category": "食器",
+      "clarity": "Easy to picture and distinguish.",
+      "concreteness": "High; a tangible object.",
+      "definition": "A piece of cloth or paper used for wiping the mouth and hands during a meal.",
+      "dxy": 0.4465271830558777,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": true,
+      "familiarity": "Commonly known in everyday English.",
+      "generation_rank": 12,
+      "id": "c20-10-y-12",
+      "name": "napkin",
+      "pair_id": "c20-10-12",
+      "pos": "noun",
+      "rank": 5,
+      "token_diff": 0,
+      "x_id": "c20-10",
+      "x_tokens": 2,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Low; its meaning is clear.",
+      "audit": {
+        "id": "c20-10-y-13",
+        "missing_aliases": [],
+        "reason": "A familiar noun with a clear, accurate definition of a typical eating fork. It is not a synonym, alias, direct hypernym, or direct hyponym of saucer.",
+        "verdict": "pass"
+      },
+      "category": "食器",
+      "clarity": "Easy to picture and distinguish.",
+      "concreteness": "High; a tangible object.",
+      "definition": "An eating utensil with a handle and several pointed prongs.",
+      "dxy": 0.40902817249298096,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Commonly known in everyday English.",
+      "generation_rank": 13,
+      "id": "c20-10-y-13",
+      "name": "fork",
+      "pair_id": "c20-10-13",
+      "pos": "noun",
+      "rank": 14,
+      "token_diff": 1,
+      "x_id": "c20-10",
+      "x_tokens": 2,
+      "y_tokens": 1
+    },
+    {
+      "aliases": [
+        "candle holder"
+      ],
+      "ambiguity": "Low; its purpose is clear.",
+      "audit": {
+        "id": "c20-10-y-14",
+        "missing_aliases": [],
+        "reason": "A familiar noun with a clear, accurate definition. The listed alias “candle holder” is appropriate; it is not a synonym, alias, direct hypernym, or direct hyponym of saucer.",
+        "verdict": "pass"
+      },
+      "category": "食器",
+      "clarity": "Easy to picture and distinguish.",
+      "concreteness": "High; a tangible object.",
+      "definition": "A stand or container that holds a candle upright.",
+      "dxy": 0.4676022529602051,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Commonly known in everyday English.",
+      "generation_rank": 14,
+      "id": "c20-10-y-14",
+      "name": "candleholder",
+      "pair_id": "c20-10-14",
+      "pos": "noun",
+      "rank": 13,
+      "token_diff": 1,
+      "x_id": "c20-10",
+      "x_tokens": 2,
+      "y_tokens": 3
+    },
+    {
+      "aliases": [
+        "ash tray"
+      ],
+      "ambiguity": "Low; its use is clear.",
+      "audit": {
+        "id": "c20-10-y-15",
+        "missing_aliases": [],
+        "reason": "A familiar noun with a clear, accurate definition. The listed spelling variant is appropriate; it is not a synonym, alias, direct hypernym, or direct hyponym of saucer.",
+        "verdict": "pass"
+      },
+      "category": "食器",
+      "clarity": "Easy to picture and distinguish.",
+      "concreteness": "High; a tangible object.",
+      "definition": "A small container used for collecting cigarette ash and butts.",
+      "dxy": 0.48185551166534424,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Commonly known in everyday English.",
+      "generation_rank": 15,
+      "id": "c20-10-y-15",
+      "name": "ashtray",
+      "pair_id": "c20-10-15",
+      "pos": "noun",
+      "rank": 12,
+      "token_diff": 1,
+      "x_id": "c20-10",
+      "x_tokens": 2,
+      "y_tokens": 3
+    },
+    {
+      "aliases": [
+        "flower pot",
+        "plant pot"
+      ],
+      "ambiguity": "Low; its purpose is clear.",
+      "audit": {
+        "id": "c20-10-y-16",
+        "missing_aliases": [],
+        "reason": "A familiar noun with a clear, accurate definition. The listed aliases are appropriate; it is not a synonym, alias, direct hypernym, or direct hyponym of saucer.",
+        "verdict": "pass"
+      },
+      "category": "食器",
+      "clarity": "Easy to picture and distinguish.",
+      "concreteness": "High; a tangible object.",
+      "definition": "A container in which a plant is grown.",
+      "dxy": 0.4819794297218323,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": true,
+      "familiarity": "Commonly known in everyday English.",
+      "generation_rank": 16,
+      "id": "c20-10-y-16",
+      "name": "flowerpot",
+      "pair_id": "c20-10-16",
+      "pos": "noun",
+      "rank": 4,
+      "token_diff": 0,
+      "x_id": "c20-10",
+      "x_tokens": 2,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Low; its meaning is clear.",
+      "audit": {
+        "id": "c20-10-y-17",
+        "missing_aliases": [],
+        "reason": "A familiar noun with a clear, accurate definition of a typical coin. It is not a synonym, alias, direct hypernym, or direct hyponym of saucer.",
+        "verdict": "pass"
+      },
+      "category": "食器",
+      "clarity": "Easy to picture and distinguish.",
+      "concreteness": "High; a tangible object.",
+      "definition": "A small, flat piece of metal used as money.",
+      "dxy": 0.4848514795303345,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Commonly known in everyday English.",
+      "generation_rank": 17,
+      "id": "c20-10-y-17",
+      "name": "coin",
+      "pair_id": "c20-10-17",
+      "pos": "noun",
+      "rank": 11,
+      "token_diff": 1,
+      "x_id": "c20-10",
+      "x_tokens": 2,
+      "y_tokens": 1
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Low; its meaning is clear.",
+      "audit": {
+        "id": "c20-10-y-18",
+        "missing_aliases": [],
+        "reason": "A familiar noun; the definition clearly specifies the lock-opening sense. It is not a synonym, alias, direct hypernym, or direct hyponym of saucer.",
+        "verdict": "pass"
+      },
+      "category": "食器",
+      "clarity": "Easy to picture and distinguish.",
+      "concreteness": "High; a tangible object.",
+      "definition": "A shaped piece of metal used to open or lock something.",
+      "dxy": 0.5735040307044983,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Commonly known in everyday English.",
+      "generation_rank": 18,
+      "id": "c20-10-y-18",
+      "name": "key",
+      "pair_id": "c20-10-18",
+      "pos": "noun",
+      "rank": 10,
+      "token_diff": 1,
+      "x_id": "c20-10",
+      "x_tokens": 2,
+      "y_tokens": 1
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Low; its meaning is clear.",
+      "audit": {
+        "id": "c20-10-y-19",
+        "missing_aliases": [],
+        "reason": "A familiar noun with a clear definition of a physical book. It is not a synonym, alias, direct hypernym, or direct hyponym of saucer.",
+        "verdict": "pass"
+      },
+      "category": "食器",
+      "clarity": "Easy to picture and distinguish.",
+      "concreteness": "High; a tangible object.",
+      "definition": "A set of printed or written pages bound together.",
+      "dxy": 0.7402058243751526,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": true,
+      "familiarity": "Commonly known in everyday English.",
+      "generation_rank": 19,
+      "id": "c20-10-y-19",
+      "name": "book",
+      "pair_id": "c20-10-19",
+      "pos": "noun",
+      "rank": 2,
+      "token_diff": 1,
+      "x_id": "c20-10",
+      "x_tokens": 2,
+      "y_tokens": 1
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Low; its purpose is clear.",
+      "audit": {
+        "id": "c20-10-y-20",
+        "missing_aliases": [],
+        "reason": "A familiar noun with a clear, accurate definition. It is not a synonym, alias, direct hypernym, or direct hyponym of saucer.",
+        "verdict": "pass"
+      },
+      "category": "食器",
+      "clarity": "Easy to picture and distinguish.",
+      "concreteness": "High; a tangible object.",
+      "definition": "A folding canopy used for protection from rain or sun.",
+      "dxy": 0.6663069725036621,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": true,
+      "familiarity": "Commonly known in everyday English.",
+      "generation_rank": 20,
+      "id": "c20-10-y-20",
+      "name": "umbrella",
+      "pair_id": "c20-10-20",
+      "pos": "noun",
+      "rank": 1,
+      "token_diff": 0,
+      "x_id": "c20-10",
+      "x_tokens": 2,
+      "y_tokens": 2
+    }
+  ]
+}

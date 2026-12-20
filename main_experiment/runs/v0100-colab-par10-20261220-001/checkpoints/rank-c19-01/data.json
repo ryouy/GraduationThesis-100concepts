@@ -1,0 +1,707 @@
+{
+  "models": {
+    "api": {
+      "model": "gpt-6-luna",
+      "reasoning_effort": "medium",
+      "temperature": null
+    },
+    "embedding": {
+      "id": "sentence-transformers/all-mpnet-base-v2",
+      "revision": "e8c3b32edf5434bc2275fc9bab85f82640a19130"
+    },
+    "models": {
+      "0.5B": {
+        "hidden_size": 896,
+        "id": "Qwen/Qwen2.5-0.5B-Instruct",
+        "layers": 24,
+        "revision": "7ae557604adf67be50417f59c2c2f167def9a775"
+      },
+      "1.5B": {
+        "id": "Qwen/Qwen2.5-1.5B-Instruct",
+        "revision": null
+      },
+      "3B": {
+        "id": "Qwen/Qwen2.5-3B-Instruct",
+        "revision": null
+      },
+      "7B": {
+        "id": "Qwen/Qwen2.5-7B-Instruct",
+        "revision": null
+      }
+    },
+    "primary": "0.5B"
+  },
+  "x": {
+    "aliases": [
+      "educator",
+      "instructor",
+      "schoolteacher"
+    ],
+    "ambiguity": "Low; usually means someone who teaches.",
+    "audit": {
+      "id": "c19-01",
+      "missing_aliases": [
+        "schoolteacher"
+      ],
+      "reason": "The definition is clear, familiar, and accurate for the common meaning of “teacher.” The noun part of speech is correct; “educator” and “instructor” are reasonable alternate terms, though somewhat broader.",
+      "verdict": "pass"
+    },
+    "category": "職業",
+    "clarity": "Very clear and easy to understand.",
+    "concreteness": "High; a person with a recognizable role.",
+    "definition": "A teacher helps students learn by giving lessons and guidance.",
+    "excluded_reasons": [],
+    "familiarity": "Very familiar to most people.",
+    "generation_rank": 1,
+    "id": "c19-01",
+    "name": "teacher",
+    "pos": "noun"
+  },
+  "y_candidates": [
+    {
+      "aliases": [
+        "learner",
+        "pupil"
+      ],
+      "ambiguity": "Low; usually means someone who is studying.",
+      "audit": {
+        "id": "c19-01-y-01",
+        "missing_aliases": [],
+        "reason": "The definition is clear, familiar, and accurate. The part of speech is noun; a student is related to, but neither synonymous with nor a direct hypernym or hyponym of, a teacher.",
+        "verdict": "pass"
+      },
+      "category": "職業",
+      "clarity": "Clear and easy to understand.",
+      "concreteness": "High; a recognizable person.",
+      "definition": "A student is a person who studies at a school or other place of learning.",
+      "dxy": 0.45178502798080444,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Very familiar to most people.",
+      "generation_rank": 1,
+      "id": "c19-01-y-01",
+      "name": "student",
+      "pair_id": "c19-01-01",
+      "pos": "noun",
+      "rank": 16,
+      "token_diff": 0,
+      "x_id": "c19-01",
+      "x_tokens": 1,
+      "y_tokens": 1
+    },
+    {
+      "aliases": [
+        "schoolroom"
+      ],
+      "ambiguity": "Low; usually means a room for lessons.",
+      "audit": {
+        "id": "c19-01-y-02",
+        "missing_aliases": [],
+        "reason": "The definition is clear, familiar, and accurate. The part of speech is noun; a classroom is not synonymous with or a direct hypernym or hyponym of a teacher.",
+        "verdict": "pass"
+      },
+      "category": "職業",
+      "clarity": "Clear and easy to understand.",
+      "concreteness": "High; a recognizable physical place.",
+      "definition": "A classroom is a room where a group of students receives instruction.",
+      "dxy": 0.4850696325302124,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Very familiar to most people.",
+      "generation_rank": 2,
+      "id": "c19-01-y-02",
+      "name": "classroom",
+      "pair_id": "c19-01-02",
+      "pos": "noun",
+      "rank": 19,
+      "token_diff": 1,
+      "x_id": "c19-01",
+      "x_tokens": 1,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [
+        "educational establishment",
+        "educational institution"
+      ],
+      "ambiguity": "Medium; it can also refer to a group or approach.",
+      "audit": {
+        "id": "c19-01-y-03",
+        "missing_aliases": [
+          "educational establishment"
+        ],
+        "reason": "The definition is clear and accurate for the common educational sense of school. The part of speech is noun; school is not synonymous with or a direct hypernym or hyponym of teacher.",
+        "verdict": "pass"
+      },
+      "category": "職業",
+      "clarity": "Clear in its common educational sense.",
+      "concreteness": "High; a recognizable institution or place.",
+      "definition": "A school is an institution where students receive education.",
+      "dxy": 0.5416797399520874,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Very familiar to most people.",
+      "generation_rank": 3,
+      "id": "c19-01-y-03",
+      "name": "school",
+      "pair_id": "c19-01-03",
+      "pos": "noun",
+      "rank": 15,
+      "token_diff": 0,
+      "x_id": "c19-01",
+      "x_tokens": 1,
+      "y_tokens": 1
+    },
+    {
+      "aliases": [
+        "class",
+        "teaching session"
+      ],
+      "ambiguity": "Medium; it can also mean an experience that teaches something.",
+      "audit": {
+        "id": "c19-01-y-04",
+        "missing_aliases": [
+          "teaching session"
+        ],
+        "reason": "The definition is clear and accurate for a common sense of lesson; the word also has other senses, as noted. The part of speech is noun, and it is not synonymous with or a direct hypernym or hyponym of teacher.",
+        "verdict": "pass"
+      },
+      "category": "職業",
+      "clarity": "Clear in its educational sense.",
+      "concreteness": "Medium; a learning event or unit of instruction.",
+      "definition": "A lesson is a period of learning about a particular subject.",
+      "dxy": 0.44092267751693726,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Very familiar to most people.",
+      "generation_rank": 4,
+      "id": "c19-01-y-04",
+      "name": "lesson",
+      "pair_id": "c19-01-04",
+      "pos": "noun",
+      "rank": 18,
+      "token_diff": 0,
+      "x_id": "c19-01",
+      "x_tokens": 1,
+      "y_tokens": 1
+    },
+    {
+      "aliases": [
+        "coursebook",
+        "schoolbook",
+        "text"
+      ],
+      "ambiguity": "Low; usually means a book used for learning.",
+      "audit": {
+        "id": "c19-01-y-05",
+        "missing_aliases": [
+          "coursebook",
+          "schoolbook"
+        ],
+        "reason": "The definition is clear, familiar, and accurate. The part of speech is noun; a textbook is not synonymous with or a direct hypernym or hyponym of a teacher.",
+        "verdict": "pass"
+      },
+      "category": "職業",
+      "clarity": "Clear and easy to understand.",
+      "concreteness": "High; a physical or digital book.",
+      "definition": "A textbook is a book that presents information about a subject for study.",
+      "dxy": 0.6453424692153931,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Very familiar to most people.",
+      "generation_rank": 5,
+      "id": "c19-01-y-05",
+      "name": "textbook",
+      "pair_id": "c19-01-05",
+      "pos": "noun",
+      "rank": 13,
+      "token_diff": 1,
+      "x_id": "c19-01",
+      "x_tokens": 1,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [
+        "headmaster",
+        "headmistress",
+        "headteacher",
+        "school head"
+      ],
+      "ambiguity": "Medium; the word has other meanings outside education.",
+      "audit": {
+        "id": "c19-01-y-06",
+        "missing_aliases": [
+          "headmaster",
+          "headmistress"
+        ],
+        "reason": "The definition is clear and accurate for the school-leadership sense of principal; the word has other senses. The part of speech is noun, and principal is not synonymous with or a direct hypernym or hyponym of teacher.",
+        "verdict": "pass"
+      },
+      "category": "職業",
+      "clarity": "Clear in its school-related sense.",
+      "concreteness": "High; a recognizable person with a school leadership role.",
+      "definition": "A principal is the person who leads a school.",
+      "dxy": 0.44767826795578003,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Very familiar to most people.",
+      "generation_rank": 6,
+      "id": "c19-01-y-06",
+      "name": "principal",
+      "pair_id": "c19-01-06",
+      "pos": "noun",
+      "rank": 17,
+      "token_diff": 0,
+      "x_id": "c19-01",
+      "x_tokens": 1,
+      "y_tokens": 1
+    },
+    {
+      "aliases": [
+        "guidance counselor"
+      ],
+      "ambiguity": "Low; usually means a student-support professional at a school.",
+      "audit": {
+        "id": "c19-01-y-07",
+        "missing_aliases": [],
+        "reason": "The definition is clear and accurate for a school counselor. The part of speech is noun; this role is not synonymous with or a direct hypernym or hyponym of teacher.",
+        "verdict": "pass"
+      },
+      "category": "職業",
+      "clarity": "Clear and easy to understand.",
+      "concreteness": "High; a recognizable professional role.",
+      "definition": "A school counselor helps students with educational, social, or personal concerns.",
+      "dxy": 0.4601161479949951,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Fairly familiar to most people.",
+      "generation_rank": 7,
+      "id": "c19-01-y-07",
+      "name": "school counselor",
+      "pair_id": "c19-01-07",
+      "pos": "noun",
+      "rank": 20,
+      "token_diff": 1,
+      "x_id": "c19-01",
+      "x_tokens": 1,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [
+        "library professional"
+      ],
+      "ambiguity": "Low; usually means someone who works with library resources.",
+      "audit": {
+        "id": "c19-01-y-08",
+        "missing_aliases": [],
+        "reason": "The definition is clear and accurate. The part of speech is noun; librarian is not synonymous with or a direct hypernym or hyponym of teacher.",
+        "verdict": "pass"
+      },
+      "category": "職業",
+      "clarity": "Clear and easy to understand.",
+      "concreteness": "High; a recognizable professional role.",
+      "definition": "A librarian organizes and helps people use a library's collections and services.",
+      "dxy": 0.6008999347686768,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Very familiar to most people.",
+      "generation_rank": 8,
+      "id": "c19-01-y-08",
+      "name": "librarian",
+      "pair_id": "c19-01-08",
+      "pos": "noun",
+      "rank": 14,
+      "token_diff": 1,
+      "x_id": "c19-01",
+      "x_tokens": 1,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [
+        "father",
+        "mother"
+      ],
+      "ambiguity": "Low; usually means a person who has a child.",
+      "audit": {
+        "id": "c19-01-y-09",
+        "missing_aliases": [],
+        "reason": "The definition is clear and familiar as a basic gloss of parent, though it does not explicitly mention adoptive parents. The part of speech is noun; parent is not synonymous with or a direct hypernym or hyponym of teacher.",
+        "verdict": "pass"
+      },
+      "category": "職業",
+      "clarity": "Clear and easy to understand.",
+      "concreteness": "High; a recognizable person and family role.",
+      "definition": "A parent is a person's mother or father.",
+      "dxy": 0.7478387355804443,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": true,
+      "familiarity": "Very familiar to most people.",
+      "generation_rank": 9,
+      "id": "c19-01-y-09",
+      "name": "parent",
+      "pair_id": "c19-01-09",
+      "pos": "noun",
+      "rank": 2,
+      "token_diff": 0,
+      "x_id": "c19-01",
+      "x_tokens": 1,
+      "y_tokens": 1
+    },
+    {
+      "aliases": [
+        "medical doctor",
+        "physician"
+      ],
+      "ambiguity": "Medium; it can also refer to someone with a doctoral degree.",
+      "audit": {
+        "id": "c19-01-y-10",
+        "missing_aliases": [
+          "medical doctor"
+        ],
+        "reason": "The definition is clear and accurate for the medical sense of doctor; the word also refers to people with doctoral degrees. The part of speech is noun, and doctor is not synonymous with or a direct hypernym or hyponym of teacher.",
+        "verdict": "pass"
+      },
+      "category": "職業",
+      "clarity": "Clear in its medical sense.",
+      "concreteness": "High; a recognizable professional role.",
+      "definition": "A doctor is a trained professional who diagnoses and treats illness.",
+      "dxy": 0.6166926622390747,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": true,
+      "familiarity": "Very familiar to most people.",
+      "generation_rank": 10,
+      "id": "c19-01-y-10",
+      "name": "doctor",
+      "pair_id": "c19-01-10",
+      "pos": "noun",
+      "rank": 5,
+      "token_diff": 0,
+      "x_id": "c19-01",
+      "x_tokens": 1,
+      "y_tokens": 1
+    },
+    {
+      "aliases": [
+        "registered nurse"
+      ],
+      "ambiguity": "Low; usually means a healthcare professional.",
+      "audit": {
+        "id": "c19-01-y-11",
+        "missing_aliases": [],
+        "reason": "The definition is clear and accurate. The part of speech is noun; nurse is not synonymous with or a direct hypernym or hyponym of teacher.",
+        "verdict": "pass"
+      },
+      "category": "職業",
+      "clarity": "Clear and easy to understand.",
+      "concreteness": "High; a recognizable professional role.",
+      "definition": "A nurse cares for people who are ill or injured and supports their treatment.",
+      "dxy": 0.6528182029724121,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Very familiar to most people.",
+      "generation_rank": 11,
+      "id": "c19-01-y-11",
+      "name": "nurse",
+      "pair_id": "c19-01-11",
+      "pos": "noun",
+      "rank": 12,
+      "token_diff": 1,
+      "x_id": "c19-01",
+      "x_tokens": 1,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [
+        "researcher"
+      ],
+      "ambiguity": "Low; usually means someone who conducts scientific research.",
+      "audit": {
+        "id": "c19-01-y-12",
+        "missing_aliases": [],
+        "reason": "The definition is clear and accurate as a broad description of scientific work. The part of speech is noun; scientist is not synonymous with or a direct hypernym or hyponym of teacher.",
+        "verdict": "pass"
+      },
+      "category": "職業",
+      "clarity": "Clear and easy to understand.",
+      "concreteness": "High; a recognizable professional role.",
+      "definition": "A scientist studies the natural or social world through systematic investigation.",
+      "dxy": 0.7104486227035522,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Very familiar to most people.",
+      "generation_rank": 12,
+      "id": "c19-01-y-12",
+      "name": "scientist",
+      "pair_id": "c19-01-12",
+      "pos": "noun",
+      "rank": 10,
+      "token_diff": 1,
+      "x_id": "c19-01",
+      "x_tokens": 1,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Medium; the word covers many technical specialties.",
+      "audit": {
+        "id": "c19-01-y-13",
+        "missing_aliases": [],
+        "reason": "The definition is clear and broadly accurate, though it does not cover every engineering activity. The part of speech is noun; engineer is not synonymous with or a direct hypernym or hyponym of teacher.",
+        "verdict": "pass"
+      },
+      "category": "職業",
+      "clarity": "Clear in its general technical sense.",
+      "concreteness": "High; a recognizable professional role.",
+      "definition": "An engineer designs or builds systems, structures, or machines using scientific principles.",
+      "dxy": 0.7094163298606873,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Very familiar to most people.",
+      "generation_rank": 13,
+      "id": "c19-01-y-13",
+      "name": "engineer",
+      "pair_id": "c19-01-13",
+      "pos": "noun",
+      "rank": 11,
+      "token_diff": 1,
+      "x_id": "c19-01",
+      "x_tokens": 1,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [
+        "reporter"
+      ],
+      "ambiguity": "Low; usually means someone who reports news.",
+      "audit": {
+        "id": "c19-01-y-14",
+        "missing_aliases": [],
+        "reason": "The definition is clear, familiar, and accurate. The part of speech is noun; journalist is not synonymous with or a direct hypernym or hyponym of teacher.",
+        "verdict": "pass"
+      },
+      "category": "職業",
+      "clarity": "Clear and easy to understand.",
+      "concreteness": "High; a recognizable professional role.",
+      "definition": "A journalist gathers and reports news for the public.",
+      "dxy": 0.8564055562019348,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Very familiar to most people.",
+      "generation_rank": 14,
+      "id": "c19-01-y-14",
+      "name": "journalist",
+      "pair_id": "c19-01-14",
+      "pos": "noun",
+      "rank": 6,
+      "token_diff": 1,
+      "x_id": "c19-01",
+      "x_tokens": 1,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Medium; the word can refer to creators in many fields.",
+      "audit": {
+        "id": "c19-01-y-15",
+        "missing_aliases": [],
+        "reason": "The definition is clear and accurate, though broad because artist covers many fields. The part of speech is noun; artist is not synonymous with or a direct hypernym or hyponym of teacher.",
+        "verdict": "pass"
+      },
+      "category": "職業",
+      "clarity": "Clear and concise.",
+      "concreteness": "High; a recognizable person who makes creative work.",
+      "definition": "An artist creates works of art.",
+      "dxy": 0.7701027393341064,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": true,
+      "familiarity": "Very familiar to most people.",
+      "generation_rank": 15,
+      "id": "c19-01-y-15",
+      "name": "artist",
+      "pair_id": "c19-01-15",
+      "pos": "noun",
+      "rank": 1,
+      "token_diff": 0,
+      "x_id": "c19-01",
+      "x_tokens": 1,
+      "y_tokens": 1
+    },
+    {
+      "aliases": [
+        "music maker"
+      ],
+      "ambiguity": "Low; usually means someone who makes or performs music.",
+      "audit": {
+        "id": "c19-01-y-16",
+        "missing_aliases": [],
+        "reason": "The definition is clear, familiar, and accurate. The part of speech is noun; musician is not synonymous with or a direct hypernym or hyponym of teacher.",
+        "verdict": "pass"
+      },
+      "category": "職業",
+      "clarity": "Clear and easy to understand.",
+      "concreteness": "High; a recognizable person with a musical role.",
+      "definition": "A musician performs, composes, or creates music.",
+      "dxy": 0.7141295075416565,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Very familiar to most people.",
+      "generation_rank": 16,
+      "id": "c19-01-y-16",
+      "name": "musician",
+      "pair_id": "c19-01-16",
+      "pos": "noun",
+      "rank": 9,
+      "token_diff": 1,
+      "x_id": "c19-01",
+      "x_tokens": 1,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [
+        "cook",
+        "professional cook"
+      ],
+      "ambiguity": "Low; usually means a professional food preparer.",
+      "audit": {
+        "id": "c19-01-y-17",
+        "missing_aliases": [
+          "cook"
+        ],
+        "reason": "The definition is clear and accurate for the professional sense of chef. The part of speech is noun; chef is not synonymous with or a direct hypernym or hyponym of teacher.",
+        "verdict": "pass"
+      },
+      "category": "職業",
+      "clarity": "Clear and easy to understand.",
+      "concreteness": "High; a recognizable professional role.",
+      "definition": "A chef prepares and cooks food professionally.",
+      "dxy": 0.7323653697967529,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": true,
+      "familiarity": "Very familiar to most people.",
+      "generation_rank": 17,
+      "id": "c19-01-y-17",
+      "name": "chef",
+      "pair_id": "c19-01-17",
+      "pos": "noun",
+      "rank": 3,
+      "token_diff": 0,
+      "x_id": "c19-01",
+      "x_tokens": 1,
+      "y_tokens": 1
+    },
+    {
+      "aliases": [
+        "agriculturalist",
+        "grower"
+      ],
+      "ambiguity": "Low; usually means someone who works in agriculture.",
+      "audit": {
+        "id": "c19-01-y-18",
+        "missing_aliases": [
+          "grower"
+        ],
+        "reason": "The definition is clear and accurate as a common description of farming. The part of speech is noun; farmer is not synonymous with or a direct hypernym or hyponym of teacher.",
+        "verdict": "pass"
+      },
+      "category": "職業",
+      "clarity": "Clear and easy to understand.",
+      "concreteness": "High; a recognizable person and occupation.",
+      "definition": "A farmer grows crops or raises animals for food and other products.",
+      "dxy": 0.7292030453681946,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Very familiar to most people.",
+      "generation_rank": 18,
+      "id": "c19-01-y-18",
+      "name": "farmer",
+      "pair_id": "c19-01-18",
+      "pos": "noun",
+      "rank": 8,
+      "token_diff": 1,
+      "x_id": "c19-01",
+      "x_tokens": 1,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Medium; the word can also mean someone who evaluates a contest.",
+      "audit": {
+        "id": "c19-01-y-19",
+        "missing_aliases": [],
+        "reason": "The definition is clear and accurate for the legal sense of judge; the word can have other senses. The part of speech is noun, and judge is not synonymous with or a direct hypernym or hyponym of teacher.",
+        "verdict": "pass"
+      },
+      "category": "職業",
+      "clarity": "Clear in its legal sense.",
+      "concreteness": "High; a recognizable legal professional.",
+      "definition": "A judge makes decisions in legal cases and ensures that court proceedings follow the law.",
+      "dxy": 0.6346688270568848,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": true,
+      "familiarity": "Very familiar to most people.",
+      "generation_rank": 19,
+      "id": "c19-01-y-19",
+      "name": "judge",
+      "pair_id": "c19-01-19",
+      "pos": "noun",
+      "rank": 4,
+      "token_diff": 0,
+      "x_id": "c19-01",
+      "x_tokens": 1,
+      "y_tokens": 1
+    },
+    {
+      "aliases": [
+        "aircraft pilot",
+        "aviator"
+      ],
+      "ambiguity": "Medium; the word has other meanings in different contexts.",
+      "audit": {
+        "id": "c19-01-y-20",
+        "missing_aliases": [
+          "aviator"
+        ],
+        "reason": "The definition is clear and accurate for the aviation sense of pilot; the word has other senses. The part of speech is noun, and pilot is not synonymous with or a direct hypernym or hyponym of teacher.",
+        "verdict": "pass"
+      },
+      "category": "職業",
+      "clarity": "Clear in its aviation sense.",
+      "concreteness": "High; a recognizable professional role.",
+      "definition": "A pilot operates an aircraft.",
+      "dxy": 0.7687934041023254,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Very familiar to most people.",
+      "generation_rank": 20,
+      "id": "c19-01-y-20",
+      "name": "pilot",
+      "pair_id": "c19-01-20",
+      "pos": "noun",
+      "rank": 7,
+      "token_diff": 1,
+      "x_id": "c19-01",
+      "x_tokens": 1,
+      "y_tokens": 2
+    }
+  ]
+}

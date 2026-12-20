@@ -1,0 +1,667 @@
+{
+  "models": {
+    "api": {
+      "model": "gpt-6-luna",
+      "reasoning_effort": "medium",
+      "temperature": null
+    },
+    "embedding": {
+      "id": "sentence-transformers/all-mpnet-base-v2",
+      "revision": "e8c3b32edf5434bc2275fc9bab85f82640a19130"
+    },
+    "models": {
+      "0.5B": {
+        "hidden_size": 896,
+        "id": "Qwen/Qwen2.5-0.5B-Instruct",
+        "layers": 24,
+        "revision": "7ae557604adf67be50417f59c2c2f167def9a775"
+      },
+      "1.5B": {
+        "id": "Qwen/Qwen2.5-1.5B-Instruct",
+        "revision": null
+      },
+      "3B": {
+        "id": "Qwen/Qwen2.5-3B-Instruct",
+        "revision": null
+      },
+      "7B": {
+        "id": "Qwen/Qwen2.5-7B-Instruct",
+        "revision": null
+      }
+    },
+    "primary": "0.5B"
+  },
+  "x": {
+    "aliases": [],
+    "ambiguity": "Low; the eating utensils are clearly meant.",
+    "audit": {
+      "id": "c20-09",
+      "missing_aliases": [],
+      "reason": "A familiar plural noun with a clear, accurate definition of the eating utensils.",
+      "verdict": "pass"
+    },
+    "category": "食器",
+    "clarity": "Easy to picture and identify.",
+    "concreteness": "High; tangible objects.",
+    "definition": "A pair of slender sticks used as eating utensils.",
+    "excluded_reasons": [],
+    "familiarity": "Commonly known in everyday English.",
+    "generation_rank": 9,
+    "id": "c20-09",
+    "name": "chopsticks",
+    "pos": "noun"
+  },
+  "y_candidates": [
+    {
+      "aliases": [],
+      "ambiguity": "Low; the eating utensil is clearly meant.",
+      "audit": {
+        "id": "c20-09-y-01",
+        "missing_aliases": [],
+        "reason": "A familiar noun with a clear, accurate definition. It is neither a synonym nor a direct hypernym or hyponym of chopsticks.",
+        "verdict": "pass"
+      },
+      "category": "食器",
+      "clarity": "Easy to picture and identify.",
+      "concreteness": "High; a tangible object.",
+      "definition": "A utensil with a handle and several prongs used for eating or serving food.",
+      "dxy": 0.28361886739730835,
+      "eligible": false,
+      "excluded_reasons": [
+        "token_difference"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "Very common in everyday English.",
+      "generation_rank": 1,
+      "id": "c20-09-y-01",
+      "name": "fork",
+      "pair_id": "c20-09-01",
+      "pos": "noun",
+      "rank": null,
+      "token_diff": 2,
+      "x_id": "c20-09",
+      "x_tokens": 3,
+      "y_tokens": 1
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Low; the eating utensil is clearly meant.",
+      "audit": {
+        "id": "c20-09-y-02",
+        "missing_aliases": [],
+        "reason": "A familiar noun with a clear, accurate definition. It is neither a synonym nor a direct hypernym or hyponym of chopsticks.",
+        "verdict": "pass"
+      },
+      "category": "食器",
+      "clarity": "Easy to picture and identify.",
+      "concreteness": "High; a tangible object.",
+      "definition": "A utensil with a shallow bowl and a handle, used for eating or serving food.",
+      "dxy": 0.3339853882789612,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Very common in everyday English.",
+      "generation_rank": 2,
+      "id": "c20-09-y-02",
+      "name": "spoon",
+      "pair_id": "c20-09-02",
+      "pos": "noun",
+      "rank": 13,
+      "token_diff": 1,
+      "x_id": "c20-09",
+      "x_tokens": 3,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [
+        "dining knife",
+        "eating knife",
+        "table knife"
+      ],
+      "ambiguity": "Low; a knife for dining is clearly meant.",
+      "audit": {
+        "id": "c20-09-y-03",
+        "missing_aliases": [
+          "dining knife",
+          "eating knife"
+        ],
+        "reason": "A familiar noun; the definition clearly identifies the dining utensil, and the listed alias is apt. It is neither a synonym nor a direct hypernym or hyponym of chopsticks.",
+        "verdict": "pass"
+      },
+      "category": "食器",
+      "clarity": "Easy to picture and identify.",
+      "concreteness": "High; a tangible object.",
+      "definition": "A table knife used for cutting food during a meal.",
+      "dxy": 0.4080735445022583,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Common in everyday English.",
+      "generation_rank": 3,
+      "id": "c20-09-y-03",
+      "name": "dinner knife",
+      "pair_id": "c20-09-03",
+      "pos": "noun",
+      "rank": 6,
+      "token_diff": 0,
+      "x_id": "c20-09",
+      "x_tokens": 3,
+      "y_tokens": 3
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Low; the gripping tool is clearly meant.",
+      "audit": {
+        "id": "c20-09-y-04",
+        "missing_aliases": [],
+        "reason": "A familiar plural noun with a clear definition of a gripping tool; the hinged-arm description is suitable for the common concept. It is neither a synonym nor a direct hypernym or hyponym of chopsticks.",
+        "verdict": "pass"
+      },
+      "category": "食器",
+      "clarity": "Easy to picture and identify.",
+      "concreteness": "High; a tangible object.",
+      "definition": "A tool with two hinged arms used to grip and lift objects.",
+      "dxy": 0.51179039478302,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Common in everyday English.",
+      "generation_rank": 4,
+      "id": "c20-09-y-04",
+      "name": "tongs",
+      "pair_id": "c20-09-04",
+      "pos": "noun",
+      "rank": 9,
+      "token_diff": 1,
+      "x_id": "c20-09",
+      "x_tokens": 3,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Low; the serving tool is clearly meant.",
+      "audit": {
+        "id": "c20-09-y-05",
+        "missing_aliases": [],
+        "reason": "A familiar noun with a clear, accurate definition of a serving utensil. It is neither a synonym nor a direct hypernym or hyponym of chopsticks.",
+        "verdict": "pass"
+      },
+      "category": "食器",
+      "clarity": "Easy to picture and identify.",
+      "concreteness": "High; a tangible object.",
+      "definition": "A large spoon with a deep bowl used for serving liquids.",
+      "dxy": 0.322429895401001,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Common in everyday English.",
+      "generation_rank": 5,
+      "id": "c20-09-y-05",
+      "name": "ladle",
+      "pair_id": "c20-09-05",
+      "pos": "noun",
+      "rank": 14,
+      "token_diff": 1,
+      "x_id": "c20-09",
+      "x_tokens": 3,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Low; the dish used for food is clearly meant.",
+      "audit": {
+        "id": "c20-09-y-06",
+        "missing_aliases": [],
+        "reason": "A familiar noun with a clear, accurate definition. It is neither a synonym nor a direct hypernym or hyponym of chopsticks.",
+        "verdict": "pass"
+      },
+      "category": "食器",
+      "clarity": "Easy to picture and identify.",
+      "concreteness": "High; a tangible object.",
+      "definition": "A flat dish on which food is served or eaten.",
+      "dxy": 0.5270605087280273,
+      "eligible": false,
+      "excluded_reasons": [
+        "token_difference"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "Very common in everyday English.",
+      "generation_rank": 6,
+      "id": "c20-09-y-06",
+      "name": "plate",
+      "pair_id": "c20-09-06",
+      "pos": "noun",
+      "rank": null,
+      "token_diff": 2,
+      "x_id": "c20-09",
+      "x_tokens": 3,
+      "y_tokens": 1
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Low; the dish is clearly meant.",
+      "audit": {
+        "id": "c20-09-y-07",
+        "missing_aliases": [],
+        "reason": "A familiar noun with a clear definition; the description fits the common food-holding dish. It is neither a synonym nor a direct hypernym or hyponym of chopsticks.",
+        "verdict": "pass"
+      },
+      "category": "食器",
+      "clarity": "Easy to picture and identify.",
+      "concreteness": "High; a tangible object.",
+      "definition": "A round, deep dish used for holding or serving food.",
+      "dxy": 0.508132815361023,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Very common in everyday English.",
+      "generation_rank": 7,
+      "id": "c20-09-y-07",
+      "name": "bowl",
+      "pair_id": "c20-09-07",
+      "pos": "noun",
+      "rank": 10,
+      "token_diff": 1,
+      "x_id": "c20-09",
+      "x_tokens": 3,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Low; a drinking vessel is clearly meant.",
+      "audit": {
+        "id": "c20-09-y-08",
+        "missing_aliases": [],
+        "reason": "A familiar noun with a clear, accurate definition. It is neither a synonym nor a direct hypernym or hyponym of chopsticks.",
+        "verdict": "pass"
+      },
+      "category": "食器",
+      "clarity": "Easy to picture and identify.",
+      "concreteness": "High; a tangible object.",
+      "definition": "A small container used for drinking liquids.",
+      "dxy": 0.4802638292312622,
+      "eligible": false,
+      "excluded_reasons": [
+        "token_difference"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "Very common in everyday English.",
+      "generation_rank": 8,
+      "id": "c20-09-y-08",
+      "name": "cup",
+      "pair_id": "c20-09-08",
+      "pos": "noun",
+      "rank": null,
+      "token_diff": 2,
+      "x_id": "c20-09",
+      "x_tokens": 3,
+      "y_tokens": 1
+    },
+    {
+      "aliases": [
+        "serviette"
+      ],
+      "ambiguity": "Low; the item used at meals is clearly meant.",
+      "audit": {
+        "id": "c20-09-y-09",
+        "missing_aliases": [
+          "serviette"
+        ],
+        "reason": "A familiar noun with a clear, accurate definition covering common cloth and paper napkins. It is neither a synonym nor a direct hypernym or hyponym of chopsticks.",
+        "verdict": "pass"
+      },
+      "category": "食器",
+      "clarity": "Easy to picture and identify.",
+      "concreteness": "High; a tangible object.",
+      "definition": "A piece of cloth or paper used to protect clothing or wipe the mouth while eating.",
+      "dxy": 0.4936458468437195,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Very common in everyday English.",
+      "generation_rank": 9,
+      "id": "c20-09-y-09",
+      "name": "napkin",
+      "pair_id": "c20-09-09",
+      "pos": "noun",
+      "rank": 11,
+      "token_diff": 1,
+      "x_id": "c20-09",
+      "x_tokens": 3,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [
+        "place mat"
+      ],
+      "ambiguity": "Low; the table covering used at meals is clearly meant.",
+      "audit": {
+        "id": "c20-09-y-10",
+        "missing_aliases": [
+          "place mat"
+        ],
+        "reason": "A familiar noun with a clear, accurate definition. It is neither a synonym nor a direct hypernym or hyponym of chopsticks.",
+        "verdict": "pass"
+      },
+      "category": "食器",
+      "clarity": "Easy to picture and identify.",
+      "concreteness": "High; a tangible object.",
+      "definition": "A mat placed on a table beneath a person's dishes.",
+      "dxy": 0.6335198283195496,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": true,
+      "familiarity": "Common in everyday English.",
+      "generation_rank": 10,
+      "id": "c20-09-y-10",
+      "name": "placemat",
+      "pair_id": "c20-09-10",
+      "pos": "noun",
+      "rank": 1,
+      "token_diff": 0,
+      "x_id": "c20-09",
+      "x_tokens": 3,
+      "y_tokens": 3
+    },
+    {
+      "aliases": [
+        "tray"
+      ],
+      "ambiguity": "Low; a tray for carrying refreshments is clearly meant.",
+      "audit": {
+        "id": "c20-09-y-11",
+        "missing_aliases": [
+          "tray"
+        ],
+        "reason": "A familiar noun with a clear, accurate definition of a tray used for carrying food or drinks. It is neither a synonym nor a direct hypernym or hyponym of chopsticks.",
+        "verdict": "pass"
+      },
+      "category": "食器",
+      "clarity": "Easy to picture and identify.",
+      "concreteness": "High; a tangible object.",
+      "definition": "A flat, shallow container used to carry food or drinks.",
+      "dxy": 0.5120704174041748,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": true,
+      "familiarity": "Common in everyday English.",
+      "generation_rank": 11,
+      "id": "c20-09-y-11",
+      "name": "serving tray",
+      "pair_id": "c20-09-11",
+      "pos": "noun",
+      "rank": 4,
+      "token_diff": 0,
+      "x_id": "c20-09",
+      "x_tokens": 3,
+      "y_tokens": 3
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Low; the grain used as food is clearly meant.",
+      "audit": {
+        "id": "c20-09-y-12",
+        "missing_aliases": [],
+        "reason": "A familiar noun with a clear, broadly accurate definition of rice as an edible grain. It is neither a synonym nor a direct hypernym or hyponym of chopsticks.",
+        "verdict": "pass"
+      },
+      "category": "食器",
+      "clarity": "Easy to picture and identify.",
+      "concreteness": "High; a tangible food.",
+      "definition": "The small edible seeds of a grass plant, commonly cooked as food.",
+      "dxy": 0.6184938549995422,
+      "eligible": false,
+      "excluded_reasons": [
+        "token_difference"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "Very common in everyday English.",
+      "generation_rank": 12,
+      "id": "c20-09-y-12",
+      "name": "rice",
+      "pair_id": "c20-09-12",
+      "pos": "noun",
+      "rank": null,
+      "token_diff": 2,
+      "x_id": "c20-09",
+      "x_tokens": 3,
+      "y_tokens": 1
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Low; the food is clearly meant.",
+      "audit": {
+        "id": "c20-09-y-13",
+        "missing_aliases": [],
+        "reason": "A familiar plural noun with a clear definition of the common food. It is neither a synonym nor a direct hypernym or hyponym of chopsticks.",
+        "verdict": "pass"
+      },
+      "category": "食器",
+      "clarity": "Easy to picture and identify.",
+      "concreteness": "High; a tangible food.",
+      "definition": "Long, thin strips of dough cooked and eaten as food.",
+      "dxy": 0.5126638412475586,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Very common in everyday English.",
+      "generation_rank": 13,
+      "id": "c20-09-y-13",
+      "name": "noodles",
+      "pair_id": "c20-09-13",
+      "pos": "noun",
+      "rank": 8,
+      "token_diff": 1,
+      "x_id": "c20-09",
+      "x_tokens": 3,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Low; the Japanese dish is clearly meant.",
+      "audit": {
+        "id": "c20-09-y-14",
+        "missing_aliases": [],
+        "reason": "A familiar noun with a clear definition of sushi; the examples are not presented as exhaustive. It is neither a synonym nor a direct hypernym or hyponym of chopsticks.",
+        "verdict": "pass"
+      },
+      "category": "食器",
+      "clarity": "Easy to picture and identify.",
+      "concreteness": "High; a tangible food.",
+      "definition": "A Japanese dish of vinegared rice, often served with seafood or vegetables.",
+      "dxy": 0.7511611580848694,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": true,
+      "familiarity": "Common in everyday English.",
+      "generation_rank": 14,
+      "id": "c20-09-y-14",
+      "name": "sushi",
+      "pair_id": "c20-09-14",
+      "pos": "noun",
+      "rank": 2,
+      "token_diff": 1,
+      "x_id": "c20-09",
+      "x_tokens": 3,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Low; the plant is clearly meant.",
+      "audit": {
+        "id": "c20-09-y-15",
+        "missing_aliases": [],
+        "reason": "A familiar noun with a clear, accurate definition of the plant. It is neither a synonym nor a direct hypernym or hyponym of chopsticks.",
+        "verdict": "pass"
+      },
+      "category": "食器",
+      "clarity": "Easy to picture and identify.",
+      "concreteness": "High; a tangible plant.",
+      "definition": "A tall woody grass with hollow, jointed stems.",
+      "dxy": 0.7247389554977417,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": true,
+      "familiarity": "Common in everyday English.",
+      "generation_rank": 15,
+      "id": "c20-09-y-15",
+      "name": "bamboo",
+      "pair_id": "c20-09-15",
+      "pos": "noun",
+      "rank": 3,
+      "token_diff": 1,
+      "x_id": "c20-09",
+      "x_tokens": 3,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Low; the pointed cooking rod is clearly meant.",
+      "audit": {
+        "id": "c20-09-y-16",
+        "missing_aliases": [],
+        "reason": "A familiar noun with a clear, accurate definition of a food-holding rod. It is neither a synonym nor a direct hypernym or hyponym of chopsticks.",
+        "verdict": "pass"
+      },
+      "category": "食器",
+      "clarity": "Easy to picture and identify.",
+      "concreteness": "High; a tangible object.",
+      "definition": "A thin pointed rod used to hold pieces of food together while cooking or serving.",
+      "dxy": 0.33642369508743286,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Common in everyday English.",
+      "generation_rank": 16,
+      "id": "c20-09-y-16",
+      "name": "skewer",
+      "pair_id": "c20-09-16",
+      "pos": "noun",
+      "rank": 7,
+      "token_diff": 0,
+      "x_id": "c20-09",
+      "x_tokens": 3,
+      "y_tokens": 3
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Low; the small gripping tool is clearly meant.",
+      "audit": {
+        "id": "c20-09-y-17",
+        "missing_aliases": [],
+        "reason": "A familiar plural noun with a clear, accurate definition. It is neither a synonym nor a direct hypernym or hyponym of chopsticks.",
+        "verdict": "pass"
+      },
+      "category": "食器",
+      "clarity": "Easy to picture and identify.",
+      "concreteness": "High; a tangible object.",
+      "definition": "A small tool with two joined arms used for gripping tiny objects.",
+      "dxy": 0.40883851051330566,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Common in everyday English.",
+      "generation_rank": 17,
+      "id": "c20-09-y-17",
+      "name": "tweezers",
+      "pair_id": "c20-09-17",
+      "pos": "noun",
+      "rank": 12,
+      "token_diff": 1,
+      "x_id": "c20-09",
+      "x_tokens": 3,
+      "y_tokens": 4
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Low; the table used for meals is clearly meant.",
+      "audit": {
+        "id": "c20-09-y-18",
+        "missing_aliases": [],
+        "reason": "A familiar noun with a clear, accurate definition. It is neither a synonym nor a direct hypernym or hyponym of chopsticks.",
+        "verdict": "pass"
+      },
+      "category": "食器",
+      "clarity": "Easy to picture and identify.",
+      "concreteness": "High; a tangible object.",
+      "definition": "A table used for serving and eating meals.",
+      "dxy": 0.506993293762207,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": true,
+      "familiarity": "Very common in everyday English.",
+      "generation_rank": 18,
+      "id": "c20-09-y-18",
+      "name": "dining table",
+      "pair_id": "c20-09-18",
+      "pos": "noun",
+      "rank": 5,
+      "token_diff": 0,
+      "x_id": "c20-09",
+      "x_tokens": 3,
+      "y_tokens": 3
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Low; the place serving meals is clearly meant.",
+      "audit": {
+        "id": "c20-09-y-19",
+        "missing_aliases": [],
+        "reason": "A familiar noun with a clear, accurate definition of a business serving prepared meals. It is neither a synonym nor a direct hypernym or hyponym of chopsticks.",
+        "verdict": "pass"
+      },
+      "category": "食器",
+      "clarity": "Easy to picture and identify.",
+      "concreteness": "High; a tangible place.",
+      "definition": "A business where people can buy and eat prepared meals.",
+      "dxy": 0.7611069679260254,
+      "eligible": false,
+      "excluded_reasons": [
+        "token_difference"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "Very common in everyday English.",
+      "generation_rank": 19,
+      "id": "c20-09-y-19",
+      "name": "restaurant",
+      "pair_id": "c20-09-19",
+      "pos": "noun",
+      "rank": null,
+      "token_diff": 2,
+      "x_id": "c20-09",
+      "x_tokens": 3,
+      "y_tokens": 1
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Low; eating and its food are clearly meant.",
+      "audit": {
+        "id": "c20-09-y-20",
+        "missing_aliases": [],
+        "reason": "A familiar noun whose definition clearly covers its common senses of an eating occasion and the food eaten then. It is neither a synonym nor a direct hypernym or hyponym of chopsticks.",
+        "verdict": "pass"
+      },
+      "category": "食器",
+      "clarity": "Easy to understand.",
+      "concreteness": "Moderate; it can refer to food or an occasion.",
+      "definition": "An occasion when food is eaten, or the food eaten on that occasion.",
+      "dxy": 0.6662441492080688,
+      "eligible": false,
+      "excluded_reasons": [
+        "token_difference"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "Very common in everyday English.",
+      "generation_rank": 20,
+      "id": "c20-09-y-20",
+      "name": "meal",
+      "pair_id": "c20-09-20",
+      "pos": "noun",
+      "rank": null,
+      "token_diff": 2,
+      "x_id": "c20-09",
+      "x_tokens": 3,
+      "y_tokens": 1
+    }
+  ]
+}

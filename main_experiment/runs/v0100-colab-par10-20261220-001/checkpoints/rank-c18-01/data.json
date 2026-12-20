@@ -1,0 +1,736 @@
+{
+  "models": {
+    "api": {
+      "model": "gpt-6-luna",
+      "reasoning_effort": "medium",
+      "temperature": null
+    },
+    "embedding": {
+      "id": "sentence-transformers/all-mpnet-base-v2",
+      "revision": "e8c3b32edf5434bc2275fc9bab85f82640a19130"
+    },
+    "models": {
+      "0.5B": {
+        "hidden_size": 896,
+        "id": "Qwen/Qwen2.5-0.5B-Instruct",
+        "layers": 24,
+        "revision": "7ae557604adf67be50417f59c2c2f167def9a775"
+      },
+      "1.5B": {
+        "id": "Qwen/Qwen2.5-1.5B-Instruct",
+        "revision": null
+      },
+      "3B": {
+        "id": "Qwen/Qwen2.5-3B-Instruct",
+        "revision": null
+      },
+      "7B": {
+        "id": "Qwen/Qwen2.5-7B-Instruct",
+        "revision": null
+      }
+    },
+    "primary": "0.5B"
+  },
+  "x": {
+    "aliases": [
+      "Sol"
+    ],
+    "ambiguity": "Low; usually refers to our star.",
+    "audit": {
+      "id": "c18-01",
+      "missing_aliases": [],
+      "reason": "The definition is clear, accurate, and familiar; “Sun” is appropriately treated as a proper noun here. The listed alias “Sol” is a recognized alternate name.",
+      "verdict": "pass"
+    },
+    "category": "天体",
+    "clarity": "Very clear and specific.",
+    "concreteness": "Very high; directly observable.",
+    "definition": "The star at the center of our solar system.",
+    "excluded_reasons": [],
+    "familiarity": "Extremely familiar.",
+    "generation_rank": 1,
+    "id": "c18-01",
+    "name": "Sun",
+    "pos": "proper noun"
+  },
+  "y_candidates": [
+    {
+      "aliases": [
+        "Earth's Moon",
+        "Luna"
+      ],
+      "ambiguity": "Low; usually refers to Earth's Moon.",
+      "audit": {
+        "id": "c18-01-y-01",
+        "missing_aliases": [
+          "Luna"
+        ],
+        "reason": "The definition is clear and accurate, and Moon is extremely familiar. It is a proper noun like X and is neither synonymous with nor a direct hypernym or hyponym of Sun.",
+        "verdict": "pass"
+      },
+      "category": "天体",
+      "clarity": "Very clear and specific.",
+      "concreteness": "Very high; directly observable.",
+      "definition": "Earth's natural satellite.",
+      "dxy": 0.48664361238479614,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": true,
+      "familiarity": "Extremely familiar.",
+      "generation_rank": 1,
+      "id": "c18-01-y-01",
+      "name": "Moon",
+      "pair_id": "c18-01-01",
+      "pos": "proper noun",
+      "rank": 1,
+      "token_diff": 0,
+      "x_id": "c18-01",
+      "x_tokens": 1,
+      "y_tokens": 1
+    },
+    {
+      "aliases": [
+        "Terra",
+        "the Earth",
+        "the World"
+      ],
+      "ambiguity": "Low; usually refers to our planet.",
+      "audit": {
+        "id": "c18-01-y-02",
+        "missing_aliases": [
+          "Terra",
+          "the World"
+        ],
+        "reason": "The definition is clear and accurate, and Earth is extremely familiar. It is a proper noun like X and is neither synonymous with nor a direct hypernym or hyponym of Sun.",
+        "verdict": "pass"
+      },
+      "category": "天体",
+      "clarity": "Very clear and specific.",
+      "concreteness": "Very high; directly observable.",
+      "definition": "The planet on which humans live.",
+      "dxy": 0.39674830436706543,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": true,
+      "familiarity": "Extremely familiar.",
+      "generation_rank": 2,
+      "id": "c18-01-y-02",
+      "name": "Earth",
+      "pair_id": "c18-01-02",
+      "pos": "proper noun",
+      "rank": 2,
+      "token_diff": 0,
+      "x_id": "c18-01",
+      "x_tokens": 1,
+      "y_tokens": 1
+    },
+    {
+      "aliases": [
+        "Red Planet"
+      ],
+      "ambiguity": "Low; usually refers to the planet.",
+      "audit": {
+        "id": "c18-01-y-03",
+        "missing_aliases": [
+          "Red Planet"
+        ],
+        "reason": "The definition is clear and accurate, and Mars is extremely familiar. It is a proper noun like X and is neither synonymous with nor a direct hypernym or hyponym of Sun.",
+        "verdict": "pass"
+      },
+      "category": "天体",
+      "clarity": "Very clear and specific.",
+      "concreteness": "High; observable in the night sky.",
+      "definition": "The fourth planet from the Sun.",
+      "dxy": 0.45403218269348145,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": true,
+      "familiarity": "Extremely familiar.",
+      "generation_rank": 3,
+      "id": "c18-01-y-03",
+      "name": "Mars",
+      "pair_id": "c18-01-03",
+      "pos": "proper noun",
+      "rank": 3,
+      "token_diff": 1,
+      "x_id": "c18-01",
+      "x_tokens": 1,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [
+        "Jove"
+      ],
+      "ambiguity": "Low; usually refers to the planet.",
+      "audit": {
+        "id": "c18-01-y-04",
+        "missing_aliases": [
+          "Jove"
+        ],
+        "reason": "The definition is clear and accurate, and Jupiter is very familiar. It is a proper noun like X and is neither synonymous with nor a direct hypernym or hyponym of Sun.",
+        "verdict": "pass"
+      },
+      "category": "天体",
+      "clarity": "Very clear and specific.",
+      "concreteness": "High; observable in the night sky.",
+      "definition": "The largest planet in the solar system.",
+      "dxy": 0.3429972529411316,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Very familiar.",
+      "generation_rank": 4,
+      "id": "c18-01-y-04",
+      "name": "Jupiter",
+      "pair_id": "c18-01-04",
+      "pos": "proper noun",
+      "rank": 6,
+      "token_diff": 1,
+      "x_id": "c18-01",
+      "x_tokens": 1,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [
+        "Evening Star",
+        "Morning Star"
+      ],
+      "ambiguity": "Low; usually refers to the planet.",
+      "audit": {
+        "id": "c18-01-y-05",
+        "missing_aliases": [
+          "Morning Star",
+          "Evening Star"
+        ],
+        "reason": "The definition is clear and accurate, and Venus is very familiar. It is a proper noun like X and is neither synonymous with nor a direct hypernym or hyponym of Sun.",
+        "verdict": "pass"
+      },
+      "category": "天体",
+      "clarity": "Very clear and specific.",
+      "concreteness": "High; observable in the night sky.",
+      "definition": "The second planet from the Sun.",
+      "dxy": 0.43514466285705566,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": true,
+      "familiarity": "Very familiar.",
+      "generation_rank": 5,
+      "id": "c18-01-y-05",
+      "name": "Venus",
+      "pair_id": "c18-01-05",
+      "pos": "proper noun",
+      "rank": 4,
+      "token_diff": 1,
+      "x_id": "c18-01",
+      "x_tokens": 1,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [
+        "Alpha Canis Majoris",
+        "Dog Star"
+      ],
+      "ambiguity": "Low in astronomy; the name has other uses.",
+      "audit": {
+        "id": "c18-01-y-06",
+        "missing_aliases": [
+          "Alpha Canis Majoris"
+        ],
+        "reason": "The definition is accurate and clear in astronomical context; Sirius is familiar, though the name has other uses. It is a proper noun like X and is neither synonymous with nor a direct hypernym or hyponym of Sun.",
+        "verdict": "pass"
+      },
+      "category": "天体",
+      "clarity": "Clear with its astronomical context.",
+      "concreteness": "High; visible in the night sky.",
+      "definition": "The brightest star in Earth's night sky.",
+      "dxy": 0.26166272163391113,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Familiar to many.",
+      "generation_rank": 6,
+      "id": "c18-01-y-06",
+      "name": "Sirius",
+      "pair_id": "c18-01-06",
+      "pos": "proper noun",
+      "rank": 7,
+      "token_diff": 1,
+      "x_id": "c18-01",
+      "x_tokens": 1,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [
+        "Alpha Ursae Minoris",
+        "North Star",
+        "Pole Star"
+      ],
+      "ambiguity": "Low in astronomy; the name has other uses.",
+      "audit": {
+        "id": "c18-01-y-07",
+        "missing_aliases": [
+          "Alpha Ursae Minoris"
+        ],
+        "reason": "The definition is clear and accurate, and Polaris is very familiar. It is a proper noun like X and is neither synonymous with nor a direct hypernym or hyponym of Sun.",
+        "verdict": "pass"
+      },
+      "category": "天体",
+      "clarity": "Very clear and specific.",
+      "concreteness": "High; visible in the night sky.",
+      "definition": "The star nearest the north celestial pole.",
+      "dxy": 0.2603456974029541,
+      "eligible": false,
+      "excluded_reasons": [
+        "token_difference"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "Very familiar.",
+      "generation_rank": 7,
+      "id": "c18-01-y-07",
+      "name": "Polaris",
+      "pair_id": "c18-01-07",
+      "pos": "proper noun",
+      "rank": null,
+      "token_diff": 2,
+      "x_id": "c18-01",
+      "x_tokens": 1,
+      "y_tokens": 3
+    },
+    {
+      "aliases": [
+        "Alpha Orionis"
+      ],
+      "ambiguity": "Low; usually refers to the star.",
+      "audit": {
+        "id": "c18-01-y-08",
+        "missing_aliases": [
+          "Alpha Orionis"
+        ],
+        "reason": "The definition is clear and broadly accurate, and Betelgeuse is somewhat familiar. It is a proper noun like X and is neither synonymous with nor a direct hypernym or hyponym of Sun.",
+        "verdict": "pass"
+      },
+      "category": "天体",
+      "clarity": "Clear and specific.",
+      "concreteness": "High; visible in the night sky.",
+      "definition": "A bright red star in the constellation Orion.",
+      "dxy": 0.34870409965515137,
+      "eligible": false,
+      "excluded_reasons": [
+        "token_difference"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "Somewhat familiar.",
+      "generation_rank": 8,
+      "id": "c18-01-y-08",
+      "name": "Betelgeuse",
+      "pair_id": "c18-01-08",
+      "pos": "proper noun",
+      "rank": null,
+      "token_diff": 3,
+      "x_id": "c18-01",
+      "x_tokens": 1,
+      "y_tokens": 4
+    },
+    {
+      "aliases": [
+        "Alpha Centauri C"
+      ],
+      "ambiguity": "Low; refers to a specific star.",
+      "audit": {
+        "id": "c18-01-y-09",
+        "missing_aliases": [
+          "Alpha Centauri C"
+        ],
+        "reason": "The definition is clear and accurate, and Proxima Centauri is somewhat familiar. It is a proper noun like X and is neither synonymous with nor a direct hypernym or hyponym of Sun.",
+        "verdict": "pass"
+      },
+      "category": "天体",
+      "clarity": "Very clear and specific.",
+      "concreteness": "High, though not visible to the unaided eye.",
+      "definition": "The nearest known star to the Sun.",
+      "dxy": 0.28115594387054443,
+      "eligible": false,
+      "excluded_reasons": [
+        "token_difference"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "Somewhat familiar.",
+      "generation_rank": 9,
+      "id": "c18-01-y-09",
+      "name": "Proxima Centauri",
+      "pair_id": "c18-01-09",
+      "pos": "proper noun",
+      "rank": null,
+      "token_diff": 4,
+      "x_id": "c18-01",
+      "x_tokens": 1,
+      "y_tokens": 5
+    },
+    {
+      "aliases": [
+        "1P/Halley",
+        "Comet Halley"
+      ],
+      "ambiguity": "Low; refers to a specific comet.",
+      "audit": {
+        "id": "c18-01-y-10",
+        "missing_aliases": [
+          "1P/Halley"
+        ],
+        "reason": "The definition is clear and broadly accurate; the return interval is approximate. Halley's Comet is very familiar. It is a proper noun like X and is neither synonymous with nor a direct hypernym or hyponym of Sun.",
+        "verdict": "pass"
+      },
+      "category": "天体",
+      "clarity": "Very clear and specific.",
+      "concreteness": "High; observable during its return.",
+      "definition": "A comet that returns to Earth's vicinity about every 76 years.",
+      "dxy": 0.5530757904052734,
+      "eligible": false,
+      "excluded_reasons": [
+        "token_difference"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "Very familiar.",
+      "generation_rank": 10,
+      "id": "c18-01-y-10",
+      "name": "Halley's Comet",
+      "pair_id": "c18-01-10",
+      "pos": "proper noun",
+      "rank": null,
+      "token_diff": 3,
+      "x_id": "c18-01",
+      "x_tokens": 1,
+      "y_tokens": 4
+    },
+    {
+      "aliases": [
+        "Milky Way Galaxy",
+        "The Galaxy"
+      ],
+      "ambiguity": "Low in astronomy; the name can also refer to a candy bar.",
+      "audit": {
+        "id": "c18-01-y-11",
+        "missing_aliases": [
+          "The Galaxy"
+        ],
+        "reason": "The definition is clear and accurate, and the Milky Way is very familiar. It is a proper noun like X and is neither synonymous with nor a direct hypernym or hyponym of Sun.",
+        "verdict": "pass"
+      },
+      "category": "天体",
+      "clarity": "Clear with its astronomical context.",
+      "concreteness": "High, though seen from within.",
+      "definition": "The galaxy that contains the solar system.",
+      "dxy": 0.3219177722930908,
+      "eligible": false,
+      "excluded_reasons": [
+        "token_difference"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "Very familiar.",
+      "generation_rank": 11,
+      "id": "c18-01-y-11",
+      "name": "Milky Way",
+      "pair_id": "c18-01-11",
+      "pos": "proper noun",
+      "rank": null,
+      "token_diff": 2,
+      "x_id": "c18-01",
+      "x_tokens": 1,
+      "y_tokens": 3
+    },
+    {
+      "aliases": [
+        "The Hunter"
+      ],
+      "ambiguity": "Medium; the name also refers to a figure in mythology.",
+      "audit": {
+        "id": "c18-01-y-12",
+        "missing_aliases": [
+          "The Hunter"
+        ],
+        "reason": "Orion is familiar and is a proper noun like X, with no direct synonym or hypernym/hyponym relation to Sun. However, the definition is too generic to distinguish Orion from other prominent constellations.",
+        "verdict": "fail"
+      },
+      "category": "天体",
+      "clarity": "Clear when identified as a constellation.",
+      "concreteness": "High; its stars are visible in the night sky.",
+      "definition": "A prominent constellation visible in the night sky.",
+      "dxy": 0.39159393310546875,
+      "eligible": false,
+      "excluded_reasons": [
+        "concept_audit_fail"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "Very familiar.",
+      "generation_rank": 12,
+      "id": "c18-01-y-12",
+      "name": "Orion",
+      "pair_id": "c18-01-12",
+      "pos": "proper noun",
+      "rank": null,
+      "token_diff": 1,
+      "x_id": "c18-01",
+      "x_tokens": 1,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [
+        "Solar system"
+      ],
+      "ambiguity": "Low in astronomy.",
+      "audit": {
+        "id": "c18-01-y-13",
+        "missing_aliases": [],
+        "reason": "The definition is clear and accurate, and the Solar System is extremely familiar. It is a proper noun like X and is neither synonymous with nor a direct hypernym or hyponym of Sun.",
+        "verdict": "pass"
+      },
+      "category": "天体",
+      "clarity": "Very clear and specific.",
+      "concreteness": "High; its objects can be observed.",
+      "definition": "The Sun and the objects that orbit it.",
+      "dxy": 0.42899632453918457,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": true,
+      "familiarity": "Extremely familiar.",
+      "generation_rank": 13,
+      "id": "c18-01-y-13",
+      "name": "Solar System",
+      "pair_id": "c18-01-13",
+      "pos": "proper noun",
+      "rank": 5,
+      "token_diff": 1,
+      "x_id": "c18-01",
+      "x_tokens": 1,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [
+        "Eclipse of the Sun"
+      ],
+      "ambiguity": "Low; refers to a specific astronomical event.",
+      "audit": {
+        "id": "c18-01-y-14",
+        "missing_aliases": [],
+        "reason": "The definition is clear and accurate, but Solar eclipse is a common noun rather than a proper noun like X.",
+        "verdict": "fail"
+      },
+      "category": "天体",
+      "clarity": "Very clear and specific.",
+      "concreteness": "High; directly observable when it occurs.",
+      "definition": "An event in which the Moon passes between Earth and the Sun.",
+      "dxy": 0.651332676410675,
+      "eligible": false,
+      "excluded_reasons": [
+        "concept_audit_fail",
+        "part_of_speech"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "Very familiar.",
+      "generation_rank": 14,
+      "id": "c18-01-y-14",
+      "name": "Solar eclipse",
+      "pair_id": "c18-01-14",
+      "pos": "noun",
+      "rank": null,
+      "token_diff": 1,
+      "x_id": "c18-01",
+      "x_tokens": 1,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Low in ordinary use.",
+      "audit": {
+        "id": "c18-01-y-15",
+        "missing_aliases": [],
+        "reason": "The definition is clear and broadly accurate, and daylight is extremely familiar, but it is a common noun rather than a proper noun like X.",
+        "verdict": "fail"
+      },
+      "category": "天体",
+      "clarity": "Very clear and specific.",
+      "concreteness": "Very high; directly experienced.",
+      "definition": "Natural light from the Sun during the day.",
+      "dxy": 0.6838428974151611,
+      "eligible": false,
+      "excluded_reasons": [
+        "concept_audit_fail",
+        "part_of_speech"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "Extremely familiar.",
+      "generation_rank": 15,
+      "id": "c18-01-y-15",
+      "name": "daylight",
+      "pair_id": "c18-01-15",
+      "pos": "noun",
+      "rank": null,
+      "token_diff": 1,
+      "x_id": "c18-01",
+      "x_tokens": 1,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Low in ordinary use.",
+      "audit": {
+        "id": "c18-01-y-16",
+        "missing_aliases": [],
+        "reason": "The definition is familiar and broadly clear, but it oversimplifies rainbow formation by mentioning refraction without reflection and dispersion. Rainbow is also a common noun, not a proper noun like X.",
+        "verdict": "fail"
+      },
+      "category": "天体",
+      "clarity": "Very clear and specific.",
+      "concreteness": "Very high; directly observable.",
+      "definition": "A curved band of colors formed when light is refracted in water droplets.",
+      "dxy": 0.810405969619751,
+      "eligible": false,
+      "excluded_reasons": [
+        "concept_audit_fail",
+        "part_of_speech"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "Extremely familiar.",
+      "generation_rank": 16,
+      "id": "c18-01-y-16",
+      "name": "rainbow",
+      "pair_id": "c18-01-16",
+      "pos": "noun",
+      "rank": null,
+      "token_diff": 1,
+      "x_id": "c18-01",
+      "x_tokens": 1,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Low in ordinary use.",
+      "audit": {
+        "id": "c18-01-y-17",
+        "missing_aliases": [],
+        "reason": "The definition is inaccurate because heat is not itself visible; fire is the combustion process that releases heat and often visible light. Fire is also a common noun, not a proper noun like X.",
+        "verdict": "fail"
+      },
+      "category": "天体",
+      "clarity": "Very clear and specific.",
+      "concreteness": "Very high; directly observable.",
+      "definition": "The visible heat and light produced by combustion.",
+      "dxy": 0.7420166730880737,
+      "eligible": false,
+      "excluded_reasons": [
+        "concept_audit_fail",
+        "part_of_speech"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "Extremely familiar.",
+      "generation_rank": 17,
+      "id": "c18-01-y-17",
+      "name": "fire",
+      "pair_id": "c18-01-17",
+      "pos": "noun",
+      "rank": null,
+      "token_diff": 0,
+      "x_id": "c18-01",
+      "x_tokens": 1,
+      "y_tokens": 1
+    },
+    {
+      "aliases": [
+        "lamp bulb"
+      ],
+      "ambiguity": "Low in ordinary use.",
+      "audit": {
+        "id": "c18-01-y-18",
+        "missing_aliases": [],
+        "reason": "The definition is too broad: many devices produce light when supplied with energy, so it does not specifically define a light bulb. Light bulb is also a common noun, not a proper noun like X.",
+        "verdict": "fail"
+      },
+      "category": "天体",
+      "clarity": "Very clear and specific.",
+      "concreteness": "Very high; a tangible object.",
+      "definition": "A device that produces light when supplied with energy.",
+      "dxy": 0.6559654474258423,
+      "eligible": false,
+      "excluded_reasons": [
+        "concept_audit_fail",
+        "part_of_speech"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "Extremely familiar.",
+      "generation_rank": 18,
+      "id": "c18-01-y-18",
+      "name": "light bulb",
+      "pair_id": "c18-01-18",
+      "pos": "noun",
+      "rank": null,
+      "token_diff": 1,
+      "x_id": "c18-01",
+      "x_tokens": 1,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Low in ordinary use.",
+      "audit": {
+        "id": "c18-01-y-19",
+        "missing_aliases": [],
+        "reason": "The definition is clear and broadly accurate, and ocean is extremely familiar, but it is a common noun rather than a proper noun like X.",
+        "verdict": "fail"
+      },
+      "category": "天体",
+      "clarity": "Very clear and specific.",
+      "concreteness": "Very high; directly observable.",
+      "definition": "A vast body of salt water covering much of Earth's surface.",
+      "dxy": 0.6458922624588013,
+      "eligible": false,
+      "excluded_reasons": [
+        "concept_audit_fail",
+        "part_of_speech"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "Extremely familiar.",
+      "generation_rank": 19,
+      "id": "c18-01-y-19",
+      "name": "ocean",
+      "pair_id": "c18-01-19",
+      "pos": "noun",
+      "rank": null,
+      "token_diff": 1,
+      "x_id": "c18-01",
+      "x_tokens": 1,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Low in ordinary use.",
+      "audit": {
+        "id": "c18-01-y-20",
+        "missing_aliases": [],
+        "reason": "The definition is clear and broadly accurate, and volcano is extremely familiar, but it is a common noun rather than a proper noun like X.",
+        "verdict": "fail"
+      },
+      "category": "天体",
+      "clarity": "Very clear and specific.",
+      "concreteness": "Very high; a physical landform.",
+      "definition": "An opening in Earth's crust through which lava, ash, or gases can escape.",
+      "dxy": 0.6676167249679565,
+      "eligible": false,
+      "excluded_reasons": [
+        "concept_audit_fail",
+        "part_of_speech"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "Extremely familiar.",
+      "generation_rank": 20,
+      "id": "c18-01-y-20",
+      "name": "volcano",
+      "pair_id": "c18-01-20",
+      "pos": "noun",
+      "rank": null,
+      "token_diff": 1,
+      "x_id": "c18-01",
+      "x_tokens": 1,
+      "y_tokens": 2
+    }
+  ]
+}
