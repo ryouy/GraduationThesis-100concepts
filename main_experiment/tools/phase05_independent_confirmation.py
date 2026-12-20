@@ -11,6 +11,8 @@ import io
 import json
 import math
 import re
+import threading
+from concurrent.futures import ThreadPoolExecutor
 from collections import Counter
 from pathlib import Path
 
@@ -41,6 +43,7 @@ LABELS = ("X", "Y")
 REQUIRED_GROUPS = {(label, style) for label in LABELS for style in STYLES}
 STEP = "05_concept_selection"
 MAX_OUT = 10500
+_REQUEST_LOCK = threading.RLock()  # checkpoint/budget single writer; only HTTP runs concurrently
 
 
 def _as_json(storage, run, filename, ref):
@@ -166,23 +169,27 @@ def _response_body(reply):
 def _request(cp, key, model, api_key, prompt, schema, budget, pricing):
     """Write intent BEFORE the paid POST. Ambiguous outcomes are never auto-retried."""
     import requests
-    done = p05.get(cp, key)
-    if done is not None:
-        return done["body"]
-    intent = key.replace("result-", "intent-")
-    if p05.get(cp, intent) is not None:
-        raise RuntimeError(f"Unresolved paid API intent: {intent}. Do not automatically retry.")
-    if budget["remaining_calls"] <= 0:
-        raise RuntimeError("MAX_CONFIRM_CALLS limit reached; resume later without changing run ID")
-    max_out = MAX_OUT
-    ceiling = (len(prompt) / 2.0 / 1e6) * pricing[0] + (max_out / 1e6) * pricing[1]
-    if budget["spent_ceiling"] + ceiling > budget["max_usd"]:
-        raise RuntimeError("Confirmation budget ceiling reached before POST")
-    cp.save(intent, STEP, {"data.json": json_bytes({
-        "request_key": key, "model": model, "prompt_sha256": sha256(prompt.encode()),
-        "estimated_ceiling_usd": ceiling, "state": "posted_or_unknown",
-    })})
-    budget["remaining_calls"] -= 1
+    # Single-writer section: validate resume state, reserve the full
+    # conservative charge, and durably record intent before network POST.
+    with _REQUEST_LOCK:
+        done = p05.get(cp, key)
+        if done is not None:
+            return done["body"]
+        intent = key.replace("result-", "intent-")
+        if p05.get(cp, intent) is not None:
+            raise RuntimeError(f"Unresolved paid API intent: {intent}. Do not automatically retry.")
+        if budget["remaining_calls"] <= 0:
+            raise RuntimeError("MAX_CONFIRM_CALLS limit reached; resume later without changing run ID")
+        max_out = MAX_OUT
+        ceiling = (len(prompt) / 2.0 / 1e6) * pricing[0] + (max_out / 1e6) * pricing[1]
+        if budget["spent_ceiling"] + ceiling > budget["max_usd"]:
+            raise RuntimeError("Confirmation budget ceiling reached before POST")
+        cp.save(intent, STEP, {"data.json": json_bytes({
+            "request_key": key, "model": model, "prompt_sha256": sha256(prompt.encode()),
+            "estimated_ceiling_usd": ceiling, "state": "posted_or_unknown",
+        })})
+        budget["remaining_calls"] -= 1
+        budget["spent_ceiling"] += ceiling
     body = {
         "model": model,
         "input": prompt,
@@ -202,12 +209,12 @@ def _request(cp, key, model, api_key, prompt, schema, budget, pricing):
     except BaseException:
         # Persisted intent prevents duplicate billing or a hidden retry.
         raise
-    cp.save(key, STEP, {"data.json": json_bytes({
-        "response_id": reply["id"], "model": model,
-        "usage": reply.get("usage", {}), "body": value,
-        "request_sha256": sha256(json_bytes(body)),
-    })})
-    budget["spent_ceiling"] += ceiling
+    with _REQUEST_LOCK:
+        cp.save(key, STEP, {"data.json": json_bytes({
+            "response_id": reply["id"], "model": model,
+            "usage": reply.get("usage", {}), "body": value,
+            "request_sha256": sha256(json_bytes(body)),
+        })})
     return value
 
 
@@ -522,10 +529,12 @@ def render_human_review_ui(pending):
 
 def run_confirmation(*, storage, cpu_run, cpu_ref, seven_run, confirm_run,
                      model, api_key, max_calls, max_usd, input_price, output_price,
-                     human_csv, batch_size, publish, implementation_revision):
+                     human_csv, batch_size, publish, implementation_revision, api_workers=20):
     """Mandatory 05後半. No mode to bypass independent confirmation or BH."""
     if not publish:
         raise RuntimeError("05後半は保存必須です。ALLOW_GITHUB_WRITE=True を指定してください")
+    if type(api_workers) is not int or not 1 <= api_workers <= 50:
+        raise RuntimeError("API workers must be 1..50")
     if not re.fullmatch(r"v0100-[a-z0-9-]{8,}", confirm_run):
         raise RuntimeError("Invalid independent-confirmation run ID")
     if not 1 <= batch_size <= 32 or not (0 < max_usd <= 100):
@@ -567,9 +576,8 @@ def run_confirmation(*, storage, cpu_run, cpu_ref, seven_run, confirm_run,
         p05.get(cp, key)["estimated_ceiling_usd"]
         for key in cp.manifest["chunks"] if key.startswith("intent-confirm-")
     )}
-    rows_by_pair = {}
-    audit_sample = []
-    for pid, pair in sorted(pairs.items()):
+    def _confirm_pair(item):
+        pid, pair = item
         key = "result-confirm-text-" + pid
         prior = p05.get(cp, key)
         if prior is None:
@@ -617,8 +625,16 @@ def run_confirmation(*, storage, cpu_run, cpu_ref, seven_run, confirm_run,
         if any(a["pass"] is not True for a in reviews):
             raise RuntimeError("AI audit rejected one or more rows for "+pid+
                                "; do not classify rejected rows as approved")
-        rows_by_pair[pid] = rows
-        audit_sample.extend(_review_sample(rows, pid))
+        return pid, rows
+
+    rows_by_pair = {}
+    audit_sample = []
+    # Distinct pairs are independent for API text generation and AI audit.
+    # Within a pair, generation precedes audit. Checkpoint writes use _REQUEST_LOCK.
+    with ThreadPoolExecutor(max_workers=api_workers) as pool:
+        for pid, rows in pool.map(_confirm_pair, sorted(pairs.items())):
+            rows_by_pair[pid] = rows
+            audit_sample.extend(_review_sample(rows, pid))
     # A human may review only AFTER all AI-audited rows and sample IDs are stable.
     signed = _human_review(human_csv, audit_sample, cp)
     human_hash = sha256(json_bytes(signed))
