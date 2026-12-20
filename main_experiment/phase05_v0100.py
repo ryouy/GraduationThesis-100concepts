@@ -1,7 +1,7 @@
 """Phase 05: immutable ranked exploration and confirmation statistics."""
 import math
 from collections import Counter
-from .common.validation import json_bytes, sha256, concept_scale
+from .common.validation import json_bytes, sha256, concept_scale, config
 from .phase04_v0100 import read, snapshot
 
 STEP = "05_concept_selection"
