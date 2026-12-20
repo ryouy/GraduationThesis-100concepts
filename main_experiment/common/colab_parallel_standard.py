@@ -1,4 +1,4 @@
-"""Colab-only operational transport: 10 concurrent Standard API network calls.
+"""Colab-only operational transport: configurable 10-50 concurrent Standard API network calls.
 
 The pinned research code/config and request IDs remain unchanged. All checkpoint,
 rate, budget and journal operations run on the caller thread. Only responses.create
@@ -11,12 +11,16 @@ from .standard_limit import StandardLimitError
 from .rate_limit import RateLimitError
 from .validation import sha256
 
-WORKERS = 10
+DEFAULT_WORKERS = 10
+MIN_WORKERS = 10
+MAX_WORKERS = 50
 POLICY = "colab-standard-parallel-network-v1"
 
 
-def install(phase_module):
-    """Install one operational override; no mutation of frozen research source."""
+def install(phase_module, *, workers=DEFAULT_WORKERS):
+    """Install operational override; no mutation of frozen research source."""
+    if type(workers) is not int or not MIN_WORKERS <= workers <= MAX_WORKERS:
+        raise ValueError("Standard API並列数は整数10〜50にしてください")
     phase_type = phase_module.Phase1
     original = getattr(phase_type, "_parallel_original_dispatch", phase_type.dispatch)
 
@@ -40,7 +44,7 @@ def install(phase_module):
                 if r["custom_id"] not in self.index]
 
         actions = {"standard_completed": [], "standard_wait_seconds": 0,
-                   "route": "standard", "parallel_workers": WORKERS}
+                   "route": "standard", "parallel_workers": workers}
         items = [(jid, sum(v["input"] + v["output"] for v in j["bounds"].values()), None)
                  for jid, j in prepared]
         items += [("std-" + sha256(r["custom_id"].encode())[:24],
@@ -49,7 +53,7 @@ def install(phase_module):
         intents = []
         # SERIAL: account for cost; reserve rolling RPM/RPD/TPM; persist each
         # submitting intent before any concurrent provider POST starts.
-        for jid, tokens, req in items[:WORKERS]:
+        for jid, tokens, req in items[:workers]:
             delay = max(self.cp.storage.limiter.wait_seconds(60),
                         self.api.standard_limiter.wait_seconds(tokens))
             if delay:
@@ -97,7 +101,7 @@ def install(phase_module):
 
         # CONCURRENT: no checkpoint, cost, GitHub or ledger mutations in workers.
         results = {}
-        with ThreadPoolExecutor(max_workers=WORKERS) as pool:
+        with ThreadPoolExecutor(max_workers=workers) as pool:
             futures = {pool.submit(call_provider, body): (jid, cid)
                        for jid, cid, body in intents}
             for future in as_completed(futures):
