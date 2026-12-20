@@ -1,0 +1,714 @@
+{
+  "models": {
+    "api": {
+      "model": "gpt-6-luna",
+      "reasoning_effort": "medium",
+      "temperature": null
+    },
+    "embedding": {
+      "id": "sentence-transformers/all-mpnet-base-v2",
+      "revision": "e8c3b32edf5434bc2275fc9bab85f82640a19130"
+    },
+    "models": {
+      "0.5B": {
+        "hidden_size": 896,
+        "id": "Qwen/Qwen2.5-0.5B-Instruct",
+        "layers": 24,
+        "revision": "7ae557604adf67be50417f59c2c2f167def9a775"
+      },
+      "1.5B": {
+        "id": "Qwen/Qwen2.5-1.5B-Instruct",
+        "revision": null
+      },
+      "3B": {
+        "id": "Qwen/Qwen2.5-3B-Instruct",
+        "revision": null
+      },
+      "7B": {
+        "id": "Qwen/Qwen2.5-7B-Instruct",
+        "revision": null
+      }
+    },
+    "primary": "0.5B"
+  },
+  "x": {
+    "aliases": [
+      "chopping board"
+    ],
+    "ambiguity": "Low; it names a specific food-preparation surface.",
+    "audit": {
+      "id": "c11-06",
+      "missing_aliases": [],
+      "reason": "A familiar noun with a clear, accurate definition; “chopping board” is a valid alternate name. X is null, so the requested comparison to X does not apply.",
+      "verdict": "pass"
+    },
+    "category": "調理器具",
+    "clarity": "Very clear; its purpose is straightforward.",
+    "concreteness": "High; a tangible kitchen surface.",
+    "definition": "A flat board on which food is cut or prepared.",
+    "excluded_reasons": [],
+    "familiarity": "High; common in home kitchens.",
+    "generation_rank": 6,
+    "id": "c11-06",
+    "name": "cutting board",
+    "pos": "noun"
+  },
+  "y_candidates": [
+    {
+      "aliases": [
+        "cook's knife",
+        "French knife"
+      ],
+      "ambiguity": "Low; it refers to a specific kitchen knife.",
+      "audit": {
+        "id": "c11-06-y-01",
+        "missing_aliases": [
+          "French knife"
+        ],
+        "reason": "A familiar noun with a clear, accurate definition. The listed alternate name is valid; it is not synonymous with or hierarchically related to the cutting-board concept.",
+        "verdict": "pass"
+      },
+      "category": "調理器具",
+      "clarity": "Clear; its purpose is straightforward.",
+      "concreteness": "High; a tangible cutting tool.",
+      "definition": "A large kitchen knife used for chopping, slicing, and dicing food.",
+      "dxy": 0.36484843492507935,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "High; common in kitchens.",
+      "generation_rank": 1,
+      "id": "c11-06-y-01",
+      "name": "chef's knife",
+      "pair_id": "c11-06-01",
+      "pos": "noun",
+      "rank": 10,
+      "token_diff": 0,
+      "x_id": "c11-06",
+      "x_tokens": 3,
+      "y_tokens": 3
+    },
+    {
+      "aliases": [
+        "peeling knife"
+      ],
+      "ambiguity": "Low; it names a specific type of knife.",
+      "audit": {
+        "id": "c11-06-y-02",
+        "missing_aliases": [
+          "peeling knife"
+        ],
+        "reason": "A familiar noun with a clear, accurate definition. It is distinct from the cutting-board concept.",
+        "verdict": "pass"
+      },
+      "category": "調理器具",
+      "clarity": "Clear; its use is easy to understand.",
+      "concreteness": "High; a tangible hand tool.",
+      "definition": "A small knife used for peeling and trimming fruits and vegetables.",
+      "dxy": 0.4473576545715332,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "High; common in home kitchens.",
+      "generation_rank": 2,
+      "id": "c11-06-y-02",
+      "name": "paring knife",
+      "pair_id": "c11-06-02",
+      "pos": "noun",
+      "rank": 16,
+      "token_diff": 1,
+      "x_id": "c11-06",
+      "x_tokens": 3,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [
+        "kitchen counter",
+        "worktop"
+      ],
+      "ambiguity": "Low; it commonly refers to a kitchen work surface.",
+      "audit": {
+        "id": "c11-06-y-03",
+        "missing_aliases": [
+          "worktop"
+        ],
+        "reason": "A familiar noun with a clear, accurate definition. The listed alternate name is valid; a countertop is distinct from a cutting board.",
+        "verdict": "pass"
+      },
+      "category": "調理器具",
+      "clarity": "Clear; its location and function are familiar.",
+      "concreteness": "High; a tangible fixed surface.",
+      "definition": "A level work surface installed above kitchen cabinets.",
+      "dxy": 0.5033251047134399,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": true,
+      "familiarity": "High; common in homes.",
+      "generation_rank": 3,
+      "id": "c11-06-y-03",
+      "name": "countertop",
+      "pair_id": "c11-06-03",
+      "pos": "noun",
+      "rank": 4,
+      "token_diff": 0,
+      "x_id": "c11-06",
+      "x_tokens": 3,
+      "y_tokens": 3
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Low; it names a familiar kitchen vessel.",
+      "audit": {
+        "id": "c11-06-y-04",
+        "missing_aliases": [],
+        "reason": "A familiar noun with a clear, accurate definition. It is distinct from the cutting-board concept.",
+        "verdict": "pass"
+      },
+      "category": "調理器具",
+      "clarity": "Clear; its purpose is straightforward.",
+      "concreteness": "High; a tangible container.",
+      "definition": "A deep bowl used for combining food ingredients.",
+      "dxy": 0.4383028745651245,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "High; common in home kitchens.",
+      "generation_rank": 4,
+      "id": "c11-06-y-04",
+      "name": "mixing bowl",
+      "pair_id": "c11-06-04",
+      "pos": "noun",
+      "rank": 7,
+      "token_diff": 0,
+      "x_id": "c11-06",
+      "x_tokens": 3,
+      "y_tokens": 3
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Low; it names a specific baking tool.",
+      "audit": {
+        "id": "c11-06-y-05",
+        "missing_aliases": [],
+        "reason": "A familiar noun with a clear, accurate definition. It is distinct from the cutting-board concept.",
+        "verdict": "pass"
+      },
+      "category": "調理器具",
+      "clarity": "Clear; its function is easy to picture.",
+      "concreteness": "High; a tangible kitchen tool.",
+      "definition": "A cylindrical tool used to flatten dough.",
+      "dxy": 0.4033006429672241,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "High; familiar to home bakers.",
+      "generation_rank": 5,
+      "id": "c11-06-y-05",
+      "name": "rolling pin",
+      "pair_id": "c11-06-05",
+      "pos": "noun",
+      "rank": 17,
+      "token_diff": 1,
+      "x_id": "c11-06",
+      "x_tokens": 3,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [
+        "cheese grater"
+      ],
+      "ambiguity": "Low; it refers to a recognizable grating tool.",
+      "audit": {
+        "id": "c11-06-y-06",
+        "missing_aliases": [
+          "cheese grater"
+        ],
+        "reason": "A familiar noun with a clear, broadly accurate definition. It is distinct from the cutting-board concept.",
+        "verdict": "pass"
+      },
+      "category": "調理器具",
+      "clarity": "Clear; its purpose is straightforward.",
+      "concreteness": "High; a tangible metal utensil.",
+      "definition": "A kitchen utensil with sharp holes used to shred or grate food.",
+      "dxy": 0.3460862636566162,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "High; common in home kitchens.",
+      "generation_rank": 6,
+      "id": "c11-06-y-06",
+      "name": "box grater",
+      "pair_id": "c11-06-06",
+      "pos": "noun",
+      "rank": 11,
+      "token_diff": 0,
+      "x_id": "c11-06",
+      "x_tokens": 3,
+      "y_tokens": 3
+    },
+    {
+      "aliases": [
+        "peeler",
+        "potato peeler"
+      ],
+      "ambiguity": "Low; it names a specific food-preparation tool.",
+      "audit": {
+        "id": "c11-06-y-07",
+        "missing_aliases": [
+          "potato peeler"
+        ],
+        "reason": "A familiar noun with a clear, accurate definition. The listed alternate name is valid; it is distinct from the cutting-board concept.",
+        "verdict": "pass"
+      },
+      "category": "調理器具",
+      "clarity": "Clear; its use is immediately understandable.",
+      "concreteness": "High; a tangible handheld utensil.",
+      "definition": "A handheld tool used to remove the outer skin of fruits and vegetables.",
+      "dxy": 0.47735464572906494,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "High; common in home kitchens.",
+      "generation_rank": 7,
+      "id": "c11-06-y-07",
+      "name": "vegetable peeler",
+      "pair_id": "c11-06-07",
+      "pos": "noun",
+      "rank": 14,
+      "token_diff": 1,
+      "x_id": "c11-06",
+      "x_tokens": 3,
+      "y_tokens": 4
+    },
+    {
+      "aliases": [
+        "strainer"
+      ],
+      "ambiguity": "Low; it refers to a familiar kitchen vessel.",
+      "audit": {
+        "id": "c11-06-y-08",
+        "missing_aliases": [],
+        "reason": "A familiar noun with a clear, accurate definition. The listed alternate name is valid; it is distinct from the cutting-board concept.",
+        "verdict": "pass"
+      },
+      "category": "調理器具",
+      "clarity": "Clear; its draining function is easy to understand.",
+      "concreteness": "High; a tangible perforated container.",
+      "definition": "A bowl-shaped utensil with holes used to drain liquid from food.",
+      "dxy": 0.44816625118255615,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "High; common in home kitchens.",
+      "generation_rank": 8,
+      "id": "c11-06-y-08",
+      "name": "colander",
+      "pair_id": "c11-06-08",
+      "pos": "noun",
+      "rank": 15,
+      "token_diff": 1,
+      "x_id": "c11-06",
+      "x_tokens": 3,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [
+        "measuring jug"
+      ],
+      "ambiguity": "Low; it names a familiar measuring utensil.",
+      "audit": {
+        "id": "c11-06-y-09",
+        "missing_aliases": [
+          "measuring jug"
+        ],
+        "reason": "A familiar noun with a clear, accurate definition. It is distinct from the cutting-board concept.",
+        "verdict": "pass"
+      },
+      "category": "調理器具",
+      "clarity": "Clear; its purpose is straightforward.",
+      "concreteness": "High; a tangible marked container.",
+      "definition": "A marked container used to measure the volume of ingredients.",
+      "dxy": 0.5048487782478333,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": true,
+      "familiarity": "High; common in home kitchens.",
+      "generation_rank": 9,
+      "id": "c11-06-y-09",
+      "name": "measuring cup",
+      "pair_id": "c11-06-09",
+      "pos": "noun",
+      "rank": 3,
+      "token_diff": 0,
+      "x_id": "c11-06",
+      "x_tokens": 3,
+      "y_tokens": 3
+    },
+    {
+      "aliases": [
+        "food scale",
+        "weighing scale"
+      ],
+      "ambiguity": "Low; it refers to a specific kind of scale.",
+      "audit": {
+        "id": "c11-06-y-10",
+        "missing_aliases": [
+          "weighing scale"
+        ],
+        "reason": "A familiar noun with a clear, accurate definition. The listed alternate name is valid; it is distinct from the cutting-board concept.",
+        "verdict": "pass"
+      },
+      "category": "調理器具",
+      "clarity": "Clear; its measuring function is easy to understand.",
+      "concreteness": "High; a tangible measuring device.",
+      "definition": "A device used to measure the weight of food ingredients.",
+      "dxy": 0.46893250942230225,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": true,
+      "familiarity": "High; familiar in many kitchens.",
+      "generation_rank": 10,
+      "id": "c11-06-y-10",
+      "name": "kitchen scale",
+      "pair_id": "c11-06-10",
+      "pos": "noun",
+      "rank": 5,
+      "token_diff": 0,
+      "x_id": "c11-06",
+      "x_tokens": 3,
+      "y_tokens": 3
+    },
+    {
+      "aliases": [
+        "cookie sheet",
+        "sheet pan"
+      ],
+      "ambiguity": "Low; it names a familiar baking pan.",
+      "audit": {
+        "id": "c11-06-y-11",
+        "missing_aliases": [
+          "sheet pan"
+        ],
+        "reason": "A familiar noun with a clear, accurate definition. The listed alternate name is valid; it is distinct from the cutting-board concept.",
+        "verdict": "pass"
+      },
+      "category": "調理器具",
+      "clarity": "Clear; its use is straightforward.",
+      "concreteness": "High; a tangible metal pan.",
+      "definition": "A flat metal pan used for baking food in an oven.",
+      "dxy": 0.38947439193725586,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "High; common in home kitchens.",
+      "generation_rank": 11,
+      "id": "c11-06-y-11",
+      "name": "baking sheet",
+      "pair_id": "c11-06-11",
+      "pos": "noun",
+      "rank": 9,
+      "token_diff": 0,
+      "x_id": "c11-06",
+      "x_tokens": 3,
+      "y_tokens": 3
+    },
+    {
+      "aliases": [
+        "dinner dish",
+        "plate"
+      ],
+      "ambiguity": "Low; it refers to a familiar tableware item.",
+      "audit": {
+        "id": "c11-06-y-12",
+        "missing_aliases": [
+          "plate"
+        ],
+        "reason": "A familiar noun with a clear, accurate definition. The listed alternate name is valid; it is distinct from the cutting-board concept.",
+        "verdict": "pass"
+      },
+      "category": "調理器具",
+      "clarity": "Clear; its function is familiar.",
+      "concreteness": "High; a tangible dish.",
+      "definition": "A flat dish used for serving or eating a meal.",
+      "dxy": 0.29959720373153687,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "High; used in everyday meals.",
+      "generation_rank": 12,
+      "id": "c11-06-y-12",
+      "name": "dinner plate",
+      "pair_id": "c11-06-12",
+      "pos": "noun",
+      "rank": 12,
+      "token_diff": 0,
+      "x_id": "c11-06",
+      "x_tokens": 3,
+      "y_tokens": 3
+    },
+    {
+      "aliases": [
+        "kitchen towel",
+        "tea towel"
+      ],
+      "ambiguity": "Low; it commonly refers to a kitchen cloth.",
+      "audit": {
+        "id": "c11-06-y-13",
+        "missing_aliases": [
+          "kitchen towel"
+        ],
+        "reason": "A familiar noun with a clear, accurate definition. The listed alternate name is valid; it is distinct from the cutting-board concept.",
+        "verdict": "pass"
+      },
+      "category": "調理器具",
+      "clarity": "Clear; its uses are easy to understand.",
+      "concreteness": "High; a tangible piece of fabric.",
+      "definition": "A cloth used for drying dishes or wiping kitchen surfaces.",
+      "dxy": 0.4869180917739868,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "High; common in home kitchens.",
+      "generation_rank": 13,
+      "id": "c11-06-y-13",
+      "name": "dish towel",
+      "pair_id": "c11-06-13",
+      "pos": "noun",
+      "rank": 13,
+      "token_diff": 1,
+      "x_id": "c11-06",
+      "x_tokens": 3,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [
+        "sink"
+      ],
+      "ambiguity": "Low; it refers to a familiar kitchen fixture.",
+      "audit": {
+        "id": "c11-06-y-14",
+        "missing_aliases": [
+          "sink"
+        ],
+        "reason": "A familiar noun with a clear, accurate definition. It is distinct from the cutting-board concept.",
+        "verdict": "pass"
+      },
+      "category": "調理器具",
+      "clarity": "Clear; its purpose is straightforward.",
+      "concreteness": "High; a tangible installed basin.",
+      "definition": "A basin with a drain used for washing dishes and food.",
+      "dxy": 0.6306765079498291,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": true,
+      "familiarity": "High; standard in most homes.",
+      "generation_rank": 14,
+      "id": "c11-06-y-14",
+      "name": "kitchen sink",
+      "pair_id": "c11-06-14",
+      "pos": "noun",
+      "rank": 1,
+      "token_diff": 0,
+      "x_id": "c11-06",
+      "x_tokens": 3,
+      "y_tokens": 3
+    },
+    {
+      "aliases": [
+        "fridge",
+        "icebox"
+      ],
+      "ambiguity": "Low; it names a common household appliance.",
+      "audit": {
+        "id": "c11-06-y-15",
+        "missing_aliases": [
+          "icebox"
+        ],
+        "reason": "A familiar noun with a clear, accurate definition. The listed alternate name is valid; it is distinct from the cutting-board concept.",
+        "verdict": "pass"
+      },
+      "category": "調理器具",
+      "clarity": "Clear; its function is widely understood.",
+      "concreteness": "High; a tangible electrical appliance.",
+      "definition": "An appliance that keeps food cold for storage.",
+      "dxy": 0.4214619994163513,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "High; common in homes.",
+      "generation_rank": 15,
+      "id": "c11-06-y-15",
+      "name": "refrigerator",
+      "pair_id": "c11-06-15",
+      "pos": "noun",
+      "rank": 8,
+      "token_diff": 0,
+      "x_id": "c11-06",
+      "x_tokens": 3,
+      "y_tokens": 3
+    },
+    {
+      "aliases": [
+        "cooker",
+        "range"
+      ],
+      "ambiguity": "Moderate; the word can refer to different heating appliances.",
+      "audit": {
+        "id": "c11-06-y-16",
+        "missing_aliases": [
+          "range"
+        ],
+        "reason": "A familiar noun with a broadly accurate definition. “Stove” can refer to different heating appliances, but the stated general meaning is clear; it is distinct from the cutting-board concept.",
+        "verdict": "pass"
+      },
+      "category": "調理器具",
+      "clarity": "Clear; its general cooking purpose is familiar.",
+      "concreteness": "High; a tangible kitchen appliance.",
+      "definition": "A kitchen appliance used for cooking food with heat.",
+      "dxy": 0.4009575843811035,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "High; common in homes.",
+      "generation_rank": 16,
+      "id": "c11-06-y-16",
+      "name": "stove",
+      "pair_id": "c11-06-16",
+      "pos": "noun",
+      "rank": 18,
+      "token_diff": 1,
+      "x_id": "c11-06",
+      "x_tokens": 3,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [
+        "sauce pan"
+      ],
+      "ambiguity": "Low; it names a specific kind of pan.",
+      "audit": {
+        "id": "c11-06-y-17",
+        "missing_aliases": [
+          "sauce pan"
+        ],
+        "reason": "A familiar noun with a clear, accurate definition. It is distinct from the cutting-board concept.",
+        "verdict": "pass"
+      },
+      "category": "調理器具",
+      "clarity": "Clear; its shape and use are easy to understand.",
+      "concreteness": "High; a tangible cooking vessel.",
+      "definition": "A deep cooking pan with a long handle, used for heating food or liquids.",
+      "dxy": 0.44618964195251465,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "High; common in home kitchens.",
+      "generation_rank": 17,
+      "id": "c11-06-y-17",
+      "name": "saucepan",
+      "pair_id": "c11-06-17",
+      "pos": "noun",
+      "rank": 6,
+      "token_diff": 0,
+      "x_id": "c11-06",
+      "x_tokens": 3,
+      "y_tokens": 3
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Low; it refers to a specific kitchen appliance.",
+      "audit": {
+        "id": "c11-06-y-18",
+        "missing_aliases": [],
+        "reason": "A familiar noun with a clear, broadly accurate definition. It is distinct from the cutting-board concept.",
+        "verdict": "pass"
+      },
+      "category": "調理器具",
+      "clarity": "Clear; its food-preparation functions are apparent.",
+      "concreteness": "High; a tangible electrical appliance.",
+      "definition": "An electric appliance that chops, slices, or mixes food.",
+      "dxy": 0.33410465717315674,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "High; familiar in many home kitchens.",
+      "generation_rank": 18,
+      "id": "c11-06-y-18",
+      "name": "food processor",
+      "pair_id": "c11-06-18",
+      "pos": "noun",
+      "rank": 19,
+      "token_diff": 1,
+      "x_id": "c11-06",
+      "x_tokens": 3,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [
+        "garlic crusher"
+      ],
+      "ambiguity": "Low; it names a specific kitchen utensil.",
+      "audit": {
+        "id": "c11-06-y-19",
+        "missing_aliases": [
+          "garlic crusher"
+        ],
+        "reason": "A familiar noun with a clear, accurate definition. It is distinct from the cutting-board concept.",
+        "verdict": "pass"
+      },
+      "category": "調理器具",
+      "clarity": "Clear; its purpose is specific and easy to picture.",
+      "concreteness": "High; a tangible handheld tool.",
+      "definition": "A handheld utensil that crushes garlic cloves through small holes.",
+      "dxy": 0.5864223837852478,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": true,
+      "familiarity": "Moderate; familiar to many home cooks.",
+      "generation_rank": 19,
+      "id": "c11-06-y-19",
+      "name": "garlic press",
+      "pair_id": "c11-06-19",
+      "pos": "noun",
+      "rank": 2,
+      "token_diff": 0,
+      "x_id": "c11-06",
+      "x_tokens": 3,
+      "y_tokens": 3
+    },
+    {
+      "aliases": [
+        "platter",
+        "serving plate"
+      ],
+      "ambiguity": "Low; it refers to a familiar serving dish.",
+      "audit": {
+        "id": "c11-06-y-20",
+        "missing_aliases": [
+          "platter"
+        ],
+        "reason": "A familiar noun with a clear, accurate definition. The listed alternate name is valid; it is distinct from the cutting-board concept.",
+        "verdict": "pass"
+      },
+      "category": "調理器具",
+      "clarity": "Clear; its serving purpose is straightforward.",
+      "concreteness": "High; a tangible dish.",
+      "definition": "A large flat dish used for presenting food at a meal.",
+      "dxy": 0.28917551040649414,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "High; common at shared meals.",
+      "generation_rank": 20,
+      "id": "c11-06-y-20",
+      "name": "serving platter",
+      "pair_id": "c11-06-20",
+      "pos": "noun",
+      "rank": 20,
+      "token_diff": 1,
+      "x_id": "c11-06",
+      "x_tokens": 3,
+      "y_tokens": 4
+    }
+  ]
+}

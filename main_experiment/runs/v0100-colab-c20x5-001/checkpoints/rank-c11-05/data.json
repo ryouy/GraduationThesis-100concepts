@@ -1,0 +1,717 @@
+{
+  "models": {
+    "api": {
+      "model": "gpt-6-luna",
+      "reasoning_effort": "medium",
+      "temperature": null
+    },
+    "embedding": {
+      "id": "sentence-transformers/all-mpnet-base-v2",
+      "revision": "e8c3b32edf5434bc2275fc9bab85f82640a19130"
+    },
+    "models": {
+      "0.5B": {
+        "hidden_size": 896,
+        "id": "Qwen/Qwen2.5-0.5B-Instruct",
+        "layers": 24,
+        "revision": "7ae557604adf67be50417f59c2c2f167def9a775"
+      },
+      "1.5B": {
+        "id": "Qwen/Qwen2.5-1.5B-Instruct",
+        "revision": null
+      },
+      "3B": {
+        "id": "Qwen/Qwen2.5-3B-Instruct",
+        "revision": null
+      },
+      "7B": {
+        "id": "Qwen/Qwen2.5-7B-Instruct",
+        "revision": null
+      }
+    },
+    "primary": "0.5B"
+  },
+  "x": {
+    "aliases": [
+      "flipper",
+      "turner"
+    ],
+    "ambiguity": "Moderate; the word can name several kinds of flat tools.",
+    "audit": {
+      "id": "c11-05",
+      "missing_aliases": [
+        "flipper"
+      ],
+      "reason": "A familiar noun with a broadly accurate definition. The term can refer to different flat kitchen tools, but the stated functions are appropriate. X is null, so the requested comparison to X does not apply.",
+      "verdict": "pass"
+    },
+    "category": "調理器具",
+    "clarity": "Clear; its broad shape and uses are familiar.",
+    "concreteness": "High; a tangible handheld tool.",
+    "definition": "A flat kitchen tool used to lift, turn, or spread food.",
+    "excluded_reasons": [],
+    "familiarity": "High; a common kitchen tool.",
+    "generation_rank": 5,
+    "id": "c11-05",
+    "name": "spatula",
+    "pos": "noun"
+  },
+  "y_candidates": [
+    {
+      "aliases": [
+        "serving ladle",
+        "soup ladle"
+      ],
+      "ambiguity": "Low; it usually refers to a serving utensil.",
+      "audit": {
+        "id": "c11-05-y-01",
+        "missing_aliases": [
+          "soup ladle",
+          "serving ladle"
+        ],
+        "reason": "A familiar noun with an accurate, clear definition. It is not synonymous with, an alias of, or a direct hypernym or hyponym of spatula.",
+        "verdict": "pass"
+      },
+      "category": "調理器具",
+      "clarity": "Clear; its bowl and serving purpose are familiar.",
+      "concreteness": "High; a tangible handheld utensil.",
+      "definition": "A deep-bowled spoon used to serve liquids.",
+      "dxy": 0.4105314016342163,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "High; common in home kitchens.",
+      "generation_rank": 1,
+      "id": "c11-05-y-01",
+      "name": "ladle",
+      "pair_id": "c11-05-01",
+      "pos": "noun",
+      "rank": 13,
+      "token_diff": 1,
+      "x_id": "c11-05",
+      "x_tokens": 3,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [
+        "egg whisk"
+      ],
+      "ambiguity": "Low; the kitchen tool is a familiar sense.",
+      "audit": {
+        "id": "c11-05-y-02",
+        "missing_aliases": [
+          "egg whisk"
+        ],
+        "reason": "A familiar noun with a clear, broadly accurate definition. It is not synonymous with, an alias of, or a direct hypernym or hyponym of spatula.",
+        "verdict": "pass"
+      },
+      "category": "調理器具",
+      "clarity": "Clear; its shape and mixing function are recognizable.",
+      "concreteness": "High; a tangible handheld utensil.",
+      "definition": "A kitchen utensil used to beat or blend ingredients.",
+      "dxy": 0.2832092046737671,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "High; common in home kitchens.",
+      "generation_rank": 2,
+      "id": "c11-05-y-02",
+      "name": "whisk",
+      "pair_id": "c11-05-02",
+      "pos": "noun",
+      "rank": 17,
+      "token_diff": 1,
+      "x_id": "c11-05",
+      "x_tokens": 3,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [
+        "kitchen tongs"
+      ],
+      "ambiguity": "Low; the kitchen utensil is a familiar sense.",
+      "audit": {
+        "id": "c11-05-y-03",
+        "missing_aliases": [
+          "kitchen tongs"
+        ],
+        "reason": "A familiar noun with an accurate definition; the hinged design is typical, though not universal. It is not synonymous with, an alias of, or a direct hypernym or hyponym of spatula.",
+        "verdict": "pass"
+      },
+      "category": "調理器具",
+      "clarity": "Clear; its gripping action is easy to understand.",
+      "concreteness": "High; a tangible handheld tool.",
+      "definition": "A hinged utensil used to grip and lift food.",
+      "dxy": 0.21964699029922485,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "High; common in kitchens and at grills.",
+      "generation_rank": 3,
+      "id": "c11-05-y-03",
+      "name": "tongs",
+      "pair_id": "c11-05-03",
+      "pos": "noun",
+      "rank": 19,
+      "token_diff": 1,
+      "x_id": "c11-05",
+      "x_tokens": 3,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [
+        "cooking spoon"
+      ],
+      "ambiguity": "Low; it refers to a familiar cooking utensil.",
+      "audit": {
+        "id": "c11-05-y-04",
+        "missing_aliases": [
+          "cooking spoon"
+        ],
+        "reason": "A familiar noun with a clear and accurate definition. It is not synonymous with, an alias of, or a direct hypernym or hyponym of spatula.",
+        "verdict": "pass"
+      },
+      "category": "調理器具",
+      "clarity": "Clear; its material and use are straightforward.",
+      "concreteness": "High; a tangible handheld utensil.",
+      "definition": "A wooden utensil used to stir or mix food.",
+      "dxy": 0.2514972686767578,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "High; common in home kitchens.",
+      "generation_rank": 4,
+      "id": "c11-05-y-04",
+      "name": "wooden spoon",
+      "pair_id": "c11-05-04",
+      "pos": "noun",
+      "rank": 9,
+      "token_diff": 0,
+      "x_id": "c11-05",
+      "x_tokens": 3,
+      "y_tokens": 3
+    },
+    {
+      "aliases": [
+        "chef knife",
+        "cook's knife",
+        "French knife"
+      ],
+      "ambiguity": "Low; it usually refers to a standard kitchen knife.",
+      "audit": {
+        "id": "c11-05-y-05",
+        "missing_aliases": [
+          "chef knife",
+          "French knife"
+        ],
+        "reason": "A familiar noun with a clear, accurate definition; the listed cook's knife is an appropriate alternate name. It is not synonymous with, an alias of, or a direct hypernym or hyponym of spatula.",
+        "verdict": "pass"
+      },
+      "category": "調理器具",
+      "clarity": "Clear; its blade and cutting purpose are familiar.",
+      "concreteness": "High; a tangible handheld tool.",
+      "definition": "A broad-bladed kitchen knife used for chopping and slicing.",
+      "dxy": 0.2595410943031311,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "High; a basic kitchen tool.",
+      "generation_rank": 5,
+      "id": "c11-05-y-05",
+      "name": "chef's knife",
+      "pair_id": "c11-05-05",
+      "pos": "noun",
+      "rank": 8,
+      "token_diff": 0,
+      "x_id": "c11-05",
+      "x_tokens": 3,
+      "y_tokens": 3
+    },
+    {
+      "aliases": [
+        "dough roller"
+      ],
+      "ambiguity": "Low; it has a distinct baking use.",
+      "audit": {
+        "id": "c11-05-y-06",
+        "missing_aliases": [
+          "dough roller"
+        ],
+        "reason": "A familiar noun with a concise and accurate definition. It is not synonymous with, an alias of, or a direct hypernym or hyponym of spatula.",
+        "verdict": "pass"
+      },
+      "category": "調理器具",
+      "clarity": "Clear; its shape and purpose are easy to picture.",
+      "concreteness": "High; a tangible kitchen tool.",
+      "definition": "A cylindrical tool used to flatten dough.",
+      "dxy": 0.21292036771774292,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "High; familiar from baking.",
+      "generation_rank": 6,
+      "id": "c11-05-y-06",
+      "name": "rolling pin",
+      "pair_id": "c11-05-06",
+      "pos": "noun",
+      "rank": 20,
+      "token_diff": 1,
+      "x_id": "c11-05",
+      "x_tokens": 3,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [
+        "kitchen strainer"
+      ],
+      "ambiguity": "Low; it refers to a kitchen draining vessel.",
+      "audit": {
+        "id": "c11-05-y-07",
+        "missing_aliases": [
+          "kitchen strainer"
+        ],
+        "reason": "A familiar noun with a clear and accurate definition. It is not synonymous with, an alias of, or a direct hypernym or hyponym of spatula.",
+        "verdict": "pass"
+      },
+      "category": "調理器具",
+      "clarity": "Clear; its holes and draining function are recognizable.",
+      "concreteness": "High; a tangible kitchen item.",
+      "definition": "A perforated bowl used to drain liquid from food.",
+      "dxy": 0.3165714740753174,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "High; common in home kitchens.",
+      "generation_rank": 7,
+      "id": "c11-05-y-07",
+      "name": "colander",
+      "pair_id": "c11-05-07",
+      "pos": "noun",
+      "rank": 16,
+      "token_diff": 1,
+      "x_id": "c11-05",
+      "x_tokens": 3,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [
+        "cheese grater"
+      ],
+      "ambiguity": "Low; the food-preparation tool is a familiar sense.",
+      "audit": {
+        "id": "c11-05-y-08",
+        "missing_aliases": [
+          "cheese grater"
+        ],
+        "reason": "A familiar noun with an understandable, broadly accurate definition, though rough edges is less precise than sharp-edged holes or blades. It is not synonymous with, an alias of, or a direct hypernym or hyponym of spatula.",
+        "verdict": "pass"
+      },
+      "category": "調理器具",
+      "clarity": "Clear; its shredding function is straightforward.",
+      "concreteness": "High; a tangible kitchen tool.",
+      "definition": "A kitchen tool with rough edges used to shred food.",
+      "dxy": 0.2389150857925415,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "High; commonly used for cheese and vegetables.",
+      "generation_rank": 8,
+      "id": "c11-05-y-08",
+      "name": "grater",
+      "pair_id": "c11-05-08",
+      "pos": "noun",
+      "rank": 18,
+      "token_diff": 1,
+      "x_id": "c11-05",
+      "x_tokens": 3,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [
+        "potato peeler",
+        "vegetable peeler"
+      ],
+      "ambiguity": "Low; it usually refers to a kitchen tool.",
+      "audit": {
+        "id": "c11-05-y-09",
+        "missing_aliases": [
+          "potato peeler"
+        ],
+        "reason": "A familiar noun with a clear and accurate definition; vegetable peeler is an appropriate alternate name. It is not synonymous with, an alias of, or a direct hypernym or hyponym of spatula.",
+        "verdict": "pass"
+      },
+      "category": "調理器具",
+      "clarity": "Clear; its purpose is easy to understand.",
+      "concreteness": "High; a tangible handheld tool.",
+      "definition": "A handheld tool used to remove the outer skin of fruits or vegetables.",
+      "dxy": 0.3358708620071411,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "High; common in home kitchens.",
+      "generation_rank": 9,
+      "id": "c11-05-y-09",
+      "name": "peeler",
+      "pair_id": "c11-05-09",
+      "pos": "noun",
+      "rank": 15,
+      "token_diff": 1,
+      "x_id": "c11-05",
+      "x_tokens": 3,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Low; it refers to a familiar kitchen vessel.",
+      "audit": {
+        "id": "c11-05-y-10",
+        "missing_aliases": [],
+        "reason": "A familiar noun with a clear and accurate definition. It is not synonymous with, an alias of, or a direct hypernym or hyponym of spatula.",
+        "verdict": "pass"
+      },
+      "category": "調理器具",
+      "clarity": "Clear; its shape and use are familiar.",
+      "concreteness": "High; a tangible kitchen item.",
+      "definition": "A bowl used to combine ingredients.",
+      "dxy": 0.39457201957702637,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": true,
+      "familiarity": "High; common in home kitchens.",
+      "generation_rank": 10,
+      "id": "c11-05-y-10",
+      "name": "mixing bowl",
+      "pair_id": "c11-05-10",
+      "pos": "noun",
+      "rank": 4,
+      "token_diff": 0,
+      "x_id": "c11-05",
+      "x_tokens": 3,
+      "y_tokens": 3
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Low; it usually refers to a standard cooking vessel.",
+      "audit": {
+        "id": "c11-05-y-11",
+        "missing_aliases": [],
+        "reason": "A familiar noun with a clear, accurate definition. It is not synonymous with, an alias of, or a direct hypernym or hyponym of spatula.",
+        "verdict": "pass"
+      },
+      "category": "調理器具",
+      "clarity": "Clear; its form and cooking purpose are familiar.",
+      "concreteness": "High; a tangible kitchen vessel.",
+      "definition": "A deep cooking pan with a long handle, used for heating food.",
+      "dxy": 0.335567831993103,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "High; common in home kitchens.",
+      "generation_rank": 11,
+      "id": "c11-05-y-11",
+      "name": "saucepan",
+      "pair_id": "c11-05-11",
+      "pos": "noun",
+      "rank": 6,
+      "token_diff": 0,
+      "x_id": "c11-05",
+      "x_tokens": 3,
+      "y_tokens": 3
+    },
+    {
+      "aliases": [
+        "oven glove",
+        "oven glove mitt"
+      ],
+      "ambiguity": "Low; it refers to a heat-protective kitchen accessory.",
+      "audit": {
+        "id": "c11-05-y-12",
+        "missing_aliases": [
+          "oven glove mitt"
+        ],
+        "reason": "A familiar noun with an accurate definition; oven glove is an appropriate alternate name. It is not synonymous with, an alias of, or a direct hypernym or hyponym of spatula.",
+        "verdict": "pass"
+      },
+      "category": "調理器具",
+      "clarity": "Clear; its protective function is obvious.",
+      "concreteness": "High; a tangible protective item.",
+      "definition": "A padded glove used to protect a hand from hot cookware.",
+      "dxy": 0.46969711780548096,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "High; common in homes with ovens.",
+      "generation_rank": 12,
+      "id": "c11-05-y-12",
+      "name": "oven mitt",
+      "pair_id": "c11-05-12",
+      "pos": "noun",
+      "rank": 11,
+      "token_diff": 1,
+      "x_id": "c11-05",
+      "x_tokens": 3,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [
+        "chopping board"
+      ],
+      "ambiguity": "Low; it refers to a familiar kitchen surface.",
+      "audit": {
+        "id": "c11-05-y-13",
+        "missing_aliases": [],
+        "reason": "A familiar noun with a clear and accurate definition; chopping board is an appropriate alternate name. It is not synonymous with, an alias of, or a direct hypernym or hyponym of spatula.",
+        "verdict": "pass"
+      },
+      "category": "調理器具",
+      "clarity": "Clear; its shape and purpose are straightforward.",
+      "concreteness": "High; a tangible kitchen item.",
+      "definition": "A flat surface used for cutting food.",
+      "dxy": 0.24693042039871216,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "High; common in home kitchens.",
+      "generation_rank": 13,
+      "id": "c11-05-y-13",
+      "name": "cutting board",
+      "pair_id": "c11-05-13",
+      "pos": "noun",
+      "rank": 10,
+      "token_diff": 0,
+      "x_id": "c11-05",
+      "x_tokens": 3,
+      "y_tokens": 3
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Low; it refers to a kitchen measuring vessel.",
+      "audit": {
+        "id": "c11-05-y-14",
+        "missing_aliases": [],
+        "reason": "A familiar noun with a clear and accurate definition. It is not synonymous with, an alias of, or a direct hypernym or hyponym of spatula.",
+        "verdict": "pass"
+      },
+      "category": "調理器具",
+      "clarity": "Clear; its markings and use are familiar.",
+      "concreteness": "High; a tangible kitchen item.",
+      "definition": "A cup marked with units for measuring ingredients.",
+      "dxy": 0.5586671829223633,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": true,
+      "familiarity": "High; common in cooking and baking.",
+      "generation_rank": 14,
+      "id": "c11-05-y-14",
+      "name": "measuring cup",
+      "pair_id": "c11-05-14",
+      "pos": "noun",
+      "rank": 1,
+      "token_diff": 0,
+      "x_id": "c11-05",
+      "x_tokens": 3,
+      "y_tokens": 3
+    },
+    {
+      "aliases": [
+        "basting brush",
+        "cooking brush"
+      ],
+      "ambiguity": "Low; it refers to a brush used in cooking.",
+      "audit": {
+        "id": "c11-05-y-15",
+        "missing_aliases": [
+          "cooking brush"
+        ],
+        "reason": "A familiar noun with a clear and accurate definition; basting brush is an appropriate alternate name. It is not synonymous with, an alias of, or a direct hypernym or hyponym of spatula.",
+        "verdict": "pass"
+      },
+      "category": "調理器具",
+      "clarity": "Clear; its shape and food-related use are understandable.",
+      "concreteness": "High; a tangible handheld tool.",
+      "definition": "A small brush used to spread liquid over food.",
+      "dxy": 0.2853083610534668,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Moderate; familiar to many home cooks.",
+      "generation_rank": 15,
+      "id": "c11-05-y-15",
+      "name": "pastry brush",
+      "pair_id": "c11-05-15",
+      "pos": "noun",
+      "rank": 7,
+      "token_diff": 0,
+      "x_id": "c11-05",
+      "x_tokens": 3,
+      "y_tokens": 3
+    },
+    {
+      "aliases": [
+        "garlic crusher"
+      ],
+      "ambiguity": "Low; it has a specific kitchen use.",
+      "audit": {
+        "id": "c11-05-y-16",
+        "missing_aliases": [
+          "garlic crusher"
+        ],
+        "reason": "A familiar noun with a specific, accurate definition. It is not synonymous with, an alias of, or a direct hypernym or hyponym of spatula.",
+        "verdict": "pass"
+      },
+      "category": "調理器具",
+      "clarity": "Clear; its purpose is specific and easy to grasp.",
+      "concreteness": "High; a tangible handheld tool.",
+      "definition": "A hinged kitchen tool used to crush garlic cloves.",
+      "dxy": 0.34045374393463135,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": true,
+      "familiarity": "High; familiar to many home cooks.",
+      "generation_rank": 16,
+      "id": "c11-05-y-16",
+      "name": "garlic press",
+      "pair_id": "c11-05-16",
+      "pos": "noun",
+      "rank": 5,
+      "token_diff": 0,
+      "x_id": "c11-05",
+      "x_tokens": 3,
+      "y_tokens": 3
+    },
+    {
+      "aliases": [
+        "tin opener"
+      ],
+      "ambiguity": "Low; it refers to a familiar kitchen tool.",
+      "audit": {
+        "id": "c11-05-y-17",
+        "missing_aliases": [
+          "tin opener"
+        ],
+        "reason": "A familiar noun with a clear and accurate definition. It is not synonymous with, an alias of, or a direct hypernym or hyponym of spatula.",
+        "verdict": "pass"
+      },
+      "category": "調理器具",
+      "clarity": "Clear; its function is straightforward.",
+      "concreteness": "High; a tangible handheld tool.",
+      "definition": "A tool used to cut open metal food cans.",
+      "dxy": 0.4123547077178955,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "High; common in home kitchens.",
+      "generation_rank": 17,
+      "id": "c11-05-y-17",
+      "name": "can opener",
+      "pair_id": "c11-05-17",
+      "pos": "noun",
+      "rank": 12,
+      "token_diff": 1,
+      "x_id": "c11-05",
+      "x_tokens": 3,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [
+        "wine opener"
+      ],
+      "ambiguity": "Low; the bottle-opening tool is a familiar sense.",
+      "audit": {
+        "id": "c11-05-y-18",
+        "missing_aliases": [
+          "wine opener"
+        ],
+        "reason": "A familiar noun with a clear, accurate definition. It is not synonymous with, an alias of, or a direct hypernym or hyponym of spatula.",
+        "verdict": "pass"
+      },
+      "category": "調理器具",
+      "clarity": "Clear; its spiral form and purpose are easy to picture.",
+      "concreteness": "High; a tangible handheld tool.",
+      "definition": "A tool with a spiral tip used to remove corks from bottles.",
+      "dxy": 0.46013057231903076,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": true,
+      "familiarity": "High; widely recognized.",
+      "generation_rank": 18,
+      "id": "c11-05-y-18",
+      "name": "corkscrew",
+      "pair_id": "c11-05-18",
+      "pos": "noun",
+      "rank": 3,
+      "token_diff": 0,
+      "x_id": "c11-05",
+      "x_tokens": 3,
+      "y_tokens": 3
+    },
+    {
+      "aliases": [
+        "salad dryer"
+      ],
+      "ambiguity": "Low; it has a distinct kitchen use.",
+      "audit": {
+        "id": "c11-05-y-19",
+        "missing_aliases": [
+          "salad dryer"
+        ],
+        "reason": "A familiar noun with a clear and accurate definition. It is not synonymous with, an alias of, or a direct hypernym or hyponym of spatula.",
+        "verdict": "pass"
+      },
+      "category": "調理器具",
+      "clarity": "Clear; its purpose is stated directly.",
+      "concreteness": "High; a tangible kitchen device.",
+      "definition": "A device that removes water from washed salad leaves by spinning them.",
+      "dxy": 0.487649142742157,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": true,
+      "familiarity": "Moderate; common but not found in every kitchen.",
+      "generation_rank": 19,
+      "id": "c11-05-y-19",
+      "name": "salad spinner",
+      "pair_id": "c11-05-19",
+      "pos": "noun",
+      "rank": 2,
+      "token_diff": 0,
+      "x_id": "c11-05",
+      "x_tokens": 3,
+      "y_tokens": 3
+    },
+    {
+      "aliases": [
+        "liquidiser",
+        "liquidizer"
+      ],
+      "ambiguity": "Moderate; the word can also refer to other mixing devices.",
+      "audit": {
+        "id": "c11-05-y-20",
+        "missing_aliases": [
+          "liquidizer",
+          "liquidiser"
+        ],
+        "reason": "A familiar noun with a clear, broadly accurate definition; its other mixing-device senses do not obscure the kitchen meaning here. It is not synonymous with, an alias of, or a direct hypernym or hyponym of spatula.",
+        "verdict": "pass"
+      },
+      "category": "調理器具",
+      "clarity": "Clear; its main kitchen function is familiar.",
+      "concreteness": "High; a tangible electric appliance.",
+      "definition": "An electric kitchen appliance that mixes or purées food.",
+      "dxy": 0.38398265838623047,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "High; common in many kitchens.",
+      "generation_rank": 20,
+      "id": "c11-05-y-20",
+      "name": "blender",
+      "pair_id": "c11-05-20",
+      "pos": "noun",
+      "rank": 14,
+      "token_diff": 1,
+      "x_id": "c11-05",
+      "x_tokens": 3,
+      "y_tokens": 2
+    }
+  ]
+}

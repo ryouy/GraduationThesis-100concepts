@@ -1,0 +1,664 @@
+{
+  "models": {
+    "api": {
+      "model": "gpt-6-luna",
+      "reasoning_effort": "medium",
+      "temperature": null
+    },
+    "embedding": {
+      "id": "sentence-transformers/all-mpnet-base-v2",
+      "revision": "e8c3b32edf5434bc2275fc9bab85f82640a19130"
+    },
+    "models": {
+      "0.5B": {
+        "hidden_size": 896,
+        "id": "Qwen/Qwen2.5-0.5B-Instruct",
+        "layers": 24,
+        "revision": "7ae557604adf67be50417f59c2c2f167def9a775"
+      },
+      "1.5B": {
+        "id": "Qwen/Qwen2.5-1.5B-Instruct",
+        "revision": null
+      },
+      "3B": {
+        "id": "Qwen/Qwen2.5-3B-Instruct",
+        "revision": null
+      },
+      "7B": {
+        "id": "Qwen/Qwen2.5-7B-Instruct",
+        "revision": null
+      }
+    },
+    "primary": "0.5B"
+  },
+  "x": {
+    "aliases": [],
+    "ambiguity": "Low; clearly a cutting tool in this context.",
+    "audit": {
+      "id": "c11-01",
+      "missing_aliases": [],
+      "reason": "A familiar noun with a clear, accurate general definition. X is null, so the requested comparison to X does not apply.",
+      "verdict": "pass"
+    },
+    "category": "調理器具",
+    "clarity": "Very clear; its purpose is easy to identify.",
+    "concreteness": "High; a tangible handheld object.",
+    "definition": "A tool with a sharp blade used to cut food.",
+    "excluded_reasons": [],
+    "familiarity": "Very high; common in most kitchens.",
+    "generation_rank": 1,
+    "id": "c11-01",
+    "name": "knife",
+    "pos": "noun"
+  },
+  "y_candidates": [
+    {
+      "aliases": [],
+      "ambiguity": "Low; clearly a type of eating utensil.",
+      "audit": {
+        "id": "c11-01-y-01",
+        "missing_aliases": [],
+        "reason": "A familiar noun with a clear, accurate definition. It is a different kind of utensil from X, not a synonym or direct hypernym or hyponym; the part of speech matches.",
+        "verdict": "pass"
+      },
+      "category": "調理器具",
+      "clarity": "Very clear; its use is easy to identify.",
+      "concreteness": "High; a tangible handheld object.",
+      "definition": "A utensil with prongs used for holding or lifting food.",
+      "dxy": 0.2328242063522339,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Very high; common at meals.",
+      "generation_rank": 1,
+      "id": "c11-01-y-01",
+      "name": "fork",
+      "pair_id": "c11-01-01",
+      "pos": "noun",
+      "rank": 9,
+      "token_diff": 0,
+      "x_id": "c11-01",
+      "x_tokens": 1,
+      "y_tokens": 1
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Low; clearly a type of utensil.",
+      "audit": {
+        "id": "c11-01-y-02",
+        "missing_aliases": [],
+        "reason": "A familiar noun with a clear, accurate definition. It is not a synonym or direct hypernym or hyponym of X; the part of speech matches.",
+        "verdict": "pass"
+      },
+      "category": "調理器具",
+      "clarity": "Very clear; its purpose is easy to identify.",
+      "concreteness": "High; a tangible handheld object.",
+      "definition": "A utensil with a small bowl used for eating or serving food.",
+      "dxy": 0.2762884497642517,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Very high; common in kitchens.",
+      "generation_rank": 2,
+      "id": "c11-01-y-02",
+      "name": "spoon",
+      "pair_id": "c11-01-02",
+      "pos": "noun",
+      "rank": 15,
+      "token_diff": 1,
+      "x_id": "c11-01",
+      "x_tokens": 1,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [
+        "chopping board"
+      ],
+      "ambiguity": "Low; clearly a kitchen surface for food preparation.",
+      "audit": {
+        "id": "c11-01-y-03",
+        "missing_aliases": [
+          "chopping board"
+        ],
+        "reason": "A familiar noun with a clear, accurate definition. It is not a synonym or direct hypernym or hyponym of X; the part of speech matches.",
+        "verdict": "pass"
+      },
+      "category": "調理器具",
+      "clarity": "Very clear; its role is easy to identify.",
+      "concreteness": "High; a tangible household object.",
+      "definition": "A flat surface used to protect a counter while food is cut.",
+      "dxy": 0.3125748038291931,
+      "eligible": false,
+      "excluded_reasons": [
+        "token_difference"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "High; common in kitchens.",
+      "generation_rank": 3,
+      "id": "c11-01-y-03",
+      "name": "cutting board",
+      "pair_id": "c11-01-03",
+      "pos": "noun",
+      "rank": null,
+      "token_diff": 2,
+      "x_id": "c11-01",
+      "x_tokens": 1,
+      "y_tokens": 3
+    },
+    {
+      "aliases": [
+        "vegetable peeler"
+      ],
+      "ambiguity": "Low; clearly a food-preparation tool.",
+      "audit": {
+        "id": "c11-01-y-04",
+        "missing_aliases": [
+          "vegetable peeler"
+        ],
+        "reason": "A familiar noun with a clear, accurate definition. It is not a synonym or direct hypernym or hyponym of X; the part of speech matches.",
+        "verdict": "pass"
+      },
+      "category": "調理器具",
+      "clarity": "Very clear; its purpose is easy to identify.",
+      "concreteness": "High; a tangible handheld object.",
+      "definition": "A handheld tool used to remove the skin from fruits or vegetables.",
+      "dxy": 0.2577991485595703,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "High; common in kitchens.",
+      "generation_rank": 4,
+      "id": "c11-01-y-04",
+      "name": "peeler",
+      "pair_id": "c11-01-04",
+      "pos": "noun",
+      "rank": 17,
+      "token_diff": 1,
+      "x_id": "c11-01",
+      "x_tokens": 1,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [
+        "cheese grater"
+      ],
+      "ambiguity": "Low; clearly a food-preparation tool.",
+      "audit": {
+        "id": "c11-01-y-05",
+        "missing_aliases": [
+          "cheese grater"
+        ],
+        "reason": "A familiar noun with a clear, accurate definition. It is not a synonym or direct hypernym or hyponym of X; the part of speech matches.",
+        "verdict": "pass"
+      },
+      "category": "調理器具",
+      "clarity": "Clear; its use is easy to understand.",
+      "concreteness": "High; a tangible kitchen object.",
+      "definition": "A kitchen tool with rough holes used to shred food into small pieces.",
+      "dxy": 0.12799310684204102,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "High; familiar to many home cooks.",
+      "generation_rank": 5,
+      "id": "c11-01-y-05",
+      "name": "grater",
+      "pair_id": "c11-01-05",
+      "pos": "noun",
+      "rank": 18,
+      "token_diff": 1,
+      "x_id": "c11-01",
+      "x_tokens": 1,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Low; clearly a cutting tool.",
+      "audit": {
+        "id": "c11-01-y-06",
+        "missing_aliases": [],
+        "reason": "A familiar noun with a clear, accurate definition. Though also used for cutting, scissors are not a synonym or direct hypernym or hyponym of X; the part of speech matches.",
+        "verdict": "pass"
+      },
+      "category": "調理器具",
+      "clarity": "Very clear; its function is easy to identify.",
+      "concreteness": "High; a tangible handheld object.",
+      "definition": "A tool with two joined blades used for cutting paper, cloth, or other materials.",
+      "dxy": 0.3070039749145508,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Very high; common in homes and offices.",
+      "generation_rank": 6,
+      "id": "c11-01-y-06",
+      "name": "scissors",
+      "pair_id": "c11-01-06",
+      "pos": "noun",
+      "rank": 14,
+      "token_diff": 1,
+      "x_id": "c11-01",
+      "x_tokens": 1,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [
+        "soup ladle"
+      ],
+      "ambiguity": "Low; clearly a serving utensil.",
+      "audit": {
+        "id": "c11-01-y-07",
+        "missing_aliases": [
+          "soup ladle"
+        ],
+        "reason": "A familiar noun with a clear, accurate definition. It is not a synonym or direct hypernym or hyponym of X; the part of speech matches.",
+        "verdict": "pass"
+      },
+      "category": "調理器具",
+      "clarity": "Very clear; its purpose is easy to identify.",
+      "concreteness": "High; a tangible kitchen object.",
+      "definition": "A large spoon with a deep bowl used for serving liquids.",
+      "dxy": 0.388718843460083,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "High; common in kitchens.",
+      "generation_rank": 7,
+      "id": "c11-01-y-07",
+      "name": "ladle",
+      "pair_id": "c11-01-07",
+      "pos": "noun",
+      "rank": 13,
+      "token_diff": 1,
+      "x_id": "c11-01",
+      "x_tokens": 1,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [
+        "wire whisk"
+      ],
+      "ambiguity": "Low; clearly a food-mixing utensil.",
+      "audit": {
+        "id": "c11-01-y-08",
+        "missing_aliases": [
+          "wire whisk"
+        ],
+        "reason": "A familiar noun with a clear, accurate definition. It is not a synonym or direct hypernym or hyponym of X; the part of speech matches.",
+        "verdict": "pass"
+      },
+      "category": "調理器具",
+      "clarity": "Clear; its purpose is easy to understand.",
+      "concreteness": "High; a tangible handheld object.",
+      "definition": "A kitchen utensil made of loops of wire and used for beating or mixing food.",
+      "dxy": 0.2621009945869446,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "High; familiar to many home cooks.",
+      "generation_rank": 8,
+      "id": "c11-01-y-08",
+      "name": "whisk",
+      "pair_id": "c11-01-08",
+      "pos": "noun",
+      "rank": 16,
+      "token_diff": 1,
+      "x_id": "c11-01",
+      "x_tokens": 1,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [
+        "sauce pan"
+      ],
+      "ambiguity": "Low; clearly a type of cookware.",
+      "audit": {
+        "id": "c11-01-y-09",
+        "missing_aliases": [
+          "sauce pan"
+        ],
+        "reason": "A familiar noun with a clear, accurate definition. It is not a synonym or direct hypernym or hyponym of X; the part of speech matches.",
+        "verdict": "pass"
+      },
+      "category": "調理器具",
+      "clarity": "Very clear; its use is easy to identify.",
+      "concreteness": "High; a tangible kitchen object.",
+      "definition": "A deep cooking pot with a long handle, used for heating food on a stove.",
+      "dxy": 0.4233262538909912,
+      "eligible": false,
+      "excluded_reasons": [
+        "token_difference"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "High; common in home kitchens.",
+      "generation_rank": 9,
+      "id": "c11-01-y-09",
+      "name": "saucepan",
+      "pair_id": "c11-01-09",
+      "pos": "noun",
+      "rank": null,
+      "token_diff": 2,
+      "x_id": "c11-01",
+      "x_tokens": 1,
+      "y_tokens": 3
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Low; clearly a piece of tableware.",
+      "audit": {
+        "id": "c11-01-y-10",
+        "missing_aliases": [],
+        "reason": "A familiar noun with a clear, accurate definition. It is not a synonym or direct hypernym or hyponym of X; the part of speech matches.",
+        "verdict": "pass"
+      },
+      "category": "調理器具",
+      "clarity": "Very clear; its purpose is easy to identify.",
+      "concreteness": "High; a tangible household object.",
+      "definition": "A flat dish used for serving or eating food.",
+      "dxy": 0.36966460943222046,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Very high; common at meals.",
+      "generation_rank": 10,
+      "id": "c11-01-y-10",
+      "name": "plate",
+      "pair_id": "c11-01-10",
+      "pos": "noun",
+      "rank": 8,
+      "token_diff": 0,
+      "x_id": "c11-01",
+      "x_tokens": 1,
+      "y_tokens": 1
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Low; clearly a protective garment.",
+      "audit": {
+        "id": "c11-01-y-11",
+        "missing_aliases": [],
+        "reason": "A familiar noun with a clear, accurate definition. It is not a synonym or direct hypernym or hyponym of X; the part of speech matches.",
+        "verdict": "pass"
+      },
+      "category": "調理器具",
+      "clarity": "Clear; its purpose is easy to understand.",
+      "concreteness": "High; a tangible wearable object.",
+      "definition": "A garment worn over the front of the body to protect clothing while working.",
+      "dxy": 0.5925080180168152,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "High; commonly associated with cooking.",
+      "generation_rank": 11,
+      "id": "c11-01-y-11",
+      "name": "apron",
+      "pair_id": "c11-01-11",
+      "pos": "noun",
+      "rank": 10,
+      "token_diff": 1,
+      "x_id": "c11-01",
+      "x_tokens": 1,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Low; clearly a cooking appliance.",
+      "audit": {
+        "id": "c11-01-y-12",
+        "missing_aliases": [],
+        "reason": "A familiar noun with a clear, accurate definition. It is not a synonym or direct hypernym or hyponym of X; the part of speech matches.",
+        "verdict": "pass"
+      },
+      "category": "調理器具",
+      "clarity": "Very clear; its function is easy to identify.",
+      "concreteness": "High; a tangible household appliance.",
+      "definition": "An enclosed appliance used for cooking or heating food.",
+      "dxy": 0.3822075128555298,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Very high; common in kitchens.",
+      "generation_rank": 12,
+      "id": "c11-01-y-12",
+      "name": "oven",
+      "pair_id": "c11-01-12",
+      "pos": "noun",
+      "rank": 6,
+      "token_diff": 0,
+      "x_id": "c11-01",
+      "x_tokens": 1,
+      "y_tokens": 1
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Low; clearly a type of food.",
+      "audit": {
+        "id": "c11-01-y-13",
+        "missing_aliases": [],
+        "reason": "A familiar noun with a clear, accurate general definition. It is not a synonym or direct hypernym or hyponym of X; the part of speech matches.",
+        "verdict": "pass"
+      },
+      "category": "調理器具",
+      "clarity": "Very clear; its identity is easy to recognize.",
+      "concreteness": "High; a tangible food item.",
+      "definition": "A baked food made from flour, water, and usually yeast.",
+      "dxy": 0.5094517469406128,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": true,
+      "familiarity": "Very high; widely eaten.",
+      "generation_rank": 13,
+      "id": "c11-01-y-13",
+      "name": "bread",
+      "pair_id": "c11-01-13",
+      "pos": "noun",
+      "rank": 3,
+      "token_diff": 0,
+      "x_id": "c11-01",
+      "x_tokens": 1,
+      "y_tokens": 1
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Low; clearly a type of vegetable.",
+      "audit": {
+        "id": "c11-01-y-14",
+        "missing_aliases": [],
+        "reason": "A familiar noun with a clear definition of the common orange variety. It is not a synonym or direct hypernym or hyponym of X; the part of speech matches.",
+        "verdict": "pass"
+      },
+      "category": "調理器具",
+      "clarity": "Very clear; its identity is easy to recognize.",
+      "concreteness": "High; a tangible food item.",
+      "definition": "A long orange root vegetable commonly eaten raw or cooked.",
+      "dxy": 0.4783592224121094,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Very high; widely known and eaten.",
+      "generation_rank": 14,
+      "id": "c11-01-y-14",
+      "name": "carrot",
+      "pair_id": "c11-01-14",
+      "pos": "noun",
+      "rank": 12,
+      "token_diff": 1,
+      "x_id": "c11-01",
+      "x_tokens": 1,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Low; clearly a set of cooking instructions.",
+      "audit": {
+        "id": "c11-01-y-15",
+        "missing_aliases": [],
+        "reason": "A familiar noun with a clear, accurate definition. It is not a synonym or direct hypernym or hyponym of X; the part of speech matches.",
+        "verdict": "pass"
+      },
+      "category": "調理器具",
+      "clarity": "Very clear; its meaning is easy to understand.",
+      "concreteness": "Low; it is information rather than a physical object.",
+      "definition": "A set of instructions for preparing a particular dish.",
+      "dxy": 0.5005419850349426,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": true,
+      "familiarity": "Very high; common in cooking.",
+      "generation_rank": 15,
+      "id": "c11-01-y-15",
+      "name": "recipe",
+      "pair_id": "c11-01-15",
+      "pos": "noun",
+      "rank": 4,
+      "token_diff": 0,
+      "x_id": "c11-01",
+      "x_tokens": 1,
+      "y_tokens": 1
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Low; clearly a cooking profession.",
+      "audit": {
+        "id": "c11-01-y-16",
+        "missing_aliases": [],
+        "reason": "A familiar noun with a clear, accurate definition. It is not a synonym or direct hypernym or hyponym of X; the part of speech matches.",
+        "verdict": "pass"
+      },
+      "category": "調理器具",
+      "clarity": "Very clear; the role is easy to identify.",
+      "concreteness": "High; refers to a person.",
+      "definition": "A person who prepares and cooks food professionally.",
+      "dxy": 0.4261983633041382,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": true,
+      "familiarity": "Very high; widely recognized.",
+      "generation_rank": 16,
+      "id": "c11-01-y-16",
+      "name": "chef",
+      "pair_id": "c11-01-16",
+      "pos": "noun",
+      "rank": 5,
+      "token_diff": 0,
+      "x_id": "c11-01",
+      "x_tokens": 1,
+      "y_tokens": 1
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Medium; the word has several common meanings.",
+      "audit": {
+        "id": "c11-01-y-17",
+        "missing_aliases": [],
+        "reason": "A familiar noun with a clear definition of the furniture sense; the stated ambiguity is appropriate. It is not a synonym or direct hypernym or hyponym of X; the part of speech matches.",
+        "verdict": "pass"
+      },
+      "category": "調理器具",
+      "clarity": "Clear; this definition gives its familiar furniture meaning.",
+      "concreteness": "High; a tangible piece of furniture.",
+      "definition": "A piece of furniture with a flat top supported by legs.",
+      "dxy": 0.6347991228103638,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": true,
+      "familiarity": "Very high; common in homes and public places.",
+      "generation_rank": 17,
+      "id": "c11-01-y-17",
+      "name": "table",
+      "pair_id": "c11-01-17",
+      "pos": "noun",
+      "rank": 2,
+      "token_diff": 0,
+      "x_id": "c11-01",
+      "x_tokens": 1,
+      "y_tokens": 1
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Low; clearly a striking tool.",
+      "audit": {
+        "id": "c11-01-y-18",
+        "missing_aliases": [],
+        "reason": "A familiar noun with a clear, accurate definition. It is not a synonym or direct hypernym or hyponym of X; the part of speech matches.",
+        "verdict": "pass"
+      },
+      "category": "調理器具",
+      "clarity": "Very clear; its purpose is easy to identify.",
+      "concreteness": "High; a tangible handheld object.",
+      "definition": "A hand tool with a heavy head used for driving nails or striking objects.",
+      "dxy": 0.37515050172805786,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Very high; common in tool kits.",
+      "generation_rank": 18,
+      "id": "c11-01-y-18",
+      "name": "hammer",
+      "pair_id": "c11-01-18",
+      "pos": "noun",
+      "rank": 7,
+      "token_diff": 0,
+      "x_id": "c11-01",
+      "x_tokens": 1,
+      "y_tokens": 1
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Low; clearly a writing instrument.",
+      "audit": {
+        "id": "c11-01-y-19",
+        "missing_aliases": [],
+        "reason": "A familiar noun with a clear definition of the common graphite pencil. It is not a synonym or direct hypernym or hyponym of X; the part of speech matches.",
+        "verdict": "pass"
+      },
+      "category": "調理器具",
+      "clarity": "Very clear; its use is easy to identify.",
+      "concreteness": "High; a tangible handheld object.",
+      "definition": "A writing tool with a graphite core that leaves marks on paper.",
+      "dxy": 0.5614603161811829,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Very high; common in schools and homes.",
+      "generation_rank": 19,
+      "id": "c11-01-y-19",
+      "name": "pencil",
+      "pair_id": "c11-01-19",
+      "pos": "noun",
+      "rank": 11,
+      "token_diff": 1,
+      "x_id": "c11-01",
+      "x_tokens": 1,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Low; clearly a weather feature.",
+      "audit": {
+        "id": "c11-01-y-20",
+        "missing_aliases": [],
+        "reason": "A familiar noun with a clear, accurate general definition. It is not a synonym or direct hypernym or hyponym of X; the part of speech matches.",
+        "verdict": "pass"
+      },
+      "category": "調理器具",
+      "clarity": "Very clear; its appearance and setting are familiar.",
+      "concreteness": "Medium; visible but not solid or handheld.",
+      "definition": "A visible mass of tiny water droplets or ice crystals floating in the sky.",
+      "dxy": 0.8030744791030884,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": true,
+      "familiarity": "Very high; commonly seen outdoors.",
+      "generation_rank": 20,
+      "id": "c11-01-y-20",
+      "name": "cloud",
+      "pair_id": "c11-01-20",
+      "pos": "noun",
+      "rank": 1,
+      "token_diff": 0,
+      "x_id": "c11-01",
+      "x_tokens": 1,
+      "y_tokens": 1
+    }
+  ]
+}
