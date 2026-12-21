@@ -130,5 +130,14 @@
     "additional_ranked_x_per_category": 5,
     "total_prepared_x_per_category": 10,
     "policy": "Pre-rank five fallback X candidates per category; admit only eligible, protocol-passing pairs; record deficits rather than relaxing criteria."
+  },
+  "xy_distance_policy": {
+    "metric": "1-minus-cosine-of-normalized-definition-embeddings",
+    "embedding_model": "sentence-transformers/all-mpnet-base-v2",
+    "min_distance": 0.6,
+    "target_distance": 0.85,
+    "max_distance": 1.4,
+    "priority": "band_then_target_proximity_then_token_match",
+    "version": "xy-definition-distance-v1"
   }
 }

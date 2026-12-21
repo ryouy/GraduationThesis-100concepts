@@ -76,7 +76,15 @@ def with_audit(r,a):
             "audit":a,"excluded_reasons":[] if a["verdict"]=="pass" else ["concept_audit_"+a["verdict"]]}
 
 def rank_key(r):
-    return (r["dxy"]<0.60,r["token_diff"]!=0,r["token_diff"],-r["dxy"],r["id"])
+    """Rank eligible Y by semantic distance, then token-length compatibility."""
+    policy=config("experiment").get("xy_distance_policy",{})
+    d=float(r["dxy"])
+    low=float(policy.get("min_distance",0.60))
+    target=float(policy.get("target_distance",0.85))
+    high=float(policy.get("max_distance",1.40))
+    if not (0 <= low <= target <= high <= 2):
+        raise ValueError("X-Y distance policy must satisfy 0 <= min <= target <= max <= 2")
+    return (not low <= d <= high, abs(d-target),r["token_diff"]!=0,r["token_diff"],r["id"])
 
 def rank_pairs(x,ys,embedding,tokenizer):
     import numpy as np
@@ -101,7 +109,7 @@ def rank_pairs(x,ys,embedding,tokenizer):
         if norm(x["pos"])!=norm(y["pos"]): reasons.append("part_of_speech")
         if not tx or not ty or abs(tx-ty)>1: reasons.append("token_difference")
         out.append({**y,"x_id":x["id"],"pair_id":x["id"]+"-"+y["id"].split("-")[-1],
-                    "dxy":d,"x_tokens":tx,"y_tokens":ty,"token_diff":abs(tx-ty),
+                    "dxy":d,"xy_distance_target_error":abs(d-float(config("experiment").get("xy_distance_policy",{}).get("target_distance",0.85))),"xy_distance_policy_version":"xy-definition-distance-v1","x_tokens":tx,"y_tokens":ty,"token_diff":abs(tx-ty),
                     "excluded_reasons":reasons,"eligible":not reasons,"rank":None,"exploration_allowed":False})
     good=sorted((r for r in out if r["eligible"]),key=rank_key)
     for i,r in enumerate(good,1):
