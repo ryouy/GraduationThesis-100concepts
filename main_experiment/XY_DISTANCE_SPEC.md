@@ -1,6 +1,6 @@
-# X–Y意味的距離の実装仕様
+# X–Y意味的距離による候補選定仕様
 
-**実装済み（研究条件変更）**。工程01で英語辞書風のX/Y定義文を `sentence-transformers/all-mpnet-base-v2` で埋め込み、L2正規化ベクトルから `dxy=1−cosine_similarity` を計算します。デフォルトの優先帯は0.60〜1.40、目標距離は0.85です。
+**状態: 実装済み・Colab本実走未検証。** 工程01で英語辞書風のX/Y定義文を `sentence-transformers/all-mpnet-base-v2` で埋め込み、L2正規化ベクトルから `dxy=1−cosine_similarity` を計算します。デフォルトの優先帯は0.60〜1.40、目標距離は0.85です。
 
 監査適格候補を `(優先帯外フラグ, |dxy−0.85|, トークン差条件, トークン差, ID)` で順位付けし、元の適格性チェックは変更しません。候補に `dxy`, `xy_distance_target_error`, `xy_distance_policy_version` を記録します。
 
