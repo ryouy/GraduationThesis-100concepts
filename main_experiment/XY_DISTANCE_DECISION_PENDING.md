@@ -1,23 +1,7 @@
-# 未決定仕様：X–Y選定における意味的距離の考慮
+# X–Y意味的距離の実装仕様
 
-- 記録日: 2026-12-21
-- 状態: **未決定・未実装**
-- 対象: 工程01のX候補ごとのY候補選定・順位付け
+**実装済み（研究条件変更）**。工程01で英語辞書風のX/Y定義文を `sentence-transformers/all-mpnet-base-v2` で埋め込み、L2正規化ベクトルから `dxy=1−cosine_similarity` を計算します。デフォルトの優先帯は0.60〜1.40、目標距離は0.85です。
 
-## 将来の変更方針
+監査適格候補を `(優先帯外フラグ, |dxy−0.85|, トークン差条件, トークン差, ID)` で順位付けし、元の適格性チェックは変更しません。候補に `dxy`, `xy_distance_target_error`, `xy_distance_policy_version` を記録します。
 
-XのペアとなるYを選定するとき、XとYの**意味的距離**を評価・選定に加える。研究上の仕様（距離の定義、埋め込みモデル、距離を重視する方向・閾値、既存指標との重み付け、同率時の扱い、再現性および既存runとの互換性）は、研究者が後日決定する。
-
-## 今回の扱い
-
-今回のNotebook分離では意味的距離による選定基準は**変更しない**。既存プロンプト、X/Y候補生成、順位付け、監査、実験設定および保存済みrunの内容も変更しない。仕様確定後、工程01の選定ロジック・設定・検証に反映し、既存runに無断適用しない。
-
-## 関連Notebook
-
-- `main_experiment/notebooks/reproducible_colab/01.ipynb` : 工程01（X/Y候補）
-- `main_experiment/notebooks/reproducible_colab/01_02_probe_texts.ipynb` : 工程02（説明文生成・監査）
-- `main_experiment/notebooks/reproducible_colab/02.ipynb` : 旧工程03・04（既存ファイルを維持）
-
-## データ保全
-
-既存runにGitHub未同期のローカルSQLiteや結果不明のAPI送信がある場合、旧ランタイムを削除しない。Notebook分離は未同期データの同期成功や再開可能性を保証しない。
+設定は `main_experiment/config_v0100/experiment.json` の `xy_distance_policy` で固定します。値は研究者の選択に基づく最終確認ではなく初期実装値です。確認的な統計解析に使う前に妥当性を検証してください。
