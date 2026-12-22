@@ -1,0 +1,749 @@
+{
+  "models": {
+    "api": {
+      "model": "gpt-6-luna",
+      "reasoning_effort": "medium",
+      "temperature": null
+    },
+    "embedding": {
+      "id": "sentence-transformers/all-mpnet-base-v2",
+      "revision": "e8c3b32edf5434bc2275fc9bab85f82640a19130"
+    },
+    "models": {
+      "0.5B": {
+        "hidden_size": 896,
+        "id": "Qwen/Qwen2.5-0.5B-Instruct",
+        "layers": 24,
+        "revision": "7ae557604adf67be50417f59c2c2f167def9a775"
+      },
+      "1.5B": {
+        "id": "Qwen/Qwen2.5-1.5B-Instruct",
+        "revision": null
+      },
+      "3B": {
+        "id": "Qwen/Qwen2.5-3B-Instruct",
+        "revision": null
+      },
+      "7B": {
+        "id": "Qwen/Qwen2.5-7B-Instruct",
+        "revision": null
+      }
+    },
+    "primary": "0.5B"
+  },
+  "source": "xreplace-v1",
+  "supplementary_x": true,
+  "x": {
+    "aliases": [
+      "garden rake"
+    ],
+    "ambiguity": "Low; the tool is a common meaning of the word.",
+    "audit": {
+      "id": "c14-13",
+      "missing_aliases": [
+        "garden rake"
+      ],
+      "reason": "A familiar concrete noun; the definition is clear and accurate for a garden rake. Pairwise checks against X are not applicable because X is null.",
+      "verdict": "pass"
+    },
+    "category": "工具",
+    "clarity": "Its appearance and common uses are clear.",
+    "concreteness": "Highly concrete and easy to picture.",
+    "definition": "A rake is a tool with a long handle and a row of teeth, used for gathering leaves or loosening soil.",
+    "excluded_reasons": [],
+    "familiarity": "Familiar garden tool.",
+    "generation_rank": 3,
+    "id": "c14-13",
+    "name": "rake",
+    "pos": "noun"
+  },
+  "y_candidates": [
+    {
+      "aliases": [
+        "garden hoe"
+      ],
+      "ambiguity": "Low; this commonly refers to a garden tool.",
+      "audit": {
+        "id": "c14-13-y-01",
+        "missing_aliases": [
+          "garden hoe"
+        ],
+        "reason": "A familiar, clearly defined gardening tool. The definition is accurate; it is a noun and is neither synonymous with nor a direct hypernym or hyponym of rake.",
+        "verdict": "pass"
+      },
+      "category": "工具",
+      "clarity": "Its form and common uses are clear.",
+      "concreteness": "A solid tool that is easy to picture.",
+      "definition": "A hoe is a long-handled tool used for loosening soil and removing weeds.",
+      "dxy": 0.46734338998794556,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "A familiar gardening tool.",
+      "generation_rank": 1,
+      "id": "c14-13-y-01",
+      "name": "hoe",
+      "pair_id": "c14-13-01",
+      "pos": "noun",
+      "rank": 15,
+      "token_diff": 1,
+      "x_id": "c14-13",
+      "x_tokens": 2,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.3826566100120544,
+      "y_tokens": 1
+    },
+    {
+      "aliases": [
+        "spade"
+      ],
+      "ambiguity": "Low; the garden tool is a common meaning.",
+      "audit": {
+        "id": "c14-13-y-02",
+        "missing_aliases": [
+          "spade"
+        ],
+        "reason": "A familiar tool with a clear, accurate definition. The noun is distinct from rake and has no direct hypernym or hyponym relation to it.",
+        "verdict": "pass"
+      },
+      "category": "工具",
+      "clarity": "Its shape and uses are easy to understand.",
+      "concreteness": "A solid tool that is easy to picture.",
+      "definition": "A shovel is a tool with a broad blade used for digging and moving loose material.",
+      "dxy": 0.41088104248046875,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "A familiar household and garden tool.",
+      "generation_rank": 2,
+      "id": "c14-13-y-02",
+      "name": "shovel",
+      "pair_id": "c14-13-02",
+      "pos": "noun",
+      "rank": 19,
+      "token_diff": 0,
+      "x_id": "c14-13",
+      "x_tokens": 2,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.43911895751953123,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [
+        "garden trowel",
+        "hand trowel"
+      ],
+      "ambiguity": "Low; the gardening tool is a familiar meaning.",
+      "audit": {
+        "id": "c14-13-y-03",
+        "missing_aliases": [
+          "garden trowel",
+          "hand trowel"
+        ],
+        "reason": "A familiar, clearly described hand tool. The definition is accurate; the noun is distinct from rake and is not its direct hypernym or hyponym.",
+        "verdict": "pass"
+      },
+      "category": "工具",
+      "clarity": "Its size and purpose are clear.",
+      "concreteness": "A small, tangible tool.",
+      "definition": "A trowel is a small hand tool with a scoop-shaped blade used for digging in soil.",
+      "dxy": 0.4226963520050049,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "A common tool for planting and gardening.",
+      "generation_rank": 3,
+      "id": "c14-13-y-03",
+      "name": "trowel",
+      "pair_id": "c14-13-03",
+      "pos": "noun",
+      "rank": 17,
+      "token_diff": 1,
+      "x_id": "c14-13",
+      "x_tokens": 2,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.4273036479949951,
+      "y_tokens": 3
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Low; it usually refers to the garden or construction cart.",
+      "audit": {
+        "id": "c14-13-y-04",
+        "missing_aliases": [],
+        "reason": "A familiar outdoor cart with a clear, accurate definition. It is a noun distinct from rake, with no direct hypernym or hyponym relation.",
+        "verdict": "pass"
+      },
+      "category": "工具",
+      "clarity": "Its structure and use are easy to picture.",
+      "concreteness": "A sturdy object with a recognizable shape.",
+      "definition": "A wheelbarrow is a one-wheeled cart with handles used for carrying loads.",
+      "dxy": 0.5437947511672974,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "A familiar cart for outdoor work.",
+      "generation_rank": 4,
+      "id": "c14-13-y-04",
+      "name": "wheelbarrow",
+      "pair_id": "c14-13-04",
+      "pos": "noun",
+      "rank": 13,
+      "token_diff": 1,
+      "x_id": "c14-13",
+      "x_tokens": 2,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.3062052488327026,
+      "y_tokens": 3
+    },
+    {
+      "aliases": [
+        "watering pot"
+      ],
+      "ambiguity": "Low; this commonly means a container for watering plants.",
+      "audit": {
+        "id": "c14-13-y-05",
+        "missing_aliases": [
+          "watering pot"
+        ],
+        "reason": "A familiar, clearly defined gardening container. The definition is accurate; it is a noun distinct from rake and not its direct hypernym or hyponym.",
+        "verdict": "pass"
+      },
+      "category": "工具",
+      "clarity": "Its appearance and purpose are clear.",
+      "concreteness": "A tangible container that is easy to picture.",
+      "definition": "A watering can is a portable container with a spout used for watering plants.",
+      "dxy": 0.7352268695831299,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": true,
+      "familiarity": "A familiar household and garden item.",
+      "generation_rank": 5,
+      "id": "c14-13-y-05",
+      "name": "watering can",
+      "pair_id": "c14-13-05",
+      "pos": "noun",
+      "rank": 5,
+      "token_diff": 1,
+      "x_id": "c14-13",
+      "x_tokens": 2,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.1147731304168701,
+      "y_tokens": 3
+    },
+    {
+      "aliases": [
+        "hand pruners",
+        "pruners",
+        "secateurs"
+      ],
+      "ambiguity": "Low; this refers to a common gardening tool.",
+      "audit": {
+        "id": "c14-13-y-06",
+        "missing_aliases": [
+          "pruners",
+          "hand pruners"
+        ],
+        "reason": "A familiar gardening tool with a clear, accurate definition. It is a noun distinct from rake and has no direct hypernym or hyponym relation to it.",
+        "verdict": "pass"
+      },
+      "category": "工具",
+      "clarity": "Their form and purpose are clear.",
+      "concreteness": "A compact, tangible cutting tool.",
+      "definition": "Pruning shears are hand-operated cutting tools used for trimming small branches and stems.",
+      "dxy": 0.5399468541145325,
+      "eligible": false,
+      "excluded_reasons": [
+        "token_difference"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "Common among people who tend gardens.",
+      "generation_rank": 6,
+      "id": "c14-13-y-06",
+      "name": "pruning shears",
+      "pair_id": "c14-13-06",
+      "pos": "noun",
+      "rank": null,
+      "token_diff": 2,
+      "x_id": "c14-13",
+      "x_tokens": 2,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.3100531458854675,
+      "y_tokens": 4
+    },
+    {
+      "aliases": [
+        "lawnmower",
+        "mower"
+      ],
+      "ambiguity": "Low; it commonly refers to a machine for cutting grass.",
+      "audit": {
+        "id": "c14-13-y-07",
+        "missing_aliases": [
+          "lawnmower"
+        ],
+        "reason": "A familiar machine with a clear, accurate definition. It is a noun distinct from rake and is neither its synonym nor direct hypernym or hyponym.",
+        "verdict": "pass"
+      },
+      "category": "工具",
+      "clarity": "Its appearance and purpose are clear.",
+      "concreteness": "A substantial machine with a recognizable form.",
+      "definition": "A lawn mower is a machine used to cut grass to an even height.",
+      "dxy": 0.6267836689949036,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "A familiar piece of lawn-care equipment.",
+      "generation_rank": 7,
+      "id": "c14-13-y-07",
+      "name": "lawn mower",
+      "pair_id": "c14-13-07",
+      "pos": "noun",
+      "rank": 11,
+      "token_diff": 1,
+      "x_id": "c14-13",
+      "x_tokens": 2,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.2232163310050964,
+      "y_tokens": 3
+    },
+    {
+      "aliases": [
+        "hose",
+        "hosepipe"
+      ],
+      "ambiguity": "Low; the garden context makes its meaning clear.",
+      "audit": {
+        "id": "c14-13-y-08",
+        "missing_aliases": [
+          "hosepipe"
+        ],
+        "reason": "A familiar, clearly described watering item. The definition is accurate; it is a noun distinct from rake and not its direct hypernym or hyponym.",
+        "verdict": "pass"
+      },
+      "category": "工具",
+      "clarity": "Its form and use are easy to understand.",
+      "concreteness": "A tangible, flexible object.",
+      "definition": "A garden hose is a flexible tube used to carry water to outdoor plants.",
+      "dxy": 0.646612286567688,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "A common item for watering outdoors.",
+      "generation_rank": 8,
+      "id": "c14-13-y-08",
+      "name": "garden hose",
+      "pair_id": "c14-13-08",
+      "pos": "noun",
+      "rank": 10,
+      "token_diff": 1,
+      "x_id": "c14-13",
+      "x_tokens": 2,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.203387713432312,
+      "y_tokens": 3
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Low; it usually means a household cleaning tool.",
+      "audit": {
+        "id": "c14-13-y-09",
+        "missing_aliases": [],
+        "reason": "A familiar cleaning tool with a clear, accurate definition. It is a noun distinct from rake and has no direct hypernym or hyponym relation to it.",
+        "verdict": "pass"
+      },
+      "category": "工具",
+      "clarity": "Its appearance and general use are clear.",
+      "concreteness": "A recognizable, tangible tool.",
+      "definition": "A broom is a cleaning tool with bristles attached to a handle.",
+      "dxy": 0.43962693214416504,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "A familiar cleaning item.",
+      "generation_rank": 9,
+      "id": "c14-13-y-09",
+      "name": "broom",
+      "pair_id": "c14-13-09",
+      "pos": "noun",
+      "rank": 16,
+      "token_diff": 0,
+      "x_id": "c14-13",
+      "x_tokens": 2,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.41037306785583494,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Low; this commonly names an outdoor cleanup device.",
+      "audit": {
+        "id": "c14-13-y-10",
+        "missing_aliases": [],
+        "reason": "A familiar outdoor device with a clear, accurate definition. It is a noun distinct from rake and is neither its synonym nor direct hypernym or hyponym.",
+        "verdict": "pass"
+      },
+      "category": "工具",
+      "clarity": "Its function and typical setting are clear.",
+      "concreteness": "A tangible machine that is easy to picture.",
+      "definition": "A leaf blower is a powered device that directs air to move leaves and other debris.",
+      "dxy": 0.46765124797821045,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "A familiar tool for yard maintenance.",
+      "generation_rank": 10,
+      "id": "c14-13-y-10",
+      "name": "leaf blower",
+      "pair_id": "c14-13-10",
+      "pos": "noun",
+      "rank": 14,
+      "token_diff": 1,
+      "x_id": "c14-13",
+      "x_tokens": 2,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.38234875202178953,
+      "y_tokens": 3
+    },
+    {
+      "aliases": [
+        "digging fork",
+        "spading fork"
+      ],
+      "ambiguity": "Low; it refers to a distinct tool for working soil.",
+      "audit": {
+        "id": "c14-13-y-11",
+        "missing_aliases": [
+          "digging fork",
+          "spading fork"
+        ],
+        "reason": "A clearly defined gardening tool; the description is accurate. It is a noun distinct from rake and has no direct hypernym or hyponym relation to it.",
+        "verdict": "pass"
+      },
+      "category": "工具",
+      "clarity": "Its structure and use are clear.",
+      "concreteness": "A solid tool with an easy-to-picture shape.",
+      "definition": "A garden fork is a long-handled tool with sturdy prongs used to turn or loosen soil.",
+      "dxy": 0.41710203886032104,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Known to many people who garden.",
+      "generation_rank": 11,
+      "id": "c14-13-y-11",
+      "name": "garden fork",
+      "pair_id": "c14-13-11",
+      "pos": "noun",
+      "rank": 18,
+      "token_diff": 1,
+      "x_id": "c14-13",
+      "x_tokens": 2,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.43289796113967893,
+      "y_tokens": 3
+    },
+    {
+      "aliases": [
+        "flower pot",
+        "plant pot"
+      ],
+      "ambiguity": "Low; it commonly means a container for plants.",
+      "audit": {
+        "id": "c14-13-y-12",
+        "missing_aliases": [
+          "flower pot"
+        ],
+        "reason": "A familiar plant container with a clear, accurate definition. It is a noun distinct from rake and is not its direct hypernym or hyponym.",
+        "verdict": "pass"
+      },
+      "category": "工具",
+      "clarity": "Its appearance and purpose are clear.",
+      "concreteness": "A tangible container that is easy to picture.",
+      "definition": "A flowerpot is a container used for growing a plant.",
+      "dxy": 0.766034722328186,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": true,
+      "familiarity": "A common household and garden item.",
+      "generation_rank": 12,
+      "id": "c14-13-y-12",
+      "name": "flowerpot",
+      "pair_id": "c14-13-12",
+      "pos": "noun",
+      "rank": 2,
+      "token_diff": 0,
+      "x_id": "c14-13",
+      "x_tokens": 2,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.08396527767181394,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [
+        "composting bin"
+      ],
+      "ambiguity": "Low; it refers to a container used for composting.",
+      "audit": {
+        "id": "c14-13-y-13",
+        "missing_aliases": [
+          "composting bin"
+        ],
+        "reason": "A clearly defined composting container. The definition is accurate; it is a noun distinct from rake and has no direct hypernym or hyponym relation to it.",
+        "verdict": "pass"
+      },
+      "category": "工具",
+      "clarity": "Its use and garden setting are clear.",
+      "concreteness": "A physical container, often kept outdoors.",
+      "definition": "A compost bin is a container where organic waste is collected to decompose into compost.",
+      "dxy": 0.7563750147819519,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": true,
+      "familiarity": "Familiar to many home gardeners.",
+      "generation_rank": 13,
+      "id": "c14-13-y-13",
+      "name": "compost bin",
+      "pair_id": "c14-13-13",
+      "pos": "noun",
+      "rank": 4,
+      "token_diff": 1,
+      "x_id": "c14-13",
+      "x_tokens": 2,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.09362498521804807,
+      "y_tokens": 3
+    },
+    {
+      "aliases": [
+        "packet of seeds"
+      ],
+      "ambiguity": "Low; it commonly means a package of planting seeds.",
+      "audit": {
+        "id": "c14-13-y-14",
+        "missing_aliases": [
+          "packet of seeds"
+        ],
+        "reason": "A familiar item with a clear, accurate definition. It is a noun distinct from rake and is neither its synonym nor direct hypernym or hyponym.",
+        "verdict": "pass"
+      },
+      "category": "工具",
+      "clarity": "Its contents and purpose are clear.",
+      "concreteness": "A small, tangible package.",
+      "definition": "A seed packet is a small package containing seeds for planting.",
+      "dxy": 0.7281917333602905,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "A common item in gardening shops and homes.",
+      "generation_rank": 14,
+      "id": "c14-13-y-14",
+      "name": "seed packet",
+      "pair_id": "c14-13-14",
+      "pos": "noun",
+      "rank": 6,
+      "token_diff": 0,
+      "x_id": "c14-13",
+      "x_tokens": 2,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.12180826663970945,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Low; in a garden context it means a planted boundary.",
+      "audit": {
+        "id": "c14-13-y-15",
+        "missing_aliases": [],
+        "reason": "A familiar garden feature with a clear, accurate definition. It is a noun distinct from rake and has no direct hypernym or hyponym relation to it.",
+        "verdict": "pass"
+      },
+      "category": "工具",
+      "clarity": "Its form and typical role are clear.",
+      "concreteness": "A visible living structure in a landscape.",
+      "definition": "A hedge is a row of closely planted shrubs that forms a boundary or screen.",
+      "dxy": 0.7090602517127991,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "A familiar feature of gardens and yards.",
+      "generation_rank": 15,
+      "id": "c14-13-y-15",
+      "name": "hedge",
+      "pair_id": "c14-13-15",
+      "pos": "noun",
+      "rank": 7,
+      "token_diff": 0,
+      "x_id": "c14-13",
+      "x_tokens": 2,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.1409397482872009,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Low; this commonly refers to a grassy area around a home.",
+      "audit": {
+        "id": "c14-13-y-16",
+        "missing_aliases": [],
+        "reason": "A familiar outdoor feature with a clear, accurate definition. It is a noun distinct from rake and is neither its synonym nor direct hypernym or hyponym.",
+        "verdict": "pass"
+      },
+      "category": "工具",
+      "clarity": "Its appearance and setting are clear.",
+      "concreteness": "A visible outdoor area.",
+      "definition": "A lawn is an area of ground covered with closely cut grass.",
+      "dxy": 0.7004795074462891,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "A familiar feature of homes and parks.",
+      "generation_rank": 16,
+      "id": "c14-13-y-16",
+      "name": "lawn",
+      "pair_id": "c14-13-16",
+      "pos": "noun",
+      "rank": 8,
+      "token_diff": 0,
+      "x_id": "c14-13",
+      "x_tokens": 2,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.14952049255371092,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Low; it refers to a familiar kind of plant.",
+      "audit": {
+        "id": "c14-13-y-17",
+        "missing_aliases": [],
+        "reason": "An extremely familiar concept with a clear general definition. It is a noun distinct from rake and has no direct hypernym or hyponym relation to it.",
+        "verdict": "pass"
+      },
+      "category": "工具",
+      "clarity": "Its basic form is easy to recognize.",
+      "concreteness": "A large, visible living thing.",
+      "definition": "A tree is a woody plant with a trunk, branches, and leaves.",
+      "dxy": 0.6179195642471313,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Extremely familiar.",
+      "generation_rank": 17,
+      "id": "c14-13-y-17",
+      "name": "tree",
+      "pair_id": "c14-13-17",
+      "pos": "noun",
+      "rank": 12,
+      "token_diff": 1,
+      "x_id": "c14-13",
+      "x_tokens": 2,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.23208043575286863,
+      "y_tokens": 1
+    },
+    {
+      "aliases": [
+        "bird box",
+        "nest box"
+      ],
+      "ambiguity": "Low; it commonly means a shelter provided for nesting birds.",
+      "audit": {
+        "id": "c14-13-y-18",
+        "missing_aliases": [
+          "bird box"
+        ],
+        "reason": "A familiar bird shelter with a clear, accurate definition. It is a noun distinct from rake and is not its direct hypernym or hyponym.",
+        "verdict": "pass"
+      },
+      "category": "工具",
+      "clarity": "Its appearance and purpose are clear.",
+      "concreteness": "A small, tangible outdoor structure.",
+      "definition": "A birdhouse is a small shelter with an opening where birds can nest.",
+      "dxy": 0.789647102355957,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": true,
+      "familiarity": "A familiar garden or yard feature.",
+      "generation_rank": 18,
+      "id": "c14-13-y-18",
+      "name": "birdhouse",
+      "pair_id": "c14-13-18",
+      "pos": "noun",
+      "rank": 1,
+      "token_diff": 0,
+      "x_id": "c14-13",
+      "x_tokens": 2,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.06035289764404295,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Low; it refers to an outdoor seat in a garden setting.",
+      "audit": {
+        "id": "c14-13-y-19",
+        "missing_aliases": [],
+        "reason": "A familiar outdoor seat with a clear, accurate definition. It is a noun distinct from rake and has no direct hypernym or hyponym relation to it.",
+        "verdict": "pass"
+      },
+      "category": "工具",
+      "clarity": "Its form and use are clear.",
+      "concreteness": "A solid piece of outdoor furniture.",
+      "definition": "A garden bench is a seat designed for use outdoors.",
+      "dxy": 0.7611414790153503,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": true,
+      "familiarity": "A familiar feature of gardens and parks.",
+      "generation_rank": 19,
+      "id": "c14-13-y-19",
+      "name": "garden bench",
+      "pair_id": "c14-13-19",
+      "pos": "noun",
+      "rank": 3,
+      "token_diff": 1,
+      "x_id": "c14-13",
+      "x_tokens": 2,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.08885852098464964,
+      "y_tokens": 3
+    },
+    {
+      "aliases": [
+        "garden sprinkler",
+        "lawn sprinkler"
+      ],
+      "ambiguity": "Low; in a garden context it means a watering device.",
+      "audit": {
+        "id": "c14-13-y-20",
+        "missing_aliases": [
+          "garden sprinkler",
+          "lawn sprinkler"
+        ],
+        "reason": "A familiar watering device with a clear, accurate definition. It is a noun distinct from rake and is neither its synonym nor direct hypernym or hyponym.",
+        "verdict": "pass"
+      },
+      "category": "工具",
+      "clarity": "Its function and typical setting are clear.",
+      "concreteness": "A tangible device that can be pictured easily.",
+      "definition": "A sprinkler is a device that sprays water over plants or grass.",
+      "dxy": 0.6521718502044678,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "A common item for watering lawns and gardens.",
+      "generation_rank": 20,
+      "id": "c14-13-y-20",
+      "name": "sprinkler",
+      "pair_id": "c14-13-20",
+      "pos": "noun",
+      "rank": 9,
+      "token_diff": 1,
+      "x_id": "c14-13",
+      "x_tokens": 2,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.1978281497955322,
+      "y_tokens": 3
+    }
+  ]
+}

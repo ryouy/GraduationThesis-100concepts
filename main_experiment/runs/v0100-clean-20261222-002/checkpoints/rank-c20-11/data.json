@@ -1,0 +1,763 @@
+{
+  "models": {
+    "api": {
+      "model": "gpt-6-luna",
+      "reasoning_effort": "medium",
+      "temperature": null
+    },
+    "embedding": {
+      "id": "sentence-transformers/all-mpnet-base-v2",
+      "revision": "e8c3b32edf5434bc2275fc9bab85f82640a19130"
+    },
+    "models": {
+      "0.5B": {
+        "hidden_size": 896,
+        "id": "Qwen/Qwen2.5-0.5B-Instruct",
+        "layers": 24,
+        "revision": "7ae557604adf67be50417f59c2c2f167def9a775"
+      },
+      "1.5B": {
+        "id": "Qwen/Qwen2.5-1.5B-Instruct",
+        "revision": null
+      },
+      "3B": {
+        "id": "Qwen/Qwen2.5-3B-Instruct",
+        "revision": null
+      },
+      "7B": {
+        "id": "Qwen/Qwen2.5-7B-Instruct",
+        "revision": null
+      }
+    },
+    "primary": "0.5B"
+  },
+  "source": "xreplace-v1",
+  "supplementary_x": true,
+  "x": {
+    "aliases": [
+      "tea pot"
+    ],
+    "ambiguity": "Low; clearly a vessel for tea.",
+    "audit": {
+      "id": "c20-11",
+      "missing_aliases": [],
+      "reason": "The definition is clear and accurate for the familiar household vessel. The name and definition are nouns, and “tea pot” is a spelling variant. With X=null, comparison against X is not applicable.",
+      "verdict": "pass"
+    },
+    "category": "食器",
+    "clarity": "Easy to identify and define.",
+    "concreteness": "A tangible household object.",
+    "definition": "A teapot is a pot with a handle and spout used for brewing and serving tea.",
+    "excluded_reasons": [],
+    "familiarity": "Very familiar.",
+    "generation_rank": 1,
+    "id": "c20-11",
+    "name": "teapot",
+    "pos": "noun"
+  },
+  "y_candidates": [
+    {
+      "aliases": [
+        "tea cup"
+      ],
+      "ambiguity": "Low; clearly a cup for tea.",
+      "audit": {
+        "id": "c20-11-y-01",
+        "missing_aliases": [
+          "tea cup"
+        ],
+        "reason": "The definition is clear and accurate for a familiar drinking vessel. The name and definition are nouns, and a teacup is distinct from a teapot, with no synonym, alias, or direct hypernym/hyponym relation to X.",
+        "verdict": "pass"
+      },
+      "category": "食器",
+      "clarity": "Easy to identify and define.",
+      "concreteness": "A tangible drinking vessel.",
+      "definition": "A teacup is a small cup used for drinking tea.",
+      "dxy": 0.20085424184799194,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Very familiar.",
+      "generation_rank": 1,
+      "id": "c20-11-y-01",
+      "name": "teacup",
+      "pair_id": "c20-11-01",
+      "pos": "noun",
+      "rank": 19,
+      "token_diff": 1,
+      "x_id": "c20-11",
+      "x_tokens": 2,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.649145758152008,
+      "y_tokens": 3
+    },
+    {
+      "aliases": [
+        "coffee mug"
+      ],
+      "ambiguity": "Low; clearly a handled drinking cup.",
+      "audit": {
+        "id": "c20-11-y-02",
+        "missing_aliases": [
+          "coffee mug"
+        ],
+        "reason": "The definition is clear and accurate for a familiar handled drinking cup. The name and definition are nouns, and a mug is distinct from a teapot, with no synonym, alias, or direct hypernym/hyponym relation to X.",
+        "verdict": "pass"
+      },
+      "category": "食器",
+      "clarity": "Easy to identify and define.",
+      "concreteness": "A tangible household object.",
+      "definition": "A mug is a sturdy drinking cup with a handle.",
+      "dxy": 0.5054047107696533,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Very familiar.",
+      "generation_rank": 2,
+      "id": "c20-11-y-02",
+      "name": "mug",
+      "pair_id": "c20-11-02",
+      "pos": "noun",
+      "rank": 13,
+      "token_diff": 0,
+      "x_id": "c20-11",
+      "x_tokens": 2,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.34459528923034666,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Low; clearly a dish used beneath a cup.",
+      "audit": {
+        "id": "c20-11-y-03",
+        "missing_aliases": [],
+        "reason": "The definition is clear and accurate for a familiar dish placed beneath a cup. The name and definition are nouns, and a saucer is distinct from a teapot, with no synonym, alias, or direct hypernym/hyponym relation to X.",
+        "verdict": "pass"
+      },
+      "category": "食器",
+      "clarity": "Easy to identify and define.",
+      "concreteness": "A tangible piece of tableware.",
+      "definition": "A saucer is a small shallow plate placed beneath a cup.",
+      "dxy": 0.5439086556434631,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Very familiar.",
+      "generation_rank": 3,
+      "id": "c20-11-y-03",
+      "name": "saucer",
+      "pair_id": "c20-11-03",
+      "pos": "noun",
+      "rank": 11,
+      "token_diff": 0,
+      "x_id": "c20-11",
+      "x_tokens": 2,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.30609134435653684,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [
+        "tea sieve"
+      ],
+      "ambiguity": "Low; clearly a tool for straining tea.",
+      "audit": {
+        "id": "c20-11-y-04",
+        "missing_aliases": [],
+        "reason": "The definition is clear and accurate for a familiar tea-straining utensil. The name and definition are nouns, and a tea strainer is distinct from a teapot, with no synonym, alias, or direct hypernym/hyponym relation to X.",
+        "verdict": "pass"
+      },
+      "category": "食器",
+      "clarity": "Easy to identify and define.",
+      "concreteness": "A tangible kitchen utensil.",
+      "definition": "A tea strainer is a small mesh device used to separate tea leaves from liquid.",
+      "dxy": 0.39647364616394043,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Common among tea drinkers.",
+      "generation_rank": 4,
+      "id": "c20-11-y-04",
+      "name": "tea strainer",
+      "pair_id": "c20-11-04",
+      "pos": "noun",
+      "rank": 16,
+      "token_diff": 1,
+      "x_id": "c20-11",
+      "x_tokens": 2,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.45352635383605955,
+      "y_tokens": 3
+    },
+    {
+      "aliases": [
+        "tea ball",
+        "tea egg"
+      ],
+      "ambiguity": "Low; clearly a device for steeping loose tea.",
+      "audit": {
+        "id": "c20-11-y-05",
+        "missing_aliases": [
+          "tea egg"
+        ],
+        "reason": "The definition is clear and accurate for a device that holds loose leaves during steeping. The name and definition are nouns, and a tea infuser is distinct from a teapot, with no synonym, alias, or direct hypernym/hyponym relation to X.",
+        "verdict": "pass"
+      },
+      "category": "食器",
+      "clarity": "Easy to identify and define.",
+      "concreteness": "A tangible kitchen utensil.",
+      "definition": "A tea infuser is a small container that holds loose tea leaves while they steep in water.",
+      "dxy": 0.3615109324455261,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Common among tea drinkers.",
+      "generation_rank": 5,
+      "id": "c20-11-y-05",
+      "name": "tea infuser",
+      "pair_id": "c20-11-05",
+      "pos": "noun",
+      "rank": 18,
+      "token_diff": 1,
+      "x_id": "c20-11",
+      "x_tokens": 2,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.48848906755447385,
+      "y_tokens": 3
+    },
+    {
+      "aliases": [
+        "sugar basin"
+      ],
+      "ambiguity": "Low; clearly a container for table sugar.",
+      "audit": {
+        "id": "c20-11-y-06",
+        "missing_aliases": [
+          "sugar basin"
+        ],
+        "reason": "The definition is clear and accurate for a familiar table container. The name and definition are nouns, and a sugar bowl is distinct from a teapot, with no synonym, alias, or direct hypernym/hyponym relation to X.",
+        "verdict": "pass"
+      },
+      "category": "食器",
+      "clarity": "Easy to identify and define.",
+      "concreteness": "A tangible piece of tableware.",
+      "definition": "A sugar bowl is a small container used for serving sugar at a table.",
+      "dxy": 0.5856205224990845,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Very familiar.",
+      "generation_rank": 6,
+      "id": "c20-11-y-06",
+      "name": "sugar bowl",
+      "pair_id": "c20-11-06",
+      "pos": "noun",
+      "rank": 8,
+      "token_diff": 1,
+      "x_id": "c20-11",
+      "x_tokens": 2,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.2643794775009155,
+      "y_tokens": 3
+    },
+    {
+      "aliases": [
+        "cream jug",
+        "cream pitcher"
+      ],
+      "ambiguity": "Low; clearly a vessel for serving cream.",
+      "audit": {
+        "id": "c20-11-y-07",
+        "missing_aliases": [
+          "cream pitcher"
+        ],
+        "reason": "The definition is clear and accurate for a small vessel used to serve cream. The name and definition are nouns, and a creamer is distinct from a teapot, with no synonym, alias, or direct hypernym/hyponym relation to X.",
+        "verdict": "pass"
+      },
+      "category": "食器",
+      "clarity": "Easy to identify and define.",
+      "concreteness": "A tangible piece of tableware.",
+      "definition": "A creamer is a small vessel used for serving cream with drinks.",
+      "dxy": 0.6089642643928528,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": true,
+      "familiarity": "Common in homes and cafés.",
+      "generation_rank": 7,
+      "id": "c20-11-y-07",
+      "name": "creamer",
+      "pair_id": "c20-11-07",
+      "pos": "noun",
+      "rank": 5,
+      "token_diff": 0,
+      "x_id": "c20-11",
+      "x_tokens": 2,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.2410357356071472,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [
+        "coffee machine",
+        "coffeemaker"
+      ],
+      "ambiguity": "Low; clearly a machine for brewing coffee.",
+      "audit": {
+        "id": "c20-11-y-08",
+        "missing_aliases": [
+          "coffee machine"
+        ],
+        "reason": "The definition is clear and accurate for a familiar coffee-brewing appliance. The name and definition are nouns, and a coffee maker is distinct from a teapot, with no synonym, alias, or direct hypernym/hyponym relation to X.",
+        "verdict": "pass"
+      },
+      "category": "食器",
+      "clarity": "Easy to identify and define.",
+      "concreteness": "A tangible household appliance.",
+      "definition": "A coffee maker is a machine that brews coffee from ground beans or powder.",
+      "dxy": 0.5516851544380188,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Very familiar.",
+      "generation_rank": 8,
+      "id": "c20-11-y-08",
+      "name": "coffee maker",
+      "pair_id": "c20-11-08",
+      "pos": "noun",
+      "rank": 10,
+      "token_diff": 0,
+      "x_id": "c20-11",
+      "x_tokens": 2,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.2983148455619812,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [
+        "cafetière",
+        "coffee press",
+        "press pot"
+      ],
+      "ambiguity": "Low; clearly a plunger-style coffee brewer.",
+      "audit": {
+        "id": "c20-11-y-09",
+        "missing_aliases": [
+          "coffee press",
+          "cafetière"
+        ],
+        "reason": "The definition is clear and accurate for a plunger-style coffee brewer. The name and definition are nouns, and a French press is distinct from a teapot, with no synonym, alias, or direct hypernym/hyponym relation to X.",
+        "verdict": "pass"
+      },
+      "category": "食器",
+      "clarity": "Easy to identify and define.",
+      "concreteness": "A tangible kitchen appliance.",
+      "definition": "A French press is a coffee brewer in which a plunger presses grounds through hot water.",
+      "dxy": 0.5847170948982239,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Common among coffee drinkers.",
+      "generation_rank": 9,
+      "id": "c20-11-y-09",
+      "name": "French press",
+      "pair_id": "c20-11-09",
+      "pos": "noun",
+      "rank": 9,
+      "token_diff": 0,
+      "x_id": "c20-11",
+      "x_tokens": 2,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.2652829051017761,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [
+        "Thermos bottle",
+        "vacuum bottle",
+        "vacuum flask"
+      ],
+      "ambiguity": "Low; clearly an insulated liquid container.",
+      "audit": {
+        "id": "c20-11-y-10",
+        "missing_aliases": [
+          "vacuum bottle",
+          "Thermos bottle"
+        ],
+        "reason": "The definition is clear and accurate for an insulated liquid container; “thermos” is also commonly used as a generic noun. The name and definition are nouns, and it is distinct from a teapot, with no synonym, alias, or direct hypernym/hyponym relation to X.",
+        "verdict": "pass"
+      },
+      "category": "食器",
+      "clarity": "Easy to identify and define.",
+      "concreteness": "A tangible portable object.",
+      "definition": "A thermos is an insulated container that keeps liquids hot or cold.",
+      "dxy": 0.5922364592552185,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Very familiar.",
+      "generation_rank": 10,
+      "id": "c20-11-y-10",
+      "name": "thermos",
+      "pair_id": "c20-11-10",
+      "pos": "noun",
+      "rank": 7,
+      "token_diff": 0,
+      "x_id": "c20-11",
+      "x_tokens": 2,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.25776354074478147,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [
+        "jug",
+        "water pitcher"
+      ],
+      "ambiguity": "Low; clearly a vessel for pouring liquids.",
+      "audit": {
+        "id": "c20-11-y-11",
+        "missing_aliases": [
+          "water pitcher"
+        ],
+        "reason": "The definition is clear and accurate for a handled container used to pour liquids. The name and definition are nouns, and a pitcher is distinct from a teapot, with no synonym, alias, or direct hypernym/hyponym relation to X.",
+        "verdict": "pass"
+      },
+      "category": "食器",
+      "clarity": "Easy to identify and define.",
+      "concreteness": "A tangible household object.",
+      "definition": "A pitcher is a container with a handle and spout used for holding and pouring liquids.",
+      "dxy": 0.45888590812683105,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Very familiar.",
+      "generation_rank": 11,
+      "id": "c20-11-y-11",
+      "name": "pitcher",
+      "pair_id": "c20-11-11",
+      "pos": "noun",
+      "rank": 15,
+      "token_diff": 0,
+      "x_id": "c20-11",
+      "x_tokens": 2,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.3911140918731689,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [
+        "drink bottle",
+        "drinking bottle"
+      ],
+      "ambiguity": "Low; clearly a bottle for drinking water.",
+      "audit": {
+        "id": "c20-11-y-12",
+        "missing_aliases": [
+          "drinking bottle",
+          "drink bottle"
+        ],
+        "reason": "The definition is clear and accurate for a portable container for drinking water. The name and definition are nouns, and a water bottle is distinct from a teapot, with no synonym, alias, or direct hypernym/hyponym relation to X.",
+        "verdict": "pass"
+      },
+      "category": "食器",
+      "clarity": "Easy to identify and define.",
+      "concreteness": "A tangible portable object.",
+      "definition": "A water bottle is a portable container designed for carrying drinking water.",
+      "dxy": 0.6273707151412964,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": true,
+      "familiarity": "Very familiar.",
+      "generation_rank": 12,
+      "id": "c20-11-y-12",
+      "name": "water bottle",
+      "pair_id": "c20-11-12",
+      "pos": "noun",
+      "rank": 4,
+      "token_diff": 0,
+      "x_id": "c20-11",
+      "x_tokens": 2,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.2226292848587036,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [
+        "flower vase"
+      ],
+      "ambiguity": "Low; clearly a container for flowers.",
+      "audit": {
+        "id": "c20-11-y-13",
+        "missing_aliases": [
+          "flower vase"
+        ],
+        "reason": "The definition is clear and accurate for a familiar decorative flower container. The name and definition are nouns, and a vase is distinct from a teapot, with no synonym, alias, or direct hypernym/hyponym relation to X.",
+        "verdict": "pass"
+      },
+      "category": "食器",
+      "clarity": "Easy to identify and define.",
+      "concreteness": "A tangible decorative object.",
+      "definition": "A vase is a decorative container used for displaying flowers.",
+      "dxy": 0.6533591151237488,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": true,
+      "familiarity": "Very familiar.",
+      "generation_rank": 13,
+      "id": "c20-11-y-13",
+      "name": "vase",
+      "pair_id": "c20-11-13",
+      "pos": "noun",
+      "rank": 3,
+      "token_diff": 0,
+      "x_id": "c20-11",
+      "x_tokens": 2,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.1966408848762512,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [
+        "watering pot"
+      ],
+      "ambiguity": "Low; clearly a tool for watering plants.",
+      "audit": {
+        "id": "c20-11-y-14",
+        "missing_aliases": [],
+        "reason": "The definition is clear and accurate for a portable plant-watering container. The name and definition are nouns, and a watering can is distinct from a teapot, with no synonym, alias, or direct hypernym/hyponym relation to X.",
+        "verdict": "pass"
+      },
+      "category": "食器",
+      "clarity": "Easy to identify and define.",
+      "concreteness": "A tangible garden tool.",
+      "definition": "A watering can is a portable container with a spout used to water plants.",
+      "dxy": 0.6032617092132568,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Very familiar.",
+      "generation_rank": 14,
+      "id": "c20-11-y-14",
+      "name": "watering can",
+      "pair_id": "c20-11-14",
+      "pos": "noun",
+      "rank": 6,
+      "token_diff": 1,
+      "x_id": "c20-11",
+      "x_tokens": 2,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.24673829078674314,
+      "y_tokens": 3
+    },
+    {
+      "aliases": [
+        "sauce pan",
+        "saucepot"
+      ],
+      "ambiguity": "Low; clearly a stovetop cooking vessel.",
+      "audit": {
+        "id": "c20-11-y-15",
+        "missing_aliases": [
+          "sauce pan",
+          "saucepot"
+        ],
+        "reason": "The definition is clear and accurate for a deep, long-handled stovetop cooking pan. The name and definition are nouns, and a saucepan is distinct from a teapot, with no synonym, alias, or direct hypernym/hyponym relation to X.",
+        "verdict": "pass"
+      },
+      "category": "食器",
+      "clarity": "Easy to identify and define.",
+      "concreteness": "A tangible kitchen utensil.",
+      "definition": "A saucepan is a deep cooking pan with a long handle, used for heating food on a stove.",
+      "dxy": 0.36761367321014404,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Very familiar.",
+      "generation_rank": 15,
+      "id": "c20-11-y-15",
+      "name": "saucepan",
+      "pair_id": "c20-11-15",
+      "pos": "noun",
+      "rank": 17,
+      "token_diff": 1,
+      "x_id": "c20-11",
+      "x_tokens": 2,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.48238632678985593,
+      "y_tokens": 3
+    },
+    {
+      "aliases": [
+        "frypan",
+        "skillet"
+      ],
+      "ambiguity": "Low; clearly a pan for cooking food.",
+      "audit": {
+        "id": "c20-11-y-16",
+        "missing_aliases": [
+          "frypan"
+        ],
+        "reason": "The definition is clear and accurate for a shallow pan used for cooking over heat. The name and definition are nouns, and a frying pan is distinct from a teapot, with no synonym, alias, or direct hypernym/hyponym relation to X.",
+        "verdict": "pass"
+      },
+      "category": "食器",
+      "clarity": "Easy to identify and define.",
+      "concreteness": "A tangible kitchen utensil.",
+      "definition": "A frying pan is a shallow pan with a handle used for cooking food over heat.",
+      "dxy": 0.4888996481895447,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Very familiar.",
+      "generation_rank": 16,
+      "id": "c20-11-y-16",
+      "name": "frying pan",
+      "pair_id": "c20-11-16",
+      "pos": "noun",
+      "rank": 14,
+      "token_diff": 1,
+      "x_id": "c20-11",
+      "x_tokens": 2,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.3611003518104553,
+      "y_tokens": 3
+    },
+    {
+      "aliases": [
+        "tray"
+      ],
+      "ambiguity": "Low; clearly a surface for carrying refreshments.",
+      "audit": {
+        "id": "c20-11-y-17",
+        "missing_aliases": [],
+        "reason": "The definition is clear and accurate for a portable surface used to carry food or drinks. The name and definition are nouns, and a serving tray is distinct from a teapot, with no synonym, alias, or direct hypernym/hyponym relation to X.",
+        "verdict": "pass"
+      },
+      "category": "食器",
+      "clarity": "Easy to identify and define.",
+      "concreteness": "A tangible household object.",
+      "definition": "A serving tray is a flat portable surface used to carry food or drinks.",
+      "dxy": 0.6625094413757324,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": true,
+      "familiarity": "Very familiar.",
+      "generation_rank": 17,
+      "id": "c20-11-y-17",
+      "name": "serving tray",
+      "pair_id": "c20-11-17",
+      "pos": "noun",
+      "rank": 2,
+      "token_diff": 1,
+      "x_id": "c20-11",
+      "x_tokens": 2,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.18749055862426756,
+      "y_tokens": 3
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Low; clearly a bowl for mixing ingredients.",
+      "audit": {
+        "id": "c20-11-y-18",
+        "missing_aliases": [],
+        "reason": "The definition is clear and accurate for a bowl used to combine food ingredients. The name and definition are nouns, and a mixing bowl is distinct from a teapot, with no synonym, alias, or direct hypernym/hyponym relation to X.",
+        "verdict": "pass"
+      },
+      "category": "食器",
+      "clarity": "Easy to identify and define.",
+      "concreteness": "A tangible kitchen utensil.",
+      "definition": "A mixing bowl is a deep bowl used for combining ingredients during food preparation.",
+      "dxy": 0.7086439728736877,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": true,
+      "familiarity": "Very familiar.",
+      "generation_rank": 18,
+      "id": "c20-11-y-18",
+      "name": "mixing bowl",
+      "pair_id": "c20-11-18",
+      "pos": "noun",
+      "rank": 1,
+      "token_diff": 1,
+      "x_id": "c20-11",
+      "x_tokens": 2,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.14135602712631223,
+      "y_tokens": 3
+    },
+    {
+      "aliases": [
+        "soup ladle"
+      ],
+      "ambiguity": "Low; clearly a utensil for serving liquid food.",
+      "audit": {
+        "id": "c20-11-y-19",
+        "missing_aliases": [
+          "soup ladle"
+        ],
+        "reason": "The definition is clear and accurate for a long-handled utensil used to serve liquids. The name and definition are nouns, and a ladle is distinct from a teapot, with no synonym, alias, or direct hypernym/hyponym relation to X.",
+        "verdict": "pass"
+      },
+      "category": "食器",
+      "clarity": "Easy to identify and define.",
+      "concreteness": "A tangible kitchen utensil.",
+      "definition": "A ladle is a long-handled utensil with a deep bowl used for serving liquids.",
+      "dxy": 0.5401479601860046,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Very familiar.",
+      "generation_rank": 19,
+      "id": "c20-11-y-19",
+      "name": "ladle",
+      "pair_id": "c20-11-19",
+      "pos": "noun",
+      "rank": 12,
+      "token_diff": 0,
+      "x_id": "c20-11",
+      "x_tokens": 2,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.30985203981399534,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [
+        "brolly"
+      ],
+      "ambiguity": "Low; clearly a portable weather shield.",
+      "audit": {
+        "id": "c20-11-y-20",
+        "missing_aliases": [
+          "brolly"
+        ],
+        "reason": "The definition is clear but inaccurately makes foldability essential: many umbrellas, including patio umbrellas, do not fold. The name and definition are nouns, and an umbrella is distinct from a teapot, with no synonym, alias, or direct hypernym/hyponym relation to X.",
+        "verdict": "fail"
+      },
+      "category": "食器",
+      "clarity": "Easy to identify and define.",
+      "concreteness": "A tangible everyday object.",
+      "definition": "An umbrella is a folding canopy used to protect a person from rain or sun.",
+      "dxy": 0.6679840683937073,
+      "eligible": false,
+      "excluded_reasons": [
+        "concept_audit_fail"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "Very familiar.",
+      "generation_rank": 20,
+      "id": "c20-11-y-20",
+      "name": "umbrella",
+      "pair_id": "c20-11-20",
+      "pos": "noun",
+      "rank": null,
+      "token_diff": 0,
+      "x_id": "c20-11",
+      "x_tokens": 2,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.1820159316062927,
+      "y_tokens": 2
+    }
+  ]
+}

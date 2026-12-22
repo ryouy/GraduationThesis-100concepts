@@ -1,0 +1,720 @@
+{
+  "models": {
+    "api": {
+      "model": "gpt-6-luna",
+      "reasoning_effort": "medium",
+      "temperature": null
+    },
+    "embedding": {
+      "id": "sentence-transformers/all-mpnet-base-v2",
+      "revision": "e8c3b32edf5434bc2275fc9bab85f82640a19130"
+    },
+    "models": {
+      "0.5B": {
+        "hidden_size": 896,
+        "id": "Qwen/Qwen2.5-0.5B-Instruct",
+        "layers": 24,
+        "revision": "7ae557604adf67be50417f59c2c2f167def9a775"
+      },
+      "1.5B": {
+        "id": "Qwen/Qwen2.5-1.5B-Instruct",
+        "revision": null
+      },
+      "3B": {
+        "id": "Qwen/Qwen2.5-3B-Instruct",
+        "revision": null
+      },
+      "7B": {
+        "id": "Qwen/Qwen2.5-7B-Instruct",
+        "revision": null
+      }
+    },
+    "primary": "0.5B"
+  },
+  "source": "xreplace-v1",
+  "supplementary_x": true,
+  "x": {
+    "aliases": [
+      "sting ray"
+    ],
+    "ambiguity": "Low: clearly a marine animal.",
+    "audit": {
+      "id": "c02-15",
+      "missing_aliases": [],
+      "reason": "“Stingray” is a recognizable noun, and the definition gives its characteristic shape and tail spine clearly. “Sting ray” is already listed as an alternate spelling. X is null, so comparison with X is not applicable.",
+      "verdict": "pass"
+    },
+    "category": "海洋動物",
+    "clarity": "Clear: its flat body and tail are distinctive.",
+    "concreteness": "High: a visible living animal.",
+    "definition": "A stingray is a flat sea animal with broad fins and a long tail bearing a sharp spine.",
+    "excluded_reasons": [],
+    "familiarity": "Moderate: recognizable though less commonly encountered.",
+    "generation_rank": 5,
+    "id": "c02-15",
+    "name": "stingray",
+    "pos": "noun"
+  },
+  "y_candidates": [
+    {
+      "aliases": [],
+      "ambiguity": "Low: a recognizable marine animal.",
+      "audit": {
+        "id": "c02-15-y-01",
+        "missing_aliases": [],
+        "reason": "The definition is clear and the noun is familiar, but “large” excludes many shark species, including small sharks, so it is not accurate as a general definition. Shark is not a synonym, alias, or direct hypernym or hyponym of stingray.",
+        "verdict": "fail"
+      },
+      "category": "海洋動物",
+      "clarity": "Clear: its fins and rows of teeth are distinctive.",
+      "concreteness": "High: a visible living animal.",
+      "definition": "A shark is a large fish with a skeleton made of cartilage and several rows of teeth.",
+      "dxy": 0.5167607665061951,
+      "eligible": false,
+      "excluded_reasons": [
+        "concept_audit_fail"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "High: widely known.",
+      "generation_rank": 1,
+      "id": "c02-15-y-01",
+      "name": "shark",
+      "pair_id": "c02-15-01",
+      "pos": "noun",
+      "rank": null,
+      "token_diff": 1,
+      "x_id": "c02-15",
+      "x_tokens": 3,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.3332392334938049,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [
+        "manta"
+      ],
+      "ambiguity": "Low: a recognizable marine animal.",
+      "audit": {
+        "id": "c02-15-y-02",
+        "missing_aliases": [],
+        "reason": "The definition is clear and accurate, and “manta” is an established alternate name. The noun has the same part of speech as stingray; a manta ray is related to but not a synonym, alias, or direct hypernym or hyponym of stingray.",
+        "verdict": "pass"
+      },
+      "category": "海洋動物",
+      "clarity": "Clear: its enormous fins are distinctive.",
+      "concreteness": "High: a visible living animal.",
+      "definition": "A manta ray is a large marine fish with broad winglike fins and a wide mouth.",
+      "dxy": 0.4298846125602722,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Moderate: known to many, but rarely encountered.",
+      "generation_rank": 2,
+      "id": "c02-15-y-02",
+      "name": "manta ray",
+      "pair_id": "c02-15-02",
+      "pos": "noun",
+      "rank": 16,
+      "token_diff": 0,
+      "x_id": "c02-15",
+      "x_tokens": 3,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.42011538743972776,
+      "y_tokens": 3
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Moderate: the word has several common meanings.",
+      "audit": {
+        "id": "c02-15-y-03",
+        "missing_aliases": [],
+        "reason": "The definition is clear in context and broadly accurate; the word’s other common meanings are acknowledged. The noun has the same part of speech as stingray, and a skate is not a synonym, alias, or direct hypernym or hyponym of stingray.",
+        "verdict": "pass"
+      },
+      "category": "海洋動物",
+      "clarity": "Clear in context: it is a flat-bottomed fish.",
+      "concreteness": "High: a visible living animal.",
+      "definition": "A skate is a flat marine fish with broad fins and a long, slender tail.",
+      "dxy": 0.4950171709060669,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Moderate: recognizable but not commonly encountered.",
+      "generation_rank": 3,
+      "id": "c02-15-y-03",
+      "name": "skate",
+      "pair_id": "c02-15-03",
+      "pos": "noun",
+      "rank": 9,
+      "token_diff": 1,
+      "x_id": "c02-15",
+      "x_tokens": 3,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.3549828290939331,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Low: a recognizable marine animal.",
+      "audit": {
+        "id": "c02-15-y-04",
+        "missing_aliases": [],
+        "reason": "The definition is clear and accurate, and octopus is a familiar noun. It has the same part of speech as stingray and is not a synonym, alias, or direct hypernym or hyponym of stingray.",
+        "verdict": "pass"
+      },
+      "category": "海洋動物",
+      "clarity": "Clear: its eight arms are distinctive.",
+      "concreteness": "High: a visible living animal.",
+      "definition": "An octopus is a sea animal with a soft body and eight flexible arms.",
+      "dxy": 0.5728288292884827,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "High: widely known.",
+      "generation_rank": 4,
+      "id": "c02-15-y-04",
+      "name": "octopus",
+      "pair_id": "c02-15-04",
+      "pos": "noun",
+      "rank": 6,
+      "token_diff": 1,
+      "x_id": "c02-15",
+      "x_tokens": 3,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.2771711707115173,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [
+        "jelly",
+        "sea jelly"
+      ],
+      "ambiguity": "Low: a recognizable marine animal.",
+      "audit": {
+        "id": "c02-15-y-05",
+        "missing_aliases": [
+          "sea jelly"
+        ],
+        "reason": "The definition is clear and broadly accurate, and jellyfish is a familiar noun. It has the same part of speech as stingray and is not a synonym, alias, or direct hypernym or hyponym of stingray.",
+        "verdict": "pass"
+      },
+      "category": "海洋動物",
+      "clarity": "Clear: its translucent bell and tentacles are distinctive.",
+      "concreteness": "High: a visible living animal.",
+      "definition": "A jellyfish is a soft-bodied sea animal with a bell-shaped body and trailing tentacles.",
+      "dxy": 0.444810152053833,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "High: widely known.",
+      "generation_rank": 5,
+      "id": "c02-15-y-05",
+      "name": "jellyfish",
+      "pair_id": "c02-15-05",
+      "pos": "noun",
+      "rank": 14,
+      "token_diff": 0,
+      "x_id": "c02-15",
+      "x_tokens": 3,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.40518984794616697,
+      "y_tokens": 3
+    },
+    {
+      "aliases": [
+        "sea horse"
+      ],
+      "ambiguity": "Low: a recognizable marine animal.",
+      "audit": {
+        "id": "c02-15-y-06",
+        "missing_aliases": [],
+        "reason": "The definition is clear and accurate, and “sea horse” is already listed as an alternate spelling. The noun has the same part of speech as stingray and is not a synonym, alias, or direct hypernym or hyponym of stingray.",
+        "verdict": "pass"
+      },
+      "category": "海洋動物",
+      "clarity": "Clear: its upright shape and curled tail are distinctive.",
+      "concreteness": "High: a visible living animal.",
+      "definition": "A seahorse is a small marine fish with an upright body and a curled tail.",
+      "dxy": 0.49431729316711426,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "High: widely known.",
+      "generation_rank": 6,
+      "id": "c02-15-y-06",
+      "name": "seahorse",
+      "pair_id": "c02-15-06",
+      "pos": "noun",
+      "rank": 10,
+      "token_diff": 0,
+      "x_id": "c02-15",
+      "x_tokens": 3,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.3556827068328857,
+      "y_tokens": 3
+    },
+    {
+      "aliases": [
+        "marine turtle"
+      ],
+      "ambiguity": "Low: a recognizable marine animal.",
+      "audit": {
+        "id": "c02-15-y-07",
+        "missing_aliases": [
+          "marine turtle"
+        ],
+        "reason": "The definition is clear and accurate, and sea turtle is a familiar noun. It has the same part of speech as stingray and is not a synonym, alias, or direct hypernym or hyponym of stingray.",
+        "verdict": "pass"
+      },
+      "category": "海洋動物",
+      "clarity": "Clear: its shell and flippers are distinctive.",
+      "concreteness": "High: a visible living animal.",
+      "definition": "A sea turtle is a marine reptile with flippers and a protective shell.",
+      "dxy": 0.47592294216156006,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "High: widely known.",
+      "generation_rank": 7,
+      "id": "c02-15-y-07",
+      "name": "sea turtle",
+      "pair_id": "c02-15-07",
+      "pos": "noun",
+      "rank": 12,
+      "token_diff": 1,
+      "x_id": "c02-15",
+      "x_tokens": 3,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.3740770578384399,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Low: a recognizable marine animal.",
+      "audit": {
+        "id": "c02-15-y-08",
+        "missing_aliases": [],
+        "reason": "The definition is clear and broadly accurate, and dolphin is a familiar noun. It has the same part of speech as stingray and is not a synonym, alias, or direct hypernym or hyponym of stingray.",
+        "verdict": "pass"
+      },
+      "category": "海洋動物",
+      "clarity": "Clear: its curved fin and long snout are distinctive.",
+      "concreteness": "High: a visible living animal.",
+      "definition": "A dolphin is an intelligent marine mammal with a streamlined body and a long snout.",
+      "dxy": 0.4602776765823364,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "High: widely known.",
+      "generation_rank": 8,
+      "id": "c02-15-y-08",
+      "name": "dolphin",
+      "pair_id": "c02-15-08",
+      "pos": "noun",
+      "rank": 13,
+      "token_diff": 0,
+      "x_id": "c02-15",
+      "x_tokens": 3,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.38972232341766355,
+      "y_tokens": 3
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Low: a recognizable marine animal.",
+      "audit": {
+        "id": "c02-15-y-09",
+        "missing_aliases": [],
+        "reason": "The definition is clear and broadly accurate, and squid is a familiar noun. It has the same part of speech as stingray and is not a synonym, alias, or direct hypernym or hyponym of stingray.",
+        "verdict": "pass"
+      },
+      "category": "海洋動物",
+      "clarity": "Clear: its elongated body and arms are distinctive.",
+      "concreteness": "High: a visible living animal.",
+      "definition": "A squid is a sea animal with an elongated body, fins, and several arms.",
+      "dxy": 0.5285001993179321,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "High: widely known.",
+      "generation_rank": 9,
+      "id": "c02-15-y-09",
+      "name": "squid",
+      "pair_id": "c02-15-09",
+      "pos": "noun",
+      "rank": 8,
+      "token_diff": 1,
+      "x_id": "c02-15",
+      "x_tokens": 3,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.32149980068206785,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Low: a recognizable animal.",
+      "audit": {
+        "id": "c02-15-y-10",
+        "missing_aliases": [],
+        "reason": "The definition is clear and accurate, and crab is a familiar noun. It has the same part of speech as stingray and is not a synonym, alias, or direct hypernym or hyponym of stingray.",
+        "verdict": "pass"
+      },
+      "category": "海洋動物",
+      "clarity": "Clear: its sideways walk and claws are distinctive.",
+      "concreteness": "High: a visible living animal.",
+      "definition": "A crab is a crustacean with a broad shell, eight walking legs, and two claws.",
+      "dxy": 0.6084800958633423,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": true,
+      "familiarity": "High: widely known.",
+      "generation_rank": 10,
+      "id": "c02-15-y-10",
+      "name": "crab",
+      "pair_id": "c02-15-10",
+      "pos": "noun",
+      "rank": 5,
+      "token_diff": 1,
+      "x_id": "c02-15",
+      "x_tokens": 3,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.2415199041366577,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Low: a recognizable marine animal.",
+      "audit": {
+        "id": "c02-15-y-11",
+        "missing_aliases": [],
+        "reason": "The definition is clear and broadly accurate, and lobster is a familiar noun. It has the same part of speech as stingray and is not a synonym, alias, or direct hypernym or hyponym of stingray.",
+        "verdict": "pass"
+      },
+      "category": "海洋動物",
+      "clarity": "Clear: its long antennae and large claws are distinctive.",
+      "concreteness": "High: a visible living animal.",
+      "definition": "A lobster is a large marine crustacean with a hard shell, long antennae, and clawed legs.",
+      "dxy": 0.49343931674957275,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "High: widely known.",
+      "generation_rank": 11,
+      "id": "c02-15-y-11",
+      "name": "lobster",
+      "pair_id": "c02-15-11",
+      "pos": "noun",
+      "rank": 11,
+      "token_diff": 1,
+      "x_id": "c02-15",
+      "x_tokens": 3,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.3565606832504272,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Low: a recognizable fish.",
+      "audit": {
+        "id": "c02-15-y-12",
+        "missing_aliases": [],
+        "reason": "The definition is clear and broadly accurate, and eel is a familiar noun. It has the same part of speech as stingray and is not a synonym, alias, or direct hypernym or hyponym of stingray.",
+        "verdict": "pass"
+      },
+      "category": "海洋動物",
+      "clarity": "Clear: its long, narrow body is distinctive.",
+      "concreteness": "High: a visible living animal.",
+      "definition": "An eel is a long, slender fish with a body shaped like a snake.",
+      "dxy": 0.537877082824707,
+      "eligible": false,
+      "excluded_reasons": [
+        "token_difference"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "High: widely known.",
+      "generation_rank": 12,
+      "id": "c02-15-y-12",
+      "name": "eel",
+      "pair_id": "c02-15-12",
+      "pos": "noun",
+      "rank": null,
+      "token_diff": 2,
+      "x_id": "c02-15",
+      "x_tokens": 3,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.31212291717529295,
+      "y_tokens": 1
+    },
+    {
+      "aliases": [
+        "blowfish",
+        "puffer fish"
+      ],
+      "ambiguity": "Low: a recognizable fish.",
+      "audit": {
+        "id": "c02-15-y-13",
+        "missing_aliases": [],
+        "reason": "The definition is clear and broadly accurate, and “puffer fish” and “blowfish” are already listed. The noun has the same part of speech as stingray and is not a synonym, alias, or direct hypernym or hyponym of stingray.",
+        "verdict": "pass"
+      },
+      "category": "海洋動物",
+      "clarity": "Clear: its ability to inflate is distinctive.",
+      "concreteness": "High: a visible living animal.",
+      "definition": "A pufferfish is a fish that can inflate its body into a round shape when threatened.",
+      "dxy": 0.5433708429336548,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "High: widely known.",
+      "generation_rank": 13,
+      "id": "c02-15-y-13",
+      "name": "pufferfish",
+      "pair_id": "c02-15-13",
+      "pos": "noun",
+      "rank": 7,
+      "token_diff": 0,
+      "x_id": "c02-15",
+      "x_tokens": 3,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.3066291570663452,
+      "y_tokens": 3
+    },
+    {
+      "aliases": [
+        "starfish"
+      ],
+      "ambiguity": "Low: a recognizable marine animal.",
+      "audit": {
+        "id": "c02-15-y-14",
+        "missing_aliases": [],
+        "reason": "The definition is clear and accurate; “usually five” allows for variation in the number of arms. “Starfish” is already listed as an alternate name. The noun has the same part of speech as stingray and is not a synonym, alias, or direct hypernym or hyponym of stingray.",
+        "verdict": "pass"
+      },
+      "category": "海洋動物",
+      "clarity": "Clear: its star-shaped body is distinctive.",
+      "concreteness": "High: a visible living animal.",
+      "definition": "A sea star is a marine animal with a central body and usually five radiating arms.",
+      "dxy": 0.43632835149765015,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "High: widely known.",
+      "generation_rank": 14,
+      "id": "c02-15-y-14",
+      "name": "sea star",
+      "pair_id": "c02-15-14",
+      "pos": "noun",
+      "rank": 15,
+      "token_diff": 1,
+      "x_id": "c02-15",
+      "x_tokens": 3,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.41367164850234983,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [
+        "anemone"
+      ],
+      "ambiguity": "Low: a recognizable marine animal.",
+      "audit": {
+        "id": "c02-15-y-15",
+        "missing_aliases": [
+          "anemone"
+        ],
+        "reason": "The definition is clear and broadly accurate, and sea anemone is a familiar noun. It has the same part of speech as stingray and is not a synonym, alias, or direct hypernym or hyponym of stingray.",
+        "verdict": "pass"
+      },
+      "category": "海洋動物",
+      "clarity": "Clear: its ring of tentacles is distinctive.",
+      "concreteness": "High: a visible living animal.",
+      "definition": "A sea anemone is a marine animal with a soft body surrounded by stinging tentacles.",
+      "dxy": 0.41996097564697266,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Moderate: familiar to many but not commonly seen.",
+      "generation_rank": 15,
+      "id": "c02-15-y-15",
+      "name": "sea anemone",
+      "pair_id": "c02-15-15",
+      "pos": "noun",
+      "rank": 17,
+      "token_diff": 1,
+      "x_id": "c02-15",
+      "x_tokens": 3,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.4300390243530273,
+      "y_tokens": 4
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Moderate: the word has several common meanings.",
+      "audit": {
+        "id": "c02-15-y-16",
+        "missing_aliases": [],
+        "reason": "The definition clearly and broadly describes the flying toy, and kite is a familiar noun despite its other common meanings. It has the same part of speech as stingray and is not a synonym, alias, or direct hypernym or hyponym of stingray.",
+        "verdict": "pass"
+      },
+      "category": "海洋動物",
+      "clarity": "Clear in context: it is a flying toy.",
+      "concreteness": "High: a visible physical object.",
+      "definition": "A kite is a light frame covered with material that flies when held by a long string.",
+      "dxy": 0.716582179069519,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": true,
+      "familiarity": "High: widely known.",
+      "generation_rank": 16,
+      "id": "c02-15-y-16",
+      "name": "kite",
+      "pair_id": "c02-15-16",
+      "pos": "noun",
+      "rank": 4,
+      "token_diff": 1,
+      "x_id": "c02-15",
+      "x_tokens": 3,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.13341782093048093,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [
+        "brolly"
+      ],
+      "ambiguity": "Low: a familiar everyday object.",
+      "audit": {
+        "id": "c02-15-y-17",
+        "missing_aliases": [
+          "brolly"
+        ],
+        "reason": "The definition is clear and accurate, and umbrella is a familiar noun. It has the same part of speech as stingray and is not a synonym, alias, or direct hypernym or hyponym of stingray.",
+        "verdict": "pass"
+      },
+      "category": "海洋動物",
+      "clarity": "Clear: its folding canopy and handle are distinctive.",
+      "concreteness": "High: a visible physical object.",
+      "definition": "An umbrella is a folding canopy on a handle used for protection from rain or sun.",
+      "dxy": 0.7267636060714722,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": true,
+      "familiarity": "High: widely known.",
+      "generation_rank": 17,
+      "id": "c02-15-y-17",
+      "name": "umbrella",
+      "pair_id": "c02-15-17",
+      "pos": "noun",
+      "rank": 2,
+      "token_diff": 1,
+      "x_id": "c02-15",
+      "x_tokens": 3,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.12323639392852781,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [
+        "sub"
+      ],
+      "ambiguity": "Low: a recognizable kind of vessel.",
+      "audit": {
+        "id": "c02-15-y-18",
+        "missing_aliases": [
+          "sub"
+        ],
+        "reason": "The definition is clear and accurate, and submarine is a familiar noun. It has the same part of speech as stingray and is not a synonym, alias, or direct hypernym or hyponym of stingray.",
+        "verdict": "pass"
+      },
+      "category": "海洋動物",
+      "clarity": "Clear: it is built for underwater travel.",
+      "concreteness": "High: a physical vehicle.",
+      "definition": "A submarine is a vessel designed to travel underwater.",
+      "dxy": 0.7189277410507202,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": true,
+      "familiarity": "High: widely known.",
+      "generation_rank": 18,
+      "id": "c02-15-y-18",
+      "name": "submarine",
+      "pair_id": "c02-15-18",
+      "pos": "noun",
+      "rank": 3,
+      "token_diff": 1,
+      "x_id": "c02-15",
+      "x_tokens": 3,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.13107225894927976,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Low: a familiar plant part.",
+      "audit": {
+        "id": "c02-15-y-19",
+        "missing_aliases": [],
+        "reason": "The definition is clear and broadly accurate, and leaf is a familiar noun. It has the same part of speech as stingray and is not a synonym, alias, or direct hypernym or hyponym of stingray.",
+        "verdict": "pass"
+      },
+      "category": "海洋動物",
+      "clarity": "Clear: its flat shape and veins are familiar.",
+      "concreteness": "High: a visible physical object.",
+      "definition": "A leaf is a flat part of a plant that grows from a stem and collects sunlight.",
+      "dxy": 0.6647061109542847,
+      "eligible": false,
+      "excluded_reasons": [
+        "token_difference"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "High: widely known.",
+      "generation_rank": 19,
+      "id": "c02-15-y-19",
+      "name": "leaf",
+      "pair_id": "c02-15-19",
+      "pos": "noun",
+      "rank": null,
+      "token_diff": 2,
+      "x_id": "c02-15",
+      "x_tokens": 3,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.1852938890457153,
+      "y_tokens": 1
+    },
+    {
+      "aliases": [
+        "chute"
+      ],
+      "ambiguity": "Low: a recognizable piece of equipment.",
+      "audit": {
+        "id": "c02-15-y-20",
+        "missing_aliases": [
+          "chute"
+        ],
+        "reason": "The definition is clear and accurate, and parachute is a familiar noun. It has the same part of speech as stingray and is not a synonym, alias, or direct hypernym or hyponym of stingray.",
+        "verdict": "pass"
+      },
+      "category": "海洋動物",
+      "clarity": "Clear: its wide canopy slows a fall.",
+      "concreteness": "High: a visible physical object.",
+      "definition": "A parachute is a fabric canopy that slows a person or object as it falls through the air.",
+      "dxy": 0.8453572988510132,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": true,
+      "familiarity": "High: widely known.",
+      "generation_rank": 20,
+      "id": "c02-15-y-20",
+      "name": "parachute",
+      "pair_id": "c02-15-20",
+      "pos": "noun",
+      "rank": 1,
+      "token_diff": 0,
+      "x_id": "c02-15",
+      "x_tokens": 3,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.004642701148986794,
+      "y_tokens": 3
+    }
+  ]
+}

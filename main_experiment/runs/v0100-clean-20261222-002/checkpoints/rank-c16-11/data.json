@@ -1,0 +1,753 @@
+{
+  "models": {
+    "api": {
+      "model": "gpt-6-luna",
+      "reasoning_effort": "medium",
+      "temperature": null
+    },
+    "embedding": {
+      "id": "sentence-transformers/all-mpnet-base-v2",
+      "revision": "e8c3b32edf5434bc2275fc9bab85f82640a19130"
+    },
+    "models": {
+      "0.5B": {
+        "hidden_size": 896,
+        "id": "Qwen/Qwen2.5-0.5B-Instruct",
+        "layers": 24,
+        "revision": "7ae557604adf67be50417f59c2c2f167def9a775"
+      },
+      "1.5B": {
+        "id": "Qwen/Qwen2.5-1.5B-Instruct",
+        "revision": null
+      },
+      "3B": {
+        "id": "Qwen/Qwen2.5-3B-Instruct",
+        "revision": null
+      },
+      "7B": {
+        "id": "Qwen/Qwen2.5-7B-Instruct",
+        "revision": null
+      }
+    },
+    "primary": "0.5B"
+  },
+  "source": "xreplace-v1",
+  "supplementary_x": true,
+  "x": {
+    "aliases": [
+      "microwave",
+      "microwave cooker"
+    ],
+    "ambiguity": "Low; usually refers to the kitchen appliance.",
+    "audit": {
+      "id": "c16-11",
+      "missing_aliases": [
+        "microwave cooker"
+      ],
+      "reason": "The definition is clear, accurate, and familiar; the concept and part of speech (noun) are unambiguous. X is null, so cross-concept checks are not applicable.",
+      "verdict": "pass"
+    },
+    "category": "電子機器",
+    "clarity": "Clear and easy to recognize.",
+    "concreteness": "A tangible household appliance.",
+    "definition": "An electric appliance that heats or cooks food using microwaves.",
+    "excluded_reasons": [],
+    "familiarity": "Very familiar in everyday life.",
+    "generation_rank": 1,
+    "id": "c16-11",
+    "name": "microwave oven",
+    "pos": "noun"
+  },
+  "y_candidates": [
+    {
+      "aliases": [
+        "fridge",
+        "icebox"
+      ],
+      "ambiguity": "Low; commonly refers to the household appliance.",
+      "audit": {
+        "id": "c16-11-y-01",
+        "missing_aliases": [
+          "icebox"
+        ],
+        "reason": "A familiar household appliance; the definition is clear and accurate, and the noun has the same part of speech as X. It is neither synonymous with nor a direct hypernym or hyponym of X.",
+        "verdict": "pass"
+      },
+      "category": "電子機器",
+      "clarity": "Clear and easy to recognize.",
+      "concreteness": "A tangible household appliance.",
+      "definition": "An appliance that keeps food cold to preserve it.",
+      "dxy": 0.30644142627716064,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Very familiar in everyday life.",
+      "generation_rank": 1,
+      "id": "c16-11-y-01",
+      "name": "refrigerator",
+      "pair_id": "c16-11-01",
+      "pos": "noun",
+      "rank": 17,
+      "token_diff": 0,
+      "x_id": "c16-11",
+      "x_tokens": 3,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.5435585737228393,
+      "y_tokens": 3
+    },
+    {
+      "aliases": [
+        "bread toaster"
+      ],
+      "ambiguity": "Low; commonly refers to the kitchen appliance.",
+      "audit": {
+        "id": "c16-11-y-02",
+        "missing_aliases": [],
+        "reason": "A familiar kitchen appliance; the definition is clear and accurate, and the noun has the same part of speech as X. It is neither synonymous with nor a direct hypernym or hyponym of X.",
+        "verdict": "pass"
+      },
+      "category": "電子機器",
+      "clarity": "Clear and easy to recognize.",
+      "concreteness": "A tangible kitchen appliance.",
+      "definition": "An appliance that browns slices of bread using heat.",
+      "dxy": 0.33749669790267944,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Very familiar in everyday life.",
+      "generation_rank": 2,
+      "id": "c16-11-y-02",
+      "name": "toaster",
+      "pair_id": "c16-11-02",
+      "pos": "noun",
+      "rank": 16,
+      "token_diff": 1,
+      "x_id": "c16-11",
+      "x_tokens": 3,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.5125033020973205,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [
+        "kettle",
+        "tea kettle"
+      ],
+      "ambiguity": "Low; usually refers to a water-heating appliance.",
+      "audit": {
+        "id": "c16-11-y-03",
+        "missing_aliases": [
+          "tea kettle"
+        ],
+        "reason": "A familiar kitchen appliance; the definition is clear and accurate, and the noun has the same part of speech as X. It is neither synonymous with nor a direct hypernym or hyponym of X.",
+        "verdict": "pass"
+      },
+      "category": "電子機器",
+      "clarity": "Clear and easy to recognize.",
+      "concreteness": "A tangible kitchen appliance.",
+      "definition": "An appliance that heats water using electricity.",
+      "dxy": 0.26395857334136963,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Very familiar in many households.",
+      "generation_rank": 3,
+      "id": "c16-11-y-03",
+      "name": "electric kettle",
+      "pair_id": "c16-11-03",
+      "pos": "noun",
+      "rank": 18,
+      "token_diff": 1,
+      "x_id": "c16-11",
+      "x_tokens": 3,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.5860414266586303,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [
+        "liquidizer"
+      ],
+      "ambiguity": "Low; commonly refers to the kitchen appliance.",
+      "audit": {
+        "id": "c16-11-y-04",
+        "missing_aliases": [],
+        "reason": "A familiar kitchen appliance; the definition is clear and accurate, and the noun has the same part of speech as X. It is neither synonymous with nor a direct hypernym or hyponym of X.",
+        "verdict": "pass"
+      },
+      "category": "電子機器",
+      "clarity": "Clear and easy to recognize.",
+      "concreteness": "A tangible kitchen appliance.",
+      "definition": "An appliance with rotating blades used to mix or puree food.",
+      "dxy": 0.36425697803497314,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Very familiar in everyday life.",
+      "generation_rank": 4,
+      "id": "c16-11-y-04",
+      "name": "blender",
+      "pair_id": "c16-11-04",
+      "pos": "noun",
+      "rank": 15,
+      "token_diff": 1,
+      "x_id": "c16-11",
+      "x_tokens": 3,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.48574302196502683,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [
+        "dishwashing machine"
+      ],
+      "ambiguity": "Low; commonly refers to the household appliance.",
+      "audit": {
+        "id": "c16-11-y-05",
+        "missing_aliases": [],
+        "reason": "A familiar household appliance; the definition is clear and accurate, and the noun has the same part of speech as X. It is neither synonymous with nor a direct hypernym or hyponym of X.",
+        "verdict": "pass"
+      },
+      "category": "電子機器",
+      "clarity": "Clear and easy to recognize.",
+      "concreteness": "A tangible household appliance.",
+      "definition": "An appliance that washes dishes automatically.",
+      "dxy": 0.4926447868347168,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Very familiar in many households.",
+      "generation_rank": 5,
+      "id": "c16-11-y-05",
+      "name": "dishwasher",
+      "pair_id": "c16-11-05",
+      "pos": "noun",
+      "rank": 6,
+      "token_diff": 1,
+      "x_id": "c16-11",
+      "x_tokens": 3,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.3573552131652832,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [
+        "clothes washer",
+        "washer"
+      ],
+      "ambiguity": "Low; usually refers to the laundry appliance.",
+      "audit": {
+        "id": "c16-11-y-06",
+        "missing_aliases": [
+          "clothes washer"
+        ],
+        "reason": "A familiar laundry appliance; the definition is clear and accurate, and the noun has the same part of speech as X. It is neither synonymous with nor a direct hypernym or hyponym of X.",
+        "verdict": "pass"
+      },
+      "category": "電子機器",
+      "clarity": "Clear and easy to recognize.",
+      "concreteness": "A tangible household appliance.",
+      "definition": "An appliance that washes clothes and other laundry.",
+      "dxy": 0.42007577419281006,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Very familiar in everyday life.",
+      "generation_rank": 6,
+      "id": "c16-11-y-06",
+      "name": "washing machine",
+      "pair_id": "c16-11-06",
+      "pos": "noun",
+      "rank": 9,
+      "token_diff": 1,
+      "x_id": "c16-11",
+      "x_tokens": 3,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.4299242258071899,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [
+        "dryer",
+        "tumble dryer"
+      ],
+      "ambiguity": "Low; commonly refers to a laundry appliance.",
+      "audit": {
+        "id": "c16-11-y-07",
+        "missing_aliases": [],
+        "reason": "A familiar laundry appliance; the definition is clear and accurate, and the noun has the same part of speech as X. It is neither synonymous with nor a direct hypernym or hyponym of X.",
+        "verdict": "pass"
+      },
+      "category": "電子機器",
+      "clarity": "Clear and easy to recognize.",
+      "concreteness": "A tangible household appliance.",
+      "definition": "An appliance that dries wet laundry using heat or moving air.",
+      "dxy": 0.4028817415237427,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Very familiar in many households.",
+      "generation_rank": 7,
+      "id": "c16-11-y-07",
+      "name": "clothes dryer",
+      "pair_id": "c16-11-07",
+      "pos": "noun",
+      "rank": 12,
+      "token_diff": 0,
+      "x_id": "c16-11",
+      "x_tokens": 3,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.4471182584762573,
+      "y_tokens": 3
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Low; commonly refers to the kitchen appliance.",
+      "audit": {
+        "id": "c16-11-y-08",
+        "missing_aliases": [],
+        "reason": "A recognizable kitchen appliance; the definition clearly describes its hot-air cooking method. The noun has the same part of speech as X and is neither synonymous with nor a direct hypernym or hyponym of X.",
+        "verdict": "pass"
+      },
+      "category": "電子機器",
+      "clarity": "Clear and easy to recognize.",
+      "concreteness": "A tangible kitchen appliance.",
+      "definition": "An appliance that cooks food by circulating hot air around it.",
+      "dxy": 0.23621022701263428,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Familiar to many home cooks.",
+      "generation_rank": 8,
+      "id": "c16-11-y-08",
+      "name": "air fryer",
+      "pair_id": "c16-11-08",
+      "pos": "noun",
+      "rank": 19,
+      "token_diff": 0,
+      "x_id": "c16-11",
+      "x_tokens": 3,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.6137897729873657,
+      "y_tokens": 3
+    },
+    {
+      "aliases": [
+        "rice steamer"
+      ],
+      "ambiguity": "Low; usually refers to the kitchen appliance.",
+      "audit": {
+        "id": "c16-11-y-09",
+        "missing_aliases": [],
+        "reason": "A familiar kitchen appliance; the definition is clear and accurate, and the noun has the same part of speech as X. It is neither synonymous with nor a direct hypernym or hyponym of X.",
+        "verdict": "pass"
+      },
+      "category": "電子機器",
+      "clarity": "Clear and easy to recognize.",
+      "concreteness": "A tangible kitchen appliance.",
+      "definition": "An appliance that cooks rice automatically.",
+      "dxy": 0.40024280548095703,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Familiar in many households.",
+      "generation_rank": 9,
+      "id": "c16-11-y-09",
+      "name": "rice cooker",
+      "pair_id": "c16-11-09",
+      "pos": "noun",
+      "rank": 13,
+      "token_diff": 1,
+      "x_id": "c16-11",
+      "x_tokens": 3,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.44975719451904295,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [
+        "pressure pot"
+      ],
+      "ambiguity": "Low; commonly refers to a cooking pot or appliance.",
+      "audit": {
+        "id": "c16-11-y-10",
+        "missing_aliases": [
+          "pressure pot"
+        ],
+        "reason": "A familiar cooking vessel; the definition is clear and accurate, and the noun has the same part of speech as X. It is neither synonymous with nor a direct hypernym or hyponym of X.",
+        "verdict": "pass"
+      },
+      "category": "電子機器",
+      "clarity": "Clear and easy to recognize.",
+      "concreteness": "A tangible cooking vessel.",
+      "definition": "A sealed pot that cooks food using steam pressure.",
+      "dxy": 0.4434249997138977,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Familiar to many home cooks.",
+      "generation_rank": 10,
+      "id": "c16-11-y-10",
+      "name": "pressure cooker",
+      "pair_id": "c16-11-10",
+      "pos": "noun",
+      "rank": 8,
+      "token_diff": 1,
+      "x_id": "c16-11",
+      "x_tokens": 3,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.4065750002861023,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [
+        "cooker",
+        "cooking range",
+        "cookstove"
+      ],
+      "ambiguity": "Moderate; can also refer to a heating appliance.",
+      "audit": {
+        "id": "c16-11-y-11",
+        "missing_aliases": [
+          "cooker",
+          "cooking range"
+        ],
+        "reason": "A very familiar cooking appliance; the definition is broad but clear and accurate. The noun has the same part of speech as X and is neither synonymous with nor a direct hypernym or hyponym of X.",
+        "verdict": "pass"
+      },
+      "category": "電子機器",
+      "clarity": "Clear in a kitchen context.",
+      "concreteness": "A tangible household appliance.",
+      "definition": "A cooking appliance that provides heat for preparing food.",
+      "dxy": 0.18594634532928467,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Very familiar in everyday life.",
+      "generation_rank": 11,
+      "id": "c16-11-y-11",
+      "name": "stove",
+      "pair_id": "c16-11-11",
+      "pos": "noun",
+      "rank": 20,
+      "token_diff": 1,
+      "x_id": "c16-11",
+      "x_tokens": 3,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.6640536546707153,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [
+        "coffee machine"
+      ],
+      "ambiguity": "Low; commonly refers to a coffee-brewing appliance.",
+      "audit": {
+        "id": "c16-11-y-12",
+        "missing_aliases": [],
+        "reason": "A familiar coffee-brewing appliance; the definition is clear and accurate for the usual meaning. The noun has the same part of speech as X and is neither synonymous with nor a direct hypernym or hyponym of X.",
+        "verdict": "pass"
+      },
+      "category": "電子機器",
+      "clarity": "Clear and easy to recognize.",
+      "concreteness": "A tangible kitchen appliance.",
+      "definition": "An appliance that brews coffee from ground beans and water.",
+      "dxy": 0.4078340530395508,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Very familiar in everyday life.",
+      "generation_rank": 12,
+      "id": "c16-11-y-12",
+      "name": "coffee maker",
+      "pair_id": "c16-11-12",
+      "pos": "noun",
+      "rank": 11,
+      "token_diff": 1,
+      "x_id": "c16-11",
+      "x_tokens": 3,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.4421659469604492,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Low; commonly refers to the kitchen appliance.",
+      "audit": {
+        "id": "c16-11-y-13",
+        "missing_aliases": [],
+        "reason": "A recognizable kitchen appliance; the definition is clear and accurate. The noun has the same part of speech as X and is neither synonymous with nor a direct hypernym or hyponym of X.",
+        "verdict": "pass"
+      },
+      "category": "電子機器",
+      "clarity": "Clear and easy to recognize.",
+      "concreteness": "A tangible kitchen appliance.",
+      "definition": "An appliance that chops, slices, or mixes food using interchangeable blades.",
+      "dxy": 0.3722625970840454,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Familiar to many home cooks.",
+      "generation_rank": 13,
+      "id": "c16-11-y-13",
+      "name": "food processor",
+      "pair_id": "c16-11-13",
+      "pos": "noun",
+      "rank": 14,
+      "token_diff": 1,
+      "x_id": "c16-11",
+      "x_tokens": 3,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.47773740291595457,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [
+        "Hoover",
+        "vacuum"
+      ],
+      "ambiguity": "Low; commonly refers to a cleaning appliance.",
+      "audit": {
+        "id": "c16-11-y-14",
+        "missing_aliases": [
+          "Hoover"
+        ],
+        "reason": "A familiar cleaning appliance; the definition is clear and accurate, and the noun has the same part of speech as X. It is neither synonymous with nor a direct hypernym or hyponym of X.",
+        "verdict": "pass"
+      },
+      "category": "電子機器",
+      "clarity": "Clear and easy to recognize.",
+      "concreteness": "A tangible household appliance.",
+      "definition": "An appliance that removes dust and dirt by suction.",
+      "dxy": 0.501166820526123,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": true,
+      "familiarity": "Very familiar in everyday life.",
+      "generation_rank": 14,
+      "id": "c16-11-y-14",
+      "name": "vacuum cleaner",
+      "pair_id": "c16-11-14",
+      "pos": "noun",
+      "rank": 5,
+      "token_diff": 0,
+      "x_id": "c16-11",
+      "x_tokens": 3,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.34883317947387693,
+      "y_tokens": 3
+    },
+    {
+      "aliases": [
+        "television set",
+        "TV"
+      ],
+      "ambiguity": "Low; commonly refers to the viewing device.",
+      "audit": {
+        "id": "c16-11-y-15",
+        "missing_aliases": [],
+        "reason": "A very familiar electronic device; the definition is clear and accurate, and the noun has the same part of speech as X. It is neither synonymous with nor a direct hypernym or hyponym of X.",
+        "verdict": "pass"
+      },
+      "category": "電子機器",
+      "clarity": "Clear and easy to recognize.",
+      "concreteness": "A tangible electronic device.",
+      "definition": "An electronic device that receives and displays moving images and sound.",
+      "dxy": 0.5122389197349548,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": true,
+      "familiarity": "Very familiar in everyday life.",
+      "generation_rank": 15,
+      "id": "c16-11-y-15",
+      "name": "television",
+      "pair_id": "c16-11-15",
+      "pos": "noun",
+      "rank": 4,
+      "token_diff": 1,
+      "x_id": "c16-11",
+      "x_tokens": 3,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.33776108026504514,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [
+        "blow dryer",
+        "hairdryer"
+      ],
+      "ambiguity": "Low; commonly refers to the personal-care appliance.",
+      "audit": {
+        "id": "c16-11-y-16",
+        "missing_aliases": [
+          "hairdryer"
+        ],
+        "reason": "A very familiar personal-care appliance; the definition is clear and accurate, and the noun has the same part of speech as X. It is neither synonymous with nor a direct hypernym or hyponym of X.",
+        "verdict": "pass"
+      },
+      "category": "電子機器",
+      "clarity": "Clear and easy to recognize.",
+      "concreteness": "A tangible personal-care appliance.",
+      "definition": "A handheld appliance that blows warm air to dry hair.",
+      "dxy": 0.47272157669067383,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Very familiar in everyday life.",
+      "generation_rank": 16,
+      "id": "c16-11-y-16",
+      "name": "hair dryer",
+      "pair_id": "c16-11-16",
+      "pos": "noun",
+      "rank": 7,
+      "token_diff": 1,
+      "x_id": "c16-11",
+      "x_tokens": 3,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.37727842330932615,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [
+        "fan"
+      ],
+      "ambiguity": "Moderate; the word can also refer to an admirer.",
+      "audit": {
+        "id": "c16-11-y-17",
+        "missing_aliases": [],
+        "reason": "A familiar household device; the definition is clear in context, and the noun has the same part of speech as X. It is neither synonymous with nor a direct hypernym or hyponym of X.",
+        "verdict": "pass"
+      },
+      "category": "電子機器",
+      "clarity": "Clear when used in a household context.",
+      "concreteness": "A tangible household device.",
+      "definition": "A device that moves air using rotating blades.",
+      "dxy": 0.5623704195022583,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": true,
+      "familiarity": "Very familiar in everyday life.",
+      "generation_rank": 17,
+      "id": "c16-11-y-17",
+      "name": "electric fan",
+      "pair_id": "c16-11-17",
+      "pos": "noun",
+      "rank": 3,
+      "token_diff": 1,
+      "x_id": "c16-11",
+      "x_tokens": 3,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.2876295804977417,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [
+        "flatiron",
+        "iron",
+        "smoothing iron"
+      ],
+      "ambiguity": "Moderate; the word can also name a metal or golf club.",
+      "audit": {
+        "id": "c16-11-y-18",
+        "missing_aliases": [
+          "smoothing iron"
+        ],
+        "reason": "A familiar household appliance; the definition is clear and accurate, and the noun has the same part of speech as X. It is neither synonymous with nor a direct hypernym or hyponym of X.",
+        "verdict": "pass"
+      },
+      "category": "電子機器",
+      "clarity": "Clear when used in a laundry context.",
+      "concreteness": "A tangible household appliance.",
+      "definition": "A heated appliance used to smooth wrinkles from fabric.",
+      "dxy": 0.41211259365081787,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Very familiar in everyday life.",
+      "generation_rank": 18,
+      "id": "c16-11-y-18",
+      "name": "clothes iron",
+      "pair_id": "c16-11-18",
+      "pos": "noun",
+      "rank": 10,
+      "token_diff": 0,
+      "x_id": "c16-11",
+      "x_tokens": 3,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.4378874063491821,
+      "y_tokens": 3
+    },
+    {
+      "aliases": [
+        "bike",
+        "cycle"
+      ],
+      "ambiguity": "Low; commonly refers to the pedal-powered vehicle.",
+      "audit": {
+        "id": "c16-11-y-19",
+        "missing_aliases": [
+          "cycle"
+        ],
+        "reason": "A very familiar vehicle; the definition is clear and accurate, and the noun has the same part of speech as X. It is neither synonymous with nor a direct hypernym or hyponym of X.",
+        "verdict": "pass"
+      },
+      "category": "電子機器",
+      "clarity": "Clear and easy to recognize.",
+      "concreteness": "A tangible vehicle.",
+      "definition": "A two-wheeled vehicle propelled by pedals.",
+      "dxy": 0.8203359842300415,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": true,
+      "familiarity": "Very familiar in everyday life.",
+      "generation_rank": 19,
+      "id": "c16-11-y-19",
+      "name": "bicycle",
+      "pair_id": "c16-11-19",
+      "pos": "noun",
+      "rank": 1,
+      "token_diff": 1,
+      "x_id": "c16-11",
+      "x_tokens": 3,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.029664015769958474,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [
+        "digicam",
+        "digital still camera"
+      ],
+      "ambiguity": "Low; commonly refers to an electronic image-taking device.",
+      "audit": {
+        "id": "c16-11-y-20",
+        "missing_aliases": [
+          "digicam"
+        ],
+        "reason": "A familiar electronic device; the definition clearly describes its usual function, and the noun has the same part of speech as X. It is neither synonymous with nor a direct hypernym or hyponym of X.",
+        "verdict": "pass"
+      },
+      "category": "電子機器",
+      "clarity": "Clear and easy to recognize.",
+      "concreteness": "A tangible electronic device.",
+      "definition": "A device that records photographs as digital files.",
+      "dxy": 0.5923430919647217,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": true,
+      "familiarity": "Very familiar in everyday life.",
+      "generation_rank": 20,
+      "id": "c16-11-y-20",
+      "name": "digital camera",
+      "pair_id": "c16-11-20",
+      "pos": "noun",
+      "rank": 2,
+      "token_diff": 1,
+      "x_id": "c16-11",
+      "x_tokens": 3,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.2576569080352783,
+      "y_tokens": 2
+    }
+  ]
+}

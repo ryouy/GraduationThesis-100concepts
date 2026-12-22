@@ -1,0 +1,751 @@
+{
+  "models": {
+    "api": {
+      "model": "gpt-6-luna",
+      "reasoning_effort": "medium",
+      "temperature": null
+    },
+    "embedding": {
+      "id": "sentence-transformers/all-mpnet-base-v2",
+      "revision": "e8c3b32edf5434bc2275fc9bab85f82640a19130"
+    },
+    "models": {
+      "0.5B": {
+        "hidden_size": 896,
+        "id": "Qwen/Qwen2.5-0.5B-Instruct",
+        "layers": 24,
+        "revision": "7ae557604adf67be50417f59c2c2f167def9a775"
+      },
+      "1.5B": {
+        "id": "Qwen/Qwen2.5-1.5B-Instruct",
+        "revision": null
+      },
+      "3B": {
+        "id": "Qwen/Qwen2.5-3B-Instruct",
+        "revision": null
+      },
+      "7B": {
+        "id": "Qwen/Qwen2.5-7B-Instruct",
+        "revision": null
+      }
+    },
+    "primary": "0.5B"
+  },
+  "source": "xreplace-v1",
+  "supplementary_x": true,
+  "x": {
+    "aliases": [
+      "emergency ambulance"
+    ],
+    "ambiguity": "Low; a specific emergency vehicle.",
+    "audit": {
+      "id": "c01-14",
+      "missing_aliases": [],
+      "reason": "The definition is clear, familiar, and broadly accurate. “Emergency ambulance” is a valid descriptive alternate name. The part of speech is noun. X is null, so a relation-to-X check is not applicable.",
+      "verdict": "pass"
+    },
+    "category": "乗り物",
+    "clarity": "Its purpose is easy to understand.",
+    "concreteness": "High; a tangible vehicle.",
+    "definition": "An ambulance is a vehicle equipped to carry sick or injured people to medical care.",
+    "excluded_reasons": [],
+    "familiarity": "Very familiar from public services.",
+    "generation_rank": 4,
+    "id": "c01-14",
+    "name": "ambulance",
+    "pos": "noun"
+  },
+  "y_candidates": [
+    {
+      "aliases": [
+        "fire truck"
+      ],
+      "ambiguity": "Low; a recognizable emergency vehicle.",
+      "audit": {
+        "id": "c01-14-y-01",
+        "missing_aliases": [],
+        "reason": "The noun definition is clear, familiar, and broadly accurate, though it does not specify that a fire engine carries firefighting equipment. It is distinct from an ambulance, with no synonym, alias, or direct hypernym or hyponym relation.",
+        "verdict": "pass"
+      },
+      "category": "乗り物",
+      "clarity": "Its purpose is easy to understand.",
+      "concreteness": "High; a tangible vehicle.",
+      "definition": "A fire engine is a vehicle equipped to carry firefighters and firefighting equipment.",
+      "dxy": 0.4474124312400818,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Very familiar from fire services.",
+      "generation_rank": 1,
+      "id": "c01-14-y-01",
+      "name": "fire engine",
+      "pair_id": "c01-14-01",
+      "pos": "noun",
+      "rank": 17,
+      "token_diff": 0,
+      "x_id": "c01-14",
+      "x_tokens": 2,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.4025875687599182,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [
+        "patrol car",
+        "police cruiser",
+        "squad car"
+      ],
+      "ambiguity": "Low; a recognizable vehicle used by police.",
+      "audit": {
+        "id": "c01-14-y-02",
+        "missing_aliases": [
+          "squad car",
+          "police cruiser"
+        ],
+        "reason": "The noun definition is clear, familiar, and accurate. It is distinct from an ambulance, with no synonym, alias, or direct hypernym or hyponym relation.",
+        "verdict": "pass"
+      },
+      "category": "乗り物",
+      "clarity": "Its role is easy to understand.",
+      "concreteness": "High; a tangible vehicle.",
+      "definition": "A police car is a vehicle used by police officers while carrying out their duties.",
+      "dxy": 0.578345537185669,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Very familiar from public services.",
+      "generation_rank": 2,
+      "id": "c01-14-y-02",
+      "name": "police car",
+      "pair_id": "c01-14-02",
+      "pos": "noun",
+      "rank": 7,
+      "token_diff": 1,
+      "x_id": "c01-14",
+      "x_tokens": 2,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.27165446281433103,
+      "y_tokens": 3
+    },
+    {
+      "aliases": [
+        "cab",
+        "taxicab"
+      ],
+      "ambiguity": "Low; a familiar passenger vehicle.",
+      "audit": {
+        "id": "c01-14-y-03",
+        "missing_aliases": [
+          "taxicab"
+        ],
+        "reason": "The noun definition is clear, very familiar, and accurate. It is distinct from an ambulance, with no synonym, alias, or direct hypernym or hyponym relation.",
+        "verdict": "pass"
+      },
+      "category": "乗り物",
+      "clarity": "Its purpose is easy to understand.",
+      "concreteness": "High; a tangible vehicle.",
+      "definition": "A taxi is a car that carries passengers for a fare.",
+      "dxy": 0.5652250647544861,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Very familiar in towns and cities.",
+      "generation_rank": 3,
+      "id": "c01-14-y-03",
+      "name": "taxi",
+      "pair_id": "c01-14-03",
+      "pos": "noun",
+      "rank": 8,
+      "token_diff": 0,
+      "x_id": "c01-14",
+      "x_tokens": 2,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.2847749352455139,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [
+        "motorbus"
+      ],
+      "ambiguity": "Low; a common passenger vehicle.",
+      "audit": {
+        "id": "c01-14-y-04",
+        "missing_aliases": [],
+        "reason": "The noun definition is clear, very familiar, and broadly accurate. It is distinct from an ambulance, with no synonym, alias, or direct hypernym or hyponym relation.",
+        "verdict": "pass"
+      },
+      "category": "乗り物",
+      "clarity": "Its function is easy to understand.",
+      "concreteness": "High; a tangible vehicle.",
+      "definition": "A bus is a large road vehicle that carries many passengers.",
+      "dxy": 0.6048772931098938,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": true,
+      "familiarity": "Very familiar from public transport.",
+      "generation_rank": 4,
+      "id": "c01-14-y-04",
+      "name": "bus",
+      "pair_id": "c01-14-04",
+      "pos": "noun",
+      "rank": 4,
+      "token_diff": 1,
+      "x_id": "c01-14",
+      "x_tokens": 2,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.24512270689010618,
+      "y_tokens": 1
+    },
+    {
+      "aliases": [
+        "breakdown truck",
+        "recovery truck",
+        "wrecker"
+      ],
+      "ambiguity": "Low; a vehicle used for roadside assistance.",
+      "audit": {
+        "id": "c01-14-y-05",
+        "missing_aliases": [
+          "wrecker",
+          "breakdown truck"
+        ],
+        "reason": "The noun definition is clear, familiar, and accurate. It is distinct from an ambulance, with no synonym, alias, or direct hypernym or hyponym relation.",
+        "verdict": "pass"
+      },
+      "category": "乗り物",
+      "clarity": "Its purpose is easy to understand.",
+      "concreteness": "High; a tangible vehicle.",
+      "definition": "A tow truck is a vehicle used to pull or carry disabled vehicles.",
+      "dxy": 0.47406208515167236,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Fairly familiar from roadside scenes.",
+      "generation_rank": 5,
+      "id": "c01-14-y-05",
+      "name": "tow truck",
+      "pair_id": "c01-14-05",
+      "pos": "noun",
+      "rank": 16,
+      "token_diff": 1,
+      "x_id": "c01-14",
+      "x_tokens": 2,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.3759379148483276,
+      "y_tokens": 3
+    },
+    {
+      "aliases": [
+        "chopper",
+        "heli"
+      ],
+      "ambiguity": "Low; a distinct kind of aircraft.",
+      "audit": {
+        "id": "c01-14-y-06",
+        "missing_aliases": [
+          "heli"
+        ],
+        "reason": "The noun definition is clear, very familiar, and accurate; “rotating overhead blades” describes the rotor in accessible terms. It is distinct from an ambulance, with no synonym, alias, or direct hypernym or hyponym relation.",
+        "verdict": "pass"
+      },
+      "category": "乗り物",
+      "clarity": "Its basic form is easy to recognize.",
+      "concreteness": "High; a tangible aircraft.",
+      "definition": "A helicopter is an aircraft that flies using rotating overhead blades.",
+      "dxy": 0.6258267760276794,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": true,
+      "familiarity": "Very familiar from travel and news.",
+      "generation_rank": 6,
+      "id": "c01-14-y-06",
+      "name": "helicopter",
+      "pair_id": "c01-14-06",
+      "pos": "noun",
+      "rank": 3,
+      "token_diff": 0,
+      "x_id": "c01-14",
+      "x_tokens": 2,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.22417322397232053,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [
+        "railroad train",
+        "railway train"
+      ],
+      "ambiguity": "Low; a familiar form of rail transport.",
+      "audit": {
+        "id": "c01-14-y-07",
+        "missing_aliases": [
+          "railroad train"
+        ],
+        "reason": "The noun definition is clear, very familiar, and accurate. It is distinct from an ambulance, with no synonym, alias, or direct hypernym or hyponym relation.",
+        "verdict": "pass"
+      },
+      "category": "乗り物",
+      "clarity": "Its function is easy to understand.",
+      "concreteness": "High; a tangible vehicle system.",
+      "definition": "A train is a connected series of railway vehicles that carries passengers or goods.",
+      "dxy": 0.555161714553833,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Very familiar from public transport.",
+      "generation_rank": 7,
+      "id": "c01-14-y-07",
+      "name": "train",
+      "pair_id": "c01-14-07",
+      "pos": "noun",
+      "rank": 11,
+      "token_diff": 1,
+      "x_id": "c01-14",
+      "x_tokens": 2,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.29483828544616697,
+      "y_tokens": 1
+    },
+    {
+      "aliases": [
+        "delivery vehicle"
+      ],
+      "ambiguity": "Low; a familiar commercial vehicle.",
+      "audit": {
+        "id": "c01-14-y-08",
+        "missing_aliases": [],
+        "reason": "The noun definition is clear, familiar, and broadly accurate. It is distinct from an ambulance, with no synonym, alias, or direct hypernym or hyponym relation.",
+        "verdict": "pass"
+      },
+      "category": "乗り物",
+      "clarity": "Its purpose is easy to understand.",
+      "concreteness": "High; a tangible vehicle.",
+      "definition": "A delivery van is a vehicle used to transport goods to customers.",
+      "dxy": 0.5327727198600769,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Very familiar from parcel and food deliveries.",
+      "generation_rank": 8,
+      "id": "c01-14-y-08",
+      "name": "delivery van",
+      "pair_id": "c01-14-08",
+      "pos": "noun",
+      "rank": 13,
+      "token_diff": 0,
+      "x_id": "c01-14",
+      "x_tokens": 2,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.3172272801399231,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Low; a vehicle associated with student transport.",
+      "audit": {
+        "id": "c01-14-y-09",
+        "missing_aliases": [],
+        "reason": "The noun definition is clear, familiar, and accurate. It is a kind of bus, not an ambulance, and has no synonym, alias, or direct hypernym or hyponym relation to ambulance.",
+        "verdict": "pass"
+      },
+      "category": "乗り物",
+      "clarity": "Its purpose is easy to understand.",
+      "concreteness": "High; a tangible vehicle.",
+      "definition": "A school bus is a bus used to carry students to and from school.",
+      "dxy": 0.5899800062179565,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": true,
+      "familiarity": "Very familiar in many communities.",
+      "generation_rank": 9,
+      "id": "c01-14-y-09",
+      "name": "school bus",
+      "pair_id": "c01-14-09",
+      "pos": "noun",
+      "rank": 5,
+      "token_diff": 0,
+      "x_id": "c01-14",
+      "x_tokens": 2,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.26001999378204343,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [
+        "funeral car"
+      ],
+      "ambiguity": "Low; a vehicle associated with funerals.",
+      "audit": {
+        "id": "c01-14-y-10",
+        "missing_aliases": [
+          "funeral car"
+        ],
+        "reason": "The noun definition is clear, familiar, and accurate. It is distinct from an ambulance, with no synonym, alias, or direct hypernym or hyponym relation.",
+        "verdict": "pass"
+      },
+      "category": "乗り物",
+      "clarity": "Its purpose is easy to understand.",
+      "concreteness": "High; a tangible vehicle.",
+      "definition": "A hearse is a vehicle used to carry a coffin to a funeral.",
+      "dxy": 0.5187469720840454,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Fairly familiar from funeral processions.",
+      "generation_rank": 10,
+      "id": "c01-14-y-10",
+      "name": "hearse",
+      "pair_id": "c01-14-10",
+      "pos": "noun",
+      "rank": 14,
+      "token_diff": 0,
+      "x_id": "c01-14",
+      "x_tokens": 2,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.33125302791595457,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [
+        "gurney",
+        "litter"
+      ],
+      "ambiguity": "Low; a device for carrying an injured or ill person.",
+      "audit": {
+        "id": "c01-14-y-11",
+        "missing_aliases": [
+          "gurney"
+        ],
+        "reason": "The noun definition is clear and broadly accurate, though stretchers can have wheels and need not be a simple frame. It is equipment rather than an ambulance, with no synonym, alias, or direct hypernym or hyponym relation.",
+        "verdict": "pass"
+      },
+      "category": "乗り物",
+      "clarity": "Its use is easy to understand.",
+      "concreteness": "High; a tangible piece of equipment.",
+      "definition": "A stretcher is a portable frame used to carry a person who cannot walk.",
+      "dxy": 0.5636219382286072,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Familiar from medical settings and films.",
+      "generation_rank": 11,
+      "id": "c01-14-y-11",
+      "name": "stretcher",
+      "pair_id": "c01-14-11",
+      "pos": "noun",
+      "rank": 9,
+      "token_diff": 1,
+      "x_id": "c01-14",
+      "x_tokens": 2,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.2863780617713928,
+      "y_tokens": 3
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Low; a recognizable mobility aid.",
+      "audit": {
+        "id": "c01-14-y-12",
+        "missing_aliases": [],
+        "reason": "The noun definition is clear, very familiar, and accurate. It is a mobility aid rather than an ambulance, with no synonym, alias, or direct hypernym or hyponym relation.",
+        "verdict": "pass"
+      },
+      "category": "乗り物",
+      "clarity": "Its function is easy to understand.",
+      "concreteness": "High; a tangible piece of equipment.",
+      "definition": "A wheelchair is a chair with wheels that helps a person move from place to place.",
+      "dxy": 0.5351091027259827,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Very familiar in public places.",
+      "generation_rank": 12,
+      "id": "c01-14-y-12",
+      "name": "wheelchair",
+      "pair_id": "c01-14-12",
+      "pos": "noun",
+      "rank": 12,
+      "token_diff": 0,
+      "x_id": "c01-14",
+      "x_tokens": 2,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.3148908972740173,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [
+        "first aid box",
+        "first-aid box",
+        "medical kit"
+      ],
+      "ambiguity": "Low; a familiar collection of medical supplies.",
+      "audit": {
+        "id": "c01-14-y-13",
+        "missing_aliases": [
+          "first-aid box",
+          "first aid box"
+        ],
+        "reason": "The noun definition is clear, familiar, and accurate for a typical first-aid kit. It is medical equipment rather than an ambulance, with no synonym, alias, or direct hypernym or hyponym relation.",
+        "verdict": "pass"
+      },
+      "category": "乗り物",
+      "clarity": "Its purpose is easy to understand.",
+      "concreteness": "High; a tangible container and its contents.",
+      "definition": "A first-aid kit is a container holding supplies for treating minor injuries.",
+      "dxy": 0.5426127910614014,
+      "eligible": false,
+      "excluded_reasons": [
+        "token_difference"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "Very familiar in homes and workplaces.",
+      "generation_rank": 13,
+      "id": "c01-14-y-13",
+      "name": "first-aid kit",
+      "pair_id": "c01-14-13",
+      "pos": "noun",
+      "rank": null,
+      "token_diff": 2,
+      "x_id": "c01-14",
+      "x_tokens": 2,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.3073872089385986,
+      "y_tokens": 4
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Low; a familiar medical institution.",
+      "audit": {
+        "id": "c01-14-y-14",
+        "missing_aliases": [],
+        "reason": "The noun definition is clear, very familiar, and accurate. It is an institution rather than an ambulance, with no synonym, alias, or direct hypernym or hyponym relation.",
+        "verdict": "pass"
+      },
+      "category": "乗り物",
+      "clarity": "Its purpose is easy to understand.",
+      "concreteness": "High; a tangible building and organization.",
+      "definition": "A hospital is an institution where sick or injured people receive medical care.",
+      "dxy": 0.3940995931625366,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Very familiar from healthcare.",
+      "generation_rank": 14,
+      "id": "c01-14-y-14",
+      "name": "hospital",
+      "pair_id": "c01-14-14",
+      "pos": "noun",
+      "rank": 18,
+      "token_diff": 1,
+      "x_id": "c01-14",
+      "x_tokens": 2,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.45590040683746336,
+      "y_tokens": 1
+    },
+    {
+      "aliases": [
+        "emergency medical technician"
+      ],
+      "ambiguity": "Low; a specific emergency medical profession.",
+      "audit": {
+        "id": "c01-14-y-15",
+        "missing_aliases": [
+          "emergency medical technician"
+        ],
+        "reason": "The noun definition is clear, familiar, and accurate. A paramedic is a person, not an ambulance, and has no synonym, alias, or direct hypernym or hyponym relation to it.",
+        "verdict": "pass"
+      },
+      "category": "乗り物",
+      "clarity": "The role is easy to understand.",
+      "concreteness": "High; a person with a defined occupation.",
+      "definition": "A paramedic is a trained medical worker who gives emergency care, often before a patient reaches a hospital.",
+      "dxy": 0.33140355348587036,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Very familiar from emergency services.",
+      "generation_rank": 15,
+      "id": "c01-14-y-15",
+      "name": "paramedic",
+      "pair_id": "c01-14-15",
+      "pos": "noun",
+      "rank": 19,
+      "token_diff": 0,
+      "x_id": "c01-14",
+      "x_tokens": 2,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.5185964465141296,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [
+        "medical doctor",
+        "physician"
+      ],
+      "ambiguity": "Low; a familiar medical profession.",
+      "audit": {
+        "id": "c01-14-y-16",
+        "missing_aliases": [
+          "medical doctor"
+        ],
+        "reason": "The noun definition is clear, very familiar, and accurate. It describes a person, not an ambulance, and has no synonym, alias, or direct hypernym or hyponym relation to it.",
+        "verdict": "pass"
+      },
+      "category": "乗り物",
+      "clarity": "The role is easy to understand.",
+      "concreteness": "High; a person with a defined occupation.",
+      "definition": "A doctor is a person trained and licensed to diagnose and treat illness.",
+      "dxy": 0.5590090751647949,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Very familiar from healthcare.",
+      "generation_rank": 16,
+      "id": "c01-14-y-16",
+      "name": "doctor",
+      "pair_id": "c01-14-16",
+      "pos": "noun",
+      "rank": 10,
+      "token_diff": 1,
+      "x_id": "c01-14",
+      "x_tokens": 2,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.29099092483520506,
+      "y_tokens": 1
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Low; a recognizable warning device.",
+      "audit": {
+        "id": "c01-14-y-17",
+        "missing_aliases": [],
+        "reason": "The noun definition clearly describes the warning device sense, which is familiar and accurate. The word also has other senses, but the definition makes the intended sense clear. It is distinct from an ambulance, with no synonym, alias, or direct hypernym or hyponym relation.",
+        "verdict": "pass"
+      },
+      "category": "乗り物",
+      "clarity": "Its function is easy to understand.",
+      "concreteness": "High; a tangible device.",
+      "definition": "A siren is a device that makes a loud warning sound.",
+      "dxy": 0.5828819274902344,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Very familiar from emergency vehicles and alarms.",
+      "generation_rank": 17,
+      "id": "c01-14-y-17",
+      "name": "siren",
+      "pair_id": "c01-14-17",
+      "pos": "noun",
+      "rank": 6,
+      "token_diff": 0,
+      "x_id": "c01-14",
+      "x_tokens": 2,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.2671180725097656,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [
+        "stoplight",
+        "traffic signal"
+      ],
+      "ambiguity": "Low; a familiar road-control device.",
+      "audit": {
+        "id": "c01-14-y-18",
+        "missing_aliases": [
+          "stoplight"
+        ],
+        "reason": "The noun definition is clear, very familiar, and accurate. It is a traffic-control device rather than an ambulance, with no synonym, alias, or direct hypernym or hyponym relation.",
+        "verdict": "pass"
+      },
+      "category": "乗り物",
+      "clarity": "Its purpose is easy to understand.",
+      "concreteness": "High; a tangible roadside object.",
+      "definition": "A traffic light is a signal that controls the movement of road traffic.",
+      "dxy": 0.7604184746742249,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": true,
+      "familiarity": "Very familiar to road users.",
+      "generation_rank": 18,
+      "id": "c01-14-y-18",
+      "name": "traffic light",
+      "pair_id": "c01-14-18",
+      "pos": "noun",
+      "rank": 1,
+      "token_diff": 0,
+      "x_id": "c01-14",
+      "x_tokens": 2,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.08958152532577512,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Low; a boat intended for water rescue.",
+      "audit": {
+        "id": "c01-14-y-19",
+        "missing_aliases": [],
+        "reason": "The noun definition is clear, familiar, and accurate. It is a boat rather than an ambulance, with no synonym, alias, or direct hypernym or hyponym relation.",
+        "verdict": "pass"
+      },
+      "category": "乗り物",
+      "clarity": "Its purpose is easy to understand.",
+      "concreteness": "High; a tangible boat.",
+      "definition": "A lifeboat is a small boat used to rescue people from danger on the water.",
+      "dxy": 0.4969278573989868,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Fairly familiar from maritime safety.",
+      "generation_rank": 19,
+      "id": "c01-14-y-19",
+      "name": "lifeboat",
+      "pair_id": "c01-14-19",
+      "pos": "noun",
+      "rank": 15,
+      "token_diff": 0,
+      "x_id": "c01-14",
+      "x_tokens": 2,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.35307214260101316,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [
+        "extinguisher"
+      ],
+      "ambiguity": "Low; a familiar fire-safety device.",
+      "audit": {
+        "id": "c01-14-y-20",
+        "missing_aliases": [
+          "extinguisher"
+        ],
+        "reason": "The noun definition is clear, very familiar, and accurate. It is safety equipment rather than an ambulance, with no synonym, alias, or direct hypernym or hyponym relation.",
+        "verdict": "pass"
+      },
+      "category": "乗り物",
+      "clarity": "Its purpose is easy to understand.",
+      "concreteness": "High; a tangible piece of equipment.",
+      "definition": "A fire extinguisher is a portable device that releases material to put out a fire.",
+      "dxy": 0.6450636982917786,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": true,
+      "familiarity": "Very familiar in public buildings and workplaces.",
+      "generation_rank": 20,
+      "id": "c01-14-y-20",
+      "name": "fire extinguisher",
+      "pair_id": "c01-14-20",
+      "pos": "noun",
+      "rank": 2,
+      "token_diff": 1,
+      "x_id": "c01-14",
+      "x_tokens": 2,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.2049363017082214,
+      "y_tokens": 3
+    }
+  ]
+}

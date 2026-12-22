@@ -1,0 +1,748 @@
+{
+  "models": {
+    "api": {
+      "model": "gpt-6-luna",
+      "reasoning_effort": "medium",
+      "temperature": null
+    },
+    "embedding": {
+      "id": "sentence-transformers/all-mpnet-base-v2",
+      "revision": "e8c3b32edf5434bc2275fc9bab85f82640a19130"
+    },
+    "models": {
+      "0.5B": {
+        "hidden_size": 896,
+        "id": "Qwen/Qwen2.5-0.5B-Instruct",
+        "layers": 24,
+        "revision": "7ae557604adf67be50417f59c2c2f167def9a775"
+      },
+      "1.5B": {
+        "id": "Qwen/Qwen2.5-1.5B-Instruct",
+        "revision": null
+      },
+      "3B": {
+        "id": "Qwen/Qwen2.5-3B-Instruct",
+        "revision": null
+      },
+      "7B": {
+        "id": "Qwen/Qwen2.5-7B-Instruct",
+        "revision": null
+      }
+    },
+    "primary": "0.5B"
+  },
+  "source": "xreplace-v1",
+  "supplementary_x": true,
+  "x": {
+    "aliases": [],
+    "ambiguity": "Low; clearly identifies a planet.",
+    "audit": {
+      "id": "c18-14",
+      "missing_aliases": [],
+      "reason": "The definition is clear and accurate, Saturn is a familiar proper noun, and no obvious English alternate name is missing.",
+      "verdict": "pass"
+    },
+    "category": "天体",
+    "clarity": "High; the name and definition are straightforward.",
+    "concreteness": "High; a physical celestial body.",
+    "definition": "Saturn is the sixth planet from the Sun and is known for its prominent rings.",
+    "excluded_reasons": [],
+    "familiarity": "High; commonly known.",
+    "generation_rank": 4,
+    "id": "c18-14",
+    "name": "Saturn",
+    "pos": "proper noun"
+  },
+  "y_candidates": [
+    {
+      "aliases": [
+        "Jove"
+      ],
+      "ambiguity": "Low; clearly identifies a planet.",
+      "audit": {
+        "id": "c18-14-y-01",
+        "missing_aliases": [
+          "Jove"
+        ],
+        "reason": "Clear and accurate definition of a familiar planet. It is a proper noun and is neither a synonym nor a direct hypernym or hyponym of Saturn.",
+        "verdict": "pass"
+      },
+      "category": "天体",
+      "clarity": "High; the name and definition are straightforward.",
+      "concreteness": "High; a physical planet.",
+      "definition": "Jupiter is the fifth planet from the Sun and the largest planet in the Solar System.",
+      "dxy": 0.4288219213485718,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "High; commonly known.",
+      "generation_rank": 1,
+      "id": "c18-14-y-01",
+      "name": "Jupiter",
+      "pair_id": "c18-14-01",
+      "pos": "proper noun",
+      "rank": 8,
+      "token_diff": 0,
+      "x_id": "c18-14",
+      "x_tokens": 2,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.4211780786514282,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Low; clearly identifies a planet.",
+      "audit": {
+        "id": "c18-14-y-02",
+        "missing_aliases": [],
+        "reason": "Clear and accurate; Neptune is commonly described as blue. It is a proper noun and is neither a synonym nor a direct hypernym or hyponym of Saturn.",
+        "verdict": "pass"
+      },
+      "category": "天体",
+      "clarity": "High; the name and definition are straightforward.",
+      "concreteness": "High; a physical planet.",
+      "definition": "Neptune is the eighth planet from the Sun and is known for its deep blue appearance.",
+      "dxy": 0.45310652256011963,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "High; commonly known.",
+      "generation_rank": 2,
+      "id": "c18-14-y-02",
+      "name": "Neptune",
+      "pair_id": "c18-14-02",
+      "pos": "proper noun",
+      "rank": 6,
+      "token_diff": 0,
+      "x_id": "c18-14",
+      "x_tokens": 2,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.39689347743988035,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Low; clearly identifies a planet.",
+      "audit": {
+        "id": "c18-14-y-03",
+        "missing_aliases": [],
+        "reason": "Clear and accurate; “rotates on its side” is a familiar description of Uranus's extreme axial tilt. It is a proper noun and is neither a synonym nor a direct hypernym or hyponym of Saturn.",
+        "verdict": "pass"
+      },
+      "category": "天体",
+      "clarity": "High; the name and definition are straightforward.",
+      "concreteness": "High; a physical planet.",
+      "definition": "Uranus is the seventh planet from the Sun and rotates on its side.",
+      "dxy": 0.4436059594154358,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "High; commonly known.",
+      "generation_rank": 3,
+      "id": "c18-14-y-03",
+      "name": "Uranus",
+      "pair_id": "c18-14-03",
+      "pos": "proper noun",
+      "rank": 7,
+      "token_diff": 1,
+      "x_id": "c18-14",
+      "x_tokens": 2,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.4063940405845642,
+      "y_tokens": 3
+    },
+    {
+      "aliases": [
+        "the Earth"
+      ],
+      "ambiguity": "Low; clearly identifies our planet.",
+      "audit": {
+        "id": "c18-14-y-04",
+        "missing_aliases": [
+          "the Earth"
+        ],
+        "reason": "Clear and accurate definition of a universally familiar planet. It is a proper noun and is neither a synonym nor a direct hypernym or hyponym of Saturn.",
+        "verdict": "pass"
+      },
+      "category": "天体",
+      "clarity": "High; the name and definition are straightforward.",
+      "concreteness": "High; a physical planet.",
+      "definition": "Earth is the third planet from the Sun and the home of known life.",
+      "dxy": 0.4965183138847351,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": true,
+      "familiarity": "Very high; universally familiar.",
+      "generation_rank": 4,
+      "id": "c18-14-y-04",
+      "name": "Earth",
+      "pair_id": "c18-14-04",
+      "pos": "proper noun",
+      "rank": 5,
+      "token_diff": 1,
+      "x_id": "c18-14",
+      "x_tokens": 2,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.35348168611526487,
+      "y_tokens": 1
+    },
+    {
+      "aliases": [
+        "Red Planet"
+      ],
+      "ambiguity": "Low; clearly identifies a planet.",
+      "audit": {
+        "id": "c18-14-y-05",
+        "missing_aliases": [],
+        "reason": "Clear and accurate definition of a familiar planet; the alternate name “Red Planet” is included. It is a proper noun and is neither a synonym nor a direct hypernym or hyponym of Saturn.",
+        "verdict": "pass"
+      },
+      "category": "天体",
+      "clarity": "High; the name and definition are straightforward.",
+      "concreteness": "High; a physical planet.",
+      "definition": "Mars is the fourth planet from the Sun and is often called the Red Planet.",
+      "dxy": 0.38852745294570923,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "High; commonly known.",
+      "generation_rank": 5,
+      "id": "c18-14-y-05",
+      "name": "Mars",
+      "pair_id": "c18-14-05",
+      "pos": "proper noun",
+      "rank": 10,
+      "token_diff": 0,
+      "x_id": "c18-14",
+      "x_tokens": 2,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.46147254705429075,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Medium; the name can also refer to other things.",
+      "audit": {
+        "id": "c18-14-y-06",
+        "missing_aliases": [],
+        "reason": "Clear and accurate definition of Titan, a familiar moon in astronomy. The name is potentially ambiguous outside this context, but the definition resolves it. It is a proper noun and is neither a synonym nor a direct hypernym or hyponym of Saturn.",
+        "verdict": "pass"
+      },
+      "category": "天体",
+      "clarity": "High; the definition identifies the moon clearly.",
+      "concreteness": "High; a physical moon.",
+      "definition": "Titan is Saturn's largest moon and has lakes of liquid methane on its surface.",
+      "dxy": 0.42693066596984863,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Medium; known to many people interested in space.",
+      "generation_rank": 6,
+      "id": "c18-14-y-06",
+      "name": "Titan",
+      "pair_id": "c18-14-06",
+      "pos": "proper noun",
+      "rank": 9,
+      "token_diff": 1,
+      "x_id": "c18-14",
+      "x_tokens": 2,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.42306933403015134,
+      "y_tokens": 1
+    },
+    {
+      "aliases": [
+        "Sol",
+        "the Sun"
+      ],
+      "ambiguity": "Low in this astronomical sense.",
+      "audit": {
+        "id": "c18-14-y-07",
+        "missing_aliases": [
+          "Sol"
+        ],
+        "reason": "Clear and accurate definition of the Sun. It is a proper noun and is neither a synonym nor a direct hypernym or hyponym of Saturn.",
+        "verdict": "pass"
+      },
+      "category": "天体",
+      "clarity": "High; the definition is direct.",
+      "concreteness": "High; a physical star.",
+      "definition": "The Sun is the star at the center of the Solar System.",
+      "dxy": 0.5287609100341797,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": true,
+      "familiarity": "Very high; universally familiar.",
+      "generation_rank": 7,
+      "id": "c18-14-y-07",
+      "name": "Sun",
+      "pair_id": "c18-14-07",
+      "pos": "proper noun",
+      "rank": 4,
+      "token_diff": 1,
+      "x_id": "c18-14",
+      "x_tokens": 2,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.3212390899658203,
+      "y_tokens": 1
+    },
+    {
+      "aliases": [
+        "Earth's Moon",
+        "Luna"
+      ],
+      "ambiguity": "Low in this context; it identifies Earth's natural satellite.",
+      "audit": {
+        "id": "c18-14-y-08",
+        "missing_aliases": [
+          "Luna"
+        ],
+        "reason": "Clear and accurate definition of Earth's natural satellite. “Brightest object in the night sky” is a conventional description. It is a proper noun and is neither a synonym nor a direct hypernym or hyponym of Saturn.",
+        "verdict": "pass"
+      },
+      "category": "天体",
+      "clarity": "High; the definition is direct.",
+      "concreteness": "High; a physical celestial object.",
+      "definition": "The Moon is Earth's natural satellite and the brightest object in the night sky.",
+      "dxy": 0.59662926197052,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": true,
+      "familiarity": "Very high; universally familiar.",
+      "generation_rank": 8,
+      "id": "c18-14-y-08",
+      "name": "Moon",
+      "pair_id": "c18-14-08",
+      "pos": "proper noun",
+      "rank": 2,
+      "token_diff": 1,
+      "x_id": "c18-14",
+      "x_tokens": 2,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.25337073802947996,
+      "y_tokens": 1
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Low; clearly identifies our planetary system.",
+      "audit": {
+        "id": "c18-14-y-09",
+        "missing_aliases": [],
+        "reason": "Clear, broadly accurate definition of the Solar System. It is a proper noun and is neither a synonym nor a direct hypernym or hyponym of Saturn.",
+        "verdict": "pass"
+      },
+      "category": "天体",
+      "clarity": "High; the definition is concise.",
+      "concreteness": "High; a physical system of celestial objects.",
+      "definition": "The Solar System is the Sun and the objects that orbit it.",
+      "dxy": 0.5721633434295654,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": true,
+      "familiarity": "High; commonly known.",
+      "generation_rank": 9,
+      "id": "c18-14-y-09",
+      "name": "Solar System",
+      "pair_id": "c18-14-09",
+      "pos": "proper noun",
+      "rank": 3,
+      "token_diff": 0,
+      "x_id": "c18-14",
+      "x_tokens": 2,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.27783665657043455,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [
+        "Milky Way Galaxy"
+      ],
+      "ambiguity": "Low; clearly identifies our galaxy.",
+      "audit": {
+        "id": "c18-14-y-10",
+        "missing_aliases": [],
+        "reason": "Clear and accurate definition of the familiar galaxy; “Milky Way Galaxy” is included as an alternate name. It is a proper noun and is neither a synonym nor a direct hypernym or hyponym of Saturn.",
+        "verdict": "pass"
+      },
+      "category": "天体",
+      "clarity": "High; the definition is straightforward.",
+      "concreteness": "High; a physical galaxy.",
+      "definition": "The Milky Way is the galaxy that contains the Solar System.",
+      "dxy": 0.6786659955978394,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": true,
+      "familiarity": "High; commonly known.",
+      "generation_rank": 10,
+      "id": "c18-14-y-10",
+      "name": "Milky Way",
+      "pair_id": "c18-14-10",
+      "pos": "proper noun",
+      "rank": 1,
+      "token_diff": 1,
+      "x_id": "c18-14",
+      "x_tokens": 2,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.17133400440216062,
+      "y_tokens": 3
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Low; a familiar astronomical object.",
+      "audit": {
+        "id": "c18-14-y-11",
+        "missing_aliases": [],
+        "reason": "The definition is clear and broadly accurate, but “Comet” is a common noun whereas Saturn is a proper noun.",
+        "verdict": "fail"
+      },
+      "category": "天体",
+      "clarity": "High; the definition is straightforward.",
+      "concreteness": "High; a physical object.",
+      "definition": "A comet is a small icy body that can form a glowing tail as it approaches the Sun.",
+      "dxy": 0.7385678291320801,
+      "eligible": false,
+      "excluded_reasons": [
+        "concept_audit_fail",
+        "part_of_speech"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "High; commonly known.",
+      "generation_rank": 11,
+      "id": "c18-14-y-11",
+      "name": "Comet",
+      "pair_id": "c18-14-11",
+      "pos": "common noun",
+      "rank": null,
+      "token_diff": 0,
+      "x_id": "c18-14",
+      "x_tokens": 2,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.1114321708679199,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [
+        "planetoid"
+      ],
+      "ambiguity": "Low; a familiar astronomical object.",
+      "audit": {
+        "id": "c18-14-y-12",
+        "missing_aliases": [
+          "planetoid"
+        ],
+        "reason": "The definition is clear as a general description, though asteroids are not necessarily rocky. “Asteroid” is a common noun whereas Saturn is a proper noun.",
+        "verdict": "fail"
+      },
+      "category": "天体",
+      "clarity": "High; the definition is concise.",
+      "concreteness": "High; a physical object.",
+      "definition": "An asteroid is a small rocky body that orbits the Sun.",
+      "dxy": 0.646735429763794,
+      "eligible": false,
+      "excluded_reasons": [
+        "concept_audit_fail",
+        "part_of_speech"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "High; commonly known.",
+      "generation_rank": 12,
+      "id": "c18-14-y-12",
+      "name": "Asteroid",
+      "pair_id": "c18-14-12",
+      "pos": "common noun",
+      "rank": null,
+      "token_diff": 1,
+      "x_id": "c18-14",
+      "x_tokens": 2,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.20326457023620603,
+      "y_tokens": 3
+    },
+    {
+      "aliases": [
+        "spyglass"
+      ],
+      "ambiguity": "Low; a familiar instrument.",
+      "audit": {
+        "id": "c18-14-y-13",
+        "missing_aliases": [
+          "spyglass"
+        ],
+        "reason": "Clear, familiar basic definition, though it describes light-gathering telescopes rather than all kinds. “Telescope” is a common noun whereas Saturn is a proper noun.",
+        "verdict": "fail"
+      },
+      "category": "天体",
+      "clarity": "High; the definition is straightforward.",
+      "concreteness": "High; a physical instrument.",
+      "definition": "A telescope is an instrument that gathers light to make distant objects appear clearer or larger.",
+      "dxy": 0.7882596254348755,
+      "eligible": false,
+      "excluded_reasons": [
+        "concept_audit_fail",
+        "part_of_speech"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "High; commonly known.",
+      "generation_rank": 13,
+      "id": "c18-14-y-13",
+      "name": "Telescope",
+      "pair_id": "c18-14-13",
+      "pos": "common noun",
+      "rank": null,
+      "token_diff": 0,
+      "x_id": "c18-14",
+      "x_tokens": 2,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.06174037456512449,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Low; clearly identifies a field of science.",
+      "audit": {
+        "id": "c18-14-y-14",
+        "missing_aliases": [],
+        "reason": "Clear and accurate definition of a familiar field of study. “Astronomy” is a common noun whereas Saturn is a proper noun.",
+        "verdict": "fail"
+      },
+      "category": "天体",
+      "clarity": "High; the definition is concise.",
+      "concreteness": "Low; an academic discipline.",
+      "definition": "Astronomy is the scientific study of stars, planets, and other objects in space.",
+      "dxy": 0.6700311899185181,
+      "eligible": false,
+      "excluded_reasons": [
+        "concept_audit_fail",
+        "part_of_speech"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "High; commonly known.",
+      "generation_rank": 14,
+      "id": "c18-14-y-14",
+      "name": "Astronomy",
+      "pair_id": "c18-14-14",
+      "pos": "common noun",
+      "rank": null,
+      "token_diff": 1,
+      "x_id": "c18-14",
+      "x_tokens": 2,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.1799688100814819,
+      "y_tokens": 3
+    },
+    {
+      "aliases": [
+        "Galileo"
+      ],
+      "ambiguity": "Low; clearly identifies the historical astronomer.",
+      "audit": {
+        "id": "c18-14-y-15",
+        "missing_aliases": [],
+        "reason": "Clear and accurate summary of Galileo Galilei's work. It is a proper noun and is neither a synonym nor a direct hypernym or hyponym of Saturn.",
+        "verdict": "pass"
+      },
+      "category": "天体",
+      "clarity": "High; the definition is direct.",
+      "concreteness": "High; a historical person.",
+      "definition": "Galileo Galilei was an Italian astronomer who made important observations of the planets with a telescope.",
+      "dxy": 0.6176267862319946,
+      "eligible": false,
+      "excluded_reasons": [
+        "token_difference"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "High; widely known.",
+      "generation_rank": 15,
+      "id": "c18-14-y-15",
+      "name": "Galileo Galilei",
+      "pair_id": "c18-14-15",
+      "pos": "proper noun",
+      "rank": null,
+      "token_diff": 3,
+      "x_id": "c18-14",
+      "x_tokens": 2,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.23237321376800535,
+      "y_tokens": 5
+    },
+    {
+      "aliases": [
+        "Cassini"
+      ],
+      "ambiguity": "Low; the wording identifies the spacecraft.",
+      "audit": {
+        "id": "c18-14-y-16",
+        "missing_aliases": [],
+        "reason": "The definition clearly identifies the Cassini spacecraft and is broadly accurate, though the mission involved international partners as well as NASA. It is a proper noun and is neither a synonym nor a direct hypernym or hyponym of Saturn.",
+        "verdict": "pass"
+      },
+      "category": "天体",
+      "clarity": "High; the definition is straightforward.",
+      "concreteness": "High; a physical spacecraft.",
+      "definition": "The Cassini spacecraft was a NASA probe that studied Saturn and its moons.",
+      "dxy": 0.4393507242202759,
+      "eligible": false,
+      "excluded_reasons": [
+        "token_difference"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "Medium; familiar to many space enthusiasts.",
+      "generation_rank": 16,
+      "id": "c18-14-y-16",
+      "name": "Cassini spacecraft",
+      "pair_id": "c18-14-16",
+      "pos": "proper noun",
+      "rank": null,
+      "token_diff": 2,
+      "x_id": "c18-14",
+      "x_tokens": 2,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.4106492757797241,
+      "y_tokens": 4
+    },
+    {
+      "aliases": [
+        "gravitation"
+      ],
+      "ambiguity": "Low; a familiar physical concept.",
+      "audit": {
+        "id": "c18-14-y-17",
+        "missing_aliases": [
+          "gravitation"
+        ],
+        "reason": "Clear, familiar basic definition. “Gravity” is a common noun whereas Saturn is a proper noun.",
+        "verdict": "fail"
+      },
+      "category": "天体",
+      "clarity": "High; the definition is concise.",
+      "concreteness": "Medium; a physical force rather than an object.",
+      "definition": "Gravity is the force that attracts objects with mass toward one another.",
+      "dxy": 0.8456699848175049,
+      "eligible": false,
+      "excluded_reasons": [
+        "concept_audit_fail",
+        "part_of_speech"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "Very high; commonly understood.",
+      "generation_rank": 17,
+      "id": "c18-14-y-17",
+      "name": "Gravity",
+      "pair_id": "c18-14-17",
+      "pos": "common noun",
+      "rank": null,
+      "token_diff": 1,
+      "x_id": "c18-14",
+      "x_tokens": 2,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.004330015182495095,
+      "y_tokens": 1
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Medium; the word has several common meanings.",
+      "audit": {
+        "id": "c18-14-y-18",
+        "missing_aliases": [],
+        "reason": "The definition gives a clear basic shape, but “ring” has several common senses and the definition does not specify which. It is a common noun whereas Saturn is a proper noun.",
+        "verdict": "fail"
+      },
+      "category": "天体",
+      "clarity": "High; the definition gives a clear basic meaning.",
+      "concreteness": "High; a tangible object or shape.",
+      "definition": "A ring is a circular band or loop.",
+      "dxy": 0.6002135276794434,
+      "eligible": false,
+      "excluded_reasons": [
+        "concept_audit_fail",
+        "part_of_speech"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "Very high; commonly known.",
+      "generation_rank": 18,
+      "id": "c18-14-y-18",
+      "name": "Ring",
+      "pair_id": "c18-14-18",
+      "pos": "common noun",
+      "rank": null,
+      "token_diff": 1,
+      "x_id": "c18-14",
+      "x_tokens": 2,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.24978647232055662,
+      "y_tokens": 1
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Low; a familiar natural feature.",
+      "audit": {
+        "id": "c18-14-y-19",
+        "missing_aliases": [],
+        "reason": "Clear and broadly accurate familiar definition. “Ocean” is a common noun whereas Saturn is a proper noun.",
+        "verdict": "fail"
+      },
+      "category": "天体",
+      "clarity": "High; the definition is straightforward.",
+      "concreteness": "High; a physical body of water.",
+      "definition": "An ocean is a vast body of salt water covering much of Earth's surface.",
+      "dxy": 0.767515242099762,
+      "eligible": false,
+      "excluded_reasons": [
+        "concept_audit_fail",
+        "part_of_speech"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "Very high; commonly known.",
+      "generation_rank": 19,
+      "id": "c18-14-y-19",
+      "name": "Ocean",
+      "pair_id": "c18-14-19",
+      "pos": "common noun",
+      "rank": null,
+      "token_diff": 1,
+      "x_id": "c18-14",
+      "x_tokens": 2,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.08248475790023801,
+      "y_tokens": 1
+    },
+    {
+      "aliases": [
+        "timepiece"
+      ],
+      "ambiguity": "Low; a familiar everyday object.",
+      "audit": {
+        "id": "c18-14-y-20",
+        "missing_aliases": [
+          "timepiece"
+        ],
+        "reason": "Clear and accurate familiar definition. “Clock” is a common noun whereas Saturn is a proper noun.",
+        "verdict": "fail"
+      },
+      "category": "天体",
+      "clarity": "High; the definition is concise.",
+      "concreteness": "High; a physical device.",
+      "definition": "A clock is a device that measures and displays time.",
+      "dxy": 0.8660146594047546,
+      "eligible": false,
+      "excluded_reasons": [
+        "concept_audit_fail",
+        "part_of_speech"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "Very high; universally familiar.",
+      "generation_rank": 20,
+      "id": "c18-14-y-20",
+      "name": "Clock",
+      "pair_id": "c18-14-20",
+      "pos": "common noun",
+      "rank": null,
+      "token_diff": 1,
+      "x_id": "c18-14",
+      "x_tokens": 2,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.01601465940475466,
+      "y_tokens": 1
+    }
+  ]
+}

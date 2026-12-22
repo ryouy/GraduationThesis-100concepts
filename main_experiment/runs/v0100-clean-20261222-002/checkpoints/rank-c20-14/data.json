@@ -1,0 +1,728 @@
+{
+  "models": {
+    "api": {
+      "model": "gpt-6-luna",
+      "reasoning_effort": "medium",
+      "temperature": null
+    },
+    "embedding": {
+      "id": "sentence-transformers/all-mpnet-base-v2",
+      "revision": "e8c3b32edf5434bc2275fc9bab85f82640a19130"
+    },
+    "models": {
+      "0.5B": {
+        "hidden_size": 896,
+        "id": "Qwen/Qwen2.5-0.5B-Instruct",
+        "layers": 24,
+        "revision": "7ae557604adf67be50417f59c2c2f167def9a775"
+      },
+      "1.5B": {
+        "id": "Qwen/Qwen2.5-1.5B-Instruct",
+        "revision": null
+      },
+      "3B": {
+        "id": "Qwen/Qwen2.5-3B-Instruct",
+        "revision": null
+      },
+      "7B": {
+        "id": "Qwen/Qwen2.5-7B-Instruct",
+        "revision": null
+      }
+    },
+    "primary": "0.5B"
+  },
+  "source": "xreplace-v1",
+  "supplementary_x": true,
+  "x": {
+    "aliases": [
+      "serving platter"
+    ],
+    "ambiguity": "Low; it specifically refers to a serving dish.",
+    "audit": {
+      "id": "c20-14",
+      "missing_aliases": [],
+      "reason": "The definition accurately describes the familiar serving dish. The term is a noun, and “serving platter” is a reasonable alternate name. With X=null, comparison against X is not applicable.",
+      "verdict": "pass"
+    },
+    "category": "食器",
+    "clarity": "Clear and specific.",
+    "concreteness": "A tangible household object.",
+    "definition": "A platter is a large, flat dish used for serving food.",
+    "excluded_reasons": [],
+    "familiarity": "Familiar.",
+    "generation_rank": 4,
+    "id": "c20-14",
+    "name": "platter",
+    "pos": "noun"
+  },
+  "y_candidates": [
+    {
+      "aliases": [
+        "food bowl"
+      ],
+      "ambiguity": "Low; it commonly refers to a deep dish.",
+      "audit": {
+        "id": "c20-14-y-01",
+        "missing_aliases": [],
+        "reason": "“Bowl” is a familiar noun, and the definition is clear and broadly accurate. It is distinct from a platter rather than a synonym, alias, or direct hypernym or hyponym.",
+        "verdict": "pass"
+      },
+      "category": "食器",
+      "clarity": "Clear and specific.",
+      "concreteness": "A tangible household object.",
+      "definition": "A bowl is a round, deep dish used for holding food or liquid.",
+      "dxy": 0.5034920573234558,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Very familiar.",
+      "generation_rank": 1,
+      "id": "c20-14-y-01",
+      "name": "bowl",
+      "pair_id": "c20-14-01",
+      "pos": "noun",
+      "rank": 14,
+      "token_diff": 0,
+      "x_id": "c20-14",
+      "x_tokens": 2,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.34650794267654417,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [
+        "dinner plate"
+      ],
+      "ambiguity": "Low; the tableware meaning is familiar.",
+      "audit": {
+        "id": "c20-14-y-02",
+        "missing_aliases": [],
+        "reason": "The definition is clear and accurate, and “plate” is a familiar noun. However, a platter is a kind of plate, making “plate” a direct hypernym of X.",
+        "verdict": "fail"
+      },
+      "category": "食器",
+      "clarity": "Clear and specific.",
+      "concreteness": "A tangible household object.",
+      "definition": "A plate is a flat dish on which food is served or eaten.",
+      "dxy": 0.2800471782684326,
+      "eligible": false,
+      "excluded_reasons": [
+        "concept_audit_fail"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "Very familiar.",
+      "generation_rank": 2,
+      "id": "c20-14-y-02",
+      "name": "plate",
+      "pair_id": "c20-14-02",
+      "pos": "noun",
+      "rank": null,
+      "token_diff": 1,
+      "x_id": "c20-14",
+      "x_tokens": 2,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.5699528217315674,
+      "y_tokens": 1
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Low; it refers to a utensil for serving food.",
+      "audit": {
+        "id": "c20-14-y-03",
+        "missing_aliases": [],
+        "reason": "“Serving spoon” is a familiar noun, and the definition clearly and accurately describes its use. It has no direct synonym, alias, or hypernym or hyponym relation to X.",
+        "verdict": "pass"
+      },
+      "category": "食器",
+      "clarity": "Clear and specific.",
+      "concreteness": "A tangible household object.",
+      "definition": "A serving spoon is a large spoon used to transfer food from a dish to a plate.",
+      "dxy": 0.37560081481933594,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Familiar.",
+      "generation_rank": 3,
+      "id": "c20-14-y-03",
+      "name": "serving spoon",
+      "pair_id": "c20-14-03",
+      "pos": "noun",
+      "rank": 18,
+      "token_diff": 1,
+      "x_id": "c20-14",
+      "x_tokens": 2,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.47439918518066404,
+      "y_tokens": 3
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Low; the eating-utensil meaning is familiar.",
+      "audit": {
+        "id": "c20-14-y-04",
+        "missing_aliases": [],
+        "reason": "“Fork” is a very familiar noun, and the definition is clear and accurate. It is distinct from X and has no direct synonym, alias, or hypernym or hyponym relation to it.",
+        "verdict": "pass"
+      },
+      "category": "食器",
+      "clarity": "Clear and specific.",
+      "concreteness": "A tangible household object.",
+      "definition": "A fork is an eating utensil with a handle and several pointed prongs.",
+      "dxy": 0.46969401836395264,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Very familiar.",
+      "generation_rank": 4,
+      "id": "c20-14-y-04",
+      "name": "fork",
+      "pair_id": "c20-14-04",
+      "pos": "noun",
+      "rank": 16,
+      "token_diff": 1,
+      "x_id": "c20-14",
+      "x_tokens": 2,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.38030598163604734,
+      "y_tokens": 1
+    },
+    {
+      "aliases": [
+        "table cover",
+        "table linen"
+      ],
+      "ambiguity": "Low; it commonly refers to a table covering.",
+      "audit": {
+        "id": "c20-14-y-05",
+        "missing_aliases": [
+          "table linen"
+        ],
+        "reason": "“Tablecloth” is a familiar noun, and the definition is clear and accurate. It is distinct from X and has no direct synonym, alias, or hypernym or hyponym relation to it.",
+        "verdict": "pass"
+      },
+      "category": "食器",
+      "clarity": "Clear and specific.",
+      "concreteness": "A tangible household item.",
+      "definition": "A tablecloth is a piece of cloth spread over a table.",
+      "dxy": 0.5988415479660034,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Familiar.",
+      "generation_rank": 5,
+      "id": "c20-14-y-05",
+      "name": "tablecloth",
+      "pair_id": "c20-14-05",
+      "pos": "noun",
+      "rank": 8,
+      "token_diff": 0,
+      "x_id": "c20-14",
+      "x_tokens": 2,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.25115845203399656,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [
+        "chopping board"
+      ],
+      "ambiguity": "Low; it refers to a food-preparation surface.",
+      "audit": {
+        "id": "c20-14-y-06",
+        "missing_aliases": [],
+        "reason": "“Cutting board” is a familiar noun, and the definition is clear and accurate. It is distinct from X and has no direct synonym, alias, or hypernym or hyponym relation to it.",
+        "verdict": "pass"
+      },
+      "category": "食器",
+      "clarity": "Clear and specific.",
+      "concreteness": "A tangible kitchen object.",
+      "definition": "A cutting board is a flat surface used for cutting food.",
+      "dxy": 0.5278071165084839,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Familiar.",
+      "generation_rank": 6,
+      "id": "c20-14-y-06",
+      "name": "cutting board",
+      "pair_id": "c20-14-06",
+      "pos": "noun",
+      "rank": 13,
+      "token_diff": 1,
+      "x_id": "c20-14",
+      "x_tokens": 2,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.3221928834915161,
+      "y_tokens": 3
+    },
+    {
+      "aliases": [
+        "casserole"
+      ],
+      "ambiguity": "Low; it refers to a cooking and serving container.",
+      "audit": {
+        "id": "c20-14-y-07",
+        "missing_aliases": [],
+        "reason": "“Casserole dish” is a familiar noun, and the definition clearly and accurately describes the container. It is distinct from X and has no direct synonym, alias, or hypernym or hyponym relation to it.",
+        "verdict": "pass"
+      },
+      "category": "食器",
+      "clarity": "Clear and specific.",
+      "concreteness": "A tangible kitchen object.",
+      "definition": "A casserole dish is a deep ovenproof container used for cooking and serving food.",
+      "dxy": 0.5021644830703735,
+      "eligible": false,
+      "excluded_reasons": [
+        "token_difference"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "Familiar.",
+      "generation_rank": 7,
+      "id": "c20-14-y-07",
+      "name": "casserole dish",
+      "pair_id": "c20-14-07",
+      "pos": "noun",
+      "rank": null,
+      "token_diff": 2,
+      "x_id": "c20-14",
+      "x_tokens": 2,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.34783551692962644,
+      "y_tokens": 4
+    },
+    {
+      "aliases": [
+        "jug"
+      ],
+      "ambiguity": "Low; the liquid container meaning is common.",
+      "audit": {
+        "id": "c20-14-y-08",
+        "missing_aliases": [],
+        "reason": "“Pitcher” is a very familiar noun, and the definition is clear and accurate. The listed “jug” is an appropriate alternate name; the concept is distinct from X.",
+        "verdict": "pass"
+      },
+      "category": "食器",
+      "clarity": "Clear and specific.",
+      "concreteness": "A tangible household object.",
+      "definition": "A pitcher is a container with a handle and spout used for holding and pouring liquids.",
+      "dxy": 0.6812642812728882,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": true,
+      "familiarity": "Very familiar.",
+      "generation_rank": 8,
+      "id": "c20-14-y-08",
+      "name": "pitcher",
+      "pair_id": "c20-14-08",
+      "pos": "noun",
+      "rank": 5,
+      "token_diff": 0,
+      "x_id": "c20-14",
+      "x_tokens": 2,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.1687357187271118,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [
+        "serviette"
+      ],
+      "ambiguity": "Low; it refers to an item used during meals.",
+      "audit": {
+        "id": "c20-14-y-09",
+        "missing_aliases": [],
+        "reason": "“Napkin” is a very familiar noun, and the definition is clear and accurate. The listed “serviette” is an appropriate alternate name; the concept is distinct from X.",
+        "verdict": "pass"
+      },
+      "category": "食器",
+      "clarity": "Clear and specific.",
+      "concreteness": "A tangible household item.",
+      "definition": "A napkin is a piece of cloth or paper used to wipe the hands and mouth while eating.",
+      "dxy": 0.49323976039886475,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Very familiar.",
+      "generation_rank": 9,
+      "id": "c20-14-y-09",
+      "name": "napkin",
+      "pair_id": "c20-14-09",
+      "pos": "noun",
+      "rank": 15,
+      "token_diff": 0,
+      "x_id": "c20-14",
+      "x_tokens": 2,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.35676023960113523,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [
+        "table centerpiece"
+      ],
+      "ambiguity": "Low; it commonly refers to table decoration.",
+      "audit": {
+        "id": "c20-14-y-10",
+        "missing_aliases": [],
+        "reason": "“Centerpiece” is a familiar noun, and the definition is clear and accurate. It is distinct from X and has no direct synonym, alias, or hypernym or hyponym relation to it.",
+        "verdict": "pass"
+      },
+      "category": "食器",
+      "clarity": "Clear and specific.",
+      "concreteness": "A tangible decorative object.",
+      "definition": "A centerpiece is a decorative object placed in the middle of a table.",
+      "dxy": 0.5640606880187988,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Familiar.",
+      "generation_rank": 10,
+      "id": "c20-14-y-10",
+      "name": "centerpiece",
+      "pair_id": "c20-14-10",
+      "pos": "noun",
+      "rank": 10,
+      "token_diff": 0,
+      "x_id": "c20-14",
+      "x_tokens": 2,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.28593931198120115,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [
+        "dinner table"
+      ],
+      "ambiguity": "Low; it refers to a table intended for meals.",
+      "audit": {
+        "id": "c20-14-y-11",
+        "missing_aliases": [
+          "dinner table"
+        ],
+        "reason": "“Dining table” is a very familiar noun, and the definition is clear and accurate. It is distinct from X and has no direct synonym, alias, or hypernym or hyponym relation to it.",
+        "verdict": "pass"
+      },
+      "category": "食器",
+      "clarity": "Clear and specific.",
+      "concreteness": "A tangible piece of furniture.",
+      "definition": "A dining table is a table used for eating meals.",
+      "dxy": 0.5321863889694214,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Very familiar.",
+      "generation_rank": 11,
+      "id": "c20-14-y-11",
+      "name": "dining table",
+      "pair_id": "c20-14-11",
+      "pos": "noun",
+      "rank": 12,
+      "token_diff": 1,
+      "x_id": "c20-14",
+      "x_tokens": 2,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.3178136110305786,
+      "y_tokens": 3
+    },
+    {
+      "aliases": [
+        "buffet meal"
+      ],
+      "ambiguity": "Moderate; the word also names a piece of furniture.",
+      "audit": {
+        "id": "c20-14-y-12",
+        "missing_aliases": [],
+        "reason": "“Buffet” is a familiar noun. The definition accurately describes the meal sense, and the stated ambiguity about the furniture sense is appropriate. It is distinct from X.",
+        "verdict": "pass"
+      },
+      "category": "食器",
+      "clarity": "Clear with a minor alternate sense.",
+      "concreteness": "A meal or dining arrangement.",
+      "definition": "A buffet is a meal at which guests serve themselves from a selection of dishes.",
+      "dxy": 0.4010484218597412,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Familiar.",
+      "generation_rank": 12,
+      "id": "c20-14-y-12",
+      "name": "buffet",
+      "pair_id": "c20-14-12",
+      "pos": "noun",
+      "rank": 17,
+      "token_diff": 0,
+      "x_id": "c20-14",
+      "x_tokens": 2,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.44895157814025877,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [
+        "roasted chicken"
+      ],
+      "ambiguity": "Low; it refers to a prepared food.",
+      "audit": {
+        "id": "c20-14-y-13",
+        "missing_aliases": [
+          "roasted chicken"
+        ],
+        "reason": "“Roast chicken” is a very familiar noun phrase, and the definition is clear and accurate. It is distinct from X and has no direct synonym, alias, or hypernym or hyponym relation to it.",
+        "verdict": "pass"
+      },
+      "category": "食器",
+      "clarity": "Clear and specific.",
+      "concreteness": "A tangible prepared dish.",
+      "definition": "Roast chicken is chicken cooked in an oven until browned and tender.",
+      "dxy": 0.7211859226226807,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": true,
+      "familiarity": "Very familiar.",
+      "generation_rank": 13,
+      "id": "c20-14-y-13",
+      "name": "roast chicken",
+      "pair_id": "c20-14-13",
+      "pos": "noun",
+      "rank": 3,
+      "token_diff": 1,
+      "x_id": "c20-14",
+      "x_tokens": 2,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.1288140773773193,
+      "y_tokens": 3
+    },
+    {
+      "aliases": [
+        "picnic hamper"
+      ],
+      "ambiguity": "Low; it refers to a container for picnic supplies.",
+      "audit": {
+        "id": "c20-14-y-14",
+        "missing_aliases": [
+          "picnic hamper"
+        ],
+        "reason": "“Picnic basket” is a familiar noun phrase, and the definition is clear and accurate. It is distinct from X and has no direct synonym, alias, or hypernym or hyponym relation to it.",
+        "verdict": "pass"
+      },
+      "category": "食器",
+      "clarity": "Clear and specific.",
+      "concreteness": "A tangible household object.",
+      "definition": "A picnic basket is a container used to carry food and supplies for an outdoor meal.",
+      "dxy": 0.5732448697090149,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Familiar.",
+      "generation_rank": 14,
+      "id": "c20-14-y-14",
+      "name": "picnic basket",
+      "pair_id": "c20-14-14",
+      "pos": "noun",
+      "rank": 9,
+      "token_diff": 1,
+      "x_id": "c20-14",
+      "x_tokens": 2,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.2767551302909851,
+      "y_tokens": 3
+    },
+    {
+      "aliases": [
+        "fridge"
+      ],
+      "ambiguity": "Low; it refers to a common kitchen appliance.",
+      "audit": {
+        "id": "c20-14-y-15",
+        "missing_aliases": [],
+        "reason": "“Refrigerator” is a very familiar noun, and the definition is clear and accurate. The listed “fridge” is an appropriate alternate name; the concept is distinct from X.",
+        "verdict": "pass"
+      },
+      "category": "食器",
+      "clarity": "Clear and specific.",
+      "concreteness": "A tangible household appliance.",
+      "definition": "A refrigerator is an electrically powered appliance that keeps food cold.",
+      "dxy": 0.6280200481414795,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Very familiar.",
+      "generation_rank": 15,
+      "id": "c20-14-y-15",
+      "name": "refrigerator",
+      "pair_id": "c20-14-15",
+      "pos": "noun",
+      "rank": 6,
+      "token_diff": 1,
+      "x_id": "c20-14",
+      "x_tokens": 2,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.22197995185852049,
+      "y_tokens": 3
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Low; the cooking-appliance meaning is familiar.",
+      "audit": {
+        "id": "c20-14-y-16",
+        "missing_aliases": [],
+        "reason": "“Oven” is a very familiar noun, and the definition is clear and accurate. It is distinct from X and has no direct synonym, alias, or hypernym or hyponym relation to it.",
+        "verdict": "pass"
+      },
+      "category": "食器",
+      "clarity": "Clear and specific.",
+      "concreteness": "A tangible household appliance.",
+      "definition": "An oven is an enclosed appliance used for heating or cooking food.",
+      "dxy": 0.6090826392173767,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Very familiar.",
+      "generation_rank": 16,
+      "id": "c20-14-y-16",
+      "name": "oven",
+      "pair_id": "c20-14-16",
+      "pos": "noun",
+      "rank": 7,
+      "token_diff": 1,
+      "x_id": "c20-14",
+      "x_tokens": 2,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.24091736078262327,
+      "y_tokens": 1
+    },
+    {
+      "aliases": [
+        "dining establishment",
+        "eatery"
+      ],
+      "ambiguity": "Low; it refers to a place where people eat.",
+      "audit": {
+        "id": "c20-14-y-17",
+        "missing_aliases": [
+          "eatery"
+        ],
+        "reason": "“Restaurant” is a very familiar noun, and the definition is clear and accurate. It is distinct from X and has no direct synonym, alias, or hypernym or hyponym relation to it.",
+        "verdict": "pass"
+      },
+      "category": "食器",
+      "clarity": "Clear and specific.",
+      "concreteness": "A tangible public place.",
+      "definition": "A restaurant is a business where meals are prepared and served to customers.",
+      "dxy": 0.5444023609161377,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Very familiar.",
+      "generation_rank": 17,
+      "id": "c20-14-y-17",
+      "name": "restaurant",
+      "pair_id": "c20-14-17",
+      "pos": "noun",
+      "rank": 11,
+      "token_diff": 1,
+      "x_id": "c20-14",
+      "x_tokens": 2,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.3055976390838623,
+      "y_tokens": 1
+    },
+    {
+      "aliases": [
+        "ceramic material"
+      ],
+      "ambiguity": "Moderate; it can refer to a material or a ceramic object.",
+      "audit": {
+        "id": "c20-14-y-18",
+        "missing_aliases": [],
+        "reason": "“Ceramic” is a familiar noun, and the definition accurately describes the material sense. Its possible use for a ceramic object makes the noted ambiguity reasonable; it is distinct from X.",
+        "verdict": "pass"
+      },
+      "category": "食器",
+      "clarity": "Clear with a common alternate use.",
+      "concreteness": "A tangible material.",
+      "definition": "Ceramic is a hard material made by shaping and firing clay or similar substances.",
+      "dxy": 0.7245906591415405,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": true,
+      "familiarity": "Familiar.",
+      "generation_rank": 18,
+      "id": "c20-14-y-18",
+      "name": "ceramic",
+      "pair_id": "c20-14-18",
+      "pos": "noun",
+      "rank": 2,
+      "token_diff": 0,
+      "x_id": "c20-14",
+      "x_tokens": 2,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.12540934085845945,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Low; it refers to cooking instructions.",
+      "audit": {
+        "id": "c20-14-y-19",
+        "missing_aliases": [],
+        "reason": "“Recipe” is a very familiar noun, and the definition is clear and accurate. It is distinct from X and has no direct synonym, alias, or hypernym or hyponym relation to it.",
+        "verdict": "pass"
+      },
+      "category": "食器",
+      "clarity": "Clear and specific.",
+      "concreteness": "An abstract set of instructions.",
+      "definition": "A recipe is a set of instructions for preparing a particular food or drink.",
+      "dxy": 0.7648708820343018,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": true,
+      "familiarity": "Very familiar.",
+      "generation_rank": 19,
+      "id": "c20-14-y-19",
+      "name": "recipe",
+      "pair_id": "c20-14-19",
+      "pos": "noun",
+      "rank": 1,
+      "token_diff": 1,
+      "x_id": "c20-14",
+      "x_tokens": 2,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.08512911796569822,
+      "y_tokens": 1
+    },
+    {
+      "aliases": [
+        "birthday celebration"
+      ],
+      "ambiguity": "Low; it refers to a celebration.",
+      "audit": {
+        "id": "c20-14-y-20",
+        "missing_aliases": [],
+        "reason": "“Birthday party” is a very familiar noun phrase, and the definition is clear and accurate. The listed “birthday celebration” is an appropriate alternate name; the concept is distinct from X.",
+        "verdict": "pass"
+      },
+      "category": "食器",
+      "clarity": "Clear and specific.",
+      "concreteness": "A social event.",
+      "definition": "A birthday party is a social gathering held to celebrate someone's birthday.",
+      "dxy": 0.716593861579895,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": true,
+      "familiarity": "Very familiar.",
+      "generation_rank": 20,
+      "id": "c20-14-y-20",
+      "name": "birthday party",
+      "pair_id": "c20-14-20",
+      "pos": "noun",
+      "rank": 4,
+      "token_diff": 0,
+      "x_id": "c20-14",
+      "x_tokens": 2,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.13340613842010496,
+      "y_tokens": 2
+    }
+  ]
+}

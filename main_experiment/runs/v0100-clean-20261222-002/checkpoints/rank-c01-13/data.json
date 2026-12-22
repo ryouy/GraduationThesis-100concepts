@@ -1,0 +1,730 @@
+{
+  "models": {
+    "api": {
+      "model": "gpt-6-luna",
+      "reasoning_effort": "medium",
+      "temperature": null
+    },
+    "embedding": {
+      "id": "sentence-transformers/all-mpnet-base-v2",
+      "revision": "e8c3b32edf5434bc2275fc9bab85f82640a19130"
+    },
+    "models": {
+      "0.5B": {
+        "hidden_size": 896,
+        "id": "Qwen/Qwen2.5-0.5B-Instruct",
+        "layers": 24,
+        "revision": "7ae557604adf67be50417f59c2c2f167def9a775"
+      },
+      "1.5B": {
+        "id": "Qwen/Qwen2.5-1.5B-Instruct",
+        "revision": null
+      },
+      "3B": {
+        "id": "Qwen/Qwen2.5-3B-Instruct",
+        "revision": null
+      },
+      "7B": {
+        "id": "Qwen/Qwen2.5-7B-Instruct",
+        "revision": null
+      }
+    },
+    "primary": "0.5B"
+  },
+  "source": "xreplace-v1",
+  "supplementary_x": true,
+  "x": {
+    "aliases": [
+      "chopper",
+      "heli"
+    ],
+    "ambiguity": "Low; a distinct kind of aircraft.",
+    "audit": {
+      "id": "c01-13",
+      "missing_aliases": [
+        "heli"
+      ],
+      "reason": "The definition is clear, familiar, and accurate as a general description; “chopper” is a familiar informal alternate name. The part of speech is noun. X is null, so a relation-to-X check is not applicable.",
+      "verdict": "pass"
+    },
+    "category": "乗り物",
+    "clarity": "Distinctive shape and function make it clear.",
+    "concreteness": "High; a tangible vehicle.",
+    "definition": "A helicopter is an aircraft with rotating blades that allow it to take off and land vertically.",
+    "excluded_reasons": [],
+    "familiarity": "Commonly recognized.",
+    "generation_rank": 3,
+    "id": "c01-13",
+    "name": "helicopter",
+    "pos": "noun"
+  },
+  "y_candidates": [
+    {
+      "aliases": [
+        "aeroplane",
+        "plane"
+      ],
+      "ambiguity": "Low; a familiar type of aircraft.",
+      "audit": {
+        "id": "c01-13-y-01",
+        "missing_aliases": [],
+        "reason": "The definition is clear, familiar, and accurate for a powered fixed-wing aircraft. The part of speech is noun; it is neither a synonym, alias, nor direct hypernym or hyponym of helicopter.",
+        "verdict": "pass"
+      },
+      "category": "乗り物",
+      "clarity": "Its fixed wings distinguish it from other aircraft.",
+      "concreteness": "High; a tangible vehicle.",
+      "definition": "An airplane is an aircraft with fixed wings that is propelled through the air by an engine.",
+      "dxy": 0.45958101749420166,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Very commonly recognized.",
+      "generation_rank": 1,
+      "id": "c01-13-y-01",
+      "name": "airplane",
+      "pair_id": "c01-13-01",
+      "pos": "noun",
+      "rank": 19,
+      "token_diff": 0,
+      "x_id": "c01-13",
+      "x_tokens": 2,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.3904189825057983,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [
+        "sailplane"
+      ],
+      "ambiguity": "Low; a recognizable kind of aircraft.",
+      "audit": {
+        "id": "c01-13-y-02",
+        "missing_aliases": [],
+        "reason": "The definition is clear and accurate for an unpowered aircraft. The part of speech is noun; it is neither a synonym, alias, nor direct hypernym or hyponym of helicopter.",
+        "verdict": "pass"
+      },
+      "category": "乗り物",
+      "clarity": "Its unpowered flight gives it a clear function.",
+      "concreteness": "High; a tangible vehicle.",
+      "definition": "A glider is an aircraft designed to fly without an engine.",
+      "dxy": 0.5326555967330933,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Commonly recognized.",
+      "generation_rank": 2,
+      "id": "c01-13-y-02",
+      "name": "glider",
+      "pair_id": "c01-13-02",
+      "pos": "noun",
+      "rank": 17,
+      "token_diff": 0,
+      "x_id": "c01-13",
+      "x_tokens": 2,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.3173444032669067,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [
+        "blimp",
+        "dirigible"
+      ],
+      "ambiguity": "Low; a distinct kind of aircraft.",
+      "audit": {
+        "id": "c01-13-y-03",
+        "missing_aliases": [
+          "blimp"
+        ],
+        "reason": "The definition is clear and broadly accurate for a powered lighter-than-air aircraft. The part of speech is noun; it is neither a synonym, alias, nor direct hypernym or hyponym of helicopter.",
+        "verdict": "pass"
+      },
+      "category": "乗り物",
+      "clarity": "Its large buoyant body makes it distinctive.",
+      "concreteness": "High; a tangible vehicle.",
+      "definition": "An airship is a powered aircraft that is lighter than air.",
+      "dxy": 0.5479395389556885,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Generally recognized.",
+      "generation_rank": 3,
+      "id": "c01-13-y-03",
+      "name": "airship",
+      "pair_id": "c01-13-03",
+      "pos": "noun",
+      "rank": 15,
+      "token_diff": 0,
+      "x_id": "c01-13",
+      "x_tokens": 2,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.3020604610443115,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [
+        "balloon"
+      ],
+      "ambiguity": "Low; a familiar lighter-than-air craft.",
+      "audit": {
+        "id": "c01-13-y-04",
+        "missing_aliases": [],
+        "reason": "The definition clearly and accurately describes a hot-air balloon. The part of speech is noun; it is neither a synonym, alias, nor direct hypernym or hyponym of helicopter.",
+        "verdict": "pass"
+      },
+      "category": "乗り物",
+      "clarity": "Its inflated envelope and burner are distinctive.",
+      "concreteness": "High; a tangible vehicle.",
+      "definition": "A hot-air balloon is an aircraft that rises when heated air inside its envelope provides lift.",
+      "dxy": 0.6001498699188232,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Commonly recognized.",
+      "generation_rank": 4,
+      "id": "c01-13-y-04",
+      "name": "hot-air balloon",
+      "pair_id": "c01-13-04",
+      "pos": "noun",
+      "rank": 12,
+      "token_diff": 1,
+      "x_id": "c01-13",
+      "x_tokens": 2,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.24985013008117674,
+      "y_tokens": 3
+    },
+    {
+      "aliases": [
+        "UAV",
+        "unmanned aerial vehicle",
+        "unmanned aircraft"
+      ],
+      "ambiguity": "Medium; the word can refer to different unmanned devices.",
+      "audit": {
+        "id": "c01-13-y-05",
+        "missing_aliases": [
+          "UAV",
+          "unmanned aircraft"
+        ],
+        "reason": "The definition is clear and broadly accurate, though “drone” can also refer to non-vehicle devices. The part of speech is noun; it is neither a synonym, alias, nor direct hypernym or hyponym of helicopter.",
+        "verdict": "pass"
+      },
+      "category": "乗り物",
+      "clarity": "Its operation without an onboard pilot is defining.",
+      "concreteness": "High; a tangible machine.",
+      "definition": "A drone is an aircraft or other vehicle operated without a person aboard.",
+      "dxy": 0.44197922945022583,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Very commonly recognized.",
+      "generation_rank": 5,
+      "id": "c01-13-y-05",
+      "name": "drone",
+      "pair_id": "c01-13-05",
+      "pos": "noun",
+      "rank": 20,
+      "token_diff": 0,
+      "x_id": "c01-13",
+      "x_tokens": 2,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.40802077054977415,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [
+        "chute"
+      ],
+      "ambiguity": "Low; a familiar aerial device.",
+      "audit": {
+        "id": "c01-13-y-06",
+        "missing_aliases": [],
+        "reason": "The definition is clear and accurate for the familiar device, though parachutes can slow the descent of objects as well as people. The part of speech is noun; it is neither a synonym, alias, nor direct hypernym or hyponym of helicopter.",
+        "verdict": "pass"
+      },
+      "category": "乗り物",
+      "clarity": "Its canopy and descent-slowing function are distinctive.",
+      "concreteness": "High; a tangible object.",
+      "definition": "A parachute is a fabric device that slows a person's descent through the air.",
+      "dxy": 0.6256216168403625,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Commonly recognized.",
+      "generation_rank": 6,
+      "id": "c01-13-y-06",
+      "name": "parachute",
+      "pair_id": "c01-13-06",
+      "pos": "noun",
+      "rank": 10,
+      "token_diff": 1,
+      "x_id": "c01-13",
+      "x_tokens": 2,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.22437838315963743,
+      "y_tokens": 3
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Medium; it can mean a vehicle or its engine.",
+      "audit": {
+        "id": "c01-13-y-07",
+        "missing_aliases": [],
+        "reason": "The definition is clear and accurate for a rocket vehicle or engine. The part of speech is noun; it is neither a synonym, alias, nor direct hypernym or hyponym of helicopter.",
+        "verdict": "pass"
+      },
+      "category": "乗り物",
+      "clarity": "Its propulsion by expelled gas is distinctive.",
+      "concreteness": "High; a tangible machine.",
+      "definition": "A rocket is a vehicle or engine that moves by expelling gas at high speed.",
+      "dxy": 0.6511841416358948,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Very commonly recognized.",
+      "generation_rank": 7,
+      "id": "c01-13-y-07",
+      "name": "rocket",
+      "pair_id": "c01-13-07",
+      "pos": "noun",
+      "rank": 9,
+      "token_diff": 1,
+      "x_id": "c01-13",
+      "x_tokens": 2,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.1988158583641052,
+      "y_tokens": 1
+    },
+    {
+      "aliases": [
+        "space vehicle",
+        "spaceship"
+      ],
+      "ambiguity": "Low; a vehicle made for space travel.",
+      "audit": {
+        "id": "c01-13-y-08",
+        "missing_aliases": [
+          "space vehicle"
+        ],
+        "reason": "The definition is clear, familiar, and accurate. The part of speech is noun; it is neither a synonym, alias, nor direct hypernym or hyponym of helicopter.",
+        "verdict": "pass"
+      },
+      "category": "乗り物",
+      "clarity": "Its use beyond the atmosphere defines it.",
+      "concreteness": "High; a tangible vehicle.",
+      "definition": "A spacecraft is a vehicle designed to travel beyond Earth's atmosphere.",
+      "dxy": 0.7465142607688904,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": true,
+      "familiarity": "Commonly recognized.",
+      "generation_rank": 8,
+      "id": "c01-13-y-08",
+      "name": "spacecraft",
+      "pair_id": "c01-13-08",
+      "pos": "noun",
+      "rank": 3,
+      "token_diff": 0,
+      "x_id": "c01-13",
+      "x_tokens": 2,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.1034857392311096,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [
+        "sailing boat"
+      ],
+      "ambiguity": "Low; a familiar watercraft.",
+      "audit": {
+        "id": "c01-13-y-09",
+        "missing_aliases": [],
+        "reason": "The definition is clear and accurate for a sailboat. The part of speech is noun; it is neither a synonym, alias, nor direct hypernym or hyponym of helicopter.",
+        "verdict": "pass"
+      },
+      "category": "乗り物",
+      "clarity": "Its sails provide a clear distinguishing feature.",
+      "concreteness": "High; a tangible vehicle.",
+      "definition": "A sailboat is a boat propelled chiefly by wind acting on its sails.",
+      "dxy": 0.7006960511207581,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": true,
+      "familiarity": "Commonly recognized.",
+      "generation_rank": 9,
+      "id": "c01-13-y-09",
+      "name": "sailboat",
+      "pair_id": "c01-13-09",
+      "pos": "noun",
+      "rank": 5,
+      "token_diff": 1,
+      "x_id": "c01-13",
+      "x_tokens": 2,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.14930394887924192,
+      "y_tokens": 3
+    },
+    {
+      "aliases": [
+        "sub"
+      ],
+      "ambiguity": "Low; a distinct kind of vessel.",
+      "audit": {
+        "id": "c01-13-y-10",
+        "missing_aliases": [],
+        "reason": "The definition is clear, familiar, and accurate. The part of speech is noun; it is neither a synonym, alias, nor direct hypernym or hyponym of helicopter.",
+        "verdict": "pass"
+      },
+      "category": "乗り物",
+      "clarity": "Its ability to operate underwater is distinctive.",
+      "concreteness": "High; a tangible vehicle.",
+      "definition": "A submarine is a vessel designed to travel underwater.",
+      "dxy": 0.6994739174842834,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Very commonly recognized.",
+      "generation_rank": 10,
+      "id": "c01-13-y-10",
+      "name": "submarine",
+      "pair_id": "c01-13-10",
+      "pos": "noun",
+      "rank": 6,
+      "token_diff": 0,
+      "x_id": "c01-13",
+      "x_tokens": 2,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.15052608251571653,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Low; a familiar land vehicle.",
+      "audit": {
+        "id": "c01-13-y-11",
+        "missing_aliases": [],
+        "reason": "The definition is clear, familiar, and accurate for a train. The part of speech is noun; it is neither a synonym, alias, nor direct hypernym or hyponym of helicopter.",
+        "verdict": "pass"
+      },
+      "category": "乗り物",
+      "clarity": "Its linked cars and tracks make it easy to identify.",
+      "concreteness": "High; a tangible vehicle.",
+      "definition": "A train is a series of connected rail vehicles pulled or driven along a track.",
+      "dxy": 0.783372163772583,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": true,
+      "familiarity": "Very commonly recognized.",
+      "generation_rank": 11,
+      "id": "c01-13-y-11",
+      "name": "train",
+      "pair_id": "c01-13-11",
+      "pos": "noun",
+      "rank": 2,
+      "token_diff": 1,
+      "x_id": "c01-13",
+      "x_tokens": 2,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.06662783622741697,
+      "y_tokens": 1
+    },
+    {
+      "aliases": [
+        "coach",
+        "omnibus"
+      ],
+      "ambiguity": "Low; a familiar passenger vehicle.",
+      "audit": {
+        "id": "c01-13-y-12",
+        "missing_aliases": [
+          "omnibus"
+        ],
+        "reason": "The definition is clear and accurate for a bus. The part of speech is noun; it is neither a synonym, alias, nor direct hypernym or hyponym of helicopter.",
+        "verdict": "pass"
+      },
+      "category": "乗り物",
+      "clarity": "Its size and passenger-carrying purpose are clear.",
+      "concreteness": "High; a tangible vehicle.",
+      "definition": "A bus is a road vehicle designed to carry many passengers.",
+      "dxy": 0.8288572430610657,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": true,
+      "familiarity": "Very commonly recognized.",
+      "generation_rank": 12,
+      "id": "c01-13-y-12",
+      "name": "bus",
+      "pair_id": "c01-13-12",
+      "pos": "noun",
+      "rank": 1,
+      "token_diff": 1,
+      "x_id": "c01-13",
+      "x_tokens": 2,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.021142756938934304,
+      "y_tokens": 1
+    },
+    {
+      "aliases": [
+        "automobile"
+      ],
+      "ambiguity": "Low; a familiar road vehicle.",
+      "audit": {
+        "id": "c01-13-y-13",
+        "missing_aliases": [],
+        "reason": "The definition is clear and accurate for the usual passenger car. The part of speech is noun; it is neither a synonym, alias, nor direct hypernym or hyponym of helicopter.",
+        "verdict": "pass"
+      },
+      "category": "乗り物",
+      "clarity": "Its common form and use are easy to identify.",
+      "concreteness": "High; a tangible vehicle.",
+      "definition": "A car is a road vehicle, usually with four wheels, designed to carry a small number of people.",
+      "dxy": 0.6817126274108887,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Very commonly recognized.",
+      "generation_rank": 13,
+      "id": "c01-13-y-13",
+      "name": "car",
+      "pair_id": "c01-13-13",
+      "pos": "noun",
+      "rank": 7,
+      "token_diff": 1,
+      "x_id": "c01-13",
+      "x_tokens": 2,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.1682873725891113,
+      "y_tokens": 1
+    },
+    {
+      "aliases": [
+        "motorbike"
+      ],
+      "ambiguity": "Low; a familiar motor vehicle.",
+      "audit": {
+        "id": "c01-13-y-14",
+        "missing_aliases": [],
+        "reason": "The definition is clear, familiar, and accurate. The part of speech is noun; it is neither a synonym, alias, nor direct hypernym or hyponym of helicopter.",
+        "verdict": "pass"
+      },
+      "category": "乗り物",
+      "clarity": "Its two wheels and engine distinguish it clearly.",
+      "concreteness": "High; a tangible vehicle.",
+      "definition": "A motorcycle is a two-wheeled road vehicle powered by an engine.",
+      "dxy": 0.5998790264129639,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Very commonly recognized.",
+      "generation_rank": 14,
+      "id": "c01-13-y-14",
+      "name": "motorcycle",
+      "pair_id": "c01-13-14",
+      "pos": "noun",
+      "rank": 13,
+      "token_diff": 0,
+      "x_id": "c01-13",
+      "x_tokens": 2,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.2501209735870361,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [
+        "bike"
+      ],
+      "ambiguity": "Medium; “bike” can also mean a motorcycle.",
+      "audit": {
+        "id": "c01-13-y-15",
+        "missing_aliases": [],
+        "reason": "The definition is clear, familiar, and accurate. The part of speech is noun; it is neither a synonym, alias, nor direct hypernym or hyponym of helicopter.",
+        "verdict": "pass"
+      },
+      "category": "乗り物",
+      "clarity": "Its pedals and two wheels make it distinctive.",
+      "concreteness": "High; a tangible vehicle.",
+      "definition": "A bicycle is a two-wheeled vehicle propelled by pedals.",
+      "dxy": 0.7277257442474365,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": true,
+      "familiarity": "Very commonly recognized.",
+      "generation_rank": 15,
+      "id": "c01-13-y-15",
+      "name": "bicycle",
+      "pair_id": "c01-13-15",
+      "pos": "noun",
+      "rank": 4,
+      "token_diff": 0,
+      "x_id": "c01-13",
+      "x_tokens": 2,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.12227425575256345,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Low; a recognizable work vehicle.",
+      "audit": {
+        "id": "c01-13-y-16",
+        "missing_aliases": [],
+        "reason": "The definition is clear and accurate for a tractor. The part of speech is noun; it is neither a synonym, alias, nor direct hypernym or hyponym of helicopter.",
+        "verdict": "pass"
+      },
+      "category": "乗り物",
+      "clarity": "Its agricultural work and pulling power are clear.",
+      "concreteness": "High; a tangible vehicle.",
+      "definition": "A tractor is a powerful motor vehicle used mainly to pull farm equipment.",
+      "dxy": 0.615918755531311,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Commonly recognized.",
+      "generation_rank": 16,
+      "id": "c01-13-y-16",
+      "name": "tractor",
+      "pair_id": "c01-13-16",
+      "pos": "noun",
+      "rank": 11,
+      "token_diff": 1,
+      "x_id": "c01-13",
+      "x_tokens": 2,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.23408124446868894,
+      "y_tokens": 1
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Medium; the word also names a bird.",
+      "audit": {
+        "id": "c01-13-y-17",
+        "missing_aliases": [],
+        "reason": "The definition clearly describes the lifting machine despite the word’s other common meaning. The part of speech is noun; it is neither a synonym, alias, nor direct hypernym or hyponym of helicopter.",
+        "verdict": "pass"
+      },
+      "category": "乗り物",
+      "clarity": "Its lifting arm and heavy-load function are distinctive.",
+      "concreteness": "High; a tangible machine.",
+      "definition": "A crane is a machine with a long arm used to lift and move heavy loads.",
+      "dxy": 0.579949140548706,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Commonly recognized.",
+      "generation_rank": 17,
+      "id": "c01-13-y-17",
+      "name": "crane",
+      "pair_id": "c01-13-17",
+      "pos": "noun",
+      "rank": 14,
+      "token_diff": 0,
+      "x_id": "c01-13",
+      "x_tokens": 2,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.2700508594512939,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [
+        "lift"
+      ],
+      "ambiguity": "Medium; “lift” has several meanings.",
+      "audit": {
+        "id": "c01-13-y-18",
+        "missing_aliases": [],
+        "reason": "The definition is clear, familiar, and accurate. The part of speech is noun; it is neither a synonym, alias, nor direct hypernym or hyponym of helicopter.",
+        "verdict": "pass"
+      },
+      "category": "乗り物",
+      "clarity": "Its vertical movement between floors defines it.",
+      "concreteness": "High; a tangible machine.",
+      "definition": "An elevator is a platform or compartment that moves people or goods between floors.",
+      "dxy": 0.6522587537765503,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Very commonly recognized.",
+      "generation_rank": 18,
+      "id": "c01-13-y-18",
+      "name": "elevator",
+      "pair_id": "c01-13-18",
+      "pos": "noun",
+      "rank": 8,
+      "token_diff": 0,
+      "x_id": "c01-13",
+      "x_tokens": 2,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.19774124622344968,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [
+        "wind generator"
+      ],
+      "ambiguity": "Low; a recognizable energy-producing machine.",
+      "audit": {
+        "id": "c01-13-y-19",
+        "missing_aliases": [
+          "wind generator"
+        ],
+        "reason": "The definition is clear and accurate. The part of speech is noun; it is neither a synonym, alias, nor direct hypernym or hyponym of helicopter.",
+        "verdict": "pass"
+      },
+      "category": "乗り物",
+      "clarity": "Its blades and electricity-generating purpose are clear.",
+      "concreteness": "High; a tangible structure.",
+      "definition": "A wind turbine is a machine that converts wind energy into electricity.",
+      "dxy": 0.5463410019874573,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Commonly recognized.",
+      "generation_rank": 19,
+      "id": "c01-13-y-19",
+      "name": "wind turbine",
+      "pair_id": "c01-13-19",
+      "pos": "noun",
+      "rank": 16,
+      "token_diff": 0,
+      "x_id": "c01-13",
+      "x_tokens": 2,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.3036589980125427,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Low; a familiar household device.",
+      "audit": {
+        "id": "c01-13-y-20",
+        "missing_aliases": [],
+        "reason": "The definition is clear, familiar, and accurate. The part of speech is noun; it is neither a synonym, alias, nor direct hypernym or hyponym of helicopter.",
+        "verdict": "pass"
+      },
+      "category": "乗り物",
+      "clarity": "Its overhead mounting and rotating blades are distinctive.",
+      "concreteness": "High; a tangible appliance.",
+      "definition": "A ceiling fan is a powered device mounted overhead that circulates air with rotating blades.",
+      "dxy": 0.5144548416137695,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Very commonly recognized.",
+      "generation_rank": 20,
+      "id": "c01-13-y-20",
+      "name": "ceiling fan",
+      "pair_id": "c01-13-20",
+      "pos": "noun",
+      "rank": 18,
+      "token_diff": 1,
+      "x_id": "c01-13",
+      "x_tokens": 2,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.33554515838623045,
+      "y_tokens": 3
+    }
+  ]
+}
