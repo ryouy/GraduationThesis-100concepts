@@ -71930,6 +71930,20 @@
       "step_id": "01_concept_candidates",
       "units": 1
     },
+    "rank-c18-31": {
+      "artifacts": [
+        {
+          "bytes": 25806,
+          "git_blob_sha": "5e4e91314985cfc749779e87371b1341402fb923",
+          "kind": "git",
+          "path": "main_experiment/runs/v0100-clean-20261222-002/checkpoints/rank-c18-31/data.json",
+          "sha256": "55292a4a884f20033ff3b6216fe17c08bd3f5b62524e472539f3024b57588787"
+        }
+      ],
+      "saved_at": "2026-12-22T14:24:20.302654+00:00",
+      "step_id": "01_concept_candidates",
+      "units": 1
+    },
     "rank-c19-01": {
       "artifacts": [
         {
@@ -74174,6 +74188,20 @@
         }
       ],
       "saved_at": "2026-12-22T14:21:27.945538+00:00",
+      "step_id": "01_concept_candidates",
+      "units": 0
+    },
+    "xreplace-yaudit-c18-31": {
+      "artifacts": [
+        {
+          "bytes": 6174,
+          "git_blob_sha": "4069fa0aec7fde6a20834196b7e5323eb3cf83de",
+          "kind": "git",
+          "path": "main_experiment/runs/v0100-clean-20261222-002/checkpoints/xreplace-yaudit-c18-31/data.json",
+          "sha256": "de237024ecbefee327da1a1dc753d8c26dc13220054578440c7bac5cf7ff0804"
+        }
+      ],
+      "saved_at": "2026-12-22T14:24:17.868669+00:00",
       "step_id": "01_concept_candidates",
       "units": 0
     },
@@ -84745,18 +84773,18 @@
       "bootstrap_until_epoch": 0.0,
       "limit": 500,
       "normal_limit": 450,
-      "normal_remaining": 142,
-      "remaining": 192,
+      "normal_remaining": 127,
+      "remaining": 177,
       "server_blocked_until_epoch": 0.0,
-      "used_last_hour": 308
+      "used_last_hour": 323
     },
     "local_storage": {
-      "api_commits": 16,
-      "native_git_fetches": 71,
+      "api_commits": 17,
+      "native_git_fetches": 73,
       "native_git_pushes": 10,
-      "pending_files": 5,
+      "pending_files": 2,
       "rest_calls": 0,
-      "synced_batches": 26
+      "synced_batches": 27
     }
   },
   "mode": "main",
@@ -84898,5 +84926,5 @@
   "transport_policy": {
     "01_concept_candidates": "standard"
   },
-  "updated_at": "2026-12-22T14:24:09.703884+00:00"
+  "updated_at": "2026-12-22T14:24:20.303945+00:00"
 }
