@@ -1,0 +1,751 @@
+{
+  "models": {
+    "api": {
+      "model": "gpt-6-luna",
+      "reasoning_effort": "medium",
+      "temperature": null
+    },
+    "embedding": {
+      "id": "sentence-transformers/all-mpnet-base-v2",
+      "revision": "e8c3b32edf5434bc2275fc9bab85f82640a19130"
+    },
+    "models": {
+      "0.5B": {
+        "hidden_size": 896,
+        "id": "Qwen/Qwen2.5-0.5B-Instruct",
+        "layers": 24,
+        "revision": "7ae557604adf67be50417f59c2c2f167def9a775"
+      },
+      "1.5B": {
+        "id": "Qwen/Qwen2.5-1.5B-Instruct",
+        "revision": null
+      },
+      "3B": {
+        "id": "Qwen/Qwen2.5-3B-Instruct",
+        "revision": null
+      },
+      "7B": {
+        "id": "Qwen/Qwen2.5-7B-Instruct",
+        "revision": null
+      }
+    },
+    "primary": "0.5B"
+  },
+  "x": {
+    "aliases": [],
+    "ambiguity": "Low; usually refers to a seat with a back.",
+    "audit": {
+      "id": "c04-01",
+      "missing_aliases": [],
+      "reason": "The definition is understandable and broadly accurate, but omitting the usual back makes it overlap with a stool and leaves the distinction between the two unclear.",
+      "verdict": "uncertain"
+    },
+    "category": "家具",
+    "clarity": "Very clear and widely understood.",
+    "concreteness": "Highly concrete and easy to picture.",
+    "definition": "A chair is a piece of furniture designed for one person to sit on.",
+    "excluded_reasons": [
+      "concept_audit_uncertain"
+    ],
+    "familiarity": "Extremely familiar in everyday life.",
+    "generation_rank": 1,
+    "id": "c04-01",
+    "name": "chair",
+    "pos": "noun"
+  },
+  "y_candidates": [
+    {
+      "aliases": [],
+      "ambiguity": "Low; usually refers to a flat-topped piece of furniture.",
+      "audit": {
+        "id": "c04-01-y-01",
+        "missing_aliases": [],
+        "reason": "The definition is clear and broadly accurate for the familiar noun. Table is a different kind of furniture from chair, not a synonym, alias, or direct hypernym or hyponym.",
+        "verdict": "pass"
+      },
+      "category": "家具",
+      "clarity": "Very clear and widely understood.",
+      "concreteness": "Highly concrete and easy to picture.",
+      "definition": "A table is a piece of furniture with a flat top and one or more legs.",
+      "dxy": 0.4357445240020752,
+      "eligible": false,
+      "excluded_reasons": [
+        "X_ineligible"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "Extremely familiar in everyday life.",
+      "generation_rank": 1,
+      "id": "c04-01-y-01",
+      "name": "table",
+      "pair_id": "c04-01-01",
+      "pos": "noun",
+      "rank": null,
+      "token_diff": 0,
+      "x_id": "c04-01",
+      "x_tokens": 1,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.4142554759979248,
+      "y_tokens": 1
+    },
+    {
+      "aliases": [
+        "backless chair"
+      ],
+      "ambiguity": "Low; usually refers to a simple seat.",
+      "audit": {
+        "id": "c04-01-y-02",
+        "missing_aliases": [
+          "backless chair"
+        ],
+        "reason": "The definition is clear and accurate, but the broad definition of chair as a one-person seat leaves the stool–chair boundary unclear; a stool could be treated as a backless chair or as a distinct kind of seat.",
+        "verdict": "uncertain"
+      },
+      "category": "家具",
+      "clarity": "Clear and widely understood.",
+      "concreteness": "Highly concrete and easy to picture.",
+      "definition": "A stool is a seat without a back or arms.",
+      "dxy": 0.37826865911483765,
+      "eligible": false,
+      "excluded_reasons": [
+        "concept_audit_uncertain",
+        "X_ineligible"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "Very familiar in everyday life.",
+      "generation_rank": 2,
+      "id": "c04-01-y-02",
+      "name": "stool",
+      "pair_id": "c04-01-02",
+      "pos": "noun",
+      "rank": null,
+      "token_diff": 1,
+      "x_id": "c04-01",
+      "x_tokens": 1,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.47173134088516233,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Low; usually refers to a long shared seat.",
+      "audit": {
+        "id": "c04-01-y-03",
+        "missing_aliases": [],
+        "reason": "The definition is clear and broadly accurate for the familiar noun. A bench is distinct from chair and is not its synonym, alias, or direct hypernym or hyponym.",
+        "verdict": "pass"
+      },
+      "category": "家具",
+      "clarity": "Clear and widely understood.",
+      "concreteness": "Highly concrete and easy to picture.",
+      "definition": "A bench is a long seat designed for more than one person.",
+      "dxy": 0.43568742275238037,
+      "eligible": false,
+      "excluded_reasons": [
+        "X_ineligible"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "Very familiar in everyday life.",
+      "generation_rank": 3,
+      "id": "c04-01-y-03",
+      "name": "bench",
+      "pair_id": "c04-01-03",
+      "pos": "noun",
+      "rank": null,
+      "token_diff": 0,
+      "x_id": "c04-01",
+      "x_tokens": 1,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.4143125772476196,
+      "y_tokens": 1
+    },
+    {
+      "aliases": [
+        "couch"
+      ],
+      "ambiguity": "Low; usually refers to a cushioned living-room seat.",
+      "audit": {
+        "id": "c04-01-y-04",
+        "missing_aliases": [],
+        "reason": "The definition is clear and broadly accurate, and couch is already given as an alternate name. Sofa is not a synonym, alias, or direct hypernym or hyponym of chair.",
+        "verdict": "pass"
+      },
+      "category": "家具",
+      "clarity": "Very clear and widely understood.",
+      "concreteness": "Highly concrete and easy to picture.",
+      "definition": "A sofa is a long, upholstered seat designed for several people.",
+      "dxy": 0.351809561252594,
+      "eligible": false,
+      "excluded_reasons": [
+        "X_ineligible"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "Extremely familiar in everyday life.",
+      "generation_rank": 4,
+      "id": "c04-01-y-04",
+      "name": "sofa",
+      "pair_id": "c04-01-04",
+      "pos": "noun",
+      "rank": null,
+      "token_diff": 1,
+      "x_id": "c04-01",
+      "x_tokens": 1,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.498190438747406,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Low; usually refers to furniture for sleeping.",
+      "audit": {
+        "id": "c04-01-y-05",
+        "missing_aliases": [],
+        "reason": "The definition is clear and accurate for the familiar noun. Bed is not a synonym, alias, or direct hypernym or hyponym of chair.",
+        "verdict": "pass"
+      },
+      "category": "家具",
+      "clarity": "Very clear and widely understood.",
+      "concreteness": "Highly concrete and easy to picture.",
+      "definition": "A bed is a piece of furniture used for sleeping or resting.",
+      "dxy": 0.5214000344276428,
+      "eligible": false,
+      "excluded_reasons": [
+        "X_ineligible"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "Extremely familiar in everyday life.",
+      "generation_rank": 5,
+      "id": "c04-01-y-05",
+      "name": "bed",
+      "pair_id": "c04-01-05",
+      "pos": "noun",
+      "rank": null,
+      "token_diff": 0,
+      "x_id": "c04-01",
+      "x_tokens": 1,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.32859996557235716,
+      "y_tokens": 1
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Low; usually refers to a work surface with storage or legs.",
+      "audit": {
+        "id": "c04-01-y-06",
+        "missing_aliases": [],
+        "reason": "The definition is clear and broadly accurate for the familiar noun. Desk is not a synonym, alias, or direct hypernym or hyponym of chair.",
+        "verdict": "pass"
+      },
+      "category": "家具",
+      "clarity": "Very clear and widely understood.",
+      "concreteness": "Highly concrete and easy to picture.",
+      "definition": "A desk is a piece of furniture with a flat surface used for working or studying.",
+      "dxy": 0.452827513217926,
+      "eligible": false,
+      "excluded_reasons": [
+        "X_ineligible"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "Extremely familiar in everyday life.",
+      "generation_rank": 6,
+      "id": "c04-01-y-06",
+      "name": "desk",
+      "pair_id": "c04-01-06",
+      "pos": "noun",
+      "rank": null,
+      "token_diff": 0,
+      "x_id": "c04-01",
+      "x_tokens": 1,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.39717248678207395,
+      "y_tokens": 1
+    },
+    {
+      "aliases": [
+        "cupboard"
+      ],
+      "ambiguity": "Low; usually refers to enclosed furniture for storage.",
+      "audit": {
+        "id": "c04-01-y-07",
+        "missing_aliases": [
+          "cupboard"
+        ],
+        "reason": "The definition is clear and broadly accurate for the familiar noun. Cabinet is not a synonym, alias, or direct hypernym or hyponym of chair.",
+        "verdict": "pass"
+      },
+      "category": "家具",
+      "clarity": "Clear and widely understood.",
+      "concreteness": "Highly concrete and easy to picture.",
+      "definition": "A cabinet is a piece of furniture with shelves or compartments for storage.",
+      "dxy": 0.6004091501235962,
+      "eligible": false,
+      "excluded_reasons": [
+        "X_ineligible"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "Very familiar in everyday life.",
+      "generation_rank": 7,
+      "id": "c04-01-y-07",
+      "name": "cabinet",
+      "pair_id": "c04-01-07",
+      "pos": "noun",
+      "rank": null,
+      "token_diff": 1,
+      "x_id": "c04-01",
+      "x_tokens": 1,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.2495908498764038,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [
+        "bookcase"
+      ],
+      "ambiguity": "Low; usually refers to shelving for books.",
+      "audit": {
+        "id": "c04-01-y-08",
+        "missing_aliases": [],
+        "reason": "The definition is clear and accurate, and bookcase is already given as an alternate name. Bookshelf is not a synonym, alias, or direct hypernym or hyponym of chair.",
+        "verdict": "pass"
+      },
+      "category": "家具",
+      "clarity": "Very clear and widely understood.",
+      "concreteness": "Highly concrete and easy to picture.",
+      "definition": "A bookshelf is a piece of furniture used for storing books.",
+      "dxy": 0.5897630453109741,
+      "eligible": false,
+      "excluded_reasons": [
+        "X_ineligible"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "Very familiar in everyday life.",
+      "generation_rank": 8,
+      "id": "c04-01-y-08",
+      "name": "bookshelf",
+      "pair_id": "c04-01-08",
+      "pos": "noun",
+      "rank": null,
+      "token_diff": 1,
+      "x_id": "c04-01",
+      "x_tokens": 1,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.26023695468902586,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Low; usually refers to a household lighting device.",
+      "audit": {
+        "id": "c04-01-y-09",
+        "missing_aliases": [],
+        "reason": "The definition is clear and broadly accurate; lamps can use sources other than electricity, as the wording allows. Lamp is not a synonym, alias, or direct hypernym or hyponym of chair.",
+        "verdict": "pass"
+      },
+      "category": "家具",
+      "clarity": "Very clear and widely understood.",
+      "concreteness": "Highly concrete and easy to picture.",
+      "definition": "A lamp is a device that produces light, usually using electricity.",
+      "dxy": 0.7008129954338074,
+      "eligible": false,
+      "excluded_reasons": [
+        "X_ineligible"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "Extremely familiar in everyday life.",
+      "generation_rank": 9,
+      "id": "c04-01-y-09",
+      "name": "lamp",
+      "pair_id": "c04-01-09",
+      "pos": "noun",
+      "rank": null,
+      "token_diff": 0,
+      "x_id": "c04-01",
+      "x_tokens": 1,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.1491870045661926,
+      "y_tokens": 1
+    },
+    {
+      "aliases": [
+        "carpet"
+      ],
+      "ambiguity": "Low; usually refers to a movable floor covering.",
+      "audit": {
+        "id": "c04-01-y-10",
+        "missing_aliases": [
+          "carpet"
+        ],
+        "reason": "The definition is clear and broadly accurate for the familiar noun. Rug is not a synonym, alias, or direct hypernym or hyponym of chair.",
+        "verdict": "pass"
+      },
+      "category": "家具",
+      "clarity": "Clear and widely understood.",
+      "concreteness": "Highly concrete and easy to picture.",
+      "definition": "A rug is a piece of thick fabric used to cover part of a floor.",
+      "dxy": 0.6460537314414978,
+      "eligible": false,
+      "excluded_reasons": [
+        "X_ineligible"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "Very familiar in everyday life.",
+      "generation_rank": 10,
+      "id": "c04-01-y-10",
+      "name": "rug",
+      "pair_id": "c04-01-10",
+      "pos": "noun",
+      "rank": null,
+      "token_diff": 0,
+      "x_id": "c04-01",
+      "x_tokens": 1,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.20394626855850218,
+      "y_tokens": 1
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Low; usually refers to a soft padded object.",
+      "audit": {
+        "id": "c04-01-y-11",
+        "missing_aliases": [],
+        "reason": "The definition is clear and broadly accurate for the familiar noun. Cushion is not a synonym, alias, or direct hypernym or hyponym of chair.",
+        "verdict": "pass"
+      },
+      "category": "家具",
+      "clarity": "Clear and widely understood.",
+      "concreteness": "Highly concrete and easy to picture.",
+      "definition": "A cushion is a soft padded support used for comfort.",
+      "dxy": 0.5154115557670593,
+      "eligible": false,
+      "excluded_reasons": [
+        "X_ineligible",
+        "token_difference"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "Very familiar in everyday life.",
+      "generation_rank": 11,
+      "id": "c04-01-y-11",
+      "name": "cushion",
+      "pair_id": "c04-01-11",
+      "pos": "noun",
+      "rank": null,
+      "token_diff": 2,
+      "x_id": "c04-01",
+      "x_tokens": 1,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.33458844423294065,
+      "y_tokens": 3
+    },
+    {
+      "aliases": [
+        "looking glass"
+      ],
+      "ambiguity": "Low; usually refers to a reflective household object.",
+      "audit": {
+        "id": "c04-01-y-12",
+        "missing_aliases": [
+          "looking glass"
+        ],
+        "reason": "The definition is clear and broadly accurate for the familiar noun. Mirror is not a synonym, alias, or direct hypernym or hyponym of chair.",
+        "verdict": "pass"
+      },
+      "category": "家具",
+      "clarity": "Very clear and widely understood.",
+      "concreteness": "Highly concrete and easy to picture.",
+      "definition": "A mirror is a smooth surface that reflects images.",
+      "dxy": 0.8198242783546448,
+      "eligible": false,
+      "excluded_reasons": [
+        "X_ineligible"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "Extremely familiar in everyday life.",
+      "generation_rank": 12,
+      "id": "c04-01-y-12",
+      "name": "mirror",
+      "pair_id": "c04-01-12",
+      "pos": "noun",
+      "rank": null,
+      "token_diff": 0,
+      "x_id": "c04-01",
+      "x_tokens": 1,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.030175721645355202,
+      "y_tokens": 1
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Low; usually refers to a movable barrier at an entrance.",
+      "audit": {
+        "id": "c04-01-y-13",
+        "missing_aliases": [],
+        "reason": "The definition is clear and broadly accurate for the familiar noun. Door is not a synonym, alias, or direct hypernym or hyponym of chair.",
+        "verdict": "pass"
+      },
+      "category": "家具",
+      "clarity": "Very clear and widely understood.",
+      "concreteness": "Highly concrete and easy to picture.",
+      "definition": "A door is a movable panel that opens or closes an entrance.",
+      "dxy": 0.7788169980049133,
+      "eligible": false,
+      "excluded_reasons": [
+        "X_ineligible"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "Extremely familiar in everyday life.",
+      "generation_rank": 13,
+      "id": "c04-01-y-13",
+      "name": "door",
+      "pair_id": "c04-01-13",
+      "pos": "noun",
+      "rank": null,
+      "token_diff": 0,
+      "x_id": "c04-01",
+      "x_tokens": 1,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.07118300199508665,
+      "y_tokens": 1
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Low; usually refers to a glazed opening in a building.",
+      "audit": {
+        "id": "c04-01-y-14",
+        "missing_aliases": [],
+        "reason": "The definition is clear and broadly accurate, though not all windows can be opened to admit air. Window is not a synonym, alias, or direct hypernym or hyponym of chair.",
+        "verdict": "pass"
+      },
+      "category": "家具",
+      "clarity": "Very clear and widely understood.",
+      "concreteness": "Highly concrete and easy to picture.",
+      "definition": "A window is an opening in a wall fitted with glass to admit light or air.",
+      "dxy": 0.7962219715118408,
+      "eligible": false,
+      "excluded_reasons": [
+        "X_ineligible"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "Extremely familiar in everyday life.",
+      "generation_rank": 14,
+      "id": "c04-01-y-14",
+      "name": "window",
+      "pair_id": "c04-01-14",
+      "pos": "noun",
+      "rank": null,
+      "token_diff": 0,
+      "x_id": "c04-01",
+      "x_tokens": 1,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.05377802848815916,
+      "y_tokens": 1
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Low; usually refers to a sliding storage compartment.",
+      "audit": {
+        "id": "c04-01-y-15",
+        "missing_aliases": [],
+        "reason": "The definition is clear and accurate for the familiar noun. Drawer is not a synonym, alias, or direct hypernym or hyponym of chair.",
+        "verdict": "pass"
+      },
+      "category": "家具",
+      "clarity": "Clear and widely understood.",
+      "concreteness": "Highly concrete and easy to picture.",
+      "definition": "A drawer is a sliding compartment in a piece of furniture used for storage.",
+      "dxy": 0.6046485900878906,
+      "eligible": false,
+      "excluded_reasons": [
+        "X_ineligible"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "Very familiar in everyday life.",
+      "generation_rank": 15,
+      "id": "c04-01-y-15",
+      "name": "drawer",
+      "pair_id": "c04-01-15",
+      "pos": "noun",
+      "rank": null,
+      "token_diff": 0,
+      "x_id": "c04-01",
+      "x_tokens": 1,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.24535140991210935,
+      "y_tokens": 1
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Low; usually refers to a drinking vessel.",
+      "audit": {
+        "id": "c04-01-y-16",
+        "missing_aliases": [],
+        "reason": "The definition is clear and broadly accurate for the familiar noun. Cup is not a synonym, alias, or direct hypernym or hyponym of chair.",
+        "verdict": "pass"
+      },
+      "category": "家具",
+      "clarity": "Very clear and widely understood.",
+      "concreteness": "Highly concrete and easy to picture.",
+      "definition": "A cup is a small container used for drinking.",
+      "dxy": 0.7029995322227478,
+      "eligible": false,
+      "excluded_reasons": [
+        "X_ineligible"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "Extremely familiar in everyday life.",
+      "generation_rank": 16,
+      "id": "c04-01-y-16",
+      "name": "cup",
+      "pair_id": "c04-01-16",
+      "pos": "noun",
+      "rank": null,
+      "token_diff": 0,
+      "x_id": "c04-01",
+      "x_tokens": 1,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.14700046777725218,
+      "y_tokens": 1
+    },
+    {
+      "aliases": [
+        "bike"
+      ],
+      "ambiguity": "Low; usually refers to a pedal-powered two-wheeled vehicle.",
+      "audit": {
+        "id": "c04-01-y-17",
+        "missing_aliases": [],
+        "reason": "The definition is clear and accurate, and bike is already given as an alternate name. Bicycle is not a synonym, alias, or direct hypernym or hyponym of chair.",
+        "verdict": "pass"
+      },
+      "category": "家具",
+      "clarity": "Very clear and widely understood.",
+      "concreteness": "Highly concrete and easy to picture.",
+      "definition": "A bicycle is a vehicle with two wheels that a person propels by pedaling.",
+      "dxy": 0.6935397386550903,
+      "eligible": false,
+      "excluded_reasons": [
+        "X_ineligible"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "Extremely familiar in everyday life.",
+      "generation_rank": 17,
+      "id": "c04-01-y-17",
+      "name": "bicycle",
+      "pair_id": "c04-01-17",
+      "pos": "noun",
+      "rank": null,
+      "token_diff": 1,
+      "x_id": "c04-01",
+      "x_tokens": 1,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.15646026134490965,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [
+        "knapsack",
+        "rucksack"
+      ],
+      "ambiguity": "Low; usually refers to a bag worn on the back.",
+      "audit": {
+        "id": "c04-01-y-18",
+        "missing_aliases": [
+          "knapsack"
+        ],
+        "reason": "The definition is clear and accurate, and rucksack is already given as an alternate name. Backpack is not a synonym, alias, or direct hypernym or hyponym of chair.",
+        "verdict": "pass"
+      },
+      "category": "家具",
+      "clarity": "Very clear and widely understood.",
+      "concreteness": "Highly concrete and easy to picture.",
+      "definition": "A backpack is a bag carried on the back with shoulder straps.",
+      "dxy": 0.8156547546386719,
+      "eligible": false,
+      "excluded_reasons": [
+        "X_ineligible"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "Extremely familiar in everyday life.",
+      "generation_rank": 18,
+      "id": "c04-01-y-18",
+      "name": "backpack",
+      "pair_id": "c04-01-18",
+      "pos": "noun",
+      "rank": null,
+      "token_diff": 1,
+      "x_id": "c04-01",
+      "x_tokens": 1,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.0343452453613281,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Low; usually refers to a large woody plant.",
+      "audit": {
+        "id": "c04-01-y-19",
+        "missing_aliases": [],
+        "reason": "The definition is clear and broadly accurate for the familiar noun. Tree is not a synonym, alias, or direct hypernym or hyponym of chair.",
+        "verdict": "pass"
+      },
+      "category": "家具",
+      "clarity": "Very clear and widely understood.",
+      "concreteness": "Highly concrete and easy to picture.",
+      "definition": "A tree is a tall perennial plant with a woody trunk and branches.",
+      "dxy": 0.780190646648407,
+      "eligible": false,
+      "excluded_reasons": [
+        "X_ineligible"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "Extremely familiar in everyday life.",
+      "generation_rank": 19,
+      "id": "c04-01-y-19",
+      "name": "tree",
+      "pair_id": "c04-01-19",
+      "pos": "noun",
+      "rank": null,
+      "token_diff": 0,
+      "x_id": "c04-01",
+      "x_tokens": 1,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.069809353351593,
+      "y_tokens": 1
+    },
+    {
+      "aliases": [
+        "pooch"
+      ],
+      "ambiguity": "Low; usually refers to the familiar domesticated animal.",
+      "audit": {
+        "id": "c04-01-y-20",
+        "missing_aliases": [
+          "pooch"
+        ],
+        "reason": "The definition is clear and broadly accurate for the familiar noun. Dog is not a synonym, alias, or direct hypernym or hyponym of chair.",
+        "verdict": "pass"
+      },
+      "category": "家具",
+      "clarity": "Very clear and widely understood.",
+      "concreteness": "Highly concrete and easy to picture.",
+      "definition": "A dog is a domesticated mammal commonly kept as a pet or working animal.",
+      "dxy": 0.8513801693916321,
+      "eligible": false,
+      "excluded_reasons": [
+        "X_ineligible"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "Extremely familiar in everyday life.",
+      "generation_rank": 20,
+      "id": "c04-01-y-20",
+      "name": "dog",
+      "pair_id": "c04-01-20",
+      "pos": "noun",
+      "rank": null,
+      "token_diff": 0,
+      "x_id": "c04-01",
+      "x_tokens": 1,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.0013801693916321023,
+      "y_tokens": 1
+    }
+  ]
+}

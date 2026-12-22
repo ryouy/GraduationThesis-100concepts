@@ -1,0 +1,718 @@
+{
+  "models": {
+    "api": {
+      "model": "gpt-6-luna",
+      "reasoning_effort": "medium",
+      "temperature": null
+    },
+    "embedding": {
+      "id": "sentence-transformers/all-mpnet-base-v2",
+      "revision": "e8c3b32edf5434bc2275fc9bab85f82640a19130"
+    },
+    "models": {
+      "0.5B": {
+        "hidden_size": 896,
+        "id": "Qwen/Qwen2.5-0.5B-Instruct",
+        "layers": 24,
+        "revision": "7ae557604adf67be50417f59c2c2f167def9a775"
+      },
+      "1.5B": {
+        "id": "Qwen/Qwen2.5-1.5B-Instruct",
+        "revision": null
+      },
+      "3B": {
+        "id": "Qwen/Qwen2.5-3B-Instruct",
+        "revision": null
+      },
+      "7B": {
+        "id": "Qwen/Qwen2.5-7B-Instruct",
+        "revision": null
+      }
+    },
+    "primary": "0.5B"
+  },
+  "x": {
+    "aliases": [],
+    "ambiguity": "Low; usually refers to the plant or plants in the grass family.",
+    "audit": {
+      "id": "c05-02",
+      "missing_aliases": [],
+      "reason": "Grass is a familiar noun. The definition gives a clear, broadly accurate description of common grass, though it is not an exhaustive botanical definition.",
+      "verdict": "pass"
+    },
+    "category": "植物",
+    "clarity": "Clear and widely recognized.",
+    "concreteness": "Highly concrete; a visible living organism.",
+    "definition": "Grass is a narrow-leaved plant that commonly grows in lawns and fields.",
+    "excluded_reasons": [],
+    "familiarity": "Very familiar.",
+    "generation_rank": 2,
+    "id": "c05-02",
+    "name": "grass",
+    "pos": "noun"
+  },
+  "y_candidates": [
+    {
+      "aliases": [
+        "trefoil"
+      ],
+      "ambiguity": "Low; usually refers to a familiar flowering plant.",
+      "audit": {
+        "id": "c05-02-y-01",
+        "missing_aliases": [
+          "trefoil"
+        ],
+        "reason": "Clover is a familiar noun, and the definition is clear and broadly accurate for common clovers; the features described are typical rather than universal.",
+        "verdict": "pass"
+      },
+      "category": "植物",
+      "clarity": "Clear and widely recognized.",
+      "concreteness": "Highly concrete; a visible living plant.",
+      "definition": "Clover is a small plant with three rounded leaflets and dense clusters of flowers.",
+      "dxy": 0.5607496500015259,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Very familiar.",
+      "generation_rank": 1,
+      "id": "c05-02-y-01",
+      "name": "clover",
+      "pair_id": "c05-02-01",
+      "pos": "noun",
+      "rank": 13,
+      "token_diff": 1,
+      "x_id": "c05-02",
+      "x_tokens": 1,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.2892503499984741,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Low; usually refers to a leafy, spore-producing plant.",
+      "audit": {
+        "id": "c05-02-y-02",
+        "missing_aliases": [],
+        "reason": "Fern is a familiar noun, and the definition clearly and accurately describes ferns in general.",
+        "verdict": "pass"
+      },
+      "category": "植物",
+      "clarity": "Clear and widely recognized.",
+      "concreteness": "Highly concrete; a visible living plant.",
+      "definition": "A fern is a plant with divided leaves that reproduces by spores rather than flowers.",
+      "dxy": 0.5950115323066711,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Very familiar.",
+      "generation_rank": 2,
+      "id": "c05-02-y-02",
+      "name": "fern",
+      "pair_id": "c05-02-02",
+      "pos": "noun",
+      "rank": 9,
+      "token_diff": 0,
+      "x_id": "c05-02",
+      "x_tokens": 1,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.25498846769332884,
+      "y_tokens": 1
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Low; usually refers to a small plant growing in mats or clumps.",
+      "audit": {
+        "id": "c05-02-y-03",
+        "missing_aliases": [],
+        "reason": "Moss is a familiar noun, and the definition is clear and broadly accurate, though it simplifies mosses’ botanical classification.",
+        "verdict": "pass"
+      },
+      "category": "植物",
+      "clarity": "Clear and widely recognized.",
+      "concreteness": "Highly concrete; a visible living organism.",
+      "definition": "Moss is a small, soft plant that often grows in damp places.",
+      "dxy": 0.5843826532363892,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Very familiar.",
+      "generation_rank": 3,
+      "id": "c05-02-y-03",
+      "name": "moss",
+      "pair_id": "c05-02-03",
+      "pos": "noun",
+      "rank": 11,
+      "token_diff": 1,
+      "x_id": "c05-02",
+      "x_tokens": 1,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.2656173467636108,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Low; usually refers to the familiar tall flowering plant.",
+      "audit": {
+        "id": "c05-02-y-04",
+        "missing_aliases": [],
+        "reason": "Sunflower is a familiar noun, and the definition clearly describes the common plant; edible seeds are characteristic of familiar cultivated sunflowers.",
+        "verdict": "pass"
+      },
+      "category": "植物",
+      "clarity": "Clear and widely recognized.",
+      "concreteness": "Highly concrete; a visible living plant.",
+      "definition": "A sunflower is a tall plant with a large flower head that produces edible seeds.",
+      "dxy": 0.5945612788200378,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Very familiar.",
+      "generation_rank": 4,
+      "id": "c05-02-y-04",
+      "name": "sunflower",
+      "pair_id": "c05-02-04",
+      "pos": "noun",
+      "rank": 10,
+      "token_diff": 1,
+      "x_id": "c05-02",
+      "x_tokens": 1,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.25543872117996214,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [
+        "oak tree"
+      ],
+      "ambiguity": "Low; usually refers to a tree of the oak genus.",
+      "audit": {
+        "id": "c05-02-y-05",
+        "missing_aliases": [
+          "oak tree"
+        ],
+        "reason": "Oak is a familiar noun, but the definition overgeneralizes: many oak species have unlobed leaves, so lobed leaves are not a reliable defining feature.",
+        "verdict": "fail"
+      },
+      "category": "植物",
+      "clarity": "Clear and widely recognized.",
+      "concreteness": "Highly concrete; a visible living organism.",
+      "definition": "An oak is a large tree with lobed leaves and acorns.",
+      "dxy": 0.7938132286071777,
+      "eligible": false,
+      "excluded_reasons": [
+        "concept_audit_fail"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "Very familiar.",
+      "generation_rank": 5,
+      "id": "c05-02-y-05",
+      "name": "oak",
+      "pair_id": "c05-02-05",
+      "pos": "noun",
+      "rank": null,
+      "token_diff": 1,
+      "x_id": "c05-02",
+      "x_tokens": 1,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.05618677139282224,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [
+        "rosebush"
+      ],
+      "ambiguity": "Low; usually refers to the flowering shrub.",
+      "audit": {
+        "id": "c05-02-y-06",
+        "missing_aliases": [
+          "rosebush"
+        ],
+        "reason": "Rose is a familiar noun, and the definition is clear and broadly accurate for the familiar flowering shrub, despite variation in prickles and flower size.",
+        "verdict": "pass"
+      },
+      "category": "植物",
+      "clarity": "Clear and widely recognized.",
+      "concreteness": "Highly concrete; a visible living plant.",
+      "definition": "A rose is a prickly shrub that bears large, often fragrant flowers.",
+      "dxy": 0.7146284580230713,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": true,
+      "familiarity": "Very familiar.",
+      "generation_rank": 6,
+      "id": "c05-02-y-06",
+      "name": "rose",
+      "pair_id": "c05-02-06",
+      "pos": "noun",
+      "rank": 3,
+      "token_diff": 0,
+      "x_id": "c05-02",
+      "x_tokens": 1,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.1353715419769287,
+      "y_tokens": 1
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Low; usually refers to a member of the cactus family.",
+      "audit": {
+        "id": "c05-02-y-07",
+        "missing_aliases": [],
+        "reason": "Cactus is a familiar noun, and the definition clearly and accurately summarizes common features of cacti.",
+        "verdict": "pass"
+      },
+      "category": "植物",
+      "clarity": "Clear and widely recognized.",
+      "concreteness": "Highly concrete; a visible living plant.",
+      "definition": "A cactus is a fleshy plant adapted to dry conditions, often with spines.",
+      "dxy": 0.7063883543014526,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": true,
+      "familiarity": "Very familiar.",
+      "generation_rank": 7,
+      "id": "c05-02-y-07",
+      "name": "cactus",
+      "pair_id": "c05-02-07",
+      "pos": "noun",
+      "rank": 4,
+      "token_diff": 1,
+      "x_id": "c05-02",
+      "x_tokens": 1,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.14361164569854734,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Low; usually refers to a familiar fungus or its fruiting body.",
+      "audit": {
+        "id": "c05-02-y-08",
+        "missing_aliases": [],
+        "reason": "Mushroom is a familiar noun, and the definition accurately describes the spore-producing structure of certain fungi.",
+        "verdict": "pass"
+      },
+      "category": "植物",
+      "clarity": "Clear and widely recognized.",
+      "concreteness": "Highly concrete; a visible organism.",
+      "definition": "A mushroom is the fleshy, spore-producing part of certain fungi.",
+      "dxy": 0.7259075045585632,
+      "eligible": false,
+      "excluded_reasons": [
+        "token_difference"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "Very familiar.",
+      "generation_rank": 8,
+      "id": "c05-02-y-08",
+      "name": "mushroom",
+      "pair_id": "c05-02-08",
+      "pos": "noun",
+      "rank": null,
+      "token_diff": 2,
+      "x_id": "c05-02",
+      "x_tokens": 1,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.12409249544143675,
+      "y_tokens": 3
+    },
+    {
+      "aliases": [
+        "bloom",
+        "blossom"
+      ],
+      "ambiguity": "Low; usually refers to a plant's blossom.",
+      "audit": {
+        "id": "c05-02-y-09",
+        "missing_aliases": [
+          "blossom",
+          "bloom"
+        ],
+        "reason": "Flower is a familiar noun, and the definition is clear and accurate; colorful petals are common but not universal.",
+        "verdict": "pass"
+      },
+      "category": "植物",
+      "clarity": "Clear and widely recognized.",
+      "concreteness": "Highly concrete; a visible part of a plant.",
+      "definition": "A flower is the reproductive part of a plant that often has colorful petals.",
+      "dxy": 0.6623956561088562,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": true,
+      "familiarity": "Very familiar.",
+      "generation_rank": 9,
+      "id": "c05-02-y-09",
+      "name": "flower",
+      "pair_id": "c05-02-09",
+      "pos": "noun",
+      "rank": 5,
+      "token_diff": 0,
+      "x_id": "c05-02",
+      "x_tokens": 1,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.18760434389114378,
+      "y_tokens": 1
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Low; usually refers to the flat green part of a plant.",
+      "audit": {
+        "id": "c05-02-y-10",
+        "missing_aliases": [],
+        "reason": "Leaf is a familiar noun, and the definition clearly and accurately describes a typical leaf and its role in photosynthesis.",
+        "verdict": "pass"
+      },
+      "category": "植物",
+      "clarity": "Clear and widely recognized.",
+      "concreteness": "Highly concrete; a visible plant part.",
+      "definition": "A leaf is a flat plant part that usually captures sunlight for food production.",
+      "dxy": 0.5202162861824036,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Very familiar.",
+      "generation_rank": 10,
+      "id": "c05-02-y-10",
+      "name": "leaf",
+      "pair_id": "c05-02-10",
+      "pos": "noun",
+      "rank": 14,
+      "token_diff": 0,
+      "x_id": "c05-02",
+      "x_tokens": 1,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.3297837138175964,
+      "y_tokens": 1
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Low; usually refers to a plant's reproductive structure.",
+      "audit": {
+        "id": "c05-02-y-11",
+        "missing_aliases": [],
+        "reason": "Seed is a familiar noun, and the definition is clear and broadly accurate; not every seed is viable or able to germinate.",
+        "verdict": "pass"
+      },
+      "category": "植物",
+      "clarity": "Clear and widely recognized.",
+      "concreteness": "Highly concrete; a visible object.",
+      "definition": "A seed is a plant structure that can grow into a new plant.",
+      "dxy": 0.6376974582672119,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Very familiar.",
+      "generation_rank": 11,
+      "id": "c05-02-y-11",
+      "name": "seed",
+      "pair_id": "c05-02-11",
+      "pos": "noun",
+      "rank": 7,
+      "token_diff": 0,
+      "x_id": "c05-02",
+      "x_tokens": 1,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.21230254173278806,
+      "y_tokens": 1
+    },
+    {
+      "aliases": [
+        "dirt",
+        "earth"
+      ],
+      "ambiguity": "Low; usually refers to the earth in which plants take root.",
+      "audit": {
+        "id": "c05-02-y-12",
+        "missing_aliases": [
+          "earth",
+          "dirt"
+        ],
+        "reason": "Soil is a familiar noun, and the definition clearly and accurately describes its common role as plant-growing surface material.",
+        "verdict": "pass"
+      },
+      "category": "植物",
+      "clarity": "Clear and widely recognized.",
+      "concreteness": "Highly concrete; a touchable natural material.",
+      "definition": "Soil is the loose surface material in which many plants grow.",
+      "dxy": 0.5965161919593811,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Very familiar.",
+      "generation_rank": 12,
+      "id": "c05-02-y-12",
+      "name": "soil",
+      "pair_id": "c05-02-12",
+      "pos": "noun",
+      "rank": 8,
+      "token_diff": 1,
+      "x_id": "c05-02",
+      "x_tokens": 1,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.2534838080406189,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [
+        "turf"
+      ],
+      "ambiguity": "Low; usually refers to a maintained area of short vegetation.",
+      "audit": {
+        "id": "c05-02-y-13",
+        "missing_aliases": [
+          "turf"
+        ],
+        "reason": "Lawn is a familiar noun, and the definition is clear and broadly accurate, although lawns are not limited to areas around buildings or parks.",
+        "verdict": "pass"
+      },
+      "category": "植物",
+      "clarity": "Clear and widely recognized.",
+      "concreteness": "Highly concrete; a visible outdoor area.",
+      "definition": "A lawn is an area of short, regularly mown vegetation around a building or in a park.",
+      "dxy": 0.27406835556030273,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Very familiar.",
+      "generation_rank": 13,
+      "id": "c05-02-y-13",
+      "name": "lawn",
+      "pair_id": "c05-02-13",
+      "pos": "noun",
+      "rank": 17,
+      "token_diff": 1,
+      "x_id": "c05-02",
+      "x_tokens": 1,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.5759316444396972,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Low; usually refers to open land with natural plant growth.",
+      "audit": {
+        "id": "c05-02-y-14",
+        "missing_aliases": [],
+        "reason": "Meadow is a familiar noun, and the definition clearly and accurately describes a common kind of open, plant-covered land.",
+        "verdict": "pass"
+      },
+      "category": "植物",
+      "clarity": "Clear and widely recognized.",
+      "concreteness": "Highly concrete; a visible landscape.",
+      "definition": "A meadow is an open area of land covered with wild grasses and other plants.",
+      "dxy": 0.3685915470123291,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Very familiar.",
+      "generation_rank": 14,
+      "id": "c05-02-y-14",
+      "name": "meadow",
+      "pair_id": "c05-02-14",
+      "pos": "noun",
+      "rank": 16,
+      "token_diff": 1,
+      "x_id": "c05-02",
+      "x_tokens": 1,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.4814084529876709,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Low; usually refers to a cultivated area for plants.",
+      "audit": {
+        "id": "c05-02-y-15",
+        "missing_aliases": [],
+        "reason": "Garden is a familiar noun, and the definition is clear and broadly accurate; gardens can serve purposes beyond food or decoration.",
+        "verdict": "pass"
+      },
+      "category": "植物",
+      "clarity": "Clear and widely recognized.",
+      "concreteness": "Highly concrete; a visible outdoor space.",
+      "definition": "A garden is a plot of land where people grow plants for food or decoration.",
+      "dxy": 0.5619825124740601,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Very familiar.",
+      "generation_rank": 15,
+      "id": "c05-02-y-15",
+      "name": "garden",
+      "pair_id": "c05-02-15",
+      "pos": "noun",
+      "rank": 12,
+      "token_diff": 1,
+      "x_id": "c05-02",
+      "x_tokens": 1,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.2880174875259399,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [
+        "hedgerow"
+      ],
+      "ambiguity": "Low; usually refers to a row of shrubs.",
+      "audit": {
+        "id": "c05-02-y-16",
+        "missing_aliases": [
+          "hedgerow"
+        ],
+        "reason": "Hedge is a familiar noun, and the definition clearly and accurately describes a row of shrubs commonly used as a boundary or screen.",
+        "verdict": "pass"
+      },
+      "category": "植物",
+      "clarity": "Clear and widely recognized.",
+      "concreteness": "Highly concrete; a visible feature of a landscape.",
+      "definition": "A hedge is a row of closely planted shrubs used as a boundary or screen.",
+      "dxy": 0.6454895734786987,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Very familiar.",
+      "generation_rank": 16,
+      "id": "c05-02-y-16",
+      "name": "hedge",
+      "pair_id": "c05-02-16",
+      "pos": "noun",
+      "rank": 6,
+      "token_diff": 1,
+      "x_id": "c05-02",
+      "x_tokens": 1,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.20451042652130125,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Low; usually refers to dried plant material used for feed.",
+      "audit": {
+        "id": "c05-02-y-17",
+        "missing_aliases": [],
+        "reason": "Hay is a familiar noun, and the definition clearly and accurately describes dried plant material commonly used as animal feed.",
+        "verdict": "pass"
+      },
+      "category": "植物",
+      "clarity": "Clear and widely recognized.",
+      "concreteness": "Highly concrete; a touchable plant product.",
+      "definition": "Hay is cut and dried grass or other plants used as animal feed.",
+      "dxy": 0.5189005732536316,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Very familiar.",
+      "generation_rank": 17,
+      "id": "c05-02-y-17",
+      "name": "hay",
+      "pair_id": "c05-02-17",
+      "pos": "noun",
+      "rank": 15,
+      "token_diff": 0,
+      "x_id": "c05-02",
+      "x_tokens": 1,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.3310994267463684,
+      "y_tokens": 1
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Low; usually refers to the winged insect.",
+      "audit": {
+        "id": "c05-02-y-18",
+        "missing_aliases": [],
+        "reason": "Butterfly is a familiar noun, and the definition is clear and broadly accurate for the insect.",
+        "verdict": "pass"
+      },
+      "category": "植物",
+      "clarity": "Clear and widely recognized.",
+      "concreteness": "Highly concrete; a visible living organism.",
+      "definition": "A butterfly is an insect with broad, often colorful wings and a slender body.",
+      "dxy": 0.7850831747055054,
+      "eligible": false,
+      "excluded_reasons": [
+        "token_difference"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "Very familiar.",
+      "generation_rank": 18,
+      "id": "c05-02-y-18",
+      "name": "butterfly",
+      "pair_id": "c05-02-18",
+      "pos": "noun",
+      "rank": null,
+      "token_diff": 2,
+      "x_id": "c05-02",
+      "x_tokens": 1,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.0649168252944946,
+      "y_tokens": 3
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Low; usually refers to the soil-dwelling worm.",
+      "audit": {
+        "id": "c05-02-y-19",
+        "missing_aliases": [],
+        "reason": "Earthworm is a familiar noun, and the definition clearly and accurately describes the soil-dwelling animal.",
+        "verdict": "pass"
+      },
+      "category": "植物",
+      "clarity": "Clear and widely recognized.",
+      "concreteness": "Highly concrete; a visible living organism.",
+      "definition": "An earthworm is a long, soft-bodied animal that lives in soil.",
+      "dxy": 0.7981805205345154,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": true,
+      "familiarity": "Very familiar.",
+      "generation_rank": 19,
+      "id": "c05-02-y-19",
+      "name": "earthworm",
+      "pair_id": "c05-02-19",
+      "pos": "noun",
+      "rank": 1,
+      "token_diff": 1,
+      "x_id": "c05-02",
+      "x_tokens": 1,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.0518194794654846,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [
+        "rainfall"
+      ],
+      "ambiguity": "Low; usually refers to water falling from clouds.",
+      "audit": {
+        "id": "c05-02-y-20",
+        "missing_aliases": [
+          "rainfall"
+        ],
+        "reason": "Rain is a familiar noun, and the definition clearly and accurately describes precipitation falling as drops.",
+        "verdict": "pass"
+      },
+      "category": "植物",
+      "clarity": "Clear and widely recognized.",
+      "concreteness": "Highly concrete; a visible and tangible weather event.",
+      "definition": "Rain is water that falls from clouds in drops.",
+      "dxy": 0.7325114607810974,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": true,
+      "familiarity": "Very familiar.",
+      "generation_rank": 20,
+      "id": "c05-02-y-20",
+      "name": "rain",
+      "pair_id": "c05-02-20",
+      "pos": "noun",
+      "rank": 2,
+      "token_diff": 0,
+      "x_id": "c05-02",
+      "x_tokens": 1,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.11748853921890257,
+      "y_tokens": 1
+    }
+  ]
+}

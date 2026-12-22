@@ -1,0 +1,713 @@
+{
+  "models": {
+    "api": {
+      "model": "gpt-6-luna",
+      "reasoning_effort": "medium",
+      "temperature": null
+    },
+    "embedding": {
+      "id": "sentence-transformers/all-mpnet-base-v2",
+      "revision": "e8c3b32edf5434bc2275fc9bab85f82640a19130"
+    },
+    "models": {
+      "0.5B": {
+        "hidden_size": 896,
+        "id": "Qwen/Qwen2.5-0.5B-Instruct",
+        "layers": 24,
+        "revision": "7ae557604adf67be50417f59c2c2f167def9a775"
+      },
+      "1.5B": {
+        "id": "Qwen/Qwen2.5-1.5B-Instruct",
+        "revision": null
+      },
+      "3B": {
+        "id": "Qwen/Qwen2.5-3B-Instruct",
+        "revision": null
+      },
+      "7B": {
+        "id": "Qwen/Qwen2.5-7B-Instruct",
+        "revision": null
+      }
+    },
+    "primary": "0.5B"
+  },
+  "x": {
+    "aliases": [],
+    "ambiguity": "Low; a broad animal category.",
+    "audit": {
+      "id": "c06-01",
+      "missing_aliases": [],
+      "reason": "A familiar, clear noun definition that accurately describes the usual distinguishing features of birds.",
+      "verdict": "pass"
+    },
+    "category": "鳥類",
+    "clarity": "Very clear.",
+    "concreteness": "Highly concrete.",
+    "definition": "A bird is a warm-blooded vertebrate with feathers, wings, and a beak.",
+    "excluded_reasons": [],
+    "familiarity": "Extremely familiar.",
+    "generation_rank": 1,
+    "id": "c06-01",
+    "name": "bird",
+    "pos": "noun"
+  },
+  "y_candidates": [
+    {
+      "aliases": [],
+      "ambiguity": "Low; a clear animal category.",
+      "audit": {
+        "id": "c06-01-y-01",
+        "missing_aliases": [],
+        "reason": "A familiar, clear noun definition that gives the usual mammalian traits. It is not a synonym, alias, or direct hypernym or hyponym of bird.",
+        "verdict": "pass"
+      },
+      "category": "鳥類",
+      "clarity": "Very clear.",
+      "concreteness": "Highly concrete.",
+      "definition": "A mammal is a warm-blooded vertebrate that has hair and feeds milk to its young.",
+      "dxy": 0.4933089017868042,
+      "eligible": false,
+      "excluded_reasons": [
+        "token_difference"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "Extremely familiar.",
+      "generation_rank": 1,
+      "id": "c06-01-y-01",
+      "name": "mammal",
+      "pair_id": "c06-01-01",
+      "pos": "noun",
+      "rank": null,
+      "token_diff": 2,
+      "x_id": "c06-01",
+      "x_tokens": 1,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.3566910982131958,
+      "y_tokens": 3
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Low; a clear animal category.",
+      "audit": {
+        "id": "c06-01-y-02",
+        "missing_aliases": [],
+        "reason": "A familiar, clear noun definition that gives the usual reptile traits. It is not a synonym, alias, or direct hypernym or hyponym of bird.",
+        "verdict": "pass"
+      },
+      "category": "鳥類",
+      "clarity": "Very clear.",
+      "concreteness": "Highly concrete.",
+      "definition": "A reptile is a cold-blooded vertebrate with dry, scaly skin.",
+      "dxy": 0.42718571424484253,
+      "eligible": false,
+      "excluded_reasons": [
+        "token_difference"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "Very familiar.",
+      "generation_rank": 2,
+      "id": "c06-01-y-02",
+      "name": "reptile",
+      "pair_id": "c06-01-02",
+      "pos": "noun",
+      "rank": null,
+      "token_diff": 2,
+      "x_id": "c06-01",
+      "x_tokens": 1,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.42281428575515745,
+      "y_tokens": 3
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Low; a clear animal category.",
+      "audit": {
+        "id": "c06-01-y-03",
+        "missing_aliases": [],
+        "reason": "A clear, familiar noun definition; “usually” allows for variation in amphibians’ habitats. It is not a synonym, alias, or direct hypernym or hyponym of bird.",
+        "verdict": "pass"
+      },
+      "category": "鳥類",
+      "clarity": "Clear.",
+      "concreteness": "Highly concrete.",
+      "definition": "An amphibian is a cold-blooded vertebrate that usually lives both in water and on land.",
+      "dxy": 0.5295648574829102,
+      "eligible": false,
+      "excluded_reasons": [
+        "token_difference"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "Very familiar.",
+      "generation_rank": 3,
+      "id": "c06-01-y-03",
+      "name": "amphibian",
+      "pair_id": "c06-01-03",
+      "pos": "noun",
+      "rank": null,
+      "token_diff": 3,
+      "x_id": "c06-01",
+      "x_tokens": 1,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.3204351425170898,
+      "y_tokens": 4
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Low; a familiar animal category.",
+      "audit": {
+        "id": "c06-01-y-04",
+        "missing_aliases": [],
+        "reason": "A familiar, clear noun definition of fish in the usual broad sense. It is not a synonym, alias, or direct hypernym or hyponym of bird.",
+        "verdict": "pass"
+      },
+      "category": "鳥類",
+      "clarity": "Very clear.",
+      "concreteness": "Highly concrete.",
+      "definition": "A fish is a cold-blooded vertebrate that lives in water and breathes through gills.",
+      "dxy": 0.4310111999511719,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Extremely familiar.",
+      "generation_rank": 4,
+      "id": "c06-01-y-04",
+      "name": "fish",
+      "pair_id": "c06-01-04",
+      "pos": "noun",
+      "rank": 10,
+      "token_diff": 0,
+      "x_id": "c06-01",
+      "x_tokens": 1,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.4189888000488281,
+      "y_tokens": 1
+    },
+    {
+      "aliases": [
+        "bug"
+      ],
+      "ambiguity": "Low; a clear animal category.",
+      "audit": {
+        "id": "c06-01-y-05",
+        "missing_aliases": [
+          "bug"
+        ],
+        "reason": "The noun definition gives recognizable insect traits, but “small” is overly restrictive because insects vary considerably in size. It is not a synonym, alias, or direct hypernym or hyponym of bird.",
+        "verdict": "uncertain"
+      },
+      "category": "鳥類",
+      "clarity": "Very clear.",
+      "concreteness": "Highly concrete.",
+      "definition": "An insect is a small animal with six legs and a body divided into three parts.",
+      "dxy": 0.5950498580932617,
+      "eligible": false,
+      "excluded_reasons": [
+        "concept_audit_uncertain"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "Extremely familiar.",
+      "generation_rank": 5,
+      "id": "c06-01-y-05",
+      "name": "insect",
+      "pair_id": "c06-01-05",
+      "pos": "noun",
+      "rank": null,
+      "token_diff": 1,
+      "x_id": "c06-01",
+      "x_tokens": 1,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.25495014190673826,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Low; the animal meaning is clear.",
+      "audit": {
+        "id": "c06-01-y-06",
+        "missing_aliases": [],
+        "reason": "A familiar, clear noun definition that accurately describes a bat’s distinctive wings. It is not a synonym, alias, or direct hypernym or hyponym of bird.",
+        "verdict": "pass"
+      },
+      "category": "鳥類",
+      "clarity": "Very clear.",
+      "concreteness": "Highly concrete.",
+      "definition": "A bat is a flying mammal with wings formed from skin stretched over long fingers.",
+      "dxy": 0.49045342206954956,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Extremely familiar.",
+      "generation_rank": 6,
+      "id": "c06-01-y-06",
+      "name": "bat",
+      "pair_id": "c06-01-06",
+      "pos": "noun",
+      "rank": 9,
+      "token_diff": 0,
+      "x_id": "c06-01",
+      "x_tokens": 1,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.3595465779304504,
+      "y_tokens": 1
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Low; a clear physical object.",
+      "audit": {
+        "id": "c06-01-y-07",
+        "missing_aliases": [],
+        "reason": "A clear, familiar noun definition of a bird’s feather. It is not a synonym, alias, or direct hypernym or hyponym of bird.",
+        "verdict": "pass"
+      },
+      "category": "鳥類",
+      "clarity": "Very clear.",
+      "concreteness": "Highly concrete.",
+      "definition": "A feather is a light covering that grows from the skin of a bird.",
+      "dxy": 0.31325316429138184,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Extremely familiar.",
+      "generation_rank": 7,
+      "id": "c06-01-y-07",
+      "name": "feather",
+      "pair_id": "c06-01-07",
+      "pos": "noun",
+      "rank": 12,
+      "token_diff": 1,
+      "x_id": "c06-01",
+      "x_tokens": 1,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.5367468357086181,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Moderate; the word has several common meanings.",
+      "audit": {
+        "id": "c06-01-y-08",
+        "missing_aliases": [],
+        "reason": "A clear noun definition covering animal and aircraft wings; the word’s other common senses are acknowledged by its stated ambiguity. It is not a synonym, alias, or direct hypernym or hyponym of bird.",
+        "verdict": "pass"
+      },
+      "category": "鳥類",
+      "clarity": "Clear.",
+      "concreteness": "Highly concrete.",
+      "definition": "A wing is a limb or surface used by an animal or machine to fly.",
+      "dxy": 0.408069908618927,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Extremely familiar.",
+      "generation_rank": 8,
+      "id": "c06-01-y-08",
+      "name": "wing",
+      "pair_id": "c06-01-08",
+      "pos": "noun",
+      "rank": 11,
+      "token_diff": 0,
+      "x_id": "c06-01",
+      "x_tokens": 1,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.441930091381073,
+      "y_tokens": 1
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Low; the animal-related meaning is clear.",
+      "audit": {
+        "id": "c06-01-y-09",
+        "missing_aliases": [],
+        "reason": "A familiar, clear noun definition, but it narrows nests to egg-laying or rearing young and omits structures used mainly for shelter or resting. It is not a synonym, alias, or direct hypernym or hyponym of bird.",
+        "verdict": "uncertain"
+      },
+      "category": "鳥類",
+      "clarity": "Very clear.",
+      "concreteness": "Highly concrete.",
+      "definition": "A nest is a structure made by an animal as a place to lay eggs or raise young.",
+      "dxy": 0.5038317441940308,
+      "eligible": false,
+      "excluded_reasons": [
+        "concept_audit_uncertain"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "Extremely familiar.",
+      "generation_rank": 9,
+      "id": "c06-01-y-09",
+      "name": "nest",
+      "pair_id": "c06-01-09",
+      "pos": "noun",
+      "rank": null,
+      "token_diff": 0,
+      "x_id": "c06-01",
+      "x_tokens": 1,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.3461682558059692,
+      "y_tokens": 1
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Low; a familiar biological object.",
+      "audit": {
+        "id": "c06-01-y-10",
+        "missing_aliases": [],
+        "reason": "The noun definition is clear but inaccurate as a general definition: eggs can be unfertilized and contain no embryo. It is not a synonym, alias, or direct hypernym or hyponym of bird.",
+        "verdict": "fail"
+      },
+      "category": "鳥類",
+      "clarity": "Very clear.",
+      "concreteness": "Highly concrete.",
+      "definition": "An egg is a reproductive body produced by a female animal and containing an embryo.",
+      "dxy": 0.5431967973709106,
+      "eligible": false,
+      "excluded_reasons": [
+        "concept_audit_fail"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "Extremely familiar.",
+      "generation_rank": 10,
+      "id": "c06-01-y-10",
+      "name": "egg",
+      "pair_id": "c06-01-10",
+      "pos": "noun",
+      "rank": null,
+      "token_diff": 0,
+      "x_id": "c06-01",
+      "x_tokens": 1,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.30680320262908933,
+      "y_tokens": 1
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Low; a familiar biological process.",
+      "audit": {
+        "id": "c06-01-y-11",
+        "missing_aliases": [],
+        "reason": "A familiar, clear noun definition that accurately describes seasonal animal movement. It is not a synonym, alias, or direct hypernym or hyponym of bird.",
+        "verdict": "pass"
+      },
+      "category": "鳥類",
+      "clarity": "Clear.",
+      "concreteness": "Moderately abstract.",
+      "definition": "Migration is the seasonal movement of animals from one region to another.",
+      "dxy": 0.701842725276947,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Very familiar.",
+      "generation_rank": 11,
+      "id": "c06-01-y-11",
+      "name": "migration",
+      "pair_id": "c06-01-11",
+      "pos": "noun",
+      "rank": 6,
+      "token_diff": 0,
+      "x_id": "c06-01",
+      "x_tokens": 1,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.14815727472305296,
+      "y_tokens": 1
+    },
+    {
+      "aliases": [
+        "flying"
+      ],
+      "ambiguity": "Moderate; it can also refer to an air journey.",
+      "audit": {
+        "id": "c06-01-y-12",
+        "missing_aliases": [
+          "flying"
+        ],
+        "reason": "A clear noun definition of movement through the air; the possible journey sense is noted in the stated ambiguity. It is not a synonym, alias, or direct hypernym or hyponym of bird.",
+        "verdict": "pass"
+      },
+      "category": "鳥類",
+      "clarity": "Clear.",
+      "concreteness": "Moderately concrete.",
+      "definition": "Flight is movement through the air using wings or another means of lift.",
+      "dxy": 0.5491732358932495,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Extremely familiar.",
+      "generation_rank": 12,
+      "id": "c06-01-y-12",
+      "name": "flight",
+      "pair_id": "c06-01-12",
+      "pos": "noun",
+      "rank": 8,
+      "token_diff": 0,
+      "x_id": "c06-01",
+      "x_tokens": 1,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.30082676410675047,
+      "y_tokens": 1
+    },
+    {
+      "aliases": [
+        "aeroplane",
+        "plane"
+      ],
+      "ambiguity": "Low; a clear type of aircraft.",
+      "audit": {
+        "id": "c06-01-y-13",
+        "missing_aliases": [
+          "plane"
+        ],
+        "reason": "A familiar, clear noun definition of an airplane. It is not a synonym, alias, or direct hypernym or hyponym of bird.",
+        "verdict": "pass"
+      },
+      "category": "鳥類",
+      "clarity": "Very clear.",
+      "concreteness": "Highly concrete.",
+      "definition": "An airplane is a powered aircraft with fixed wings.",
+      "dxy": 0.6516696214675903,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Extremely familiar.",
+      "generation_rank": 13,
+      "id": "c06-01-y-13",
+      "name": "airplane",
+      "pair_id": "c06-01-13",
+      "pos": "noun",
+      "rank": 7,
+      "token_diff": 1,
+      "x_id": "c06-01",
+      "x_tokens": 1,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.19833037853240965,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Low; a clear plant category.",
+      "audit": {
+        "id": "c06-01-y-14",
+        "missing_aliases": [],
+        "reason": "A familiar, clear noun definition of a tree. It is not a synonym, alias, or direct hypernym or hyponym of bird.",
+        "verdict": "pass"
+      },
+      "category": "鳥類",
+      "clarity": "Very clear.",
+      "concreteness": "Highly concrete.",
+      "definition": "A tree is a tall plant with a woody trunk and branches.",
+      "dxy": 0.7387539744377136,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": true,
+      "familiarity": "Extremely familiar.",
+      "generation_rank": 14,
+      "id": "c06-01-y-14",
+      "name": "tree",
+      "pair_id": "c06-01-14",
+      "pos": "noun",
+      "rank": 3,
+      "token_diff": 0,
+      "x_id": "c06-01",
+      "x_tokens": 1,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.11124602556228635,
+      "y_tokens": 1
+    },
+    {
+      "aliases": [
+        "woods"
+      ],
+      "ambiguity": "Low; a clear kind of landscape.",
+      "audit": {
+        "id": "c06-01-y-15",
+        "missing_aliases": [
+          "woods"
+        ],
+        "reason": "A familiar, clear noun definition of a forest. It is not a synonym, alias, or direct hypernym or hyponym of bird.",
+        "verdict": "pass"
+      },
+      "category": "鳥類",
+      "clarity": "Very clear.",
+      "concreteness": "Highly concrete.",
+      "definition": "A forest is a large area covered chiefly with trees.",
+      "dxy": 0.8459511995315552,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": true,
+      "familiarity": "Extremely familiar.",
+      "generation_rank": 15,
+      "id": "c06-01-y-15",
+      "name": "forest",
+      "pair_id": "c06-01-15",
+      "pos": "noun",
+      "rank": 1,
+      "token_diff": 0,
+      "x_id": "c06-01",
+      "x_tokens": 1,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.004048800468444802,
+      "y_tokens": 1
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Low; a clear plant structure.",
+      "audit": {
+        "id": "c06-01-y-16",
+        "missing_aliases": [],
+        "reason": "A familiar, clear noun definition that captures a seed’s capacity to grow into a plant. It is not a synonym, alias, or direct hypernym or hyponym of bird.",
+        "verdict": "pass"
+      },
+      "category": "鳥類",
+      "clarity": "Very clear.",
+      "concreteness": "Highly concrete.",
+      "definition": "A seed is a plant structure that can grow into a new plant.",
+      "dxy": 0.7379698157310486,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": true,
+      "familiarity": "Extremely familiar.",
+      "generation_rank": 16,
+      "id": "c06-01-y-16",
+      "name": "seed",
+      "pair_id": "c06-01-16",
+      "pos": "noun",
+      "rank": 4,
+      "token_diff": 0,
+      "x_id": "c06-01",
+      "x_tokens": 1,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.1120301842689514,
+      "y_tokens": 1
+    },
+    {
+      "aliases": [
+        "blossom"
+      ],
+      "ambiguity": "Low; a familiar plant structure.",
+      "audit": {
+        "id": "c06-01-y-17",
+        "missing_aliases": [
+          "blossom"
+        ],
+        "reason": "A familiar, clear noun definition of a flower, with seed production and petals described in accessible terms. It is not a synonym, alias, or direct hypernym or hyponym of bird.",
+        "verdict": "pass"
+      },
+      "category": "鳥類",
+      "clarity": "Very clear.",
+      "concreteness": "Highly concrete.",
+      "definition": "A flower is the part of a plant that produces seeds and often has colorful petals.",
+      "dxy": 0.7086828351020813,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": true,
+      "familiarity": "Extremely familiar.",
+      "generation_rank": 17,
+      "id": "c06-01-y-17",
+      "name": "flower",
+      "pair_id": "c06-01-17",
+      "pos": "noun",
+      "rank": 5,
+      "token_diff": 0,
+      "x_id": "c06-01",
+      "x_tokens": 1,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.14131716489791868,
+      "y_tokens": 1
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Low; a clear geographic feature.",
+      "audit": {
+        "id": "c06-01-y-18",
+        "missing_aliases": [],
+        "reason": "A familiar, clear noun definition of an ocean. It is not a synonym, alias, or direct hypernym or hyponym of bird.",
+        "verdict": "pass"
+      },
+      "category": "鳥類",
+      "clarity": "Very clear.",
+      "concreteness": "Highly concrete.",
+      "definition": "An ocean is a vast body of salt water covering much of Earth.",
+      "dxy": 0.7462613582611084,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": true,
+      "familiarity": "Extremely familiar.",
+      "generation_rank": 18,
+      "id": "c06-01-y-18",
+      "name": "ocean",
+      "pair_id": "c06-01-18",
+      "pos": "noun",
+      "rank": 2,
+      "token_diff": 1,
+      "x_id": "c06-01",
+      "x_tokens": 1,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.10373864173889158,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Low; a familiar insect.",
+      "audit": {
+        "id": "c06-01-y-19",
+        "missing_aliases": [],
+        "reason": "A familiar, clear noun definition that gives recognizable butterfly traits. It is not a synonym, alias, or direct hypernym or hyponym of bird.",
+        "verdict": "pass"
+      },
+      "category": "鳥類",
+      "clarity": "Very clear.",
+      "concreteness": "Highly concrete.",
+      "definition": "A butterfly is a flying insect with broad, often colorful wings.",
+      "dxy": 0.5330071449279785,
+      "eligible": false,
+      "excluded_reasons": [
+        "token_difference"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "Extremely familiar.",
+      "generation_rank": 19,
+      "id": "c06-01-y-19",
+      "name": "butterfly",
+      "pair_id": "c06-01-19",
+      "pos": "noun",
+      "rank": null,
+      "token_diff": 2,
+      "x_id": "c06-01",
+      "x_tokens": 1,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.31699285507202146,
+      "y_tokens": 3
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Moderate; it can refer to music or an animal's vocal sound.",
+      "audit": {
+        "id": "c06-01-y-20",
+        "missing_aliases": [],
+        "reason": "A familiar noun definition, but “short” and “recognizable melody” may exclude songs that do not fit those restrictions; the word also has the stated animal-vocalization sense. It is not a synonym, alias, or direct hypernym or hyponym of bird.",
+        "verdict": "uncertain"
+      },
+      "category": "鳥類",
+      "clarity": "Clear.",
+      "concreteness": "Moderately abstract.",
+      "definition": "A song is a short musical or vocal piece with a recognizable melody.",
+      "dxy": 0.764904260635376,
+      "eligible": false,
+      "excluded_reasons": [
+        "concept_audit_uncertain"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "Extremely familiar.",
+      "generation_rank": 20,
+      "id": "c06-01-y-20",
+      "name": "song",
+      "pair_id": "c06-01-20",
+      "pos": "noun",
+      "rank": null,
+      "token_diff": 0,
+      "x_id": "c06-01",
+      "x_tokens": 1,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.085095739364624,
+      "y_tokens": 1
+    }
+  ]
+}

@@ -1,0 +1,725 @@
+{
+  "models": {
+    "api": {
+      "model": "gpt-6-luna",
+      "reasoning_effort": "medium",
+      "temperature": null
+    },
+    "embedding": {
+      "id": "sentence-transformers/all-mpnet-base-v2",
+      "revision": "e8c3b32edf5434bc2275fc9bab85f82640a19130"
+    },
+    "models": {
+      "0.5B": {
+        "hidden_size": 896,
+        "id": "Qwen/Qwen2.5-0.5B-Instruct",
+        "layers": 24,
+        "revision": "7ae557604adf67be50417f59c2c2f167def9a775"
+      },
+      "1.5B": {
+        "id": "Qwen/Qwen2.5-1.5B-Instruct",
+        "revision": null
+      },
+      "3B": {
+        "id": "Qwen/Qwen2.5-3B-Instruct",
+        "revision": null
+      },
+      "7B": {
+        "id": "Qwen/Qwen2.5-7B-Instruct",
+        "revision": null
+      }
+    },
+    "primary": "0.5B"
+  },
+  "x": {
+    "aliases": [
+      "lorry"
+    ],
+    "ambiguity": "Low",
+    "audit": {
+      "id": "c01-06",
+      "missing_aliases": [],
+      "reason": "A very familiar noun, clearly and accurately defined. “Lorry” is an established alternate name.",
+      "verdict": "pass"
+    },
+    "category": "乗り物",
+    "clarity": "Clear and specific",
+    "concreteness": "Very high",
+    "definition": "A large motor vehicle used for carrying goods.",
+    "excluded_reasons": [],
+    "familiarity": "Very familiar",
+    "generation_rank": 6,
+    "id": "c01-06",
+    "name": "truck",
+    "pos": "noun"
+  },
+  "y_candidates": [
+    {
+      "aliases": [
+        "coach"
+      ],
+      "ambiguity": "Low; a familiar, specific meaning.",
+      "audit": {
+        "id": "c01-06-y-01",
+        "missing_aliases": [
+          "coach"
+        ],
+        "reason": "A familiar noun with a clear, accurate definition. It is distinct from a truck.",
+        "verdict": "pass"
+      },
+      "category": "乗り物",
+      "clarity": "Clear and specific.",
+      "concreteness": "Very high; a physical vehicle.",
+      "definition": "A large motor vehicle that carries passengers.",
+      "dxy": 0.2288333773612976,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Very familiar.",
+      "generation_rank": 1,
+      "id": "c01-06-y-01",
+      "name": "bus",
+      "pair_id": "c01-06-01",
+      "pos": "noun",
+      "rank": 18,
+      "token_diff": 0,
+      "x_id": "c01-06",
+      "x_tokens": 1,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.6211666226387024,
+      "y_tokens": 1
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Low; a familiar vehicle type.",
+      "audit": {
+        "id": "c01-06-y-02",
+        "missing_aliases": [],
+        "reason": "A familiar noun, clearly and accurately defined. It is not a synonym or direct hypernym or hyponym of truck.",
+        "verdict": "pass"
+      },
+      "category": "乗り物",
+      "clarity": "Clear and specific.",
+      "concreteness": "Very high; a physical vehicle.",
+      "definition": "A road vehicle with an enclosed body used for carrying people or goods.",
+      "dxy": 0.18514680862426758,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Very familiar.",
+      "generation_rank": 2,
+      "id": "c01-06-y-02",
+      "name": "van",
+      "pair_id": "c01-06-02",
+      "pos": "noun",
+      "rank": 19,
+      "token_diff": 0,
+      "x_id": "c01-06",
+      "x_tokens": 1,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.6648531913757324,
+      "y_tokens": 1
+    },
+    {
+      "aliases": [
+        "auto",
+        "automobile"
+      ],
+      "ambiguity": "Low; a familiar vehicle type.",
+      "audit": {
+        "id": "c01-06-y-03",
+        "missing_aliases": [
+          "auto"
+        ],
+        "reason": "A very familiar noun with a clear, accurate definition.",
+        "verdict": "pass"
+      },
+      "category": "乗り物",
+      "clarity": "Clear and specific.",
+      "concreteness": "Very high; a physical vehicle.",
+      "definition": "A road vehicle with an engine that usually carries a small number of people.",
+      "dxy": 0.2619571089744568,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Very familiar.",
+      "generation_rank": 3,
+      "id": "c01-06-y-03",
+      "name": "car",
+      "pair_id": "c01-06-03",
+      "pos": "noun",
+      "rank": 17,
+      "token_diff": 0,
+      "x_id": "c01-06",
+      "x_tokens": 1,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.5880428910255432,
+      "y_tokens": 1
+    },
+    {
+      "aliases": [
+        "bike",
+        "motorbike"
+      ],
+      "ambiguity": "Low; a familiar vehicle type.",
+      "audit": {
+        "id": "c01-06-y-04",
+        "missing_aliases": [
+          "bike"
+        ],
+        "reason": "A familiar noun, clearly and accurately defined. It is distinct from a truck.",
+        "verdict": "pass"
+      },
+      "category": "乗り物",
+      "clarity": "Clear and specific.",
+      "concreteness": "Very high; a physical vehicle.",
+      "definition": "A two-wheeled road vehicle powered by an engine.",
+      "dxy": 0.40213918685913086,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Very familiar.",
+      "generation_rank": 4,
+      "id": "c01-06-y-04",
+      "name": "motorcycle",
+      "pair_id": "c01-06-04",
+      "pos": "noun",
+      "rank": 11,
+      "token_diff": 1,
+      "x_id": "c01-06",
+      "x_tokens": 1,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.4478608131408691,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [
+        "bike",
+        "cycle"
+      ],
+      "ambiguity": "Low; a familiar vehicle type.",
+      "audit": {
+        "id": "c01-06-y-05",
+        "missing_aliases": [
+          "cycle"
+        ],
+        "reason": "A very familiar noun with a clear, accurate definition.",
+        "verdict": "pass"
+      },
+      "category": "乗り物",
+      "clarity": "Clear and specific.",
+      "concreteness": "Very high; a physical object.",
+      "definition": "A two-wheeled vehicle moved by turning pedals.",
+      "dxy": 0.5186339020729065,
+      "eligible": false,
+      "excluded_reasons": [
+        "duplicate_Y_alias"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "Very familiar.",
+      "generation_rank": 5,
+      "id": "c01-06-y-05",
+      "name": "bicycle",
+      "pair_id": "c01-06-05",
+      "pos": "noun",
+      "rank": null,
+      "token_diff": 1,
+      "x_id": "c01-06",
+      "x_tokens": 1,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.3313660979270935,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Low; a familiar mode of transport.",
+      "audit": {
+        "id": "c01-06-y-06",
+        "missing_aliases": [],
+        "reason": "A very familiar noun with a clear, accurate definition.",
+        "verdict": "pass"
+      },
+      "category": "乗り物",
+      "clarity": "Clear and specific.",
+      "concreteness": "Very high; a physical vehicle.",
+      "definition": "A series of connected railway cars pulled by a locomotive.",
+      "dxy": 0.5458968877792358,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": true,
+      "familiarity": "Very familiar.",
+      "generation_rank": 6,
+      "id": "c01-06-y-06",
+      "name": "train",
+      "pair_id": "c01-06-06",
+      "pos": "noun",
+      "rank": 3,
+      "token_diff": 0,
+      "x_id": "c01-06",
+      "x_tokens": 1,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.30410311222076414,
+      "y_tokens": 1
+    },
+    {
+      "aliases": [
+        "aeroplane",
+        "plane"
+      ],
+      "ambiguity": "Low; a familiar vehicle type.",
+      "audit": {
+        "id": "c01-06-y-07",
+        "missing_aliases": [],
+        "reason": "A very familiar noun with a clear, accurate definition; the listed alternatives are appropriate.",
+        "verdict": "pass"
+      },
+      "category": "乗り物",
+      "clarity": "Clear and specific.",
+      "concreteness": "Very high; a physical vehicle.",
+      "definition": "A powered vehicle with wings that flies through the air.",
+      "dxy": 0.49246418476104736,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Very familiar.",
+      "generation_rank": 7,
+      "id": "c01-06-y-07",
+      "name": "airplane",
+      "pair_id": "c01-06-07",
+      "pos": "noun",
+      "rank": 7,
+      "token_diff": 1,
+      "x_id": "c01-06",
+      "x_tokens": 1,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.3575358152389526,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [
+        "vessel"
+      ],
+      "ambiguity": "Low; a familiar kind of vessel.",
+      "audit": {
+        "id": "c01-06-y-08",
+        "missing_aliases": [
+          "vessel"
+        ],
+        "reason": "A familiar noun with a clear, accurate definition. The definition is broad but not misleading.",
+        "verdict": "pass"
+      },
+      "category": "乗り物",
+      "clarity": "Clear and specific.",
+      "concreteness": "Very high; a physical object.",
+      "definition": "A large vessel that travels on water.",
+      "dxy": 0.33304572105407715,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Very familiar.",
+      "generation_rank": 8,
+      "id": "c01-06-y-08",
+      "name": "ship",
+      "pair_id": "c01-06-08",
+      "pos": "noun",
+      "rank": 16,
+      "token_diff": 0,
+      "x_id": "c01-06",
+      "x_tokens": 1,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.5169542789459228,
+      "y_tokens": 1
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Low; a common transport-related activity.",
+      "audit": {
+        "id": "c01-06-y-09",
+        "missing_aliases": [],
+        "reason": "A familiar noun; the definition clearly describes the act of delivering goods and is distinct from truck.",
+        "verdict": "pass"
+      },
+      "category": "乗り物",
+      "clarity": "Clear and specific.",
+      "concreteness": "Medium; an action rather than an object.",
+      "definition": "The act of taking goods to a person or place.",
+      "dxy": 0.532660722732544,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": true,
+      "familiarity": "Very familiar.",
+      "generation_rank": 9,
+      "id": "c01-06-y-09",
+      "name": "delivery",
+      "pair_id": "c01-06-09",
+      "pos": "noun",
+      "rank": 4,
+      "token_diff": 0,
+      "x_id": "c01-06",
+      "x_tokens": 1,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.31733927726745603,
+      "y_tokens": 1
+    },
+    {
+      "aliases": [
+        "freight"
+      ],
+      "ambiguity": "Low; a common term for transported goods.",
+      "audit": {
+        "id": "c01-06-y-10",
+        "missing_aliases": [],
+        "reason": "A familiar noun with a clear, accurate definition; the listed alternative is appropriate.",
+        "verdict": "pass"
+      },
+      "category": "乗り物",
+      "clarity": "Clear and specific.",
+      "concreteness": "High; it refers to physical goods.",
+      "definition": "Goods carried by a vehicle, ship, or aircraft.",
+      "dxy": 0.3527005910873413,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Familiar.",
+      "generation_rank": 10,
+      "id": "c01-06-y-10",
+      "name": "cargo",
+      "pair_id": "c01-06-10",
+      "pos": "noun",
+      "rank": 13,
+      "token_diff": 0,
+      "x_id": "c01-06",
+      "x_tokens": 1,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.49729940891265867,
+      "y_tokens": 1
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Low; a familiar occupation or role.",
+      "audit": {
+        "id": "c01-06-y-11",
+        "missing_aliases": [],
+        "reason": "A very familiar noun with a clear, accurate definition.",
+        "verdict": "pass"
+      },
+      "category": "乗り物",
+      "clarity": "Clear and specific.",
+      "concreteness": "Very high; a person.",
+      "definition": "A person who operates a vehicle.",
+      "dxy": 0.4337162971496582,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Very familiar.",
+      "generation_rank": 11,
+      "id": "c01-06-y-11",
+      "name": "driver",
+      "pair_id": "c01-06-11",
+      "pos": "noun",
+      "rank": 9,
+      "token_diff": 0,
+      "x_id": "c01-06",
+      "x_tokens": 1,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.4162837028503418,
+      "y_tokens": 1
+    },
+    {
+      "aliases": [
+        "storehouse"
+      ],
+      "ambiguity": "Low; a familiar kind of building.",
+      "audit": {
+        "id": "c01-06-y-12",
+        "missing_aliases": [
+          "storehouse"
+        ],
+        "reason": "A familiar noun with a clear, accurate definition.",
+        "verdict": "pass"
+      },
+      "category": "乗り物",
+      "clarity": "Clear and specific.",
+      "concreteness": "Very high; a physical place.",
+      "definition": "A large building used for storing goods.",
+      "dxy": 0.5020716190338135,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Familiar.",
+      "generation_rank": 12,
+      "id": "c01-06-y-12",
+      "name": "warehouse",
+      "pair_id": "c01-06-12",
+      "pos": "noun",
+      "rank": 6,
+      "token_diff": 0,
+      "x_id": "c01-06",
+      "x_tokens": 1,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.3479283809661865,
+      "y_tokens": 1
+    },
+    {
+      "aliases": [
+        "freeway",
+        "main road"
+      ],
+      "ambiguity": "Low; a familiar kind of road.",
+      "audit": {
+        "id": "c01-06-y-13",
+        "missing_aliases": [
+          "freeway"
+        ],
+        "reason": "A familiar noun with a clear definition; the exact scope of highway varies somewhat by region.",
+        "verdict": "pass"
+      },
+      "category": "乗り物",
+      "clarity": "Clear and specific.",
+      "concreteness": "High; a physical route.",
+      "definition": "A main public road for fast travel between places.",
+      "dxy": 0.5603659749031067,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": true,
+      "familiarity": "Very familiar.",
+      "generation_rank": 13,
+      "id": "c01-06-y-13",
+      "name": "highway",
+      "pair_id": "c01-06-13",
+      "pos": "noun",
+      "rank": 2,
+      "token_diff": 1,
+      "x_id": "c01-06",
+      "x_tokens": 1,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.2896340250968933,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [
+        "tyre"
+      ],
+      "ambiguity": "Low; a familiar vehicle part.",
+      "audit": {
+        "id": "c01-06-y-14",
+        "missing_aliases": [],
+        "reason": "A very familiar noun with a clear, accurate definition; the listed spelling variant is appropriate.",
+        "verdict": "pass"
+      },
+      "category": "乗り物",
+      "clarity": "Clear and specific.",
+      "concreteness": "Very high; a physical object.",
+      "definition": "A thick rubber covering around the wheel of a vehicle.",
+      "dxy": 0.478523850440979,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Very familiar.",
+      "generation_rank": 14,
+      "id": "c01-06-y-14",
+      "name": "tire",
+      "pair_id": "c01-06-14",
+      "pos": "noun",
+      "rank": 8,
+      "token_diff": 1,
+      "x_id": "c01-06",
+      "x_tokens": 1,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.371476149559021,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [
+        "motor"
+      ],
+      "ambiguity": "Medium; the word has several technical uses.",
+      "audit": {
+        "id": "c01-06-y-15",
+        "missing_aliases": [],
+        "reason": "A very familiar noun. The definition clearly identifies the vehicle-related sense, despite the word's other uses.",
+        "verdict": "pass"
+      },
+      "category": "乗り物",
+      "clarity": "Clear in this context.",
+      "concreteness": "Very high; a physical machine.",
+      "definition": "A machine that uses energy to make a vehicle move.",
+      "dxy": 0.34804344177246094,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Very familiar.",
+      "generation_rank": 15,
+      "id": "c01-06-y-15",
+      "name": "engine",
+      "pair_id": "c01-06-15",
+      "pos": "noun",
+      "rank": 14,
+      "token_diff": 0,
+      "x_id": "c01-06",
+      "x_tokens": 1,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.501956558227539,
+      "y_tokens": 1
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Low; a familiar source of energy.",
+      "audit": {
+        "id": "c01-06-y-16",
+        "missing_aliases": [],
+        "reason": "A very familiar noun with a clear, accurate definition.",
+        "verdict": "pass"
+      },
+      "category": "乗り物",
+      "clarity": "Clear and specific.",
+      "concreteness": "High; it is a physical substance.",
+      "definition": "A substance burned to provide energy for an engine.",
+      "dxy": 0.6023157835006714,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": true,
+      "familiarity": "Very familiar.",
+      "generation_rank": 16,
+      "id": "c01-06-y-16",
+      "name": "fuel",
+      "pair_id": "c01-06-16",
+      "pos": "noun",
+      "rank": 1,
+      "token_diff": 0,
+      "x_id": "c01-06",
+      "x_tokens": 1,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.2476842164993286,
+      "y_tokens": 1
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Medium; it can also mean a film preview.",
+      "audit": {
+        "id": "c01-06-y-17",
+        "missing_aliases": [],
+        "reason": "A familiar noun with a clear, accurate vehicle definition; the alternate film-related sense does not make this definition unclear.",
+        "verdict": "pass"
+      },
+      "category": "乗り物",
+      "clarity": "Clear in this context.",
+      "concreteness": "Very high; a physical vehicle.",
+      "definition": "A wheeled vehicle designed to be pulled by another vehicle.",
+      "dxy": 0.3452284336090088,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Familiar.",
+      "generation_rank": 17,
+      "id": "c01-06-y-17",
+      "name": "trailer",
+      "pair_id": "c01-06-17",
+      "pos": "noun",
+      "rank": 15,
+      "token_diff": 1,
+      "x_id": "c01-06",
+      "x_tokens": 1,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.5047715663909912,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Low; a familiar item in shipping.",
+      "audit": {
+        "id": "c01-06-y-18",
+        "missing_aliases": [],
+        "reason": "A familiar noun with a clear, accurate definition of a common goods-handling platform.",
+        "verdict": "pass"
+      },
+      "category": "乗り物",
+      "clarity": "Clear and specific.",
+      "concreteness": "Very high; a physical object.",
+      "definition": "A flat platform used for storing and moving goods.",
+      "dxy": 0.43175727128982544,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Familiar.",
+      "generation_rank": 18,
+      "id": "c01-06-y-18",
+      "name": "pallet",
+      "pair_id": "c01-06-18",
+      "pos": "noun",
+      "rank": 10,
+      "token_diff": 1,
+      "x_id": "c01-06",
+      "x_tokens": 1,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.41824272871017454,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Medium; the word also names a large bird.",
+      "audit": {
+        "id": "c01-06-y-19",
+        "missing_aliases": [],
+        "reason": "A familiar noun with a clear, accurate machine definition; the separate bird sense does not make this definition unclear.",
+        "verdict": "pass"
+      },
+      "category": "乗り物",
+      "clarity": "Clear in this context.",
+      "concreteness": "Very high; a physical machine.",
+      "definition": "A machine with a long arm used to lift and move heavy objects.",
+      "dxy": 0.3627128601074219,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Familiar.",
+      "generation_rank": 19,
+      "id": "c01-06-y-19",
+      "name": "crane",
+      "pair_id": "c01-06-19",
+      "pos": "noun",
+      "rank": 12,
+      "token_diff": 1,
+      "x_id": "c01-06",
+      "x_tokens": 1,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.4872871398925781,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [
+        "road traffic"
+      ],
+      "ambiguity": "Medium; the word has several related meanings.",
+      "audit": {
+        "id": "c01-06-y-20",
+        "missing_aliases": [
+          "road traffic"
+        ],
+        "reason": "A very familiar noun with a clear definition of the vehicle-flow sense; the word also has broader uses.",
+        "verdict": "pass"
+      },
+      "category": "乗り物",
+      "clarity": "Clear and specific.",
+      "concreteness": "Medium; it describes a moving flow of vehicles.",
+      "definition": "Vehicles moving along a road or through an area.",
+      "dxy": 0.528511643409729,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": true,
+      "familiarity": "Very familiar.",
+      "generation_rank": 20,
+      "id": "c01-06-y-20",
+      "name": "traffic",
+      "pair_id": "c01-06-20",
+      "pos": "noun",
+      "rank": 5,
+      "token_diff": 0,
+      "x_id": "c01-06",
+      "x_tokens": 1,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.321488356590271,
+      "y_tokens": 1
+    }
+  ]
+}

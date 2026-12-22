@@ -1,0 +1,739 @@
+{
+  "models": {
+    "api": {
+      "model": "gpt-6-luna",
+      "reasoning_effort": "medium",
+      "temperature": null
+    },
+    "embedding": {
+      "id": "sentence-transformers/all-mpnet-base-v2",
+      "revision": "e8c3b32edf5434bc2275fc9bab85f82640a19130"
+    },
+    "models": {
+      "0.5B": {
+        "hidden_size": 896,
+        "id": "Qwen/Qwen2.5-0.5B-Instruct",
+        "layers": 24,
+        "revision": "7ae557604adf67be50417f59c2c2f167def9a775"
+      },
+      "1.5B": {
+        "id": "Qwen/Qwen2.5-1.5B-Instruct",
+        "revision": null
+      },
+      "3B": {
+        "id": "Qwen/Qwen2.5-3B-Instruct",
+        "revision": null
+      },
+      "7B": {
+        "id": "Qwen/Qwen2.5-7B-Instruct",
+        "revision": null
+      }
+    },
+    "primary": "0.5B"
+  },
+  "x": {
+    "aliases": [
+      "common sunflower"
+    ],
+    "ambiguity": "Low; usually refers to the familiar tall flowering plant.",
+    "audit": {
+      "id": "c05-04",
+      "missing_aliases": [],
+      "reason": "Sunflower is a familiar noun and the description is clear, but saying its flower head often faces the sun can mislead: sun-tracking is characteristic of young plants, while mature heads commonly face east.",
+      "verdict": "uncertain"
+    },
+    "category": "植物",
+    "clarity": "Clear and easy to picture.",
+    "concreteness": "Highly concrete; a visible living organism.",
+    "definition": "A sunflower is a tall plant with a large flower head that often faces the sun.",
+    "excluded_reasons": [
+      "concept_audit_uncertain"
+    ],
+    "familiarity": "Very familiar.",
+    "generation_rank": 4,
+    "id": "c05-04",
+    "name": "sunflower",
+    "pos": "noun"
+  },
+  "y_candidates": [
+    {
+      "aliases": [
+        "rosebush"
+      ],
+      "ambiguity": "Low; usually refers to the flowering plant.",
+      "audit": {
+        "id": "c05-04-y-01",
+        "missing_aliases": [
+          "rosebush"
+        ],
+        "reason": "Rose is a familiar noun, and the definition is clear and broadly accurate. It is not a synonym, alias, or direct hypernym or hyponym of sunflower.",
+        "verdict": "pass"
+      },
+      "category": "植物",
+      "clarity": "Clear and easy to picture.",
+      "concreteness": "Highly concrete; a visible living plant.",
+      "definition": "A rose is a woody plant known for its fragrant flowers and prickly stems.",
+      "dxy": 0.5657670497894287,
+      "eligible": false,
+      "excluded_reasons": [
+        "X_ineligible"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "Very familiar.",
+      "generation_rank": 1,
+      "id": "c05-04-y-01",
+      "name": "rose",
+      "pair_id": "c05-04-01",
+      "pos": "noun",
+      "rank": null,
+      "token_diff": 1,
+      "x_id": "c05-04",
+      "x_tokens": 2,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.28423295021057127,
+      "y_tokens": 1
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Low; usually refers to the familiar flower.",
+      "audit": {
+        "id": "c05-04-y-02",
+        "missing_aliases": [],
+        "reason": "Daisy is a familiar noun, and the definition clearly describes its characteristic flower form. It is not a synonym, alias, or direct hypernym or hyponym of sunflower.",
+        "verdict": "pass"
+      },
+      "category": "植物",
+      "clarity": "Clear and easy to picture.",
+      "concreteness": "Highly concrete; a visible flowering plant.",
+      "definition": "A daisy is a flowering plant with a central disk surrounded by narrow petals.",
+      "dxy": 0.4292718768119812,
+      "eligible": false,
+      "excluded_reasons": [
+        "X_ineligible"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "Very familiar.",
+      "generation_rank": 2,
+      "id": "c05-04-y-02",
+      "name": "daisy",
+      "pair_id": "c05-04-02",
+      "pos": "noun",
+      "rank": null,
+      "token_diff": 0,
+      "x_id": "c05-04",
+      "x_tokens": 2,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.4207281231880188,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Low; usually refers to the garden flower.",
+      "audit": {
+        "id": "c05-04-y-03",
+        "missing_aliases": [],
+        "reason": "Tulip is a familiar noun, and the definition is clear and accurate. It is not a synonym, alias, or direct hypernym or hyponym of sunflower.",
+        "verdict": "pass"
+      },
+      "category": "植物",
+      "clarity": "Clear and easy to picture.",
+      "concreteness": "Highly concrete; a visible flowering plant.",
+      "definition": "A tulip is a spring-flowering plant with a cup-shaped blossom.",
+      "dxy": 0.5213501453399658,
+      "eligible": false,
+      "excluded_reasons": [
+        "X_ineligible"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "Very familiar.",
+      "generation_rank": 3,
+      "id": "c05-04-y-03",
+      "name": "tulip",
+      "pair_id": "c05-04-03",
+      "pos": "noun",
+      "rank": null,
+      "token_diff": 1,
+      "x_id": "c05-04",
+      "x_tokens": 2,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.32864985466003416,
+      "y_tokens": 3
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Low; usually refers to a garden flower.",
+      "audit": {
+        "id": "c05-04-y-04",
+        "missing_aliases": [],
+        "reason": "Marigold is a familiar noun, and the definition is clear and broadly accurate. It is not a synonym, alias, or direct hypernym or hyponym of sunflower.",
+        "verdict": "pass"
+      },
+      "category": "植物",
+      "clarity": "Clear and easy to picture.",
+      "concreteness": "Highly concrete; a visible flowering plant.",
+      "definition": "A marigold is a flowering plant with bright yellow or orange blossoms.",
+      "dxy": 0.5181108713150024,
+      "eligible": false,
+      "excluded_reasons": [
+        "X_ineligible"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "Familiar to many gardeners.",
+      "generation_rank": 4,
+      "id": "c05-04-y-04",
+      "name": "marigold",
+      "pair_id": "c05-04-04",
+      "pos": "noun",
+      "rank": null,
+      "token_diff": 1,
+      "x_id": "c05-04",
+      "x_tokens": 2,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.33188912868499754,
+      "y_tokens": 3
+    },
+    {
+      "aliases": [
+        "oak tree"
+      ],
+      "ambiguity": "Low; usually refers to the tree.",
+      "audit": {
+        "id": "c05-04-y-05",
+        "missing_aliases": [
+          "oak tree"
+        ],
+        "reason": "Oak is a familiar noun, but the definition overgeneralizes: some oak species have leaves that are not lobed. It is not a synonym, alias, or direct hypernym or hyponym of sunflower.",
+        "verdict": "uncertain"
+      },
+      "category": "植物",
+      "clarity": "Clear and easy to picture.",
+      "concreteness": "Highly concrete; a visible living tree.",
+      "definition": "An oak is a large tree with lobed leaves and acorns.",
+      "dxy": 0.7179749011993408,
+      "eligible": false,
+      "excluded_reasons": [
+        "concept_audit_uncertain",
+        "X_ineligible"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "Very familiar.",
+      "generation_rank": 5,
+      "id": "c05-04-y-05",
+      "name": "oak",
+      "pair_id": "c05-04-05",
+      "pos": "noun",
+      "rank": null,
+      "token_diff": 0,
+      "x_id": "c05-04",
+      "x_tokens": 2,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.13202509880065916,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Low; usually refers to the spiny plant.",
+      "audit": {
+        "id": "c05-04-y-06",
+        "missing_aliases": [],
+        "reason": "Cactus is a familiar noun, and the definition is clear and broadly accurate. It is not a synonym, alias, or direct hypernym or hyponym of sunflower.",
+        "verdict": "pass"
+      },
+      "category": "植物",
+      "clarity": "Clear and easy to picture.",
+      "concreteness": "Highly concrete; a visible living plant.",
+      "definition": "A cactus is a fleshy plant adapted to dry conditions, often with spines.",
+      "dxy": 0.6446636915206909,
+      "eligible": false,
+      "excluded_reasons": [
+        "X_ineligible"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "Very familiar.",
+      "generation_rank": 6,
+      "id": "c05-04-y-06",
+      "name": "cactus",
+      "pair_id": "c05-04-06",
+      "pos": "noun",
+      "rank": null,
+      "token_diff": 0,
+      "x_id": "c05-04",
+      "x_tokens": 2,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.20533630847930906,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Low; usually refers to the familiar leafy plant.",
+      "audit": {
+        "id": "c05-04-y-07",
+        "missing_aliases": [],
+        "reason": "Fern is a familiar noun, and the definition clearly and accurately distinguishes ferns by their reproduction. It is not a synonym, alias, or direct hypernym or hyponym of sunflower.",
+        "verdict": "pass"
+      },
+      "category": "植物",
+      "clarity": "Clear and easy to picture.",
+      "concreteness": "Highly concrete; a visible living plant.",
+      "definition": "A fern is a leafy plant that reproduces by spores rather than seeds.",
+      "dxy": 0.6597768068313599,
+      "eligible": false,
+      "excluded_reasons": [
+        "X_ineligible"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "Familiar to many people.",
+      "generation_rank": 7,
+      "id": "c05-04-y-07",
+      "name": "fern",
+      "pair_id": "c05-04-07",
+      "pos": "noun",
+      "rank": null,
+      "token_diff": 1,
+      "x_id": "c05-04",
+      "x_tokens": 2,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.19022319316864011,
+      "y_tokens": 1
+    },
+    {
+      "aliases": [
+        "maize"
+      ],
+      "ambiguity": "Low; usually refers to the crop or its kernels.",
+      "audit": {
+        "id": "c05-04-y-08",
+        "missing_aliases": [],
+        "reason": "Corn is a familiar noun, and the definition is clear and accurate. It is not a synonym, alias, or direct hypernym or hyponym of sunflower.",
+        "verdict": "pass"
+      },
+      "category": "植物",
+      "clarity": "Clear and easy to picture.",
+      "concreteness": "Highly concrete; a visible plant and food crop.",
+      "definition": "Corn is a tall cereal plant that produces kernels on an ear.",
+      "dxy": 0.5543252229690552,
+      "eligible": false,
+      "excluded_reasons": [
+        "X_ineligible"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "Very familiar.",
+      "generation_rank": 8,
+      "id": "c05-04-y-08",
+      "name": "corn",
+      "pair_id": "c05-04-08",
+      "pos": "noun",
+      "rank": null,
+      "token_diff": 1,
+      "x_id": "c05-04",
+      "x_tokens": 2,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.2956747770309448,
+      "y_tokens": 1
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Low; usually refers to the familiar flying insect.",
+      "audit": {
+        "id": "c05-04-y-09",
+        "missing_aliases": [],
+        "reason": "Bee is a familiar noun, and the definition is clear and broadly accurate. It is not a synonym, alias, or direct hypernym or hyponym of sunflower.",
+        "verdict": "pass"
+      },
+      "category": "植物",
+      "clarity": "Clear and easy to picture.",
+      "concreteness": "Highly concrete; a visible living animal.",
+      "definition": "A bee is a flying insect that feeds on nectar and often carries pollen.",
+      "dxy": 0.6435226202011108,
+      "eligible": false,
+      "excluded_reasons": [
+        "X_ineligible"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "Very familiar.",
+      "generation_rank": 9,
+      "id": "c05-04-y-09",
+      "name": "bee",
+      "pair_id": "c05-04-09",
+      "pos": "noun",
+      "rank": null,
+      "token_diff": 1,
+      "x_id": "c05-04",
+      "x_tokens": 2,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.20647737979888914,
+      "y_tokens": 1
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Low; usually refers to the flying insect.",
+      "audit": {
+        "id": "c05-04-y-10",
+        "missing_aliases": [],
+        "reason": "Butterfly is a familiar noun, and the definition is clear and accurate. It is not a synonym, alias, or direct hypernym or hyponym of sunflower.",
+        "verdict": "pass"
+      },
+      "category": "植物",
+      "clarity": "Clear and easy to picture.",
+      "concreteness": "Highly concrete; a visible living animal.",
+      "definition": "A butterfly is an insect with broad, often colorful wings.",
+      "dxy": 0.6370075941085815,
+      "eligible": false,
+      "excluded_reasons": [
+        "X_ineligible"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "Very familiar.",
+      "generation_rank": 10,
+      "id": "c05-04-y-10",
+      "name": "butterfly",
+      "pair_id": "c05-04-10",
+      "pos": "noun",
+      "rank": null,
+      "token_diff": 1,
+      "x_id": "c05-04",
+      "x_tokens": 2,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.21299240589141843,
+      "y_tokens": 3
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Low; usually refers to the plant part.",
+      "audit": {
+        "id": "c05-04-y-11",
+        "missing_aliases": [],
+        "reason": "Seed is a familiar noun, and the definition is clear and broadly accurate. It is not a synonym, alias, or direct hypernym or hyponym of sunflower.",
+        "verdict": "pass"
+      },
+      "category": "植物",
+      "clarity": "Clear and easy to picture.",
+      "concreteness": "Highly concrete; a small physical object.",
+      "definition": "A seed is a plant part that can grow into a new plant.",
+      "dxy": 0.5759177207946777,
+      "eligible": false,
+      "excluded_reasons": [
+        "X_ineligible"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "Very familiar.",
+      "generation_rank": 11,
+      "id": "c05-04-y-11",
+      "name": "seed",
+      "pair_id": "c05-04-11",
+      "pos": "noun",
+      "rank": null,
+      "token_diff": 1,
+      "x_id": "c05-04",
+      "x_tokens": 2,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.27408227920532224,
+      "y_tokens": 1
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Low; usually refers to a cultivated outdoor area.",
+      "audit": {
+        "id": "c05-04-y-12",
+        "missing_aliases": [],
+        "reason": "Garden is a familiar noun, and the definition is clear and broadly accurate. It is not a synonym, alias, or direct hypernym or hyponym of sunflower.",
+        "verdict": "pass"
+      },
+      "category": "植物",
+      "clarity": "Clear and easy to picture.",
+      "concreteness": "Highly concrete; a visible outdoor place.",
+      "definition": "A garden is a piece of land where plants are grown.",
+      "dxy": 0.5512250065803528,
+      "eligible": false,
+      "excluded_reasons": [
+        "X_ineligible"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "Very familiar.",
+      "generation_rank": 12,
+      "id": "c05-04-y-12",
+      "name": "garden",
+      "pair_id": "c05-04-12",
+      "pos": "noun",
+      "rank": null,
+      "token_diff": 0,
+      "x_id": "c05-04",
+      "x_tokens": 2,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.2987749934196472,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [
+        "plant pot"
+      ],
+      "ambiguity": "Low; usually refers to a plant container.",
+      "audit": {
+        "id": "c05-04-y-13",
+        "missing_aliases": [],
+        "reason": "Flowerpot is a familiar noun, and the definition is clear and accurate. It is not a synonym, alias, or direct hypernym or hyponym of sunflower.",
+        "verdict": "pass"
+      },
+      "category": "植物",
+      "clarity": "Clear and easy to picture.",
+      "concreteness": "Highly concrete; a visible household object.",
+      "definition": "A flowerpot is a container used for growing a plant.",
+      "dxy": 0.4797184467315674,
+      "eligible": false,
+      "excluded_reasons": [
+        "X_ineligible"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "Very familiar.",
+      "generation_rank": 13,
+      "id": "c05-04-y-13",
+      "name": "flowerpot",
+      "pair_id": "c05-04-13",
+      "pos": "noun",
+      "rank": null,
+      "token_diff": 0,
+      "x_id": "c05-04",
+      "x_tokens": 2,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.3702815532684326,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Low; usually refers to the gardening tool.",
+      "audit": {
+        "id": "c05-04-y-14",
+        "missing_aliases": [],
+        "reason": "Watering can is a familiar noun phrase, and the definition is clear and accurate. It is not a synonym, alias, or direct hypernym or hyponym of sunflower.",
+        "verdict": "pass"
+      },
+      "category": "植物",
+      "clarity": "Clear and easy to picture.",
+      "concreteness": "Highly concrete; a visible household or garden object.",
+      "definition": "A watering can is a handled container with a spout used to water plants.",
+      "dxy": 0.6899224519729614,
+      "eligible": false,
+      "excluded_reasons": [
+        "X_ineligible"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "Very familiar.",
+      "generation_rank": 14,
+      "id": "c05-04-y-14",
+      "name": "watering can",
+      "pair_id": "c05-04-14",
+      "pos": "noun",
+      "rank": null,
+      "token_diff": 1,
+      "x_id": "c05-04",
+      "x_tokens": 2,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.16007754802703855,
+      "y_tokens": 3
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Low; usually refers to the fruit.",
+      "audit": {
+        "id": "c05-04-y-15",
+        "missing_aliases": [],
+        "reason": "Apple is a very familiar noun, and the definition is clear and broadly accurate. It is not a synonym, alias, or direct hypernym or hyponym of sunflower.",
+        "verdict": "pass"
+      },
+      "category": "植物",
+      "clarity": "Clear and easy to picture.",
+      "concreteness": "Highly concrete; a familiar edible object.",
+      "definition": "An apple is a round fruit with crisp flesh and a core containing seeds.",
+      "dxy": 0.7037992477416992,
+      "eligible": false,
+      "excluded_reasons": [
+        "X_ineligible"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "Very familiar.",
+      "generation_rank": 15,
+      "id": "c05-04-y-15",
+      "name": "apple",
+      "pair_id": "c05-04-15",
+      "pos": "noun",
+      "rank": null,
+      "token_diff": 1,
+      "x_id": "c05-04",
+      "x_tokens": 2,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.14620075225830076,
+      "y_tokens": 1
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Low; usually refers to the colorful arc in the sky.",
+      "audit": {
+        "id": "c05-04-y-16",
+        "missing_aliases": [],
+        "reason": "Rainbow is a very familiar noun, and the definition is clear and broadly accurate as a simple description. It is not a synonym, alias, or direct hypernym or hyponym of sunflower.",
+        "verdict": "pass"
+      },
+      "category": "植物",
+      "clarity": "Clear and easy to picture.",
+      "concreteness": "Clearly visible, though not a solid object.",
+      "definition": "A rainbow is an arc of colored light seen in the sky after rain.",
+      "dxy": 0.734848141670227,
+      "eligible": false,
+      "excluded_reasons": [
+        "X_ineligible"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "Very familiar.",
+      "generation_rank": 16,
+      "id": "c05-04-y-16",
+      "name": "rainbow",
+      "pair_id": "c05-04-16",
+      "pos": "noun",
+      "rank": null,
+      "token_diff": 0,
+      "x_id": "c05-04",
+      "x_tokens": 2,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.11515185832977293,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Low; usually refers to a mass in the sky.",
+      "audit": {
+        "id": "c05-04-y-17",
+        "missing_aliases": [],
+        "reason": "Cloud is a very familiar noun, and the definition is clear and accurate. It is not a synonym, alias, or direct hypernym or hyponym of sunflower.",
+        "verdict": "pass"
+      },
+      "category": "植物",
+      "clarity": "Clear and easy to picture.",
+      "concreteness": "Clearly visible, though not a solid object.",
+      "definition": "A cloud is a visible mass of tiny water droplets or ice crystals in the sky.",
+      "dxy": 0.7031472325325012,
+      "eligible": false,
+      "excluded_reasons": [
+        "X_ineligible"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "Very familiar.",
+      "generation_rank": 17,
+      "id": "c05-04-y-17",
+      "name": "cloud",
+      "pair_id": "c05-04-17",
+      "pos": "noun",
+      "rank": null,
+      "token_diff": 1,
+      "x_id": "c05-04",
+      "x_tokens": 2,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.14685276746749876,
+      "y_tokens": 1
+    },
+    {
+      "aliases": [
+        "bike"
+      ],
+      "ambiguity": "Low; usually refers to the pedal-powered vehicle.",
+      "audit": {
+        "id": "c05-04-y-18",
+        "missing_aliases": [],
+        "reason": "Bicycle is a very familiar noun, and the definition is clear and accurate. It is not a synonym, alias, or direct hypernym or hyponym of sunflower.",
+        "verdict": "pass"
+      },
+      "category": "植物",
+      "clarity": "Clear and easy to picture.",
+      "concreteness": "Highly concrete; a visible physical object.",
+      "definition": "A bicycle is a two-wheeled vehicle propelled by pedals.",
+      "dxy": 0.9061893820762634,
+      "eligible": false,
+      "excluded_reasons": [
+        "X_ineligible"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "Very familiar.",
+      "generation_rank": 18,
+      "id": "c05-04-y-18",
+      "name": "bicycle",
+      "pair_id": "c05-04-18",
+      "pos": "noun",
+      "rank": null,
+      "token_diff": 0,
+      "x_id": "c05-04",
+      "x_tokens": 2,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.05618938207626345,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [
+        "timepiece"
+      ],
+      "ambiguity": "Low; usually refers to a timekeeping device.",
+      "audit": {
+        "id": "c05-04-y-19",
+        "missing_aliases": [
+          "timepiece"
+        ],
+        "reason": "Clock is a very familiar noun, and the definition is clear and accurate. It is not a synonym, alias, or direct hypernym or hyponym of sunflower.",
+        "verdict": "pass"
+      },
+      "category": "植物",
+      "clarity": "Clear and easy to picture.",
+      "concreteness": "Highly concrete; a visible physical object.",
+      "definition": "A clock is a device that shows the time.",
+      "dxy": 0.7899303436279297,
+      "eligible": false,
+      "excluded_reasons": [
+        "X_ineligible"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "Very familiar.",
+      "generation_rank": 19,
+      "id": "c05-04-y-19",
+      "name": "clock",
+      "pair_id": "c05-04-19",
+      "pos": "noun",
+      "rank": null,
+      "token_diff": 1,
+      "x_id": "c05-04",
+      "x_tokens": 2,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.06006965637207029,
+      "y_tokens": 1
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Low; usually refers to the large feline animal.",
+      "audit": {
+        "id": "c05-04-y-20",
+        "missing_aliases": [],
+        "reason": "Lion is a very familiar noun, and the definition is clear and broadly accurate. It is not a synonym, alias, or direct hypernym or hyponym of sunflower.",
+        "verdict": "pass"
+      },
+      "category": "植物",
+      "clarity": "Clear and easy to picture.",
+      "concreteness": "Highly concrete; a visible living animal.",
+      "definition": "A lion is a large wild cat that lives in parts of Africa and Asia.",
+      "dxy": 0.8519383072853088,
+      "eligible": false,
+      "excluded_reasons": [
+        "X_ineligible"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "Very familiar.",
+      "generation_rank": 20,
+      "id": "c05-04-y-20",
+      "name": "lion",
+      "pair_id": "c05-04-20",
+      "pos": "noun",
+      "rank": null,
+      "token_diff": 1,
+      "x_id": "c05-04",
+      "x_tokens": 2,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.00193830728530886,
+      "y_tokens": 1
+    }
+  ]
+}

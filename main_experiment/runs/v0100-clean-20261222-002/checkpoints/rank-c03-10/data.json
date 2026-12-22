@@ -1,0 +1,712 @@
+{
+  "models": {
+    "api": {
+      "model": "gpt-6-luna",
+      "reasoning_effort": "medium",
+      "temperature": null
+    },
+    "embedding": {
+      "id": "sentence-transformers/all-mpnet-base-v2",
+      "revision": "e8c3b32edf5434bc2275fc9bab85f82640a19130"
+    },
+    "models": {
+      "0.5B": {
+        "hidden_size": 896,
+        "id": "Qwen/Qwen2.5-0.5B-Instruct",
+        "layers": 24,
+        "revision": "7ae557604adf67be50417f59c2c2f167def9a775"
+      },
+      "1.5B": {
+        "id": "Qwen/Qwen2.5-1.5B-Instruct",
+        "revision": null
+      },
+      "3B": {
+        "id": "Qwen/Qwen2.5-3B-Instruct",
+        "revision": null
+      },
+      "7B": {
+        "id": "Qwen/Qwen2.5-7B-Instruct",
+        "revision": null
+      }
+    },
+    "primary": "0.5B"
+  },
+  "x": {
+    "aliases": [],
+    "ambiguity": "Low; usually refers to the woodwind instrument.",
+    "audit": {
+      "id": "c03-10",
+      "missing_aliases": [],
+      "reason": "A familiar noun with a clear, accurate definition of the standard clarinet. No obvious alternate name is missing.",
+      "verdict": "pass"
+    },
+    "category": "楽器",
+    "clarity": "Clear and specific.",
+    "concreteness": "Very concrete and tangible.",
+    "definition": "A clarinet is a woodwind instrument played by blowing through a single reed mouthpiece.",
+    "excluded_reasons": [],
+    "familiarity": "Moderately familiar.",
+    "generation_rank": 10,
+    "id": "c03-10",
+    "name": "clarinet",
+    "pos": "noun"
+  },
+  "y_candidates": [
+    {
+      "aliases": [],
+      "ambiguity": "Low; usually refers to the musical instrument.",
+      "audit": {
+        "id": "c03-10-y-01",
+        "missing_aliases": [],
+        "reason": "A familiar noun with a clear, accurate definition. It is a distinct instrument from the clarinet, with no direct hypernym or hyponym relation.",
+        "verdict": "pass"
+      },
+      "category": "楽器",
+      "clarity": "Clear and specific.",
+      "concreteness": "Very concrete and tangible.",
+      "definition": "A flute is a wind instrument played by blowing across an opening.",
+      "dxy": 0.35578978061676025,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Very familiar.",
+      "generation_rank": 1,
+      "id": "c03-10-y-01",
+      "name": "flute",
+      "pair_id": "c03-10-01",
+      "pos": "noun",
+      "rank": 12,
+      "token_diff": 0,
+      "x_id": "c03-10",
+      "x_tokens": 2,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.4942102193832397,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Low; usually refers to the musical instrument.",
+      "audit": {
+        "id": "c03-10-y-02",
+        "missing_aliases": [],
+        "reason": "A familiar noun with a clear, accurate definition. It is distinct from the clarinet and has no direct hypernym or hyponym relation to it.",
+        "verdict": "pass"
+      },
+      "category": "楽器",
+      "clarity": "Clear and specific.",
+      "concreteness": "Very concrete and tangible.",
+      "definition": "An oboe is a woodwind instrument played with a double reed.",
+      "dxy": 0.30701059103012085,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Moderately familiar.",
+      "generation_rank": 2,
+      "id": "c03-10-y-02",
+      "name": "oboe",
+      "pair_id": "c03-10-02",
+      "pos": "noun",
+      "rank": 14,
+      "token_diff": 0,
+      "x_id": "c03-10",
+      "x_tokens": 2,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.5429894089698791,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Low; usually refers to the musical instrument.",
+      "audit": {
+        "id": "c03-10-y-03",
+        "missing_aliases": [],
+        "reason": "A familiar noun with a clear, accurate definition. It is distinct from the clarinet and has no direct hypernym or hyponym relation to it.",
+        "verdict": "pass"
+      },
+      "category": "楽器",
+      "clarity": "Clear and specific.",
+      "concreteness": "Very concrete and tangible.",
+      "definition": "A bassoon is a large woodwind instrument played with a double reed.",
+      "dxy": 0.46399784088134766,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Moderately familiar.",
+      "generation_rank": 3,
+      "id": "c03-10-y-03",
+      "name": "bassoon",
+      "pair_id": "c03-10-03",
+      "pos": "noun",
+      "rank": 7,
+      "token_diff": 1,
+      "x_id": "c03-10",
+      "x_tokens": 2,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.3860021591186523,
+      "y_tokens": 3
+    },
+    {
+      "aliases": [
+        "sax"
+      ],
+      "ambiguity": "Low; usually refers to the musical instrument.",
+      "audit": {
+        "id": "c03-10-y-04",
+        "missing_aliases": [],
+        "reason": "A familiar noun with a clear, accurate definition; the listed alias “sax” is suitable. A saxophone is distinct from a clarinet and is not its direct hypernym or hyponym.",
+        "verdict": "pass"
+      },
+      "category": "楽器",
+      "clarity": "Clear and specific.",
+      "concreteness": "Very concrete and tangible.",
+      "definition": "A saxophone is a brass-bodied wind instrument played with a single reed.",
+      "dxy": 0.3239319324493408,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Very familiar.",
+      "generation_rank": 4,
+      "id": "c03-10-y-04",
+      "name": "saxophone",
+      "pair_id": "c03-10-04",
+      "pos": "noun",
+      "rank": 13,
+      "token_diff": 1,
+      "x_id": "c03-10",
+      "x_tokens": 2,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.5260680675506592,
+      "y_tokens": 3
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Moderate; the word can also refer to a recording device.",
+      "audit": {
+        "id": "c03-10-y-05",
+        "missing_aliases": [],
+        "reason": "A familiar noun with a clear, accurate definition in the musical context. A recorder is distinct from a clarinet and is not its direct hypernym or hyponym.",
+        "verdict": "pass"
+      },
+      "category": "楽器",
+      "clarity": "Clear when used in a musical context.",
+      "concreteness": "Very concrete and tangible.",
+      "definition": "A recorder is a simple flute with finger holes and a whistle mouthpiece.",
+      "dxy": 0.404102623462677,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Very familiar.",
+      "generation_rank": 5,
+      "id": "c03-10-y-05",
+      "name": "recorder",
+      "pair_id": "c03-10-05",
+      "pos": "noun",
+      "rank": 10,
+      "token_diff": 0,
+      "x_id": "c03-10",
+      "x_tokens": 2,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.445897376537323,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Low; usually refers to the musical instrument.",
+      "audit": {
+        "id": "c03-10-y-06",
+        "missing_aliases": [],
+        "reason": "A familiar noun with a clear, accurate definition. It is distinct from the clarinet and has no direct hypernym or hyponym relation to it.",
+        "verdict": "pass"
+      },
+      "category": "楽器",
+      "clarity": "Clear and specific.",
+      "concreteness": "Very concrete and tangible.",
+      "definition": "A trumpet is a brass wind instrument played by buzzing the lips into a mouthpiece.",
+      "dxy": 0.36864912509918213,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Very familiar.",
+      "generation_rank": 6,
+      "id": "c03-10-y-06",
+      "name": "trumpet",
+      "pair_id": "c03-10-06",
+      "pos": "noun",
+      "rank": 11,
+      "token_diff": 1,
+      "x_id": "c03-10",
+      "x_tokens": 2,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.48135087490081785,
+      "y_tokens": 3
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Low; usually refers to the musical instrument.",
+      "audit": {
+        "id": "c03-10-y-07",
+        "missing_aliases": [],
+        "reason": "A familiar noun with a clear, accurate definition. It is distinct from the clarinet and has no direct hypernym or hyponym relation to it.",
+        "verdict": "pass"
+      },
+      "category": "楽器",
+      "clarity": "Clear and specific.",
+      "concreteness": "Very concrete and tangible.",
+      "definition": "A trombone is a brass wind instrument whose pitch is changed with a sliding tube.",
+      "dxy": 0.40989089012145996,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Familiar.",
+      "generation_rank": 7,
+      "id": "c03-10-y-07",
+      "name": "trombone",
+      "pair_id": "c03-10-07",
+      "pos": "noun",
+      "rank": 9,
+      "token_diff": 1,
+      "x_id": "c03-10",
+      "x_tokens": 2,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.44010910987854,
+      "y_tokens": 3
+    },
+    {
+      "aliases": [
+        "fiddle"
+      ],
+      "ambiguity": "Low; usually refers to the musical instrument.",
+      "audit": {
+        "id": "c03-10-y-08",
+        "missing_aliases": [
+          "fiddle"
+        ],
+        "reason": "The definition is clear and accurate, and the noun is distinct from the clarinet. A common alternate name is missing.",
+        "verdict": "fail"
+      },
+      "category": "楽器",
+      "clarity": "Clear and specific.",
+      "concreteness": "Very concrete and tangible.",
+      "definition": "A violin is a small string instrument played with a bow or by plucking its strings.",
+      "dxy": 0.48274922370910645,
+      "eligible": false,
+      "excluded_reasons": [
+        "concept_audit_fail"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "Very familiar.",
+      "generation_rank": 8,
+      "id": "c03-10-y-08",
+      "name": "violin",
+      "pair_id": "c03-10-08",
+      "pos": "noun",
+      "rank": null,
+      "token_diff": 0,
+      "x_id": "c03-10",
+      "x_tokens": 2,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.36725077629089353,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [
+        "violoncello"
+      ],
+      "ambiguity": "Low; usually refers to the musical instrument.",
+      "audit": {
+        "id": "c03-10-y-09",
+        "missing_aliases": [],
+        "reason": "A familiar noun with a clear, accurate definition. The listed alternate name is appropriate; a cello is distinct from a clarinet and has no direct hypernym or hyponym relation to it.",
+        "verdict": "pass"
+      },
+      "category": "楽器",
+      "clarity": "Clear and specific.",
+      "concreteness": "Very concrete and tangible.",
+      "definition": "A cello is a large string instrument played with a bow while held between the knees.",
+      "dxy": 0.5296300649642944,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Familiar.",
+      "generation_rank": 9,
+      "id": "c03-10-y-09",
+      "name": "cello",
+      "pair_id": "c03-10-09",
+      "pos": "noun",
+      "rank": 6,
+      "token_diff": 0,
+      "x_id": "c03-10",
+      "x_tokens": 2,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.32036993503570554,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Low; usually refers to the musical instrument.",
+      "audit": {
+        "id": "c03-10-y-10",
+        "missing_aliases": [],
+        "reason": "A familiar noun with a clear, accurate definition. It is distinct from the clarinet and has no direct hypernym or hyponym relation to it.",
+        "verdict": "pass"
+      },
+      "category": "楽器",
+      "clarity": "Clear and specific.",
+      "concreteness": "Very concrete and tangible.",
+      "definition": "A guitar is a string instrument played by strumming or plucking its strings.",
+      "dxy": 0.5714611411094666,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": true,
+      "familiarity": "Very familiar.",
+      "generation_rank": 10,
+      "id": "c03-10-y-10",
+      "name": "guitar",
+      "pair_id": "c03-10-10",
+      "pos": "noun",
+      "rank": 3,
+      "token_diff": 0,
+      "x_id": "c03-10",
+      "x_tokens": 2,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.2785388588905334,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [
+        "pianoforte"
+      ],
+      "ambiguity": "Low; usually refers to the musical instrument.",
+      "audit": {
+        "id": "c03-10-y-11",
+        "missing_aliases": [
+          "pianoforte"
+        ],
+        "reason": "The definition is clear and accurate, and the noun is distinct from the clarinet. The established alternate name “pianoforte” is missing.",
+        "verdict": "fail"
+      },
+      "category": "楽器",
+      "clarity": "Clear and specific.",
+      "concreteness": "Very concrete and tangible.",
+      "definition": "A piano is a keyboard instrument that produces sound when hammers strike strings.",
+      "dxy": 0.5768833160400391,
+      "eligible": false,
+      "excluded_reasons": [
+        "concept_audit_fail"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "Very familiar.",
+      "generation_rank": 11,
+      "id": "c03-10-y-11",
+      "name": "piano",
+      "pair_id": "c03-10-11",
+      "pos": "noun",
+      "rank": null,
+      "token_diff": 0,
+      "x_id": "c03-10",
+      "x_tokens": 2,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.2731166839599609,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Low; usually refers to the musical instrument.",
+      "audit": {
+        "id": "c03-10-y-12",
+        "missing_aliases": [],
+        "reason": "The definition is too narrow: many accordions use buttons rather than a keyboard. The noun is distinct from the clarinet and has no direct hypernym or hyponym relation to it.",
+        "verdict": "fail"
+      },
+      "category": "楽器",
+      "clarity": "Clear and specific.",
+      "concreteness": "Very concrete and tangible.",
+      "definition": "An accordion is a portable keyboard instrument that makes sound as air passes through reeds.",
+      "dxy": 0.433596670627594,
+      "eligible": false,
+      "excluded_reasons": [
+        "concept_audit_fail"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "Familiar.",
+      "generation_rank": 12,
+      "id": "c03-10-y-12",
+      "name": "accordion",
+      "pair_id": "c03-10-12",
+      "pos": "noun",
+      "rank": null,
+      "token_diff": 1,
+      "x_id": "c03-10",
+      "x_tokens": 2,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.416403329372406,
+      "y_tokens": 1
+    },
+    {
+      "aliases": [
+        "mouth organ"
+      ],
+      "ambiguity": "Low; usually refers to the musical instrument.",
+      "audit": {
+        "id": "c03-10-y-13",
+        "missing_aliases": [
+          "mouth organ"
+        ],
+        "reason": "The definition is clear and accurate, and the noun is distinct from the clarinet. The common alternate name “mouth organ” is missing.",
+        "verdict": "fail"
+      },
+      "category": "楽器",
+      "clarity": "Clear and specific.",
+      "concreteness": "Very concrete and tangible.",
+      "definition": "A harmonica is a small wind instrument played by blowing or drawing air through holes.",
+      "dxy": 0.41796302795410156,
+      "eligible": false,
+      "excluded_reasons": [
+        "concept_audit_fail"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "Very familiar.",
+      "generation_rank": 13,
+      "id": "c03-10-y-13",
+      "name": "harmonica",
+      "pair_id": "c03-10-13",
+      "pos": "noun",
+      "rank": null,
+      "token_diff": 1,
+      "x_id": "c03-10",
+      "x_tokens": 2,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.4320369720458984,
+      "y_tokens": 3
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Low; usually refers to the musical instrument.",
+      "audit": {
+        "id": "c03-10-y-14",
+        "missing_aliases": [],
+        "reason": "A familiar noun with a clear, accurate definition. It is distinct from the clarinet and has no direct hypernym or hyponym relation to it.",
+        "verdict": "pass"
+      },
+      "category": "楽器",
+      "clarity": "Clear and specific.",
+      "concreteness": "Very concrete and tangible.",
+      "definition": "A bagpipe is a wind instrument that uses a bag to supply air to pipes with reeds.",
+      "dxy": 0.45493578910827637,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Familiar.",
+      "generation_rank": 14,
+      "id": "c03-10-y-14",
+      "name": "bagpipe",
+      "pair_id": "c03-10-14",
+      "pos": "noun",
+      "rank": 8,
+      "token_diff": 0,
+      "x_id": "c03-10",
+      "x_tokens": 2,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.3950642108917236,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Moderate; the word can also refer to a cylindrical container.",
+      "audit": {
+        "id": "c03-10-y-15",
+        "missing_aliases": [],
+        "reason": "A familiar noun with a clear definition of a common type of drum. Its stated ambiguity is appropriate; it is distinct from the clarinet and has no direct hypernym or hyponym relation to it.",
+        "verdict": "pass"
+      },
+      "category": "楽器",
+      "clarity": "Clear in a musical context.",
+      "concreteness": "Very concrete and tangible.",
+      "definition": "A drum is a percussion instrument played by striking a stretched membrane or solid surface.",
+      "dxy": 0.561589241027832,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": true,
+      "familiarity": "Very familiar.",
+      "generation_rank": 15,
+      "id": "c03-10-y-15",
+      "name": "drum",
+      "pair_id": "c03-10-15",
+      "pos": "noun",
+      "rank": 5,
+      "token_diff": 0,
+      "x_id": "c03-10",
+      "x_tokens": 2,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.28841075897216795,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Moderate; the word can also refer to the sound itself.",
+      "audit": {
+        "id": "c03-10-y-16",
+        "missing_aliases": [],
+        "reason": "A familiar noun with a clear definition of a common device. The ambiguity is appropriately noted, and it is distinct from the clarinet with no direct hypernym or hyponym relation.",
+        "verdict": "pass"
+      },
+      "category": "楽器",
+      "clarity": "Clear and specific.",
+      "concreteness": "Very concrete and tangible.",
+      "definition": "A whistle is a small device that makes a high-pitched sound when air passes through it.",
+      "dxy": 0.5704420208930969,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": true,
+      "familiarity": "Very familiar.",
+      "generation_rank": 16,
+      "id": "c03-10-y-16",
+      "name": "whistle",
+      "pair_id": "c03-10-16",
+      "pos": "noun",
+      "rank": 4,
+      "token_diff": 0,
+      "x_id": "c03-10",
+      "x_tokens": 2,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.27955797910690305,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Low; usually refers to a stand for musical scores.",
+      "audit": {
+        "id": "c03-10-y-17",
+        "missing_aliases": [],
+        "reason": "A familiar noun with a clear, accurate definition. It is distinct from the clarinet and has no direct hypernym or hyponym relation to it.",
+        "verdict": "pass"
+      },
+      "category": "楽器",
+      "clarity": "Clear and specific.",
+      "concreteness": "Very concrete and tangible.",
+      "definition": "A music stand is a support that holds printed music at a readable height.",
+      "dxy": 0.6512565016746521,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": true,
+      "familiarity": "Familiar.",
+      "generation_rank": 17,
+      "id": "c03-10-y-17",
+      "name": "music stand",
+      "pair_id": "c03-10-17",
+      "pos": "noun",
+      "rank": 1,
+      "token_diff": 0,
+      "x_id": "c03-10",
+      "x_tokens": 2,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.19874349832534788,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [
+        "music score"
+      ],
+      "ambiguity": "Low; refers to printed musical notation.",
+      "audit": {
+        "id": "c03-10-y-18",
+        "missing_aliases": [
+          "music score"
+        ],
+        "reason": "The definition is clear and accurate, and the noun is distinct from the clarinet. The common alternate name “music score” is missing.",
+        "verdict": "fail"
+      },
+      "category": "楽器",
+      "clarity": "Clear and specific.",
+      "concreteness": "Concrete and visible.",
+      "definition": "Sheet music is printed notation used to guide the performance of a musical work.",
+      "dxy": 0.6434069871902466,
+      "eligible": false,
+      "excluded_reasons": [
+        "concept_audit_fail"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "Very familiar.",
+      "generation_rank": 18,
+      "id": "c03-10-y-18",
+      "name": "sheet music",
+      "pair_id": "c03-10-18",
+      "pos": "noun",
+      "rank": null,
+      "token_diff": 0,
+      "x_id": "c03-10",
+      "x_tokens": 2,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.2065930128097534,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Low; usually refers to a performing ensemble.",
+      "audit": {
+        "id": "c03-10-y-19",
+        "missing_aliases": [],
+        "reason": "A familiar noun with a clear, accurate definition. It is distinct from the clarinet and has no direct hypernym or hyponym relation to it.",
+        "verdict": "pass"
+      },
+      "category": "楽器",
+      "clarity": "Clear and specific.",
+      "concreteness": "Concrete as a group of people.",
+      "definition": "An orchestra is a large group of musicians who perform together on various instruments.",
+      "dxy": 0.6217443346977234,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": true,
+      "familiarity": "Very familiar.",
+      "generation_rank": 19,
+      "id": "c03-10-y-19",
+      "name": "orchestra",
+      "pair_id": "c03-10-19",
+      "pos": "noun",
+      "rank": 2,
+      "token_diff": 1,
+      "x_id": "c03-10",
+      "x_tokens": 2,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.2282556653022766,
+      "y_tokens": 3
+    },
+    {
+      "aliases": [
+        "mic"
+      ],
+      "ambiguity": "Low; usually refers to an audio input device.",
+      "audit": {
+        "id": "c03-10-y-20",
+        "missing_aliases": [
+          "mic"
+        ],
+        "reason": "A familiar noun with a clear, accurate definition, distinct from the clarinet. The common shortened alternate name is missing.",
+        "verdict": "fail"
+      },
+      "category": "楽器",
+      "clarity": "Clear and specific.",
+      "concreteness": "Very concrete and tangible.",
+      "definition": "A microphone is a device that converts sound into an electrical signal.",
+      "dxy": 0.675620436668396,
+      "eligible": false,
+      "excluded_reasons": [
+        "concept_audit_fail"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "Very familiar.",
+      "generation_rank": 20,
+      "id": "c03-10-y-20",
+      "name": "microphone",
+      "pair_id": "c03-10-20",
+      "pos": "noun",
+      "rank": null,
+      "token_diff": 0,
+      "x_id": "c03-10",
+      "x_tokens": 2,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.17437956333160398,
+      "y_tokens": 2
+    }
+  ]
+}

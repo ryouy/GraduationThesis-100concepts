@@ -1,0 +1,797 @@
+{
+  "models": {
+    "api": {
+      "model": "gpt-6-luna",
+      "reasoning_effort": "medium",
+      "temperature": null
+    },
+    "embedding": {
+      "id": "sentence-transformers/all-mpnet-base-v2",
+      "revision": "e8c3b32edf5434bc2275fc9bab85f82640a19130"
+    },
+    "models": {
+      "0.5B": {
+        "hidden_size": 896,
+        "id": "Qwen/Qwen2.5-0.5B-Instruct",
+        "layers": 24,
+        "revision": "7ae557604adf67be50417f59c2c2f167def9a775"
+      },
+      "1.5B": {
+        "id": "Qwen/Qwen2.5-1.5B-Instruct",
+        "revision": null
+      },
+      "3B": {
+        "id": "Qwen/Qwen2.5-3B-Instruct",
+        "revision": null
+      },
+      "7B": {
+        "id": "Qwen/Qwen2.5-7B-Instruct",
+        "revision": null
+      }
+    },
+    "primary": "0.5B"
+  },
+  "x": {
+    "aliases": [
+      "bike",
+      "motorbike"
+    ],
+    "ambiguity": "Low",
+    "audit": {
+      "id": "c01-08",
+      "missing_aliases": [
+        "bike"
+      ],
+      "reason": "A very familiar noun with a clear, accurate definition. “Bike” is also commonly used as an informal name for a motorcycle, though it can be ambiguous.",
+      "verdict": "pass"
+    },
+    "category": "乗り物",
+    "clarity": "Clear and specific",
+    "concreteness": "Very high",
+    "definition": "A two-wheeled motor vehicle ridden by one person or more.",
+    "excluded_reasons": [
+      "duplicate_X_name_or_alias"
+    ],
+    "familiarity": "Very familiar",
+    "generation_rank": 8,
+    "id": "c01-08",
+    "name": "motorcycle",
+    "pos": "noun"
+  },
+  "y_candidates": [
+    {
+      "aliases": [
+        "bike",
+        "cycle",
+        "pedal bike",
+        "pushbike"
+      ],
+      "ambiguity": "Low",
+      "audit": {
+        "id": "c01-08-y-01",
+        "missing_aliases": [
+          "bike",
+          "pushbike",
+          "pedal bike"
+        ],
+        "reason": "A very familiar noun. The definition is clear and accurate for a conventional bicycle, though it does not cover pedal-assist variants. It is a noun and is neither synonymous with nor a direct hypernym or hyponym of motorcycle.",
+        "verdict": "pass"
+      },
+      "category": "乗り物",
+      "clarity": "Clear and specific",
+      "concreteness": "Very high",
+      "definition": "A two-wheeled vehicle powered by a rider turning pedals.",
+      "dxy": 0.249869704246521,
+      "eligible": false,
+      "excluded_reasons": [
+        "X_ineligible",
+        "alias_overlap_X"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "Very familiar",
+      "generation_rank": 1,
+      "id": "c01-08-y-01",
+      "name": "bicycle",
+      "pair_id": "c01-08-01",
+      "pos": "noun",
+      "rank": null,
+      "token_diff": 0,
+      "x_id": "c01-08",
+      "x_tokens": 2,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.600130295753479,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [
+        "auto",
+        "automobile",
+        "motorcar"
+      ],
+      "ambiguity": "Low",
+      "audit": {
+        "id": "c01-08-y-02",
+        "missing_aliases": [
+          "auto",
+          "motorcar"
+        ],
+        "reason": "A very familiar noun. The definition is clear and broadly accurate for a passenger car, though “a small number” is imprecise. It is a noun and is neither synonymous with nor a direct hypernym or hyponym of motorcycle.",
+        "verdict": "pass"
+      },
+      "category": "乗り物",
+      "clarity": "Clear and specific",
+      "concreteness": "Very high",
+      "definition": "A road vehicle with four wheels that carries a small number of people.",
+      "dxy": 0.28193438053131104,
+      "eligible": false,
+      "excluded_reasons": [
+        "X_ineligible"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "Very familiar",
+      "generation_rank": 2,
+      "id": "c01-08-y-02",
+      "name": "car",
+      "pair_id": "c01-08-02",
+      "pos": "noun",
+      "rank": null,
+      "token_diff": 1,
+      "x_id": "c01-08",
+      "x_tokens": 2,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.5680656194686889,
+      "y_tokens": 1
+    },
+    {
+      "aliases": [
+        "lorry"
+      ],
+      "ambiguity": "Low",
+      "audit": {
+        "id": "c01-08-y-03",
+        "missing_aliases": [],
+        "reason": "A very familiar noun. The definition is clear and accurate; “lorry” is already listed as an alternate name. It is a noun and is neither synonymous with nor a direct hypernym or hyponym of motorcycle.",
+        "verdict": "pass"
+      },
+      "category": "乗り物",
+      "clarity": "Clear and specific",
+      "concreteness": "Very high",
+      "definition": "A motor vehicle designed to carry goods.",
+      "dxy": 0.3192087411880493,
+      "eligible": false,
+      "excluded_reasons": [
+        "X_ineligible"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "Very familiar",
+      "generation_rank": 3,
+      "id": "c01-08-y-03",
+      "name": "truck",
+      "pair_id": "c01-08-03",
+      "pos": "noun",
+      "rank": null,
+      "token_diff": 1,
+      "x_id": "c01-08",
+      "x_tokens": 2,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.5307912588119507,
+      "y_tokens": 1
+    },
+    {
+      "aliases": [
+        "coach",
+        "omnibus"
+      ],
+      "ambiguity": "Low",
+      "audit": {
+        "id": "c01-08-y-04",
+        "missing_aliases": [
+          "omnibus"
+        ],
+        "reason": "A very familiar noun. The definition is clear and accurate for a passenger bus; “coach” is already listed as an alternate name. It is a noun and is neither synonymous with nor a direct hypernym or hyponym of motorcycle.",
+        "verdict": "pass"
+      },
+      "category": "乗り物",
+      "clarity": "Clear and specific",
+      "concreteness": "Very high",
+      "definition": "A large road vehicle that carries many passengers.",
+      "dxy": 0.4258744716644287,
+      "eligible": false,
+      "excluded_reasons": [
+        "X_ineligible"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "Very familiar",
+      "generation_rank": 4,
+      "id": "c01-08-y-04",
+      "name": "bus",
+      "pair_id": "c01-08-04",
+      "pos": "noun",
+      "rank": null,
+      "token_diff": 1,
+      "x_id": "c01-08",
+      "x_tokens": 2,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.42412552833557127,
+      "y_tokens": 1
+    },
+    {
+      "aliases": [
+        "railway train"
+      ],
+      "ambiguity": "Low",
+      "audit": {
+        "id": "c01-08-y-05",
+        "missing_aliases": [
+          "railway train"
+        ],
+        "reason": "A very familiar noun, but the definition is too restrictive: a train can consist of a single powered rail vehicle rather than a connected series pulled by another vehicle. It is a noun and is neither synonymous with nor a direct hypernym or hyponym of motorcycle.",
+        "verdict": "fail"
+      },
+      "category": "乗り物",
+      "clarity": "Clear and specific",
+      "concreteness": "Very high",
+      "definition": "A connected series of rail vehicles pulled by a locomotive or motorized car.",
+      "dxy": 0.497877836227417,
+      "eligible": false,
+      "excluded_reasons": [
+        "concept_audit_fail",
+        "X_ineligible"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "Very familiar",
+      "generation_rank": 5,
+      "id": "c01-08-y-05",
+      "name": "train",
+      "pair_id": "c01-08-05",
+      "pos": "noun",
+      "rank": null,
+      "token_diff": 1,
+      "x_id": "c01-08",
+      "x_tokens": 2,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.352122163772583,
+      "y_tokens": 1
+    },
+    {
+      "aliases": [
+        "aeroplane",
+        "plane"
+      ],
+      "ambiguity": "Low",
+      "audit": {
+        "id": "c01-08-y-06",
+        "missing_aliases": [],
+        "reason": "A very familiar noun. The definition is clear and accurate; “aeroplane” and “plane” are already listed. It is a noun and is neither synonymous with nor a direct hypernym or hyponym of motorcycle.",
+        "verdict": "pass"
+      },
+      "category": "乗り物",
+      "clarity": "Clear and specific",
+      "concreteness": "Very high",
+      "definition": "A powered aircraft with fixed wings that flies through the air.",
+      "dxy": 0.5826913714408875,
+      "eligible": false,
+      "excluded_reasons": [
+        "X_ineligible"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "Very familiar",
+      "generation_rank": 6,
+      "id": "c01-08-y-06",
+      "name": "airplane",
+      "pair_id": "c01-08-06",
+      "pos": "noun",
+      "rank": null,
+      "token_diff": 0,
+      "x_id": "c01-08",
+      "x_tokens": 2,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.2673086285591125,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [
+        "chopper",
+        "heli"
+      ],
+      "ambiguity": "Low",
+      "audit": {
+        "id": "c01-08-y-07",
+        "missing_aliases": [
+          "heli"
+        ],
+        "reason": "A very familiar noun. The definition is clear and broadly accurate, though it could specify that the rotating blades provide lift. It is a noun and is neither synonymous with nor a direct hypernym or hyponym of motorcycle.",
+        "verdict": "pass"
+      },
+      "category": "乗り物",
+      "clarity": "Clear and specific",
+      "concreteness": "Very high",
+      "definition": "An aircraft that flies using one or more large rotating blades.",
+      "dxy": 0.5331804752349854,
+      "eligible": false,
+      "excluded_reasons": [
+        "X_ineligible"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "Very familiar",
+      "generation_rank": 7,
+      "id": "c01-08-y-07",
+      "name": "helicopter",
+      "pair_id": "c01-08-07",
+      "pos": "noun",
+      "rank": null,
+      "token_diff": 0,
+      "x_id": "c01-08",
+      "x_tokens": 2,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.3168195247650146,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [
+        "watercraft"
+      ],
+      "ambiguity": "Low",
+      "audit": {
+        "id": "c01-08-y-08",
+        "missing_aliases": [
+          "watercraft"
+        ],
+        "reason": "A very familiar noun. The definition is clear and broadly accurate, although “small” is relative. It is a noun and is neither synonymous with nor a direct hypernym or hyponym of motorcycle.",
+        "verdict": "pass"
+      },
+      "category": "乗り物",
+      "clarity": "Clear and specific",
+      "concreteness": "Very high",
+      "definition": "A small vessel used for traveling or working on water.",
+      "dxy": 0.59090656042099,
+      "eligible": false,
+      "excluded_reasons": [
+        "X_ineligible"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "Very familiar",
+      "generation_rank": 8,
+      "id": "c01-08-y-08",
+      "name": "boat",
+      "pair_id": "c01-08-08",
+      "pos": "noun",
+      "rank": null,
+      "token_diff": 1,
+      "x_id": "c01-08",
+      "x_tokens": 2,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.25909343957901,
+      "y_tokens": 1
+    },
+    {
+      "aliases": [
+        "farm tractor"
+      ],
+      "ambiguity": "Low",
+      "audit": {
+        "id": "c01-08-y-09",
+        "missing_aliases": [
+          "farm tractor"
+        ],
+        "reason": "A familiar noun. The definition is clear and accurate for the common agricultural sense, though tractors also serve other purposes. It is a noun and is neither synonymous with nor a direct hypernym or hyponym of motorcycle.",
+        "verdict": "pass"
+      },
+      "category": "乗り物",
+      "clarity": "Clear and specific",
+      "concreteness": "Very high",
+      "definition": "A powerful vehicle designed mainly for pulling farm equipment.",
+      "dxy": 0.43771272897720337,
+      "eligible": false,
+      "excluded_reasons": [
+        "X_ineligible"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "Familiar",
+      "generation_rank": 9,
+      "id": "c01-08-y-09",
+      "name": "tractor",
+      "pair_id": "c01-08-09",
+      "pos": "noun",
+      "rank": null,
+      "token_diff": 1,
+      "x_id": "c01-08",
+      "x_tokens": 2,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.4122872710227966,
+      "y_tokens": 1
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Low",
+      "audit": {
+        "id": "c01-08-y-10",
+        "missing_aliases": [],
+        "reason": "A very familiar noun. The definition is clear and accurate. It is a noun and is neither synonymous with nor a direct hypernym or hyponym of motorcycle.",
+        "verdict": "pass"
+      },
+      "category": "乗り物",
+      "clarity": "Clear and specific",
+      "concreteness": "Very high",
+      "definition": "A vehicle equipped to transport sick or injured people for medical care.",
+      "dxy": 0.45531344413757324,
+      "eligible": false,
+      "excluded_reasons": [
+        "X_ineligible"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "Very familiar",
+      "generation_rank": 10,
+      "id": "c01-08-y-10",
+      "name": "ambulance",
+      "pair_id": "c01-08-10",
+      "pos": "noun",
+      "rank": null,
+      "token_diff": 0,
+      "x_id": "c01-08",
+      "x_tokens": 2,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.39468655586242674,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Low",
+      "audit": {
+        "id": "c01-08-y-11",
+        "missing_aliases": [],
+        "reason": "A very familiar noun. The definition is clear and accurate, though it describes helmets generally rather than a transport-specific type. It is a noun and is neither synonymous with nor a direct hypernym or hyponym of motorcycle.",
+        "verdict": "pass"
+      },
+      "category": "乗り物",
+      "clarity": "Clear and specific",
+      "concreteness": "Very high",
+      "definition": "A hard protective covering worn on the head.",
+      "dxy": 0.7336435317993164,
+      "eligible": false,
+      "excluded_reasons": [
+        "X_ineligible"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "Very familiar",
+      "generation_rank": 11,
+      "id": "c01-08-y-11",
+      "name": "helmet",
+      "pair_id": "c01-08-11",
+      "pos": "noun",
+      "rank": null,
+      "token_diff": 0,
+      "x_id": "c01-08",
+      "x_tokens": 2,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.11635646820068357,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [
+        "roadway"
+      ],
+      "ambiguity": "Low",
+      "audit": {
+        "id": "c01-08-y-12",
+        "missing_aliases": [
+          "roadway"
+        ],
+        "reason": "A very familiar noun. The definition is clear and broadly accurate; roads need not have a paved surface. It is a noun and is neither synonymous with nor a direct hypernym or hyponym of motorcycle.",
+        "verdict": "pass"
+      },
+      "category": "乗り物",
+      "clarity": "Clear and specific",
+      "concreteness": "High",
+      "definition": "A prepared surface for vehicles to travel along.",
+      "dxy": 0.5293092727661133,
+      "eligible": false,
+      "excluded_reasons": [
+        "X_ineligible"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "Very familiar",
+      "generation_rank": 12,
+      "id": "c01-08-y-12",
+      "name": "road",
+      "pair_id": "c01-08-12",
+      "pos": "noun",
+      "rank": null,
+      "token_diff": 1,
+      "x_id": "c01-08",
+      "x_tokens": 2,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.3206907272338867,
+      "y_tokens": 1
+    },
+    {
+      "aliases": [
+        "stoplight",
+        "traffic signal"
+      ],
+      "ambiguity": "Low",
+      "audit": {
+        "id": "c01-08-y-13",
+        "missing_aliases": [
+          "stoplight"
+        ],
+        "reason": "A very familiar noun. The definition is clear and accurate; “traffic signal” is already listed as an alternate name. It is a noun and is neither synonymous with nor a direct hypernym or hyponym of motorcycle.",
+        "verdict": "pass"
+      },
+      "category": "乗り物",
+      "clarity": "Clear and specific",
+      "concreteness": "Very high",
+      "definition": "A signal that controls road traffic using colored lights.",
+      "dxy": 0.6213565468788147,
+      "eligible": false,
+      "excluded_reasons": [
+        "X_ineligible"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "Very familiar",
+      "generation_rank": 13,
+      "id": "c01-08-y-13",
+      "name": "traffic light",
+      "pair_id": "c01-08-13",
+      "pos": "noun",
+      "rank": null,
+      "token_diff": 0,
+      "x_id": "c01-08",
+      "x_tokens": 2,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.22864345312118528,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [
+        "gas",
+        "petrol"
+      ],
+      "ambiguity": "Low",
+      "audit": {
+        "id": "c01-08-y-14",
+        "missing_aliases": [
+          "gas"
+        ],
+        "reason": "A very familiar noun. The definition is clear and accurate; “petrol” is already listed as an alternate name. It is a noun and is neither synonymous with nor a direct hypernym or hyponym of motorcycle.",
+        "verdict": "pass"
+      },
+      "category": "乗り物",
+      "clarity": "Clear and specific",
+      "concreteness": "High",
+      "definition": "A flammable liquid fuel used in many engines.",
+      "dxy": 0.7096805572509766,
+      "eligible": false,
+      "excluded_reasons": [
+        "X_ineligible"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "Very familiar",
+      "generation_rank": 14,
+      "id": "c01-08-y-14",
+      "name": "gasoline",
+      "pair_id": "c01-08-14",
+      "pos": "noun",
+      "rank": null,
+      "token_diff": 0,
+      "x_id": "c01-08",
+      "x_tokens": 2,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.14031944274902342,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [
+        "motor",
+        "powerplant"
+      ],
+      "ambiguity": "Moderate",
+      "audit": {
+        "id": "c01-08-y-15",
+        "missing_aliases": [
+          "powerplant"
+        ],
+        "reason": "A very familiar noun. The definition is clear and broadly accurate, though “motor” is context-dependent and not always interchangeable with “engine.” It is a noun and is neither synonymous with nor a direct hypernym or hyponym of motorcycle.",
+        "verdict": "pass"
+      },
+      "category": "乗り物",
+      "clarity": "Clear in a mechanical context",
+      "concreteness": "High",
+      "definition": "A machine that converts energy into mechanical power.",
+      "dxy": 0.614036500453949,
+      "eligible": false,
+      "excluded_reasons": [
+        "X_ineligible"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "Very familiar",
+      "generation_rank": 15,
+      "id": "c01-08-y-15",
+      "name": "engine",
+      "pair_id": "c01-08-15",
+      "pos": "noun",
+      "rank": null,
+      "token_diff": 1,
+      "x_id": "c01-08",
+      "x_tokens": 2,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.235963499546051,
+      "y_tokens": 1
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Low",
+      "audit": {
+        "id": "c01-08-y-16",
+        "missing_aliases": [],
+        "reason": "A very familiar noun. The definition is clear and accurate for a vehicle wheel. It is a noun and is neither synonymous with nor a direct hypernym or hyponym of motorcycle.",
+        "verdict": "pass"
+      },
+      "category": "乗り物",
+      "clarity": "Clear and specific",
+      "concreteness": "Very high",
+      "definition": "A circular object that turns around an axle and helps a vehicle move.",
+      "dxy": 0.39883124828338623,
+      "eligible": false,
+      "excluded_reasons": [
+        "X_ineligible"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "Very familiar",
+      "generation_rank": 16,
+      "id": "c01-08-y-16",
+      "name": "wheel",
+      "pair_id": "c01-08-16",
+      "pos": "noun",
+      "rank": null,
+      "token_diff": 1,
+      "x_id": "c01-08",
+      "x_tokens": 2,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.45116875171661375,
+      "y_tokens": 1
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Low",
+      "audit": {
+        "id": "c01-08-y-17",
+        "missing_aliases": [],
+        "reason": "A very familiar noun. The definition is clear and accurate, though garages can also store other things. It is a noun and is neither synonymous with nor a direct hypernym or hyponym of motorcycle.",
+        "verdict": "pass"
+      },
+      "category": "乗り物",
+      "clarity": "Clear and specific",
+      "concreteness": "High",
+      "definition": "A building or room used for storing or repairing vehicles.",
+      "dxy": 0.6114035844802856,
+      "eligible": false,
+      "excluded_reasons": [
+        "X_ineligible"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "Very familiar",
+      "generation_rank": 17,
+      "id": "c01-08-y-17",
+      "name": "garage",
+      "pair_id": "c01-08-17",
+      "pos": "noun",
+      "rank": null,
+      "token_diff": 0,
+      "x_id": "c01-08",
+      "x_tokens": 2,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.23859641551971433,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [
+        "motorist"
+      ],
+      "ambiguity": "Moderate",
+      "audit": {
+        "id": "c01-08-y-18",
+        "missing_aliases": [
+          "motorist"
+        ],
+        "reason": "A very familiar noun. The definition is clear and accurate in a transportation context, though “driver” has other senses. It is a noun and is neither synonymous with nor a direct hypernym or hyponym of motorcycle.",
+        "verdict": "pass"
+      },
+      "category": "乗り物",
+      "clarity": "Clear in a transportation context",
+      "concreteness": "High",
+      "definition": "A person who operates a vehicle.",
+      "dxy": 0.3810431957244873,
+      "eligible": false,
+      "excluded_reasons": [
+        "X_ineligible"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "Very familiar",
+      "generation_rank": 18,
+      "id": "c01-08-y-18",
+      "name": "driver",
+      "pair_id": "c01-08-18",
+      "pos": "noun",
+      "rank": null,
+      "token_diff": 1,
+      "x_id": "c01-08",
+      "x_tokens": 2,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.4689568042755127,
+      "y_tokens": 1
+    },
+    {
+      "aliases": [
+        "street map"
+      ],
+      "ambiguity": "Low",
+      "audit": {
+        "id": "c01-08-y-19",
+        "missing_aliases": [
+          "street map"
+        ],
+        "reason": "A very familiar noun. The definition is clear and broadly accurate, though maps may be digital rather than drawings. It is a noun and is neither synonymous with nor a direct hypernym or hyponym of motorcycle.",
+        "verdict": "pass"
+      },
+      "category": "乗り物",
+      "clarity": "Clear and specific",
+      "concreteness": "High",
+      "definition": "A drawing that shows the locations and relationships of places.",
+      "dxy": 0.8567478656768799,
+      "eligible": false,
+      "excluded_reasons": [
+        "X_ineligible"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "Very familiar",
+      "generation_rank": 19,
+      "id": "c01-08-y-19",
+      "name": "map",
+      "pair_id": "c01-08-19",
+      "pos": "noun",
+      "rank": null,
+      "token_diff": 1,
+      "x_id": "c01-08",
+      "x_tokens": 2,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.006747865676879905,
+      "y_tokens": 1
+    },
+    {
+      "aliases": [
+        "phone"
+      ],
+      "ambiguity": "Low",
+      "audit": {
+        "id": "c01-08-y-20",
+        "missing_aliases": [],
+        "reason": "A very familiar noun. The definition is clear and broadly accurate but focuses on voice communication and omits other telephone functions; “phone” is already listed. It is a noun and is neither synonymous with nor a direct hypernym or hyponym of motorcycle.",
+        "verdict": "pass"
+      },
+      "category": "乗り物",
+      "clarity": "Clear and specific",
+      "concreteness": "Very high",
+      "definition": "A device used to speak with someone who is far away.",
+      "dxy": 0.7194819450378418,
+      "eligible": false,
+      "excluded_reasons": [
+        "X_ineligible"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "Very familiar",
+      "generation_rank": 20,
+      "id": "c01-08-y-20",
+      "name": "telephone",
+      "pair_id": "c01-08-20",
+      "pos": "noun",
+      "rank": null,
+      "token_diff": 1,
+      "x_id": "c01-08",
+      "x_tokens": 2,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.13051805496215818,
+      "y_tokens": 1
+    }
+  ]
+}

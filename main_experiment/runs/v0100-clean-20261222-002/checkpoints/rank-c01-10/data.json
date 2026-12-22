@@ -1,0 +1,800 @@
+{
+  "models": {
+    "api": {
+      "model": "gpt-6-luna",
+      "reasoning_effort": "medium",
+      "temperature": null
+    },
+    "embedding": {
+      "id": "sentence-transformers/all-mpnet-base-v2",
+      "revision": "e8c3b32edf5434bc2275fc9bab85f82640a19130"
+    },
+    "models": {
+      "0.5B": {
+        "hidden_size": 896,
+        "id": "Qwen/Qwen2.5-0.5B-Instruct",
+        "layers": 24,
+        "revision": "7ae557604adf67be50417f59c2c2f167def9a775"
+      },
+      "1.5B": {
+        "id": "Qwen/Qwen2.5-1.5B-Instruct",
+        "revision": null
+      },
+      "3B": {
+        "id": "Qwen/Qwen2.5-3B-Instruct",
+        "revision": null
+      },
+      "7B": {
+        "id": "Qwen/Qwen2.5-7B-Instruct",
+        "revision": null
+      }
+    },
+    "primary": "0.5B"
+  },
+  "x": {
+    "aliases": [
+      "metro",
+      "tube",
+      "underground"
+    ],
+    "ambiguity": "Moderate",
+    "audit": {
+      "id": "c01-10",
+      "missing_aliases": [
+        "tube"
+      ],
+      "reason": "A familiar noun with an understandable definition, but “underground” is too restrictive: subway systems can include elevated or surface sections. “Tube” is a common regional alternate name.",
+      "verdict": "fail"
+    },
+    "category": "乗り物",
+    "clarity": "Clear and specific",
+    "concreteness": "High",
+    "definition": "An underground electric railway used for public transportation.",
+    "excluded_reasons": [
+      "concept_audit_fail"
+    ],
+    "familiarity": "Familiar",
+    "generation_rank": 10,
+    "id": "c01-10",
+    "name": "subway",
+    "pos": "noun"
+  },
+  "y_candidates": [
+    {
+      "aliases": [
+        "omnibus"
+      ],
+      "ambiguity": "Low: a familiar type of road vehicle.",
+      "audit": {
+        "id": "c01-10-y-01",
+        "missing_aliases": [
+          "omnibus"
+        ],
+        "reason": "A familiar noun with a clear, accurate definition of a road vehicle serving a fixed route. It is not a synonym, alias, or direct hypernym or hyponym of “subway.”",
+        "verdict": "pass"
+      },
+      "category": "乗り物",
+      "clarity": "Clear: a passenger vehicle operating on roads.",
+      "concreteness": "High: a visible, physical vehicle.",
+      "definition": "A large road vehicle that carries passengers along a fixed route.",
+      "dxy": 0.475527286529541,
+      "eligible": false,
+      "excluded_reasons": [
+        "X_ineligible"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "Familiar: widely used in public transportation.",
+      "generation_rank": 1,
+      "id": "c01-10-y-01",
+      "name": "bus",
+      "pair_id": "c01-10-01",
+      "pos": "noun",
+      "rank": null,
+      "token_diff": 1,
+      "x_id": "c01-10",
+      "x_tokens": 2,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.37447271347045896,
+      "y_tokens": 1
+    },
+    {
+      "aliases": [
+        "streetcar",
+        "tramcar",
+        "trolley"
+      ],
+      "ambiguity": "Low: a recognizable urban rail vehicle.",
+      "audit": {
+        "id": "c01-10-y-02",
+        "missing_aliases": [
+          "tramcar",
+          "trolley"
+        ],
+        "reason": "A familiar noun with a clear, accurate definition. “Streetcar” is an alternate name; a tram is not a synonym, alias, or direct hypernym or hyponym of “subway.”",
+        "verdict": "pass"
+      },
+      "category": "乗り物",
+      "clarity": "Clear: a rail vehicle that often shares streets.",
+      "concreteness": "High: a visible, physical vehicle.",
+      "definition": "A passenger vehicle that runs on rails, usually along city streets.",
+      "dxy": 0.3565481901168823,
+      "eligible": false,
+      "excluded_reasons": [
+        "X_ineligible"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "Familiar: common in many cities.",
+      "generation_rank": 2,
+      "id": "c01-10-y-02",
+      "name": "tram",
+      "pair_id": "c01-10-02",
+      "pos": "noun",
+      "rank": null,
+      "token_diff": 1,
+      "x_id": "c01-10",
+      "x_tokens": 2,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.49345180988311765,
+      "y_tokens": 1
+    },
+    {
+      "aliases": [
+        "commuter rail",
+        "suburban train"
+      ],
+      "ambiguity": "Low: a passenger train for regional travel.",
+      "audit": {
+        "id": "c01-10-y-03",
+        "missing_aliases": [
+          "suburban train"
+        ],
+        "reason": "A familiar noun with a clear, accurate definition of a regional passenger train. It is distinct from “subway,” not a synonym, alias, or direct hypernym or hyponym.",
+        "verdict": "pass"
+      },
+      "category": "乗り物",
+      "clarity": "Clear: a train serving daily regional journeys.",
+      "concreteness": "High: a visible, physical train.",
+      "definition": "A train that carries passengers between a city and nearby communities.",
+      "dxy": 0.32221078872680664,
+      "eligible": false,
+      "excluded_reasons": [
+        "X_ineligible"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "Familiar: common around large cities.",
+      "generation_rank": 3,
+      "id": "c01-10-y-03",
+      "name": "commuter train",
+      "pair_id": "c01-10-03",
+      "pos": "noun",
+      "rank": null,
+      "token_diff": 1,
+      "x_id": "c01-10",
+      "x_tokens": 2,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.5277892112731933,
+      "y_tokens": 3
+    },
+    {
+      "aliases": [
+        "railroad station",
+        "train station"
+      ],
+      "ambiguity": "Low: a familiar passenger transport facility.",
+      "audit": {
+        "id": "c01-10-y-04",
+        "missing_aliases": [
+          "railroad station"
+        ],
+        "reason": "A familiar noun with a clear, accurate definition of a passenger railway station. It is not a synonym, alias, or direct hypernym or hyponym of “subway.”",
+        "verdict": "pass"
+      },
+      "category": "乗り物",
+      "clarity": "Clear: a place where passengers board trains.",
+      "concreteness": "High: a physical place.",
+      "definition": "A place where trains stop to pick up and let off passengers.",
+      "dxy": 0.3688082695007324,
+      "eligible": false,
+      "excluded_reasons": [
+        "X_ineligible"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "Familiar: commonly encountered by travelers.",
+      "generation_rank": 4,
+      "id": "c01-10-y-04",
+      "name": "railway station",
+      "pair_id": "c01-10-04",
+      "pos": "noun",
+      "rank": null,
+      "token_diff": 1,
+      "x_id": "c01-10",
+      "x_tokens": 2,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.48119173049926756,
+      "y_tokens": 3
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Low: a familiar roadside facility.",
+      "audit": {
+        "id": "c01-10-y-05",
+        "missing_aliases": [],
+        "reason": "A familiar noun with a clear, accurate definition of a designated bus boarding or drop-off place. It is not a synonym, alias, or direct hypernym or hyponym of “subway.”",
+        "verdict": "pass"
+      },
+      "category": "乗り物",
+      "clarity": "Clear: a marked place for boarding a bus.",
+      "concreteness": "High: a physical place or marker.",
+      "definition": "A designated place where a bus picks up or drops off passengers.",
+      "dxy": 0.5638754963874817,
+      "eligible": false,
+      "excluded_reasons": [
+        "X_ineligible"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "Familiar: common in towns and cities.",
+      "generation_rank": 5,
+      "id": "c01-10-y-05",
+      "name": "bus stop",
+      "pair_id": "c01-10-05",
+      "pos": "noun",
+      "rank": null,
+      "token_diff": 0,
+      "x_id": "c01-10",
+      "x_tokens": 2,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.2861245036125183,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [
+        "train platform"
+      ],
+      "ambiguity": "Moderate: the word has several common meanings.",
+      "audit": {
+        "id": "c01-10-y-06",
+        "missing_aliases": [
+          "train platform"
+        ],
+        "reason": "A familiar noun with a clear, accurate railway-specific definition; its other common meanings do not make this definition unclear. It is not a synonym, alias, or direct hypernym or hyponym of “subway.”",
+        "verdict": "pass"
+      },
+      "category": "乗り物",
+      "clarity": "Clear: a station area beside the tracks.",
+      "concreteness": "High: a physical structure.",
+      "definition": "A raised area beside a railway track where passengers wait for trains.",
+      "dxy": 0.4282572865486145,
+      "eligible": false,
+      "excluded_reasons": [
+        "X_ineligible"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "Familiar: common in passenger stations.",
+      "generation_rank": 6,
+      "id": "c01-10-y-06",
+      "name": "platform",
+      "pair_id": "c01-10-06",
+      "pos": "noun",
+      "rank": null,
+      "token_diff": 1,
+      "x_id": "c01-10",
+      "x_tokens": 2,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.4217427134513855,
+      "y_tokens": 1
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Moderate: tickets can grant access to many services.",
+      "audit": {
+        "id": "c01-10-y-07",
+        "missing_aliases": [],
+        "reason": "A familiar noun with a clear definition for the travel context. It is not a synonym, alias, or direct hypernym or hyponym of “subway.”",
+        "verdict": "pass"
+      },
+      "category": "乗り物",
+      "clarity": "Clear: proof of permission to travel.",
+      "concreteness": "Medium: it may be printed or digital.",
+      "definition": "A document or digital record that gives someone permission to travel.",
+      "dxy": 0.7509646415710449,
+      "eligible": false,
+      "excluded_reasons": [
+        "X_ineligible"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "Familiar: widely used for travel and events.",
+      "generation_rank": 7,
+      "id": "c01-10-y-07",
+      "name": "ticket",
+      "pair_id": "c01-10-07",
+      "pos": "noun",
+      "rank": null,
+      "token_diff": 1,
+      "x_id": "c01-10",
+      "x_tokens": 2,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.09903535842895506,
+      "y_tokens": 1
+    },
+    {
+      "aliases": [
+        "revolving gate"
+      ],
+      "ambiguity": "Low: a specific type of access barrier.",
+      "audit": {
+        "id": "c01-10-y-08",
+        "missing_aliases": [
+          "revolving gate"
+        ],
+        "reason": "A familiar noun with a clear, accurate definition of a rotating passage-control barrier. It is not a synonym, alias, or direct hypernym or hyponym of “subway.”",
+        "verdict": "pass"
+      },
+      "category": "乗り物",
+      "clarity": "Clear: a barrier that controls passage.",
+      "concreteness": "High: a physical mechanism.",
+      "definition": "A rotating barrier that allows one person at a time to pass through.",
+      "dxy": 0.6283791065216064,
+      "eligible": false,
+      "excluded_reasons": [
+        "X_ineligible"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "Familiar: often seen at entrances.",
+      "generation_rank": 8,
+      "id": "c01-10-y-08",
+      "name": "turnstile",
+      "pair_id": "c01-10-08",
+      "pos": "noun",
+      "rank": null,
+      "token_diff": 1,
+      "x_id": "c01-10",
+      "x_tokens": 2,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.22162089347839353,
+      "y_tokens": 1
+    },
+    {
+      "aliases": [
+        "moving staircase",
+        "moving stairway"
+      ],
+      "ambiguity": "Low: a familiar moving staircase.",
+      "audit": {
+        "id": "c01-10-y-09",
+        "missing_aliases": [
+          "moving staircase",
+          "moving stairway"
+        ],
+        "reason": "A familiar noun with a clear, accurate definition of a powered moving staircase. It is not a synonym, alias, or direct hypernym or hyponym of “subway.”",
+        "verdict": "pass"
+      },
+      "category": "乗り物",
+      "clarity": "Clear: a powered staircase for moving between floors.",
+      "concreteness": "High: a physical machine.",
+      "definition": "A moving staircase that carries people between different levels.",
+      "dxy": 0.5305196046829224,
+      "eligible": false,
+      "excluded_reasons": [
+        "X_ineligible"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "Familiar: common in public buildings.",
+      "generation_rank": 9,
+      "id": "c01-10-y-09",
+      "name": "escalator",
+      "pair_id": "c01-10-09",
+      "pos": "noun",
+      "rank": null,
+      "token_diff": 0,
+      "x_id": "c01-10",
+      "x_tokens": 2,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.3194803953170776,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Moderate: tunnels serve many different purposes.",
+      "audit": {
+        "id": "c01-10-y-10",
+        "missing_aliases": [],
+        "reason": "A familiar noun with a clear, accurate general definition of an underground passage. It is not a synonym, alias, or direct hypernym or hyponym of “subway.”",
+        "verdict": "pass"
+      },
+      "category": "乗り物",
+      "clarity": "Clear: an enclosed passage through or beneath the ground.",
+      "concreteness": "High: a physical passage.",
+      "definition": "An underground passage built for people, vehicles, or utilities.",
+      "dxy": 0.26151496171951294,
+      "eligible": false,
+      "excluded_reasons": [
+        "X_ineligible"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "Familiar: a common type of structure.",
+      "generation_rank": 10,
+      "id": "c01-10-y-10",
+      "name": "tunnel",
+      "pair_id": "c01-10-10",
+      "pos": "noun",
+      "rank": null,
+      "token_diff": 0,
+      "x_id": "c01-10",
+      "x_tokens": 2,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.588485038280487,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [
+        "stoplight",
+        "traffic signal"
+      ],
+      "ambiguity": "Low: a familiar road-control device.",
+      "audit": {
+        "id": "c01-10-y-11",
+        "missing_aliases": [
+          "stoplight"
+        ],
+        "reason": "A familiar noun with a clear, accurate definition of a signal controlling road users. It is not a synonym, alias, or direct hypernym or hyponym of “subway.”",
+        "verdict": "pass"
+      },
+      "category": "乗り物",
+      "clarity": "Clear: a signal that directs road users.",
+      "concreteness": "High: a visible physical signal.",
+      "definition": "A signal that controls the movement of vehicles and pedestrians at a crossing.",
+      "dxy": 0.623687744140625,
+      "eligible": false,
+      "excluded_reasons": [
+        "X_ineligible"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "Familiar: common on roads.",
+      "generation_rank": 11,
+      "id": "c01-10-y-11",
+      "name": "traffic light",
+      "pair_id": "c01-10-11",
+      "pos": "noun",
+      "rank": null,
+      "token_diff": 0,
+      "x_id": "c01-10",
+      "x_tokens": 2,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.22631225585937498,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [
+        "cab",
+        "taxicab"
+      ],
+      "ambiguity": "Low: a common kind of hired car.",
+      "audit": {
+        "id": "c01-10-y-12",
+        "missing_aliases": [
+          "taxicab"
+        ],
+        "reason": "A familiar noun with a clear definition of a fare-carrying passenger vehicle. “Cab” is an alternate name; a taxi is not a synonym, alias, or direct hypernym or hyponym of “subway.”",
+        "verdict": "pass"
+      },
+      "category": "乗り物",
+      "clarity": "Clear: a car hired for a passenger journey.",
+      "concreteness": "High: a visible, physical vehicle.",
+      "definition": "A car that carries passengers for a fare, usually to a destination they choose.",
+      "dxy": 0.5559419393539429,
+      "eligible": false,
+      "excluded_reasons": [
+        "X_ineligible"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "Familiar: widely available in cities.",
+      "generation_rank": 12,
+      "id": "c01-10-y-12",
+      "name": "taxi",
+      "pair_id": "c01-10-12",
+      "pos": "noun",
+      "rank": null,
+      "token_diff": 0,
+      "x_id": "c01-10",
+      "x_tokens": 2,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.2940580606460571,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [
+        "bike",
+        "cycle"
+      ],
+      "ambiguity": "Low: a familiar pedal-powered vehicle.",
+      "audit": {
+        "id": "c01-10-y-13",
+        "missing_aliases": [
+          "cycle"
+        ],
+        "reason": "A familiar noun with a clear, accurate definition of a pedal-powered two-wheeled vehicle. “Bike” is an alternate name; a bicycle is not a synonym, alias, or direct hypernym or hyponym of “subway.”",
+        "verdict": "pass"
+      },
+      "category": "乗り物",
+      "clarity": "Clear: a vehicle powered by pedaling.",
+      "concreteness": "High: a physical vehicle.",
+      "definition": "A two-wheeled vehicle propelled by turning pedals.",
+      "dxy": 0.645589292049408,
+      "eligible": false,
+      "excluded_reasons": [
+        "X_ineligible"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "Familiar: widely used for transport and recreation.",
+      "generation_rank": 13,
+      "id": "c01-10-y-13",
+      "name": "bicycle",
+      "pair_id": "c01-10-13",
+      "pos": "noun",
+      "rank": null,
+      "token_diff": 0,
+      "x_id": "c01-10",
+      "x_tokens": 2,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.20441070795059202,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [
+        "ferryboat"
+      ],
+      "ambiguity": "Low: a recognizable passenger boat.",
+      "audit": {
+        "id": "c01-10-y-14",
+        "missing_aliases": [
+          "ferryboat"
+        ],
+        "reason": "A familiar noun with a clear definition of a passenger or vehicle-carrying watercraft. It is not a synonym, alias, or direct hypernym or hyponym of “subway.”",
+        "verdict": "pass"
+      },
+      "category": "乗り物",
+      "clarity": "Clear: a boat providing transport across water.",
+      "concreteness": "High: a visible, physical vessel.",
+      "definition": "A boat that carries passengers or vehicles across a body of water.",
+      "dxy": 0.6060243844985962,
+      "eligible": false,
+      "excluded_reasons": [
+        "X_ineligible"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "Familiar: common in coastal and island regions.",
+      "generation_rank": 14,
+      "id": "c01-10-y-14",
+      "name": "ferry",
+      "pair_id": "c01-10-14",
+      "pos": "noun",
+      "rank": null,
+      "token_diff": 0,
+      "x_id": "c01-10",
+      "x_tokens": 2,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.2439756155014038,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [
+        "aerodrome"
+      ],
+      "ambiguity": "Low: a familiar air travel facility.",
+      "audit": {
+        "id": "c01-10-y-15",
+        "missing_aliases": [
+          "aerodrome"
+        ],
+        "reason": "A familiar noun with a clear, accurate definition of an air-travel facility. It is not a synonym, alias, or direct hypernym or hyponym of “subway.”",
+        "verdict": "pass"
+      },
+      "category": "乗り物",
+      "clarity": "Clear: a facility for air travel.",
+      "concreteness": "High: a physical place.",
+      "definition": "A place where aircraft take off and land and passengers begin or end air journeys.",
+      "dxy": 0.6176808476448059,
+      "eligible": false,
+      "excluded_reasons": [
+        "X_ineligible"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "Familiar: widely known as a travel hub.",
+      "generation_rank": 15,
+      "id": "c01-10-y-15",
+      "name": "airport",
+      "pair_id": "c01-10-15",
+      "pos": "noun",
+      "rank": null,
+      "token_diff": 1,
+      "x_id": "c01-10",
+      "x_tokens": 2,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.23231915235519407,
+      "y_tokens": 1
+    },
+    {
+      "aliases": [
+        "multi-storey car park",
+        "parking structure"
+      ],
+      "ambiguity": "Low: a specific kind of parking facility.",
+      "audit": {
+        "id": "c01-10-y-16",
+        "missing_aliases": [
+          "multi-storey car park"
+        ],
+        "reason": "A familiar noun with a clear, accurate definition of a multilevel vehicle-parking building. “Parking structure” is an alternate name; it is not a synonym, alias, or direct hypernym or hyponym of “subway.”",
+        "verdict": "pass"
+      },
+      "category": "乗り物",
+      "clarity": "Clear: a building designed for vehicle parking.",
+      "concreteness": "High: a physical building.",
+      "definition": "A multilevel building where motor vehicles can be parked.",
+      "dxy": 0.5824363827705383,
+      "eligible": false,
+      "excluded_reasons": [
+        "X_ineligible"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "Familiar: common in urban areas.",
+      "generation_rank": 16,
+      "id": "c01-10-y-16",
+      "name": "parking garage",
+      "pair_id": "c01-10-16",
+      "pos": "noun",
+      "rank": null,
+      "token_diff": 1,
+      "x_id": "c01-10",
+      "x_tokens": 2,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.26756361722946165,
+      "y_tokens": 3
+    },
+    {
+      "aliases": [
+        "crosswalk",
+        "zebra crossing"
+      ],
+      "ambiguity": "Low: a familiar road feature.",
+      "audit": {
+        "id": "c01-10-y-17",
+        "missing_aliases": [
+          "zebra crossing"
+        ],
+        "reason": "A familiar noun with a clear, accurate definition of a marked road-crossing place. “Crosswalk” is an alternate name; it is not a synonym, alias, or direct hypernym or hyponym of “subway.”",
+        "verdict": "pass"
+      },
+      "category": "乗り物",
+      "clarity": "Clear: a designated place to cross a road.",
+      "concreteness": "High: a visible part of a road.",
+      "definition": "A marked place where people can cross a road safely.",
+      "dxy": 0.6030780076980591,
+      "eligible": false,
+      "excluded_reasons": [
+        "X_ineligible",
+        "token_difference"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "Familiar: common on streets.",
+      "generation_rank": 17,
+      "id": "c01-10-y-17",
+      "name": "pedestrian crossing",
+      "pair_id": "c01-10-17",
+      "pos": "noun",
+      "rank": null,
+      "token_diff": 2,
+      "x_id": "c01-10",
+      "x_tokens": 2,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.2469219923019409,
+      "y_tokens": 4
+    },
+    {
+      "aliases": [
+        "lift"
+      ],
+      "ambiguity": "Moderate: the word can also refer to other lifting devices.",
+      "audit": {
+        "id": "c01-10-y-18",
+        "missing_aliases": [],
+        "reason": "A familiar noun with a clear, accurate definition of a powered device for carrying people between floors. “Lift” is an alternate name; it is not a synonym, alias, or direct hypernym or hyponym of “subway.”",
+        "verdict": "pass"
+      },
+      "category": "乗り物",
+      "clarity": "Clear: a machine for vertical transport between floors.",
+      "concreteness": "High: a physical machine.",
+      "definition": "A powered platform or compartment that carries people between floors.",
+      "dxy": 0.4349026679992676,
+      "eligible": false,
+      "excluded_reasons": [
+        "X_ineligible"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "Familiar: common in multistory buildings.",
+      "generation_rank": 18,
+      "id": "c01-10-y-18",
+      "name": "elevator",
+      "pair_id": "c01-10-18",
+      "pos": "noun",
+      "rank": null,
+      "token_diff": 0,
+      "x_id": "c01-10",
+      "x_tokens": 2,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.4150973320007324,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [
+        "mall",
+        "shopping center"
+      ],
+      "ambiguity": "Low: a familiar retail complex.",
+      "audit": {
+        "id": "c01-10-y-19",
+        "missing_aliases": [
+          "mall"
+        ],
+        "reason": "A familiar noun with a clear, accurate definition of a retail complex. “Shopping center” is an alternate name; it is not a synonym, alias, or direct hypernym or hyponym of “subway.”",
+        "verdict": "pass"
+      },
+      "category": "乗り物",
+      "clarity": "Clear: a complex with multiple shops.",
+      "concreteness": "High: a physical place.",
+      "definition": "A large building or group of buildings containing many shops.",
+      "dxy": 0.7044095993041992,
+      "eligible": false,
+      "excluded_reasons": [
+        "X_ineligible"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "Familiar: common in many communities.",
+      "generation_rank": 19,
+      "id": "c01-10-y-19",
+      "name": "shopping mall",
+      "pair_id": "c01-10-19",
+      "pos": "noun",
+      "rank": null,
+      "token_diff": 0,
+      "x_id": "c01-10",
+      "x_tokens": 2,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.14559040069580076,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Moderate: the word can also refer to a collection of materials.",
+      "audit": {
+        "id": "c01-10-y-20",
+        "missing_aliases": [],
+        "reason": "A familiar noun with a clear definition of a place for reading, borrowing, or consulting materials. It is not a synonym, alias, or direct hypernym or hyponym of “subway.”",
+        "verdict": "pass"
+      },
+      "category": "乗り物",
+      "clarity": "Clear: a place providing access to books and other resources.",
+      "concreteness": "High: a physical place or collection.",
+      "definition": "A place where people can read, borrow, or consult books and other materials.",
+      "dxy": 0.7008342742919922,
+      "eligible": false,
+      "excluded_reasons": [
+        "X_ineligible"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "Familiar: a common public institution.",
+      "generation_rank": 20,
+      "id": "c01-10-y-20",
+      "name": "library",
+      "pair_id": "c01-10-20",
+      "pos": "noun",
+      "rank": null,
+      "token_diff": 1,
+      "x_id": "c01-10",
+      "x_tokens": 2,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.1491657257080078,
+      "y_tokens": 1
+    }
+  ]
+}

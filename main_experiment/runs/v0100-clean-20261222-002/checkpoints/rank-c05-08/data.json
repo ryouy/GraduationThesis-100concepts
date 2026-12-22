@@ -1,0 +1,719 @@
+{
+  "models": {
+    "api": {
+      "model": "gpt-6-luna",
+      "reasoning_effort": "medium",
+      "temperature": null
+    },
+    "embedding": {
+      "id": "sentence-transformers/all-mpnet-base-v2",
+      "revision": "e8c3b32edf5434bc2275fc9bab85f82640a19130"
+    },
+    "models": {
+      "0.5B": {
+        "hidden_size": 896,
+        "id": "Qwen/Qwen2.5-0.5B-Instruct",
+        "layers": 24,
+        "revision": "7ae557604adf67be50417f59c2c2f167def9a775"
+      },
+      "1.5B": {
+        "id": "Qwen/Qwen2.5-1.5B-Instruct",
+        "revision": null
+      },
+      "3B": {
+        "id": "Qwen/Qwen2.5-3B-Instruct",
+        "revision": null
+      },
+      "7B": {
+        "id": "Qwen/Qwen2.5-7B-Instruct",
+        "revision": null
+      }
+    },
+    "primary": "0.5B"
+  },
+  "x": {
+    "aliases": [
+      "pine tree"
+    ],
+    "ambiguity": "Low; usually refers to an evergreen conifer.",
+    "audit": {
+      "id": "c05-08",
+      "missing_aliases": [],
+      "reason": "Pine is a familiar noun, and the definition clearly and accurately describes pine trees.",
+      "verdict": "pass"
+    },
+    "category": "植物",
+    "clarity": "Clear and easy to picture.",
+    "concreteness": "Highly concrete; a visible living organism.",
+    "definition": "A pine is an evergreen tree with needle-shaped leaves and cones.",
+    "excluded_reasons": [],
+    "familiarity": "Familiar to most people.",
+    "generation_rank": 8,
+    "id": "c05-08",
+    "name": "pine",
+    "pos": "noun"
+  },
+  "y_candidates": [
+    {
+      "aliases": [
+        "spruce tree"
+      ],
+      "ambiguity": "Low; usually refers to the coniferous tree.",
+      "audit": {
+        "id": "c05-08-y-01",
+        "missing_aliases": [
+          "spruce tree"
+        ],
+        "reason": "A familiar, clear and accurate description of a spruce. It is a noun and is not a synonym of, or a direct hypernym or hyponym of, pine.",
+        "verdict": "pass"
+      },
+      "category": "植物",
+      "clarity": "Clear and easy to picture.",
+      "concreteness": "Highly concrete; a visible tree.",
+      "definition": "A spruce is an evergreen tree with needle-shaped leaves and hanging cones.",
+      "dxy": 0.22308701276779175,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Familiar to many people.",
+      "generation_rank": 1,
+      "id": "c05-08-y-01",
+      "name": "spruce",
+      "pair_id": "c05-08-01",
+      "pos": "noun",
+      "rank": 17,
+      "token_diff": 1,
+      "x_id": "c05-08",
+      "x_tokens": 1,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.6269129872322082,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [
+        "fir tree"
+      ],
+      "ambiguity": "Low; usually refers to the coniferous tree.",
+      "audit": {
+        "id": "c05-08-y-02",
+        "missing_aliases": [
+          "fir tree"
+        ],
+        "reason": "A clear and generally accurate description of a fir. It is a noun and is not a synonym of, or a direct hypernym or hyponym of, pine.",
+        "verdict": "pass"
+      },
+      "category": "植物",
+      "clarity": "Clear and easy to picture.",
+      "concreteness": "Highly concrete; a visible tree.",
+      "definition": "A fir is an evergreen tree with flat needles and upright cones.",
+      "dxy": 0.2885657548904419,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Familiar to many people.",
+      "generation_rank": 2,
+      "id": "c05-08-y-02",
+      "name": "fir",
+      "pair_id": "c05-08-02",
+      "pos": "noun",
+      "rank": 16,
+      "token_diff": 0,
+      "x_id": "c05-08",
+      "x_tokens": 1,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.5614342451095581,
+      "y_tokens": 1
+    },
+    {
+      "aliases": [
+        "cedar tree"
+      ],
+      "ambiguity": "Moderate; the name can refer to several kinds of tree.",
+      "audit": {
+        "id": "c05-08-y-03",
+        "missing_aliases": [
+          "cedar tree"
+        ],
+        "reason": "Cedar is familiar, but the common name covers varied trees; fragrant wood and scale-like leaves do not reliably describe all trees called cedars. It is a noun and is not a synonym of, or a direct hypernym or hyponym of, pine.",
+        "verdict": "uncertain"
+      },
+      "category": "植物",
+      "clarity": "Clear and easy to picture.",
+      "concreteness": "Highly concrete; a visible tree.",
+      "definition": "A cedar is an evergreen tree with fragrant wood and scale-like leaves.",
+      "dxy": 0.3307269215583801,
+      "eligible": false,
+      "excluded_reasons": [
+        "concept_audit_uncertain"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "Familiar to many people.",
+      "generation_rank": 3,
+      "id": "c05-08-y-03",
+      "name": "cedar",
+      "pair_id": "c05-08-03",
+      "pos": "noun",
+      "rank": null,
+      "token_diff": 1,
+      "x_id": "c05-08",
+      "x_tokens": 1,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.5192730784416199,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [
+        "larch tree"
+      ],
+      "ambiguity": "Low; usually refers to the deciduous conifer.",
+      "audit": {
+        "id": "c05-08-y-04",
+        "missing_aliases": [
+          "larch tree"
+        ],
+        "reason": "Clear and accurate, though larch may be less familiar to many readers. It is a noun and is not a synonym of, or a direct hypernym or hyponym of, pine.",
+        "verdict": "pass"
+      },
+      "category": "植物",
+      "clarity": "Clear, though the tree may be unfamiliar.",
+      "concreteness": "Highly concrete; a visible tree.",
+      "definition": "A larch is a coniferous tree that sheds its needles in autumn.",
+      "dxy": 0.5414514541625977,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Less familiar than common garden trees.",
+      "generation_rank": 4,
+      "id": "c05-08-y-04",
+      "name": "larch",
+      "pair_id": "c05-08-04",
+      "pos": "noun",
+      "rank": 12,
+      "token_diff": 1,
+      "x_id": "c05-08",
+      "x_tokens": 1,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.3085485458374023,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [
+        "oak tree"
+      ],
+      "ambiguity": "Low; usually refers to the tree.",
+      "audit": {
+        "id": "c05-08-y-05",
+        "missing_aliases": [],
+        "reason": "A familiar, clear and accurate description of an oak. It is a noun and is not a synonym of, or a direct hypernym or hyponym of, pine.",
+        "verdict": "pass"
+      },
+      "category": "植物",
+      "clarity": "Clear and easy to picture.",
+      "concreteness": "Highly concrete; a visible tree.",
+      "definition": "An oak is a broad-leaved tree that produces acorns.",
+      "dxy": 0.5516536235809326,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Familiar to most people.",
+      "generation_rank": 5,
+      "id": "c05-08-y-05",
+      "name": "oak",
+      "pair_id": "c05-08-05",
+      "pos": "noun",
+      "rank": 9,
+      "token_diff": 1,
+      "x_id": "c05-08",
+      "x_tokens": 1,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.29834637641906736,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [
+        "maple tree"
+      ],
+      "ambiguity": "Low; usually refers to the tree.",
+      "audit": {
+        "id": "c05-08-y-06",
+        "missing_aliases": [],
+        "reason": "A familiar and clear description of a maple; lobed leaves are characteristic of many maples. It is a noun and is not a synonym of, or a direct hypernym or hyponym of, pine.",
+        "verdict": "pass"
+      },
+      "category": "植物",
+      "clarity": "Clear and easy to picture.",
+      "concreteness": "Highly concrete; a visible tree.",
+      "definition": "A maple is a broad-leaved tree with distinctive lobed leaves.",
+      "dxy": 0.4459512233734131,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Familiar to most people.",
+      "generation_rank": 6,
+      "id": "c05-08-y-06",
+      "name": "maple",
+      "pair_id": "c05-08-06",
+      "pos": "noun",
+      "rank": 14,
+      "token_diff": 1,
+      "x_id": "c05-08",
+      "x_tokens": 1,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.4040487766265869,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [
+        "birch tree"
+      ],
+      "ambiguity": "Low; usually refers to the tree.",
+      "audit": {
+        "id": "c05-08-y-07",
+        "missing_aliases": [],
+        "reason": "A clear and accurate description using a common identifying feature of birches. It is a noun and is not a synonym of, or a direct hypernym or hyponym of, pine.",
+        "verdict": "pass"
+      },
+      "category": "植物",
+      "clarity": "Clear and easy to picture.",
+      "concreteness": "Highly concrete; a visible tree.",
+      "definition": "A birch is a tree often recognized by its pale, peeling bark.",
+      "dxy": 0.5436078310012817,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Familiar to many people.",
+      "generation_rank": 7,
+      "id": "c05-08-y-07",
+      "name": "birch",
+      "pair_id": "c05-08-07",
+      "pos": "noun",
+      "rank": 11,
+      "token_diff": 1,
+      "x_id": "c05-08",
+      "x_tokens": 1,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.30639216899871824,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [
+        "redwood tree"
+      ],
+      "ambiguity": "Low; usually refers to a large tree.",
+      "audit": {
+        "id": "c05-08-y-08",
+        "missing_aliases": [],
+        "reason": "A familiar and clear description of a redwood, though the features are not unique to it. It is a noun and is not a synonym of, or a direct hypernym or hyponym of, pine.",
+        "verdict": "pass"
+      },
+      "category": "植物",
+      "clarity": "Clear and easy to picture.",
+      "concreteness": "Highly concrete; a visible tree.",
+      "definition": "A redwood is a very tall tree with reddish-brown bark.",
+      "dxy": 0.5160058736801147,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Familiar to many people.",
+      "generation_rank": 8,
+      "id": "c05-08-y-08",
+      "name": "redwood",
+      "pair_id": "c05-08-08",
+      "pos": "noun",
+      "rank": 13,
+      "token_diff": 1,
+      "x_id": "c05-08",
+      "x_tokens": 1,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.33399412631988523,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [
+        "cypress tree"
+      ],
+      "ambiguity": "Moderate; the name covers several related trees.",
+      "audit": {
+        "id": "c05-08-y-09",
+        "missing_aliases": [],
+        "reason": "A clear and generally accurate description; the stated ambiguity appropriately reflects the name's range of uses. It is a noun and is not a synonym of, or a direct hypernym or hyponym of, pine.",
+        "verdict": "pass"
+      },
+      "category": "植物",
+      "clarity": "Clear and easy to picture.",
+      "concreteness": "Highly concrete; a visible tree.",
+      "definition": "A cypress is an evergreen tree with small, scale-like leaves.",
+      "dxy": 0.4011361598968506,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Familiar to many people.",
+      "generation_rank": 9,
+      "id": "c05-08-y-09",
+      "name": "cypress",
+      "pair_id": "c05-08-09",
+      "pos": "noun",
+      "rank": 15,
+      "token_diff": 1,
+      "x_id": "c05-08",
+      "x_tokens": 1,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.4488638401031494,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [
+        "palm"
+      ],
+      "ambiguity": "Low; usually refers to the tropical plant.",
+      "audit": {
+        "id": "c05-08-y-10",
+        "missing_aliases": [],
+        "reason": "A familiar, clear and accurate description of a palm tree. It is a noun and is not a synonym of, or a direct hypernym or hyponym of, pine.",
+        "verdict": "pass"
+      },
+      "category": "植物",
+      "clarity": "Clear and easy to picture.",
+      "concreteness": "Highly concrete; a visible plant.",
+      "definition": "A palm tree is a tropical plant with a tall trunk and a crown of large leaves.",
+      "dxy": 0.5523092746734619,
+      "eligible": false,
+      "excluded_reasons": [
+        "token_difference"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "Familiar to most people.",
+      "generation_rank": 10,
+      "id": "c05-08-y-10",
+      "name": "palm tree",
+      "pair_id": "c05-08-10",
+      "pos": "noun",
+      "rank": null,
+      "token_diff": 2,
+      "x_id": "c05-08",
+      "x_tokens": 1,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.29769072532653806,
+      "y_tokens": 3
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Low; usually refers to the spiny succulent plant.",
+      "audit": {
+        "id": "c05-08-y-11",
+        "missing_aliases": [],
+        "reason": "A familiar, clear and accurate general description of a cactus. It is a noun and is not a synonym of, or a direct hypernym or hyponym of, pine.",
+        "verdict": "pass"
+      },
+      "category": "植物",
+      "clarity": "Clear and easy to picture.",
+      "concreteness": "Highly concrete; a visible plant.",
+      "definition": "A cactus is a succulent plant that often has spines instead of leaves.",
+      "dxy": 0.5824666023254395,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Familiar to most people.",
+      "generation_rank": 11,
+      "id": "c05-08-y-11",
+      "name": "cactus",
+      "pair_id": "c05-08-11",
+      "pos": "noun",
+      "rank": 6,
+      "token_diff": 1,
+      "x_id": "c05-08",
+      "x_tokens": 1,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.2675333976745605,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Low; usually refers to the leafy plant.",
+      "audit": {
+        "id": "c05-08-y-12",
+        "missing_aliases": [],
+        "reason": "A familiar, clear and accurate description of a fern. It is a noun and is not a synonym of, or a direct hypernym or hyponym of, pine.",
+        "verdict": "pass"
+      },
+      "category": "植物",
+      "clarity": "Clear and easy to picture.",
+      "concreteness": "Highly concrete; a visible plant.",
+      "definition": "A fern is a leafy plant that reproduces by spores rather than seeds.",
+      "dxy": 0.6314943432807922,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": true,
+      "familiarity": "Familiar to most people.",
+      "generation_rank": 12,
+      "id": "c05-08-y-12",
+      "name": "fern",
+      "pair_id": "c05-08-12",
+      "pos": "noun",
+      "rank": 3,
+      "token_diff": 0,
+      "x_id": "c05-08",
+      "x_tokens": 1,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.21850565671920774,
+      "y_tokens": 1
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Low; usually refers to the small plant.",
+      "audit": {
+        "id": "c05-08-y-13",
+        "missing_aliases": [],
+        "reason": "A familiar and clear general description of moss. It is a noun and is not a synonym of, or a direct hypernym or hyponym of, pine.",
+        "verdict": "pass"
+      },
+      "category": "植物",
+      "clarity": "Clear and easy to picture.",
+      "concreteness": "Highly concrete; a visible growth.",
+      "definition": "Moss is a small, soft plant that commonly grows in damp places.",
+      "dxy": 0.6937865018844604,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": true,
+      "familiarity": "Familiar to most people.",
+      "generation_rank": 13,
+      "id": "c05-08-y-13",
+      "name": "moss",
+      "pair_id": "c05-08-13",
+      "pos": "noun",
+      "rank": 2,
+      "token_diff": 1,
+      "x_id": "c05-08",
+      "x_tokens": 1,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.15621349811553953,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Low; usually refers to the flowering plant.",
+      "audit": {
+        "id": "c05-08-y-14",
+        "missing_aliases": [],
+        "reason": "A familiar, clear and accurate description of a sunflower. It is a noun and is not a synonym of, or a direct hypernym or hyponym of, pine.",
+        "verdict": "pass"
+      },
+      "category": "植物",
+      "clarity": "Clear and easy to picture.",
+      "concreteness": "Highly concrete; a visible plant.",
+      "definition": "A sunflower is a tall flowering plant with a large yellow flower head.",
+      "dxy": 0.8087777495384216,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": true,
+      "familiarity": "Familiar to most people.",
+      "generation_rank": 14,
+      "id": "c05-08-y-14",
+      "name": "sunflower",
+      "pair_id": "c05-08-14",
+      "pos": "noun",
+      "rank": 1,
+      "token_diff": 1,
+      "x_id": "c05-08",
+      "x_tokens": 1,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.04122225046157835,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Low; usually refers to the woody grass.",
+      "audit": {
+        "id": "c05-08-y-15",
+        "missing_aliases": [],
+        "reason": "A familiar, clear and accurate description of bamboo. It is a noun and is not a synonym of, or a direct hypernym or hyponym of, pine.",
+        "verdict": "pass"
+      },
+      "category": "植物",
+      "clarity": "Clear and easy to picture.",
+      "concreteness": "Highly concrete; a visible plant.",
+      "definition": "Bamboo is a tall, woody grass with hollow, jointed stems.",
+      "dxy": 0.5938817858695984,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": true,
+      "familiarity": "Familiar to most people.",
+      "generation_rank": 15,
+      "id": "c05-08-y-15",
+      "name": "bamboo",
+      "pair_id": "c05-08-15",
+      "pos": "noun",
+      "rank": 5,
+      "token_diff": 1,
+      "x_id": "c05-08",
+      "x_tokens": 1,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.2561182141304016,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Low; usually refers to the oak tree's nut.",
+      "audit": {
+        "id": "c05-08-y-16",
+        "missing_aliases": [],
+        "reason": "A familiar, clear and accurate definition of an acorn. It is a noun and is not a synonym of, or a direct hypernym or hyponym of, pine.",
+        "verdict": "pass"
+      },
+      "category": "植物",
+      "clarity": "Clear and easy to picture.",
+      "concreteness": "Highly concrete; a small visible object.",
+      "definition": "An acorn is the nut produced by an oak tree.",
+      "dxy": 0.6161827445030212,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": true,
+      "familiarity": "Familiar to most people.",
+      "generation_rank": 16,
+      "id": "c05-08-y-16",
+      "name": "acorn",
+      "pair_id": "c05-08-16",
+      "pos": "noun",
+      "rank": 4,
+      "token_diff": 1,
+      "x_id": "c05-08",
+      "x_tokens": 1,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.23381725549697874,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [
+        "woodland",
+        "woods"
+      ],
+      "ambiguity": "Low; usually refers to a tree-covered area.",
+      "audit": {
+        "id": "c05-08-y-17",
+        "missing_aliases": [
+          "woods"
+        ],
+        "reason": "A familiar, clear and accurate description of a forest. It is a noun and is not a synonym of, or a direct hypernym or hyponym of, pine.",
+        "verdict": "pass"
+      },
+      "category": "植物",
+      "clarity": "Clear and easy to picture.",
+      "concreteness": "Concrete; a place that can be seen and visited.",
+      "definition": "A forest is a large area covered mainly with trees.",
+      "dxy": 0.5606970191001892,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Familiar to most people.",
+      "generation_rank": 17,
+      "id": "c05-08-y-17",
+      "name": "forest",
+      "pair_id": "c05-08-17",
+      "pos": "noun",
+      "rank": 8,
+      "token_diff": 0,
+      "x_id": "c05-08",
+      "x_tokens": 1,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.28930298089981077,
+      "y_tokens": 1
+    },
+    {
+      "aliases": [
+        "timber"
+      ],
+      "ambiguity": "Low; usually refers to prepared building wood.",
+      "audit": {
+        "id": "c05-08-y-18",
+        "missing_aliases": [],
+        "reason": "A familiar, clear and accurate definition of lumber. It is a noun and is not a synonym of, or a direct hypernym or hyponym of, pine.",
+        "verdict": "pass"
+      },
+      "category": "植物",
+      "clarity": "Clear and easy to picture.",
+      "concreteness": "Highly concrete; a material with a visible form.",
+      "definition": "Lumber is wood that has been cut into boards for building.",
+      "dxy": 0.5744905471801758,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Familiar to most people.",
+      "generation_rank": 18,
+      "id": "c05-08-y-18",
+      "name": "lumber",
+      "pair_id": "c05-08-18",
+      "pos": "noun",
+      "rank": 7,
+      "token_diff": 1,
+      "x_id": "c05-08",
+      "x_tokens": 1,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.2755094528198242,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Low; usually refers to the familiar tree-climbing animal.",
+      "audit": {
+        "id": "c05-08-y-19",
+        "missing_aliases": [],
+        "reason": "A familiar, clear and accurate description of a squirrel. It is a noun and is not a synonym of, or a direct hypernym or hyponym of, pine.",
+        "verdict": "pass"
+      },
+      "category": "植物",
+      "clarity": "Clear and easy to picture.",
+      "concreteness": "Highly concrete; a visible animal.",
+      "definition": "A squirrel is a small mammal with a bushy tail that often climbs trees.",
+      "dxy": 0.5456860661506653,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Familiar to most people.",
+      "generation_rank": 19,
+      "id": "c05-08-y-19",
+      "name": "squirrel",
+      "pair_id": "c05-08-19",
+      "pos": "noun",
+      "rank": 10,
+      "token_diff": 1,
+      "x_id": "c05-08",
+      "x_tokens": 1,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.3043139338493347,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Low; usually refers to the tree-pecking bird.",
+      "audit": {
+        "id": "c05-08-y-20",
+        "missing_aliases": [],
+        "reason": "A familiar, clear and accurate description of a woodpecker. It is a noun and is not a synonym of, or a direct hypernym or hyponym of, pine.",
+        "verdict": "pass"
+      },
+      "category": "植物",
+      "clarity": "Clear and easy to picture.",
+      "concreteness": "Highly concrete; a visible bird.",
+      "definition": "A woodpecker is a bird that pecks at tree trunks to find food or make nesting holes.",
+      "dxy": 0.5667952299118042,
+      "eligible": false,
+      "excluded_reasons": [
+        "token_difference"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "Familiar to many people.",
+      "generation_rank": 20,
+      "id": "c05-08-y-20",
+      "name": "woodpecker",
+      "pair_id": "c05-08-20",
+      "pos": "noun",
+      "rank": null,
+      "token_diff": 2,
+      "x_id": "c05-08",
+      "x_tokens": 1,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.2832047700881958,
+      "y_tokens": 3
+    }
+  ]
+}

@@ -1,0 +1,739 @@
+{
+  "models": {
+    "api": {
+      "model": "gpt-6-luna",
+      "reasoning_effort": "medium",
+      "temperature": null
+    },
+    "embedding": {
+      "id": "sentence-transformers/all-mpnet-base-v2",
+      "revision": "e8c3b32edf5434bc2275fc9bab85f82640a19130"
+    },
+    "models": {
+      "0.5B": {
+        "hidden_size": 896,
+        "id": "Qwen/Qwen2.5-0.5B-Instruct",
+        "layers": 24,
+        "revision": "7ae557604adf67be50417f59c2c2f167def9a775"
+      },
+      "1.5B": {
+        "id": "Qwen/Qwen2.5-1.5B-Instruct",
+        "revision": null
+      },
+      "3B": {
+        "id": "Qwen/Qwen2.5-3B-Instruct",
+        "revision": null
+      },
+      "7B": {
+        "id": "Qwen/Qwen2.5-7B-Instruct",
+        "revision": null
+      }
+    },
+    "primary": "0.5B"
+  },
+  "x": {
+    "aliases": [],
+    "ambiguity": "Low; a familiar group of marine fish.",
+    "audit": {
+      "id": "c02-01",
+      "missing_aliases": [],
+      "reason": "The noun is familiar and clear, but “large” does not fit all sharks, including small species. No direct X–Y relation check applies because X is null.",
+      "verdict": "fail"
+    },
+    "category": "海洋動物",
+    "clarity": "High; easy to recognize and understand.",
+    "concreteness": "High; a visible physical animal.",
+    "definition": "A shark is a large fish with a skeleton made of cartilage and sharp teeth.",
+    "excluded_reasons": [
+      "concept_audit_fail"
+    ],
+    "familiarity": "Very high; widely known.",
+    "generation_rank": 1,
+    "id": "c02-01",
+    "name": "shark",
+    "pos": "noun"
+  },
+  "y_candidates": [
+    {
+      "aliases": [],
+      "ambiguity": "Low; a familiar group of marine mammals.",
+      "audit": {
+        "id": "c02-01-y-01",
+        "missing_aliases": [],
+        "reason": "The definition is clear and the noun is familiar, but a long snout does not describe all dolphins. It is not synonymous with, or a direct hypernym or hyponym of, shark.",
+        "verdict": "fail"
+      },
+      "category": "海洋動物",
+      "clarity": "High; easy to recognize and understand.",
+      "concreteness": "High; a visible physical animal.",
+      "definition": "A dolphin is an intelligent marine mammal with a streamlined body and a long snout.",
+      "dxy": 0.5052933096885681,
+      "eligible": false,
+      "excluded_reasons": [
+        "concept_audit_fail",
+        "X_ineligible"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "Very high; widely known.",
+      "generation_rank": 1,
+      "id": "c02-01-y-01",
+      "name": "dolphin",
+      "pair_id": "c02-01-01",
+      "pos": "noun",
+      "rank": null,
+      "token_diff": 1,
+      "x_id": "c02-01",
+      "x_tokens": 2,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.34470669031143186,
+      "y_tokens": 3
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Low; a familiar group of marine mammals.",
+      "audit": {
+        "id": "c02-01-y-02",
+        "missing_aliases": [],
+        "reason": "The definition is clear and broadly accurate, and whale is a familiar noun. It is not synonymous with, or a direct hypernym or hyponym of, shark.",
+        "verdict": "pass"
+      },
+      "category": "海洋動物",
+      "clarity": "High; easy to recognize and understand.",
+      "concreteness": "High; a visible physical animal.",
+      "definition": "A whale is a large marine mammal that breathes air through a blowhole.",
+      "dxy": 0.5169277191162109,
+      "eligible": false,
+      "excluded_reasons": [
+        "X_ineligible"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "Very high; widely known.",
+      "generation_rank": 2,
+      "id": "c02-01-y-02",
+      "name": "whale",
+      "pair_id": "c02-01-02",
+      "pos": "noun",
+      "rank": null,
+      "token_diff": 0,
+      "x_id": "c02-01",
+      "x_tokens": 2,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.33307228088378904,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Low; a familiar sea animal.",
+      "audit": {
+        "id": "c02-01-y-03",
+        "missing_aliases": [],
+        "reason": "The definition is clear and accurate, and octopus is a familiar noun. It is not synonymous with, or a direct hypernym or hyponym of, shark.",
+        "verdict": "pass"
+      },
+      "category": "海洋動物",
+      "clarity": "High; easy to recognize and understand.",
+      "concreteness": "High; a visible physical animal.",
+      "definition": "An octopus is a sea animal with a soft body and eight flexible arms.",
+      "dxy": 0.5535545945167542,
+      "eligible": false,
+      "excluded_reasons": [
+        "X_ineligible"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "High; widely recognized.",
+      "generation_rank": 3,
+      "id": "c02-01-y-03",
+      "name": "octopus",
+      "pair_id": "c02-01-03",
+      "pos": "noun",
+      "rank": null,
+      "token_diff": 0,
+      "x_id": "c02-01",
+      "x_tokens": 2,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.2964454054832458,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [
+        "sting ray"
+      ],
+      "ambiguity": "Low; a recognizable marine animal.",
+      "audit": {
+        "id": "c02-01-y-04",
+        "missing_aliases": [
+          "sting ray"
+        ],
+        "reason": "The definition is clear and broadly accurate; “may bear” appropriately allows variation in the spine. Stingray is a familiar noun and is not a direct hypernym or hyponym of shark.",
+        "verdict": "pass"
+      },
+      "category": "海洋動物",
+      "clarity": "High; easy to recognize and understand.",
+      "concreteness": "High; a visible physical animal.",
+      "definition": "A stingray is a flat-bodied sea animal with broad fins and a long tail that may bear a venomous spine.",
+      "dxy": 0.4831346869468689,
+      "eligible": false,
+      "excluded_reasons": [
+        "X_ineligible"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "High; commonly known.",
+      "generation_rank": 4,
+      "id": "c02-01-y-04",
+      "name": "stingray",
+      "pair_id": "c02-01-04",
+      "pos": "noun",
+      "rank": null,
+      "token_diff": 1,
+      "x_id": "c02-01",
+      "x_tokens": 2,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.3668653130531311,
+      "y_tokens": 3
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Low; a familiar kind of ocean fish.",
+      "audit": {
+        "id": "c02-01-y-05",
+        "missing_aliases": [],
+        "reason": "The definition is clear, but calling tuna uniformly large overgeneralizes across tuna species. It is not synonymous with, or a direct hypernym or hyponym of, shark.",
+        "verdict": "fail"
+      },
+      "category": "海洋動物",
+      "clarity": "High; easy to recognize and understand.",
+      "concreteness": "High; a visible physical animal.",
+      "definition": "A tuna is a large, fast-swimming ocean fish often used as food.",
+      "dxy": 0.6122575998306274,
+      "eligible": false,
+      "excluded_reasons": [
+        "concept_audit_fail",
+        "X_ineligible"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "Very high; widely known.",
+      "generation_rank": 5,
+      "id": "c02-01-y-05",
+      "name": "tuna",
+      "pair_id": "c02-01-05",
+      "pos": "noun",
+      "rank": null,
+      "token_diff": 0,
+      "x_id": "c02-01",
+      "x_tokens": 2,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.23774240016937254,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [
+        "jellies",
+        "sea jelly"
+      ],
+      "ambiguity": "Low; a familiar sea animal.",
+      "audit": {
+        "id": "c02-01-y-06",
+        "missing_aliases": [
+          "sea jelly",
+          "jellies"
+        ],
+        "reason": "The definition is clear and broadly accurate, and jellyfish is a familiar noun. It is not synonymous with, or a direct hypernym or hyponym of, shark.",
+        "verdict": "pass"
+      },
+      "category": "海洋動物",
+      "clarity": "High; easy to recognize and understand.",
+      "concreteness": "High; a visible physical animal.",
+      "definition": "A jellyfish is a soft-bodied sea animal with a bell-shaped body and trailing tentacles.",
+      "dxy": 0.5315643548965454,
+      "eligible": false,
+      "excluded_reasons": [
+        "X_ineligible"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "High; widely recognized.",
+      "generation_rank": 6,
+      "id": "c02-01-y-06",
+      "name": "jellyfish",
+      "pair_id": "c02-01-06",
+      "pos": "noun",
+      "rank": null,
+      "token_diff": 1,
+      "x_id": "c02-01",
+      "x_tokens": 2,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.31843564510345457,
+      "y_tokens": 3
+    },
+    {
+      "aliases": [
+        "marine turtle"
+      ],
+      "ambiguity": "Low; a familiar marine reptile.",
+      "audit": {
+        "id": "c02-01-y-07",
+        "missing_aliases": [],
+        "reason": "The definition is clear and accurate, and sea turtle is a familiar noun. The listed alternate name is appropriate; it is not a direct hypernym or hyponym of shark.",
+        "verdict": "pass"
+      },
+      "category": "海洋動物",
+      "clarity": "High; easy to recognize and understand.",
+      "concreteness": "High; a visible physical animal.",
+      "definition": "A sea turtle is a marine reptile with flippers and a protective shell.",
+      "dxy": 0.6074486374855042,
+      "eligible": false,
+      "excluded_reasons": [
+        "X_ineligible"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "High; widely known.",
+      "generation_rank": 7,
+      "id": "c02-01-y-07",
+      "name": "sea turtle",
+      "pair_id": "c02-01-07",
+      "pos": "noun",
+      "rank": null,
+      "token_diff": 0,
+      "x_id": "c02-01",
+      "x_tokens": 2,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.24255136251449583,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Low; a familiar marine mammal.",
+      "audit": {
+        "id": "c02-01-y-08",
+        "missing_aliases": [],
+        "reason": "The definition is clear and broadly accurate, and seal is a familiar noun. It is not synonymous with, or a direct hypernym or hyponym of, shark.",
+        "verdict": "pass"
+      },
+      "category": "海洋動物",
+      "clarity": "High; easy to recognize and understand.",
+      "concreteness": "High; a visible physical animal.",
+      "definition": "A seal is a marine mammal with flippers and a streamlined body.",
+      "dxy": 0.5171396732330322,
+      "eligible": false,
+      "excluded_reasons": [
+        "X_ineligible"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "Very high; widely known.",
+      "generation_rank": 8,
+      "id": "c02-01-y-08",
+      "name": "seal",
+      "pair_id": "c02-01-08",
+      "pos": "noun",
+      "rank": null,
+      "token_diff": 0,
+      "x_id": "c02-01",
+      "x_tokens": 2,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.33286032676696775,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Low; a familiar kind of crustacean.",
+      "audit": {
+        "id": "c02-01-y-09",
+        "missing_aliases": [],
+        "reason": "The definition is clear and broadly accurate for a crab, and the noun is familiar. It is not synonymous with, or a direct hypernym or hyponym of, shark.",
+        "verdict": "pass"
+      },
+      "category": "海洋動物",
+      "clarity": "High; easy to recognize and understand.",
+      "concreteness": "High; a visible physical animal.",
+      "definition": "A crab is a crustacean with a broad shell, eight walking legs, and two pincers.",
+      "dxy": 0.5899565815925598,
+      "eligible": false,
+      "excluded_reasons": [
+        "X_ineligible"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "Very high; widely known.",
+      "generation_rank": 9,
+      "id": "c02-01-y-09",
+      "name": "crab",
+      "pair_id": "c02-01-09",
+      "pos": "noun",
+      "rank": null,
+      "token_diff": 0,
+      "x_id": "c02-01",
+      "x_tokens": 2,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.26004341840744016,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Low; a familiar sea animal.",
+      "audit": {
+        "id": "c02-01-y-10",
+        "missing_aliases": [],
+        "reason": "The definition is clear and broadly accurate, and squid is a familiar noun. It is not synonymous with, or a direct hypernym or hyponym of, shark.",
+        "verdict": "pass"
+      },
+      "category": "海洋動物",
+      "clarity": "High; easy to recognize and understand.",
+      "concreteness": "High; a visible physical animal.",
+      "definition": "A squid is a sea animal with a long body, large eyes, and several arms and tentacles.",
+      "dxy": 0.49768251180648804,
+      "eligible": false,
+      "excluded_reasons": [
+        "X_ineligible"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "High; widely recognized.",
+      "generation_rank": 10,
+      "id": "c02-01-y-10",
+      "name": "squid",
+      "pair_id": "c02-01-10",
+      "pos": "noun",
+      "rank": null,
+      "token_diff": 0,
+      "x_id": "c02-01",
+      "x_tokens": 2,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.35231748819351194,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [
+        "sea horse"
+      ],
+      "ambiguity": "Low; a distinctive kind of marine fish.",
+      "audit": {
+        "id": "c02-01-y-11",
+        "missing_aliases": [
+          "sea horse"
+        ],
+        "reason": "The definition is clear and accurate, and seahorse is a familiar noun. It is not synonymous with, or a direct hypernym or hyponym of, shark.",
+        "verdict": "pass"
+      },
+      "category": "海洋動物",
+      "clarity": "High; easy to recognize and understand.",
+      "concreteness": "High; a visible physical animal.",
+      "definition": "A seahorse is a small marine fish with an upright body and a curled tail.",
+      "dxy": 0.583624541759491,
+      "eligible": false,
+      "excluded_reasons": [
+        "X_ineligible"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "High; widely recognized.",
+      "generation_rank": 11,
+      "id": "c02-01-y-11",
+      "name": "seahorse",
+      "pair_id": "c02-01-11",
+      "pos": "noun",
+      "rank": null,
+      "token_diff": 1,
+      "x_id": "c02-01",
+      "x_tokens": 2,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.266375458240509,
+      "y_tokens": 3
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Low; a recognizable kind of fish.",
+      "audit": {
+        "id": "c02-01-y-12",
+        "missing_aliases": [],
+        "reason": "The definition is clear and broadly accurate, and eel is a familiar noun. It is not synonymous with, or a direct hypernym or hyponym of, shark.",
+        "verdict": "pass"
+      },
+      "category": "海洋動物",
+      "clarity": "High; easy to recognize and understand.",
+      "concreteness": "High; a visible physical animal.",
+      "definition": "An eel is a long, narrow fish with a smooth, snake-like body.",
+      "dxy": 0.5246607065200806,
+      "eligible": false,
+      "excluded_reasons": [
+        "X_ineligible"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "High; commonly known.",
+      "generation_rank": 12,
+      "id": "c02-01-y-12",
+      "name": "eel",
+      "pair_id": "c02-01-12",
+      "pos": "noun",
+      "rank": null,
+      "token_diff": 1,
+      "x_id": "c02-01",
+      "x_tokens": 2,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.3253392934799194,
+      "y_tokens": 1
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Low; a familiar kind of reptile.",
+      "audit": {
+        "id": "c02-01-y-13",
+        "missing_aliases": [],
+        "reason": "The definition is clear and accurate, and crocodile is a familiar noun. It is not synonymous with, or a direct hypernym or hyponym of, shark.",
+        "verdict": "pass"
+      },
+      "category": "海洋動物",
+      "clarity": "High; easy to recognize and understand.",
+      "concreteness": "High; a visible physical animal.",
+      "definition": "A crocodile is a large reptile with a long snout, powerful jaws, and a heavy tail.",
+      "dxy": 0.5182538032531738,
+      "eligible": false,
+      "excluded_reasons": [
+        "X_ineligible"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "Very high; widely known.",
+      "generation_rank": 13,
+      "id": "c02-01-y-13",
+      "name": "crocodile",
+      "pair_id": "c02-01-13",
+      "pos": "noun",
+      "rank": null,
+      "token_diff": 0,
+      "x_id": "c02-01",
+      "x_tokens": 2,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.33174619674682615,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Low; a familiar seabird.",
+      "audit": {
+        "id": "c02-01-y-14",
+        "missing_aliases": [],
+        "reason": "The definition is clear and broadly accurate, and penguin is a familiar noun. It is not synonymous with, or a direct hypernym or hyponym of, shark.",
+        "verdict": "pass"
+      },
+      "category": "海洋動物",
+      "clarity": "High; easy to recognize and understand.",
+      "concreteness": "High; a visible physical animal.",
+      "definition": "A penguin is a flightless seabird with flippers and a body adapted for swimming.",
+      "dxy": 0.5431838631629944,
+      "eligible": false,
+      "excluded_reasons": [
+        "X_ineligible"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "Very high; widely known.",
+      "generation_rank": 14,
+      "id": "c02-01-y-14",
+      "name": "penguin",
+      "pair_id": "c02-01-14",
+      "pos": "noun",
+      "rank": null,
+      "token_diff": 0,
+      "x_id": "c02-01",
+      "x_tokens": 2,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.3068161368370056,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [
+        "killer whale"
+      ],
+      "ambiguity": "Low; a recognizable marine mammal.",
+      "audit": {
+        "id": "c02-01-y-15",
+        "missing_aliases": [],
+        "reason": "The definition is clear and broadly accurate, and orca is a familiar noun. The listed alternate name is appropriate; it is not a direct hypernym or hyponym of shark.",
+        "verdict": "pass"
+      },
+      "category": "海洋動物",
+      "clarity": "High; easy to recognize and understand.",
+      "concreteness": "High; a visible physical animal.",
+      "definition": "An orca is a large black-and-white marine mammal that hunts in groups.",
+      "dxy": 0.5938378572463989,
+      "eligible": false,
+      "excluded_reasons": [
+        "X_ineligible"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "High; widely known.",
+      "generation_rank": 15,
+      "id": "c02-01-y-15",
+      "name": "orca",
+      "pair_id": "c02-01-15",
+      "pos": "noun",
+      "rank": null,
+      "token_diff": 1,
+      "x_id": "c02-01",
+      "x_tokens": 2,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.25616214275360105,
+      "y_tokens": 1
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Low; a familiar kind of crustacean.",
+      "audit": {
+        "id": "c02-01-y-16",
+        "missing_aliases": [],
+        "reason": "The definition is clear and broadly accurate, and lobster is a familiar noun. It is not synonymous with, or a direct hypernym or hyponym of, shark.",
+        "verdict": "pass"
+      },
+      "category": "海洋動物",
+      "clarity": "High; easy to recognize and understand.",
+      "concreteness": "High; a visible physical animal.",
+      "definition": "A lobster is a large marine crustacean with a hard shell and strong claws.",
+      "dxy": 0.5015169978141785,
+      "eligible": false,
+      "excluded_reasons": [
+        "X_ineligible"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "Very high; widely known.",
+      "generation_rank": 16,
+      "id": "c02-01-y-16",
+      "name": "lobster",
+      "pair_id": "c02-01-16",
+      "pos": "noun",
+      "rank": null,
+      "token_diff": 0,
+      "x_id": "c02-01",
+      "x_tokens": 2,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.3484830021858215,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Low; a recognizable kind of ocean fish.",
+      "audit": {
+        "id": "c02-01-y-17",
+        "missing_aliases": [],
+        "reason": "The definition is clear and accurate, and barracuda is a recognizable noun. It is not synonymous with, or a direct hypernym or hyponym of, shark.",
+        "verdict": "pass"
+      },
+      "category": "海洋動物",
+      "clarity": "High; easy to recognize and understand.",
+      "concreteness": "High; a visible physical animal.",
+      "definition": "A barracuda is a long, predatory marine fish with sharp teeth.",
+      "dxy": 0.46247512102127075,
+      "eligible": false,
+      "excluded_reasons": [
+        "X_ineligible",
+        "token_difference"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "Moderate; known to many people.",
+      "generation_rank": 17,
+      "id": "c02-01-y-17",
+      "name": "barracuda",
+      "pair_id": "c02-01-17",
+      "pos": "noun",
+      "rank": null,
+      "token_diff": 2,
+      "x_id": "c02-01",
+      "x_tokens": 2,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.3875248789787292,
+      "y_tokens": 4
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Low; a familiar kind of fish.",
+      "audit": {
+        "id": "c02-01-y-18",
+        "missing_aliases": [],
+        "reason": "The definition is clear and broadly accurate, and salmon is a familiar noun. It is not synonymous with, or a direct hypernym or hyponym of, shark.",
+        "verdict": "pass"
+      },
+      "category": "海洋動物",
+      "clarity": "High; easy to recognize and understand.",
+      "concreteness": "High; a visible physical animal.",
+      "definition": "A salmon is a fish that often migrates between the ocean and freshwater to spawn.",
+      "dxy": 0.6409093737602234,
+      "eligible": false,
+      "excluded_reasons": [
+        "X_ineligible"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "Very high; widely known.",
+      "generation_rank": 18,
+      "id": "c02-01-y-18",
+      "name": "salmon",
+      "pair_id": "c02-01-18",
+      "pos": "noun",
+      "rank": null,
+      "token_diff": 0,
+      "x_id": "c02-01",
+      "x_tokens": 2,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.2090906262397766,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Low; a familiar group of birds of prey.",
+      "audit": {
+        "id": "c02-01-y-19",
+        "missing_aliases": [],
+        "reason": "The definition is clear and accurate, and eagle is a familiar noun. It is not synonymous with, or a direct hypernym or hyponym of, shark.",
+        "verdict": "pass"
+      },
+      "category": "海洋動物",
+      "clarity": "High; easy to recognize and understand.",
+      "concreteness": "High; a visible physical animal.",
+      "definition": "An eagle is a large bird of prey with a hooked beak and powerful claws.",
+      "dxy": 0.5801305770874023,
+      "eligible": false,
+      "excluded_reasons": [
+        "X_ineligible"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "Very high; widely known.",
+      "generation_rank": 19,
+      "id": "c02-01-y-19",
+      "name": "eagle",
+      "pair_id": "c02-01-19",
+      "pos": "noun",
+      "rank": null,
+      "token_diff": 0,
+      "x_id": "c02-01",
+      "x_tokens": 2,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.26986942291259763,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Low; a familiar wild mammal.",
+      "audit": {
+        "id": "c02-01-y-20",
+        "missing_aliases": [],
+        "reason": "The definition is clear and broadly accurate, and wolf is a familiar noun. It is not synonymous with, or a direct hypernym or hyponym of, shark.",
+        "verdict": "pass"
+      },
+      "category": "海洋動物",
+      "clarity": "High; easy to recognize and understand.",
+      "concreteness": "High; a visible physical animal.",
+      "definition": "A wolf is a wild canine that often lives and hunts in a pack.",
+      "dxy": 0.7058294415473938,
+      "eligible": false,
+      "excluded_reasons": [
+        "X_ineligible"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "Very high; widely known.",
+      "generation_rank": 20,
+      "id": "c02-01-y-20",
+      "name": "wolf",
+      "pair_id": "c02-01-20",
+      "pos": "noun",
+      "rank": null,
+      "token_diff": 1,
+      "x_id": "c02-01",
+      "x_tokens": 2,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.14417055845260618,
+      "y_tokens": 1
+    }
+  ]
+}

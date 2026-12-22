@@ -1,0 +1,750 @@
+{
+  "models": {
+    "api": {
+      "model": "gpt-6-luna",
+      "reasoning_effort": "medium",
+      "temperature": null
+    },
+    "embedding": {
+      "id": "sentence-transformers/all-mpnet-base-v2",
+      "revision": "e8c3b32edf5434bc2275fc9bab85f82640a19130"
+    },
+    "models": {
+      "0.5B": {
+        "hidden_size": 896,
+        "id": "Qwen/Qwen2.5-0.5B-Instruct",
+        "layers": 24,
+        "revision": "7ae557604adf67be50417f59c2c2f167def9a775"
+      },
+      "1.5B": {
+        "id": "Qwen/Qwen2.5-1.5B-Instruct",
+        "revision": null
+      },
+      "3B": {
+        "id": "Qwen/Qwen2.5-3B-Instruct",
+        "revision": null
+      },
+      "7B": {
+        "id": "Qwen/Qwen2.5-7B-Instruct",
+        "revision": null
+      }
+    },
+    "primary": "0.5B"
+  },
+  "x": {
+    "aliases": [
+      "bike",
+      "cycle"
+    ],
+    "ambiguity": "Low",
+    "audit": {
+      "id": "c01-03",
+      "missing_aliases": [
+        "cycle"
+      ],
+      "reason": "A very familiar noun with a clear, broadly accurate definition. “Cycle” is also a common alternate name.",
+      "verdict": "pass"
+    },
+    "category": "乗り物",
+    "clarity": "Clear and specific",
+    "concreteness": "Very high",
+    "definition": "A two-wheeled vehicle that a person moves by pedaling.",
+    "excluded_reasons": [],
+    "familiarity": "Very familiar",
+    "generation_rank": 3,
+    "id": "c01-03",
+    "name": "bicycle",
+    "pos": "noun"
+  },
+  "y_candidates": [
+    {
+      "aliases": [
+        "kick scooter",
+        "motor scooter"
+      ],
+      "ambiguity": "Low",
+      "audit": {
+        "id": "c01-03-y-01",
+        "missing_aliases": [
+          "motor scooter"
+        ],
+        "reason": "Very familiar noun; the definition covers push and motorized scooters. It is clear, and scooter is distinct from bicycle with no direct hypernym or hyponym relation.",
+        "verdict": "pass"
+      },
+      "category": "乗り物",
+      "clarity": "Clear and specific",
+      "concreteness": "Very high",
+      "definition": "A small vehicle that a rider moves by pushing off the ground or using a motor.",
+      "dxy": 0.3325372338294983,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Very familiar",
+      "generation_rank": 1,
+      "id": "c01-03-y-01",
+      "name": "scooter",
+      "pair_id": "c01-03-01",
+      "pos": "noun",
+      "rank": 16,
+      "token_diff": 1,
+      "x_id": "c01-03",
+      "x_tokens": 2,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.5174627661705017,
+      "y_tokens": 3
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Low",
+      "audit": {
+        "id": "c01-03-y-02",
+        "missing_aliases": [],
+        "reason": "Very familiar noun with a clear, accurate definition. It is distinct from bicycle, with no direct hypernym or hyponym relation.",
+        "verdict": "pass"
+      },
+      "category": "乗り物",
+      "clarity": "Clear and specific",
+      "concreteness": "Very high",
+      "definition": "A short board on wheels that a person rides while standing.",
+      "dxy": 0.4481992721557617,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Very familiar",
+      "generation_rank": 2,
+      "id": "c01-03-y-02",
+      "name": "skateboard",
+      "pair_id": "c01-03-02",
+      "pos": "noun",
+      "rank": 14,
+      "token_diff": 1,
+      "x_id": "c01-03",
+      "x_tokens": 2,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.40180072784423826,
+      "y_tokens": 3
+    },
+    {
+      "aliases": [
+        "bike",
+        "motorbike"
+      ],
+      "ambiguity": "Low",
+      "audit": {
+        "id": "c01-03-y-03",
+        "missing_aliases": [
+          "bike"
+        ],
+        "reason": "Very familiar noun, but defining it as a road vehicle excludes off-road motorcycles. It is otherwise clear and distinct from bicycle, with no direct hypernym or hyponym relation.",
+        "verdict": "fail"
+      },
+      "category": "乗り物",
+      "clarity": "Clear and specific",
+      "concreteness": "Very high",
+      "definition": "A two-wheeled road vehicle powered by an engine.",
+      "dxy": 0.29174792766571045,
+      "eligible": false,
+      "excluded_reasons": [
+        "concept_audit_fail",
+        "alias_overlap_X"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "Very familiar",
+      "generation_rank": 3,
+      "id": "c01-03-y-03",
+      "name": "motorcycle",
+      "pair_id": "c01-03-03",
+      "pos": "noun",
+      "rank": null,
+      "token_diff": 0,
+      "x_id": "c01-03",
+      "x_tokens": 2,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.5582520723342895,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [
+        "three-wheeler",
+        "trike"
+      ],
+      "ambiguity": "Low",
+      "audit": {
+        "id": "c01-03-y-04",
+        "missing_aliases": [
+          "three-wheeler"
+        ],
+        "reason": "Very familiar noun with a clear, accurate definition of a pedal-powered tricycle. It is distinct from bicycle, with no direct hypernym or hyponym relation.",
+        "verdict": "pass"
+      },
+      "category": "乗り物",
+      "clarity": "Clear and specific",
+      "concreteness": "Very high",
+      "definition": "A small vehicle with three wheels that is moved by pedaling.",
+      "dxy": 0.2248285412788391,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Very familiar",
+      "generation_rank": 4,
+      "id": "c01-03-y-04",
+      "name": "tricycle",
+      "pair_id": "c01-03-04",
+      "pos": "noun",
+      "rank": 17,
+      "token_diff": 0,
+      "x_id": "c01-03",
+      "x_tokens": 2,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.6251714587211609,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Low",
+      "audit": {
+        "id": "c01-03-y-05",
+        "missing_aliases": [],
+        "reason": "Familiar noun with a clear, accurate definition. It is distinct from bicycle, with no direct hypernym or hyponym relation.",
+        "verdict": "pass"
+      },
+      "category": "乗り物",
+      "clarity": "Clear and specific",
+      "concreteness": "Very high",
+      "definition": "A vehicle with one wheel that a rider moves by pedaling.",
+      "dxy": 0.12438023090362549,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Familiar",
+      "generation_rank": 5,
+      "id": "c01-03-y-05",
+      "name": "unicycle",
+      "pair_id": "c01-03-05",
+      "pos": "noun",
+      "rank": 18,
+      "token_diff": 0,
+      "x_id": "c01-03",
+      "x_tokens": 2,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.7256197690963745,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [
+        "auto",
+        "automobile"
+      ],
+      "ambiguity": "Low",
+      "audit": {
+        "id": "c01-03-y-06",
+        "missing_aliases": [
+          "auto"
+        ],
+        "reason": "Very familiar noun; the definition is clear and broadly accurate, though “small number” is somewhat vague. It is distinct from bicycle, with no direct hypernym or hyponym relation.",
+        "verdict": "pass"
+      },
+      "category": "乗り物",
+      "clarity": "Clear and specific",
+      "concreteness": "Very high",
+      "definition": "A road vehicle with four wheels that carries a small number of passengers.",
+      "dxy": 0.5157356262207031,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Very familiar",
+      "generation_rank": 6,
+      "id": "c01-03-y-06",
+      "name": "car",
+      "pair_id": "c01-03-06",
+      "pos": "noun",
+      "rank": 11,
+      "token_diff": 1,
+      "x_id": "c01-03",
+      "x_tokens": 2,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.33426437377929685,
+      "y_tokens": 1
+    },
+    {
+      "aliases": [
+        "coach"
+      ],
+      "ambiguity": "Low",
+      "audit": {
+        "id": "c01-03-y-07",
+        "missing_aliases": [
+          "coach"
+        ],
+        "reason": "Very familiar noun with a clear, broadly accurate definition. It is distinct from bicycle, with no direct hypernym or hyponym relation.",
+        "verdict": "pass"
+      },
+      "category": "乗り物",
+      "clarity": "Clear and specific",
+      "concreteness": "Very high",
+      "definition": "A large road vehicle that carries many passengers.",
+      "dxy": 0.6306527256965637,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": true,
+      "familiarity": "Very familiar",
+      "generation_rank": 7,
+      "id": "c01-03-y-07",
+      "name": "bus",
+      "pair_id": "c01-03-07",
+      "pos": "noun",
+      "rank": 5,
+      "token_diff": 1,
+      "x_id": "c01-03",
+      "x_tokens": 2,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.21934727430343626,
+      "y_tokens": 1
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Low",
+      "audit": {
+        "id": "c01-03-y-08",
+        "missing_aliases": [],
+        "reason": "Very familiar noun, but the definition may exclude self-propelled trains by saying they are pulled by an engine. It is distinct from bicycle, with no direct hypernym or hyponym relation.",
+        "verdict": "uncertain"
+      },
+      "category": "乗り物",
+      "clarity": "Clear and specific",
+      "concreteness": "Very high",
+      "definition": "A series of connected rail vehicles pulled by an engine.",
+      "dxy": 0.6724154949188232,
+      "eligible": false,
+      "excluded_reasons": [
+        "concept_audit_uncertain"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "Very familiar",
+      "generation_rank": 8,
+      "id": "c01-03-y-08",
+      "name": "train",
+      "pair_id": "c01-03-08",
+      "pos": "noun",
+      "rank": null,
+      "token_diff": 1,
+      "x_id": "c01-03",
+      "x_tokens": 2,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.17758450508117674,
+      "y_tokens": 1
+    },
+    {
+      "aliases": [
+        "aeroplane",
+        "plane"
+      ],
+      "ambiguity": "Low",
+      "audit": {
+        "id": "c01-03-y-09",
+        "missing_aliases": [],
+        "reason": "Very familiar noun with a clear, accurate definition. It is distinct from bicycle, with no direct hypernym or hyponym relation.",
+        "verdict": "pass"
+      },
+      "category": "乗り物",
+      "clarity": "Clear and specific",
+      "concreteness": "Very high",
+      "definition": "A powered flying vehicle with fixed wings.",
+      "dxy": 0.5566165447235107,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Very familiar",
+      "generation_rank": 9,
+      "id": "c01-03-y-09",
+      "name": "airplane",
+      "pair_id": "c01-03-09",
+      "pos": "noun",
+      "rank": 9,
+      "token_diff": 0,
+      "x_id": "c01-03",
+      "x_tokens": 2,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.29338345527648924,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Low",
+      "audit": {
+        "id": "c01-03-y-10",
+        "missing_aliases": [],
+        "reason": "Very familiar noun with a clear, broadly accurate definition. It is distinct from bicycle, with no direct hypernym or hyponym relation.",
+        "verdict": "pass"
+      },
+      "category": "乗り物",
+      "clarity": "Clear and specific",
+      "concreteness": "Very high",
+      "definition": "A small vessel used for traveling on water.",
+      "dxy": 0.6070659160614014,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Very familiar",
+      "generation_rank": 10,
+      "id": "c01-03-y-10",
+      "name": "boat",
+      "pair_id": "c01-03-10",
+      "pos": "noun",
+      "rank": 8,
+      "token_diff": 1,
+      "x_id": "c01-03",
+      "x_tokens": 2,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.2429340839385986,
+      "y_tokens": 1
+    },
+    {
+      "aliases": [
+        "wheel chair"
+      ],
+      "ambiguity": "Low",
+      "audit": {
+        "id": "c01-03-y-11",
+        "missing_aliases": [
+          "wheel chair"
+        ],
+        "reason": "Very familiar noun with a clear, accurate definition. It is distinct from bicycle, with no direct hypernym or hyponym relation.",
+        "verdict": "pass"
+      },
+      "category": "乗り物",
+      "clarity": "Clear and specific",
+      "concreteness": "Very high",
+      "definition": "A chair with wheels that helps a person move while seated.",
+      "dxy": 0.5143464207649231,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Very familiar",
+      "generation_rank": 11,
+      "id": "c01-03-y-11",
+      "name": "wheelchair",
+      "pair_id": "c01-03-11",
+      "pos": "noun",
+      "rank": 12,
+      "token_diff": 0,
+      "x_id": "c01-03",
+      "x_tokens": 2,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.3356535792350769,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [
+        "baby carriage",
+        "buggy",
+        "pram",
+        "pushchair"
+      ],
+      "ambiguity": "Low",
+      "audit": {
+        "id": "c01-03-y-12",
+        "missing_aliases": [
+          "pram",
+          "baby carriage"
+        ],
+        "reason": "Very familiar noun with a clear, accurate definition. It is distinct from bicycle, with no direct hypernym or hyponym relation.",
+        "verdict": "pass"
+      },
+      "category": "乗り物",
+      "clarity": "Clear and specific",
+      "concreteness": "Very high",
+      "definition": "A small wheeled carriage used to push a young child.",
+      "dxy": 0.4917095899581909,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Very familiar",
+      "generation_rank": 12,
+      "id": "c01-03-y-12",
+      "name": "stroller",
+      "pair_id": "c01-03-12",
+      "pos": "noun",
+      "rank": 13,
+      "token_diff": 0,
+      "x_id": "c01-03",
+      "x_tokens": 2,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.35829041004180906,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Low",
+      "audit": {
+        "id": "c01-03-y-13",
+        "missing_aliases": [],
+        "reason": "Very familiar noun with a clear, accurate definition. It is distinct from bicycle, with no direct hypernym or hyponym relation.",
+        "verdict": "pass"
+      },
+      "category": "乗り物",
+      "clarity": "Clear and specific",
+      "concreteness": "Very high",
+      "definition": "A hard covering worn on the head for protection.",
+      "dxy": 0.815885066986084,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": true,
+      "familiarity": "Very familiar",
+      "generation_rank": 13,
+      "id": "c01-03-y-13",
+      "name": "helmet",
+      "pair_id": "c01-03-13",
+      "pos": "noun",
+      "rank": 1,
+      "token_diff": 0,
+      "x_id": "c01-03",
+      "x_tokens": 2,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.03411493301391599,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [
+        "foot pedal"
+      ],
+      "ambiguity": "Medium",
+      "audit": {
+        "id": "c01-03-y-14",
+        "missing_aliases": [
+          "foot pedal"
+        ],
+        "reason": "Very familiar noun; the definition is clear and broadly accurate for the noun sense. It is a component rather than a type of bicycle, so there is no direct hypernym or hyponym relation.",
+        "verdict": "pass"
+      },
+      "category": "乗り物",
+      "clarity": "Clear in this context",
+      "concreteness": "High",
+      "definition": "A foot-operated lever that controls or powers a machine.",
+      "dxy": 0.5333238244056702,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Very familiar",
+      "generation_rank": 14,
+      "id": "c01-03-y-14",
+      "name": "pedal",
+      "pair_id": "c01-03-14",
+      "pos": "noun",
+      "rank": 10,
+      "token_diff": 0,
+      "x_id": "c01-03",
+      "x_tokens": 2,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.3166761755943298,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Low",
+      "audit": {
+        "id": "c01-03-y-15",
+        "missing_aliases": [],
+        "reason": "Very familiar noun with a clear, broadly accurate definition. It is a component rather than a type of bicycle, so there is no direct hypernym or hyponym relation.",
+        "verdict": "pass"
+      },
+      "category": "乗り物",
+      "clarity": "Clear and specific",
+      "concreteness": "Very high",
+      "definition": "A circular object that turns around an axle and helps a vehicle move.",
+      "dxy": 0.43608057498931885,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Very familiar",
+      "generation_rank": 15,
+      "id": "c01-03-y-15",
+      "name": "wheel",
+      "pair_id": "c01-03-15",
+      "pos": "noun",
+      "rank": 15,
+      "token_diff": 1,
+      "x_id": "c01-03",
+      "x_tokens": 2,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.41391942501068113,
+      "y_tokens": 1
+    },
+    {
+      "aliases": [
+        "roadway"
+      ],
+      "ambiguity": "Low",
+      "audit": {
+        "id": "c01-03-y-16",
+        "missing_aliases": [
+          "roadway"
+        ],
+        "reason": "Very familiar noun with a clear, broadly accurate definition. It is distinct from bicycle, with no direct hypernym or hyponym relation.",
+        "verdict": "pass"
+      },
+      "category": "乗り物",
+      "clarity": "Clear and specific",
+      "concreteness": "High",
+      "definition": "A prepared surface on which vehicles and people can travel.",
+      "dxy": 0.6240443587303162,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Very familiar",
+      "generation_rank": 16,
+      "id": "c01-03-y-16",
+      "name": "road",
+      "pair_id": "c01-03-16",
+      "pos": "noun",
+      "rank": 6,
+      "token_diff": 1,
+      "x_id": "c01-03",
+      "x_tokens": 2,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.22595564126968382,
+      "y_tokens": 1
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Low",
+      "audit": {
+        "id": "c01-03-y-17",
+        "missing_aliases": [],
+        "reason": "Very familiar noun with a clear, broadly accurate definition. It is distinct from bicycle, with no direct hypernym or hyponym relation.",
+        "verdict": "pass"
+      },
+      "category": "乗り物",
+      "clarity": "Clear and specific",
+      "concreteness": "Very high",
+      "definition": "A structure built to carry a path or road over an obstacle.",
+      "dxy": 0.6090564727783203,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Very familiar",
+      "generation_rank": 17,
+      "id": "c01-03-y-17",
+      "name": "bridge",
+      "pair_id": "c01-03-17",
+      "pos": "noun",
+      "rank": 7,
+      "token_diff": 1,
+      "x_id": "c01-03",
+      "x_tokens": 2,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.24094352722167967,
+      "y_tokens": 1
+    },
+    {
+      "aliases": [
+        "stoplight",
+        "traffic signal"
+      ],
+      "ambiguity": "Low",
+      "audit": {
+        "id": "c01-03-y-18",
+        "missing_aliases": [
+          "traffic signal"
+        ],
+        "reason": "Very familiar noun with a clear, accurate definition. It is distinct from bicycle, with no direct hypernym or hyponym relation.",
+        "verdict": "pass"
+      },
+      "category": "乗り物",
+      "clarity": "Clear and specific",
+      "concreteness": "Very high",
+      "definition": "A signal that uses colored lights to control traffic at a crossing.",
+      "dxy": 0.683037281036377,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": true,
+      "familiarity": "Very familiar",
+      "generation_rank": 18,
+      "id": "c01-03-y-18",
+      "name": "traffic light",
+      "pair_id": "c01-03-18",
+      "pos": "noun",
+      "rank": 2,
+      "token_diff": 0,
+      "x_id": "c01-03",
+      "x_tokens": 2,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.16696271896362302,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [
+        "knapsack",
+        "rucksack"
+      ],
+      "ambiguity": "Low",
+      "audit": {
+        "id": "c01-03-y-19",
+        "missing_aliases": [
+          "knapsack"
+        ],
+        "reason": "Very familiar noun with a clear, accurate definition. It is distinct from bicycle, with no direct hypernym or hyponym relation.",
+        "verdict": "pass"
+      },
+      "category": "乗り物",
+      "clarity": "Clear and specific",
+      "concreteness": "Very high",
+      "definition": "A bag carried on the back with straps over the shoulders.",
+      "dxy": 0.6491153836250305,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": true,
+      "familiarity": "Very familiar",
+      "generation_rank": 19,
+      "id": "c01-03-y-19",
+      "name": "backpack",
+      "pair_id": "c01-03-19",
+      "pos": "noun",
+      "rank": 4,
+      "token_diff": 0,
+      "x_id": "c01-03",
+      "x_tokens": 2,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.20088461637496946,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [
+        "running sneaker",
+        "sneaker",
+        "trainer"
+      ],
+      "ambiguity": "Low",
+      "audit": {
+        "id": "c01-03-y-20",
+        "missing_aliases": [
+          "sneaker",
+          "trainer"
+        ],
+        "reason": "Very familiar noun with a clear, broadly accurate definition. It is distinct from bicycle, with no direct hypernym or hyponym relation.",
+        "verdict": "pass"
+      },
+      "category": "乗り物",
+      "clarity": "Clear and specific",
+      "concreteness": "Very high",
+      "definition": "A lightweight shoe designed for running.",
+      "dxy": 0.6729526519775391,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": true,
+      "familiarity": "Very familiar",
+      "generation_rank": 20,
+      "id": "c01-03-y-20",
+      "name": "running shoe",
+      "pair_id": "c01-03-20",
+      "pos": "noun",
+      "rank": 3,
+      "token_diff": 0,
+      "x_id": "c01-03",
+      "x_tokens": 2,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.17704734802246092,
+      "y_tokens": 2
+    }
+  ]
+}

@@ -1,0 +1,739 @@
+{
+  "models": {
+    "api": {
+      "model": "gpt-6-luna",
+      "reasoning_effort": "medium",
+      "temperature": null
+    },
+    "embedding": {
+      "id": "sentence-transformers/all-mpnet-base-v2",
+      "revision": "e8c3b32edf5434bc2275fc9bab85f82640a19130"
+    },
+    "models": {
+      "0.5B": {
+        "hidden_size": 896,
+        "id": "Qwen/Qwen2.5-0.5B-Instruct",
+        "layers": 24,
+        "revision": "7ae557604adf67be50417f59c2c2f167def9a775"
+      },
+      "1.5B": {
+        "id": "Qwen/Qwen2.5-1.5B-Instruct",
+        "revision": null
+      },
+      "3B": {
+        "id": "Qwen/Qwen2.5-3B-Instruct",
+        "revision": null
+      },
+      "7B": {
+        "id": "Qwen/Qwen2.5-7B-Instruct",
+        "revision": null
+      }
+    },
+    "primary": "0.5B"
+  },
+  "x": {
+    "aliases": [],
+    "ambiguity": "Medium; some crabs live outside the sea.",
+    "audit": {
+      "id": "c02-05",
+      "missing_aliases": [],
+      "reason": "A familiar, clear noun, but crabs are not all sea animals; many live in freshwater or on land. No direct X–Y relation check applies because X is null.",
+      "verdict": "fail"
+    },
+    "category": "海洋動物",
+    "clarity": "High; its main features are easy to describe.",
+    "concreteness": "High; a visible physical animal.",
+    "definition": "A crab is a sea animal with a hard shell, eight legs, and two claws.",
+    "excluded_reasons": [
+      "concept_audit_fail"
+    ],
+    "familiarity": "High; widely recognized.",
+    "generation_rank": 5,
+    "id": "c02-05",
+    "name": "crab",
+    "pos": "noun"
+  },
+  "y_candidates": [
+    {
+      "aliases": [],
+      "ambiguity": "Low; usually refers to a marine crustacean.",
+      "audit": {
+        "id": "c02-05-y-01",
+        "missing_aliases": [],
+        "reason": "Familiar noun and clear wording, but the definition is inaccurate: lobsters have ten legs, and not all have large claws. Lobster is a noun and is distinct from crab, not its synonym or a direct hypernym or hyponym.",
+        "verdict": "fail"
+      },
+      "category": "海洋動物",
+      "clarity": "High; its main features are easy to describe.",
+      "concreteness": "High; a visible physical animal.",
+      "definition": "A lobster is a sea animal with a hard shell, eight legs, and large claws.",
+      "dxy": 0.21943509578704834,
+      "eligible": false,
+      "excluded_reasons": [
+        "concept_audit_fail",
+        "X_ineligible"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "High; widely recognized.",
+      "generation_rank": 1,
+      "id": "c02-05-y-01",
+      "name": "lobster",
+      "pair_id": "c02-05-01",
+      "pos": "noun",
+      "rank": null,
+      "token_diff": 0,
+      "x_id": "c02-05",
+      "x_tokens": 2,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.6305649042129516,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [
+        "prawn"
+      ],
+      "ambiguity": "Medium; the word can also describe a small person.",
+      "audit": {
+        "id": "c02-05-y-02",
+        "missing_aliases": [
+          "prawn"
+        ],
+        "reason": "Familiar noun with a clear, broadly accurate definition; the small-person sense does not obscure the animal meaning here. Shrimp is a noun and is distinct from crab, not its synonym or a direct hypernym or hyponym.",
+        "verdict": "pass"
+      },
+      "category": "海洋動物",
+      "clarity": "High; its main features are easy to describe.",
+      "concreteness": "High; a visible physical animal.",
+      "definition": "A shrimp is a small water animal with a curved body, a shell, and many legs.",
+      "dxy": 0.3988497257232666,
+      "eligible": false,
+      "excluded_reasons": [
+        "X_ineligible"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "High; widely recognized.",
+      "generation_rank": 2,
+      "id": "c02-05-y-02",
+      "name": "shrimp",
+      "pair_id": "c02-05-02",
+      "pos": "noun",
+      "rank": null,
+      "token_diff": 0,
+      "x_id": "c02-05",
+      "x_tokens": 2,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.4511502742767334,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Low; usually refers to the marine animal.",
+      "audit": {
+        "id": "c02-05-y-03",
+        "missing_aliases": [],
+        "reason": "Familiar noun with a clear and accurate definition; no material ambiguity in context. Octopus is a noun and is distinct from crab, not its synonym or a direct hypernym or hyponym.",
+        "verdict": "pass"
+      },
+      "category": "海洋動物",
+      "clarity": "High; its main features are easy to describe.",
+      "concreteness": "High; a visible physical animal.",
+      "definition": "An octopus is a sea animal with a soft body and eight long arms.",
+      "dxy": 0.4160047769546509,
+      "eligible": false,
+      "excluded_reasons": [
+        "X_ineligible"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "High; widely recognized.",
+      "generation_rank": 3,
+      "id": "c02-05-y-03",
+      "name": "octopus",
+      "pair_id": "c02-05-03",
+      "pos": "noun",
+      "rank": null,
+      "token_diff": 0,
+      "x_id": "c02-05",
+      "x_tokens": 2,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.4339952230453491,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Low; usually refers to a shelled mollusk.",
+      "audit": {
+        "id": "c02-05-y-04",
+        "missing_aliases": [],
+        "reason": "Familiar noun with a clear, accurate description of a typical clam; its occurrence in fresh or salt water does not make the definition misleading. Clam is a noun and is distinct from crab, not its synonym or a direct hypernym or hyponym.",
+        "verdict": "pass"
+      },
+      "category": "海洋動物",
+      "clarity": "High; its main features are easy to describe.",
+      "concreteness": "High; a visible physical animal.",
+      "definition": "A clam is a water animal with a soft body enclosed by two hard shells.",
+      "dxy": 0.4073094129562378,
+      "eligible": false,
+      "excluded_reasons": [
+        "X_ineligible"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "High; widely recognized.",
+      "generation_rank": 4,
+      "id": "c02-05-y-04",
+      "name": "clam",
+      "pair_id": "c02-05-04",
+      "pos": "noun",
+      "rank": null,
+      "token_diff": 0,
+      "x_id": "c02-05",
+      "x_tokens": 2,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.4426905870437622,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [
+        "sea jelly"
+      ],
+      "ambiguity": "Low; usually refers to the marine animal.",
+      "audit": {
+        "id": "c02-05-y-05",
+        "missing_aliases": [
+          "sea jelly"
+        ],
+        "reason": "Familiar noun and clear, broadly accurate definition; the word can also refer to the material, but the animal meaning is evident here. Jellyfish is a noun and is distinct from crab, not its synonym or a direct hypernym or hyponym.",
+        "verdict": "pass"
+      },
+      "category": "海洋動物",
+      "clarity": "High; its main features are easy to describe.",
+      "concreteness": "High; a visible physical animal.",
+      "definition": "A jellyfish is a sea animal with a soft, jellylike body and trailing tentacles.",
+      "dxy": 0.4211500883102417,
+      "eligible": false,
+      "excluded_reasons": [
+        "X_ineligible"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "High; widely recognized.",
+      "generation_rank": 5,
+      "id": "c02-05-y-05",
+      "name": "jellyfish",
+      "pair_id": "c02-05-05",
+      "pos": "noun",
+      "rank": null,
+      "token_diff": 1,
+      "x_id": "c02-05",
+      "x_tokens": 2,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.4288499116897583,
+      "y_tokens": 3
+    },
+    {
+      "aliases": [
+        "marine turtle"
+      ],
+      "ambiguity": "Low; refers to a group of ocean-dwelling turtles.",
+      "audit": {
+        "id": "c02-05-y-06",
+        "missing_aliases": [
+          "marine turtle"
+        ],
+        "reason": "Familiar noun with a clear and accurate definition. Sea turtle is a noun and is distinct from crab, not its synonym or a direct hypernym or hyponym.",
+        "verdict": "pass"
+      },
+      "category": "海洋動物",
+      "clarity": "High; its main features are easy to describe.",
+      "concreteness": "High; a visible physical animal.",
+      "definition": "A sea turtle is a large reptile with flippers that lives mainly in the ocean.",
+      "dxy": 0.4621986746788025,
+      "eligible": false,
+      "excluded_reasons": [
+        "X_ineligible"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "High; widely recognized.",
+      "generation_rank": 6,
+      "id": "c02-05-y-06",
+      "name": "sea turtle",
+      "pair_id": "c02-05-06",
+      "pos": "noun",
+      "rank": null,
+      "token_diff": 0,
+      "x_id": "c02-05",
+      "x_tokens": 2,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.3878013253211975,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [
+        "sea gull",
+        "seagull"
+      ],
+      "ambiguity": "Medium; the word can also mean a person who is easily deceived.",
+      "audit": {
+        "id": "c02-05-y-07",
+        "missing_aliases": [
+          "sea gull"
+        ],
+        "reason": "Familiar noun with a clear, accurate bird definition; the other meanings do not create ambiguity in this definition. Gull is a noun and is distinct from crab, not its synonym or a direct hypernym or hyponym.",
+        "verdict": "pass"
+      },
+      "category": "海洋動物",
+      "clarity": "High; its main features are easy to describe.",
+      "concreteness": "High; a visible physical animal.",
+      "definition": "A gull is a seabird with long wings and a strong beak.",
+      "dxy": 0.645435094833374,
+      "eligible": false,
+      "excluded_reasons": [
+        "X_ineligible"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "High; widely recognized.",
+      "generation_rank": 7,
+      "id": "c02-05-y-07",
+      "name": "gull",
+      "pair_id": "c02-05-07",
+      "pos": "noun",
+      "rank": null,
+      "token_diff": 0,
+      "x_id": "c02-05",
+      "x_tokens": 2,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.20456490516662595,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Low; usually refers to the marine mammal.",
+      "audit": {
+        "id": "c02-05-y-08",
+        "missing_aliases": [],
+        "reason": "Familiar noun with a clear and accurate general definition. Whale is a noun and is distinct from crab, not its synonym or a direct hypernym or hyponym.",
+        "verdict": "pass"
+      },
+      "category": "海洋動物",
+      "clarity": "High; its main features are easy to describe.",
+      "concreteness": "High; a visible physical animal.",
+      "definition": "A whale is a large sea mammal that breathes air through a blowhole.",
+      "dxy": 0.6719028353691101,
+      "eligible": false,
+      "excluded_reasons": [
+        "X_ineligible"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "High; widely recognized.",
+      "generation_rank": 8,
+      "id": "c02-05-y-08",
+      "name": "whale",
+      "pair_id": "c02-05-08",
+      "pos": "noun",
+      "rank": null,
+      "token_diff": 0,
+      "x_id": "c02-05",
+      "x_tokens": 2,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.17809716463088987,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Medium; the word can also refer to a color or a reef structure.",
+      "audit": {
+        "id": "c02-05-y-09",
+        "missing_aliases": [],
+        "reason": "Familiar noun, but the definition overgeneralizes: many corals do not form hard reefs. The word also has non-animal senses, so the definition should distinguish the animal sense more carefully. Coral is a noun and is distinct from crab, not its synonym or a direct hypernym or hyponym.",
+        "verdict": "fail"
+      },
+      "category": "海洋動物",
+      "clarity": "Medium; it is often mistaken for a plant or rock.",
+      "concreteness": "High; a visible physical organism.",
+      "definition": "Coral is a marine animal that grows in colonies and forms hard reefs.",
+      "dxy": 0.5308292508125305,
+      "eligible": false,
+      "excluded_reasons": [
+        "concept_audit_fail",
+        "X_ineligible"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "High; widely recognized.",
+      "generation_rank": 9,
+      "id": "c02-05-y-09",
+      "name": "coral",
+      "pair_id": "c02-05-09",
+      "pos": "noun",
+      "rank": null,
+      "token_diff": 0,
+      "x_id": "c02-05",
+      "x_tokens": 2,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.31917074918746946,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Low; usually refers to the eight-legged animal.",
+      "audit": {
+        "id": "c02-05-y-10",
+        "missing_aliases": [],
+        "reason": "Familiar noun with a clear, broadly accurate definition; 'often' appropriately allows for spiders that do not spin webs. Spider is a noun and is distinct from crab, not its synonym or a direct hypernym or hyponym.",
+        "verdict": "pass"
+      },
+      "category": "海洋動物",
+      "clarity": "High; its main features are easy to describe.",
+      "concreteness": "High; a visible physical animal.",
+      "definition": "A spider is a small animal with eight legs that often spins a web.",
+      "dxy": 0.4625345468521118,
+      "eligible": false,
+      "excluded_reasons": [
+        "X_ineligible"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "High; widely recognized.",
+      "generation_rank": 10,
+      "id": "c02-05-y-10",
+      "name": "spider",
+      "pair_id": "c02-05-10",
+      "pos": "noun",
+      "rank": null,
+      "token_diff": 0,
+      "x_id": "c02-05",
+      "x_tokens": 2,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.38746545314788816,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Low; usually refers to the stinging animal.",
+      "audit": {
+        "id": "c02-05-y-11",
+        "missing_aliases": [],
+        "reason": "Familiar noun with a clear and accurate definition. Scorpion is a noun and is distinct from crab, not its synonym or a direct hypernym or hyponym.",
+        "verdict": "pass"
+      },
+      "category": "海洋動物",
+      "clarity": "High; its main features are easy to describe.",
+      "concreteness": "High; a visible physical animal.",
+      "definition": "A scorpion is a land animal with pincers and a curved tail tipped with a stinger.",
+      "dxy": 0.5775506496429443,
+      "eligible": false,
+      "excluded_reasons": [
+        "X_ineligible"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "High; widely recognized.",
+      "generation_rank": 11,
+      "id": "c02-05-y-11",
+      "name": "scorpion",
+      "pair_id": "c02-05-11",
+      "pos": "noun",
+      "rank": null,
+      "token_diff": 0,
+      "x_id": "c02-05",
+      "x_tokens": 2,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.27244935035705564,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Medium; snails can live on land or in water.",
+      "audit": {
+        "id": "c02-05-y-12",
+        "missing_aliases": [],
+        "reason": "Familiar noun with a clear, accurate definition; 'usually' accommodates snails without coiled shells. Snail is a noun and is distinct from crab, not its synonym or a direct hypernym or hyponym.",
+        "verdict": "pass"
+      },
+      "category": "海洋動物",
+      "clarity": "High; its main features are easy to describe.",
+      "concreteness": "High; a visible physical animal.",
+      "definition": "A snail is a small animal with a soft body and usually a coiled shell.",
+      "dxy": 0.4352124333381653,
+      "eligible": false,
+      "excluded_reasons": [
+        "X_ineligible"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "High; widely recognized.",
+      "generation_rank": 12,
+      "id": "c02-05-y-12",
+      "name": "snail",
+      "pair_id": "c02-05-12",
+      "pos": "noun",
+      "rank": null,
+      "token_diff": 0,
+      "x_id": "c02-05",
+      "x_tokens": 2,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.4147875666618347,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Medium; the word covers many kinds of animals and can also mean fish meat.",
+      "audit": {
+        "id": "c02-05-y-13",
+        "missing_aliases": [],
+        "reason": "Familiar noun with a clear, broadly accurate definition; 'usually' appropriately qualifies the general description. Fish is a noun and is distinct from crab, not its synonym or a direct hypernym or hyponym.",
+        "verdict": "pass"
+      },
+      "category": "海洋動物",
+      "clarity": "High; its general features are easy to describe.",
+      "concreteness": "High; a visible physical animal.",
+      "definition": "A fish is a water animal that usually breathes through gills and swims with fins.",
+      "dxy": 0.6323632001876831,
+      "eligible": false,
+      "excluded_reasons": [
+        "X_ineligible"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "High; widely recognized.",
+      "generation_rank": 13,
+      "id": "c02-05-y-13",
+      "name": "fish",
+      "pair_id": "c02-05-13",
+      "pos": "noun",
+      "rank": null,
+      "token_diff": 1,
+      "x_id": "c02-05",
+      "x_tokens": 2,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.21763679981231687,
+      "y_tokens": 1
+    },
+    {
+      "aliases": [
+        "croc"
+      ],
+      "ambiguity": "Low; usually refers to the reptile.",
+      "audit": {
+        "id": "c02-05-y-14",
+        "missing_aliases": [],
+        "reason": "Familiar noun with a clear, accurate definition. Crocodile is a noun and is distinct from crab, not its synonym or a direct hypernym or hyponym.",
+        "verdict": "pass"
+      },
+      "category": "海洋動物",
+      "clarity": "High; its main features are easy to describe.",
+      "concreteness": "High; a visible physical animal.",
+      "definition": "A crocodile is a large reptile with a long snout, a powerful tail, and sharp teeth.",
+      "dxy": 0.4877912402153015,
+      "eligible": false,
+      "excluded_reasons": [
+        "X_ineligible"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "High; widely recognized.",
+      "generation_rank": 14,
+      "id": "c02-05-y-14",
+      "name": "crocodile",
+      "pair_id": "c02-05-14",
+      "pos": "noun",
+      "rank": null,
+      "token_diff": 0,
+      "x_id": "c02-05",
+      "x_tokens": 2,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.36220875978469846,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Low; usually refers to the amphibian.",
+      "audit": {
+        "id": "c02-05-y-15",
+        "missing_aliases": [],
+        "reason": "Familiar noun with a clear, broadly accurate description of a typical frog. Frog is a noun and is distinct from crab, not its synonym or a direct hypernym or hyponym.",
+        "verdict": "pass"
+      },
+      "category": "海洋動物",
+      "clarity": "High; its main features are easy to describe.",
+      "concreteness": "High; a visible physical animal.",
+      "definition": "A frog is a small amphibian with long back legs that can jump and swim.",
+      "dxy": 0.573147714138031,
+      "eligible": false,
+      "excluded_reasons": [
+        "X_ineligible"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "High; widely recognized.",
+      "generation_rank": 15,
+      "id": "c02-05-y-15",
+      "name": "frog",
+      "pair_id": "c02-05-15",
+      "pos": "noun",
+      "rank": null,
+      "token_diff": 1,
+      "x_id": "c02-05",
+      "x_tokens": 2,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.27685228586196897,
+      "y_tokens": 1
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Medium; it can also be used as an insult or for other meanings.",
+      "audit": {
+        "id": "c02-05-y-16",
+        "missing_aliases": [],
+        "reason": "Familiar noun with a clear and accurate definition; the other uses do not obscure the animal meaning here. Dog is a noun and is distinct from crab, not its synonym or a direct hypernym or hyponym.",
+        "verdict": "pass"
+      },
+      "category": "海洋動物",
+      "clarity": "High; its main features are easy to describe.",
+      "concreteness": "High; a visible physical animal.",
+      "definition": "A dog is a domesticated animal with four legs that is often kept as a pet.",
+      "dxy": 0.6297949552536011,
+      "eligible": false,
+      "excluded_reasons": [
+        "X_ineligible"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "High; widely recognized.",
+      "generation_rank": 16,
+      "id": "c02-05-y-16",
+      "name": "dog",
+      "pair_id": "c02-05-16",
+      "pos": "noun",
+      "rank": null,
+      "token_diff": 1,
+      "x_id": "c02-05",
+      "x_tokens": 2,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.2202050447463989,
+      "y_tokens": 1
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Medium; it can also refer to a company or a tree.",
+      "audit": {
+        "id": "c02-05-y-17",
+        "missing_aliases": [],
+        "reason": "Familiar noun with a clear, broadly accurate definition; other meanings do not create ambiguity in this context. Apple is a noun and is distinct from crab, not its synonym or a direct hypernym or hyponym.",
+        "verdict": "pass"
+      },
+      "category": "海洋動物",
+      "clarity": "High; its main features are easy to describe.",
+      "concreteness": "High; a visible physical object.",
+      "definition": "An apple is a round fruit with crisp flesh and a core containing seeds.",
+      "dxy": 0.6629217863082886,
+      "eligible": false,
+      "excluded_reasons": [
+        "X_ineligible"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "High; widely recognized.",
+      "generation_rank": 17,
+      "id": "c02-05-y-17",
+      "name": "apple",
+      "pair_id": "c02-05-17",
+      "pos": "noun",
+      "rank": null,
+      "token_diff": 1,
+      "x_id": "c02-05",
+      "x_tokens": 2,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.1870782136917114,
+      "y_tokens": 1
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Low; usually refers to the food.",
+      "audit": {
+        "id": "c02-05-y-18",
+        "missing_aliases": [],
+        "reason": "Familiar noun with a clear and accurate general definition. Pizza is a noun and is distinct from crab, not its synonym or a direct hypernym or hyponym.",
+        "verdict": "pass"
+      },
+      "category": "海洋動物",
+      "clarity": "High; its main features are easy to describe.",
+      "concreteness": "High; a visible physical food.",
+      "definition": "Pizza is a baked dish made from flat dough topped with sauce and other ingredients.",
+      "dxy": 0.6504141092300415,
+      "eligible": false,
+      "excluded_reasons": [
+        "X_ineligible"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "High; widely recognized.",
+      "generation_rank": 18,
+      "id": "c02-05-y-18",
+      "name": "pizza",
+      "pair_id": "c02-05-18",
+      "pos": "noun",
+      "rank": null,
+      "token_diff": 1,
+      "x_id": "c02-05",
+      "x_tokens": 2,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.19958589076995847,
+      "y_tokens": 1
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Low; usually refers to a watercraft.",
+      "audit": {
+        "id": "c02-05-y-19",
+        "missing_aliases": [],
+        "reason": "Familiar noun with a clear and accurate definition. Boat is a noun and is distinct from crab, not its synonym or a direct hypernym or hyponym.",
+        "verdict": "pass"
+      },
+      "category": "海洋動物",
+      "clarity": "High; its purpose is easy to describe.",
+      "concreteness": "High; a visible physical object.",
+      "definition": "A boat is a vehicle made to travel across water.",
+      "dxy": 0.7561706900596619,
+      "eligible": false,
+      "excluded_reasons": [
+        "X_ineligible"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "High; widely recognized.",
+      "generation_rank": 19,
+      "id": "c02-05-y-19",
+      "name": "boat",
+      "pair_id": "c02-05-19",
+      "pos": "noun",
+      "rank": null,
+      "token_diff": 1,
+      "x_id": "c02-05",
+      "x_tokens": 2,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.09382930994033811,
+      "y_tokens": 1
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Medium; the word can also name a part of some machines or the body.",
+      "audit": {
+        "id": "c02-05-y-20",
+        "missing_aliases": [],
+        "reason": "Familiar noun with a clear and accurate definition; the other uses do not obscure the tool meaning here. Hammer is a noun and is distinct from crab, not its synonym or a direct hypernym or hyponym.",
+        "verdict": "pass"
+      },
+      "category": "海洋動物",
+      "clarity": "High; its purpose is easy to describe.",
+      "concreteness": "High; a visible physical object.",
+      "definition": "A hammer is a hand tool with a heavy head used for hitting or driving nails.",
+      "dxy": 0.7382559776306152,
+      "eligible": false,
+      "excluded_reasons": [
+        "X_ineligible"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "High; widely recognized.",
+      "generation_rank": 20,
+      "id": "c02-05-y-20",
+      "name": "hammer",
+      "pair_id": "c02-05-20",
+      "pos": "noun",
+      "rank": null,
+      "token_diff": 1,
+      "x_id": "c02-05",
+      "x_tokens": 2,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.11174402236938474,
+      "y_tokens": 1
+    }
+  ]
+}

@@ -1,0 +1,4419 @@
+[
+  {
+    "aliases": [
+      "automobile",
+      "motorcar"
+    ],
+    "ambiguity": "Low",
+    "audit": {
+      "id": "c01-01",
+      "missing_aliases": [
+        "motorcar"
+      ],
+      "reason": "A familiar noun with a clear, generally accurate definition. “Usually” appropriately allows for cars designed to carry more people. “Motorcar” is an obvious alternate name not listed.",
+      "verdict": "pass"
+    },
+    "category": "乗り物",
+    "clarity": "Clear and specific",
+    "concreteness": "Very high",
+    "definition": "A road vehicle with an engine, usually designed to carry a small number of people.",
+    "excluded_reasons": [],
+    "familiarity": "Very familiar",
+    "generation_rank": 1,
+    "id": "c01-01",
+    "name": "car",
+    "pos": "noun"
+  },
+  {
+    "aliases": [
+      "motorbus"
+    ],
+    "ambiguity": "Low",
+    "audit": {
+      "id": "c01-02",
+      "missing_aliases": [],
+      "reason": "A very familiar noun, clearly and accurately defined in the transport context. The listed alias is valid.",
+      "verdict": "pass"
+    },
+    "category": "乗り物",
+    "clarity": "Clear and specific",
+    "concreteness": "Very high",
+    "definition": "A large road vehicle that carries many passengers.",
+    "excluded_reasons": [],
+    "familiarity": "Very familiar",
+    "generation_rank": 2,
+    "id": "c01-02",
+    "name": "bus",
+    "pos": "noun"
+  },
+  {
+    "aliases": [
+      "bike",
+      "cycle"
+    ],
+    "ambiguity": "Low",
+    "audit": {
+      "id": "c01-03",
+      "missing_aliases": [
+        "cycle"
+      ],
+      "reason": "A very familiar noun with a clear, broadly accurate definition. “Cycle” is also a common alternate name.",
+      "verdict": "pass"
+    },
+    "category": "乗り物",
+    "clarity": "Clear and specific",
+    "concreteness": "Very high",
+    "definition": "A two-wheeled vehicle that a person moves by pedaling.",
+    "excluded_reasons": [],
+    "familiarity": "Very familiar",
+    "generation_rank": 3,
+    "id": "c01-03",
+    "name": "bicycle",
+    "pos": "noun"
+  },
+  {
+    "aliases": [
+      "railway train"
+    ],
+    "ambiguity": "Low",
+    "audit": {
+      "id": "c01-04",
+      "missing_aliases": [
+        "railway train"
+      ],
+      "reason": "A very familiar noun, but the definition is too restrictive: trains can be self-propelled and need not be pulled or pushed by a locomotive. “Railway train” is a common alternate name.",
+      "verdict": "fail"
+    },
+    "category": "乗り物",
+    "clarity": "Clear and specific",
+    "concreteness": "Very high",
+    "definition": "A series of connected rail vehicles pulled or pushed by a locomotive.",
+    "excluded_reasons": [
+      "concept_audit_fail"
+    ],
+    "familiarity": "Very familiar",
+    "generation_rank": 4,
+    "id": "c01-04",
+    "name": "train",
+    "pos": "noun"
+  },
+  {
+    "aliases": [
+      "aeroplane",
+      "plane"
+    ],
+    "ambiguity": "Low",
+    "audit": {
+      "id": "c01-05",
+      "missing_aliases": [],
+      "reason": "A very familiar noun with a clear, accurate definition. The listed alternatives cover the obvious spelling and informal variants.",
+      "verdict": "pass"
+    },
+    "category": "乗り物",
+    "clarity": "Clear and specific",
+    "concreteness": "Very high",
+    "definition": "A powered vehicle with wings that flies through the air.",
+    "excluded_reasons": [],
+    "familiarity": "Very familiar",
+    "generation_rank": 5,
+    "id": "c01-05",
+    "name": "airplane",
+    "pos": "noun"
+  },
+  {
+    "aliases": [
+      "lorry"
+    ],
+    "ambiguity": "Low",
+    "audit": {
+      "id": "c01-06",
+      "missing_aliases": [],
+      "reason": "A very familiar noun, clearly and accurately defined. “Lorry” is an established alternate name.",
+      "verdict": "pass"
+    },
+    "category": "乗り物",
+    "clarity": "Clear and specific",
+    "concreteness": "Very high",
+    "definition": "A large motor vehicle used for carrying goods.",
+    "excluded_reasons": [],
+    "familiarity": "Very familiar",
+    "generation_rank": 6,
+    "id": "c01-06",
+    "name": "truck",
+    "pos": "noun"
+  },
+  {
+    "aliases": [],
+    "ambiguity": "Low",
+    "audit": {
+      "id": "c01-07",
+      "missing_aliases": [],
+      "reason": "A very familiar noun with a clear, broadly accurate definition; “small” distinguishes it reasonably from larger vessels. No obvious alternate name is missing.",
+      "verdict": "pass"
+    },
+    "category": "乗り物",
+    "clarity": "Clear and specific",
+    "concreteness": "Very high",
+    "definition": "A small vessel used for traveling on water.",
+    "excluded_reasons": [],
+    "familiarity": "Very familiar",
+    "generation_rank": 7,
+    "id": "c01-07",
+    "name": "boat",
+    "pos": "noun"
+  },
+  {
+    "aliases": [
+      "bike",
+      "motorbike"
+    ],
+    "ambiguity": "Low",
+    "audit": {
+      "id": "c01-08",
+      "missing_aliases": [
+        "bike"
+      ],
+      "reason": "A very familiar noun with a clear, accurate definition. “Bike” is also commonly used as an informal name for a motorcycle, though it can be ambiguous.",
+      "verdict": "pass"
+    },
+    "category": "乗り物",
+    "clarity": "Clear and specific",
+    "concreteness": "Very high",
+    "definition": "A two-wheeled motor vehicle ridden by one person or more.",
+    "excluded_reasons": [
+      "duplicate_X_name_or_alias"
+    ],
+    "familiarity": "Very familiar",
+    "generation_rank": 8,
+    "id": "c01-08",
+    "name": "motorcycle",
+    "pos": "noun"
+  },
+  {
+    "aliases": [
+      "cab"
+    ],
+    "ambiguity": "Low",
+    "audit": {
+      "id": "c01-09",
+      "missing_aliases": [],
+      "reason": "A very familiar noun, clearly and generally accurately defined. The listed alias is valid; the car description is a reasonable common-case definition.",
+      "verdict": "pass"
+    },
+    "category": "乗り物",
+    "clarity": "Clear and specific",
+    "concreteness": "Very high",
+    "definition": "A car that carries passengers for a fare.",
+    "excluded_reasons": [],
+    "familiarity": "Very familiar",
+    "generation_rank": 9,
+    "id": "c01-09",
+    "name": "taxi",
+    "pos": "noun"
+  },
+  {
+    "aliases": [
+      "metro",
+      "tube",
+      "underground"
+    ],
+    "ambiguity": "Moderate",
+    "audit": {
+      "id": "c01-10",
+      "missing_aliases": [
+        "tube"
+      ],
+      "reason": "A familiar noun with an understandable definition, but “underground” is too restrictive: subway systems can include elevated or surface sections. “Tube” is a common regional alternate name.",
+      "verdict": "fail"
+    },
+    "category": "乗り物",
+    "clarity": "Clear and specific",
+    "concreteness": "High",
+    "definition": "An underground electric railway used for public transportation.",
+    "excluded_reasons": [
+      "concept_audit_fail"
+    ],
+    "familiarity": "Familiar",
+    "generation_rank": 10,
+    "id": "c01-10",
+    "name": "subway",
+    "pos": "noun"
+  },
+  {
+    "aliases": [],
+    "ambiguity": "Low; a familiar group of marine fish.",
+    "audit": {
+      "id": "c02-01",
+      "missing_aliases": [],
+      "reason": "The noun is familiar and clear, but “large” does not fit all sharks, including small species. No direct X–Y relation check applies because X is null.",
+      "verdict": "fail"
+    },
+    "category": "海洋動物",
+    "clarity": "High; easy to recognize and understand.",
+    "concreteness": "High; a visible physical animal.",
+    "definition": "A shark is a large fish with a skeleton made of cartilage and sharp teeth.",
+    "excluded_reasons": [
+      "concept_audit_fail"
+    ],
+    "familiarity": "Very high; widely known.",
+    "generation_rank": 1,
+    "id": "c02-01",
+    "name": "shark",
+    "pos": "noun"
+  },
+  {
+    "aliases": [],
+    "ambiguity": "Low; a familiar group of marine mammals.",
+    "audit": {
+      "id": "c02-02",
+      "missing_aliases": [],
+      "reason": "A familiar, clear noun; the definition accurately describes whales as air-breathing marine mammals. No direct X–Y relation check applies because X is null.",
+      "verdict": "pass"
+    },
+    "category": "海洋動物",
+    "clarity": "High; easy to recognize and understand.",
+    "concreteness": "High; a visible physical animal.",
+    "definition": "A whale is a large marine mammal that breathes air through a blowhole.",
+    "excluded_reasons": [],
+    "familiarity": "Very high; widely known.",
+    "generation_rank": 2,
+    "id": "c02-02",
+    "name": "whale",
+    "pos": "noun"
+  },
+  {
+    "aliases": [],
+    "ambiguity": "Low; usually refers to a marine mammal.",
+    "audit": {
+      "id": "c02-03",
+      "missing_aliases": [],
+      "reason": "A familiar, clear noun, but not all dolphins have a long snout or a curved mouth, so those features make the definition too narrow. No direct X–Y relation check applies because X is null.",
+      "verdict": "fail"
+    },
+    "category": "海洋動物",
+    "clarity": "High; easy to recognize and understand.",
+    "concreteness": "High; a visible physical animal.",
+    "definition": "A dolphin is an intelligent marine mammal with a long snout and a curved mouth.",
+    "excluded_reasons": [
+      "concept_audit_fail"
+    ],
+    "familiarity": "Very high; widely known.",
+    "generation_rank": 3,
+    "id": "c02-03",
+    "name": "dolphin",
+    "pos": "noun"
+  },
+  {
+    "aliases": [],
+    "ambiguity": "Low; a distinct kind of sea animal.",
+    "audit": {
+      "id": "c02-04",
+      "missing_aliases": [],
+      "reason": "A familiar, clear noun, accurately defined by its soft body and eight arms. No direct X–Y relation check applies because X is null.",
+      "verdict": "pass"
+    },
+    "category": "海洋動物",
+    "clarity": "High; its main features are easy to describe.",
+    "concreteness": "High; a visible physical animal.",
+    "definition": "An octopus is a sea animal with a soft body and eight arms.",
+    "excluded_reasons": [],
+    "familiarity": "High; widely recognized.",
+    "generation_rank": 4,
+    "id": "c02-04",
+    "name": "octopus",
+    "pos": "noun"
+  },
+  {
+    "aliases": [],
+    "ambiguity": "Medium; some crabs live outside the sea.",
+    "audit": {
+      "id": "c02-05",
+      "missing_aliases": [],
+      "reason": "A familiar, clear noun, but crabs are not all sea animals; many live in freshwater or on land. No direct X–Y relation check applies because X is null.",
+      "verdict": "fail"
+    },
+    "category": "海洋動物",
+    "clarity": "High; its main features are easy to describe.",
+    "concreteness": "High; a visible physical animal.",
+    "definition": "A crab is a sea animal with a hard shell, eight legs, and two claws.",
+    "excluded_reasons": [
+      "concept_audit_fail"
+    ],
+    "familiarity": "High; widely recognized.",
+    "generation_rank": 5,
+    "id": "c02-05",
+    "name": "crab",
+    "pos": "noun"
+  },
+  {
+    "aliases": [],
+    "ambiguity": "Medium; the word also names a closure or official mark.",
+    "audit": {
+      "id": "c02-06",
+      "missing_aliases": [],
+      "reason": "A familiar noun with a clearly stated animal sense; the definition accurately describes a seal. Its other common meanings are noted. No direct X–Y relation check applies because X is null.",
+      "verdict": "pass"
+    },
+    "category": "海洋動物",
+    "clarity": "High; the animal meaning is straightforward.",
+    "concreteness": "High; a visible physical animal.",
+    "definition": "A seal is a marine mammal with flippers and a body adapted for swimming.",
+    "excluded_reasons": [],
+    "familiarity": "High; widely recognized.",
+    "generation_rank": 6,
+    "id": "c02-06",
+    "name": "seal",
+    "pos": "noun"
+  },
+  {
+    "aliases": [
+      "sea jelly"
+    ],
+    "ambiguity": "Low; a familiar group of sea animals.",
+    "audit": {
+      "id": "c02-07",
+      "missing_aliases": [
+        "sea jelly"
+      ],
+      "reason": "A familiar, clear noun; the definition gives a recognizable description of a jellyfish. No direct X–Y relation check applies because X is null.",
+      "verdict": "pass"
+    },
+    "category": "海洋動物",
+    "clarity": "High; its appearance is easy to describe.",
+    "concreteness": "High; a visible physical animal.",
+    "definition": "A jellyfish is a soft-bodied sea animal with a bell-shaped body and stinging tentacles.",
+    "excluded_reasons": [],
+    "familiarity": "High; widely recognized.",
+    "generation_rank": 7,
+    "id": "c02-07",
+    "name": "jellyfish",
+    "pos": "noun"
+  },
+  {
+    "aliases": [
+      "marine turtle"
+    ],
+    "ambiguity": "Low; refers to turtles adapted to life in the sea.",
+    "audit": {
+      "id": "c02-08",
+      "missing_aliases": [
+        "marine turtle"
+      ],
+      "reason": "A familiar, clear noun; the definition accurately describes a sea turtle. No direct X–Y relation check applies because X is null.",
+      "verdict": "pass"
+    },
+    "category": "海洋動物",
+    "clarity": "High; its main features are easy to describe.",
+    "concreteness": "High; a visible physical animal.",
+    "definition": "A sea turtle is a marine reptile with flippers and a protective shell.",
+    "excluded_reasons": [],
+    "familiarity": "High; widely recognized.",
+    "generation_rank": 8,
+    "id": "c02-08",
+    "name": "sea turtle",
+    "pos": "noun"
+  },
+  {
+    "aliases": [
+      "sea horse"
+    ],
+    "ambiguity": "Low; a distinctive kind of fish.",
+    "audit": {
+      "id": "c02-09",
+      "missing_aliases": [],
+      "reason": "A clear noun with a recognizable definition; “sea horse” is already listed as an alternate spelling. No direct X–Y relation check applies because X is null.",
+      "verdict": "pass"
+    },
+    "category": "海洋動物",
+    "clarity": "High; its distinctive shape is easy to explain.",
+    "concreteness": "High; a visible physical animal.",
+    "definition": "A seahorse is a small fish with a curled tail and a head shaped like a horse's.",
+    "excluded_reasons": [],
+    "familiarity": "Moderate; commonly known by name.",
+    "generation_rank": 9,
+    "id": "c02-09",
+    "name": "seahorse",
+    "pos": "noun"
+  },
+  {
+    "aliases": [
+      "starfish"
+    ],
+    "ambiguity": "Low; refers to a familiar marine animal.",
+    "audit": {
+      "id": "c02-10",
+      "missing_aliases": [],
+      "reason": "A familiar, clear noun; the definition accurately describes the usual form of a sea star. “Starfish” is already listed as an alternate name. No direct X–Y relation check applies because X is null.",
+      "verdict": "pass"
+    },
+    "category": "海洋動物",
+    "clarity": "High; its shape is easy to describe.",
+    "concreteness": "High; a visible physical animal.",
+    "definition": "A sea star is a marine animal with a central body and usually five arms.",
+    "excluded_reasons": [],
+    "familiarity": "Moderate; commonly known by name.",
+    "generation_rank": 10,
+    "id": "c02-10",
+    "name": "sea star",
+    "pos": "noun"
+  },
+  {
+    "aliases": [
+      "pianoforte"
+    ],
+    "ambiguity": "Low; usually refers to the keyboard instrument.",
+    "audit": {
+      "id": "c03-01",
+      "missing_aliases": [],
+      "reason": "A familiar noun with a clear, accurate definition of the conventional keyboard instrument. “Pianoforte” is already listed as an alternate name.",
+      "verdict": "pass"
+    },
+    "category": "楽器",
+    "clarity": "Clear and easy to identify.",
+    "concreteness": "Very concrete and tangible.",
+    "definition": "A piano is a large musical instrument played by pressing keys that make hammers strike strings.",
+    "excluded_reasons": [],
+    "familiarity": "Very familiar to most English speakers.",
+    "generation_rank": 1,
+    "id": "c03-01",
+    "name": "piano",
+    "pos": "noun"
+  },
+  {
+    "aliases": [],
+    "ambiguity": "Low; usually refers to a stringed musical instrument.",
+    "audit": {
+      "id": "c03-02",
+      "missing_aliases": [],
+      "reason": "A familiar noun with a clear, accurate general definition. No obvious alternate name is missing.",
+      "verdict": "pass"
+    },
+    "category": "楽器",
+    "clarity": "Clear and easy to identify.",
+    "concreteness": "Very concrete and tangible.",
+    "definition": "A guitar is a musical instrument with strings that is played by plucking or strumming.",
+    "excluded_reasons": [],
+    "familiarity": "Very familiar to most English speakers.",
+    "generation_rank": 2,
+    "id": "c03-02",
+    "name": "guitar",
+    "pos": "noun"
+  },
+  {
+    "aliases": [],
+    "ambiguity": "Low; the word can also refer to nonmusical objects.",
+    "audit": {
+      "id": "c03-03",
+      "missing_aliases": [],
+      "reason": "A familiar noun with a clear definition of the conventional membranophone; the noted nonmusical senses do not make the definition unclear.",
+      "verdict": "pass"
+    },
+    "category": "楽器",
+    "clarity": "Clear in a musical context.",
+    "concreteness": "Very concrete and tangible.",
+    "definition": "A drum is a musical instrument that makes sound when its stretched surface is struck.",
+    "excluded_reasons": [],
+    "familiarity": "Very familiar to most English speakers.",
+    "generation_rank": 3,
+    "id": "c03-03",
+    "name": "drum",
+    "pos": "noun"
+  },
+  {
+    "aliases": [
+      "fiddle"
+    ],
+    "ambiguity": "Low; usually refers to the bowed string instrument.",
+    "audit": {
+      "id": "c03-04",
+      "missing_aliases": [],
+      "reason": "A familiar noun with an accurate definition. “Fiddle” is already listed as an alternate name.",
+      "verdict": "pass"
+    },
+    "category": "楽器",
+    "clarity": "Clear and easy to identify.",
+    "concreteness": "Very concrete and tangible.",
+    "definition": "A violin is a small stringed instrument played with a bow or by plucking its strings.",
+    "excluded_reasons": [],
+    "familiarity": "Widely familiar.",
+    "generation_rank": 4,
+    "id": "c03-04",
+    "name": "violin",
+    "pos": "noun"
+  },
+  {
+    "aliases": [],
+    "ambiguity": "Moderate; the word can refer to several related instruments.",
+    "audit": {
+      "id": "c03-05",
+      "missing_aliases": [],
+      "reason": "A familiar noun with a broadly accurate definition covering common flute types. No obvious alternate name is missing.",
+      "verdict": "pass"
+    },
+    "category": "楽器",
+    "clarity": "Clear in ordinary musical use.",
+    "concreteness": "Very concrete and tangible.",
+    "definition": "A flute is a wind instrument played by blowing across an opening or through a mouthpiece.",
+    "excluded_reasons": [],
+    "familiarity": "Widely familiar.",
+    "generation_rank": 5,
+    "id": "c03-05",
+    "name": "flute",
+    "pos": "noun"
+  },
+  {
+    "aliases": [],
+    "ambiguity": "Low; usually refers to the brass musical instrument.",
+    "audit": {
+      "id": "c03-06",
+      "missing_aliases": [],
+      "reason": "A familiar noun with a clear definition of the standard modern trumpet. No obvious alternate name is missing.",
+      "verdict": "pass"
+    },
+    "category": "楽器",
+    "clarity": "Clear and specific.",
+    "concreteness": "Very concrete and tangible.",
+    "definition": "A trumpet is a brass instrument played by blowing into a mouthpiece and pressing valves.",
+    "excluded_reasons": [],
+    "familiarity": "Commonly familiar.",
+    "generation_rank": 6,
+    "id": "c03-06",
+    "name": "trumpet",
+    "pos": "noun"
+  },
+  {
+    "aliases": [
+      "sax"
+    ],
+    "ambiguity": "Low; usually refers to the musical instrument.",
+    "audit": {
+      "id": "c03-07",
+      "missing_aliases": [],
+      "reason": "A familiar noun, but the definition is too restrictive: saxophones such as soprano saxophones may have a straight body, so a curved body is not a defining feature of every saxophone. “Sax” is already listed as an alternate name.",
+      "verdict": "fail"
+    },
+    "category": "楽器",
+    "clarity": "Clear and specific.",
+    "concreteness": "Very concrete and tangible.",
+    "definition": "A saxophone is a wind instrument with a single reed and a curved metal body.",
+    "excluded_reasons": [
+      "concept_audit_fail"
+    ],
+    "familiarity": "Commonly familiar.",
+    "generation_rank": 7,
+    "id": "c03-07",
+    "name": "saxophone",
+    "pos": "noun"
+  },
+  {
+    "aliases": [
+      "violoncello"
+    ],
+    "ambiguity": "Low; usually refers to the orchestral string instrument.",
+    "audit": {
+      "id": "c03-08",
+      "missing_aliases": [],
+      "reason": "A familiar noun with an accurate definition of the conventional orchestral instrument. “Violoncello” is already listed as an alternate name.",
+      "verdict": "pass"
+    },
+    "category": "楽器",
+    "clarity": "Clear and specific.",
+    "concreteness": "Very concrete and tangible.",
+    "definition": "A cello is a large stringed instrument played with a bow while held upright between the knees.",
+    "excluded_reasons": [],
+    "familiarity": "Familiar to many English speakers.",
+    "generation_rank": 8,
+    "id": "c03-08",
+    "name": "cello",
+    "pos": "noun"
+  },
+  {
+    "aliases": [],
+    "ambiguity": "Low; usually refers to the stringed musical instrument.",
+    "audit": {
+      "id": "c03-09",
+      "missing_aliases": [],
+      "reason": "A familiar noun with a clear, accurate general definition. No obvious alternate name is missing.",
+      "verdict": "pass"
+    },
+    "category": "楽器",
+    "clarity": "Clear and specific.",
+    "concreteness": "Very concrete and tangible.",
+    "definition": "A harp is a stringed instrument whose strings are plucked with the fingers.",
+    "excluded_reasons": [],
+    "familiarity": "Familiar to many English speakers.",
+    "generation_rank": 9,
+    "id": "c03-09",
+    "name": "harp",
+    "pos": "noun"
+  },
+  {
+    "aliases": [],
+    "ambiguity": "Low; usually refers to the woodwind instrument.",
+    "audit": {
+      "id": "c03-10",
+      "missing_aliases": [],
+      "reason": "A familiar noun with a clear, accurate definition of the standard clarinet. No obvious alternate name is missing.",
+      "verdict": "pass"
+    },
+    "category": "楽器",
+    "clarity": "Clear and specific.",
+    "concreteness": "Very concrete and tangible.",
+    "definition": "A clarinet is a woodwind instrument played by blowing through a single reed mouthpiece.",
+    "excluded_reasons": [],
+    "familiarity": "Moderately familiar.",
+    "generation_rank": 10,
+    "id": "c03-10",
+    "name": "clarinet",
+    "pos": "noun"
+  },
+  {
+    "aliases": [],
+    "ambiguity": "Low; usually refers to a seat with a back.",
+    "audit": {
+      "id": "c04-01",
+      "missing_aliases": [],
+      "reason": "The definition is understandable and broadly accurate, but omitting the usual back makes it overlap with a stool and leaves the distinction between the two unclear.",
+      "verdict": "uncertain"
+    },
+    "category": "家具",
+    "clarity": "Very clear and widely understood.",
+    "concreteness": "Highly concrete and easy to picture.",
+    "definition": "A chair is a piece of furniture designed for one person to sit on.",
+    "excluded_reasons": [
+      "concept_audit_uncertain"
+    ],
+    "familiarity": "Extremely familiar in everyday life.",
+    "generation_rank": 1,
+    "id": "c04-01",
+    "name": "chair",
+    "pos": "noun"
+  },
+  {
+    "aliases": [],
+    "ambiguity": "Low; commonly refers to furniture with a flat surface.",
+    "audit": {
+      "id": "c04-02",
+      "missing_aliases": [],
+      "reason": "Clear, familiar, and accurate as a general definition of a table.",
+      "verdict": "pass"
+    },
+    "category": "家具",
+    "clarity": "Very clear and widely understood.",
+    "concreteness": "Highly concrete and easy to picture.",
+    "definition": "A table is a piece of furniture with a flat top supported by legs or a base.",
+    "excluded_reasons": [],
+    "familiarity": "Extremely familiar in everyday life.",
+    "generation_rank": 2,
+    "id": "c04-02",
+    "name": "table",
+    "pos": "noun"
+  },
+  {
+    "aliases": [],
+    "ambiguity": "Low; usually refers to a place for sleeping.",
+    "audit": {
+      "id": "c04-03",
+      "missing_aliases": [],
+      "reason": "Clear, familiar, and accurate as a general definition of a bed.",
+      "verdict": "pass"
+    },
+    "category": "家具",
+    "clarity": "Very clear and widely understood.",
+    "concreteness": "Highly concrete and easy to picture.",
+    "definition": "A bed is a piece of furniture used for sleeping or resting.",
+    "excluded_reasons": [],
+    "familiarity": "Extremely familiar in everyday life.",
+    "generation_rank": 3,
+    "id": "c04-03",
+    "name": "bed",
+    "pos": "noun"
+  },
+  {
+    "aliases": [
+      "couch"
+    ],
+    "ambiguity": "Low; commonly refers to a cushioned seat for multiple people.",
+    "audit": {
+      "id": "c04-04",
+      "missing_aliases": [],
+      "reason": "Clear and accurate; “couch” is an obvious alternate name and is already listed.",
+      "verdict": "pass"
+    },
+    "category": "家具",
+    "clarity": "Very clear and widely understood.",
+    "concreteness": "Highly concrete and easy to picture.",
+    "definition": "A sofa is a long upholstered seat designed for several people.",
+    "excluded_reasons": [],
+    "familiarity": "Very familiar in everyday life.",
+    "generation_rank": 4,
+    "id": "c04-04",
+    "name": "sofa",
+    "pos": "noun"
+  },
+  {
+    "aliases": [],
+    "ambiguity": "Low; usually refers to a work or study surface.",
+    "audit": {
+      "id": "c04-05",
+      "missing_aliases": [],
+      "reason": "Clear and accurate as a general definition of a desk.",
+      "verdict": "pass"
+    },
+    "category": "家具",
+    "clarity": "Very clear and widely understood.",
+    "concreteness": "Highly concrete and easy to picture.",
+    "definition": "A desk is a piece of furniture with a work surface, often used for writing or working.",
+    "excluded_reasons": [],
+    "familiarity": "Very familiar in homes, schools, and workplaces.",
+    "generation_rank": 5,
+    "id": "c04-05",
+    "name": "desk",
+    "pos": "noun"
+  },
+  {
+    "aliases": [
+      "cupboard"
+    ],
+    "ambiguity": "Moderate; can refer to several kinds of storage furniture.",
+    "audit": {
+      "id": "c04-06",
+      "missing_aliases": [],
+      "reason": "Clear and broadly accurate. “Cupboard” is an obvious alternate name and is already listed; the definition describes a common cabinet form.",
+      "verdict": "pass"
+    },
+    "category": "家具",
+    "clarity": "Clear, though its form and use can vary.",
+    "concreteness": "Highly concrete and easy to picture.",
+    "definition": "A cabinet is a piece of furniture with shelves or compartments enclosed by doors.",
+    "excluded_reasons": [],
+    "familiarity": "Very familiar in homes and workplaces.",
+    "generation_rank": 6,
+    "id": "c04-06",
+    "name": "cabinet",
+    "pos": "noun"
+  },
+  {
+    "aliases": [],
+    "ambiguity": "Low; commonly refers to a simple seat without a back.",
+    "audit": {
+      "id": "c04-07",
+      "missing_aliases": [],
+      "reason": "Clear and accurate as a general definition of a stool.",
+      "verdict": "pass"
+    },
+    "category": "家具",
+    "clarity": "Clear and easy to understand.",
+    "concreteness": "Highly concrete and easy to picture.",
+    "definition": "A stool is a seat, usually for one person, without a back or arms.",
+    "excluded_reasons": [],
+    "familiarity": "Familiar in homes, kitchens, and public spaces.",
+    "generation_rank": 7,
+    "id": "c04-07",
+    "name": "stool",
+    "pos": "noun"
+  },
+  {
+    "aliases": [
+      "bureau",
+      "chest of drawers"
+    ],
+    "ambiguity": "Moderate; the term can describe different drawer furniture in some regions.",
+    "audit": {
+      "id": "c04-08",
+      "missing_aliases": [],
+      "reason": "Clear and accurate for the common furniture sense of “dresser.” The listed alternate names cover the obvious variants.",
+      "verdict": "pass"
+    },
+    "category": "家具",
+    "clarity": "Clear, with some regional variation in usage.",
+    "concreteness": "Highly concrete and easy to picture.",
+    "definition": "A dresser is a piece of furniture with drawers for storing clothes or other items.",
+    "excluded_reasons": [],
+    "familiarity": "Familiar in many homes.",
+    "generation_rank": 8,
+    "id": "c04-08",
+    "name": "dresser",
+    "pos": "noun"
+  },
+  {
+    "aliases": [
+      "bookcase"
+    ],
+    "ambiguity": "Low; usually refers to shelves designed to hold books.",
+    "audit": {
+      "id": "c04-09",
+      "missing_aliases": [],
+      "reason": "Clear and accurate; “bookcase” is an obvious alternate name and is already listed.",
+      "verdict": "pass"
+    },
+    "category": "家具",
+    "clarity": "Very clear and widely understood.",
+    "concreteness": "Highly concrete and easy to picture.",
+    "definition": "A bookshelf is a piece of furniture with shelves for storing books.",
+    "excluded_reasons": [],
+    "familiarity": "Familiar in homes, schools, and libraries.",
+    "generation_rank": 9,
+    "id": "c04-09",
+    "name": "bookshelf",
+    "pos": "noun"
+  },
+  {
+    "aliases": [
+      "armoire"
+    ],
+    "ambiguity": "Moderate; can also mean a person's collection of clothes.",
+    "audit": {
+      "id": "c04-10",
+      "missing_aliases": [
+        "armoire"
+      ],
+      "reason": "Clear and accurate for the furniture sense of “wardrobe.” “Armoire” is an obvious alternate name not listed.",
+      "verdict": "pass"
+    },
+    "category": "家具",
+    "clarity": "Clear when used to mean furniture.",
+    "concreteness": "Highly concrete and easy to picture.",
+    "definition": "A wardrobe is a tall piece of furniture with space for hanging or storing clothes.",
+    "excluded_reasons": [],
+    "familiarity": "Familiar, though less common than basic household furniture.",
+    "generation_rank": 10,
+    "id": "c04-10",
+    "name": "wardrobe",
+    "pos": "noun"
+  },
+  {
+    "aliases": [],
+    "ambiguity": "Low; usually refers to a woody plant.",
+    "audit": {
+      "id": "c05-01",
+      "missing_aliases": [],
+      "reason": "Tree is a familiar noun, and the definition is clear and broadly accurate; the usual single trunk and crown description allows for exceptions.",
+      "verdict": "pass"
+    },
+    "category": "植物",
+    "clarity": "Clear and widely recognized.",
+    "concreteness": "Highly concrete; a visible living organism.",
+    "definition": "A tree is a woody plant that usually has a single trunk and a crown of branches.",
+    "excluded_reasons": [],
+    "familiarity": "Very familiar.",
+    "generation_rank": 1,
+    "id": "c05-01",
+    "name": "tree",
+    "pos": "noun"
+  },
+  {
+    "aliases": [],
+    "ambiguity": "Low; usually refers to the plant or plants in the grass family.",
+    "audit": {
+      "id": "c05-02",
+      "missing_aliases": [],
+      "reason": "Grass is a familiar noun. The definition gives a clear, broadly accurate description of common grass, though it is not an exhaustive botanical definition.",
+      "verdict": "pass"
+    },
+    "category": "植物",
+    "clarity": "Clear and widely recognized.",
+    "concreteness": "Highly concrete; a visible living organism.",
+    "definition": "Grass is a narrow-leaved plant that commonly grows in lawns and fields.",
+    "excluded_reasons": [],
+    "familiarity": "Very familiar.",
+    "generation_rank": 2,
+    "id": "c05-02",
+    "name": "grass",
+    "pos": "noun"
+  },
+  {
+    "aliases": [
+      "rosebush"
+    ],
+    "ambiguity": "Low; usually refers to the flowering shrub.",
+    "audit": {
+      "id": "c05-03",
+      "missing_aliases": [],
+      "reason": "Rose is a familiar noun, but the definition overgeneralizes: roses include climbers as well as shrubs, and not all roses are prickly or fragrant.",
+      "verdict": "fail"
+    },
+    "category": "植物",
+    "clarity": "Clear and widely recognized.",
+    "concreteness": "Highly concrete; a visible living organism.",
+    "definition": "A rose is a prickly shrub that produces fragrant flowers.",
+    "excluded_reasons": [
+      "concept_audit_fail"
+    ],
+    "familiarity": "Very familiar.",
+    "generation_rank": 3,
+    "id": "c05-03",
+    "name": "rose",
+    "pos": "noun"
+  },
+  {
+    "aliases": [
+      "common sunflower"
+    ],
+    "ambiguity": "Low; usually refers to the familiar tall flowering plant.",
+    "audit": {
+      "id": "c05-04",
+      "missing_aliases": [],
+      "reason": "Sunflower is a familiar noun and the description is clear, but saying its flower head often faces the sun can mislead: sun-tracking is characteristic of young plants, while mature heads commonly face east.",
+      "verdict": "uncertain"
+    },
+    "category": "植物",
+    "clarity": "Clear and easy to picture.",
+    "concreteness": "Highly concrete; a visible living organism.",
+    "definition": "A sunflower is a tall plant with a large flower head that often faces the sun.",
+    "excluded_reasons": [
+      "concept_audit_uncertain"
+    ],
+    "familiarity": "Very familiar.",
+    "generation_rank": 4,
+    "id": "c05-04",
+    "name": "sunflower",
+    "pos": "noun"
+  },
+  {
+    "aliases": [
+      "cacti",
+      "cactuses"
+    ],
+    "ambiguity": "Low; usually refers to a member of the cactus family.",
+    "audit": {
+      "id": "c05-05",
+      "missing_aliases": [
+        "cactuses"
+      ],
+      "reason": "Cactus is a familiar noun, and the definition is clear and broadly accurate. “Cacti” is a plural form; “cactuses” is another English plural form.",
+      "verdict": "pass"
+    },
+    "category": "植物",
+    "clarity": "Clear and easy to picture.",
+    "concreteness": "Highly concrete; a visible living organism.",
+    "definition": "A cactus is a plant adapted to dry conditions, often with a thick stem and spines.",
+    "excluded_reasons": [],
+    "familiarity": "Very familiar.",
+    "generation_rank": 5,
+    "id": "c05-05",
+    "name": "cactus",
+    "pos": "noun"
+  },
+  {
+    "aliases": [],
+    "ambiguity": "Low; usually refers to the group of woody grasses.",
+    "audit": {
+      "id": "c05-06",
+      "missing_aliases": [],
+      "reason": "Bamboo is a familiar noun, and the definition clearly and accurately describes common bamboo characteristics.",
+      "verdict": "pass"
+    },
+    "category": "植物",
+    "clarity": "Clear and easy to picture.",
+    "concreteness": "Highly concrete; a visible living organism.",
+    "definition": "Bamboo is a tall, fast-growing grass with hollow, jointed stems.",
+    "excluded_reasons": [],
+    "familiarity": "Familiar to most people.",
+    "generation_rank": 6,
+    "id": "c05-06",
+    "name": "bamboo",
+    "pos": "noun"
+  },
+  {
+    "aliases": [
+      "oak tree"
+    ],
+    "ambiguity": "Low; usually refers to a tree in the oak genus.",
+    "audit": {
+      "id": "c05-07",
+      "missing_aliases": [],
+      "reason": "Oak is a familiar noun, and the definition is clear and accurate for the tree genus.",
+      "verdict": "pass"
+    },
+    "category": "植物",
+    "clarity": "Clear and easy to picture.",
+    "concreteness": "Highly concrete; a visible living organism.",
+    "definition": "An oak is a large tree that produces acorns.",
+    "excluded_reasons": [],
+    "familiarity": "Familiar to most people.",
+    "generation_rank": 7,
+    "id": "c05-07",
+    "name": "oak",
+    "pos": "noun"
+  },
+  {
+    "aliases": [
+      "pine tree"
+    ],
+    "ambiguity": "Low; usually refers to an evergreen conifer.",
+    "audit": {
+      "id": "c05-08",
+      "missing_aliases": [],
+      "reason": "Pine is a familiar noun, and the definition clearly and accurately describes pine trees.",
+      "verdict": "pass"
+    },
+    "category": "植物",
+    "clarity": "Clear and easy to picture.",
+    "concreteness": "Highly concrete; a visible living organism.",
+    "definition": "A pine is an evergreen tree with needle-shaped leaves and cones.",
+    "excluded_reasons": [],
+    "familiarity": "Familiar to most people.",
+    "generation_rank": 8,
+    "id": "c05-08",
+    "name": "pine",
+    "pos": "noun"
+  },
+  {
+    "aliases": [],
+    "ambiguity": "Low; usually refers to a member of the fern group.",
+    "audit": {
+      "id": "c05-09",
+      "missing_aliases": [],
+      "reason": "Fern is a reasonably familiar noun, and the definition is clear and botanically accurate.",
+      "verdict": "pass"
+    },
+    "category": "植物",
+    "clarity": "Clear, though less commonly encountered.",
+    "concreteness": "Highly concrete; a visible living organism.",
+    "definition": "A fern is a leafy plant that reproduces by spores rather than seeds.",
+    "excluded_reasons": [],
+    "familiarity": "Somewhat familiar.",
+    "generation_rank": 9,
+    "id": "c05-09",
+    "name": "fern",
+    "pos": "noun"
+  },
+  {
+    "aliases": [],
+    "ambiguity": "Low; usually refers to small, nonflowering plants.",
+    "audit": {
+      "id": "c05-10",
+      "missing_aliases": [],
+      "reason": "Moss is a familiar noun, and the definition is clear and broadly accurate as a common-language description.",
+      "verdict": "pass"
+    },
+    "category": "植物",
+    "clarity": "Clear, though less commonly encountered.",
+    "concreteness": "Highly concrete; a visible living organism.",
+    "definition": "Moss is a small, soft plant that often grows in damp places.",
+    "excluded_reasons": [],
+    "familiarity": "Somewhat familiar.",
+    "generation_rank": 10,
+    "id": "c05-10",
+    "name": "moss",
+    "pos": "noun"
+  },
+  {
+    "aliases": [],
+    "ambiguity": "Low; a broad animal category.",
+    "audit": {
+      "id": "c06-01",
+      "missing_aliases": [],
+      "reason": "A familiar, clear noun definition that accurately describes the usual distinguishing features of birds.",
+      "verdict": "pass"
+    },
+    "category": "鳥類",
+    "clarity": "Very clear.",
+    "concreteness": "Highly concrete.",
+    "definition": "A bird is a warm-blooded vertebrate with feathers, wings, and a beak.",
+    "excluded_reasons": [],
+    "familiarity": "Extremely familiar.",
+    "generation_rank": 1,
+    "id": "c06-01",
+    "name": "bird",
+    "pos": "noun"
+  },
+  {
+    "aliases": [
+      "chook"
+    ],
+    "ambiguity": "Low; usually refers to the domestic bird.",
+    "audit": {
+      "id": "c06-02",
+      "missing_aliases": [
+        "chook"
+      ],
+      "reason": "A familiar, clear noun definition of the domesticated bird; the wording distinguishes the animal from the food sense of “chicken.”",
+      "verdict": "pass"
+    },
+    "category": "鳥類",
+    "clarity": "Very clear.",
+    "concreteness": "Highly concrete.",
+    "definition": "A chicken is a common domesticated bird kept for its meat and eggs.",
+    "excluded_reasons": [],
+    "familiarity": "Extremely familiar.",
+    "generation_rank": 2,
+    "id": "c06-02",
+    "name": "chicken",
+    "pos": "noun"
+  },
+  {
+    "aliases": [],
+    "ambiguity": "Low; usually refers to a waterbird.",
+    "audit": {
+      "id": "c06-03",
+      "missing_aliases": [],
+      "reason": "A familiar, clear noun definition that accurately describes typical ducks.",
+      "verdict": "pass"
+    },
+    "category": "鳥類",
+    "clarity": "Very clear.",
+    "concreteness": "Highly concrete.",
+    "definition": "A duck is a swimming bird with a broad bill and webbed feet.",
+    "excluded_reasons": [],
+    "familiarity": "Very familiar.",
+    "generation_rank": 3,
+    "id": "c06-03",
+    "name": "duck",
+    "pos": "noun"
+  },
+  {
+    "aliases": [],
+    "ambiguity": "Low; refers to several related kinds of bird.",
+    "audit": {
+      "id": "c06-04",
+      "missing_aliases": [],
+      "reason": "A familiar, clear noun definition that accurately describes typical eagles.",
+      "verdict": "pass"
+    },
+    "category": "鳥類",
+    "clarity": "Very clear.",
+    "concreteness": "Highly concrete.",
+    "definition": "An eagle is a large bird of prey with a strong hooked beak and powerful talons.",
+    "excluded_reasons": [],
+    "familiarity": "Very familiar.",
+    "generation_rank": 4,
+    "id": "c06-04",
+    "name": "eagle",
+    "pos": "noun"
+  },
+  {
+    "aliases": [],
+    "ambiguity": "Low; refers to a recognizable group of birds.",
+    "audit": {
+      "id": "c06-05",
+      "missing_aliases": [],
+      "reason": "A familiar, clear noun definition that accurately describes the characteristic features of owls.",
+      "verdict": "pass"
+    },
+    "category": "鳥類",
+    "clarity": "Very clear.",
+    "concreteness": "Highly concrete.",
+    "definition": "An owl is a bird of prey with large forward-facing eyes and a hooked beak.",
+    "excluded_reasons": [],
+    "familiarity": "Very familiar.",
+    "generation_rank": 5,
+    "id": "c06-05",
+    "name": "owl",
+    "pos": "noun"
+  },
+  {
+    "aliases": [],
+    "ambiguity": "Low; refers to a recognizable group of birds.",
+    "audit": {
+      "id": "c06-06",
+      "missing_aliases": [],
+      "reason": "A familiar, clear noun definition that accurately describes characteristic parrot features.",
+      "verdict": "pass"
+    },
+    "category": "鳥類",
+    "clarity": "Very clear.",
+    "concreteness": "Highly concrete.",
+    "definition": "A parrot is a bird with a strong curved beak and gripping feet.",
+    "excluded_reasons": [],
+    "familiarity": "Very familiar.",
+    "generation_rank": 6,
+    "id": "c06-06",
+    "name": "parrot",
+    "pos": "noun"
+  },
+  {
+    "aliases": [],
+    "ambiguity": "Low; refers to a recognizable group of birds.",
+    "audit": {
+      "id": "c06-07",
+      "missing_aliases": [],
+      "reason": "A familiar, clear noun definition that accurately describes penguins and their swimming adaptation.",
+      "verdict": "pass"
+    },
+    "category": "鳥類",
+    "clarity": "Very clear.",
+    "concreteness": "Highly concrete.",
+    "definition": "A penguin is a flightless seabird that swims using its flipper-like wings.",
+    "excluded_reasons": [],
+    "familiarity": "Very familiar.",
+    "generation_rank": 7,
+    "id": "c06-07",
+    "name": "penguin",
+    "pos": "noun"
+  },
+  {
+    "aliases": [
+      "dove"
+    ],
+    "ambiguity": "Medium; the name can overlap with dove.",
+    "audit": {
+      "id": "c06-08",
+      "missing_aliases": [],
+      "reason": "A familiar, clear noun definition of a pigeon. “Dove” is an obvious alternate common name, though its use overlaps with rather than universally matching “pigeon.”",
+      "verdict": "pass"
+    },
+    "category": "鳥類",
+    "clarity": "Clear.",
+    "concreteness": "Highly concrete.",
+    "definition": "A pigeon is a stout-bodied bird with a small head and short neck.",
+    "excluded_reasons": [],
+    "familiarity": "Very familiar.",
+    "generation_rank": 8,
+    "id": "c06-08",
+    "name": "pigeon",
+    "pos": "noun"
+  },
+  {
+    "aliases": [],
+    "ambiguity": "Low; refers to several closely related kinds of bird.",
+    "audit": {
+      "id": "c06-09",
+      "missing_aliases": [],
+      "reason": "A familiar, clear noun definition of a crow; the description is a reasonable generalization of typical crows.",
+      "verdict": "pass"
+    },
+    "category": "鳥類",
+    "clarity": "Clear.",
+    "concreteness": "Highly concrete.",
+    "definition": "A crow is a large black bird belonging to the same family as ravens and jays.",
+    "excluded_reasons": [],
+    "familiarity": "Very familiar.",
+    "generation_rank": 9,
+    "id": "c06-09",
+    "name": "crow",
+    "pos": "noun"
+  },
+  {
+    "aliases": [],
+    "ambiguity": "Medium; the name is used for several kinds of small bird.",
+    "audit": {
+      "id": "c06-10",
+      "missing_aliases": [],
+      "reason": "A familiar, clear noun definition that reasonably describes typical sparrows, while “usually” allows for variation.",
+      "verdict": "pass"
+    },
+    "category": "鳥類",
+    "clarity": "Clear.",
+    "concreteness": "Highly concrete.",
+    "definition": "A sparrow is a small, usually brown bird with a short bill.",
+    "excluded_reasons": [],
+    "familiarity": "Familiar.",
+    "generation_rank": 10,
+    "id": "c06-10",
+    "name": "sparrow",
+    "pos": "noun"
+  },
+  {
+    "aliases": [],
+    "ambiguity": "Low; clearly names an insect.",
+    "audit": {
+      "id": "c07-01",
+      "missing_aliases": [],
+      "reason": "Familiar noun; the definition is clear and broadly accurate, with no significant ambiguity.",
+      "verdict": "pass"
+    },
+    "category": "昆虫",
+    "clarity": "Easy to recognize and describe.",
+    "concreteness": "Very concrete and visible.",
+    "definition": "A butterfly is an insect with large, often brightly colored wings and a slender body.",
+    "excluded_reasons": [],
+    "familiarity": "Very familiar.",
+    "generation_rank": 1,
+    "id": "c07-01",
+    "name": "butterfly",
+    "pos": "noun"
+  },
+  {
+    "aliases": [],
+    "ambiguity": "Low; clearly names an insect.",
+    "audit": {
+      "id": "c07-02",
+      "missing_aliases": [],
+      "reason": "Familiar noun; the definition is clear and broadly accurate for bees as a group.",
+      "verdict": "pass"
+    },
+    "category": "昆虫",
+    "clarity": "Easy to recognize and describe.",
+    "concreteness": "Very concrete and visible.",
+    "definition": "A bee is a flying insect that feeds on nectar and often gathers pollen.",
+    "excluded_reasons": [],
+    "familiarity": "Very familiar.",
+    "generation_rank": 2,
+    "id": "c07-02",
+    "name": "bee",
+    "pos": "noun"
+  },
+  {
+    "aliases": [],
+    "ambiguity": "Low; clearly names an insect.",
+    "audit": {
+      "id": "c07-03",
+      "missing_aliases": [],
+      "reason": "Familiar noun; the definition clearly and accurately describes ants.",
+      "verdict": "pass"
+    },
+    "category": "昆虫",
+    "clarity": "Easy to recognize and describe.",
+    "concreteness": "Very concrete and visible.",
+    "definition": "An ant is a small social insect that lives in an organized colony.",
+    "excluded_reasons": [],
+    "familiarity": "Very familiar.",
+    "generation_rank": 3,
+    "id": "c07-03",
+    "name": "ant",
+    "pos": "noun"
+  },
+  {
+    "aliases": [
+      "mozzie",
+      "skeeter"
+    ],
+    "ambiguity": "Low; clearly names an insect.",
+    "audit": {
+      "id": "c07-04",
+      "missing_aliases": [
+        "mozzie"
+      ],
+      "reason": "Familiar noun; the definition is clear and broadly accurate. The listed alias is valid.",
+      "verdict": "pass"
+    },
+    "category": "昆虫",
+    "clarity": "Easy to identify by its form and bite.",
+    "concreteness": "Very concrete and visible.",
+    "definition": "A mosquito is a slender flying insect whose female often feeds on blood.",
+    "excluded_reasons": [],
+    "familiarity": "Very familiar.",
+    "generation_rank": 4,
+    "id": "c07-04",
+    "name": "mosquito",
+    "pos": "noun"
+  },
+  {
+    "aliases": [
+      "lady beetle",
+      "ladybird"
+    ],
+    "ambiguity": "Low; clearly names an insect.",
+    "audit": {
+      "id": "c07-05",
+      "missing_aliases": [
+        "lady beetle"
+      ],
+      "reason": "Familiar noun; the definition is clear and accurate. The listed alias is valid.",
+      "verdict": "pass"
+    },
+    "category": "昆虫",
+    "clarity": "Easy to recognize by its shape and markings.",
+    "concreteness": "Very concrete and visible.",
+    "definition": "A ladybug is a small, rounded beetle often marked with spots.",
+    "excluded_reasons": [],
+    "familiarity": "Very familiar.",
+    "generation_rank": 5,
+    "id": "c07-05",
+    "name": "ladybug",
+    "pos": "noun"
+  },
+  {
+    "aliases": [
+      "house fly"
+    ],
+    "ambiguity": "Low; usually refers to a specific kind of fly.",
+    "audit": {
+      "id": "c07-06",
+      "missing_aliases": [],
+      "reason": "Familiar noun; the definition is clear and broadly accurate, and the listed spelling variant is valid.",
+      "verdict": "pass"
+    },
+    "category": "昆虫",
+    "clarity": "Easy to recognize as a common household insect.",
+    "concreteness": "Very concrete and visible.",
+    "definition": "A housefly is a common gray fly often found around human homes.",
+    "excluded_reasons": [],
+    "familiarity": "Very familiar.",
+    "generation_rank": 6,
+    "id": "c07-06",
+    "name": "housefly",
+    "pos": "noun"
+  },
+  {
+    "aliases": [
+      "roach"
+    ],
+    "ambiguity": "Low; clearly names an insect.",
+    "audit": {
+      "id": "c07-07",
+      "missing_aliases": [],
+      "reason": "Familiar noun; the definition is clear and broadly accurate. The listed alias is valid.",
+      "verdict": "pass"
+    },
+    "category": "昆虫",
+    "clarity": "Easy to identify by its shape and antennae.",
+    "concreteness": "Very concrete and visible.",
+    "definition": "A cockroach is a flattened insect with long antennae, often found in warm places.",
+    "excluded_reasons": [],
+    "familiarity": "Highly familiar.",
+    "generation_rank": 7,
+    "id": "c07-07",
+    "name": "cockroach",
+    "pos": "noun"
+  },
+  {
+    "aliases": [],
+    "ambiguity": "Low; clearly names a group of insects.",
+    "audit": {
+      "id": "c07-08",
+      "missing_aliases": [],
+      "reason": "Familiar noun; the definition clearly describes the characteristic hardened forewings of beetles, though some beetles lack functional hindwings.",
+      "verdict": "pass"
+    },
+    "category": "昆虫",
+    "clarity": "Clear, though beetles vary greatly in appearance.",
+    "concreteness": "Very concrete and visible.",
+    "definition": "A beetle is an insect with hard front wings that cover its flying wings.",
+    "excluded_reasons": [],
+    "familiarity": "Highly familiar.",
+    "generation_rank": 8,
+    "id": "c07-08",
+    "name": "beetle",
+    "pos": "noun"
+  },
+  {
+    "aliases": [],
+    "ambiguity": "Low; clearly names an insect.",
+    "audit": {
+      "id": "c07-09",
+      "missing_aliases": [],
+      "reason": "Familiar noun; the definition is clear and broadly accurate for wasps as a group.",
+      "verdict": "pass"
+    },
+    "category": "昆虫",
+    "clarity": "Easy to distinguish from bees by its slender body.",
+    "concreteness": "Very concrete and visible.",
+    "definition": "A wasp is a slender, often stinging insect related to bees and ants.",
+    "excluded_reasons": [],
+    "familiarity": "Highly familiar.",
+    "generation_rank": 9,
+    "id": "c07-09",
+    "name": "wasp",
+    "pos": "noun"
+  },
+  {
+    "aliases": [],
+    "ambiguity": "Low; clearly names an insect.",
+    "audit": {
+      "id": "c07-10",
+      "missing_aliases": [],
+      "reason": "Familiar noun; the definition is clear and accurately describes the typical dragonfly.",
+      "verdict": "pass"
+    },
+    "category": "昆虫",
+    "clarity": "Easy to recognize by its long body and paired wings.",
+    "concreteness": "Very concrete and visible.",
+    "definition": "A dragonfly is a large flying insect with a long body and two pairs of clear wings.",
+    "excluded_reasons": [],
+    "familiarity": "Familiar.",
+    "generation_rank": 10,
+    "id": "c07-10",
+    "name": "dragonfly",
+    "pos": "noun"
+  },
+  {
+    "aliases": [],
+    "ambiguity": "Low; also a company name.",
+    "audit": {
+      "id": "c08-01",
+      "missing_aliases": [],
+      "reason": "A familiar noun; the definition is clear and broadly accurate. The word also has non-fruit meanings, but the definition makes the intended sense clear. X is null, so relational checks do not apply.",
+      "verdict": "pass"
+    },
+    "category": "果物",
+    "clarity": "Clear and unambiguous as a fruit.",
+    "concreteness": "Highly concrete and easy to picture.",
+    "definition": "An apple is a round fruit with crisp flesh and a skin that is often red, green, or yellow.",
+    "excluded_reasons": [],
+    "familiarity": "Very familiar.",
+    "generation_rank": 1,
+    "id": "c08-01",
+    "name": "apple",
+    "pos": "noun"
+  },
+  {
+    "aliases": [],
+    "ambiguity": "Very low.",
+    "audit": {
+      "id": "c08-02",
+      "missing_aliases": [],
+      "reason": "A familiar noun; the definition clearly describes a typical ripe banana and is broadly accurate. X is null, so relational checks do not apply.",
+      "verdict": "pass"
+    },
+    "category": "果物",
+    "clarity": "Clear and unambiguous.",
+    "concreteness": "Highly concrete and easy to picture.",
+    "definition": "A banana is a long, curved fruit with soft flesh and a yellow peel when ripe.",
+    "excluded_reasons": [],
+    "familiarity": "Very familiar.",
+    "generation_rank": 2,
+    "id": "c08-02",
+    "name": "banana",
+    "pos": "noun"
+  },
+  {
+    "aliases": [],
+    "ambiguity": "Medium; also a color.",
+    "audit": {
+      "id": "c08-03",
+      "missing_aliases": [],
+      "reason": "A familiar noun; the definition is clear and accurate for the common edible orange. The word also names a color, but the fruit context resolves this. X is null, so relational checks do not apply.",
+      "verdict": "pass"
+    },
+    "category": "果物",
+    "clarity": "Clear in a fruit context.",
+    "concreteness": "Highly concrete and easy to picture.",
+    "definition": "An orange is a round citrus fruit with a thick peel and juicy segments.",
+    "excluded_reasons": [],
+    "familiarity": "Very familiar.",
+    "generation_rank": 3,
+    "id": "c08-03",
+    "name": "orange",
+    "pos": "noun"
+  },
+  {
+    "aliases": [],
+    "ambiguity": "Very low.",
+    "audit": {
+      "id": "c08-04",
+      "missing_aliases": [],
+      "reason": "A familiar noun; the definition is clear and broadly accurate for a typical grape. X is null, so relational checks do not apply.",
+      "verdict": "pass"
+    },
+    "category": "果物",
+    "clarity": "Clear and unambiguous.",
+    "concreteness": "Highly concrete and easy to picture.",
+    "definition": "A grape is a small, round fruit that grows in clusters on a vine.",
+    "excluded_reasons": [],
+    "familiarity": "Very familiar.",
+    "generation_rank": 4,
+    "id": "c08-04",
+    "name": "grape",
+    "pos": "noun"
+  },
+  {
+    "aliases": [],
+    "ambiguity": "Low.",
+    "audit": {
+      "id": "c08-05",
+      "missing_aliases": [],
+      "reason": "A familiar noun; the definition gives a clear, conventional description of a typical strawberry. X is null, so relational checks do not apply.",
+      "verdict": "pass"
+    },
+    "category": "果物",
+    "clarity": "Clear and unambiguous.",
+    "concreteness": "Highly concrete and easy to picture.",
+    "definition": "A strawberry is a small, red fruit with tiny seeds on its surface.",
+    "excluded_reasons": [],
+    "familiarity": "Very familiar.",
+    "generation_rank": 5,
+    "id": "c08-05",
+    "name": "strawberry",
+    "pos": "noun"
+  },
+  {
+    "aliases": [],
+    "ambiguity": "Very low.",
+    "audit": {
+      "id": "c08-06",
+      "missing_aliases": [],
+      "reason": "A familiar noun; the definition is clear and broadly accurate. X is null, so relational checks do not apply.",
+      "verdict": "pass"
+    },
+    "category": "果物",
+    "clarity": "Clear and unambiguous.",
+    "concreteness": "Highly concrete and easy to picture.",
+    "definition": "A watermelon is a large fruit with a hard rind and sweet, watery flesh.",
+    "excluded_reasons": [],
+    "familiarity": "Very familiar.",
+    "generation_rank": 6,
+    "id": "c08-06",
+    "name": "watermelon",
+    "pos": "noun"
+  },
+  {
+    "aliases": [],
+    "ambiguity": "Low.",
+    "audit": {
+      "id": "c08-07",
+      "missing_aliases": [],
+      "reason": "A familiar noun; the definition is clear and describes the characteristic shape of many pears without implying that all have it. X is null, so relational checks do not apply.",
+      "verdict": "pass"
+    },
+    "category": "果物",
+    "clarity": "Clear and unambiguous.",
+    "concreteness": "Highly concrete and easy to picture.",
+    "definition": "A pear is a sweet fruit that is usually narrow near the stem and rounded at the base.",
+    "excluded_reasons": [],
+    "familiarity": "Very familiar.",
+    "generation_rank": 7,
+    "id": "c08-07",
+    "name": "pear",
+    "pos": "noun"
+  },
+  {
+    "aliases": [],
+    "ambiguity": "Low; also a color.",
+    "audit": {
+      "id": "c08-08",
+      "missing_aliases": [],
+      "reason": "A familiar noun; the definition is clear and accurate for a typical peach. The word has other uses, but the definition establishes the fruit sense. X is null, so relational checks do not apply.",
+      "verdict": "pass"
+    },
+    "category": "果物",
+    "clarity": "Clear in a fruit context.",
+    "concreteness": "Highly concrete and easy to picture.",
+    "definition": "A peach is a soft, round fruit with fuzzy skin and a large central stone.",
+    "excluded_reasons": [],
+    "familiarity": "Very familiar.",
+    "generation_rank": 8,
+    "id": "c08-08",
+    "name": "peach",
+    "pos": "noun"
+  },
+  {
+    "aliases": [],
+    "ambiguity": "Very low.",
+    "audit": {
+      "id": "c08-09",
+      "missing_aliases": [],
+      "reason": "A familiar noun; the definition is clear and broadly accurate. X is null, so relational checks do not apply.",
+      "verdict": "pass"
+    },
+    "category": "果物",
+    "clarity": "Clear and unambiguous.",
+    "concreteness": "Highly concrete and easy to picture.",
+    "definition": "A pineapple is a large tropical fruit with a rough, spiky skin and sweet yellow flesh.",
+    "excluded_reasons": [],
+    "familiarity": "Very familiar.",
+    "generation_rank": 9,
+    "id": "c08-09",
+    "name": "pineapple",
+    "pos": "noun"
+  },
+  {
+    "aliases": [],
+    "ambiguity": "Very low.",
+    "audit": {
+      "id": "c08-10",
+      "missing_aliases": [],
+      "reason": "A familiar noun; the definition is clear and broadly accurate. X is null, so relational checks do not apply.",
+      "verdict": "pass"
+    },
+    "category": "果物",
+    "clarity": "Clear and unambiguous.",
+    "concreteness": "Highly concrete and easy to picture.",
+    "definition": "A mango is a tropical fruit with sweet flesh surrounding a large flat stone.",
+    "excluded_reasons": [],
+    "familiarity": "Very familiar.",
+    "generation_rank": 10,
+    "id": "c08-10",
+    "name": "mango",
+    "pos": "noun"
+  },
+  {
+    "aliases": [
+      "spud",
+      "tater"
+    ],
+    "ambiguity": "Low; usually refers to the edible tuber.",
+    "audit": {
+      "id": "c09-01",
+      "missing_aliases": [
+        "tater"
+      ],
+      "reason": "Potato is a very familiar noun, and the definition is clear and accurate for the common edible tuber. “Spud” is a valid alternate name; X is null, so pairwise checks do not apply.",
+      "verdict": "pass"
+    },
+    "category": "野菜",
+    "clarity": "Very clear; a familiar, specific vegetable.",
+    "concreteness": "High; a tangible food.",
+    "definition": "A potato is a starchy underground tuber commonly eaten as a vegetable.",
+    "excluded_reasons": [],
+    "familiarity": "Very high; a widely eaten staple.",
+    "generation_rank": 1,
+    "id": "c09-01",
+    "name": "potato",
+    "pos": "noun"
+  },
+  {
+    "aliases": [],
+    "ambiguity": "Moderate; botanically a fruit but commonly treated as a vegetable.",
+    "audit": {
+      "id": "c09-02",
+      "missing_aliases": [],
+      "reason": "Tomato is a very familiar noun. The definition clearly captures its botanical status and common culinary use; the usual color and texture description is suitable. X is null, so pairwise checks do not apply.",
+      "verdict": "pass"
+    },
+    "category": "野菜",
+    "clarity": "Clear; the everyday food meaning is familiar.",
+    "concreteness": "High; a tangible food.",
+    "definition": "A tomato is a soft, usually red fruit commonly eaten as a vegetable.",
+    "excluded_reasons": [],
+    "familiarity": "Very high; common in many cuisines.",
+    "generation_rank": 2,
+    "id": "c09-02",
+    "name": "tomato",
+    "pos": "noun"
+  },
+  {
+    "aliases": [],
+    "ambiguity": "Low; usually refers to the edible root.",
+    "audit": {
+      "id": "c09-03",
+      "missing_aliases": [],
+      "reason": "Carrot is a very familiar noun, and the definition is clear and accurate as a description of the common carrot. Its color and shape are typical rather than universal, but do not make the definition misleading. X is null, so pairwise checks do not apply.",
+      "verdict": "pass"
+    },
+    "category": "野菜",
+    "clarity": "Very clear; a familiar, specific vegetable.",
+    "concreteness": "High; a tangible food.",
+    "definition": "A carrot is a long, orange edible root.",
+    "excluded_reasons": [],
+    "familiarity": "Very high; widely eaten and recognized.",
+    "generation_rank": 3,
+    "id": "c09-03",
+    "name": "carrot",
+    "pos": "noun"
+  },
+  {
+    "aliases": [],
+    "ambiguity": "Low; usually refers to the edible bulb.",
+    "audit": {
+      "id": "c09-04",
+      "missing_aliases": [],
+      "reason": "Onion is a very familiar noun, and the definition clearly and accurately describes the common bulb vegetable. X is null, so pairwise checks do not apply.",
+      "verdict": "pass"
+    },
+    "category": "野菜",
+    "clarity": "Very clear; a familiar, specific vegetable.",
+    "concreteness": "High; a tangible food.",
+    "definition": "An onion is a round bulb vegetable with layers and a strong flavor.",
+    "excluded_reasons": [],
+    "familiarity": "Very high; a common cooking ingredient.",
+    "generation_rank": 4,
+    "id": "c09-04",
+    "name": "onion",
+    "pos": "noun"
+  },
+  {
+    "aliases": [],
+    "ambiguity": "Low; usually refers to the leafy vegetable.",
+    "audit": {
+      "id": "c09-05",
+      "missing_aliases": [],
+      "reason": "Lettuce is a familiar noun, and the definition clearly and accurately describes its common leafy food use. X is null, so pairwise checks do not apply.",
+      "verdict": "pass"
+    },
+    "category": "野菜",
+    "clarity": "Very clear; a familiar, specific vegetable.",
+    "concreteness": "High; a tangible food.",
+    "definition": "Lettuce is a leafy vegetable commonly eaten raw in salads.",
+    "excluded_reasons": [],
+    "familiarity": "High; common in salads and sandwiches.",
+    "generation_rank": 5,
+    "id": "c09-05",
+    "name": "lettuce",
+    "pos": "noun"
+  },
+  {
+    "aliases": [
+      "cuke"
+    ],
+    "ambiguity": "Low; usually refers to the edible fruit used as a vegetable.",
+    "audit": {
+      "id": "c09-06",
+      "missing_aliases": [
+        "cuke"
+      ],
+      "reason": "Cucumber is a familiar noun, and the definition clearly describes the common edible cucumber. The length and color are typical rather than universal. X is null, so pairwise checks do not apply.",
+      "verdict": "pass"
+    },
+    "category": "野菜",
+    "clarity": "Clear; a familiar, specific vegetable.",
+    "concreteness": "High; a tangible food.",
+    "definition": "A cucumber is a long, green vegetable with crisp flesh and edible seeds.",
+    "excluded_reasons": [],
+    "familiarity": "High; widely eaten fresh or pickled.",
+    "generation_rank": 6,
+    "id": "c09-06",
+    "name": "cucumber",
+    "pos": "noun"
+  },
+  {
+    "aliases": [],
+    "ambiguity": "Low; usually refers to the familiar green vegetable.",
+    "audit": {
+      "id": "c09-07",
+      "missing_aliases": [],
+      "reason": "Broccoli is a familiar noun, and the definition accurately describes its edible flower buds and stems. X is null, so pairwise checks do not apply.",
+      "verdict": "pass"
+    },
+    "category": "野菜",
+    "clarity": "Clear; a familiar, specific vegetable.",
+    "concreteness": "High; a tangible food.",
+    "definition": "Broccoli is a green vegetable with thick stems and clusters of edible flower buds.",
+    "excluded_reasons": [],
+    "familiarity": "High; common in meals and shops.",
+    "generation_rank": 7,
+    "id": "c09-07",
+    "name": "broccoli",
+    "pos": "noun"
+  },
+  {
+    "aliases": [],
+    "ambiguity": "Low; usually refers to the edible leafy plant.",
+    "audit": {
+      "id": "c09-08",
+      "missing_aliases": [],
+      "reason": "Spinach is a familiar noun, and the definition is clear and accurate for the common leafy vegetable. X is null, so pairwise checks do not apply.",
+      "verdict": "pass"
+    },
+    "category": "野菜",
+    "clarity": "Clear; a familiar, specific vegetable.",
+    "concreteness": "High; a tangible food.",
+    "definition": "Spinach is a leafy green vegetable commonly eaten cooked or raw.",
+    "excluded_reasons": [],
+    "familiarity": "High; widely known and eaten.",
+    "generation_rank": 8,
+    "id": "c09-08",
+    "name": "spinach",
+    "pos": "noun"
+  },
+  {
+    "aliases": [],
+    "ambiguity": "Low; usually refers to the leafy head vegetable.",
+    "audit": {
+      "id": "c09-09",
+      "missing_aliases": [],
+      "reason": "Cabbage is a familiar noun, and the definition clearly and accurately describes the common head-forming vegetable. X is null, so pairwise checks do not apply.",
+      "verdict": "pass"
+    },
+    "category": "野菜",
+    "clarity": "Clear; a familiar, specific vegetable.",
+    "concreteness": "High; a tangible food.",
+    "definition": "A cabbage is a vegetable with a dense, rounded head of leaves.",
+    "excluded_reasons": [],
+    "familiarity": "High; common in many cuisines.",
+    "generation_rank": 9,
+    "id": "c09-09",
+    "name": "cabbage",
+    "pos": "noun"
+  },
+  {
+    "aliases": [
+      "garden pea",
+      "green pea"
+    ],
+    "ambiguity": "Low; usually refers to the edible seed.",
+    "audit": {
+      "id": "c09-10",
+      "missing_aliases": [],
+      "reason": "Pea is a familiar noun, and the definition accurately describes the edible seed; the listed names are suitable for the common garden pea sense. X is null, so pairwise checks do not apply.",
+      "verdict": "pass"
+    },
+    "category": "野菜",
+    "clarity": "Clear; a familiar, specific vegetable.",
+    "concreteness": "High; a tangible food.",
+    "definition": "A pea is a small, round edible seed that grows in a pod.",
+    "excluded_reasons": [],
+    "familiarity": "High; a common vegetable and side dish.",
+    "generation_rank": 10,
+    "id": "c09-10",
+    "name": "pea",
+    "pos": "noun"
+  },
+  {
+    "aliases": [],
+    "ambiguity": "Low; usually refers to an upper-body garment.",
+    "audit": {
+      "id": "c10-01",
+      "missing_aliases": [],
+      "reason": "A familiar noun with a clear, broadly accurate definition. “Usually” appropriately allows for sleeveless shirts.",
+      "verdict": "pass"
+    },
+    "category": "衣類",
+    "clarity": "Clear and easy to recognize.",
+    "concreteness": "High; a tangible garment.",
+    "definition": "A garment that covers the upper body and usually has sleeves.",
+    "excluded_reasons": [],
+    "familiarity": "Very familiar.",
+    "generation_rank": 1,
+    "id": "c10-01",
+    "name": "shirt",
+    "pos": "noun"
+  },
+  {
+    "aliases": [
+      "trousers"
+    ],
+    "ambiguity": "Low; the garment is called trousers in some varieties of English.",
+    "audit": {
+      "id": "c10-02",
+      "missing_aliases": [],
+      "reason": "The definition clearly describes trousers, but “pants” can mean underwear in British English, so the name has a significant regional ambiguity not captured by the listed ambiguity note.",
+      "verdict": "uncertain"
+    },
+    "category": "衣類",
+    "clarity": "Clear and easy to recognize.",
+    "concreteness": "High; a tangible garment.",
+    "definition": "A garment that covers the body from the waist to the ankles and has separate legs.",
+    "excluded_reasons": [
+      "concept_audit_uncertain"
+    ],
+    "familiarity": "Very familiar.",
+    "generation_rank": 2,
+    "id": "c10-02",
+    "name": "pants",
+    "pos": "noun"
+  },
+  {
+    "aliases": [],
+    "ambiguity": "Low; usually refers to everyday foot coverings.",
+    "audit": {
+      "id": "c10-03",
+      "missing_aliases": [],
+      "reason": "A very familiar plural noun with a clear, accurate definition of ordinary shoes.",
+      "verdict": "pass"
+    },
+    "category": "衣類",
+    "clarity": "Clear and easy to recognize.",
+    "concreteness": "High; tangible items.",
+    "definition": "Items of footwear worn to protect the feet.",
+    "excluded_reasons": [],
+    "familiarity": "Very familiar.",
+    "generation_rank": 3,
+    "id": "c10-03",
+    "name": "shoes",
+    "pos": "noun"
+  },
+  {
+    "aliases": [
+      "frock"
+    ],
+    "ambiguity": "Low; the clothing sense is readily understood.",
+    "audit": {
+      "id": "c10-04",
+      "missing_aliases": [
+        "frock"
+      ],
+      "reason": "A familiar noun with a clear definition; dresses vary in length, and the wording allows for that variation.",
+      "verdict": "pass"
+    },
+    "category": "衣類",
+    "clarity": "Clear and easy to recognize.",
+    "concreteness": "High; a tangible garment.",
+    "definition": "A one-piece garment that covers the torso and extends over the legs.",
+    "excluded_reasons": [],
+    "familiarity": "Very familiar.",
+    "generation_rank": 4,
+    "id": "c10-04",
+    "name": "dress",
+    "pos": "noun"
+  },
+  {
+    "aliases": [
+      "overcoat"
+    ],
+    "ambiguity": "Low; usually refers to an outer garment.",
+    "audit": {
+      "id": "c10-05",
+      "missing_aliases": [],
+      "reason": "A familiar noun with a clear, accurate definition. “Overcoat” is a related term, though it usually refers to a particular kind of coat rather than being fully interchangeable with “coat.”",
+      "verdict": "pass"
+    },
+    "category": "衣類",
+    "clarity": "Clear and easy to recognize.",
+    "concreteness": "High; a tangible garment.",
+    "definition": "A warm outer garment worn over other clothes.",
+    "excluded_reasons": [],
+    "familiarity": "Very familiar.",
+    "generation_rank": 5,
+    "id": "c10-05",
+    "name": "coat",
+    "pos": "noun"
+  },
+  {
+    "aliases": [],
+    "ambiguity": "Low; usually refers to a short outer garment.",
+    "audit": {
+      "id": "c10-06",
+      "missing_aliases": [],
+      "reason": "A familiar noun with a clear, broadly accurate definition of a common type of outer garment.",
+      "verdict": "pass"
+    },
+    "category": "衣類",
+    "clarity": "Clear and easy to recognize.",
+    "concreteness": "High; a tangible garment.",
+    "definition": "A short outer garment that covers the upper body and usually fastens at the front.",
+    "excluded_reasons": [],
+    "familiarity": "Very familiar.",
+    "generation_rank": 6,
+    "id": "c10-06",
+    "name": "jacket",
+    "pos": "noun"
+  },
+  {
+    "aliases": [],
+    "ambiguity": "Low; the clothing sense is clear.",
+    "audit": {
+      "id": "c10-07",
+      "missing_aliases": [],
+      "reason": "A familiar plural noun with a clear definition that accurately describes ordinary socks.",
+      "verdict": "pass"
+    },
+    "category": "衣類",
+    "clarity": "Clear and easy to recognize.",
+    "concreteness": "High; tangible garments.",
+    "definition": "Soft garments worn on the feet inside shoes.",
+    "excluded_reasons": [],
+    "familiarity": "Very familiar.",
+    "generation_rank": 7,
+    "id": "c10-07",
+    "name": "socks",
+    "pos": "noun"
+  },
+  {
+    "aliases": [],
+    "ambiguity": "Low; usually refers to headwear.",
+    "audit": {
+      "id": "c10-08",
+      "missing_aliases": [],
+      "reason": "A very familiar noun with a clear, broadly accurate definition, though the wording is general enough to encompass many kinds of headwear.",
+      "verdict": "pass"
+    },
+    "category": "衣類",
+    "clarity": "Clear and easy to recognize.",
+    "concreteness": "High; a tangible item.",
+    "definition": "A covering worn on the head.",
+    "excluded_reasons": [],
+    "familiarity": "Very familiar.",
+    "generation_rank": 8,
+    "id": "c10-08",
+    "name": "hat",
+    "pos": "noun"
+  },
+  {
+    "aliases": [],
+    "ambiguity": "Low; the clothing sense is readily understood.",
+    "audit": {
+      "id": "c10-09",
+      "missing_aliases": [],
+      "reason": "A familiar noun with a clear, broadly accurate definition of a skirt.",
+      "verdict": "pass"
+    },
+    "category": "衣類",
+    "clarity": "Clear and easy to recognize.",
+    "concreteness": "High; a tangible garment.",
+    "definition": "A garment that hangs from the waist and covers some or all of the legs.",
+    "excluded_reasons": [],
+    "familiarity": "Familiar.",
+    "generation_rank": 9,
+    "id": "c10-09",
+    "name": "skirt",
+    "pos": "noun"
+  },
+  {
+    "aliases": [
+      "jumper",
+      "pullover"
+    ],
+    "ambiguity": "Low; called a jumper in some varieties of English.",
+    "audit": {
+      "id": "c10-10",
+      "missing_aliases": [
+        "pullover"
+      ],
+      "reason": "A familiar noun with a clear, accurate definition. “Pullover” is a common alternate name; “jumper” is already listed, with its regional ambiguity noted.",
+      "verdict": "pass"
+    },
+    "category": "衣類",
+    "clarity": "Clear and easy to recognize.",
+    "concreteness": "High; a tangible garment.",
+    "definition": "A knitted garment worn on the upper body for warmth.",
+    "excluded_reasons": [],
+    "familiarity": "Familiar.",
+    "generation_rank": 10,
+    "id": "c10-10",
+    "name": "sweater",
+    "pos": "noun"
+  },
+  {
+    "aliases": [],
+    "ambiguity": "Low; usually refers to a familiar eating or cooking utensil.",
+    "audit": {
+      "id": "c11-01",
+      "missing_aliases": [],
+      "reason": "The definition is clear and accurate for the familiar eating and cooking utensil; the name is a noun.",
+      "verdict": "pass"
+    },
+    "category": "調理器具",
+    "clarity": "Very clear; the shape and uses are easy to recognize.",
+    "concreteness": "High; a tangible handheld object.",
+    "definition": "A spoon is a utensil with a small bowl-shaped end used for eating, stirring, or serving food.",
+    "excluded_reasons": [],
+    "familiarity": "Very high; commonly used at meals.",
+    "generation_rank": 1,
+    "id": "c11-01",
+    "name": "spoon",
+    "pos": "noun"
+  },
+  {
+    "aliases": [
+      "kitchen knife"
+    ],
+    "ambiguity": "Low in a cooking context; the blade distinguishes it from other utensils.",
+    "audit": {
+      "id": "c11-02",
+      "missing_aliases": [],
+      "reason": "The definition is clear and accurate in the kitchen context, and “kitchen knife” is an appropriate alternate name; the name is a noun.",
+      "verdict": "pass"
+    },
+    "category": "調理器具",
+    "clarity": "Very clear; its main purpose is easy to understand.",
+    "concreteness": "High; a tangible handheld object.",
+    "definition": "A knife is a utensil with a sharp blade used for cutting food.",
+    "excluded_reasons": [],
+    "familiarity": "Very high; commonly used in food preparation.",
+    "generation_rank": 2,
+    "id": "c11-02",
+    "name": "knife",
+    "pos": "noun"
+  },
+  {
+    "aliases": [],
+    "ambiguity": "Low; the pronged shape makes the utensil easy to identify.",
+    "audit": {
+      "id": "c11-03",
+      "missing_aliases": [],
+      "reason": "The definition is clear and accurate for the familiar utensil; the name is a noun.",
+      "verdict": "pass"
+    },
+    "category": "調理器具",
+    "clarity": "Very clear; its shape and uses are familiar.",
+    "concreteness": "High; a tangible handheld object.",
+    "definition": "A fork is a utensil with pronged ends used for holding, lifting, or serving food.",
+    "excluded_reasons": [],
+    "familiarity": "Very high; commonly used at meals.",
+    "generation_rank": 3,
+    "id": "c11-03",
+    "name": "fork",
+    "pos": "noun"
+  },
+  {
+    "aliases": [
+      "fry pan",
+      "frypan",
+      "skillet"
+    ],
+    "ambiguity": "Low; the name points to a specific type of cooking pan.",
+    "audit": {
+      "id": "c11-04",
+      "missing_aliases": [
+        "frypan",
+        "fry pan"
+      ],
+      "reason": "The definition accurately describes a frying pan, and “skillet” is an appropriate alternate name; the name is a noun.",
+      "verdict": "pass"
+    },
+    "category": "調理器具",
+    "clarity": "High; its shape and purpose are readily understood.",
+    "concreteness": "High; a tangible piece of cookware.",
+    "definition": "A frying pan is a shallow, flat-bottomed pan used for frying or sautéing food.",
+    "excluded_reasons": [],
+    "familiarity": "High; a common item in home kitchens.",
+    "generation_rank": 4,
+    "id": "c11-04",
+    "name": "frying pan",
+    "pos": "noun"
+  },
+  {
+    "aliases": [],
+    "ambiguity": "Low; it refers to a specific handled cooking vessel.",
+    "audit": {
+      "id": "c11-05",
+      "missing_aliases": [],
+      "reason": "The definition clearly and accurately describes a saucepan; the name is a noun.",
+      "verdict": "pass"
+    },
+    "category": "調理器具",
+    "clarity": "High; its form and typical uses are clear.",
+    "concreteness": "High; a tangible piece of cookware.",
+    "definition": "A saucepan is a deep cooking pan with a long handle, used for heating liquids or cooking food.",
+    "excluded_reasons": [],
+    "familiarity": "High; commonly found in home kitchens.",
+    "generation_rank": 5,
+    "id": "c11-05",
+    "name": "saucepan",
+    "pos": "noun"
+  },
+  {
+    "aliases": [
+      "flipper",
+      "turner"
+    ],
+    "ambiguity": "Medium; the word can also refer to a flexible scraping utensil.",
+    "audit": {
+      "id": "c11-06",
+      "missing_aliases": [
+        "flipper"
+      ],
+      "reason": "The definition is clear and accurate for a cooking spatula, and “turner” is an appropriate alternate name; the name is a noun.",
+      "verdict": "pass"
+    },
+    "category": "調理器具",
+    "clarity": "High; its basic shape and cooking role are easy to picture.",
+    "concreteness": "High; a tangible handheld object.",
+    "definition": "A spatula is a broad, flat utensil used to lift, turn, or spread food.",
+    "excluded_reasons": [],
+    "familiarity": "High; commonly used in cooking.",
+    "generation_rank": 6,
+    "id": "c11-06",
+    "name": "spatula",
+    "pos": "noun"
+  },
+  {
+    "aliases": [
+      "chopping board"
+    ],
+    "ambiguity": "Low; it refers to a specific food-preparation surface.",
+    "audit": {
+      "id": "c11-07",
+      "missing_aliases": [],
+      "reason": "The definition is clear and accurate, and “chopping board” is an appropriate alternate name; the name is a noun.",
+      "verdict": "pass"
+    },
+    "category": "調理器具",
+    "clarity": "Very clear; its purpose is straightforward.",
+    "concreteness": "High; a tangible kitchen item.",
+    "definition": "A cutting board is a flat surface used for chopping or slicing food.",
+    "excluded_reasons": [],
+    "familiarity": "High; commonly used when preparing food.",
+    "generation_rank": 7,
+    "id": "c11-07",
+    "name": "cutting board",
+    "pos": "noun"
+  },
+  {
+    "aliases": [
+      "wire whisk"
+    ],
+    "ambiguity": "Low; the wire loops distinguish it from other mixing utensils.",
+    "audit": {
+      "id": "c11-08",
+      "missing_aliases": [
+        "wire whisk"
+      ],
+      "reason": "The definition accurately describes a whisk; the name is a noun.",
+      "verdict": "pass"
+    },
+    "category": "調理器具",
+    "clarity": "High; its appearance and use are easy to understand.",
+    "concreteness": "High; a tangible handheld object.",
+    "definition": "A whisk is a utensil of looped wires used for beating or mixing ingredients.",
+    "excluded_reasons": [],
+    "familiarity": "Moderately high; common in many kitchens.",
+    "generation_rank": 8,
+    "id": "c11-08",
+    "name": "whisk",
+    "pos": "noun"
+  },
+  {
+    "aliases": [
+      "soup ladle"
+    ],
+    "ambiguity": "Low; its deep bowl and long handle make it distinctive.",
+    "audit": {
+      "id": "c11-09",
+      "missing_aliases": [],
+      "reason": "The definition clearly and accurately describes a ladle; “soup ladle” is an appropriate alternate name, and the name is a noun.",
+      "verdict": "pass"
+    },
+    "category": "調理器具",
+    "clarity": "High; its shape and purpose are clear.",
+    "concreteness": "High; a tangible handheld object.",
+    "definition": "A ladle is a large spoon with a deep bowl and long handle, used for serving liquids.",
+    "excluded_reasons": [],
+    "familiarity": "Moderately high; commonly used for serving soup or sauce.",
+    "generation_rank": 9,
+    "id": "c11-09",
+    "name": "ladle",
+    "pos": "noun"
+  },
+  {
+    "aliases": [
+      "cooking tongs",
+      "kitchen tongs"
+    ],
+    "ambiguity": "Low in a cooking context; the gripping shape identifies the utensil.",
+    "audit": {
+      "id": "c11-10",
+      "missing_aliases": [
+        "cooking tongs"
+      ],
+      "reason": "The definition clearly and accurately describes tongs; the plural noun is correctly reflected by “are.” X is null, so pairwise comparisons do not apply.",
+      "verdict": "pass"
+    },
+    "category": "調理器具",
+    "clarity": "High; their shape and function are easy to picture.",
+    "concreteness": "High; a tangible handheld object.",
+    "definition": "Tongs are a utensil with two arms joined at one end, used for gripping and lifting food.",
+    "excluded_reasons": [],
+    "familiarity": "Moderately high; commonly used for handling hot food.",
+    "generation_rank": 10,
+    "id": "c11-10",
+    "name": "tongs",
+    "pos": "noun"
+  },
+  {
+    "aliases": [
+      "lead pencil"
+    ],
+    "ambiguity": "Low; usually means a writing instrument.",
+    "audit": {
+      "id": "c12-01",
+      "missing_aliases": [
+        "lead pencil"
+      ],
+      "reason": "A familiar noun, clearly and accurately defined for the common wood-cased pencil; mechanical pencils are a related form rather than an obvious alias.",
+      "verdict": "pass"
+    },
+    "category": "文房具",
+    "clarity": "Very clear and easy to recognize.",
+    "concreteness": "High; a familiar physical object.",
+    "definition": "A pencil is a writing instrument with a thin stick of graphite inside a wooden or plastic case.",
+    "excluded_reasons": [],
+    "familiarity": "Very high; widely used at school and work.",
+    "generation_rank": 1,
+    "id": "c12-01",
+    "name": "pencil",
+    "pos": "noun"
+  },
+  {
+    "aliases": [],
+    "ambiguity": "Low; the stationery meaning is clear.",
+    "audit": {
+      "id": "c12-02",
+      "missing_aliases": [],
+      "reason": "A familiar noun with a clear, accurate general definition. No major ambiguity in the stated writing-instrument sense.",
+      "verdict": "pass"
+    },
+    "category": "文房具",
+    "clarity": "Very clear and easy to recognize.",
+    "concreteness": "High; a familiar physical object.",
+    "definition": "A pen is a writing instrument that uses ink to make marks.",
+    "excluded_reasons": [],
+    "familiarity": "Very high; widely used in everyday life.",
+    "generation_rank": 2,
+    "id": "c12-02",
+    "name": "pen",
+    "pos": "noun"
+  },
+  {
+    "aliases": [],
+    "ambiguity": "Low in a stationery context.",
+    "audit": {
+      "id": "c12-03",
+      "missing_aliases": [],
+      "reason": "A familiar noun with a clear, broadly accurate definition. The stationery context resolves the word's other uses.",
+      "verdict": "pass"
+    },
+    "category": "文房具",
+    "clarity": "Very clear, though it names a material rather than a tool.",
+    "concreteness": "High; a familiar physical material.",
+    "definition": "Paper is a thin material used for writing, printing, or drawing.",
+    "excluded_reasons": [],
+    "familiarity": "Very high; encountered every day.",
+    "generation_rank": 3,
+    "id": "c12-03",
+    "name": "paper",
+    "pos": "noun"
+  },
+  {
+    "aliases": [
+      "notepad"
+    ],
+    "ambiguity": "Low; usually means a book of blank or lined pages.",
+    "audit": {
+      "id": "c12-04",
+      "missing_aliases": [],
+      "reason": "A familiar noun with a clear and accurate definition. “Notepad” is a related alternative, though it can refer more specifically to a pad of pages.",
+      "verdict": "pass"
+    },
+    "category": "文房具",
+    "clarity": "Very clear and easy to recognize.",
+    "concreteness": "High; a familiar physical object.",
+    "definition": "A notebook is a set of pages bound together for writing notes.",
+    "excluded_reasons": [],
+    "familiarity": "Very high; commonly used for school and work.",
+    "generation_rank": 4,
+    "id": "c12-04",
+    "name": "notebook",
+    "pos": "noun"
+  },
+  {
+    "aliases": [
+      "rubber"
+    ],
+    "ambiguity": "Low; the stationery meaning is clear.",
+    "audit": {
+      "id": "c12-05",
+      "missing_aliases": [],
+      "reason": "A familiar noun with a clear, accurate definition. “Rubber” is a standard British English name in this context.",
+      "verdict": "pass"
+    },
+    "category": "文房具",
+    "clarity": "Very clear and easy to recognize.",
+    "concreteness": "High; a small, tangible object.",
+    "definition": "An eraser is an object used to remove pencil marks from paper.",
+    "excluded_reasons": [],
+    "familiarity": "Very high; commonly used with pencils.",
+    "generation_rank": 5,
+    "id": "c12-05",
+    "name": "eraser",
+    "pos": "noun"
+  },
+  {
+    "aliases": [
+      "straightedge"
+    ],
+    "ambiguity": "Moderate; it can also mean a person who governs.",
+    "audit": {
+      "id": "c12-06",
+      "missing_aliases": [],
+      "reason": "A familiar noun with a clear and accurate definition for the measuring tool. The alternate sense meaning a person who governs is acknowledged and does not obscure the definition.",
+      "verdict": "pass"
+    },
+    "category": "文房具",
+    "clarity": "Clear when understood as a stationery item.",
+    "concreteness": "High; a familiar physical tool.",
+    "definition": "A ruler is a straight strip marked with units for measuring or drawing lines.",
+    "excluded_reasons": [],
+    "familiarity": "High; commonly used in school and crafts.",
+    "generation_rank": 6,
+    "id": "c12-06",
+    "name": "ruler",
+    "pos": "noun"
+  },
+  {
+    "aliases": [],
+    "ambiguity": "Low; the stationery meaning is straightforward.",
+    "audit": {
+      "id": "c12-07",
+      "missing_aliases": [],
+      "reason": "“Scissors” is correctly identified as a plural noun, and the definition is clear and accurate.",
+      "verdict": "pass"
+    },
+    "category": "文房具",
+    "clarity": "Very clear and easy to recognize.",
+    "concreteness": "High; a familiar physical tool.",
+    "definition": "Scissors are a cutting tool with two blades joined at a pivot.",
+    "excluded_reasons": [],
+    "familiarity": "High; commonly used at home and school.",
+    "generation_rank": 7,
+    "id": "c12-07",
+    "name": "scissors",
+    "pos": "plural noun"
+  },
+  {
+    "aliases": [
+      "adhesive"
+    ],
+    "ambiguity": "Low; the stationery use is familiar.",
+    "audit": {
+      "id": "c12-08",
+      "missing_aliases": [],
+      "reason": "A familiar noun with a clear, accurate definition. “Adhesive” is broader than glue but is a recognizable alternative in this context.",
+      "verdict": "pass"
+    },
+    "category": "文房具",
+    "clarity": "Clear and easy to understand.",
+    "concreteness": "High; a tangible substance, often in a container.",
+    "definition": "Glue is a sticky substance used to join materials together.",
+    "excluded_reasons": [],
+    "familiarity": "High; commonly used for crafts and schoolwork.",
+    "generation_rank": 8,
+    "id": "c12-08",
+    "name": "glue",
+    "pos": "noun"
+  },
+  {
+    "aliases": [
+      "felt-tip pen",
+      "marker pen"
+    ],
+    "ambiguity": "Moderate; it can also refer to a sign or indicator.",
+    "audit": {
+      "id": "c12-09",
+      "missing_aliases": [
+        "marker pen"
+      ],
+      "reason": "The definition is clear but too narrow: markers can have fine tips and need not make thick lines. “Marker pen” is also an obvious alternate name not listed.",
+      "verdict": "fail"
+    },
+    "category": "文房具",
+    "clarity": "Clear in a stationery context.",
+    "concreteness": "High; a familiar physical writing tool.",
+    "definition": "A marker is a pen with a broad tip that makes thick, colored lines.",
+    "excluded_reasons": [
+      "concept_audit_fail"
+    ],
+    "familiarity": "High; commonly used for writing and drawing.",
+    "generation_rank": 9,
+    "id": "c12-09",
+    "name": "marker",
+    "pos": "noun"
+  },
+  {
+    "aliases": [
+      "sharpener"
+    ],
+    "ambiguity": "Low; usually means a tool for sharpening pencils.",
+    "audit": {
+      "id": "c12-10",
+      "missing_aliases": [],
+      "reason": "A familiar noun with a clear and accurate definition. “Sharpener” is a common shortened name in context.",
+      "verdict": "pass"
+    },
+    "category": "文房具",
+    "clarity": "Very clear and easy to understand.",
+    "concreteness": "High; a small, tangible tool.",
+    "definition": "A pencil sharpener is a tool that sharpens the point of a pencil.",
+    "excluded_reasons": [],
+    "familiarity": "High; commonly found with school supplies.",
+    "generation_rank": 10,
+    "id": "c12-10",
+    "name": "pencil sharpener",
+    "pos": "noun"
+  },
+  {
+    "aliases": [],
+    "ambiguity": "Low; clearly a residential building.",
+    "audit": {
+      "id": "c13-01",
+      "missing_aliases": [],
+      "reason": "A familiar, clear noun definition for a residential building. It is broad but accurate.",
+      "verdict": "pass"
+    },
+    "category": "建築物",
+    "clarity": "Very clear.",
+    "concreteness": "High; a physical structure.",
+    "definition": "A building where people live.",
+    "excluded_reasons": [],
+    "familiarity": "Very familiar.",
+    "generation_rank": 1,
+    "id": "c13-01",
+    "name": "house",
+    "pos": "noun"
+  },
+  {
+    "aliases": [],
+    "ambiguity": "Low; clearly an educational building.",
+    "audit": {
+      "id": "c13-02",
+      "missing_aliases": [],
+      "reason": "A familiar, clear noun definition for a school building.",
+      "verdict": "pass"
+    },
+    "category": "建築物",
+    "clarity": "Very clear.",
+    "concreteness": "High; a physical structure.",
+    "definition": "A building where students are taught.",
+    "excluded_reasons": [],
+    "familiarity": "Very familiar.",
+    "generation_rank": 2,
+    "id": "c13-02",
+    "name": "school",
+    "pos": "noun"
+  },
+  {
+    "aliases": [],
+    "ambiguity": "Low; clearly a medical building.",
+    "audit": {
+      "id": "c13-03",
+      "missing_aliases": [],
+      "reason": "A familiar, clear noun definition that accurately describes a hospital.",
+      "verdict": "pass"
+    },
+    "category": "建築物",
+    "clarity": "Very clear.",
+    "concreteness": "High; a physical structure.",
+    "definition": "A building where sick or injured people receive medical care.",
+    "excluded_reasons": [],
+    "familiarity": "Very familiar.",
+    "generation_rank": 3,
+    "id": "c13-03",
+    "name": "hospital",
+    "pos": "noun"
+  },
+  {
+    "aliases": [
+      "apartment block",
+      "apartment house",
+      "block of flats"
+    ],
+    "ambiguity": "Low; clearly a residential building.",
+    "audit": {
+      "id": "c13-04",
+      "missing_aliases": [
+        "apartment house"
+      ],
+      "reason": "A clear, accurate noun definition. The listed aliases are appropriate.",
+      "verdict": "pass"
+    },
+    "category": "建築物",
+    "clarity": "Clear.",
+    "concreteness": "High; a physical structure.",
+    "definition": "A building containing separate homes for many households.",
+    "excluded_reasons": [],
+    "familiarity": "Very familiar.",
+    "generation_rank": 4,
+    "id": "c13-04",
+    "name": "apartment building",
+    "pos": "noun"
+  },
+  {
+    "aliases": [],
+    "ambiguity": "Low; clearly a lodging building.",
+    "audit": {
+      "id": "c13-05",
+      "missing_aliases": [],
+      "reason": "A familiar, clear noun definition for a hotel.",
+      "verdict": "pass"
+    },
+    "category": "建築物",
+    "clarity": "Very clear.",
+    "concreteness": "High; a physical structure.",
+    "definition": "A building where guests pay to stay for a short time.",
+    "excluded_reasons": [],
+    "familiarity": "Very familiar.",
+    "generation_rank": 5,
+    "id": "c13-05",
+    "name": "hotel",
+    "pos": "noun"
+  },
+  {
+    "aliases": [],
+    "ambiguity": "Moderate; it can also mean a religious group.",
+    "audit": {
+      "id": "c13-06",
+      "missing_aliases": [],
+      "reason": "A familiar and accurate definition of the Christian place-of-worship sense; the stated ambiguity is appropriately noted.",
+      "verdict": "pass"
+    },
+    "category": "建築物",
+    "clarity": "Clear in this sense.",
+    "concreteness": "High; a physical structure.",
+    "definition": "A building where Christians gather for worship.",
+    "excluded_reasons": [],
+    "familiarity": "Very familiar.",
+    "generation_rank": 6,
+    "id": "c13-06",
+    "name": "church",
+    "pos": "noun"
+  },
+  {
+    "aliases": [
+      "office block"
+    ],
+    "ambiguity": "Low; clearly a workplace building.",
+    "audit": {
+      "id": "c13-07",
+      "missing_aliases": [],
+      "reason": "A clear, accurate noun definition for an office building. The listed alias is appropriate.",
+      "verdict": "pass"
+    },
+    "category": "建築物",
+    "clarity": "Clear.",
+    "concreteness": "High; a physical structure.",
+    "definition": "A building containing workplaces for businesses or organizations.",
+    "excluded_reasons": [],
+    "familiarity": "Familiar.",
+    "generation_rank": 7,
+    "id": "c13-07",
+    "name": "office building",
+    "pos": "noun"
+  },
+  {
+    "aliases": [],
+    "ambiguity": "Moderate; it can also mean a collection of books.",
+    "audit": {
+      "id": "c13-08",
+      "missing_aliases": [],
+      "reason": "The definition restricts a library to resources kept for public use, excluding libraries serving private, academic, or other limited user groups. The noun is familiar and the intended building sense is clear.",
+      "verdict": "fail"
+    },
+    "category": "建築物",
+    "clarity": "Clear in this sense.",
+    "concreteness": "High; a physical structure.",
+    "definition": "A building where books and other resources are kept for public use.",
+    "excluded_reasons": [
+      "concept_audit_fail"
+    ],
+    "familiarity": "Very familiar.",
+    "generation_rank": 8,
+    "id": "c13-08",
+    "name": "library",
+    "pos": "noun"
+  },
+  {
+    "aliases": [
+      "shop"
+    ],
+    "ambiguity": "Moderate; it can also mean a business or supply of goods.",
+    "audit": {
+      "id": "c13-09",
+      "missing_aliases": [],
+      "reason": "A familiar, clear definition of the retail-building sense of the noun. The listed alias is appropriate.",
+      "verdict": "pass"
+    },
+    "category": "建築物",
+    "clarity": "Clear in this sense.",
+    "concreteness": "High; a physical structure.",
+    "definition": "A building where goods are sold to customers.",
+    "excluded_reasons": [],
+    "familiarity": "Very familiar.",
+    "generation_rank": 9,
+    "id": "c13-09",
+    "name": "store",
+    "pos": "noun"
+  },
+  {
+    "aliases": [
+      "manufacturing plant"
+    ],
+    "ambiguity": "Low; clearly an industrial building.",
+    "audit": {
+      "id": "c13-10",
+      "missing_aliases": [],
+      "reason": "A clear, familiar definition of the common industrial-building sense of the noun. The listed alias is appropriate.",
+      "verdict": "pass"
+    },
+    "category": "建築物",
+    "clarity": "Clear.",
+    "concreteness": "High; a physical structure.",
+    "definition": "A building where goods are made using machines.",
+    "excluded_reasons": [],
+    "familiarity": "Familiar.",
+    "generation_rank": 10,
+    "id": "c13-10",
+    "name": "factory",
+    "pos": "noun"
+  },
+  {
+    "aliases": [],
+    "ambiguity": "Low: usually refers to a striking tool.",
+    "audit": {
+      "id": "c14-01",
+      "missing_aliases": [],
+      "reason": "Hammer is a familiar noun, and the definition accurately describes its general form and use. No major ambiguity or obvious missing alternate name.",
+      "verdict": "pass"
+    },
+    "category": "工具",
+    "clarity": "Very clear: its shape and use are easy to recognize.",
+    "concreteness": "High: a physical object.",
+    "definition": "A hammer is a tool with a heavy head used for striking objects.",
+    "excluded_reasons": [],
+    "familiarity": "Very high: widely known household and work tool.",
+    "generation_rank": 1,
+    "id": "c14-01",
+    "name": "hammer",
+    "pos": "noun"
+  },
+  {
+    "aliases": [],
+    "ambiguity": "Low: usually refers to a screw-turning tool.",
+    "audit": {
+      "id": "c14-02",
+      "missing_aliases": [],
+      "reason": "Screwdriver is a familiar noun, and the definition accurately states its usual purpose. No obvious missing alternate name.",
+      "verdict": "pass"
+    },
+    "category": "工具",
+    "clarity": "Very clear: its purpose is easy to understand.",
+    "concreteness": "High: a physical object.",
+    "definition": "A screwdriver is a tool used for turning screws.",
+    "excluded_reasons": [],
+    "familiarity": "Very high: widely known household tool.",
+    "generation_rank": 2,
+    "id": "c14-02",
+    "name": "screwdriver",
+    "pos": "noun"
+  },
+  {
+    "aliases": [],
+    "ambiguity": "Medium: it can also refer to cutlery or a weapon.",
+    "audit": {
+      "id": "c14-03",
+      "missing_aliases": [],
+      "reason": "Knife is a familiar noun, and the definition is accurate for its common tool sense. The word has other uses, but the stated meaning is clear.",
+      "verdict": "pass"
+    },
+    "category": "工具",
+    "clarity": "Clear: its blade and cutting use are easy to recognize.",
+    "concreteness": "High: a physical object.",
+    "definition": "A knife is a tool with a sharp blade used for cutting.",
+    "excluded_reasons": [
+      "duplicate_X_name_or_alias"
+    ],
+    "familiarity": "Very high: familiar in homes and workplaces.",
+    "generation_rank": 3,
+    "id": "c14-03",
+    "name": "knife",
+    "pos": "noun"
+  },
+  {
+    "aliases": [
+      "pair of scissors",
+      "shears"
+    ],
+    "ambiguity": "Low: usually refers to a two-bladed cutting tool.",
+    "audit": {
+      "id": "c14-04",
+      "missing_aliases": [
+        "pair of scissors"
+      ],
+      "reason": "Scissors is correctly treated as a plural noun, and the definition is accurate. “Shears” is a reasonable alternate in some contexts, though it can refer to a distinct or larger tool.",
+      "verdict": "pass"
+    },
+    "category": "工具",
+    "clarity": "Very clear: its form and purpose are familiar.",
+    "concreteness": "High: a physical object.",
+    "definition": "Scissors are a hand tool with two blades used for cutting.",
+    "excluded_reasons": [
+      "duplicate_X_name_or_alias"
+    ],
+    "familiarity": "Very high: commonly used at home, school, and work.",
+    "generation_rank": 4,
+    "id": "c14-04",
+    "name": "scissors",
+    "pos": "plural noun"
+  },
+  {
+    "aliases": [
+      "spanner"
+    ],
+    "ambiguity": "Low: usually refers to a tool for turning fasteners.",
+    "audit": {
+      "id": "c14-05",
+      "missing_aliases": [],
+      "reason": "Wrench is a familiar noun, and the definition accurately describes its common use. “Spanner” is a valid regional alternate name.",
+      "verdict": "pass"
+    },
+    "category": "工具",
+    "clarity": "Clear: its main purpose is easy to understand.",
+    "concreteness": "High: a physical object.",
+    "definition": "A wrench is a tool used for turning nuts and bolts.",
+    "excluded_reasons": [],
+    "familiarity": "High: widely recognized as a repair tool.",
+    "generation_rank": 5,
+    "id": "c14-05",
+    "name": "wrench",
+    "pos": "noun"
+  },
+  {
+    "aliases": [],
+    "ambiguity": "Medium: it can also mean the past tense of “see.”",
+    "audit": {
+      "id": "c14-06",
+      "missing_aliases": [],
+      "reason": "Saw is a familiar noun, and the definition accurately describes the common cutting-tool sense. Its other common grammatical use does not make the definition unclear.",
+      "verdict": "pass"
+    },
+    "category": "工具",
+    "clarity": "Clear: its toothed blade and use are easy to picture.",
+    "concreteness": "High: a physical object.",
+    "definition": "A saw is a tool with a toothed blade used for cutting materials.",
+    "excluded_reasons": [],
+    "familiarity": "High: commonly known as a cutting tool.",
+    "generation_rank": 6,
+    "id": "c14-06",
+    "name": "saw",
+    "pos": "noun"
+  },
+  {
+    "aliases": [
+      "electric drill",
+      "power drill"
+    ],
+    "ambiguity": "Medium: it can also refer to a practice exercise.",
+    "audit": {
+      "id": "c14-07",
+      "missing_aliases": [
+        "electric drill"
+      ],
+      "reason": "The definition is too restrictive: drills commonly make holes in materials such as wood, not just hard materials. “Power drill” is a narrower type, rather than an exact alternate name for every drill.",
+      "verdict": "fail"
+    },
+    "category": "工具",
+    "clarity": "Clear: its main function is easy to understand.",
+    "concreteness": "High: a physical object.",
+    "definition": "A drill is a tool used for making holes in hard materials.",
+    "excluded_reasons": [
+      "concept_audit_fail"
+    ],
+    "familiarity": "High: widely recognized as a household and work tool.",
+    "generation_rank": 7,
+    "id": "c14-07",
+    "name": "drill",
+    "pos": "noun"
+  },
+  {
+    "aliases": [
+      "pair of pliers"
+    ],
+    "ambiguity": "Low: usually refers to a gripping hand tool.",
+    "audit": {
+      "id": "c14-08",
+      "missing_aliases": [
+        "pair of pliers"
+      ],
+      "reason": "Pliers is correctly treated as a plural noun, and the definition accurately describes its common gripping and bending uses.",
+      "verdict": "pass"
+    },
+    "category": "工具",
+    "clarity": "Clear: its basic use is easy to picture.",
+    "concreteness": "High: a physical object.",
+    "definition": "Pliers are a hand tool used for gripping and bending objects.",
+    "excluded_reasons": [],
+    "familiarity": "High: commonly known as a repair tool.",
+    "generation_rank": 8,
+    "id": "c14-08",
+    "name": "pliers",
+    "pos": "plural noun"
+  },
+  {
+    "aliases": [
+      "measuring tape"
+    ],
+    "ambiguity": "Low: usually refers to a length-measuring tool.",
+    "audit": {
+      "id": "c14-09",
+      "missing_aliases": [],
+      "reason": "Tape measure is a familiar noun, and the definition accurately describes the tool. “Measuring tape” is a valid alternate name.",
+      "verdict": "pass"
+    },
+    "category": "工具",
+    "clarity": "Very clear: its form and purpose are easy to recognize.",
+    "concreteness": "High: a physical object.",
+    "definition": "A tape measure is a flexible marked strip used for measuring length.",
+    "excluded_reasons": [],
+    "familiarity": "High: commonly used at home and on building projects.",
+    "generation_rank": 9,
+    "id": "c14-09",
+    "name": "tape measure",
+    "pos": "noun"
+  },
+  {
+    "aliases": [
+      "bubble level",
+      "spirit level"
+    ],
+    "ambiguity": "Medium: it has several common meanings outside tools.",
+    "audit": {
+      "id": "c14-10",
+      "missing_aliases": [
+        "bubble level"
+      ],
+      "reason": "Level is a noun with several meanings, but the tool sense is clear in the definition. “Spirit level” is a valid alternate name.",
+      "verdict": "pass"
+    },
+    "category": "工具",
+    "clarity": "Clear: its purpose is straightforward when used as a tool.",
+    "concreteness": "High: a physical object.",
+    "definition": "A level is a tool used to check whether a surface is horizontal or vertical.",
+    "excluded_reasons": [],
+    "familiarity": "Moderate to high: familiar in building and repair work.",
+    "generation_rank": 10,
+    "id": "c14-10",
+    "name": "level",
+    "pos": "noun"
+  },
+  {
+    "aliases": [],
+    "ambiguity": "Medium; refers to many types of sports ball.",
+    "audit": {
+      "id": "c15-01",
+      "missing_aliases": [],
+      "reason": "“Ball” is a familiar English noun. The definition is clear and broadly accurate for a common type of sports ball; it does not claim to cover every ball shape.",
+      "verdict": "pass"
+    },
+    "category": "スポーツ用品",
+    "clarity": "Clear, common term.",
+    "concreteness": "Highly concrete and easy to picture.",
+    "definition": "A round object used in many sports for throwing, kicking, or hitting.",
+    "excluded_reasons": [],
+    "familiarity": "Very familiar worldwide.",
+    "generation_rank": 1,
+    "id": "c15-01",
+    "name": "ball",
+    "pos": "noun"
+  },
+  {
+    "aliases": [
+      "bike"
+    ],
+    "ambiguity": "Low; the sports use is clear in context.",
+    "audit": {
+      "id": "c15-02",
+      "missing_aliases": [],
+      "reason": "“Bicycle” is a familiar English noun, and the definition accurately describes a pedal-propelled two-wheeled vehicle. “Bike” is an obvious alternate name and is included.",
+      "verdict": "pass"
+    },
+    "category": "スポーツ用品",
+    "clarity": "Clear, common term.",
+    "concreteness": "Highly concrete and easy to picture.",
+    "definition": "A two-wheeled vehicle propelled by pedals and used in cycling.",
+    "excluded_reasons": [
+      "duplicate_X_name_or_alias"
+    ],
+    "familiarity": "Very familiar worldwide.",
+    "generation_rank": 2,
+    "id": "c15-02",
+    "name": "bicycle",
+    "pos": "noun"
+  },
+  {
+    "aliases": [],
+    "ambiguity": "Low; the sports context identifies its use.",
+    "audit": {
+      "id": "c15-03",
+      "missing_aliases": [],
+      "reason": "“Helmet” is a familiar English noun. The definition is clear and accurate for sports use, though it describes a broad class of protective head coverings.",
+      "verdict": "pass"
+    },
+    "category": "スポーツ用品",
+    "clarity": "Clear, common term.",
+    "concreteness": "Highly concrete and easy to picture.",
+    "definition": "A hard protective covering worn on the head during some sports.",
+    "excluded_reasons": [],
+    "familiarity": "Very familiar to most people.",
+    "generation_rank": 3,
+    "id": "c15-03",
+    "name": "helmet",
+    "pos": "noun"
+  },
+  {
+    "aliases": [
+      "racquet"
+    ],
+    "ambiguity": "Low; the sports meaning is distinct in context.",
+    "audit": {
+      "id": "c15-04",
+      "missing_aliases": [],
+      "reason": "“Racket” is a familiar English noun, and the definition accurately describes the sports implement. “Racquet” is an established spelling variant and is included.",
+      "verdict": "pass"
+    },
+    "category": "スポーツ用品",
+    "clarity": "Clear, common term.",
+    "concreteness": "Highly concrete and easy to picture.",
+    "definition": "A strung frame with a handle used to hit a ball in sports such as tennis.",
+    "excluded_reasons": [],
+    "familiarity": "Very familiar to many people.",
+    "generation_rank": 4,
+    "id": "c15-04",
+    "name": "racket",
+    "pos": "noun"
+  },
+  {
+    "aliases": [
+      "athletic shoe",
+      "sneaker",
+      "trainer"
+    ],
+    "ambiguity": "Low; the term clearly refers to footwear.",
+    "audit": {
+      "id": "c15-05",
+      "missing_aliases": [],
+      "reason": "“Sports shoe” is a familiar English noun phrase. The definition is clear and accurate; the listed alternatives cover common regional names.",
+      "verdict": "pass"
+    },
+    "category": "スポーツ用品",
+    "clarity": "Clear, common term.",
+    "concreteness": "Highly concrete and easy to picture.",
+    "definition": "A shoe designed to provide support and grip during physical activity.",
+    "excluded_reasons": [],
+    "familiarity": "Very familiar worldwide.",
+    "generation_rank": 5,
+    "id": "c15-05",
+    "name": "sports shoe",
+    "pos": "noun"
+  },
+  {
+    "aliases": [
+      "bat"
+    ],
+    "ambiguity": "Low; the sport is specified.",
+    "audit": {
+      "id": "c15-06",
+      "missing_aliases": [],
+      "reason": "“Baseball bat” is a familiar English noun phrase. The definition accurately and clearly identifies the implement; “bat” is included as a common shortened name.",
+      "verdict": "pass"
+    },
+    "category": "スポーツ用品",
+    "clarity": "Clear, specific term.",
+    "concreteness": "Highly concrete and easy to picture.",
+    "definition": "A shaped club used to hit the ball in baseball.",
+    "excluded_reasons": [],
+    "familiarity": "Familiar to many people.",
+    "generation_rank": 6,
+    "id": "c15-06",
+    "name": "baseball bat",
+    "pos": "noun"
+  },
+  {
+    "aliases": [],
+    "ambiguity": "Medium; its form and use vary by sport.",
+    "audit": {
+      "id": "c15-07",
+      "missing_aliases": [],
+      "reason": "“Net” is a familiar English noun. The definition is clear for the stated sports context and accurately describes a range of sports nets.",
+      "verdict": "pass"
+    },
+    "category": "スポーツ用品",
+    "clarity": "Clear in a sports context.",
+    "concreteness": "Highly concrete and easy to picture.",
+    "definition": "A mesh barrier used to catch, stop, or divide play in some sports.",
+    "excluded_reasons": [],
+    "familiarity": "Very familiar to many people.",
+    "generation_rank": 7,
+    "id": "c15-07",
+    "name": "net",
+    "pos": "noun"
+  },
+  {
+    "aliases": [
+      "board"
+    ],
+    "ambiguity": "Low; usually refers to the wheeled board.",
+    "audit": {
+      "id": "c15-08",
+      "missing_aliases": [],
+      "reason": "“Skateboard” is a familiar English noun, and the definition clearly and accurately describes it. “Board” is included as a common informal alternate name in context.",
+      "verdict": "pass"
+    },
+    "category": "スポーツ用品",
+    "clarity": "Clear, common term.",
+    "concreteness": "Highly concrete and easy to picture.",
+    "definition": "A short board with wheels ridden by standing on it.",
+    "excluded_reasons": [],
+    "familiarity": "Familiar to many people.",
+    "generation_rank": 8,
+    "id": "c15-08",
+    "name": "skateboard",
+    "pos": "noun"
+  },
+  {
+    "aliases": [],
+    "ambiguity": "Low; the snow-sport meaning is clear.",
+    "audit": {
+      "id": "c15-09",
+      "missing_aliases": [],
+      "reason": "“Skis” is a familiar English plural noun. The definition clearly describes the equipment, with “attached to the feet” serving as an understandable description of how it is worn.",
+      "verdict": "pass"
+    },
+    "category": "スポーツ用品",
+    "clarity": "Clear, common term.",
+    "concreteness": "Highly concrete and easy to picture.",
+    "definition": "A pair of long narrow boards attached to the feet for traveling over snow.",
+    "excluded_reasons": [],
+    "familiarity": "Familiar to many people.",
+    "generation_rank": 9,
+    "id": "c15-09",
+    "name": "skis",
+    "pos": "noun"
+  },
+  {
+    "aliases": [
+      "hand weight"
+    ],
+    "ambiguity": "Low; the exercise equipment meaning is clear.",
+    "audit": {
+      "id": "c15-10",
+      "missing_aliases": [],
+      "reason": "“Dumbbell” is a familiar English noun. The definition accurately describes the common hand-held exercise weight, and “hand weight” is included as an alternate name.",
+      "verdict": "pass"
+    },
+    "category": "スポーツ用品",
+    "clarity": "Clear, specific term.",
+    "concreteness": "Highly concrete and easy to picture.",
+    "definition": "A short bar with a weight at each end, held in one hand for exercise.",
+    "excluded_reasons": [],
+    "familiarity": "Familiar to many people.",
+    "generation_rank": 10,
+    "id": "c15-10",
+    "name": "dumbbell",
+    "pos": "noun"
+  },
+  {
+    "aliases": [
+      "cell phone",
+      "mobile phone",
+      "smart phone"
+    ],
+    "ambiguity": "Low; refers to a handheld phone with advanced features.",
+    "audit": {
+      "id": "c16-01",
+      "missing_aliases": [
+        "smart phone"
+      ],
+      "reason": "A familiar, clear, broadly accurate definition of the noun. “Cell phone” and “mobile phone” can also refer to non-smartphones, so they are broader than exact synonyms.",
+      "verdict": "pass"
+    },
+    "category": "電子機器",
+    "clarity": "Very clear; the meaning is widely understood.",
+    "concreteness": "Very high; a physical device.",
+    "definition": "A smartphone is a mobile phone with internet access and computer-like functions.",
+    "excluded_reasons": [],
+    "familiarity": "Very high; widely used worldwide.",
+    "generation_rank": 1,
+    "id": "c16-01",
+    "name": "Smartphone",
+    "pos": "noun"
+  },
+  {
+    "aliases": [
+      "television set",
+      "telly",
+      "TV"
+    ],
+    "ambiguity": "Low; commonly refers to the viewing device.",
+    "audit": {
+      "id": "c16-02",
+      "missing_aliases": [
+        "telly"
+      ],
+      "reason": "A familiar and understandable definition of the viewing device. The wording is slightly imprecise in saying a television “displays” sound, but the intended meaning is clear.",
+      "verdict": "pass"
+    },
+    "category": "電子機器",
+    "clarity": "Very clear; the device and its purpose are familiar.",
+    "concreteness": "Very high; a physical device.",
+    "definition": "A television is an electronic device that receives and displays video and sound.",
+    "excluded_reasons": [],
+    "familiarity": "Very high; found in many homes.",
+    "generation_rank": 2,
+    "id": "c16-02",
+    "name": "Television",
+    "pos": "noun"
+  },
+  {
+    "aliases": [
+      "PC",
+      "personal computer"
+    ],
+    "ambiguity": "Low; usually refers to an electronic computing device.",
+    "audit": {
+      "id": "c16-03",
+      "missing_aliases": [],
+      "reason": "A clear, broadly accurate definition of the noun. “PC” and “personal computer” usually refer to a subset of computers rather than computers in general.",
+      "verdict": "pass"
+    },
+    "category": "電子機器",
+    "clarity": "Very clear; its general function is well known.",
+    "concreteness": "Very high; a physical device.",
+    "definition": "A computer is an electronic device that processes and stores information.",
+    "excluded_reasons": [],
+    "familiarity": "Very high; widely used at work and home.",
+    "generation_rank": 3,
+    "id": "c16-03",
+    "name": "Computer",
+    "pos": "noun"
+  },
+  {
+    "aliases": [
+      "notebook",
+      "notebook computer",
+      "notebook PC",
+      "portable computer"
+    ],
+    "ambiguity": "Low; refers to a portable personal computer.",
+    "audit": {
+      "id": "c16-04",
+      "missing_aliases": [
+        "notebook PC",
+        "portable computer"
+      ],
+      "reason": "A familiar and accurate definition of the noun. “Portable computer” is a common near-equivalent, though it can be broader than “laptop.”",
+      "verdict": "pass"
+    },
+    "category": "電子機器",
+    "clarity": "Very clear; its form and purpose are familiar.",
+    "concreteness": "Very high; a physical device.",
+    "definition": "A laptop is a portable computer with a built-in screen and keyboard.",
+    "excluded_reasons": [
+      "duplicate_X_name_or_alias"
+    ],
+    "familiarity": "Very high; commonly used for work and study.",
+    "generation_rank": 4,
+    "id": "c16-04",
+    "name": "Laptop",
+    "pos": "noun"
+  },
+  {
+    "aliases": [
+      "tablet computer"
+    ],
+    "ambiguity": "Medium; the word can also refer to a small solid dose of medicine.",
+    "audit": {
+      "id": "c16-05",
+      "missing_aliases": [],
+      "reason": "Clear and broadly accurate in the electronics context. The definition describes a common tablet form; attachable keyboards do not make it inaccurate, and the alternate medicine sense is acknowledged.",
+      "verdict": "pass"
+    },
+    "category": "電子機器",
+    "clarity": "Clear when used in an electronics context.",
+    "concreteness": "Very high; a physical device.",
+    "definition": "A tablet is a portable computer with a touchscreen and no built-in physical keyboard.",
+    "excluded_reasons": [],
+    "familiarity": "High; a common personal device.",
+    "generation_rank": 5,
+    "id": "c16-05",
+    "name": "Tablet",
+    "pos": "noun"
+  },
+  {
+    "aliases": [
+      "digicam",
+      "digital photographic camera"
+    ],
+    "ambiguity": "Low; specifically refers to a camera that stores images digitally.",
+    "audit": {
+      "id": "c16-06",
+      "missing_aliases": [
+        "digicam"
+      ],
+      "reason": "A clear, familiar, and accurate definition of the noun.",
+      "verdict": "pass"
+    },
+    "category": "電子機器",
+    "clarity": "Very clear; its purpose is easy to understand.",
+    "concreteness": "Very high; a physical device.",
+    "definition": "A digital camera is an electronic device that captures and stores photographs.",
+    "excluded_reasons": [],
+    "familiarity": "High; widely recognized and commonly used.",
+    "generation_rank": 6,
+    "id": "c16-06",
+    "name": "Digital camera",
+    "pos": "noun"
+  },
+  {
+    "aliases": [
+      "radio receiver",
+      "radio set",
+      "wireless"
+    ],
+    "ambiguity": "Medium; the word can also refer to radio broadcasting.",
+    "audit": {
+      "id": "c16-07",
+      "missing_aliases": [
+        "radio set",
+        "wireless"
+      ],
+      "reason": "A clear and broadly accurate definition of the audio-device sense of the noun. The broadcast-medium sense is a genuine ambiguity outside that context.",
+      "verdict": "pass"
+    },
+    "category": "電子機器",
+    "clarity": "Clear when used to mean an audio device.",
+    "concreteness": "Very high; a physical device.",
+    "definition": "A radio is an electronic device that receives and plays broadcast audio.",
+    "excluded_reasons": [],
+    "familiarity": "High; a long-established household device.",
+    "generation_rank": 7,
+    "id": "c16-07",
+    "name": "Radio",
+    "pos": "noun"
+  },
+  {
+    "aliases": [
+      "cans",
+      "earphones",
+      "headset"
+    ],
+    "ambiguity": "Medium; a headset may also include a microphone.",
+    "audit": {
+      "id": "c16-08",
+      "missing_aliases": [
+        "cans"
+      ],
+      "reason": "A clear, familiar definition, and “headphones” is correctly treated as a plural noun. “Earphones” and “headset” overlap in use but are not exact synonyms in every context.",
+      "verdict": "pass"
+    },
+    "category": "電子機器",
+    "clarity": "Very clear; the device and use are familiar.",
+    "concreteness": "Very high; a physical device.",
+    "definition": "Headphones are a pair of electronic audio devices worn over or in the ears.",
+    "excluded_reasons": [],
+    "familiarity": "High; widely used for listening to audio.",
+    "generation_rank": 8,
+    "id": "c16-08",
+    "name": "Headphones",
+    "pos": "plural noun"
+  },
+  {
+    "aliases": [
+      "computer printer"
+    ],
+    "ambiguity": "Low; commonly refers to a device that prints documents.",
+    "audit": {
+      "id": "c16-09",
+      "missing_aliases": [],
+      "reason": "A clear and accurate definition of the common electronic-device sense of the noun.",
+      "verdict": "pass"
+    },
+    "category": "電子機器",
+    "clarity": "Very clear; its function is straightforward.",
+    "concreteness": "Very high; a physical device.",
+    "definition": "A printer is an electronic device that produces text or images on paper.",
+    "excluded_reasons": [],
+    "familiarity": "High; common in homes and workplaces.",
+    "generation_rank": 9,
+    "id": "c16-09",
+    "name": "Printer",
+    "pos": "noun"
+  },
+  {
+    "aliases": [
+      "loudspeaker"
+    ],
+    "ambiguity": "Medium; the word can also refer to a person who speaks.",
+    "audit": {
+      "id": "c16-10",
+      "missing_aliases": [],
+      "reason": "A clear and broadly accurate definition of the audio-device sense of the noun. The person-who-speaks sense is a real ambiguity, but the electronics context disambiguates it.",
+      "verdict": "pass"
+    },
+    "category": "電子機器",
+    "clarity": "Clear when used in an electronics context.",
+    "concreteness": "Very high; a physical device.",
+    "definition": "A speaker is an electronic device that converts audio signals into sound.",
+    "excluded_reasons": [],
+    "familiarity": "High; commonly used with audio equipment.",
+    "generation_rank": 10,
+    "id": "c16-10",
+    "name": "Speaker",
+    "pos": "noun"
+  },
+  {
+    "aliases": [
+      "mount"
+    ],
+    "ambiguity": "Low: clearly refers to a large raised landform.",
+    "audit": {
+      "id": "c17-01",
+      "missing_aliases": [
+        "mount"
+      ],
+      "reason": "The definition is clear and broadly accurate for the common noun “mountain.” The entry is a noun; with X=null, a pairwise relation check is not applicable.",
+      "verdict": "pass"
+    },
+    "category": "自然地形",
+    "clarity": "Very high: the meaning is straightforward.",
+    "concreteness": "High: a physically visible landform.",
+    "definition": "A large natural elevation of the Earth's surface, rising prominently above the surrounding land.",
+    "excluded_reasons": [],
+    "familiarity": "Very high: a common everyday word.",
+    "generation_rank": 1,
+    "id": "c17-01",
+    "name": "mountain",
+    "pos": "noun"
+  },
+  {
+    "aliases": [
+      "hillock",
+      "knoll",
+      "mound"
+    ],
+    "ambiguity": "Low: clearly refers to a raised area of land.",
+    "audit": {
+      "id": "c17-02",
+      "missing_aliases": [
+        "mound"
+      ],
+      "reason": "The definition gives a familiar, useful contrast with a mountain, though the size and steepness distinction is not absolute. The entry is a noun; with X=null, a pairwise relation check is not applicable.",
+      "verdict": "pass"
+    },
+    "category": "自然地形",
+    "clarity": "Very high: the meaning is straightforward.",
+    "concreteness": "High: a physically visible landform.",
+    "definition": "A naturally raised area of land that is lower and less steep than a mountain.",
+    "excluded_reasons": [],
+    "familiarity": "Very high: a common everyday word.",
+    "generation_rank": 2,
+    "id": "c17-02",
+    "name": "hill",
+    "pos": "noun"
+  },
+  {
+    "aliases": [
+      "isle"
+    ],
+    "ambiguity": "Low: clearly refers to land surrounded by water.",
+    "audit": {
+      "id": "c17-03",
+      "missing_aliases": [],
+      "reason": "The definition is clear and accurate for the ordinary geographical sense. The entry is a noun; with X=null, a pairwise relation check is not applicable.",
+      "verdict": "pass"
+    },
+    "category": "自然地形",
+    "clarity": "Very high: the meaning is straightforward.",
+    "concreteness": "High: a physically visible landform.",
+    "definition": "A piece of land completely surrounded by water.",
+    "excluded_reasons": [],
+    "familiarity": "Very high: a common everyday word.",
+    "generation_rank": 3,
+    "id": "c17-03",
+    "name": "island",
+    "pos": "noun"
+  },
+  {
+    "aliases": [
+      "dale",
+      "glen",
+      "vale"
+    ],
+    "ambiguity": "Low: clearly refers to low land between higher areas.",
+    "audit": {
+      "id": "c17-04",
+      "missing_aliases": [
+        "vale",
+        "glen"
+      ],
+      "reason": "The definition is clear and accurate; a river is common in valleys but is not required. The entry is a noun; with X=null, a pairwise relation check is not applicable.",
+      "verdict": "pass"
+    },
+    "category": "自然地形",
+    "clarity": "High: the meaning is easy to picture.",
+    "concreteness": "High: a physically visible landform.",
+    "definition": "A low area of land between hills or mountains, often with a river running through it.",
+    "excluded_reasons": [],
+    "familiarity": "Very high: a widely known landscape feature.",
+    "generation_rank": 4,
+    "id": "c17-04",
+    "name": "valley",
+    "pos": "noun"
+  },
+  {
+    "aliases": [
+      "flatland",
+      "flatlands"
+    ],
+    "ambiguity": "Medium: the word also has unrelated meanings.",
+    "audit": {
+      "id": "c17-05",
+      "missing_aliases": [
+        "flatlands"
+      ],
+      "reason": "The definition accurately describes the geographical sense of “plain.” The entry is a noun; with X=null, a pairwise relation check is not applicable.",
+      "verdict": "pass"
+    },
+    "category": "自然地形",
+    "clarity": "High: the landform meaning is easy to understand.",
+    "concreteness": "High: a physically visible landform.",
+    "definition": "A broad area of relatively flat land.",
+    "excluded_reasons": [],
+    "familiarity": "High: a common word for a type of landscape.",
+    "generation_rank": 5,
+    "id": "c17-05",
+    "name": "plain",
+    "pos": "noun"
+  },
+  {
+    "aliases": [
+      "bluff",
+      "precipice"
+    ],
+    "ambiguity": "Low: clearly refers to a steep land face.",
+    "audit": {
+      "id": "c17-06",
+      "missing_aliases": [
+        "precipice"
+      ],
+      "reason": "The definition clearly and accurately describes a cliff; the included alias “bluff” is close but can have regional usage differences. The entry is a noun; with X=null, a pairwise relation check is not applicable.",
+      "verdict": "pass"
+    },
+    "category": "自然地形",
+    "clarity": "High: the meaning is easy to picture.",
+    "concreteness": "High: a physically visible landform.",
+    "definition": "A steep face of rock or earth, often at the edge of land.",
+    "excluded_reasons": [],
+    "familiarity": "High: a common landscape word.",
+    "generation_rank": 6,
+    "id": "c17-06",
+    "name": "cliff",
+    "pos": "noun"
+  },
+  {
+    "aliases": [],
+    "ambiguity": "Low: clearly refers to a volcanic landform.",
+    "audit": {
+      "id": "c17-07",
+      "missing_aliases": [],
+      "reason": "The definition identifies the relevant eruptive opening and associated landform, and is adequate for the common meaning. The entry is a noun; with X=null, a pairwise relation check is not applicable.",
+      "verdict": "pass"
+    },
+    "category": "自然地形",
+    "clarity": "High: the defining feature is clear.",
+    "concreteness": "High: a physical landform, whether active or extinct.",
+    "definition": "A landform around an opening in the Earth's crust through which lava, ash, or gases can erupt.",
+    "excluded_reasons": [],
+    "familiarity": "High: widely known from geography and everyday use.",
+    "generation_rank": 7,
+    "id": "c17-07",
+    "name": "volcano",
+    "pos": "noun"
+  },
+  {
+    "aliases": [
+      "gorge",
+      "ravine"
+    ],
+    "ambiguity": "Low: clearly refers to a deep valley with steep sides.",
+    "audit": {
+      "id": "c17-08",
+      "missing_aliases": [
+        "ravine"
+      ],
+      "reason": "The definition is clear and accurate for a canyon. The entry is a noun; with X=null, a pairwise relation check is not applicable.",
+      "verdict": "pass"
+    },
+    "category": "自然地形",
+    "clarity": "High: the meaning is easy to picture.",
+    "concreteness": "High: a physically visible landform.",
+    "definition": "A deep, narrow valley with steep sides.",
+    "excluded_reasons": [],
+    "familiarity": "High: a well-known landscape feature.",
+    "generation_rank": 8,
+    "id": "c17-08",
+    "name": "canyon",
+    "pos": "noun"
+  },
+  {
+    "aliases": [],
+    "ambiguity": "Low: clearly refers to land that projects into water.",
+    "audit": {
+      "id": "c17-09",
+      "missing_aliases": [],
+      "reason": "The definition accurately describes a peninsula and distinguishes it from an island by its connection to a larger land area. The entry is a noun; with X=null, a pairwise relation check is not applicable.",
+      "verdict": "pass"
+    },
+    "category": "自然地形",
+    "clarity": "High: the defining shape is easy to understand.",
+    "concreteness": "High: a physically visible landform.",
+    "definition": "An area of land surrounded by water on most sides and joined to a larger area of land.",
+    "excluded_reasons": [],
+    "familiarity": "High: a common geography term.",
+    "generation_rank": 9,
+    "id": "c17-09",
+    "name": "peninsula",
+    "pos": "noun"
+  },
+  {
+    "aliases": [
+      "tableland"
+    ],
+    "ambiguity": "Low: clearly refers to elevated flat land.",
+    "audit": {
+      "id": "c17-10",
+      "missing_aliases": [],
+      "reason": "The definition is clear and accurate for the common geographical sense of “plateau.” The entry is a noun; with X=null, a pairwise relation check is not applicable.",
+      "verdict": "pass"
+    },
+    "category": "自然地形",
+    "clarity": "High: the meaning is straightforward.",
+    "concreteness": "High: a physically visible landform.",
+    "definition": "An area of high, relatively flat land, often with steep sides.",
+    "excluded_reasons": [],
+    "familiarity": "Moderate: more common in geography than in everyday conversation.",
+    "generation_rank": 10,
+    "id": "c17-10",
+    "name": "plateau",
+    "pos": "noun"
+  },
+  {
+    "aliases": [
+      "Sol",
+      "the Sun"
+    ],
+    "ambiguity": "Low; usually refers to our solar system’s star.",
+    "audit": {
+      "id": "c18-01",
+      "missing_aliases": [],
+      "reason": "Clear, familiar, and accurate for the Sun; the listed aliases are appropriate.",
+      "verdict": "pass"
+    },
+    "category": "天体",
+    "clarity": "Very clear and unambiguous.",
+    "concreteness": "Highly concrete and directly observable.",
+    "definition": "The Sun is the star at the center of our solar system.",
+    "excluded_reasons": [],
+    "familiarity": "Extremely familiar.",
+    "generation_rank": 1,
+    "id": "c18-01",
+    "name": "Sun",
+    "pos": "noun"
+  },
+  {
+    "aliases": [
+      "Earth's Moon",
+      "Luna",
+      "natural satellite"
+    ],
+    "ambiguity": "Moderate; can mean Earth’s Moon or any natural satellite.",
+    "audit": {
+      "id": "c18-02",
+      "missing_aliases": [
+        "Earth's Moon",
+        "Luna"
+      ],
+      "reason": "Clear and broadly accurate as a general definition of a moon; it also covers the familiar specific use for Earth's Moon. All entries are nouns, and X is null, so no comparison with X applies.",
+      "verdict": "pass"
+    },
+    "category": "天体",
+    "clarity": "Clear, though it has both general and specific uses.",
+    "concreteness": "Concrete and observable.",
+    "definition": "A moon is a natural object that orbits a planet.",
+    "excluded_reasons": [],
+    "familiarity": "Extremely familiar.",
+    "generation_rank": 2,
+    "id": "c18-02",
+    "name": "Moon",
+    "pos": "noun"
+  },
+  {
+    "aliases": [],
+    "ambiguity": "Low in astronomy; it also has common nonastronomical meanings.",
+    "audit": {
+      "id": "c18-03",
+      "missing_aliases": [],
+      "reason": "A clear, familiar, broadly accurate basic definition. The description simplifies stellar composition, but is suitable for ordinary English. All entries are nouns, and X is null, so no comparison with X applies.",
+      "verdict": "pass"
+    },
+    "category": "天体",
+    "clarity": "Clear in an astronomical context.",
+    "concreteness": "Concrete, though most stars appear as points of light.",
+    "definition": "A star is a large, hot ball of gas that gives off light.",
+    "excluded_reasons": [],
+    "familiarity": "Extremely familiar.",
+    "generation_rank": 3,
+    "id": "c18-03",
+    "name": "Star",
+    "pos": "noun"
+  },
+  {
+    "aliases": [
+      "the Earth"
+    ],
+    "ambiguity": "Low; usually refers to our planet.",
+    "audit": {
+      "id": "c18-04",
+      "missing_aliases": [],
+      "reason": "Clear, familiar, and accurate; “the Earth” is an appropriate alternate name. All entries are nouns, and X is null, so no comparison with X applies.",
+      "verdict": "pass"
+    },
+    "category": "天体",
+    "clarity": "Very clear and unambiguous.",
+    "concreteness": "Highly concrete and directly experienced.",
+    "definition": "Earth is the planet on which humans live.",
+    "excluded_reasons": [],
+    "familiarity": "Extremely familiar.",
+    "generation_rank": 4,
+    "id": "c18-04",
+    "name": "Earth",
+    "pos": "noun"
+  },
+  {
+    "aliases": [],
+    "ambiguity": "Low in ordinary astronomical use.",
+    "audit": {
+      "id": "c18-05",
+      "missing_aliases": [],
+      "reason": "The definition is understandable but too broad as an astronomical definition: it can include dwarf planets, and it excludes rogue planets that do not orbit a star. “Large” also does not establish a clear boundary. All entries are nouns, and X is null, so no comparison with X applies.",
+      "verdict": "fail"
+    },
+    "category": "天体",
+    "clarity": "Clear and easy to understand.",
+    "concreteness": "Concrete, though some planets are not visible without instruments.",
+    "definition": "A planet is a large, nearly round object that orbits a star.",
+    "excluded_reasons": [
+      "concept_audit_fail"
+    ],
+    "familiarity": "Very familiar.",
+    "generation_rank": 5,
+    "id": "c18-05",
+    "name": "Planet",
+    "pos": "noun"
+  },
+  {
+    "aliases": [],
+    "ambiguity": "Low; the astronomical meaning is usually clear.",
+    "audit": {
+      "id": "c18-06",
+      "missing_aliases": [],
+      "reason": "Clear and accurate as a basic definition; “can form” correctly avoids implying that a tail is always present. All entries are nouns, and X is null, so no comparison with X applies.",
+      "verdict": "pass"
+    },
+    "category": "天体",
+    "clarity": "Clear and distinctive.",
+    "concreteness": "Concrete, though often difficult to observe.",
+    "definition": "A comet is an icy object in space that can form a glowing tail near the Sun.",
+    "excluded_reasons": [],
+    "familiarity": "Familiar.",
+    "generation_rank": 6,
+    "id": "c18-06",
+    "name": "Comet",
+    "pos": "noun"
+  },
+  {
+    "aliases": [
+      "minor planet"
+    ],
+    "ambiguity": "Low in astronomical use.",
+    "audit": {
+      "id": "c18-07",
+      "missing_aliases": [
+        "minor planet"
+      ],
+      "reason": "The definition is clear but overly restrictive: asteroids can be metallic or mixed rock-and-metal bodies, not just rocky ones. All entries are nouns, and X is null, so no comparison with X applies.",
+      "verdict": "fail"
+    },
+    "category": "天体",
+    "clarity": "Clear and straightforward.",
+    "concreteness": "Concrete, though generally too distant to see unaided.",
+    "definition": "An asteroid is a small rocky object that orbits the Sun.",
+    "excluded_reasons": [
+      "concept_audit_fail"
+    ],
+    "familiarity": "Fairly familiar.",
+    "generation_rank": 7,
+    "id": "c18-07",
+    "name": "Asteroid",
+    "pos": "noun"
+  },
+  {
+    "aliases": [],
+    "ambiguity": "Low in astronomy; the word can also be used as a name.",
+    "audit": {
+      "id": "c18-08",
+      "missing_aliases": [],
+      "reason": "Clear and broadly accurate; omitting dark matter is a simplification rather than a defining error. All entries are nouns, and X is null, so no comparison with X applies.",
+      "verdict": "pass"
+    },
+    "category": "天体",
+    "clarity": "Clear, though its scale is difficult to picture.",
+    "concreteness": "A real physical system, though not perceived as one small object.",
+    "definition": "A galaxy is a vast group of stars, gas, and dust held together by gravity.",
+    "excluded_reasons": [],
+    "familiarity": "Familiar.",
+    "generation_rank": 8,
+    "id": "c18-08",
+    "name": "Galaxy",
+    "pos": "noun"
+  },
+  {
+    "aliases": [],
+    "ambiguity": "Low in astronomy.",
+    "audit": {
+      "id": "c18-09",
+      "missing_aliases": [],
+      "reason": "Clear, familiar, and accurate as a basic definition. All entries are nouns, and X is null, so no comparison with X applies.",
+      "verdict": "pass"
+    },
+    "category": "天体",
+    "clarity": "Clear, though the object is difficult to visualize.",
+    "concreteness": "A physical object that cannot be seen directly.",
+    "definition": "A black hole is an object in space whose gravity is so strong that light cannot escape it.",
+    "excluded_reasons": [],
+    "familiarity": "Familiar.",
+    "generation_rank": 9,
+    "id": "c18-09",
+    "name": "Black hole",
+    "pos": "noun"
+  },
+  {
+    "aliases": [],
+    "ambiguity": "Low in astronomy.",
+    "audit": {
+      "id": "c18-10",
+      "missing_aliases": [],
+      "reason": "Clear and broadly accurate; it describes the common astronomical sense without introducing a significant ambiguity. All entries are nouns, and X is null, so no comparison with X applies.",
+      "verdict": "pass"
+    },
+    "category": "天体",
+    "clarity": "Clear once the term is known.",
+    "concreteness": "A physical cloud, usually visible only with instruments.",
+    "definition": "A nebula is a cloud of gas and dust in space.",
+    "excluded_reasons": [],
+    "familiarity": "Somewhat familiar.",
+    "generation_rank": 10,
+    "id": "c18-10",
+    "name": "Nebula",
+    "pos": "noun"
+  },
+  {
+    "aliases": [
+      "medical doctor",
+      "physician"
+    ],
+    "ambiguity": "Usually means a medical professional.",
+    "audit": {
+      "id": "c19-01",
+      "missing_aliases": [],
+      "reason": "A familiar noun with a clear, accurate definition of the common medical-professional sense. The definition distinguishes it from the academic-degree sense.",
+      "verdict": "pass"
+    },
+    "category": "職業",
+    "clarity": "A widely understood occupation.",
+    "concreteness": "A clearly identifiable person.",
+    "definition": "A person trained to diagnose and treat illness and injury.",
+    "excluded_reasons": [],
+    "familiarity": "Extremely familiar worldwide.",
+    "generation_rank": 1,
+    "id": "c19-01",
+    "name": "doctor",
+    "pos": "noun"
+  },
+  {
+    "aliases": [
+      "educator",
+      "instructor"
+    ],
+    "ambiguity": "May refer to teachers in many kinds of education.",
+    "audit": {
+      "id": "c19-02",
+      "missing_aliases": [],
+      "reason": "A familiar noun with a clear, accurate definition. Its broad scope across teaching contexts is not materially ambiguous.",
+      "verdict": "pass"
+    },
+    "category": "職業",
+    "clarity": "A straightforward occupation.",
+    "concreteness": "A clearly identifiable person.",
+    "definition": "A person whose job is to teach others.",
+    "excluded_reasons": [],
+    "familiarity": "Extremely familiar worldwide.",
+    "generation_rank": 2,
+    "id": "c19-02",
+    "name": "teacher",
+    "pos": "noun"
+  },
+  {
+    "aliases": [
+      "cop",
+      "law enforcement officer",
+      "policeman",
+      "policewoman"
+    ],
+    "ambiguity": "The exact duties vary by place.",
+    "audit": {
+      "id": "c19-03",
+      "missing_aliases": [
+        "law enforcement officer"
+      ],
+      "reason": "A familiar noun with a clear, broadly accurate definition; duties vary by jurisdiction, as noted.",
+      "verdict": "pass"
+    },
+    "category": "職業",
+    "clarity": "A recognizable occupation.",
+    "concreteness": "A clearly identifiable person.",
+    "definition": "A person whose job is to enforce the law and protect the public.",
+    "excluded_reasons": [],
+    "familiarity": "Very familiar in everyday English.",
+    "generation_rank": 3,
+    "id": "c19-03",
+    "name": "police officer",
+    "pos": "noun"
+  },
+  {
+    "aliases": [
+      "care nurse",
+      "registered nurse"
+    ],
+    "ambiguity": "Can refer to several nursing roles.",
+    "audit": {
+      "id": "c19-04",
+      "missing_aliases": [],
+      "reason": "A familiar noun with an understandable, broadly accurate definition. Nursing roles vary, but the definition captures a central part of the occupation.",
+      "verdict": "pass"
+    },
+    "category": "職業",
+    "clarity": "A widely understood occupation.",
+    "concreteness": "A clearly identifiable person.",
+    "definition": "A person trained to care for people who are ill or injured.",
+    "excluded_reasons": [],
+    "familiarity": "Extremely familiar worldwide.",
+    "generation_rank": 4,
+    "id": "c19-04",
+    "name": "nurse",
+    "pos": "noun"
+  },
+  {
+    "aliases": [
+      "fire fighter",
+      "fireman",
+      "firewoman"
+    ],
+    "ambiguity": "May also perform rescue and emergency work.",
+    "audit": {
+      "id": "c19-05",
+      "missing_aliases": [
+        "fire fighter"
+      ],
+      "reason": "A familiar noun with a clear, accurate definition that appropriately includes emergency work beyond firefighting.",
+      "verdict": "pass"
+    },
+    "category": "職業",
+    "clarity": "A recognizable occupation.",
+    "concreteness": "A clearly identifiable person.",
+    "definition": "A person whose job is to put out fires and help in emergencies.",
+    "excluded_reasons": [],
+    "familiarity": "Very familiar in everyday English.",
+    "generation_rank": 5,
+    "id": "c19-05",
+    "name": "firefighter",
+    "pos": "noun"
+  },
+  {
+    "aliases": [
+      "professional cook"
+    ],
+    "ambiguity": "May refer to different levels of kitchen responsibility.",
+    "audit": {
+      "id": "c19-06",
+      "missing_aliases": [],
+      "reason": "A familiar noun with a clear definition. Managing a kitchen is a common chef responsibility, though not required of every chef; the wording presents it as an especially applicable case.",
+      "verdict": "pass"
+    },
+    "category": "職業",
+    "clarity": "A recognizable occupation.",
+    "concreteness": "A clearly identifiable person.",
+    "definition": "A professional cook, especially one who manages a kitchen.",
+    "excluded_reasons": [],
+    "familiarity": "Very familiar in everyday English.",
+    "generation_rank": 6,
+    "id": "c19-06",
+    "name": "chef",
+    "pos": "noun"
+  },
+  {
+    "aliases": [
+      "agricultural worker"
+    ],
+    "ambiguity": "Can refer to crop or livestock farming.",
+    "audit": {
+      "id": "c19-07",
+      "missing_aliases": [],
+      "reason": "A familiar noun with a clear, accurate definition covering both crop and livestock farming.",
+      "verdict": "pass"
+    },
+    "category": "職業",
+    "clarity": "A straightforward occupation.",
+    "concreteness": "A clearly identifiable person.",
+    "definition": "A person who grows crops or raises animals for a living.",
+    "excluded_reasons": [],
+    "familiarity": "Very familiar worldwide.",
+    "generation_rank": 7,
+    "id": "c19-07",
+    "name": "farmer",
+    "pos": "noun"
+  },
+  {
+    "aliases": [
+      "aircraft pilot",
+      "aviator"
+    ],
+    "ambiguity": "Can also refer to someone who operates a boat.",
+    "audit": {
+      "id": "c19-08",
+      "missing_aliases": [],
+      "reason": "A familiar noun with a clear and accurate aircraft-related definition. The word has other senses, but the definition resolves the relevant ambiguity.",
+      "verdict": "pass"
+    },
+    "category": "職業",
+    "clarity": "A clear occupation when used for aircraft.",
+    "concreteness": "A clearly identifiable person.",
+    "definition": "A person trained to operate an aircraft.",
+    "excluded_reasons": [],
+    "familiarity": "Very familiar in everyday English.",
+    "generation_rank": 8,
+    "id": "c19-08",
+    "name": "pilot",
+    "pos": "noun"
+  },
+  {
+    "aliases": [
+      "attorney",
+      "legal practitioner",
+      "solicitor"
+    ],
+    "ambiguity": "Professional titles vary between legal systems.",
+    "audit": {
+      "id": "c19-09",
+      "missing_aliases": [
+        "legal practitioner"
+      ],
+      "reason": "A familiar noun with a clear, broadly accurate definition. Legal titles and the scope of practice vary across jurisdictions, as noted.",
+      "verdict": "pass"
+    },
+    "category": "職業",
+    "clarity": "A widely understood occupation.",
+    "concreteness": "A clearly identifiable person.",
+    "definition": "A person qualified to advise people about the law and represent them in legal matters.",
+    "excluded_reasons": [],
+    "familiarity": "Very familiar in everyday English.",
+    "generation_rank": 9,
+    "id": "c19-09",
+    "name": "lawyer",
+    "pos": "noun"
+  },
+  {
+    "aliases": [
+      "dental doctor",
+      "dental surgeon"
+    ],
+    "ambiguity": "May include specialists in dental care.",
+    "audit": {
+      "id": "c19-10",
+      "missing_aliases": [
+        "dental surgeon"
+      ],
+      "reason": "A familiar noun with a clear, accurate definition that covers dental specialists as well as general dentists.",
+      "verdict": "pass"
+    },
+    "category": "職業",
+    "clarity": "A specific and recognizable occupation.",
+    "concreteness": "A clearly identifiable person.",
+    "definition": "A person qualified to examine and treat people's teeth.",
+    "excluded_reasons": [],
+    "familiarity": "Very familiar in everyday English.",
+    "generation_rank": 10,
+    "id": "c19-10",
+    "name": "dentist",
+    "pos": "noun"
+  },
+  {
+    "aliases": [
+      "dinner plate"
+    ],
+    "ambiguity": "Low; usually means a dish for food.",
+    "audit": {
+      "id": "c20-01",
+      "missing_aliases": [],
+      "reason": "A familiar, clear definition of a plate in its ordinary tableware sense.",
+      "verdict": "pass"
+    },
+    "category": "食器",
+    "clarity": "Clear and widely understood.",
+    "concreteness": "High; a tangible object.",
+    "definition": "A plate is a flat dish used for serving or eating food.",
+    "excluded_reasons": [],
+    "familiarity": "Very familiar in everyday life.",
+    "generation_rank": 1,
+    "id": "c20-01",
+    "name": "plate",
+    "pos": "noun"
+  },
+  {
+    "aliases": [],
+    "ambiguity": "Low; usually means an eating utensil.",
+    "audit": {
+      "id": "c20-02",
+      "missing_aliases": [],
+      "reason": "A familiar, clear, and accurate definition of a spoon.",
+      "verdict": "pass"
+    },
+    "category": "食器",
+    "clarity": "Clear and widely understood.",
+    "concreteness": "High; a tangible object.",
+    "definition": "A spoon is an eating utensil with a small bowl-shaped end and a handle.",
+    "excluded_reasons": [
+      "duplicate_X_name_or_alias"
+    ],
+    "familiarity": "Very familiar in everyday life.",
+    "generation_rank": 2,
+    "id": "c20-02",
+    "name": "spoon",
+    "pos": "noun"
+  },
+  {
+    "aliases": [],
+    "ambiguity": "Low; usually means an eating utensil.",
+    "audit": {
+      "id": "c20-03",
+      "missing_aliases": [],
+      "reason": "A familiar, clear, and accurate definition of a fork.",
+      "verdict": "pass"
+    },
+    "category": "食器",
+    "clarity": "Clear and widely understood.",
+    "concreteness": "High; a tangible object.",
+    "definition": "A fork is an eating utensil with a handle and several pointed prongs.",
+    "excluded_reasons": [
+      "duplicate_X_name_or_alias"
+    ],
+    "familiarity": "Very familiar in everyday life.",
+    "generation_rank": 3,
+    "id": "c20-03",
+    "name": "fork",
+    "pos": "noun"
+  },
+  {
+    "aliases": [
+      "table knife"
+    ],
+    "ambiguity": "Medium; knives have many uses beyond dining.",
+    "audit": {
+      "id": "c20-04",
+      "missing_aliases": [],
+      "reason": "The definition accurately describes a table knife, a common tableware sense of “knife”; the broader word is acknowledged as more ambiguous.",
+      "verdict": "pass"
+    },
+    "category": "食器",
+    "clarity": "Clear when specified as tableware.",
+    "concreteness": "High; a tangible object.",
+    "definition": "A table knife is a utensil with a handle and a blade used for cutting food.",
+    "excluded_reasons": [
+      "duplicate_X_name_or_alias"
+    ],
+    "familiarity": "Very familiar in everyday life.",
+    "generation_rank": 4,
+    "id": "c20-04",
+    "name": "knife",
+    "pos": "noun"
+  },
+  {
+    "aliases": [
+      "drinking cup"
+    ],
+    "ambiguity": "Low; usually means a drinking vessel.",
+    "audit": {
+      "id": "c20-05",
+      "missing_aliases": [
+        "drinking cup"
+      ],
+      "reason": "The definition incorrectly makes a handle essential: many ordinary cups, such as disposable drinking cups, have no handle.",
+      "verdict": "fail"
+    },
+    "category": "食器",
+    "clarity": "Clear and widely understood.",
+    "concreteness": "High; a tangible object.",
+    "definition": "A cup is a small container with a handle used for drinking.",
+    "excluded_reasons": [
+      "concept_audit_fail"
+    ],
+    "familiarity": "Very familiar in everyday life.",
+    "generation_rank": 5,
+    "id": "c20-05",
+    "name": "cup",
+    "pos": "noun"
+  },
+  {
+    "aliases": [],
+    "ambiguity": "Low; usually means a rounded food dish.",
+    "audit": {
+      "id": "c20-06",
+      "missing_aliases": [],
+      "reason": "A familiar, clear, and accurate definition of a bowl.",
+      "verdict": "pass"
+    },
+    "category": "食器",
+    "clarity": "Clear and widely understood.",
+    "concreteness": "High; a tangible object.",
+    "definition": "A bowl is a deep, rounded dish used for holding or serving food.",
+    "excluded_reasons": [],
+    "familiarity": "Very familiar in everyday life.",
+    "generation_rank": 6,
+    "id": "c20-06",
+    "name": "bowl",
+    "pos": "noun"
+  },
+  {
+    "aliases": [
+      "drinking glass"
+    ],
+    "ambiguity": "Medium; it can also mean the material.",
+    "audit": {
+      "id": "c20-07",
+      "missing_aliases": [],
+      "reason": "A familiar and accurate definition of a drinking glass; the material sense is noted as an ambiguity.",
+      "verdict": "pass"
+    },
+    "category": "食器",
+    "clarity": "Clear when used for tableware.",
+    "concreteness": "High; a tangible object.",
+    "definition": "A glass is a drinking vessel, usually made of glass.",
+    "excluded_reasons": [],
+    "familiarity": "Very familiar in everyday life.",
+    "generation_rank": 7,
+    "id": "c20-07",
+    "name": "glass",
+    "pos": "noun"
+  },
+  {
+    "aliases": [],
+    "ambiguity": "Low; usually means a handled drinking vessel.",
+    "audit": {
+      "id": "c20-08",
+      "missing_aliases": [],
+      "reason": "A clear, familiar, and broadly accurate definition of a mug.",
+      "verdict": "pass"
+    },
+    "category": "食器",
+    "clarity": "Clear and widely understood.",
+    "concreteness": "High; a tangible object.",
+    "definition": "A mug is a sturdy drinking cup with a handle.",
+    "excluded_reasons": [],
+    "familiarity": "Very familiar in everyday life.",
+    "generation_rank": 8,
+    "id": "c20-08",
+    "name": "mug",
+    "pos": "noun"
+  },
+  {
+    "aliases": [],
+    "ambiguity": "Low; usually means an eating utensil.",
+    "audit": {
+      "id": "c20-09",
+      "missing_aliases": [],
+      "reason": "A clear and accurate definition; the plural noun appropriately refers to the pair of sticks.",
+      "verdict": "pass"
+    },
+    "category": "食器",
+    "clarity": "Clear and widely understood.",
+    "concreteness": "High; tangible objects.",
+    "definition": "Chopsticks are a pair of slender sticks used for picking up food.",
+    "excluded_reasons": [],
+    "familiarity": "Familiar to many English speakers.",
+    "generation_rank": 9,
+    "id": "c20-09",
+    "name": "chopsticks",
+    "pos": "plural noun"
+  },
+  {
+    "aliases": [],
+    "ambiguity": "Low; usually means a dish for holding a cup.",
+    "audit": {
+      "id": "c20-10",
+      "missing_aliases": [],
+      "reason": "A familiar, clear, and accurate definition of a saucer.",
+      "verdict": "pass"
+    },
+    "category": "食器",
+    "clarity": "Clear and specific.",
+    "concreteness": "High; a tangible object.",
+    "definition": "A saucer is a small, shallow dish placed under a cup.",
+    "excluded_reasons": [],
+    "familiarity": "Common but less familiar than basic dishes.",
+    "generation_rank": 10,
+    "id": "c20-10",
+    "name": "saucer",
+    "pos": "noun"
+  }
+]

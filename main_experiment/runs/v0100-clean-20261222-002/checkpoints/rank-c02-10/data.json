@@ -1,0 +1,730 @@
+{
+  "models": {
+    "api": {
+      "model": "gpt-6-luna",
+      "reasoning_effort": "medium",
+      "temperature": null
+    },
+    "embedding": {
+      "id": "sentence-transformers/all-mpnet-base-v2",
+      "revision": "e8c3b32edf5434bc2275fc9bab85f82640a19130"
+    },
+    "models": {
+      "0.5B": {
+        "hidden_size": 896,
+        "id": "Qwen/Qwen2.5-0.5B-Instruct",
+        "layers": 24,
+        "revision": "7ae557604adf67be50417f59c2c2f167def9a775"
+      },
+      "1.5B": {
+        "id": "Qwen/Qwen2.5-1.5B-Instruct",
+        "revision": null
+      },
+      "3B": {
+        "id": "Qwen/Qwen2.5-3B-Instruct",
+        "revision": null
+      },
+      "7B": {
+        "id": "Qwen/Qwen2.5-7B-Instruct",
+        "revision": null
+      }
+    },
+    "primary": "0.5B"
+  },
+  "x": {
+    "aliases": [
+      "starfish"
+    ],
+    "ambiguity": "Low; refers to a familiar marine animal.",
+    "audit": {
+      "id": "c02-10",
+      "missing_aliases": [],
+      "reason": "A familiar, clear noun; the definition accurately describes the usual form of a sea star. “Starfish” is already listed as an alternate name. No direct X–Y relation check applies because X is null.",
+      "verdict": "pass"
+    },
+    "category": "海洋動物",
+    "clarity": "High; its shape is easy to describe.",
+    "concreteness": "High; a visible physical animal.",
+    "definition": "A sea star is a marine animal with a central body and usually five arms.",
+    "excluded_reasons": [],
+    "familiarity": "Moderate; commonly known by name.",
+    "generation_rank": 10,
+    "id": "c02-10",
+    "name": "sea star",
+    "pos": "noun"
+  },
+  "y_candidates": [
+    {
+      "aliases": [
+        "urchin"
+      ],
+      "ambiguity": "Low; names a familiar kind of marine animal.",
+      "audit": {
+        "id": "c02-10-y-01",
+        "missing_aliases": [
+          "urchin"
+        ],
+        "reason": "Clear and accurate for the familiar marine animal. It is a noun and is neither synonymous with nor a direct hypernym or hyponym of sea star.",
+        "verdict": "pass"
+      },
+      "category": "海洋動物",
+      "clarity": "High; its round body and spines are easy to describe.",
+      "concreteness": "High; a visible physical animal.",
+      "definition": "A sea urchin is a round marine animal covered with movable spines.",
+      "dxy": 0.4086461067199707,
+      "eligible": false,
+      "excluded_reasons": [
+        "token_difference"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "Moderate; commonly recognized by name.",
+      "generation_rank": 1,
+      "id": "c02-10-y-01",
+      "name": "sea urchin",
+      "pair_id": "c02-10-01",
+      "pos": "noun",
+      "rank": null,
+      "token_diff": 2,
+      "x_id": "c02-10",
+      "x_tokens": 2,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.4413538932800293,
+      "y_tokens": 4
+    },
+    {
+      "aliases": [
+        "octopod"
+      ],
+      "ambiguity": "Low; clearly refers to a marine animal.",
+      "audit": {
+        "id": "c02-10-y-02",
+        "missing_aliases": [
+          "octopod"
+        ],
+        "reason": "Clear and accurate; octopuses have eight arms. It is a noun and has no direct synonym, alias, or hypernym/hyponym relation to sea star.",
+        "verdict": "pass"
+      },
+      "category": "海洋動物",
+      "clarity": "High; its eight arms are distinctive.",
+      "concreteness": "High; a visible physical animal.",
+      "definition": "An octopus is a marine animal with a soft body and eight arms.",
+      "dxy": 0.3944978713989258,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "High; widely known.",
+      "generation_rank": 2,
+      "id": "c02-10-y-02",
+      "name": "octopus",
+      "pair_id": "c02-10-02",
+      "pos": "noun",
+      "rank": 16,
+      "token_diff": 0,
+      "x_id": "c02-10",
+      "x_tokens": 2,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.4555021286010742,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Low; commonly refers to the animal.",
+      "audit": {
+        "id": "c02-10-y-03",
+        "missing_aliases": [],
+        "reason": "A familiar, clear noun definition; broad shell and paired pincers are characteristic of crabs. No direct synonym or hypernym/hyponym relation to sea star.",
+        "verdict": "pass"
+      },
+      "category": "海洋動物",
+      "clarity": "High; its shell and pincers are easy to identify.",
+      "concreteness": "High; a visible physical animal.",
+      "definition": "A crab is a crustacean with a broad shell and two pincers.",
+      "dxy": 0.4589076638221741,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "High; widely known.",
+      "generation_rank": 3,
+      "id": "c02-10-y-03",
+      "name": "crab",
+      "pair_id": "c02-10-03",
+      "pos": "noun",
+      "rank": 14,
+      "token_diff": 0,
+      "x_id": "c02-10",
+      "x_tokens": 2,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.3910923361778259,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [
+        "sea jelly"
+      ],
+      "ambiguity": "Low; commonly refers to a marine animal.",
+      "audit": {
+        "id": "c02-10-y-04",
+        "missing_aliases": [
+          "sea jelly"
+        ],
+        "reason": "Clear and broadly accurate; jellyfish are not fish, but the familiar name is well established. It is a noun unrelated to sea star by synonymy or direct hypernym/hyponym relation.",
+        "verdict": "pass"
+      },
+      "category": "海洋動物",
+      "clarity": "High; its bell and tentacles are distinctive.",
+      "concreteness": "High; a visible physical animal.",
+      "definition": "A jellyfish is a soft-bodied marine animal with a bell-shaped body and trailing tentacles.",
+      "dxy": 0.4743327498435974,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "High; widely known.",
+      "generation_rank": 4,
+      "id": "c02-10-y-04",
+      "name": "jellyfish",
+      "pair_id": "c02-10-04",
+      "pos": "noun",
+      "rank": 13,
+      "token_diff": 1,
+      "x_id": "c02-10",
+      "x_tokens": 2,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.37566725015640257,
+      "y_tokens": 3
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Low; clearly names a shellfish.",
+      "audit": {
+        "id": "c02-10-y-05",
+        "missing_aliases": [],
+        "reason": "Clear and accurate for a clam. It is a noun and is neither synonymous with nor a direct hypernym or hyponym of sea star.",
+        "verdict": "pass"
+      },
+      "category": "海洋動物",
+      "clarity": "High; its paired shell is easy to describe.",
+      "concreteness": "High; a tangible animal with a visible shell.",
+      "definition": "A clam is a mollusk with a soft body enclosed by two hinged shells.",
+      "dxy": 0.5451478958129883,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "High; commonly known as food.",
+      "generation_rank": 5,
+      "id": "c02-10-y-05",
+      "name": "clam",
+      "pair_id": "c02-10-05",
+      "pos": "noun",
+      "rank": 9,
+      "token_diff": 0,
+      "x_id": "c02-10",
+      "x_tokens": 2,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.3048521041870117,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [
+        "sea horse"
+      ],
+      "ambiguity": "Low; clearly names a distinctive marine animal.",
+      "audit": {
+        "id": "c02-10-y-06",
+        "missing_aliases": [
+          "sea horse"
+        ],
+        "reason": "Clear and accurate for the familiar fish. It is a noun and has no direct synonym, alias, or hypernym/hyponym relation to sea star.",
+        "verdict": "pass"
+      },
+      "category": "海洋動物",
+      "clarity": "High; its shape is distinctive.",
+      "concreteness": "High; a visible physical animal.",
+      "definition": "A seahorse is a small marine fish with an upright body and a curled tail.",
+      "dxy": 0.444621741771698,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "High; widely recognized.",
+      "generation_rank": 6,
+      "id": "c02-10-y-06",
+      "name": "seahorse",
+      "pair_id": "c02-10-06",
+      "pos": "noun",
+      "rank": 15,
+      "token_diff": 1,
+      "x_id": "c02-10",
+      "x_tokens": 2,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.405378258228302,
+      "y_tokens": 3
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Low; commonly refers to the marine mammal.",
+      "audit": {
+        "id": "c02-10-y-07",
+        "missing_aliases": [],
+        "reason": "The definition is clear, but beaklike snouts are not characteristic of every dolphin, so it may overstate a variable feature. It is a noun with no direct synonym or hypernym/hyponym relation to sea star.",
+        "verdict": "uncertain"
+      },
+      "category": "海洋動物",
+      "clarity": "High; its body shape and snout are recognizable.",
+      "concreteness": "High; a visible physical animal.",
+      "definition": "A dolphin is an intelligent marine mammal with a streamlined body and a beaklike snout.",
+      "dxy": 0.5254223942756653,
+      "eligible": false,
+      "excluded_reasons": [
+        "concept_audit_uncertain"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "High; widely known.",
+      "generation_rank": 7,
+      "id": "c02-10-y-07",
+      "name": "dolphin",
+      "pair_id": "c02-10-07",
+      "pos": "noun",
+      "rank": null,
+      "token_diff": 1,
+      "x_id": "c02-10",
+      "x_tokens": 2,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.3245776057243347,
+      "y_tokens": 3
+    },
+    {
+      "aliases": [
+        "marine turtle"
+      ],
+      "ambiguity": "Low; clearly refers to a marine reptile.",
+      "audit": {
+        "id": "c02-10-y-08",
+        "missing_aliases": [
+          "marine turtle"
+        ],
+        "reason": "Clear and accurate for sea turtles. It is a noun and is neither synonymous with nor a direct hypernym or hyponym of sea star.",
+        "verdict": "pass"
+      },
+      "category": "海洋動物",
+      "clarity": "High; its flippers and shell are easy to identify.",
+      "concreteness": "High; a visible physical animal.",
+      "definition": "A sea turtle is a marine reptile with flippers and a protective shell.",
+      "dxy": 0.4941346049308777,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "High; widely known.",
+      "generation_rank": 8,
+      "id": "c02-10-y-08",
+      "name": "sea turtle",
+      "pair_id": "c02-10-08",
+      "pos": "noun",
+      "rank": 11,
+      "token_diff": 0,
+      "x_id": "c02-10",
+      "x_tokens": 2,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.3558653950691223,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [
+        "anemone"
+      ],
+      "ambiguity": "Low; the marine meaning is clear.",
+      "audit": {
+        "id": "c02-10-y-09",
+        "missing_aliases": [],
+        "reason": "Clear and accurate. “Anemone” is already listed as an alternate name; the noun has no direct synonym or hypernym/hyponym relation to sea star.",
+        "verdict": "pass"
+      },
+      "category": "海洋動物",
+      "clarity": "High; its tentacles give it a distinctive appearance.",
+      "concreteness": "High; a visible animal attached to a surface.",
+      "definition": "A sea anemone is a marine animal with a soft body surrounded by tentacles.",
+      "dxy": 0.40171170234680176,
+      "eligible": false,
+      "excluded_reasons": [
+        "token_difference"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "Moderate; commonly encountered in nature education.",
+      "generation_rank": 9,
+      "id": "c02-10-y-09",
+      "name": "sea anemone",
+      "pair_id": "c02-10-09",
+      "pos": "noun",
+      "rank": null,
+      "token_diff": 2,
+      "x_id": "c02-10",
+      "x_tokens": 2,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.4482882976531982,
+      "y_tokens": 4
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Moderate; the word can also name a color.",
+      "audit": {
+        "id": "c02-10-y-10",
+        "missing_aliases": [],
+        "reason": "The definition describes hard, reef-forming coral but is too narrow for coral generally, which also includes forms that do not build hard structures. It is a noun and has no direct synonym or hypernym/hyponym relation to sea star.",
+        "verdict": "uncertain"
+      },
+      "category": "海洋動物",
+      "clarity": "High; its reef-forming structure is easy to explain.",
+      "concreteness": "High; reef structures are visible and tangible.",
+      "definition": "Coral is a marine organism that forms hard structures from a colony of tiny animals.",
+      "dxy": 0.5693020820617676,
+      "eligible": false,
+      "excluded_reasons": [
+        "concept_audit_uncertain"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "High; widely known in connection with reefs.",
+      "generation_rank": 10,
+      "id": "c02-10-y-10",
+      "name": "coral",
+      "pair_id": "c02-10-10",
+      "pos": "noun",
+      "rank": null,
+      "token_diff": 0,
+      "x_id": "c02-10",
+      "x_tokens": 2,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.2806979179382324,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [
+        "holothurian"
+      ],
+      "ambiguity": "Low; clearly names a marine animal.",
+      "audit": {
+        "id": "c02-10-y-11",
+        "missing_aliases": [
+          "holothurian"
+        ],
+        "reason": "Clear and broadly accurate for a sea cucumber. It is a noun and has no direct synonym or hypernym/hyponym relation to sea star.",
+        "verdict": "pass"
+      },
+      "category": "海洋動物",
+      "clarity": "High; its elongated shape is easy to describe.",
+      "concreteness": "High; a visible physical animal.",
+      "definition": "A sea cucumber is a soft-bodied marine animal with a long, rounded body.",
+      "dxy": 0.5039969086647034,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Moderate; less familiar than many marine animals.",
+      "generation_rank": 11,
+      "id": "c02-10-y-11",
+      "name": "sea cucumber",
+      "pair_id": "c02-10-11",
+      "pos": "noun",
+      "rank": 10,
+      "token_diff": 0,
+      "x_id": "c02-10",
+      "x_tokens": 2,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.3460030913352966,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [
+        "sea biscuit",
+        "sea cookie"
+      ],
+      "ambiguity": "Low; clearly names a marine animal.",
+      "audit": {
+        "id": "c02-10-y-12",
+        "missing_aliases": [
+          "sea biscuit",
+          "sea cookie"
+        ],
+        "reason": "Clear and accurate for a sand dollar. It is a noun and is not synonymous with, or a direct hypernym or hyponym of, sea star.",
+        "verdict": "pass"
+      },
+      "category": "海洋動物",
+      "clarity": "High; its flat circular shape is distinctive.",
+      "concreteness": "High; its skeleton is a tangible object.",
+      "definition": "A sand dollar is a flat, round marine animal with a hard, patterned skeleton.",
+      "dxy": 0.5466786026954651,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Moderate; commonly recognized from beaches.",
+      "generation_rank": 12,
+      "id": "c02-10-y-12",
+      "name": "sand dollar",
+      "pair_id": "c02-10-12",
+      "pos": "noun",
+      "rank": 8,
+      "token_diff": 0,
+      "x_id": "c02-10",
+      "x_tokens": 2,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.3033213973045349,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Low; clearly names marine seaweed.",
+      "audit": {
+        "id": "c02-10-y-13",
+        "missing_aliases": [],
+        "reason": "Clear and accurate for kelp; the marine-plant meaning is clear despite the category label. It is a noun with no direct synonym or hypernym/hyponym relation to sea star.",
+        "verdict": "pass"
+      },
+      "category": "海洋動物",
+      "clarity": "High; its long fronds and underwater habitat are easy to describe.",
+      "concreteness": "High; a visible aquatic organism.",
+      "definition": "Kelp is a large brown seaweed that grows in underwater forests.",
+      "dxy": 0.6151828765869141,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": true,
+      "familiarity": "Moderate; widely encountered in descriptions of coastal waters.",
+      "generation_rank": 13,
+      "id": "c02-10-y-13",
+      "name": "kelp",
+      "pair_id": "c02-10-13",
+      "pos": "noun",
+      "rank": 4,
+      "token_diff": 0,
+      "x_id": "c02-10",
+      "x_tokens": 2,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.23481712341308592,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [
+        "sea shell"
+      ],
+      "ambiguity": "Low; commonly means a shell found on the shore.",
+      "audit": {
+        "id": "c02-10-y-14",
+        "missing_aliases": [],
+        "reason": "Clear and familiar; it defines the common beach-found shell sense. It is a noun and has no direct synonym or hypernym/hyponym relation to sea star. “Sea shell” is already listed.",
+        "verdict": "pass"
+      },
+      "category": "海洋動物",
+      "clarity": "High; its source and physical form are clear.",
+      "concreteness": "High; a tangible object.",
+      "definition": "A seashell is the hard outer covering left by a marine mollusk.",
+      "dxy": 0.4802446961402893,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "High; commonly collected at beaches.",
+      "generation_rank": 14,
+      "id": "c02-10-y-14",
+      "name": "seashell",
+      "pair_id": "c02-10-14",
+      "pos": "noun",
+      "rank": 12,
+      "token_diff": 1,
+      "x_id": "c02-10",
+      "x_tokens": 2,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.36975530385971067,
+      "y_tokens": 3
+    },
+    {
+      "aliases": [
+        "rock pool"
+      ],
+      "ambiguity": "Low; clearly refers to a coastal pool.",
+      "audit": {
+        "id": "c02-10-y-15",
+        "missing_aliases": [],
+        "reason": "Clear and accurate for a tide pool. It is a noun and is unrelated to sea star by synonymy or direct hypernym/hyponym relation. “Rock pool” is already listed.",
+        "verdict": "pass"
+      },
+      "category": "海洋動物",
+      "clarity": "High; its location and formation are easy to explain.",
+      "concreteness": "High; a visible natural feature.",
+      "definition": "A tide pool is a small pool of seawater left among rocks when the tide goes out.",
+      "dxy": 0.638924241065979,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": true,
+      "familiarity": "Moderate; familiar to many coastal visitors.",
+      "generation_rank": 15,
+      "id": "c02-10-y-15",
+      "name": "tide pool",
+      "pair_id": "c02-10-15",
+      "pos": "noun",
+      "rank": 3,
+      "token_diff": 1,
+      "x_id": "c02-10",
+      "x_tokens": 2,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.21107575893402097,
+      "y_tokens": 3
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Moderate; the word has several meanings.",
+      "audit": {
+        "id": "c02-10-y-16",
+        "missing_aliases": [],
+        "reason": "The sea-surface meaning is clear and the definition is broadly accurate, though “wave” has other common senses. It is a noun with no direct synonym or hypernym/hyponym relation to sea star.",
+        "verdict": "pass"
+      },
+      "category": "海洋動物",
+      "clarity": "High; its motion is easy to recognize.",
+      "concreteness": "High; a visible movement of water.",
+      "definition": "A wave is a moving rise and fall of water on the surface of the sea.",
+      "dxy": 0.5726910829544067,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "High; a common everyday concept.",
+      "generation_rank": 16,
+      "id": "c02-10-y-16",
+      "name": "wave",
+      "pair_id": "c02-10-16",
+      "pos": "noun",
+      "rank": 7,
+      "token_diff": 1,
+      "x_id": "c02-10",
+      "x_tokens": 2,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.27730891704559324,
+      "y_tokens": 1
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Low; clearly names a navigational structure.",
+      "audit": {
+        "id": "c02-10-y-17",
+        "missing_aliases": [],
+        "reason": "Clear and accurate for a lighthouse. It is a noun and is neither synonymous with nor a direct hypernym or hyponym of sea star.",
+        "verdict": "pass"
+      },
+      "category": "海洋動物",
+      "clarity": "High; its shape and purpose are clear.",
+      "concreteness": "High; a visible physical structure.",
+      "definition": "A lighthouse is a tall coastal tower with a light that guides ships.",
+      "dxy": 0.6071457862854004,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": true,
+      "familiarity": "High; widely known.",
+      "generation_rank": 17,
+      "id": "c02-10-y-17",
+      "name": "lighthouse",
+      "pair_id": "c02-10-17",
+      "pos": "noun",
+      "rank": 5,
+      "token_diff": 0,
+      "x_id": "c02-10",
+      "x_tokens": 2,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.2428542137145996,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [
+        "magnetic compass"
+      ],
+      "ambiguity": "Low; commonly refers to a direction-finding instrument.",
+      "audit": {
+        "id": "c02-10-y-18",
+        "missing_aliases": [
+          "magnetic compass"
+        ],
+        "reason": "Clear and accurate for a magnetic compass. It is a noun and has no direct synonym or hypernym/hyponym relation to sea star.",
+        "verdict": "pass"
+      },
+      "category": "海洋動物",
+      "clarity": "High; its needle and purpose are easy to describe.",
+      "concreteness": "High; a tangible instrument.",
+      "definition": "A compass is an instrument with a needle that points toward magnetic north.",
+      "dxy": 0.7174859046936035,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": true,
+      "familiarity": "High; commonly known.",
+      "generation_rank": 18,
+      "id": "c02-10-y-18",
+      "name": "compass",
+      "pair_id": "c02-10-18",
+      "pos": "noun",
+      "rank": 2,
+      "token_diff": 1,
+      "x_id": "c02-10",
+      "x_tokens": 2,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.13251409530639646,
+      "y_tokens": 1
+    },
+    {
+      "aliases": [
+        "snow crystal"
+      ],
+      "ambiguity": "Low; clearly names an ice crystal.",
+      "audit": {
+        "id": "c02-10-y-19",
+        "missing_aliases": [
+          "snow crystal"
+        ],
+        "reason": "Clear and accurate as a familiar general definition of a snowflake. It is a noun and is unrelated to sea star by synonymy or direct hypernym/hyponym relation.",
+        "verdict": "pass"
+      },
+      "category": "海洋動物",
+      "clarity": "High; its crystalline form is easy to picture.",
+      "concreteness": "High; a physical object, though often delicate.",
+      "definition": "A snowflake is a small ice crystal that forms in the atmosphere and falls as snow.",
+      "dxy": 0.75199955701828,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": true,
+      "familiarity": "High; widely known.",
+      "generation_rank": 19,
+      "id": "c02-10-y-19",
+      "name": "snowflake",
+      "pair_id": "c02-10-19",
+      "pos": "noun",
+      "rank": 1,
+      "token_diff": 0,
+      "x_id": "c02-10",
+      "x_tokens": 2,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.09800044298171995,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Low; the body-part meaning is familiar.",
+      "audit": {
+        "id": "c02-10-y-20",
+        "missing_aliases": [],
+        "reason": "Clear and accurate for the familiar body-part sense. It is a noun and has no direct synonym or hypernym/hyponym relation to sea star.",
+        "verdict": "pass"
+      },
+      "category": "海洋動物",
+      "clarity": "High; its location and features are easy to describe.",
+      "concreteness": "High; a visible body part.",
+      "definition": "A hand is the part of the body at the end of an arm, with fingers and a thumb.",
+      "dxy": 0.583956241607666,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "High; universally familiar.",
+      "generation_rank": 20,
+      "id": "c02-10-y-20",
+      "name": "hand",
+      "pair_id": "c02-10-20",
+      "pos": "noun",
+      "rank": 6,
+      "token_diff": 1,
+      "x_id": "c02-10",
+      "x_tokens": 2,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.26604375839233396,
+      "y_tokens": 1
+    }
+  ]
+}

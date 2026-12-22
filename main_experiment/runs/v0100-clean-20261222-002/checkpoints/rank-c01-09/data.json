@@ -1,0 +1,724 @@
+{
+  "models": {
+    "api": {
+      "model": "gpt-6-luna",
+      "reasoning_effort": "medium",
+      "temperature": null
+    },
+    "embedding": {
+      "id": "sentence-transformers/all-mpnet-base-v2",
+      "revision": "e8c3b32edf5434bc2275fc9bab85f82640a19130"
+    },
+    "models": {
+      "0.5B": {
+        "hidden_size": 896,
+        "id": "Qwen/Qwen2.5-0.5B-Instruct",
+        "layers": 24,
+        "revision": "7ae557604adf67be50417f59c2c2f167def9a775"
+      },
+      "1.5B": {
+        "id": "Qwen/Qwen2.5-1.5B-Instruct",
+        "revision": null
+      },
+      "3B": {
+        "id": "Qwen/Qwen2.5-3B-Instruct",
+        "revision": null
+      },
+      "7B": {
+        "id": "Qwen/Qwen2.5-7B-Instruct",
+        "revision": null
+      }
+    },
+    "primary": "0.5B"
+  },
+  "x": {
+    "aliases": [
+      "cab"
+    ],
+    "ambiguity": "Low",
+    "audit": {
+      "id": "c01-09",
+      "missing_aliases": [],
+      "reason": "A very familiar noun, clearly and generally accurately defined. The listed alias is valid; the car description is a reasonable common-case definition.",
+      "verdict": "pass"
+    },
+    "category": "乗り物",
+    "clarity": "Clear and specific",
+    "concreteness": "Very high",
+    "definition": "A car that carries passengers for a fare.",
+    "excluded_reasons": [],
+    "familiarity": "Very familiar",
+    "generation_rank": 9,
+    "id": "c01-09",
+    "name": "taxi",
+    "pos": "noun"
+  },
+  "y_candidates": [
+    {
+      "aliases": [],
+      "ambiguity": "Low",
+      "audit": {
+        "id": "c01-09-y-01",
+        "missing_aliases": [],
+        "reason": "A familiar noun with a clear, accurate common definition. It is not a synonym, alias, or direct hypernym or hyponym of taxi.",
+        "verdict": "pass"
+      },
+      "category": "乗り物",
+      "clarity": "Clear and specific",
+      "concreteness": "Very high",
+      "definition": "A large road vehicle that carries many passengers along a regular route.",
+      "dxy": 0.19832313060760498,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Very familiar",
+      "generation_rank": 1,
+      "id": "c01-09-y-01",
+      "name": "bus",
+      "pair_id": "c01-09-01",
+      "pos": "noun",
+      "rank": 19,
+      "token_diff": 1,
+      "x_id": "c01-09",
+      "x_tokens": 2,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.651676869392395,
+      "y_tokens": 1
+    },
+    {
+      "aliases": [
+        "limo"
+      ],
+      "ambiguity": "Low",
+      "audit": {
+        "id": "c01-09-y-02",
+        "missing_aliases": [],
+        "reason": "A familiar noun; the definition describes the common sense of a limousine, though hired-driver use is not universal. It is not a synonym, alias, or direct hypernym or hyponym of taxi.",
+        "verdict": "pass"
+      },
+      "category": "乗り物",
+      "clarity": "Clear and specific",
+      "concreteness": "Very high",
+      "definition": "A long, luxurious car driven by a hired driver.",
+      "dxy": 0.33441030979156494,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Very familiar",
+      "generation_rank": 2,
+      "id": "c01-09-y-02",
+      "name": "limousine",
+      "pair_id": "c01-09-02",
+      "pos": "noun",
+      "rank": 17,
+      "token_diff": 1,
+      "x_id": "c01-09",
+      "x_tokens": 2,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.515589690208435,
+      "y_tokens": 3
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Low",
+      "audit": {
+        "id": "c01-09-y-03",
+        "missing_aliases": [],
+        "reason": "A familiar noun with a clear, accurate common definition. It is not a synonym, alias, or direct hypernym or hyponym of taxi.",
+        "verdict": "pass"
+      },
+      "category": "乗り物",
+      "clarity": "Clear and specific",
+      "concreteness": "Very high",
+      "definition": "A vehicle equipped to carry sick or injured people to a hospital.",
+      "dxy": 0.3468911051750183,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Very familiar",
+      "generation_rank": 3,
+      "id": "c01-09-y-03",
+      "name": "ambulance",
+      "pair_id": "c01-09-03",
+      "pos": "noun",
+      "rank": 16,
+      "token_diff": 0,
+      "x_id": "c01-09",
+      "x_tokens": 2,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.5031088948249817,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [
+        "bike",
+        "cycle"
+      ],
+      "ambiguity": "Low",
+      "audit": {
+        "id": "c01-09-y-04",
+        "missing_aliases": [
+          "cycle"
+        ],
+        "reason": "A familiar noun with a clear, accurate definition; “bike” is a valid alternate name. It is not a synonym, alias, or direct hypernym or hyponym of taxi.",
+        "verdict": "pass"
+      },
+      "category": "乗り物",
+      "clarity": "Clear and specific",
+      "concreteness": "Very high",
+      "definition": "A vehicle with two wheels that a person moves by pedaling.",
+      "dxy": 0.5719497799873352,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Very familiar",
+      "generation_rank": 4,
+      "id": "c01-09-y-04",
+      "name": "bicycle",
+      "pair_id": "c01-09-04",
+      "pos": "noun",
+      "rank": 9,
+      "token_diff": 0,
+      "x_id": "c01-09",
+      "x_tokens": 2,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.2780502200126648,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Low",
+      "audit": {
+        "id": "c01-09-y-05",
+        "missing_aliases": [],
+        "reason": "A familiar noun with a clear, accurate common definition. It is not a synonym, alias, or direct hypernym or hyponym of taxi.",
+        "verdict": "pass"
+      },
+      "category": "乗り物",
+      "clarity": "Clear and specific",
+      "concreteness": "Very high",
+      "definition": "A series of connected railway cars pulled by a locomotive or powered cars.",
+      "dxy": 0.4146708846092224,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Very familiar",
+      "generation_rank": 5,
+      "id": "c01-09-y-05",
+      "name": "train",
+      "pair_id": "c01-09-05",
+      "pos": "noun",
+      "rank": 15,
+      "token_diff": 1,
+      "x_id": "c01-09",
+      "x_tokens": 2,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.43532911539077757,
+      "y_tokens": 1
+    },
+    {
+      "aliases": [
+        "ferryboat"
+      ],
+      "ambiguity": "Low",
+      "audit": {
+        "id": "c01-09-y-06",
+        "missing_aliases": [
+          "ferryboat"
+        ],
+        "reason": "A familiar noun with a clear, accurate common definition. It is not a synonym, alias, or direct hypernym or hyponym of taxi.",
+        "verdict": "pass"
+      },
+      "category": "乗り物",
+      "clarity": "Clear and specific",
+      "concreteness": "Very high",
+      "definition": "A boat that carries passengers or vehicles across a body of water.",
+      "dxy": 0.318864107131958,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Familiar",
+      "generation_rank": 6,
+      "id": "c01-09-y-06",
+      "name": "ferry",
+      "pair_id": "c01-09-06",
+      "pos": "noun",
+      "rank": 18,
+      "token_diff": 0,
+      "x_id": "c01-09",
+      "x_tokens": 2,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.531135892868042,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [
+        "aeroplane",
+        "plane"
+      ],
+      "ambiguity": "Low",
+      "audit": {
+        "id": "c01-09-y-07",
+        "missing_aliases": [],
+        "reason": "A familiar noun with a clear, accurate definition; the listed alternate names are valid. It is not a synonym, alias, or direct hypernym or hyponym of taxi.",
+        "verdict": "pass"
+      },
+      "category": "乗り物",
+      "clarity": "Clear and specific",
+      "concreteness": "Very high",
+      "definition": "A powered flying vehicle with fixed wings.",
+      "dxy": 0.5811187624931335,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Very familiar",
+      "generation_rank": 7,
+      "id": "c01-09-y-07",
+      "name": "airplane",
+      "pair_id": "c01-09-07",
+      "pos": "noun",
+      "rank": 7,
+      "token_diff": 0,
+      "x_id": "c01-09",
+      "x_tokens": 2,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.26888123750686643,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Low",
+      "audit": {
+        "id": "c01-09-y-08",
+        "missing_aliases": [],
+        "reason": "A familiar noun with a clear, accurate definition. It is not a synonym, alias, or direct hypernym or hyponym of taxi.",
+        "verdict": "pass"
+      },
+      "category": "乗り物",
+      "clarity": "Clear and specific",
+      "concreteness": "High",
+      "definition": "A person employed to drive someone else's car.",
+      "dxy": 0.4276202917098999,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Familiar",
+      "generation_rank": 8,
+      "id": "c01-09-y-08",
+      "name": "chauffeur",
+      "pair_id": "c01-09-08",
+      "pos": "noun",
+      "rank": 14,
+      "token_diff": 1,
+      "x_id": "c01-09",
+      "x_tokens": 2,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.4223797082901001,
+      "y_tokens": 3
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Medium",
+      "audit": {
+        "id": "c01-09-y-09",
+        "missing_aliases": [],
+        "reason": "A familiar noun; the definition clearly gives a common transport-related sense. It is not a synonym, alias, or direct hypernym or hyponym of taxi.",
+        "verdict": "pass"
+      },
+      "category": "乗り物",
+      "clarity": "Clear in a travel context",
+      "concreteness": "Medium",
+      "definition": "The money paid for a journey on public transport.",
+      "dxy": 0.5472018718719482,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Very familiar",
+      "generation_rank": 9,
+      "id": "c01-09-y-09",
+      "name": "fare",
+      "pair_id": "c01-09-09",
+      "pos": "noun",
+      "rank": 11,
+      "token_diff": 1,
+      "x_id": "c01-09",
+      "x_tokens": 2,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.30279812812805174,
+      "y_tokens": 1
+    },
+    {
+      "aliases": [
+        "stoplight",
+        "traffic signal"
+      ],
+      "ambiguity": "Low",
+      "audit": {
+        "id": "c01-09-y-10",
+        "missing_aliases": [
+          "stoplight"
+        ],
+        "reason": "A familiar noun with a clear, accurate definition; “traffic signal” is a valid alternate name. It is not a synonym, alias, or direct hypernym or hyponym of taxi.",
+        "verdict": "pass"
+      },
+      "category": "乗り物",
+      "clarity": "Clear and specific",
+      "concreteness": "Very high",
+      "definition": "A road signal that controls traffic with colored lights.",
+      "dxy": 0.5807265639305115,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Very familiar",
+      "generation_rank": 10,
+      "id": "c01-09-y-10",
+      "name": "traffic light",
+      "pair_id": "c01-09-10",
+      "pos": "noun",
+      "rank": 8,
+      "token_diff": 0,
+      "x_id": "c01-09",
+      "x_tokens": 2,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.2692734360694885,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [
+        "roadway"
+      ],
+      "ambiguity": "Low",
+      "audit": {
+        "id": "c01-09-y-11",
+        "missing_aliases": [
+          "roadway"
+        ],
+        "reason": "The definition is clear but inaccurate as a general definition: roads need not be paved. The noun is not a synonym, alias, or direct hypernym or hyponym of taxi.",
+        "verdict": "fail"
+      },
+      "category": "乗り物",
+      "clarity": "Clear and specific",
+      "concreteness": "High",
+      "definition": "A paved surface used by vehicles and people to travel between places.",
+      "dxy": 0.47548967599868774,
+      "eligible": false,
+      "excluded_reasons": [
+        "concept_audit_fail"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "Very familiar",
+      "generation_rank": 11,
+      "id": "c01-09-y-11",
+      "name": "road",
+      "pair_id": "c01-09-11",
+      "pos": "noun",
+      "rank": null,
+      "token_diff": 1,
+      "x_id": "c01-09",
+      "x_tokens": 2,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.37451032400131223,
+      "y_tokens": 1
+    },
+    {
+      "aliases": [
+        "tollbooth"
+      ],
+      "ambiguity": "Low",
+      "audit": {
+        "id": "c01-09-y-12",
+        "missing_aliases": [],
+        "reason": "A familiar noun with a clear, accurate common definition; “tollbooth” is a valid alternate spelling. It is not a synonym, alias, or direct hypernym or hyponym of taxi.",
+        "verdict": "pass"
+      },
+      "category": "乗り物",
+      "clarity": "Clear and specific",
+      "concreteness": "Very high",
+      "definition": "A roadside booth where drivers pay to use a road or bridge.",
+      "dxy": 0.42997682094573975,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Familiar",
+      "generation_rank": 12,
+      "id": "c01-09-y-12",
+      "name": "toll booth",
+      "pair_id": "c01-09-12",
+      "pos": "noun",
+      "rank": 13,
+      "token_diff": 1,
+      "x_id": "c01-09",
+      "x_tokens": 2,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.42002317905426023,
+      "y_tokens": 3
+    },
+    {
+      "aliases": [
+        "filling station",
+        "petrol station",
+        "service station"
+      ],
+      "ambiguity": "Low",
+      "audit": {
+        "id": "c01-09-y-13",
+        "missing_aliases": [
+          "service station"
+        ],
+        "reason": "A familiar noun with a clear, accurate definition; the listed regional alternatives are valid. It is not a synonym, alias, or direct hypernym or hyponym of taxi.",
+        "verdict": "pass"
+      },
+      "category": "乗り物",
+      "clarity": "Clear and specific",
+      "concreteness": "Very high",
+      "definition": "A place where drivers can buy fuel for vehicles.",
+      "dxy": 0.44568562507629395,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Very familiar",
+      "generation_rank": 13,
+      "id": "c01-09-y-13",
+      "name": "gas station",
+      "pair_id": "c01-09-13",
+      "pos": "noun",
+      "rank": 12,
+      "token_diff": 0,
+      "x_id": "c01-09",
+      "x_tokens": 2,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.40431437492370603,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [
+        "valise"
+      ],
+      "ambiguity": "Low",
+      "audit": {
+        "id": "c01-09-y-14",
+        "missing_aliases": [
+          "valise"
+        ],
+        "reason": "A familiar noun with a clear, accurate common definition. It is not a synonym, alias, or direct hypernym or hyponym of taxi.",
+        "verdict": "pass"
+      },
+      "category": "乗り物",
+      "clarity": "Clear and specific",
+      "concreteness": "Very high",
+      "definition": "A portable case used for carrying clothes and other belongings while traveling.",
+      "dxy": 0.6035054326057434,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Very familiar",
+      "generation_rank": 14,
+      "id": "c01-09-y-14",
+      "name": "suitcase",
+      "pair_id": "c01-09-14",
+      "pos": "noun",
+      "rank": 6,
+      "token_diff": 0,
+      "x_id": "c01-09",
+      "x_tokens": 2,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.24649456739425657,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Medium",
+      "audit": {
+        "id": "c01-09-y-15",
+        "missing_aliases": [],
+        "reason": "A familiar noun with a clear general definition, though maps can also be digital rather than drawings. It is not a synonym, alias, or direct hypernym or hyponym of taxi.",
+        "verdict": "pass"
+      },
+      "category": "乗り物",
+      "clarity": "Clear and specific",
+      "concreteness": "High",
+      "definition": "A drawing that shows the features and locations of an area.",
+      "dxy": 0.8826068043708801,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": true,
+      "familiarity": "Very familiar",
+      "generation_rank": 15,
+      "id": "c01-09-y-15",
+      "name": "map",
+      "pair_id": "c01-09-15",
+      "pos": "noun",
+      "rank": 1,
+      "token_diff": 1,
+      "x_id": "c01-09",
+      "x_tokens": 2,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.03260680437088015,
+      "y_tokens": 1
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Low",
+      "audit": {
+        "id": "c01-09-y-16",
+        "missing_aliases": [],
+        "reason": "A familiar noun with a clear, accurate common definition. It is not a synonym, alias, or direct hypernym or hyponym of taxi.",
+        "verdict": "pass"
+      },
+      "category": "乗り物",
+      "clarity": "Clear and specific",
+      "concreteness": "High",
+      "definition": "A business that provides rooms for people to stay in temporarily.",
+      "dxy": 0.6234568953514099,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": true,
+      "familiarity": "Very familiar",
+      "generation_rank": 16,
+      "id": "c01-09-y-16",
+      "name": "hotel",
+      "pair_id": "c01-09-16",
+      "pos": "noun",
+      "rank": 5,
+      "token_diff": 1,
+      "x_id": "c01-09",
+      "x_tokens": 2,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.22654310464859007,
+      "y_tokens": 1
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Medium",
+      "audit": {
+        "id": "c01-09-y-17",
+        "missing_aliases": [],
+        "reason": "A familiar noun with a clear definition covering common travel and event senses. It is not a synonym, alias, or direct hypernym or hyponym of taxi.",
+        "verdict": "pass"
+      },
+      "category": "乗り物",
+      "clarity": "Clear in a travel context",
+      "concreteness": "Medium",
+      "definition": "A document or record that gives someone permission to travel or enter an event.",
+      "dxy": 0.6968629360198975,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": true,
+      "familiarity": "Very familiar",
+      "generation_rank": 17,
+      "id": "c01-09-y-17",
+      "name": "ticket",
+      "pair_id": "c01-09-17",
+      "pos": "noun",
+      "rank": 3,
+      "token_diff": 1,
+      "x_id": "c01-09",
+      "x_tokens": 2,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.15313706398010252,
+      "y_tokens": 1
+    },
+    {
+      "aliases": [
+        "eatery"
+      ],
+      "ambiguity": "Low",
+      "audit": {
+        "id": "c01-09-y-18",
+        "missing_aliases": [
+          "eatery"
+        ],
+        "reason": "A familiar noun with a clear, accurate common definition. It is not a synonym, alias, or direct hypernym or hyponym of taxi.",
+        "verdict": "pass"
+      },
+      "category": "乗り物",
+      "clarity": "Clear and specific",
+      "concreteness": "High",
+      "definition": "A place where people pay to have meals prepared and served.",
+      "dxy": 0.5640736818313599,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Very familiar",
+      "generation_rank": 18,
+      "id": "c01-09-y-18",
+      "name": "restaurant",
+      "pair_id": "c01-09-18",
+      "pos": "noun",
+      "rank": 10,
+      "token_diff": 1,
+      "x_id": "c01-09",
+      "x_tokens": 2,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.2859263181686401,
+      "y_tokens": 1
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Low",
+      "audit": {
+        "id": "c01-09-y-19",
+        "missing_aliases": [],
+        "reason": "A familiar noun with a clear, accurate common definition. It is not a synonym, alias, or direct hypernym or hyponym of taxi.",
+        "verdict": "pass"
+      },
+      "category": "乗り物",
+      "clarity": "Clear and specific",
+      "concreteness": "Very high",
+      "definition": "A chair with wheels used by someone who has difficulty walking.",
+      "dxy": 0.7795607447624207,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": true,
+      "familiarity": "Very familiar",
+      "generation_rank": 19,
+      "id": "c01-09-y-19",
+      "name": "wheelchair",
+      "pair_id": "c01-09-19",
+      "pos": "noun",
+      "rank": 2,
+      "token_diff": 0,
+      "x_id": "c01-09",
+      "x_tokens": 2,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.07043925523757932,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [
+        "letter box",
+        "postbox"
+      ],
+      "ambiguity": "Medium",
+      "audit": {
+        "id": "c01-09-y-20",
+        "missing_aliases": [
+          "postbox"
+        ],
+        "reason": "A familiar noun with a clear, accurate definition; “letter box” is a valid alternate name. It is not a synonym, alias, or direct hypernym or hyponym of taxi.",
+        "verdict": "pass"
+      },
+      "category": "乗り物",
+      "clarity": "Clear and specific",
+      "concreteness": "Very high",
+      "definition": "A box where letters and other mail are placed for collection or delivery.",
+      "dxy": 0.639045238494873,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": true,
+      "familiarity": "Very familiar",
+      "generation_rank": 20,
+      "id": "c01-09-y-20",
+      "name": "mailbox",
+      "pair_id": "c01-09-20",
+      "pos": "noun",
+      "rank": 4,
+      "token_diff": 1,
+      "x_id": "c01-09",
+      "x_tokens": 2,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.21095476150512693,
+      "y_tokens": 1
+    }
+  ]
+}

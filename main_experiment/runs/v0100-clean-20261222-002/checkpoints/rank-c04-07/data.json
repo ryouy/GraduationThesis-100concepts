@@ -1,0 +1,720 @@
+{
+  "models": {
+    "api": {
+      "model": "gpt-6-luna",
+      "reasoning_effort": "medium",
+      "temperature": null
+    },
+    "embedding": {
+      "id": "sentence-transformers/all-mpnet-base-v2",
+      "revision": "e8c3b32edf5434bc2275fc9bab85f82640a19130"
+    },
+    "models": {
+      "0.5B": {
+        "hidden_size": 896,
+        "id": "Qwen/Qwen2.5-0.5B-Instruct",
+        "layers": 24,
+        "revision": "7ae557604adf67be50417f59c2c2f167def9a775"
+      },
+      "1.5B": {
+        "id": "Qwen/Qwen2.5-1.5B-Instruct",
+        "revision": null
+      },
+      "3B": {
+        "id": "Qwen/Qwen2.5-3B-Instruct",
+        "revision": null
+      },
+      "7B": {
+        "id": "Qwen/Qwen2.5-7B-Instruct",
+        "revision": null
+      }
+    },
+    "primary": "0.5B"
+  },
+  "x": {
+    "aliases": [],
+    "ambiguity": "Low; commonly refers to a simple seat without a back.",
+    "audit": {
+      "id": "c04-07",
+      "missing_aliases": [],
+      "reason": "Clear and accurate as a general definition of a stool.",
+      "verdict": "pass"
+    },
+    "category": "家具",
+    "clarity": "Clear and easy to understand.",
+    "concreteness": "Highly concrete and easy to picture.",
+    "definition": "A stool is a seat, usually for one person, without a back or arms.",
+    "excluded_reasons": [],
+    "familiarity": "Familiar in homes, kitchens, and public spaces.",
+    "generation_rank": 7,
+    "id": "c04-07",
+    "name": "stool",
+    "pos": "noun"
+  },
+  "y_candidates": [
+    {
+      "aliases": [],
+      "ambiguity": "Low; a familiar type of single-person seat.",
+      "audit": {
+        "id": "c04-07-y-01",
+        "missing_aliases": [],
+        "reason": "Familiar, clear, and generally accurate; a chair usually has a back and four legs. It is a noun and is neither synonymous with nor a direct hypernym or hyponym of stool.",
+        "verdict": "pass"
+      },
+      "category": "家具",
+      "clarity": "Clear and easy to understand.",
+      "concreteness": "Highly concrete and easy to picture.",
+      "definition": "A chair is a seat for one person that usually has a back and four legs.",
+      "dxy": 0.272045373916626,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Very familiar in homes and public spaces.",
+      "generation_rank": 1,
+      "id": "c04-07-y-01",
+      "name": "chair",
+      "pair_id": "c04-07-01",
+      "pos": "noun",
+      "rank": 19,
+      "token_diff": 1,
+      "x_id": "c04-07",
+      "x_tokens": 2,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.577954626083374,
+      "y_tokens": 1
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Low; commonly refers to a long shared seat.",
+      "audit": {
+        "id": "c04-07-y-02",
+        "missing_aliases": [],
+        "reason": "Familiar, clear, and accurate as a general definition. It is a noun and is neither synonymous with nor a direct hypernym or hyponym of stool.",
+        "verdict": "pass"
+      },
+      "category": "家具",
+      "clarity": "Clear and easy to understand.",
+      "concreteness": "Highly concrete and easy to picture.",
+      "definition": "A bench is a long seat for two or more people, often placed in a public or outdoor area.",
+      "dxy": 0.4078866243362427,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Familiar in parks, gardens, and public spaces.",
+      "generation_rank": 2,
+      "id": "c04-07-y-02",
+      "name": "bench",
+      "pair_id": "c04-07-02",
+      "pos": "noun",
+      "rank": 18,
+      "token_diff": 1,
+      "x_id": "c04-07",
+      "x_tokens": 2,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.4421133756637573,
+      "y_tokens": 1
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Low; a common piece of furniture with a flat surface.",
+      "audit": {
+        "id": "c04-07-y-03",
+        "missing_aliases": [],
+        "reason": "Familiar, clear, and accurate as a general definition. It is a noun and is neither synonymous with nor a direct hypernym or hyponym of stool.",
+        "verdict": "pass"
+      },
+      "category": "家具",
+      "clarity": "Clear and easy to understand.",
+      "concreteness": "Highly concrete and easy to picture.",
+      "definition": "A table is a piece of furniture with a flat top supported by legs or a base.",
+      "dxy": 0.46211886405944824,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Very familiar in homes and workplaces.",
+      "generation_rank": 3,
+      "id": "c04-07-y-03",
+      "name": "table",
+      "pair_id": "c04-07-03",
+      "pos": "noun",
+      "rank": 17,
+      "token_diff": 1,
+      "x_id": "c04-07",
+      "x_tokens": 2,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.38788113594055174,
+      "y_tokens": 1
+    },
+    {
+      "aliases": [
+        "writing desk"
+      ],
+      "ambiguity": "Low; commonly refers to a work surface with storage or leg support.",
+      "audit": {
+        "id": "c04-07-y-04",
+        "missing_aliases": [
+          "writing desk"
+        ],
+        "reason": "Familiar, clear, and accurate as a general definition. It is a noun and is neither synonymous with nor a direct hypernym or hyponym of stool.",
+        "verdict": "pass"
+      },
+      "category": "家具",
+      "clarity": "Clear and easy to understand.",
+      "concreteness": "Highly concrete and easy to picture.",
+      "definition": "A desk is a table used for writing, reading, or working.",
+      "dxy": 0.560495138168335,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Very familiar in homes, schools, and offices.",
+      "generation_rank": 4,
+      "id": "c04-07-y-04",
+      "name": "desk",
+      "pair_id": "c04-07-04",
+      "pos": "noun",
+      "rank": 12,
+      "token_diff": 1,
+      "x_id": "c04-07",
+      "x_tokens": 2,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.289504861831665,
+      "y_tokens": 1
+    },
+    {
+      "aliases": [
+        "couch"
+      ],
+      "ambiguity": "Low; commonly refers to a large upholstered seat.",
+      "audit": {
+        "id": "c04-07-y-05",
+        "missing_aliases": [],
+        "reason": "Familiar, clear, and accurate as a general definition. Couch is already given as an alias. It is a noun and is neither synonymous with nor a direct hypernym or hyponym of stool.",
+        "verdict": "pass"
+      },
+      "category": "家具",
+      "clarity": "Clear and easy to understand.",
+      "concreteness": "Highly concrete and easy to picture.",
+      "definition": "A sofa is a long, upholstered seat with a back and arms for several people.",
+      "dxy": 0.491349458694458,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Very familiar in homes and waiting areas.",
+      "generation_rank": 5,
+      "id": "c04-07-y-05",
+      "name": "sofa",
+      "pair_id": "c04-07-05",
+      "pos": "noun",
+      "rank": 16,
+      "token_diff": 0,
+      "x_id": "c04-07",
+      "x_tokens": 2,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.35865054130554197,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [
+        "easy chair"
+      ],
+      "ambiguity": "Low; a familiar kind of chair with arm supports.",
+      "audit": {
+        "id": "c04-07-y-06",
+        "missing_aliases": [
+          "easy chair"
+        ],
+        "reason": "Familiar, clear, and accurate; an armchair is a type of chair with supports for the arms. It is a noun and is neither synonymous with nor a direct hypernym or hyponym of stool.",
+        "verdict": "pass"
+      },
+      "category": "家具",
+      "clarity": "Clear and easy to understand.",
+      "concreteness": "Highly concrete and easy to picture.",
+      "definition": "An armchair is a comfortable chair with side supports for the arms.",
+      "dxy": 0.5193140506744385,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Familiar in homes and lounges.",
+      "generation_rank": 6,
+      "id": "c04-07-y-06",
+      "name": "armchair",
+      "pair_id": "c04-07-06",
+      "pos": "noun",
+      "rank": 15,
+      "token_diff": 0,
+      "x_id": "c04-07",
+      "x_tokens": 2,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.3306859493255615,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [
+        "cupboard"
+      ],
+      "ambiguity": "Low; commonly refers to furniture used for storage.",
+      "audit": {
+        "id": "c04-07-y-07",
+        "missing_aliases": [
+          "cupboard"
+        ],
+        "reason": "Familiar, clear, and accurate as a general definition. It is a noun and is neither synonymous with nor a direct hypernym or hyponym of stool.",
+        "verdict": "pass"
+      },
+      "category": "家具",
+      "clarity": "Clear and easy to understand.",
+      "concreteness": "Highly concrete and easy to picture.",
+      "definition": "A cabinet is a piece of furniture with shelves or drawers behind doors.",
+      "dxy": 0.5306623578071594,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Very familiar in kitchens, bathrooms, and offices.",
+      "generation_rank": 7,
+      "id": "c04-07-y-07",
+      "name": "cabinet",
+      "pair_id": "c04-07-07",
+      "pos": "noun",
+      "rank": 13,
+      "token_diff": 0,
+      "x_id": "c04-07",
+      "x_tokens": 2,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.31933764219284055,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [
+        "bookshelf"
+      ],
+      "ambiguity": "Low; a familiar type of shelving for books.",
+      "audit": {
+        "id": "c04-07-y-08",
+        "missing_aliases": [],
+        "reason": "Familiar, clear, and accurate. Bookshelf is already given as an alias. It is a noun and is neither synonymous with nor a direct hypernym or hyponym of stool.",
+        "verdict": "pass"
+      },
+      "category": "家具",
+      "clarity": "Clear and easy to understand.",
+      "concreteness": "Highly concrete and easy to picture.",
+      "definition": "A bookcase is a piece of furniture with shelves for storing books.",
+      "dxy": 0.615778923034668,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Familiar in homes, schools, and libraries.",
+      "generation_rank": 8,
+      "id": "c04-07-y-08",
+      "name": "bookcase",
+      "pair_id": "c04-07-08",
+      "pos": "noun",
+      "rank": 7,
+      "token_diff": 0,
+      "x_id": "c04-07",
+      "x_tokens": 2,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.234221076965332,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Low; commonly refers to furniture used for sleeping.",
+      "audit": {
+        "id": "c04-07-y-09",
+        "missing_aliases": [],
+        "reason": "Familiar, clear, and accurate as a general definition. It is a noun and is neither synonymous with nor a direct hypernym or hyponym of stool.",
+        "verdict": "pass"
+      },
+      "category": "家具",
+      "clarity": "Clear and easy to understand.",
+      "concreteness": "Highly concrete and easy to picture.",
+      "definition": "A bed is a piece of furniture designed for sleeping or resting.",
+      "dxy": 0.6382914781570435,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": true,
+      "familiarity": "Very familiar in homes and hotels.",
+      "generation_rank": 9,
+      "id": "c04-07-y-09",
+      "name": "bed",
+      "pair_id": "c04-07-09",
+      "pos": "noun",
+      "rank": 4,
+      "token_diff": 1,
+      "x_id": "c04-07",
+      "x_tokens": 2,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.21170852184295652,
+      "y_tokens": 1
+    },
+    {
+      "aliases": [
+        "armoire"
+      ],
+      "ambiguity": "Low; commonly refers to a freestanding clothes cupboard.",
+      "audit": {
+        "id": "c04-07-y-10",
+        "missing_aliases": [
+          "armoire"
+        ],
+        "reason": "Familiar, clear, and accurate as a general definition. It is a noun and is neither synonymous with nor a direct hypernym or hyponym of stool.",
+        "verdict": "pass"
+      },
+      "category": "家具",
+      "clarity": "Clear and easy to understand.",
+      "concreteness": "Highly concrete and easy to picture.",
+      "definition": "A wardrobe is a tall piece of furniture used for storing clothes.",
+      "dxy": 0.5257212519645691,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Familiar in bedrooms and clothing stores.",
+      "generation_rank": 10,
+      "id": "c04-07-y-10",
+      "name": "wardrobe",
+      "pair_id": "c04-07-10",
+      "pos": "noun",
+      "rank": 14,
+      "token_diff": 0,
+      "x_id": "c04-07",
+      "x_tokens": 2,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.3242787480354309,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Low; commonly refers to a household light source.",
+      "audit": {
+        "id": "c04-07-y-11",
+        "missing_aliases": [],
+        "reason": "Familiar, clear, and generally accurate; lamps may use sources other than electricity, as the definition allows. It is a noun and is neither synonymous with nor a direct hypernym or hyponym of stool.",
+        "verdict": "pass"
+      },
+      "category": "家具",
+      "clarity": "Clear and easy to understand.",
+      "concreteness": "Highly concrete and easy to picture.",
+      "definition": "A lamp is a device that produces light, usually using electricity.",
+      "dxy": 0.7359990477561951,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": true,
+      "familiarity": "Very familiar in homes and workplaces.",
+      "generation_rank": 11,
+      "id": "c04-07-y-11",
+      "name": "lamp",
+      "pair_id": "c04-07-11",
+      "pos": "noun",
+      "rank": 2,
+      "token_diff": 1,
+      "x_id": "c04-07",
+      "x_tokens": 2,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.11400095224380491,
+      "y_tokens": 1
+    },
+    {
+      "aliases": [
+        "pillow"
+      ],
+      "ambiguity": "Low; commonly refers to a soft padded support.",
+      "audit": {
+        "id": "c04-07-y-12",
+        "missing_aliases": [
+          "pillow"
+        ],
+        "reason": "Familiar, clear, and accurate as a general definition. It is a noun and is neither synonymous with nor a direct hypernym or hyponym of stool.",
+        "verdict": "pass"
+      },
+      "category": "家具",
+      "clarity": "Clear and easy to understand.",
+      "concreteness": "Highly concrete and easy to picture.",
+      "definition": "A cushion is a soft pad used for comfort or support.",
+      "dxy": 0.6049248576164246,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Very familiar in homes and vehicles.",
+      "generation_rank": 12,
+      "id": "c04-07-y-12",
+      "name": "cushion",
+      "pair_id": "c04-07-12",
+      "pos": "noun",
+      "rank": 10,
+      "token_diff": 1,
+      "x_id": "c04-07",
+      "x_tokens": 2,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.24507514238357542,
+      "y_tokens": 3
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Low; commonly refers to a portable climbing aid.",
+      "audit": {
+        "id": "c04-07-y-13",
+        "missing_aliases": [],
+        "reason": "Familiar, clear, and accurate as a general definition. It is a noun and is neither synonymous with nor a direct hypernym or hyponym of stool.",
+        "verdict": "pass"
+      },
+      "category": "家具",
+      "clarity": "Clear and easy to understand.",
+      "concreteness": "Highly concrete and easy to picture.",
+      "definition": "A ladder is a frame with steps or rungs used for climbing up or down.",
+      "dxy": 0.5838581919670105,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Familiar in homes, garages, and workplaces.",
+      "generation_rank": 13,
+      "id": "c04-07-y-13",
+      "name": "ladder",
+      "pair_id": "c04-07-13",
+      "pos": "noun",
+      "rank": 11,
+      "token_diff": 0,
+      "x_id": "c04-07",
+      "x_tokens": 2,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.2661418080329895,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Low; commonly refers to a rigid container for goods.",
+      "audit": {
+        "id": "c04-07-y-14",
+        "missing_aliases": [],
+        "reason": "Familiar, clear, and accurate as a general definition. It is a noun and is neither synonymous with nor a direct hypernym or hyponym of stool.",
+        "verdict": "pass"
+      },
+      "category": "家具",
+      "clarity": "Clear and easy to understand.",
+      "concreteness": "Highly concrete and easy to picture.",
+      "definition": "A crate is a sturdy box used for storing or transporting goods.",
+      "dxy": 0.6126822829246521,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Familiar in shops, warehouses, and homes.",
+      "generation_rank": 14,
+      "id": "c04-07-y-14",
+      "name": "crate",
+      "pair_id": "c04-07-14",
+      "pos": "noun",
+      "rank": 8,
+      "token_diff": 1,
+      "x_id": "c04-07",
+      "x_tokens": 2,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.23731771707534788,
+      "y_tokens": 1
+    },
+    {
+      "aliases": [
+        "pail"
+      ],
+      "ambiguity": "Low; commonly refers to a handled container.",
+      "audit": {
+        "id": "c04-07-y-15",
+        "missing_aliases": [
+          "pail"
+        ],
+        "reason": "Familiar, clear, and accurate as a general definition. It is a noun and is neither synonymous with nor a direct hypernym or hyponym of stool.",
+        "verdict": "pass"
+      },
+      "category": "家具",
+      "clarity": "Clear and easy to understand.",
+      "concreteness": "Highly concrete and easy to picture.",
+      "definition": "A bucket is a round, open container with a handle, used for carrying liquids or other materials.",
+      "dxy": 0.6056439280509949,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Very familiar in homes and gardens.",
+      "generation_rank": 15,
+      "id": "c04-07-y-15",
+      "name": "bucket",
+      "pair_id": "c04-07-15",
+      "pos": "noun",
+      "rank": 9,
+      "token_diff": 1,
+      "x_id": "c04-07",
+      "x_tokens": 2,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.2443560719490051,
+      "y_tokens": 1
+    },
+    {
+      "aliases": [
+        "coat stand"
+      ],
+      "ambiguity": "Low; commonly refers to a place for hanging outerwear.",
+      "audit": {
+        "id": "c04-07-y-16",
+        "missing_aliases": [],
+        "reason": "Familiar, clear, and accurate. Coat stand is already given as an alias. It is a noun and is neither synonymous with nor a direct hypernym or hyponym of stool.",
+        "verdict": "pass"
+      },
+      "category": "家具",
+      "clarity": "Clear and easy to understand.",
+      "concreteness": "Highly concrete and easy to picture.",
+      "definition": "A coat rack is a stand or set of hooks used for hanging coats and hats.",
+      "dxy": 0.6549839973449707,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": true,
+      "familiarity": "Familiar in homes, schools, and offices.",
+      "generation_rank": 16,
+      "id": "c04-07-y-16",
+      "name": "coat rack",
+      "pair_id": "c04-07-16",
+      "pos": "noun",
+      "rank": 3,
+      "token_diff": 0,
+      "x_id": "c04-07",
+      "x_tokens": 2,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.19501600265502927,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [
+        "looking glass"
+      ],
+      "ambiguity": "Low; commonly refers to a reflective household object.",
+      "audit": {
+        "id": "c04-07-y-17",
+        "missing_aliases": [
+          "looking glass"
+        ],
+        "reason": "Familiar, clear, and accurate as a general definition. It is a noun and is neither synonymous with nor a direct hypernym or hyponym of stool.",
+        "verdict": "pass"
+      },
+      "category": "家具",
+      "clarity": "Clear and easy to understand.",
+      "concreteness": "Highly concrete and easy to picture.",
+      "definition": "A mirror is a smooth surface that reflects an image.",
+      "dxy": 0.7866341471672058,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": true,
+      "familiarity": "Very familiar in homes and public buildings.",
+      "generation_rank": 17,
+      "id": "c04-07-y-17",
+      "name": "mirror",
+      "pair_id": "c04-07-17",
+      "pos": "noun",
+      "rank": 1,
+      "token_diff": 1,
+      "x_id": "c04-07",
+      "x_tokens": 2,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.06336585283279417,
+      "y_tokens": 1
+    },
+    {
+      "aliases": [
+        "pianoforte"
+      ],
+      "ambiguity": "Low; commonly refers to a keyboard musical instrument.",
+      "audit": {
+        "id": "c04-07-y-18",
+        "missing_aliases": [
+          "pianoforte"
+        ],
+        "reason": "The definition incorrectly says the keys strike the strings; pressing a piano key operates a hammer that strikes them. The concept is familiar and the part of speech is correct, but the definition is inaccurate.",
+        "verdict": "fail"
+      },
+      "category": "家具",
+      "clarity": "Clear and easy to understand.",
+      "concreteness": "Highly concrete and easy to picture.",
+      "definition": "A piano is a musical instrument played by pressing keys that strike strings.",
+      "dxy": 0.6697067618370056,
+      "eligible": false,
+      "excluded_reasons": [
+        "concept_audit_fail"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "Familiar in homes, schools, and concert halls.",
+      "generation_rank": 18,
+      "id": "c04-07-y-18",
+      "name": "piano",
+      "pair_id": "c04-07-18",
+      "pos": "noun",
+      "rank": null,
+      "token_diff": 0,
+      "x_id": "c04-07",
+      "x_tokens": 2,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.18029323816299436,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Low; commonly refers to a stand used for artwork.",
+      "audit": {
+        "id": "c04-07-y-19",
+        "missing_aliases": [],
+        "reason": "Familiar, clear, and accurate as a general definition. It is a noun and is neither synonymous with nor a direct hypernym or hyponym of stool.",
+        "verdict": "pass"
+      },
+      "category": "家具",
+      "clarity": "Clear and easy to understand.",
+      "concreteness": "Highly concrete and easy to picture.",
+      "definition": "An easel is a stand that holds a picture or canvas while it is being worked on or displayed.",
+      "dxy": 0.6346068978309631,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": true,
+      "familiarity": "Familiar in art studios and classrooms.",
+      "generation_rank": 19,
+      "id": "c04-07-y-19",
+      "name": "easel",
+      "pair_id": "c04-07-19",
+      "pos": "noun",
+      "rank": 5,
+      "token_diff": 0,
+      "x_id": "c04-07",
+      "x_tokens": 2,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.21539310216903684,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [
+        "valise"
+      ],
+      "ambiguity": "Low; commonly refers to luggage for travel.",
+      "audit": {
+        "id": "c04-07-y-20",
+        "missing_aliases": [
+          "valise"
+        ],
+        "reason": "Familiar, clear, and accurate as a general definition. It is a noun and is neither synonymous with nor a direct hypernym or hyponym of stool.",
+        "verdict": "pass"
+      },
+      "category": "家具",
+      "clarity": "Clear and easy to understand.",
+      "concreteness": "Highly concrete and easy to picture.",
+      "definition": "A suitcase is a portable case used for carrying clothes and other belongings while traveling.",
+      "dxy": 0.6276781558990479,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Very familiar to travelers and households.",
+      "generation_rank": 20,
+      "id": "c04-07-y-20",
+      "name": "suitcase",
+      "pair_id": "c04-07-20",
+      "pos": "noun",
+      "rank": 6,
+      "token_diff": 0,
+      "x_id": "c04-07",
+      "x_tokens": 2,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.22232184410095213,
+      "y_tokens": 2
+    }
+  ]
+}

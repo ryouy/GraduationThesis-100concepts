@@ -1,0 +1,756 @@
+{
+  "models": {
+    "api": {
+      "model": "gpt-6-luna",
+      "reasoning_effort": "medium",
+      "temperature": null
+    },
+    "embedding": {
+      "id": "sentence-transformers/all-mpnet-base-v2",
+      "revision": "e8c3b32edf5434bc2275fc9bab85f82640a19130"
+    },
+    "models": {
+      "0.5B": {
+        "hidden_size": 896,
+        "id": "Qwen/Qwen2.5-0.5B-Instruct",
+        "layers": 24,
+        "revision": "7ae557604adf67be50417f59c2c2f167def9a775"
+      },
+      "1.5B": {
+        "id": "Qwen/Qwen2.5-1.5B-Instruct",
+        "revision": null
+      },
+      "3B": {
+        "id": "Qwen/Qwen2.5-3B-Instruct",
+        "revision": null
+      },
+      "7B": {
+        "id": "Qwen/Qwen2.5-7B-Instruct",
+        "revision": null
+      }
+    },
+    "primary": "0.5B"
+  },
+  "x": {
+    "aliases": [
+      "armoire"
+    ],
+    "ambiguity": "Moderate; can also mean a person's collection of clothes.",
+    "audit": {
+      "id": "c04-10",
+      "missing_aliases": [
+        "armoire"
+      ],
+      "reason": "Clear and accurate for the furniture sense of “wardrobe.” “Armoire” is an obvious alternate name not listed.",
+      "verdict": "pass"
+    },
+    "category": "家具",
+    "clarity": "Clear when used to mean furniture.",
+    "concreteness": "Highly concrete and easy to picture.",
+    "definition": "A wardrobe is a tall piece of furniture with space for hanging or storing clothes.",
+    "excluded_reasons": [],
+    "familiarity": "Familiar, though less common than basic household furniture.",
+    "generation_rank": 10,
+    "id": "c04-10",
+    "name": "wardrobe",
+    "pos": "noun"
+  },
+  "y_candidates": [
+    {
+      "aliases": [
+        "bureau",
+        "chest of drawers"
+      ],
+      "ambiguity": "Low; usually refers to a drawer-equipped piece of furniture.",
+      "audit": {
+        "id": "c04-10-y-01",
+        "missing_aliases": [
+          "bureau"
+        ],
+        "reason": "Familiar noun; definition is clear and accurate. No synonym, alias, or direct hypernym/hyponym relation to the reference concept.",
+        "verdict": "pass"
+      },
+      "category": "家具",
+      "clarity": "Clear in ordinary furniture contexts.",
+      "concreteness": "Highly concrete and easy to picture.",
+      "definition": "A dresser is a piece of furniture with drawers for storing clothes and other items.",
+      "dxy": 0.25905847549438477,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Common household furniture.",
+      "generation_rank": 1,
+      "id": "c04-10-y-01",
+      "name": "dresser",
+      "pair_id": "c04-10-01",
+      "pos": "noun",
+      "rank": 17,
+      "token_diff": 0,
+      "x_id": "c04-10",
+      "x_tokens": 2,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.5909415245056152,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [
+        "coat stand",
+        "coat tree"
+      ],
+      "ambiguity": "Low; usually refers to a fixture for hanging outerwear.",
+      "audit": {
+        "id": "c04-10-y-02",
+        "missing_aliases": [
+          "coat tree"
+        ],
+        "reason": "Familiar noun; definition clearly and accurately covers stand-mounted and wall-mounted coat racks. No direct synonym or taxonomic relation to the reference concept.",
+        "verdict": "pass"
+      },
+      "category": "家具",
+      "clarity": "Clear and specific.",
+      "concreteness": "Highly concrete and easy to picture.",
+      "definition": "A coat rack is a stand or wall-mounted fixture with hooks for hanging coats.",
+      "dxy": 0.42498117685317993,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Common in homes and public spaces.",
+      "generation_rank": 2,
+      "id": "c04-10-y-02",
+      "name": "coat rack",
+      "pair_id": "c04-10-02",
+      "pos": "noun",
+      "rank": 16,
+      "token_diff": 0,
+      "x_id": "c04-10",
+      "x_tokens": 2,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.42501882314682005,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [
+        "coat hanger",
+        "hanger"
+      ],
+      "ambiguity": "Low; usually refers to a device for hanging clothes.",
+      "audit": {
+        "id": "c04-10-y-03",
+        "missing_aliases": [
+          "hanger"
+        ],
+        "reason": "Very familiar noun; definition is clear and accurate. No direct synonym or taxonomic relation to the reference concept.",
+        "verdict": "pass"
+      },
+      "category": "家具",
+      "clarity": "Clear in ordinary contexts.",
+      "concreteness": "Highly concrete and easy to picture.",
+      "definition": "A clothes hanger is a shaped frame used for hanging garments.",
+      "dxy": 0.41118311882019043,
+      "eligible": false,
+      "excluded_reasons": [
+        "token_difference"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "Very familiar household item.",
+      "generation_rank": 3,
+      "id": "c04-10-y-03",
+      "name": "clothes hanger",
+      "pair_id": "c04-10-03",
+      "pos": "noun",
+      "rank": null,
+      "token_diff": 2,
+      "x_id": "c04-10",
+      "x_tokens": 2,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.43881688117980955,
+      "y_tokens": 4
+    },
+    {
+      "aliases": [
+        "shoe organizer",
+        "shoe stand"
+      ],
+      "ambiguity": "Low; usually refers to a shoe-storage fixture.",
+      "audit": {
+        "id": "c04-10-y-04",
+        "missing_aliases": [
+          "shoe organizer"
+        ],
+        "reason": "Familiar noun; definition is clear and accurate. No direct synonym or taxonomic relation to the reference concept.",
+        "verdict": "pass"
+      },
+      "category": "家具",
+      "clarity": "Clear and specific.",
+      "concreteness": "Highly concrete and easy to picture.",
+      "definition": "A shoe rack is a stand or shelf designed for storing shoes.",
+      "dxy": 0.4830997586250305,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Common household item.",
+      "generation_rank": 4,
+      "id": "c04-10-y-04",
+      "name": "shoe rack",
+      "pair_id": "c04-10-04",
+      "pos": "noun",
+      "rank": 13,
+      "token_diff": 1,
+      "x_id": "c04-10",
+      "x_tokens": 2,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.36690024137496946,
+      "y_tokens": 3
+    },
+    {
+      "aliases": [
+        "clothes hamper",
+        "laundry basket",
+        "laundry bin"
+      ],
+      "ambiguity": "Low; usually refers to a container for dirty clothes.",
+      "audit": {
+        "id": "c04-10-y-05",
+        "missing_aliases": [
+          "laundry bin",
+          "clothes hamper"
+        ],
+        "reason": "Familiar noun; definition is clear and accurate, though it specifies the common dirty-laundry use. No direct synonym or taxonomic relation to the reference concept.",
+        "verdict": "pass"
+      },
+      "category": "家具",
+      "clarity": "Clear in household contexts.",
+      "concreteness": "Highly concrete and easy to picture.",
+      "definition": "A laundry hamper is a container for holding clothes that need to be washed.",
+      "dxy": 0.454547643661499,
+      "eligible": false,
+      "excluded_reasons": [
+        "token_difference"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "Common household item.",
+      "generation_rank": 5,
+      "id": "c04-10-y-05",
+      "name": "laundry hamper",
+      "pair_id": "c04-10-05",
+      "pos": "noun",
+      "rank": null,
+      "token_diff": 2,
+      "x_id": "c04-10",
+      "x_tokens": 2,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.39545235633850095,
+      "y_tokens": 4
+    },
+    {
+      "aliases": [
+        "bedside cabinet",
+        "nightstand"
+      ],
+      "ambiguity": "Low; usually refers to a small bedroom table.",
+      "audit": {
+        "id": "c04-10-y-06",
+        "missing_aliases": [],
+        "reason": "Familiar noun; definition is clear and accurate. No direct synonym or taxonomic relation to the reference concept.",
+        "verdict": "pass"
+      },
+      "category": "家具",
+      "clarity": "Clear and specific.",
+      "concreteness": "Highly concrete and easy to picture.",
+      "definition": "A bedside table is a small table placed beside a bed for keeping useful items close at hand.",
+      "dxy": 0.5208826065063477,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Common bedroom furniture.",
+      "generation_rank": 6,
+      "id": "c04-10-y-06",
+      "name": "bedside table",
+      "pair_id": "c04-10-06",
+      "pos": "noun",
+      "rank": 9,
+      "token_diff": 1,
+      "x_id": "c04-10",
+      "x_tokens": 2,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.3291173934936523,
+      "y_tokens": 3
+    },
+    {
+      "aliases": [
+        "bookshelf"
+      ],
+      "ambiguity": "Low; usually refers to shelves designed for books.",
+      "audit": {
+        "id": "c04-10-y-07",
+        "missing_aliases": [],
+        "reason": "Familiar noun; definition is clear and accurate. No direct synonym or taxonomic relation to the reference concept.",
+        "verdict": "pass"
+      },
+      "category": "家具",
+      "clarity": "Clear and specific.",
+      "concreteness": "Highly concrete and easy to picture.",
+      "definition": "A bookcase is a piece of furniture with shelves for storing books.",
+      "dxy": 0.4268120527267456,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Common household furniture.",
+      "generation_rank": 7,
+      "id": "c04-10-y-07",
+      "name": "bookcase",
+      "pair_id": "c04-10-07",
+      "pos": "noun",
+      "rank": 15,
+      "token_diff": 0,
+      "x_id": "c04-10",
+      "x_tokens": 2,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.4231879472732544,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Low; usually refers to a work surface with or without drawers.",
+      "audit": {
+        "id": "c04-10-y-08",
+        "missing_aliases": [],
+        "reason": "Very familiar noun; definition is clear and broadly accurate. No direct synonym or taxonomic relation to the reference concept.",
+        "verdict": "pass"
+      },
+      "category": "家具",
+      "clarity": "Clear in ordinary contexts.",
+      "concreteness": "Highly concrete and easy to picture.",
+      "definition": "A desk is a piece of furniture with a flat surface used for working or studying.",
+      "dxy": 0.5425622463226318,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Very common furniture.",
+      "generation_rank": 8,
+      "id": "c04-10-y-08",
+      "name": "desk",
+      "pair_id": "c04-10-08",
+      "pos": "noun",
+      "rank": 7,
+      "token_diff": 1,
+      "x_id": "c04-10",
+      "x_tokens": 2,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.30743775367736814,
+      "y_tokens": 1
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Low; usually refers to furniture for sleeping.",
+      "audit": {
+        "id": "c04-10-y-09",
+        "missing_aliases": [],
+        "reason": "Very familiar noun; definition is clear and accurate. No direct synonym or taxonomic relation to the reference concept.",
+        "verdict": "pass"
+      },
+      "category": "家具",
+      "clarity": "Clear in ordinary contexts.",
+      "concreteness": "Highly concrete and easy to picture.",
+      "definition": "A bed is a piece of furniture used for sleeping or resting.",
+      "dxy": 0.4506661295890808,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Very common household furniture.",
+      "generation_rank": 9,
+      "id": "c04-10-y-09",
+      "name": "bed",
+      "pair_id": "c04-10-09",
+      "pos": "noun",
+      "rank": 14,
+      "token_diff": 1,
+      "x_id": "c04-10",
+      "x_tokens": 2,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.39933387041091917,
+      "y_tokens": 1
+    },
+    {
+      "aliases": [
+        "looking glass"
+      ],
+      "ambiguity": "Low; its common household meaning is clear.",
+      "audit": {
+        "id": "c04-10-y-10",
+        "missing_aliases": [
+          "looking glass"
+        ],
+        "reason": "Very familiar noun; definition is clear, though broad; a mirror is a reflective surface, not every smooth surface. No direct synonym or taxonomic relation to the reference concept.",
+        "verdict": "pass"
+      },
+      "category": "家具",
+      "clarity": "Clear and concise.",
+      "concreteness": "Highly concrete and easy to picture.",
+      "definition": "A mirror is a smooth surface that reflects an image.",
+      "dxy": 0.8180500864982605,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": true,
+      "familiarity": "Very familiar household object.",
+      "generation_rank": 10,
+      "id": "c04-10-y-10",
+      "name": "mirror",
+      "pair_id": "c04-10-10",
+      "pos": "noun",
+      "rank": 1,
+      "token_diff": 1,
+      "x_id": "c04-10",
+      "x_tokens": 2,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.03194991350173948,
+      "y_tokens": 1
+    },
+    {
+      "aliases": [
+        "travel case",
+        "valise"
+      ],
+      "ambiguity": "Low; usually refers to luggage for travel.",
+      "audit": {
+        "id": "c04-10-y-11",
+        "missing_aliases": [
+          "valise"
+        ],
+        "reason": "Very familiar noun; definition is clear and accurate. No direct synonym or taxonomic relation to the reference concept.",
+        "verdict": "pass"
+      },
+      "category": "家具",
+      "clarity": "Clear in ordinary contexts.",
+      "concreteness": "Highly concrete and easy to picture.",
+      "definition": "A suitcase is a portable case used for carrying clothes and belongings while traveling.",
+      "dxy": 0.49213701486587524,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Very familiar travel item.",
+      "generation_rank": 11,
+      "id": "c04-10-y-11",
+      "name": "suitcase",
+      "pair_id": "c04-10-11",
+      "pos": "noun",
+      "rank": 12,
+      "token_diff": 0,
+      "x_id": "c04-10",
+      "x_tokens": 2,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.35786298513412473,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [
+        "laundry machine",
+        "washer"
+      ],
+      "ambiguity": "Low; usually refers to an appliance for washing clothes.",
+      "audit": {
+        "id": "c04-10-y-12",
+        "missing_aliases": [
+          "laundry machine"
+        ],
+        "reason": "Familiar noun; definition is clear and accurate for the ordinary household appliance. No direct synonym or taxonomic relation to the reference concept.",
+        "verdict": "pass"
+      },
+      "category": "家具",
+      "clarity": "Clear and specific.",
+      "concreteness": "Highly concrete and easy to picture.",
+      "definition": "A washing machine is an appliance that cleans clothes with water and detergent.",
+      "dxy": 0.5688517689704895,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Common household appliance.",
+      "generation_rank": 12,
+      "id": "c04-10-y-12",
+      "name": "washing machine",
+      "pair_id": "c04-10-12",
+      "pos": "noun",
+      "rank": 6,
+      "token_diff": 0,
+      "x_id": "c04-10",
+      "x_tokens": 2,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.2811482310295105,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [
+        "clothes iron",
+        "flatiron"
+      ],
+      "ambiguity": "Moderate; it can also name a metal or a golf club.",
+      "audit": {
+        "id": "c04-10-y-13",
+        "missing_aliases": [
+          "flatiron"
+        ],
+        "reason": "Familiar noun; the clothing-care sense is clear, and the stated definition is accurate. No direct synonym or taxonomic relation to the reference concept.",
+        "verdict": "pass"
+      },
+      "category": "家具",
+      "clarity": "Clear when the clothing-care sense is specified.",
+      "concreteness": "Highly concrete and easy to picture.",
+      "definition": "An iron is a heated appliance used to smooth wrinkles from fabric.",
+      "dxy": 0.6625137329101562,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": true,
+      "familiarity": "Common household appliance.",
+      "generation_rank": 13,
+      "id": "c04-10-y-13",
+      "name": "iron",
+      "pair_id": "c04-10-13",
+      "pos": "noun",
+      "rank": 3,
+      "token_diff": 1,
+      "x_id": "c04-10",
+      "x_tokens": 2,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.18748626708984373,
+      "y_tokens": 1
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Low; usually refers to an upper-body garment.",
+      "audit": {
+        "id": "c04-10-y-14",
+        "missing_aliases": [],
+        "reason": "Very familiar noun; definition is clear and broadly accurate. No direct synonym or taxonomic relation to the reference concept.",
+        "verdict": "pass"
+      },
+      "category": "家具",
+      "clarity": "Clear in ordinary contexts.",
+      "concreteness": "Highly concrete and easy to picture.",
+      "definition": "A shirt is a garment worn on the upper part of the body.",
+      "dxy": 0.6051914691925049,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": true,
+      "familiarity": "Very familiar clothing item.",
+      "generation_rank": 14,
+      "id": "c04-10-y-14",
+      "name": "shirt",
+      "pair_id": "c04-10-14",
+      "pos": "noun",
+      "rank": 5,
+      "token_diff": 1,
+      "x_id": "c04-10",
+      "x_tokens": 2,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.2448085308074951,
+      "y_tokens": 1
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Low; usually refers to a room for sleeping.",
+      "audit": {
+        "id": "c04-10-y-15",
+        "missing_aliases": [],
+        "reason": "Very familiar noun; definition is clear and accurate. No direct synonym or taxonomic relation to the reference concept.",
+        "verdict": "pass"
+      },
+      "category": "家具",
+      "clarity": "Clear and specific.",
+      "concreteness": "Highly concrete and easy to picture.",
+      "definition": "A bedroom is a room in a home primarily used for sleeping.",
+      "dxy": 0.5226982831954956,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Very familiar room in a home.",
+      "generation_rank": 15,
+      "id": "c04-10-y-15",
+      "name": "bedroom",
+      "pair_id": "c04-10-15",
+      "pos": "noun",
+      "rank": 8,
+      "token_diff": 0,
+      "x_id": "c04-10",
+      "x_tokens": 2,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.3273017168045044,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Low; usually refers to a clothing professional.",
+      "audit": {
+        "id": "c04-10-y-16",
+        "missing_aliases": [],
+        "reason": "Familiar noun; definition is clear and accurate. No direct synonym or taxonomic relation to the reference concept.",
+        "verdict": "pass"
+      },
+      "category": "家具",
+      "clarity": "Clear in ordinary contexts.",
+      "concreteness": "Concrete and easy to imagine.",
+      "definition": "A tailor is a person who makes, alters, or repairs clothes.",
+      "dxy": 0.49389219284057617,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Familiar occupation.",
+      "generation_rank": 16,
+      "id": "c04-10-y-16",
+      "name": "tailor",
+      "pair_id": "c04-10-16",
+      "pos": "noun",
+      "rank": 11,
+      "token_diff": 0,
+      "x_id": "c04-10",
+      "x_tokens": 2,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.3561078071594238,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [
+        "fridge",
+        "icebox"
+      ],
+      "ambiguity": "Low; usually refers to a food-cooling appliance.",
+      "audit": {
+        "id": "c04-10-y-17",
+        "missing_aliases": [
+          "icebox"
+        ],
+        "reason": "Very familiar noun; definition is clear and accurate. No direct synonym or taxonomic relation to the reference concept.",
+        "verdict": "pass"
+      },
+      "category": "家具",
+      "clarity": "Clear and specific.",
+      "concreteness": "Highly concrete and easy to picture.",
+      "definition": "A refrigerator is an appliance that keeps food cold.",
+      "dxy": 0.6967942714691162,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": true,
+      "familiarity": "Very common household appliance.",
+      "generation_rank": 17,
+      "id": "c04-10-y-17",
+      "name": "refrigerator",
+      "pair_id": "c04-10-17",
+      "pos": "noun",
+      "rank": 2,
+      "token_diff": 1,
+      "x_id": "c04-10",
+      "x_tokens": 2,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.15320572853088377,
+      "y_tokens": 3
+    },
+    {
+      "aliases": [
+        "file cabinet"
+      ],
+      "ambiguity": "Low; usually refers to office storage furniture.",
+      "audit": {
+        "id": "c04-10-y-18",
+        "missing_aliases": [
+          "file cabinet"
+        ],
+        "reason": "Familiar noun; definition is clear and accurate. No direct synonym or taxonomic relation to the reference concept.",
+        "verdict": "pass"
+      },
+      "category": "家具",
+      "clarity": "Clear and specific.",
+      "concreteness": "Highly concrete and easy to picture.",
+      "definition": "A filing cabinet is a piece of furniture with drawers for storing documents.",
+      "dxy": 0.49621450901031494,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Common in offices and some homes.",
+      "generation_rank": 18,
+      "id": "c04-10-y-18",
+      "name": "filing cabinet",
+      "pair_id": "c04-10-18",
+      "pos": "noun",
+      "rank": 10,
+      "token_diff": 1,
+      "x_id": "c04-10",
+      "x_tokens": 2,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.35378549098968504,
+      "y_tokens": 3
+    },
+    {
+      "aliases": [
+        "jewel box",
+        "jewellery box"
+      ],
+      "ambiguity": "Low; usually refers to a container for jewelry.",
+      "audit": {
+        "id": "c04-10-y-19",
+        "missing_aliases": [
+          "jewellery box"
+        ],
+        "reason": "Familiar noun; definition is clear and accurate. No direct synonym or taxonomic relation to the reference concept.",
+        "verdict": "pass"
+      },
+      "category": "家具",
+      "clarity": "Clear and specific.",
+      "concreteness": "Highly concrete and easy to picture.",
+      "definition": "A jewelry box is a small container for storing jewelry.",
+      "dxy": 0.6564050316810608,
+      "eligible": false,
+      "excluded_reasons": [
+        "token_difference"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "Familiar household item.",
+      "generation_rank": 19,
+      "id": "c04-10-y-19",
+      "name": "jewelry box",
+      "pair_id": "c04-10-19",
+      "pos": "noun",
+      "rank": null,
+      "token_diff": 2,
+      "x_id": "c04-10",
+      "x_tokens": 2,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.1935949683189392,
+      "y_tokens": 4
+    },
+    {
+      "aliases": [
+        "couch",
+        "settee"
+      ],
+      "ambiguity": "Low; usually refers to a living-room seat.",
+      "audit": {
+        "id": "c04-10-y-20",
+        "missing_aliases": [
+          "settee"
+        ],
+        "reason": "Very familiar noun; definition is clear and accurate. No direct synonym or taxonomic relation to the reference concept.",
+        "verdict": "pass"
+      },
+      "category": "家具",
+      "clarity": "Clear in ordinary contexts.",
+      "concreteness": "Highly concrete and easy to picture.",
+      "definition": "A sofa is a long upholstered seat designed for several people.",
+      "dxy": 0.6515825390815735,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": true,
+      "familiarity": "Very common household furniture.",
+      "generation_rank": 20,
+      "id": "c04-10-y-20",
+      "name": "sofa",
+      "pair_id": "c04-10-20",
+      "pos": "noun",
+      "rank": 4,
+      "token_diff": 0,
+      "x_id": "c04-10",
+      "x_tokens": 2,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.1984174609184265,
+      "y_tokens": 2
+    }
+  ]
+}
