@@ -1,0 +1,91 @@
+[
+  {
+    "aliases": [
+      "bloom",
+      "blossom"
+    ],
+    "ambiguity": "Low in the plant context.",
+    "audit": {
+      "id": "c05-11",
+      "missing_aliases": [
+        "bloom"
+      ],
+      "reason": "A familiar noun, and the definition is clear and broadly accurate; flowers are reproductive structures that can produce seeds. “Blossom” is an alternate name, and “bloom” is another common one.",
+      "verdict": "pass"
+    },
+    "category": "植物",
+    "clarity": "Simple and easy to understand.",
+    "concreteness": "Highly concrete and visible.",
+    "definition": "The part of a plant that produces seeds and is often colorful.",
+    "excluded_reasons": [],
+    "familiarity": "Very familiar to most people.",
+    "generation_rank": 1,
+    "id": "c05-11",
+    "name": "flower",
+    "pos": "noun"
+  },
+  {
+    "aliases": [],
+    "ambiguity": "Low in the plant context.",
+    "audit": {
+      "id": "c05-12",
+      "missing_aliases": [],
+      "reason": "A familiar noun, but the definition is too restrictive: some leaves, such as pine needles, are not flat. No obvious missing alternate name for a single leaf.",
+      "verdict": "fail"
+    },
+    "category": "植物",
+    "clarity": "Simple and easy to understand.",
+    "concreteness": "Highly concrete and visible.",
+    "definition": "A flat part of a plant that grows from a stem or branch.",
+    "excluded_reasons": [
+      "concept_audit_fail"
+    ],
+    "familiarity": "Very familiar to most people.",
+    "generation_rank": 2,
+    "id": "c05-12",
+    "name": "leaf",
+    "pos": "noun"
+  },
+  {
+    "aliases": [],
+    "ambiguity": "Low in the plant context.",
+    "audit": {
+      "id": "c05-13",
+      "missing_aliases": [],
+      "reason": "A familiar noun, but seeds are not necessarily small; the definition excludes large seeds. No obvious missing alternate name.",
+      "verdict": "fail"
+    },
+    "category": "植物",
+    "clarity": "Clear and easy to understand.",
+    "concreteness": "Concrete and easy to observe.",
+    "definition": "A small plant part that can grow into a new plant.",
+    "excluded_reasons": [
+      "concept_audit_fail"
+    ],
+    "familiarity": "Familiar to most people.",
+    "generation_rank": 3,
+    "id": "c05-13",
+    "name": "seed",
+    "pos": "noun"
+  },
+  {
+    "aliases": [],
+    "ambiguity": "Somewhat ambiguous outside the plant context.",
+    "audit": {
+      "id": "c05-14",
+      "missing_aliases": [],
+      "reason": "A familiar noun, and the definition is clear and broadly accurate. “Usually” appropriately allows for roots that grow above ground. No obvious missing alternate name.",
+      "verdict": "pass"
+    },
+    "category": "植物",
+    "clarity": "Clear in a plant context.",
+    "concreteness": "Concrete, though often hidden underground.",
+    "definition": "The part of a plant that usually grows underground and takes in water.",
+    "excluded_reasons": [],
+    "familiarity": "Familiar to most people.",
+    "generation_rank": 4,
+    "id": "c05-14",
+    "name": "root",
+    "pos": "noun"
+  }
+]
