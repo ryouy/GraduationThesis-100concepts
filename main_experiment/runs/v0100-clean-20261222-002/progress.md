@@ -2,7 +2,7 @@
 
 **本実験・準備：v0100-clean-20261222-002**　｜　**完了工程：1 / 20**　｜　**正式採択X：未確定 / 100（目標）**
 
-最終保存：2026-12-22T14:22:39.205425+00:00　｜　[manifest](../../../main_experiment/runs/v0100-clean-20261222-002/manifest.json)
+最終保存：2026-12-22T14:22:51.391464+00:00　｜　[manifest](../../../main_experiment/runs/v0100-clean-20261222-002/manifest.json)
 
 ![フェーズ別の完了工程数](./phase_progress.svg)
 
@@ -112,22 +112,22 @@
 | Probe通過 | — |
 | Cue充足ペア | — |
 | 人手監査済み | — |
-| GitHub API残り枠（保存前の記録） | 260 / 500 |
-| API使用トークン | 2319180 |
-| API費用 USD | 0.8098687999999996 |
+| GitHub API残り枠（保存前の記録） | 248 / 500 |
+| API使用トークン | 2320776 |
+| API費用 USD | 0.8102523999999997 |
 | GPU時間（秒） | — |
-| 保存容量（bytes） | 39583225 |
+| 保存容量（bytes） | 39601407 |
 
 GitHub API上限：500回/60分（通常450回、保存予備50回）。未記録値は実績に含めません。
 
 </details>
 
 <details>
-<summary>OpenAI API・Batch処理状況（608ジョブ）</summary>
+<summary>OpenAI API・Batch処理状況（609ジョブ）</summary>
 
 | API方式 | 入力token | 出力token | 費用推定 USD | 予約・未確定 USD |
 |---|---:|---:|---:|---:|
-| standard | 874,303 | 1,444,877 | 0.809869 | 0.000000 |
+| standard | 875,339 | 1,445,437 | 0.810252 | 0.000000 |
 | batch | 0 | 0 | 0.000000 | 0.000000 |
 | background | 未確定 | 未確定 | 0.000000 | 0.000000 |
 
@@ -138,6 +138,7 @@ run予算：5.0 USD。費用はトークン単価からの推定（未確定分�
 
 | 工程 / job | API方式 | 状態 | 要求数 | 成功 / 失敗 / 不明 | Provider ID |
 |---|---|---|---:|---|---|
+| 01&#95;concept&#95;candidates / std-f1da9809b61ad80c67061a3c | standard | collected | 1 | 1 / 0 / 0 | — |
 | 01&#95;concept&#95;candidates / std-bf0ba57857af71aa5205d07f | standard | collected | 1 | 1 / 0 / 0 | — |
 | 01&#95;concept&#95;candidates / std-bc6c53d3e6ebd00fc02a3501 | standard | collected | 1 | 1 / 0 / 0 | — |
 | 01&#95;concept&#95;candidates / std-e44306d0e175d490bfb1928c | standard | collected | 1 | 1 / 0 / 0 | — |
@@ -157,7 +158,6 @@ run予算：5.0 USD。費用はトークン単価からの推定（未確定分�
 | 01&#95;concept&#95;candidates / std-58288a4f46da2609d2e34dbc | standard | collected | 1 | 1 / 0 / 0 | — |
 | 01&#95;concept&#95;candidates / std-13c6e085d850b9c827279aa8 | standard | collected | 1 | 1 / 0 / 0 | — |
 | 01&#95;concept&#95;candidates / std-95bc33772c410cf2afd61c30 | standard | collected | 1 | 1 / 0 / 0 | — |
-| 01&#95;concept&#95;candidates / std-3a6d4cd122d73fef861232fb | standard | collected | 1 | 1 / 0 / 0 | — |
 
 直近20ジョブのみ表示。成功はAPI結果の保存を意味し、文章品質合格や実験工程の完了とは別。全件はmanifest参照。
 
