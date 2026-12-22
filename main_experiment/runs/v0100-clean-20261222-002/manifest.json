@@ -72855,6 +72855,20 @@
       "step_id": "01_concept_candidates",
       "units": 0
     },
+    "xreplace-plan-r2": {
+      "artifacts": [
+        {
+          "bytes": 67,
+          "git_blob_sha": "e97d55b6c2671e509f2a74eddb4694066dd29697",
+          "kind": "git",
+          "path": "main_experiment/runs/v0100-clean-20261222-002/checkpoints/xreplace-plan-r2/data.json",
+          "sha256": "6a1b232f44a3fedac4705006dbb061c993825f7b74f5b0532e5ad2c26955d0b7"
+        }
+      ],
+      "saved_at": "2026-12-22T14:22:39.204369+00:00",
+      "step_id": "01_concept_candidates",
+      "units": 0
+    },
     "xreplace-policy-v1": {
       "artifacts": [
         {
@@ -84235,18 +84249,18 @@
       "bootstrap_until_epoch": 0.0,
       "limit": 500,
       "normal_limit": 450,
-      "normal_remaining": 267,
-      "remaining": 317,
+      "normal_remaining": 210,
+      "remaining": 260,
       "server_blocked_until_epoch": 0.0,
-      "used_last_hour": 183
+      "used_last_hour": 240
     },
     "local_storage": {
-      "api_commits": 10,
-      "native_git_fetches": 59,
+      "api_commits": 11,
+      "native_git_fetches": 61,
       "native_git_pushes": 10,
-      "pending_files": 46,
+      "pending_files": 0,
       "rest_calls": 0,
-      "synced_batches": 20
+      "synced_batches": 21
     }
   },
   "mode": "main",
@@ -84388,5 +84402,5 @@
   "transport_policy": {
     "01_concept_candidates": "standard"
   },
-  "updated_at": "2026-12-22T14:22:20.972735+00:00"
+  "updated_at": "2026-12-22T14:22:39.205425+00:00"
 }
