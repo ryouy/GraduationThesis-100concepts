@@ -1,0 +1,87 @@
+{
+  "categories": {},
+  "chunks": {
+    "phase1-run-settings": {
+      "artifacts": [
+        {
+          "bytes": 2394,
+          "git_blob_sha": "ca0da6225c3433ab0d025eb49cc9d74a1b6cdf38",
+          "kind": "git",
+          "path": "main_experiment/runs/v0100-colab-20261223-001/checkpoints/phase1-run-settings/data.json",
+          "sha256": "da89b966b690e0b060144ae9297cf77afaf217127842dac0e25b9bc9aff39cac"
+        },
+        {
+          "bytes": 236,
+          "git_blob_sha": "b23827ede46c1e85c425c46dc90027d5b798c69d",
+          "kind": "git",
+          "path": "main_experiment/runs/v0100-colab-20261223-001/checkpoints/phase1-run-settings/environment.json",
+          "sha256": "6b871d6fc6be90beabb1bd325f1fc9973db392c44c7e0c5b30ddfde4a6b899ef"
+        }
+      ],
+      "saved_at": "2026-12-22T12:54:11.036583+00:00",
+      "step_id": "01_concept_candidates",
+      "units": 0
+    },
+    "transport-policy-0001": {
+      "artifacts": [
+        {
+          "bytes": 434,
+          "git_blob_sha": "72aef0a739f1039868a618f0953f48262c6a9f8f",
+          "kind": "git",
+          "path": "main_experiment/runs/v0100-colab-20261223-001/checkpoints/transport-policy-0001/data.json",
+          "sha256": "00519e486d2aa10ec43a7c2dd7ee15f82fa2f4dc63b27f994ab7d9f7a7b6dde2"
+        }
+      ],
+      "saved_at": "2026-12-22T12:54:11.056664+00:00",
+      "step_id": "01_concept_candidates",
+      "units": 0
+    }
+  },
+  "code_commit": "91e69f6bb7087a9ec87af1a9cc37fd953020c9e1",
+  "config_sha256": "a61bfce68245d843b19d40dc6def73c68fb15138e1c83482959f473019d1a57a",
+  "contract_version": "phase1-v0.1",
+  "created_at": "2026-12-22T12:54:10.690316+00:00",
+  "metrics": {
+    "github_api": {
+      "blocked_until_epoch": 0.0,
+      "bootstrap_until_epoch": 0.0,
+      "limit": 500,
+      "normal_limit": 450,
+      "normal_remaining": 440,
+      "remaining": 490,
+      "server_blocked_until_epoch": 0.0,
+      "used_last_hour": 10
+    },
+    "local_storage": {
+      "api_commits": 1,
+      "native_git_fetches": 3,
+      "native_git_pushes": 0,
+      "pending_files": 3,
+      "rest_calls": 0,
+      "synced_batches": 1
+    }
+  },
+  "mode": "main",
+  "protocol": "0.100",
+  "run_id": "v0100-colab-20261223-001",
+  "schema": 1,
+  "steps": {},
+  "transport_history": [
+    {
+      "at": "2026-12-22T12:54:11.056203+00:00",
+      "from_code": "91e69f6bb7087a9ec87af1a9cc37fd953020c9e1",
+      "from_mode": "standard",
+      "jobs_before": 0,
+      "previous_manifest_sha256": "5b2961fe49449cdcdf68a69ada5841706a01db5c5a3f19ec8c7a5d16795e7cce",
+      "reason": "explicit step transport selection",
+      "sequence": 1,
+      "step": "01_concept_candidates",
+      "to_code": "91e69f6bb7087a9ec87af1a9cc37fd953020c9e1",
+      "to_mode": "standard"
+    }
+  ],
+  "transport_policy": {
+    "01_concept_candidates": "standard"
+  },
+  "updated_at": "2026-12-22T12:54:11.056681+00:00"
+}
