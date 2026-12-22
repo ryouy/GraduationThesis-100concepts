@@ -1,6 +1,20 @@
 {
   "categories": {},
   "chunks": {
+    "operational-standard-rate-policy-v3": {
+      "artifacts": [
+        {
+          "bytes": 401,
+          "git_blob_sha": "05b0a54bb96444c176eafe2be61d57855a982bd6",
+          "kind": "git",
+          "path": "main_experiment/runs/v0100-clean-20261222-001/checkpoints/operational-standard-rate-policy-v3/data.json",
+          "sha256": "f08f99fd2f023b370f332c76de15c9e58e506ff24910347b71aac16d7dc782db"
+        }
+      ],
+      "saved_at": "2026-12-22T12:57:18.406612+00:00",
+      "step_id": "01_concept_candidates",
+      "units": 0
+    },
     "phase1-run-settings": {
       "artifacts": [
         {
@@ -47,18 +61,18 @@
       "bootstrap_until_epoch": 0.0,
       "limit": 500,
       "normal_limit": 450,
-      "normal_remaining": 440,
-      "remaining": 490,
+      "normal_remaining": 427,
+      "remaining": 477,
       "server_blocked_until_epoch": 0.0,
-      "used_last_hour": 10
+      "used_last_hour": 23
     },
     "local_storage": {
-      "api_commits": 1,
-      "native_git_fetches": 3,
+      "api_commits": 2,
+      "native_git_fetches": 5,
       "native_git_pushes": 0,
-      "pending_files": 3,
+      "pending_files": 0,
       "rest_calls": 0,
-      "synced_batches": 1
+      "synced_batches": 2
     }
   },
   "mode": "main",
@@ -83,5 +97,5 @@
   "transport_policy": {
     "01_concept_candidates": "standard"
   },
-  "updated_at": "2026-12-22T12:57:11.458681+00:00"
+  "updated_at": "2026-12-22T12:57:18.406646+00:00"
 }
