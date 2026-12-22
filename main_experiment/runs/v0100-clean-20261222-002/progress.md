@@ -2,7 +2,7 @@
 
 **本実験・準備：v0100-clean-20261222-002**　｜　**完了工程：1 / 20**　｜　**正式採択X：未確定 / 100（目標）**
 
-最終保存：2026-12-22T14:16:43.774501+00:00　｜　[manifest](../../../main_experiment/runs/v0100-clean-20261222-002/manifest.json)
+最終保存：2026-12-22T14:17:36.127299+00:00　｜　[manifest](../../../main_experiment/runs/v0100-clean-20261222-002/manifest.json)
 
 ![フェーズ別の完了工程数](./phase_progress.svg)
 
@@ -112,22 +112,22 @@
 | Probe通過 | — |
 | Cue充足ペア | — |
 | 人手監査済み | — |
-| GitHub API残り枠（保存前の記録） | 370 / 500 |
-| API使用トークン | 2123547 |
-| API費用 USD | 0.7423234999999997 |
+| GitHub API残り枠（保存前の記録） | 333 / 500 |
+| API使用トークン | 2187414 |
+| API費用 USD | 0.7711077999999997 |
 | GPU時間（秒） | — |
-| 保存容量（bytes） | 36630355 |
+| 保存容量（bytes） | 37398936 |
 
 GitHub API上限：500回/60分（通常450回、保存予備50回）。未記録値は実績に含めません。
 
 </details>
 
 <details>
-<summary>OpenAI API・Batch処理状況（562ジョブ）</summary>
+<summary>OpenAI API・Batch処理状況（585ジョブ）</summary>
 
 | API方式 | 入力token | 出力token | 費用推定 USD | 予約・未確定 USD |
 |---|---:|---:|---:|---:|
-| standard | 798,625 | 1,324,922 | 0.742323 | 0.000000 |
+| standard | 806,498 | 1,380,916 | 0.771108 | 0.000000 |
 | batch | 0 | 0 | 0.000000 | 0.000000 |
 | background | 未確定 | 未確定 | 0.000000 | 0.000000 |
 
@@ -138,26 +138,26 @@ run予算：5.0 USD。費用はトークン単価からの推定（未確定分�
 
 | 工程 / job | API方式 | 状態 | 要求数 | 成功 / 失敗 / 不明 | Provider ID |
 |---|---|---|---:|---|---|
-| 01&#95;concept&#95;candidates / std-23f8c642bd3a10b5eaa2409c | standard | collected | 1 | 1 / 0 / 0 | — |
-| 01&#95;concept&#95;candidates / std-53dbdf8a45aaafa45e0f51af | standard | collected | 1 | 1 / 0 / 0 | — |
-| 01&#95;concept&#95;candidates / std-773e4abd555e4485ba738405 | standard | collected | 1 | 1 / 0 / 0 | — |
-| 01&#95;concept&#95;candidates / std-03ad0f2092b22b3f70dbe11a | standard | collected | 1 | 1 / 0 / 0 | — |
-| 01&#95;concept&#95;candidates / std-6efbeb18ad4f5b3bb2e38849 | standard | collected | 1 | 1 / 0 / 0 | — |
-| 01&#95;concept&#95;candidates / std-24d015b944b1941e0c6f606a | standard | collected | 1 | 1 / 0 / 0 | — |
-| 01&#95;concept&#95;candidates / std-b22c355d50a217819092293d | standard | collected | 1 | 1 / 0 / 0 | — |
-| 01&#95;concept&#95;candidates / std-c665b7e35fc84693f0c6addb | standard | collected | 1 | 1 / 0 / 0 | — |
-| 01&#95;concept&#95;candidates / std-37a62722c57296ff26854390 | standard | collected | 1 | 1 / 0 / 0 | — |
-| 01&#95;concept&#95;candidates / std-fab6c1453506694cd2f6d892 | standard | collected | 1 | 1 / 0 / 0 | — |
-| 01&#95;concept&#95;candidates / std-8cbba000b538072c217fdb48 | standard | collected | 1 | 1 / 0 / 0 | — |
-| 01&#95;concept&#95;candidates / std-7154807b3edc2f511c835688 | standard | collected | 1 | 1 / 0 / 0 | — |
-| 01&#95;concept&#95;candidates / std-273c74f2898d4a58e1689691 | standard | collected | 1 | 1 / 0 / 0 | — |
-| 01&#95;concept&#95;candidates / std-7eef49616d623c8bc2d62d62 | standard | collected | 1 | 1 / 0 / 0 | — |
-| 01&#95;concept&#95;candidates / std-91841424297ff637bb163108 | standard | collected | 1 | 1 / 0 / 0 | — |
-| 01&#95;concept&#95;candidates / std-3267773a994c8b2df9b923d0 | standard | collected | 1 | 1 / 0 / 0 | — |
-| 01&#95;concept&#95;candidates / std-2b24404b8a8be5fc8e85024d | standard | collected | 1 | 1 / 0 / 0 | — |
-| 01&#95;concept&#95;candidates / std-8f8c6523b93c4b7f9ed628d8 | standard | collected | 1 | 1 / 0 / 0 | — |
-| 01&#95;concept&#95;candidates / std-a877a780dd93edca7e26a6a5 | standard | collected | 1 | 1 / 0 / 0 | — |
-| 01&#95;concept&#95;candidates / std-d9950a3b01f1435837cfa2d7 | standard | collected | 1 | 1 / 0 / 0 | — |
+| 01&#95;concept&#95;candidates / std-58bcaa471ed8fa19c32f7b9e | standard | collected | 1 | 1 / 0 / 0 | — |
+| 01&#95;concept&#95;candidates / std-1036774c9110951b5f7e5faf | standard | collected | 1 | 1 / 0 / 0 | — |
+| 01&#95;concept&#95;candidates / std-b32cb96e0fd316a987ca1dbb | standard | collected | 1 | 1 / 0 / 0 | — |
+| 01&#95;concept&#95;candidates / std-4de5bd60a6d0f78fc4da0eb8 | standard | collected | 1 | 1 / 0 / 0 | — |
+| 01&#95;concept&#95;candidates / std-aa193aef32f13b83d1799268 | standard | collected | 1 | 1 / 0 / 0 | — |
+| 01&#95;concept&#95;candidates / std-3549bceabfa620919df1219a | standard | collected | 1 | 1 / 0 / 0 | — |
+| 01&#95;concept&#95;candidates / std-fccbb92aaad80e0f6f6edcba | standard | collected | 1 | 1 / 0 / 0 | — |
+| 01&#95;concept&#95;candidates / std-eeed5d8ac56e08b767b8c86a | standard | collected | 1 | 1 / 0 / 0 | — |
+| 01&#95;concept&#95;candidates / std-6e704e1164a405d5e77c88bf | standard | collected | 1 | 1 / 0 / 0 | — |
+| 01&#95;concept&#95;candidates / std-5b67dcdaa8631519cf659ec4 | standard | collected | 1 | 1 / 0 / 0 | — |
+| 01&#95;concept&#95;candidates / std-e954300cc92db31c64055c60 | standard | collected | 1 | 1 / 0 / 0 | — |
+| 01&#95;concept&#95;candidates / std-f0cecd30e4238286b31d09ac | standard | collected | 1 | 1 / 0 / 0 | — |
+| 01&#95;concept&#95;candidates / std-967e9315864cf5bf6ffd2e83 | standard | collected | 1 | 1 / 0 / 0 | — |
+| 01&#95;concept&#95;candidates / std-6d3a2ff277c66f68c26cbca5 | standard | collected | 1 | 1 / 0 / 0 | — |
+| 01&#95;concept&#95;candidates / std-12686ae40179392f9269f7c8 | standard | collected | 1 | 1 / 0 / 0 | — |
+| 01&#95;concept&#95;candidates / std-0072d3f66f6560cc3e48914a | standard | collected | 1 | 1 / 0 / 0 | — |
+| 01&#95;concept&#95;candidates / std-a7ac1679542558dd1d8b7f16 | standard | collected | 1 | 1 / 0 / 0 | — |
+| 01&#95;concept&#95;candidates / std-62e4ffe376df3839683e4d76 | standard | collected | 1 | 1 / 0 / 0 | — |
+| 01&#95;concept&#95;candidates / std-80a2dca82a2253bb8fd8111f | standard | collected | 1 | 1 / 0 / 0 | — |
+| 01&#95;concept&#95;candidates / std-6fbeaff8706073ce10847e74 | standard | collected | 1 | 1 / 0 / 0 | — |
 
 直近20ジョブのみ表示。成功はAPI結果の保存を意味し、文章品質合格や実験工程の完了とは別。全件はmanifest参照。
 
