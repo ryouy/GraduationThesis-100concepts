@@ -72434,6 +72434,20 @@
       "step_id": "01_concept_candidates",
       "units": 0
     },
+    "transport-policy-0002": {
+      "artifacts": [
+        {
+          "bytes": 439,
+          "git_blob_sha": "b3f0fc7159d2b44dea7df3718ed8e5a00937ca75",
+          "kind": "git",
+          "path": "main_experiment/runs/v0100-clean-20261222-002/checkpoints/transport-policy-0002/data.json",
+          "sha256": "b1d653f0661d0f42e36b5888e54f53a4bf767f7f77786e7a561ff7b6e77f99b6"
+        }
+      ],
+      "saved_at": "2026-12-22T14:49:11.198011+00:00",
+      "step_id": "02_probe_text_generation",
+      "units": 0
+    },
     "x-fixed": {
       "artifacts": [
         {
@@ -84773,18 +84787,18 @@
       "bootstrap_until_epoch": 0.0,
       "limit": 500,
       "normal_limit": 450,
-      "normal_remaining": 127,
-      "remaining": 177,
+      "normal_remaining": 440,
+      "remaining": 490,
       "server_blocked_until_epoch": 0.0,
-      "used_last_hour": 323
+      "used_last_hour": 10
     },
     "local_storage": {
-      "api_commits": 17,
-      "native_git_fetches": 73,
-      "native_git_pushes": 10,
-      "pending_files": 2,
+      "api_commits": 1,
+      "native_git_fetches": 3,
+      "native_git_pushes": 0,
+      "pending_files": 0,
       "rest_calls": 0,
-      "synced_batches": 27
+      "synced_batches": 1
     }
   },
   "mode": "main",
@@ -84921,10 +84935,23 @@
       "step": "01_concept_candidates",
       "to_code": "91e69f6bb7087a9ec87af1a9cc37fd953020c9e1",
       "to_mode": "standard"
+    },
+    {
+      "at": "2026-12-22T14:49:10.887525+00:00",
+      "from_code": "91e69f6bb7087a9ec87af1a9cc37fd953020c9e1",
+      "from_mode": "standard",
+      "jobs_before": 612,
+      "previous_manifest_sha256": "17aeae1079b62df7c5c2be9853993d382d1e97063b3797e099447d3018877977",
+      "reason": "explicit step transport selection",
+      "sequence": 2,
+      "step": "02_probe_text_generation",
+      "to_code": "91e69f6bb7087a9ec87af1a9cc37fd953020c9e1",
+      "to_mode": "standard"
     }
   ],
   "transport_policy": {
-    "01_concept_candidates": "standard"
+    "01_concept_candidates": "standard",
+    "02_probe_text_generation": "standard"
   },
-  "updated_at": "2026-12-22T14:24:20.303945+00:00"
+  "updated_at": "2026-12-22T14:49:11.199241+00:00"
 }
