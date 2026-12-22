@@ -2,7 +2,7 @@
 
 **本実験・準備：v0100-clean-20261222-002**　｜　**完了工程：1 / 20**　｜　**正式採択X：未確定 / 100（目標）**
 
-最終保存：2026-12-22T14:13:22.293334+00:00　｜　[manifest](../../../main_experiment/runs/v0100-clean-20261222-002/manifest.json)
+最終保存：2026-12-22T14:16:05.609629+00:00　｜　[manifest](../../../main_experiment/runs/v0100-clean-20261222-002/manifest.json)
 
 ![フェーズ別の完了工程数](./phase_progress.svg)
 
@@ -112,22 +112,22 @@
 | Probe通過 | — |
 | Cue充足ペア | — |
 | 人手監査済み | — |
-| GitHub API残り枠（保存前の記録） | 347 / 500 |
-| API使用トークン | 2080805 |
-| API費用 USD | 0.7285400999999994 |
+| GitHub API残り枠（保存前の記録） | 370 / 500 |
+| API使用トークン | 2101696 |
+| API費用 USD | 0.7345495999999998 |
 | GPU時間（秒） | — |
-| 保存容量（bytes） | 35958502 |
+| 保存容量（bytes） | 36212396 |
 
 GitHub API上限：500回/60分（通常450回、保存予備50回）。未記録値は実績に含めません。
 
 </details>
 
 <details>
-<summary>OpenAI API・Batch処理状況（536ジョブ）</summary>
+<summary>OpenAI API・Batch処理状況（549ジョブ）</summary>
 
 | API方式 | 入力token | 出力token | 費用推定 USD | 予約・未確定 USD |
 |---|---:|---:|---:|---:|
-| standard | 779,656 | 1,301,149 | 0.728540 | 0.000000 |
+| standard | 790,746 | 1,310,950 | 0.734550 | 0.000000 |
 | batch | 0 | 0 | 0.000000 | 0.000000 |
 | background | 未確定 | 未確定 | 0.000000 | 0.000000 |
 
@@ -138,6 +138,19 @@ run予算：5.0 USD。費用はトークン単価からの推定（未確定分�
 
 | 工程 / job | API方式 | 状態 | 要求数 | 成功 / 失敗 / 不明 | Provider ID |
 |---|---|---|---:|---|---|
+| 01&#95;concept&#95;candidates / std-7eef49616d623c8bc2d62d62 | standard | collected | 1 | 1 / 0 / 0 | — |
+| 01&#95;concept&#95;candidates / std-91841424297ff637bb163108 | standard | collected | 1 | 1 / 0 / 0 | — |
+| 01&#95;concept&#95;candidates / std-3267773a994c8b2df9b923d0 | standard | collected | 1 | 1 / 0 / 0 | — |
+| 01&#95;concept&#95;candidates / std-2b24404b8a8be5fc8e85024d | standard | collected | 1 | 1 / 0 / 0 | — |
+| 01&#95;concept&#95;candidates / std-8f8c6523b93c4b7f9ed628d8 | standard | collected | 1 | 1 / 0 / 0 | — |
+| 01&#95;concept&#95;candidates / std-a877a780dd93edca7e26a6a5 | standard | collected | 1 | 1 / 0 / 0 | — |
+| 01&#95;concept&#95;candidates / std-d9950a3b01f1435837cfa2d7 | standard | collected | 1 | 1 / 0 / 0 | — |
+| 01&#95;concept&#95;candidates / std-2a185ca7700018fb6ecdbc3e | standard | collected | 1 | 1 / 0 / 0 | — |
+| 01&#95;concept&#95;candidates / std-955f522aab34676d23361d9e | standard | collected | 1 | 1 / 0 / 0 | — |
+| 01&#95;concept&#95;candidates / std-dfcee7cc57ccc5e6e4f91092 | standard | collected | 1 | 1 / 0 / 0 | — |
+| 01&#95;concept&#95;candidates / std-bdeb8f07449713cb99de2934 | standard | collected | 1 | 1 / 0 / 0 | — |
+| 01&#95;concept&#95;candidates / std-350f98d40424cf3013cc48cd | standard | collected | 1 | 1 / 0 / 0 | — |
+| 01&#95;concept&#95;candidates / std-4c3b2e047dec0b409b1fb3ae | standard | collected | 1 | 1 / 0 / 0 | — |
 | 01&#95;concept&#95;candidates / std-b544b99cce22b9b26e8194f6 | standard | collected | 1 | 1 / 0 / 0 | — |
 | 01&#95;concept&#95;candidates / std-83bf7ddc401bf19890bfd176 | standard | collected | 1 | 1 / 0 / 0 | — |
 | 01&#95;concept&#95;candidates / std-70a53b2cefa689df8e4489a7 | standard | collected | 1 | 1 / 0 / 0 | — |
@@ -145,19 +158,6 @@ run予算：5.0 USD。費用はトークン単価からの推定（未確定分�
 | 01&#95;concept&#95;candidates / std-d1b3a1c190c7b48ea023318c | standard | collected | 1 | 1 / 0 / 0 | — |
 | 01&#95;concept&#95;candidates / std-b885063efc20fa51520496c2 | standard | collected | 1 | 1 / 0 / 0 | — |
 | 01&#95;concept&#95;candidates / std-9bb2075467b209e5bafcfe9a | standard | collected | 1 | 1 / 0 / 0 | — |
-| 01&#95;concept&#95;candidates / std-61fc7681183e525a701db314 | standard | collected | 1 | 1 / 0 / 0 | — |
-| 01&#95;concept&#95;candidates / std-c70520f9820390a60d2192fe | standard | collected | 1 | 1 / 0 / 0 | — |
-| 01&#95;concept&#95;candidates / std-2da78c6e7e42d88eb6bcdd5e | standard | collected | 1 | 1 / 0 / 0 | — |
-| 01&#95;concept&#95;candidates / std-476d55326d3cfd56d63762e0 | standard | collected | 1 | 1 / 0 / 0 | — |
-| 01&#95;concept&#95;candidates / std-a7dc10e86de042bcf9d226f5 | standard | collected | 1 | 1 / 0 / 0 | — |
-| 01&#95;concept&#95;candidates / std-8cf81d0fef9c20d382b48a32 | standard | collected | 1 | 1 / 0 / 0 | — |
-| 01&#95;concept&#95;candidates / std-466e6cf337ac186792d52f47 | standard | collected | 1 | 1 / 0 / 0 | — |
-| 01&#95;concept&#95;candidates / std-51c4c349b7c8f74800bfc735 | standard | collected | 1 | 1 / 0 / 0 | — |
-| 01&#95;concept&#95;candidates / std-8da1cfa816bcd27782ad11af | standard | collected | 1 | 1 / 0 / 0 | — |
-| 01&#95;concept&#95;candidates / std-58798e6d0bf844e5d48c6874 | standard | collected | 1 | 1 / 0 / 0 | — |
-| 01&#95;concept&#95;candidates / std-d4bd1dc0ac5597b164f1be80 | standard | collected | 1 | 1 / 0 / 0 | — |
-| 01&#95;concept&#95;candidates / std-4f34f2f2ef48936c1968d54d | standard | collected | 1 | 1 / 0 / 0 | — |
-| 01&#95;concept&#95;candidates / std-a099c2d761c3df746fc6fbf2 | standard | collected | 1 | 1 / 0 / 0 | — |
 
 直近20ジョブのみ表示。成功はAPI結果の保存を意味し、文章品質合格や実験工程の完了とは別。全件はmanifest参照。
 
