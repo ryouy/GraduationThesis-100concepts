@@ -1,0 +1,764 @@
+{
+  "models": {
+    "api": {
+      "model": "gpt-6-luna",
+      "reasoning_effort": "medium",
+      "temperature": null
+    },
+    "embedding": {
+      "id": "sentence-transformers/all-mpnet-base-v2",
+      "revision": "e8c3b32edf5434bc2275fc9bab85f82640a19130"
+    },
+    "models": {
+      "0.5B": {
+        "hidden_size": 896,
+        "id": "Qwen/Qwen2.5-0.5B-Instruct",
+        "layers": 24,
+        "revision": "7ae557604adf67be50417f59c2c2f167def9a775"
+      },
+      "1.5B": {
+        "id": "Qwen/Qwen2.5-1.5B-Instruct",
+        "revision": null
+      },
+      "3B": {
+        "id": "Qwen/Qwen2.5-3B-Instruct",
+        "revision": null
+      },
+      "7B": {
+        "id": "Qwen/Qwen2.5-7B-Instruct",
+        "revision": null
+      }
+    },
+    "primary": "0.5B"
+  },
+  "x": {
+    "aliases": [
+      "dental doctor",
+      "dental surgeon"
+    ],
+    "ambiguity": "May include specialists in dental care.",
+    "audit": {
+      "id": "c19-10",
+      "missing_aliases": [
+        "dental surgeon"
+      ],
+      "reason": "A familiar noun with a clear, accurate definition that covers dental specialists as well as general dentists.",
+      "verdict": "pass"
+    },
+    "category": "職業",
+    "clarity": "A specific and recognizable occupation.",
+    "concreteness": "A clearly identifiable person.",
+    "definition": "A person qualified to examine and treat people's teeth.",
+    "excluded_reasons": [],
+    "familiarity": "Very familiar in everyday English.",
+    "generation_rank": 10,
+    "id": "c19-10",
+    "name": "dentist",
+    "pos": "noun"
+  },
+  "y_candidates": [
+    {
+      "aliases": [
+        "oral hygienist"
+      ],
+      "ambiguity": "Usually refers to a licensed oral-health professional.",
+      "audit": {
+        "id": "c19-10-y-01",
+        "missing_aliases": [],
+        "reason": "A familiar, clearly defined noun occupation; the definition is accurate, and it is distinct from a dentist rather than a synonym or direct hypernym or hyponym.",
+        "verdict": "pass"
+      },
+      "category": "職業",
+      "clarity": "A specific and recognizable occupation.",
+      "concreteness": "A clearly identifiable person.",
+      "definition": "A professional who cleans teeth and teaches patients about oral hygiene.",
+      "dxy": 0.12061363458633423,
+      "eligible": false,
+      "excluded_reasons": [
+        "token_difference"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "Commonly encountered in dental care.",
+      "generation_rank": 1,
+      "id": "c19-10-y-01",
+      "name": "dental hygienist",
+      "pair_id": "c19-10-01",
+      "pos": "noun",
+      "rank": null,
+      "token_diff": 3,
+      "x_id": "c19-10",
+      "x_tokens": 2,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.7293863654136657,
+      "y_tokens": 5
+    },
+    {
+      "aliases": [
+        "chairside dental assistant",
+        "dental nurse"
+      ],
+      "ambiguity": "Usually refers to a dental practice support worker.",
+      "audit": {
+        "id": "c19-10-y-02",
+        "missing_aliases": [
+          "dental nurse"
+        ],
+        "reason": "A clear, recognizable occupation with an accurate definition. It is distinct from a dentist; “dental nurse” is a common regional alternative title.",
+        "verdict": "pass"
+      },
+      "category": "職業",
+      "clarity": "A specific and recognizable occupation.",
+      "concreteness": "A clearly identifiable person.",
+      "definition": "A worker who helps a dentist with patient care and office tasks.",
+      "dxy": 0.16549146175384521,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Fairly familiar to dental patients.",
+      "generation_rank": 2,
+      "id": "c19-10-y-02",
+      "name": "dental assistant",
+      "pair_id": "c19-10-02",
+      "pos": "noun",
+      "rank": 12,
+      "token_diff": 1,
+      "x_id": "c19-10",
+      "x_tokens": 2,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.6845085382461548,
+      "y_tokens": 3
+    },
+    {
+      "aliases": [
+        "dental lab technician",
+        "dental technician"
+      ],
+      "ambiguity": "Usually refers to a maker of custom dental appliances.",
+      "audit": {
+        "id": "c19-10-y-03",
+        "missing_aliases": [],
+        "reason": "A specialized but clearly defined noun occupation; the definition accurately describes the work and is distinct from a dentist.",
+        "verdict": "pass"
+      },
+      "category": "職業",
+      "clarity": "A specialized and well-defined occupation.",
+      "concreteness": "A clearly identifiable person.",
+      "definition": "A technician who makes dental devices such as crowns and dentures.",
+      "dxy": 0.2176278829574585,
+      "eligible": false,
+      "excluded_reasons": [
+        "token_difference"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "Less familiar to people outside dentistry.",
+      "generation_rank": 3,
+      "id": "c19-10-y-03",
+      "name": "dental laboratory technician",
+      "pair_id": "c19-10-03",
+      "pos": "noun",
+      "rank": null,
+      "token_diff": 2,
+      "x_id": "c19-10",
+      "x_tokens": 2,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.6323721170425415,
+      "y_tokens": 4
+    },
+    {
+      "aliases": [
+        "chemist"
+      ],
+      "ambiguity": "The word can also refer to a pharmacy owner in some contexts.",
+      "audit": {
+        "id": "c19-10-y-04",
+        "missing_aliases": [],
+        "reason": "A very familiar noun with a clear, accurate definition. “Chemist” is a common regional alternative, and the occupation is distinct from a dentist.",
+        "verdict": "pass"
+      },
+      "category": "職業",
+      "clarity": "A specific and recognizable occupation.",
+      "concreteness": "A clearly identifiable person.",
+      "definition": "A professional who prepares and dispenses medicines.",
+      "dxy": 0.3402377963066101,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Very familiar in everyday life.",
+      "generation_rank": 4,
+      "id": "c19-10-y-04",
+      "name": "pharmacist",
+      "pair_id": "c19-10-04",
+      "pos": "noun",
+      "rank": 9,
+      "token_diff": 1,
+      "x_id": "c19-10",
+      "x_tokens": 2,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.5097622036933899,
+      "y_tokens": 3
+    },
+    {
+      "aliases": [
+        "registered nurse"
+      ],
+      "ambiguity": "Can refer to professionals with different levels of training.",
+      "audit": {
+        "id": "c19-10-y-05",
+        "missing_aliases": [],
+        "reason": "The definition is clear but broad; “registered nurse” is a narrower category, not an alternative name for every nurse. The noun occupation is distinct from a dentist.",
+        "verdict": "uncertain"
+      },
+      "category": "職業",
+      "clarity": "A recognizable healthcare occupation.",
+      "concreteness": "A clearly identifiable person.",
+      "definition": "A trained professional who cares for sick or injured people.",
+      "dxy": 0.3390800356864929,
+      "eligible": false,
+      "excluded_reasons": [
+        "concept_audit_uncertain"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "Very familiar in everyday life.",
+      "generation_rank": 5,
+      "id": "c19-10-y-05",
+      "name": "nurse",
+      "pair_id": "c19-10-05",
+      "pos": "noun",
+      "rank": null,
+      "token_diff": 0,
+      "x_id": "c19-10",
+      "x_tokens": 2,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.5109199643135071,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [
+        "eye doctor"
+      ],
+      "ambiguity": "Can be confused with an ophthalmologist.",
+      "audit": {
+        "id": "c19-10-y-06",
+        "missing_aliases": [],
+        "reason": "A familiar noun occupation with an accurate definition. “Eye doctor” is understandable but can also mean an ophthalmologist; optometrists are distinct from dentists.",
+        "verdict": "pass"
+      },
+      "category": "職業",
+      "clarity": "A specific and recognizable occupation.",
+      "concreteness": "A clearly identifiable person.",
+      "definition": "A professional who examines eyes and prescribes corrective lenses.",
+      "dxy": 0.2921341061592102,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Commonly known as an eye-care professional.",
+      "generation_rank": 6,
+      "id": "c19-10-y-06",
+      "name": "optometrist",
+      "pair_id": "c19-10-06",
+      "pos": "noun",
+      "rank": 11,
+      "token_diff": 1,
+      "x_id": "c19-10",
+      "x_tokens": 2,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.5578658938407898,
+      "y_tokens": 3
+    },
+    {
+      "aliases": [
+        "animal doctor",
+        "vet",
+        "veterinary surgeon"
+      ],
+      "ambiguity": "The shortened form can also refer to a former member of the armed forces.",
+      "audit": {
+        "id": "c19-10-y-07",
+        "missing_aliases": [
+          "animal doctor"
+        ],
+        "reason": "A familiar, accurately defined noun occupation. “Vet” and “veterinary surgeon” are established alternatives; the occupation is distinct from a dentist.",
+        "verdict": "pass"
+      },
+      "category": "職業",
+      "clarity": "A specific and recognizable occupation.",
+      "concreteness": "A clearly identifiable person.",
+      "definition": "A professional who diagnoses and treats diseases in animals.",
+      "dxy": 0.35019242763519287,
+      "eligible": false,
+      "excluded_reasons": [
+        "token_difference"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "Very familiar to pet owners.",
+      "generation_rank": 7,
+      "id": "c19-10-y-07",
+      "name": "veterinarian",
+      "pair_id": "c19-10-07",
+      "pos": "noun",
+      "rank": null,
+      "token_diff": 2,
+      "x_id": "c19-10",
+      "x_tokens": 2,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.4998075723648071,
+      "y_tokens": 4
+    },
+    {
+      "aliases": [
+        "physio",
+        "physiotherapist",
+        "PT"
+      ],
+      "ambiguity": "The preferred title varies by region.",
+      "audit": {
+        "id": "c19-10-y-08",
+        "missing_aliases": [
+          "physio",
+          "PT"
+        ],
+        "reason": "A clear noun occupation with an accurate definition; the regional alternative “physiotherapist” is supplied, and the role is distinct from a dentist.",
+        "verdict": "pass"
+      },
+      "category": "職業",
+      "clarity": "A specific and recognizable occupation.",
+      "concreteness": "A clearly identifiable person.",
+      "definition": "A professional who helps people improve movement and recover physical function.",
+      "dxy": 0.46207547187805176,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Widely known as a rehabilitation professional.",
+      "generation_rank": 8,
+      "id": "c19-10-y-08",
+      "name": "physical therapist",
+      "pair_id": "c19-10-08",
+      "pos": "noun",
+      "rank": 6,
+      "token_diff": 0,
+      "x_id": "c19-10",
+      "x_tokens": 2,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.3879245281219482,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [
+        "emergency medical technician"
+      ],
+      "ambiguity": "Exact duties and training vary by location.",
+      "audit": {
+        "id": "c19-10-y-09",
+        "missing_aliases": [],
+        "reason": "The definition is broadly accurate, but “emergency medical technician” is not consistently an alternative name for a paramedic and can refer to a distinct training level. The noun occupation is distinct from a dentist.",
+        "verdict": "uncertain"
+      },
+      "category": "職業",
+      "clarity": "A specific emergency-care occupation.",
+      "concreteness": "A clearly identifiable person.",
+      "definition": "A trained emergency worker who gives medical care before or during transport to a hospital.",
+      "dxy": 0.41684621572494507,
+      "eligible": false,
+      "excluded_reasons": [
+        "concept_audit_uncertain"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "Commonly recognized through emergency services.",
+      "generation_rank": 9,
+      "id": "c19-10-y-09",
+      "name": "paramedic",
+      "pair_id": "c19-10-09",
+      "pos": "noun",
+      "rank": null,
+      "token_diff": 0,
+      "x_id": "c19-10",
+      "x_tokens": 2,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.4331537842750549,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [
+        "clinical laboratory scientist",
+        "clinical laboratory technologist",
+        "medical laboratory technologist",
+        "medical technologist"
+      ],
+      "ambiguity": "Professional titles vary among countries and workplaces.",
+      "audit": {
+        "id": "c19-10-y-10",
+        "missing_aliases": [
+          "medical laboratory technologist",
+          "clinical laboratory technologist"
+        ],
+        "reason": "A specialized but clear noun occupation with an accurate definition. The listed titles are established alternatives, and the role is distinct from a dentist.",
+        "verdict": "pass"
+      },
+      "category": "職業",
+      "clarity": "A specialized and well-defined occupation.",
+      "concreteness": "A clearly identifiable person.",
+      "definition": "A professional who analyzes patient samples to help diagnose disease.",
+      "dxy": 0.3115743398666382,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Less familiar to the general public.",
+      "generation_rank": 10,
+      "id": "c19-10-y-10",
+      "name": "medical laboratory scientist",
+      "pair_id": "c19-10-10",
+      "pos": "noun",
+      "rank": 10,
+      "token_diff": 1,
+      "x_id": "c19-10",
+      "x_tokens": 2,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.5384256601333618,
+      "y_tokens": 3
+    },
+    {
+      "aliases": [
+        "radiographer",
+        "radiology technologist",
+        "X-ray technologist"
+      ],
+      "ambiguity": "The job title differs across regions.",
+      "audit": {
+        "id": "c19-10-y-11",
+        "missing_aliases": [
+          "radiology technologist",
+          "X-ray technologist"
+        ],
+        "reason": "A clear noun occupation with an accurate definition; “radiographer” is a common regional alternative, and the role is distinct from a dentist.",
+        "verdict": "pass"
+      },
+      "category": "職業",
+      "clarity": "A specific technical healthcare occupation.",
+      "concreteness": "A clearly identifiable person.",
+      "definition": "A healthcare worker who uses imaging equipment to produce diagnostic images.",
+      "dxy": 0.3245249390602112,
+      "eligible": false,
+      "excluded_reasons": [
+        "token_difference"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "Commonly encountered in hospitals and clinics.",
+      "generation_rank": 11,
+      "id": "c19-10-y-11",
+      "name": "radiologic technologist",
+      "pair_id": "c19-10-11",
+      "pos": "noun",
+      "rank": null,
+      "token_diff": 2,
+      "x_id": "c19-10",
+      "x_tokens": 2,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.5254750609397888,
+      "y_tokens": 4
+    },
+    {
+      "aliases": [
+        "speech-language pathologist",
+        "speech-language therapist",
+        "speech pathologist"
+      ],
+      "ambiguity": "The title and scope of practice vary by region.",
+      "audit": {
+        "id": "c19-10-y-12",
+        "missing_aliases": [
+          "speech pathologist"
+        ],
+        "reason": "A recognizable noun occupation with an accurate definition. The listed titles are established alternatives, and the role is distinct from a dentist.",
+        "verdict": "pass"
+      },
+      "category": "職業",
+      "clarity": "A specific and recognizable occupation.",
+      "concreteness": "A clearly identifiable person.",
+      "definition": "A professional who helps people improve speech, language, or swallowing.",
+      "dxy": 0.35633766651153564,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Fairly familiar through schools and healthcare.",
+      "generation_rank": 12,
+      "id": "c19-10-y-12",
+      "name": "speech therapist",
+      "pair_id": "c19-10-12",
+      "pos": "noun",
+      "rank": 8,
+      "token_diff": 0,
+      "x_id": "c19-10",
+      "x_tokens": 2,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.49366233348846433,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [
+        "educator",
+        "instructor"
+      ],
+      "ambiguity": "Can refer to people who teach in many settings.",
+      "audit": {
+        "id": "c19-10-y-13",
+        "missing_aliases": [],
+        "reason": "The definition is clear, but “educator” and “instructor” can refer to broader or different roles rather than being exact alternatives for every teacher. The noun occupation is distinct from a dentist.",
+        "verdict": "uncertain"
+      },
+      "category": "職業",
+      "clarity": "A broad but recognizable occupation.",
+      "concreteness": "A clearly identifiable person.",
+      "definition": "A person whose job is to help students learn.",
+      "dxy": 0.47455185651779175,
+      "eligible": false,
+      "excluded_reasons": [
+        "concept_audit_uncertain"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "Very familiar in everyday life.",
+      "generation_rank": 13,
+      "id": "c19-10-y-13",
+      "name": "teacher",
+      "pair_id": "c19-10-13",
+      "pos": "noun",
+      "rank": null,
+      "token_diff": 1,
+      "x_id": "c19-10",
+      "x_tokens": 2,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.37544814348220823,
+      "y_tokens": 1
+    },
+    {
+      "aliases": [
+        "repair technician"
+      ],
+      "ambiguity": "May specialize in vehicles or other kinds of machinery.",
+      "audit": {
+        "id": "c19-10-y-14",
+        "missing_aliases": [],
+        "reason": "A familiar noun occupation with a clear, broadly accurate definition. The occupation is distinct from a dentist.",
+        "verdict": "pass"
+      },
+      "category": "職業",
+      "clarity": "A recognizable occupation with varied specialties.",
+      "concreteness": "A clearly identifiable person.",
+      "definition": "A worker who inspects and repairs machines or vehicles.",
+      "dxy": 0.4347882866859436,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Very familiar in everyday life.",
+      "generation_rank": 14,
+      "id": "c19-10-y-14",
+      "name": "mechanic",
+      "pair_id": "c19-10-14",
+      "pos": "noun",
+      "rank": 7,
+      "token_diff": 1,
+      "x_id": "c19-10",
+      "x_tokens": 2,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.4152117133140564,
+      "y_tokens": 3
+    },
+    {
+      "aliases": [
+        "barber-stylist"
+      ],
+      "ambiguity": "Some barbers also provide grooming services.",
+      "audit": {
+        "id": "c19-10-y-15",
+        "missing_aliases": [],
+        "reason": "A familiar noun occupation with an accurate definition; “barber-stylist” is understandable, and the role is distinct from a dentist.",
+        "verdict": "pass"
+      },
+      "category": "職業",
+      "clarity": "A specific and recognizable occupation.",
+      "concreteness": "A clearly identifiable person.",
+      "definition": "A person who cuts and styles hair, especially men's hair.",
+      "dxy": 0.49818193912506104,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": true,
+      "familiarity": "Very familiar in everyday life.",
+      "generation_rank": 15,
+      "id": "c19-10-y-15",
+      "name": "barber",
+      "pair_id": "c19-10-15",
+      "pos": "noun",
+      "rank": 4,
+      "token_diff": 0,
+      "x_id": "c19-10",
+      "x_tokens": 2,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.35181806087493894,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [
+        "head cook"
+      ],
+      "ambiguity": "Can refer to cooks with different levels of responsibility.",
+      "audit": {
+        "id": "c19-10-y-16",
+        "missing_aliases": [],
+        "reason": "The definition is clear but may be too narrow: a chef is a professional cook, but directing food preparation is not required of every chef. “Head cook” usually implies a leadership role. The noun occupation is distinct from a dentist.",
+        "verdict": "uncertain"
+      },
+      "category": "職業",
+      "clarity": "A recognizable food-service occupation.",
+      "concreteness": "A clearly identifiable person.",
+      "definition": "A professional cook who directs food preparation in a kitchen.",
+      "dxy": 0.5013344883918762,
+      "eligible": false,
+      "excluded_reasons": [
+        "concept_audit_uncertain"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "Very familiar in everyday life.",
+      "generation_rank": 16,
+      "id": "c19-10-y-16",
+      "name": "chef",
+      "pair_id": "c19-10-16",
+      "pos": "noun",
+      "rank": null,
+      "token_diff": 1,
+      "x_id": "c19-10",
+      "x_tokens": 2,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.34866551160812376,
+      "y_tokens": 1
+    },
+    {
+      "aliases": [],
+      "ambiguity": "The word can also describe a planner of systems or projects.",
+      "audit": {
+        "id": "c19-10-y-17",
+        "missing_aliases": [],
+        "reason": "A familiar noun occupation with a generally accurate definition. “Architect” can also describe a planner in other fields, as noted; the building-design occupation is distinct from a dentist.",
+        "verdict": "pass"
+      },
+      "category": "職業",
+      "clarity": "A specific and recognizable occupation.",
+      "concreteness": "A clearly identifiable person.",
+      "definition": "A professional who plans and designs buildings.",
+      "dxy": 0.5073405504226685,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": true,
+      "familiarity": "Commonly known as a building designer.",
+      "generation_rank": 17,
+      "id": "c19-10-y-17",
+      "name": "architect",
+      "pair_id": "c19-10-17",
+      "pos": "noun",
+      "rank": 3,
+      "token_diff": 0,
+      "x_id": "c19-10",
+      "x_tokens": 2,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.3426594495773315,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [
+        "library worker"
+      ],
+      "ambiguity": "The word can cover roles with varied library duties.",
+      "audit": {
+        "id": "c19-10-y-18",
+        "missing_aliases": [],
+        "reason": "A familiar noun occupation with a clear, accurate definition. “Library worker” is broader than librarian, but the defined role is distinct from a dentist.",
+        "verdict": "pass"
+      },
+      "category": "職業",
+      "clarity": "A recognizable information-service occupation.",
+      "concreteness": "A clearly identifiable person.",
+      "definition": "A professional who organizes information resources and helps people use them.",
+      "dxy": 0.4818575978279114,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": true,
+      "familiarity": "Very familiar in schools and communities.",
+      "generation_rank": 18,
+      "id": "c19-10-y-18",
+      "name": "librarian",
+      "pair_id": "c19-10-18",
+      "pos": "noun",
+      "rank": 5,
+      "token_diff": 0,
+      "x_id": "c19-10",
+      "x_tokens": 2,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.3681424021720886,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [
+        "justice"
+      ],
+      "ambiguity": "The title and authority depend on the legal system.",
+      "audit": {
+        "id": "c19-10-y-19",
+        "missing_aliases": [],
+        "reason": "A familiar noun occupation with an accurate definition. “Justice” is an alternative title in some legal systems; the role is distinct from a dentist.",
+        "verdict": "pass"
+      },
+      "category": "職業",
+      "clarity": "A specific public-service occupation.",
+      "concreteness": "A clearly identifiable person.",
+      "definition": "A public official who hears legal cases and makes decisions in court.",
+      "dxy": 0.5722527503967285,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": true,
+      "familiarity": "Widely recognized through courts and news.",
+      "generation_rank": 19,
+      "id": "c19-10-y-19",
+      "name": "judge",
+      "pair_id": "c19-10-19",
+      "pos": "noun",
+      "rank": 2,
+      "token_diff": 1,
+      "x_id": "c19-10",
+      "x_tokens": 2,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.27774724960327146,
+      "y_tokens": 1
+    },
+    {
+      "aliases": [
+        "agricultural producer"
+      ],
+      "ambiguity": "May refer to many kinds of agricultural work.",
+      "audit": {
+        "id": "c19-10-y-20",
+        "missing_aliases": [],
+        "reason": "A familiar noun occupation with a clear, accurate definition. “Agricultural producer” is a reasonable alternative, and the role is distinct from a dentist.",
+        "verdict": "pass"
+      },
+      "category": "職業",
+      "clarity": "A broad but recognizable occupation.",
+      "concreteness": "A clearly identifiable person.",
+      "definition": "A person who grows crops or raises animals for food and other products.",
+      "dxy": 0.5959051251411438,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": true,
+      "familiarity": "Very familiar as an agricultural occupation.",
+      "generation_rank": 20,
+      "id": "c19-10-y-20",
+      "name": "farmer",
+      "pair_id": "c19-10-20",
+      "pos": "noun",
+      "rank": 1,
+      "token_diff": 0,
+      "x_id": "c19-10",
+      "x_tokens": 2,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.2540948748588562,
+      "y_tokens": 2
+    }
+  ]
+}

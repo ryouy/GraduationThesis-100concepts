@@ -1,0 +1,778 @@
+{
+  "models": {
+    "api": {
+      "model": "gpt-6-luna",
+      "reasoning_effort": "medium",
+      "temperature": null
+    },
+    "embedding": {
+      "id": "sentence-transformers/all-mpnet-base-v2",
+      "revision": "e8c3b32edf5434bc2275fc9bab85f82640a19130"
+    },
+    "models": {
+      "0.5B": {
+        "hidden_size": 896,
+        "id": "Qwen/Qwen2.5-0.5B-Instruct",
+        "layers": 24,
+        "revision": "7ae557604adf67be50417f59c2c2f167def9a775"
+      },
+      "1.5B": {
+        "id": "Qwen/Qwen2.5-1.5B-Instruct",
+        "revision": null
+      },
+      "3B": {
+        "id": "Qwen/Qwen2.5-3B-Instruct",
+        "revision": null
+      },
+      "7B": {
+        "id": "Qwen/Qwen2.5-7B-Instruct",
+        "revision": null
+      }
+    },
+    "primary": "0.5B"
+  },
+  "x": {
+    "aliases": [
+      "bike"
+    ],
+    "ambiguity": "Low; the sports use is clear in context.",
+    "audit": {
+      "id": "c15-02",
+      "missing_aliases": [],
+      "reason": "“Bicycle” is a familiar English noun, and the definition accurately describes a pedal-propelled two-wheeled vehicle. “Bike” is an obvious alternate name and is included.",
+      "verdict": "pass"
+    },
+    "category": "スポーツ用品",
+    "clarity": "Clear, common term.",
+    "concreteness": "Highly concrete and easy to picture.",
+    "definition": "A two-wheeled vehicle propelled by pedals and used in cycling.",
+    "excluded_reasons": [
+      "duplicate_X_name_or_alias"
+    ],
+    "familiarity": "Very familiar worldwide.",
+    "generation_rank": 2,
+    "id": "c15-02",
+    "name": "bicycle",
+    "pos": "noun"
+  },
+  "y_candidates": [
+    {
+      "aliases": [],
+      "ambiguity": "Low; the protective headgear is clear.",
+      "audit": {
+        "id": "c15-02-y-01",
+        "missing_aliases": [],
+        "reason": "“Helmet” is a familiar English noun, and the definition is clear and broadly accurate. It is not a synonym, alias, or direct hypernym or hyponym of “bicycle.”",
+        "verdict": "pass"
+      },
+      "category": "スポーツ用品",
+      "clarity": "Clear, common term.",
+      "concreteness": "Highly concrete and easy to picture.",
+      "definition": "A hard protective covering worn on the head.",
+      "dxy": 0.6910931468009949,
+      "eligible": false,
+      "excluded_reasons": [
+        "X_ineligible"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "Very familiar worldwide.",
+      "generation_rank": 1,
+      "id": "c15-02-y-01",
+      "name": "helmet",
+      "pair_id": "c15-02-01",
+      "pos": "noun",
+      "rank": null,
+      "token_diff": 0,
+      "x_id": "c15-02",
+      "x_tokens": 2,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.1589068531990051,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [
+        "cycle jersey",
+        "cycling shirt"
+      ],
+      "ambiguity": "Low; the cycling garment is clear.",
+      "audit": {
+        "id": "c15-02-y-02",
+        "missing_aliases": [
+          "cycle jersey",
+          "cycling shirt"
+        ],
+        "reason": "“Cycling jersey” is a clear English noun phrase. The definition is accurate, though the term is more familiar among cyclists. It is not a synonym, alias, or direct hypernym or hyponym of “bicycle.”",
+        "verdict": "pass"
+      },
+      "category": "スポーツ用品",
+      "clarity": "Clear term for specialized clothing.",
+      "concreteness": "Concrete and easy to picture.",
+      "definition": "A lightweight shirt worn by a person riding a bicycle.",
+      "dxy": 0.6307816505432129,
+      "eligible": false,
+      "excluded_reasons": [
+        "X_ineligible"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "Common among cycling enthusiasts.",
+      "generation_rank": 2,
+      "id": "c15-02-y-02",
+      "name": "cycling jersey",
+      "pair_id": "c15-02-02",
+      "pos": "noun",
+      "rank": null,
+      "token_diff": 1,
+      "x_id": "c15-02",
+      "x_tokens": 2,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.2192183494567871,
+      "y_tokens": 3
+    },
+    {
+      "aliases": [
+        "drinking bottle"
+      ],
+      "ambiguity": "Low; the drink container is clear.",
+      "audit": {
+        "id": "c15-02-y-03",
+        "missing_aliases": [
+          "drinking bottle"
+        ],
+        "reason": "“Water bottle” is a familiar noun phrase, but the definition is too broad: it describes containers such as canteens or hydration bladders without specifying a bottle. It is not a synonym, alias, or direct hypernym or hyponym of “bicycle.”",
+        "verdict": "fail"
+      },
+      "category": "スポーツ用品",
+      "clarity": "Clear, common term.",
+      "concreteness": "Highly concrete and easy to picture.",
+      "definition": "A portable container used for carrying drinking water.",
+      "dxy": 0.5751456022262573,
+      "eligible": false,
+      "excluded_reasons": [
+        "concept_audit_fail",
+        "X_ineligible"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "Very familiar worldwide.",
+      "generation_rank": 3,
+      "id": "c15-02-y-03",
+      "name": "water bottle",
+      "pair_id": "c15-02-03",
+      "pos": "noun",
+      "rank": null,
+      "token_diff": 0,
+      "x_id": "c15-02",
+      "x_tokens": 2,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.27485439777374265,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Moderate; the word has several common meanings.",
+      "audit": {
+        "id": "c15-02-y-04",
+        "missing_aliases": [],
+        "reason": "“Chain” is a familiar English noun, and the mechanical definition is accurate. The word has other common meanings, but the definition identifies the intended sense. It is not a synonym, alias, or direct hypernym or hyponym of “bicycle.”",
+        "verdict": "pass"
+      },
+      "category": "スポーツ用品",
+      "clarity": "The mechanical meaning is clear in context.",
+      "concreteness": "Concrete and easy to picture.",
+      "definition": "A series of connected metal links used to transmit motion in some machines.",
+      "dxy": 0.6072132587432861,
+      "eligible": false,
+      "excluded_reasons": [
+        "X_ineligible"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "Very familiar worldwide.",
+      "generation_rank": 4,
+      "id": "c15-02-y-04",
+      "name": "chain",
+      "pair_id": "c15-02-04",
+      "pos": "noun",
+      "rank": null,
+      "token_diff": 1,
+      "x_id": "c15-02",
+      "x_tokens": 2,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.24278674125671384,
+      "y_tokens": 1
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Low; the vehicle part is clear.",
+      "audit": {
+        "id": "c15-02-y-05",
+        "missing_aliases": [],
+        "reason": "“Wheel” is a familiar English noun, and the definition is clear and accurate for a vehicle wheel. It is not a synonym, alias, or direct hypernym or hyponym of “bicycle.”",
+        "verdict": "pass"
+      },
+      "category": "スポーツ用品",
+      "clarity": "Clear, common term.",
+      "concreteness": "Highly concrete and easy to picture.",
+      "definition": "A circular object that rotates around an axle to help a vehicle move.",
+      "dxy": 0.3718801736831665,
+      "eligible": false,
+      "excluded_reasons": [
+        "X_ineligible"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "Very familiar worldwide.",
+      "generation_rank": 5,
+      "id": "c15-02-y-05",
+      "name": "wheel",
+      "pair_id": "c15-02-05",
+      "pos": "noun",
+      "rank": null,
+      "token_diff": 1,
+      "x_id": "c15-02",
+      "x_tokens": 2,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.4781198263168335,
+      "y_tokens": 1
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Low; the foot-operated device is clear.",
+      "audit": {
+        "id": "c15-02-y-06",
+        "missing_aliases": [],
+        "reason": "“Pedal” is a familiar English noun, and the definition accurately describes the foot-operated device. It is not a synonym, alias, or direct hypernym or hyponym of “bicycle.”",
+        "verdict": "pass"
+      },
+      "category": "スポーツ用品",
+      "clarity": "Clear, common term.",
+      "concreteness": "Concrete and easy to picture.",
+      "definition": "A foot-operated lever that helps power or control a machine.",
+      "dxy": 0.5091025829315186,
+      "eligible": false,
+      "excluded_reasons": [
+        "X_ineligible"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "Very familiar worldwide.",
+      "generation_rank": 6,
+      "id": "c15-02-y-06",
+      "name": "pedal",
+      "pair_id": "c15-02-06",
+      "pos": "noun",
+      "rank": null,
+      "token_diff": 0,
+      "x_id": "c15-02",
+      "x_tokens": 2,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.3408974170684814,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [
+        "bike pump",
+        "tire pump",
+        "tyre pump"
+      ],
+      "ambiguity": "Low; the tire-inflating tool is clear.",
+      "audit": {
+        "id": "c15-02-y-07",
+        "missing_aliases": [
+          "bike pump",
+          "tire pump",
+          "tyre pump"
+        ],
+        "reason": "“Bicycle pump” is a clear English noun phrase, and the definition accurately describes its use. It is not a synonym, alias, or direct hypernym or hyponym of “bicycle.”",
+        "verdict": "pass"
+      },
+      "category": "スポーツ用品",
+      "clarity": "Clear term for a familiar tool.",
+      "concreteness": "Highly concrete and easy to picture.",
+      "definition": "A device used to force air into a bicycle tire.",
+      "dxy": 0.4005643129348755,
+      "eligible": false,
+      "excluded_reasons": [
+        "X_ineligible"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "Common among people who ride bicycles.",
+      "generation_rank": 7,
+      "id": "c15-02-y-07",
+      "name": "bicycle pump",
+      "pair_id": "c15-02-07",
+      "pos": "noun",
+      "rank": null,
+      "token_diff": 1,
+      "x_id": "c15-02",
+      "x_tokens": 2,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.4494356870651245,
+      "y_tokens": 3
+    },
+    {
+      "aliases": [
+        "skate board"
+      ],
+      "ambiguity": "Low; the wheeled board is clear.",
+      "audit": {
+        "id": "c15-02-y-08",
+        "missing_aliases": [
+          "skate board"
+        ],
+        "reason": "“Skateboard” is a familiar English noun, and the definition is clear and accurate. It is not a synonym, alias, or direct hypernym or hyponym of “bicycle.”",
+        "verdict": "pass"
+      },
+      "category": "スポーツ用品",
+      "clarity": "Clear, common term.",
+      "concreteness": "Highly concrete and easy to picture.",
+      "definition": "A short board with small wheels that a person rides while standing.",
+      "dxy": 0.5432852506637573,
+      "eligible": false,
+      "excluded_reasons": [
+        "X_ineligible"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "Very familiar worldwide.",
+      "generation_rank": 8,
+      "id": "c15-02-y-08",
+      "name": "skateboard",
+      "pair_id": "c15-02-08",
+      "pos": "noun",
+      "rank": null,
+      "token_diff": 1,
+      "x_id": "c15-02",
+      "x_tokens": 2,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.30671474933624265,
+      "y_tokens": 3
+    },
+    {
+      "aliases": [
+        "push scooter"
+      ],
+      "ambiguity": "Low; the foot-propelled vehicle is clear.",
+      "audit": {
+        "id": "c15-02-y-09",
+        "missing_aliases": [],
+        "reason": "“Kick scooter” is a clear English noun phrase, and the definition accurately distinguishes a foot-propelled scooter. The listed alternate name is appropriate. It is not a synonym, alias, or direct hypernym or hyponym of “bicycle.”",
+        "verdict": "pass"
+      },
+      "category": "スポーツ用品",
+      "clarity": "Clear term for a common vehicle.",
+      "concreteness": "Highly concrete and easy to picture.",
+      "definition": "A small vehicle with a handlebar and a platform propelled by pushing one foot against the ground.",
+      "dxy": 0.3699681758880615,
+      "eligible": false,
+      "excluded_reasons": [
+        "X_ineligible"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "Very familiar worldwide.",
+      "generation_rank": 9,
+      "id": "c15-02-y-09",
+      "name": "kick scooter",
+      "pair_id": "c15-02-09",
+      "pos": "noun",
+      "rank": null,
+      "token_diff": 0,
+      "x_id": "c15-02",
+      "x_tokens": 2,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.48003182411193845,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [
+        "bike",
+        "motorbike"
+      ],
+      "ambiguity": "Low; the motor vehicle is clear.",
+      "audit": {
+        "id": "c15-02-y-10",
+        "missing_aliases": [
+          "bike"
+        ],
+        "reason": "The definition accurately describes a motorcycle, which is distinct from a bicycle. However, “bike” is an obvious alternate name for “motorcycle” and is also listed as an alias of X, creating an alias overlap.",
+        "verdict": "fail"
+      },
+      "category": "スポーツ用品",
+      "clarity": "Clear, common term.",
+      "concreteness": "Highly concrete and easy to picture.",
+      "definition": "A two-wheeled motor vehicle with a seat for a rider.",
+      "dxy": 0.34271538257598877,
+      "eligible": false,
+      "excluded_reasons": [
+        "concept_audit_fail",
+        "X_ineligible",
+        "alias_overlap_X"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "Very familiar worldwide.",
+      "generation_rank": 10,
+      "id": "c15-02-y-10",
+      "name": "motorcycle",
+      "pair_id": "c15-02-10",
+      "pos": "noun",
+      "rank": null,
+      "token_diff": 0,
+      "x_id": "c15-02",
+      "x_tokens": 2,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.5072846174240112,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [
+        "auto",
+        "automobile"
+      ],
+      "ambiguity": "Low; the road vehicle is clear.",
+      "audit": {
+        "id": "c15-02-y-11",
+        "missing_aliases": [
+          "auto"
+        ],
+        "reason": "“Car” is a familiar English noun, and the definition is broadly accurate. “Automobile” is an appropriate alternate name. It is not a synonym, alias, or direct hypernym or hyponym of “bicycle.”",
+        "verdict": "pass"
+      },
+      "category": "スポーツ用品",
+      "clarity": "Clear, common term.",
+      "concreteness": "Highly concrete and easy to picture.",
+      "definition": "A road vehicle with an engine and seats for a small number of people.",
+      "dxy": 0.599428117275238,
+      "eligible": false,
+      "excluded_reasons": [
+        "X_ineligible"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "Very familiar worldwide.",
+      "generation_rank": 11,
+      "id": "c15-02-y-11",
+      "name": "car",
+      "pair_id": "c15-02-11",
+      "pos": "noun",
+      "rank": null,
+      "token_diff": 1,
+      "x_id": "c15-02",
+      "x_tokens": 2,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.25057188272476194,
+      "y_tokens": 1
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Low; the passenger vehicle is clear.",
+      "audit": {
+        "id": "c15-02-y-12",
+        "missing_aliases": [],
+        "reason": "“Bus” is a familiar English noun, and the definition is clear and accurate. It is not a synonym, alias, or direct hypernym or hyponym of “bicycle.”",
+        "verdict": "pass"
+      },
+      "category": "スポーツ用品",
+      "clarity": "Clear, common term.",
+      "concreteness": "Highly concrete and easy to picture.",
+      "definition": "A large road vehicle that carries many passengers.",
+      "dxy": 0.6022244095802307,
+      "eligible": false,
+      "excluded_reasons": [
+        "X_ineligible"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "Very familiar worldwide.",
+      "generation_rank": 12,
+      "id": "c15-02-y-12",
+      "name": "bus",
+      "pair_id": "c15-02-12",
+      "pos": "noun",
+      "rank": null,
+      "token_diff": 1,
+      "x_id": "c15-02",
+      "x_tokens": 2,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.24777559041976926,
+      "y_tokens": 1
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Low; the rail transport meaning is clear.",
+      "audit": {
+        "id": "c15-02-y-13",
+        "missing_aliases": [],
+        "reason": "“Train” is a familiar English noun, and the definition accurately describes a train, including trains made up of connected rail vehicles. It is not a synonym, alias, or direct hypernym or hyponym of “bicycle.”",
+        "verdict": "pass"
+      },
+      "category": "スポーツ用品",
+      "clarity": "Clear, common term.",
+      "concreteness": "Highly concrete and easy to picture.",
+      "definition": "A series of connected rail vehicles pulled by a locomotive or powered unit.",
+      "dxy": 0.5582435727119446,
+      "eligible": false,
+      "excluded_reasons": [
+        "X_ineligible"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "Very familiar worldwide.",
+      "generation_rank": 13,
+      "id": "c15-02-y-13",
+      "name": "train",
+      "pair_id": "c15-02-13",
+      "pos": "noun",
+      "rank": null,
+      "token_diff": 1,
+      "x_id": "c15-02",
+      "x_tokens": 2,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.2917564272880554,
+      "y_tokens": 1
+    },
+    {
+      "aliases": [
+        "stoplight",
+        "traffic signal"
+      ],
+      "ambiguity": "Low; the road signal is clear.",
+      "audit": {
+        "id": "c15-02-y-14",
+        "missing_aliases": [
+          "stoplight"
+        ],
+        "reason": "“Traffic light” is a familiar English noun phrase, and the definition is clear and accurate. The listed alternate name is appropriate. It is not a synonym, alias, or direct hypernym or hyponym of “bicycle.”",
+        "verdict": "pass"
+      },
+      "category": "スポーツ用品",
+      "clarity": "Clear, common term.",
+      "concreteness": "Concrete and easy to picture.",
+      "definition": "A signal that uses colored lights to control road traffic.",
+      "dxy": 0.5675965547561646,
+      "eligible": false,
+      "excluded_reasons": [
+        "X_ineligible"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "Very familiar worldwide.",
+      "generation_rank": 14,
+      "id": "c15-02-y-14",
+      "name": "traffic light",
+      "pair_id": "c15-02-14",
+      "pos": "noun",
+      "rank": null,
+      "token_diff": 0,
+      "x_id": "c15-02",
+      "x_tokens": 2,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.2824034452438354,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [
+        "roadway"
+      ],
+      "ambiguity": "Low; the travel route is clear.",
+      "audit": {
+        "id": "c15-02-y-15",
+        "missing_aliases": [
+          "roadway"
+        ],
+        "reason": "“Road” is a familiar English noun, and the definition is clear and broadly accurate. It is not a synonym, alias, or direct hypernym or hyponym of “bicycle.”",
+        "verdict": "pass"
+      },
+      "category": "スポーツ用品",
+      "clarity": "Clear, common term.",
+      "concreteness": "Concrete and easy to picture.",
+      "definition": "A prepared surface for vehicles and people to travel along.",
+      "dxy": 0.5728045105934143,
+      "eligible": false,
+      "excluded_reasons": [
+        "X_ineligible"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "Very familiar worldwide.",
+      "generation_rank": 15,
+      "id": "c15-02-y-15",
+      "name": "road",
+      "pair_id": "c15-02-15",
+      "pos": "noun",
+      "rank": null,
+      "token_diff": 1,
+      "x_id": "c15-02",
+      "x_tokens": 2,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.27719548940658567,
+      "y_tokens": 1
+    },
+    {
+      "aliases": [
+        "running sneaker",
+        "running trainer"
+      ],
+      "ambiguity": "Low; the athletic footwear is clear.",
+      "audit": {
+        "id": "c15-02-y-16",
+        "missing_aliases": [
+          "running sneaker"
+        ],
+        "reason": "“Running shoe” is a clear English noun phrase, and the definition is accurate. The listed alternate is appropriate. It is not a synonym, alias, or direct hypernym or hyponym of “bicycle.”",
+        "verdict": "pass"
+      },
+      "category": "スポーツ用品",
+      "clarity": "Clear term for common footwear.",
+      "concreteness": "Highly concrete and easy to picture.",
+      "definition": "A lightweight shoe designed for running.",
+      "dxy": 0.6167291402816772,
+      "eligible": false,
+      "excluded_reasons": [
+        "X_ineligible"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "Very familiar worldwide.",
+      "generation_rank": 16,
+      "id": "c15-02-y-16",
+      "name": "running shoe",
+      "pair_id": "c15-02-16",
+      "pos": "noun",
+      "rank": null,
+      "token_diff": 0,
+      "x_id": "c15-02",
+      "x_tokens": 2,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.23327085971832273,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [
+        "tennis racquet"
+      ],
+      "ambiguity": "Low; the tennis equipment is clear.",
+      "audit": {
+        "id": "c15-02-y-17",
+        "missing_aliases": [],
+        "reason": "“Tennis racket” is a clear English noun phrase, and the definition accurately describes the sports implement. The listed spelling variant is appropriate. It is not a synonym, alias, or direct hypernym or hyponym of “bicycle.”",
+        "verdict": "pass"
+      },
+      "category": "スポーツ用品",
+      "clarity": "Clear, specific term.",
+      "concreteness": "Highly concrete and easy to picture.",
+      "definition": "A sports implement with a handled frame of strings used to hit a tennis ball.",
+      "dxy": 0.5936864614486694,
+      "eligible": false,
+      "excluded_reasons": [
+        "X_ineligible"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "Common among sports players and spectators.",
+      "generation_rank": 17,
+      "id": "c15-02-y-17",
+      "name": "tennis racket",
+      "pair_id": "c15-02-17",
+      "pos": "noun",
+      "rank": null,
+      "token_diff": 1,
+      "x_id": "c15-02",
+      "x_tokens": 2,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.25631353855133054,
+      "y_tokens": 3
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Moderate; the word can also name a sport.",
+      "audit": {
+        "id": "c15-02-y-18",
+        "missing_aliases": [],
+        "reason": "“Basketball” is a familiar English noun; although it also names the sport, the definition makes the ball sense clear and is accurate. It is not a synonym, alias, or direct hypernym or hyponym of “bicycle.”",
+        "verdict": "pass"
+      },
+      "category": "スポーツ用品",
+      "clarity": "The ball meaning is clear from the definition.",
+      "concreteness": "Highly concrete and easy to picture.",
+      "definition": "An inflated ball used in the game of basketball.",
+      "dxy": 0.6434001922607422,
+      "eligible": false,
+      "excluded_reasons": [
+        "X_ineligible"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "Very familiar worldwide.",
+      "generation_rank": 18,
+      "id": "c15-02-y-18",
+      "name": "basketball",
+      "pair_id": "c15-02-18",
+      "pos": "noun",
+      "rank": null,
+      "token_diff": 0,
+      "x_id": "c15-02",
+      "x_tokens": 2,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.2065998077392578,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Low; the geographic representation is clear.",
+      "audit": {
+        "id": "c15-02-y-19",
+        "missing_aliases": [],
+        "reason": "“Map” is a familiar English noun, and the definition is clear and accurate. It is not a synonym, alias, or direct hypernym or hyponym of “bicycle.”",
+        "verdict": "pass"
+      },
+      "category": "スポーツ用品",
+      "clarity": "Clear, common term.",
+      "concreteness": "Concrete and easy to picture.",
+      "definition": "A visual representation of an area showing its features and locations.",
+      "dxy": 0.8171486258506775,
+      "eligible": false,
+      "excluded_reasons": [
+        "X_ineligible"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "Very familiar worldwide.",
+      "generation_rank": 19,
+      "id": "c15-02-y-19",
+      "name": "map",
+      "pair_id": "c15-02-19",
+      "pos": "noun",
+      "rank": null,
+      "token_diff": 1,
+      "x_id": "c15-02",
+      "x_tokens": 2,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.03285137414932249,
+      "y_tokens": 1
+    },
+    {
+      "aliases": [
+        "activity tracker",
+        "fitness band"
+      ],
+      "ambiguity": "Low; the wearable monitoring device is clear.",
+      "audit": {
+        "id": "c15-02-y-20",
+        "missing_aliases": [
+          "fitness band"
+        ],
+        "reason": "“Fitness tracker” is a clear English noun phrase, and the definition accurately describes the wearable device. The listed alternate is appropriate. It is not a synonym, alias, or direct hypernym or hyponym of “bicycle.”",
+        "verdict": "pass"
+      },
+      "category": "スポーツ用品",
+      "clarity": "Clear term for a familiar device.",
+      "concreteness": "Concrete and easy to picture.",
+      "definition": "A wearable electronic device that records information about physical activity.",
+      "dxy": 0.561678409576416,
+      "eligible": false,
+      "excluded_reasons": [
+        "X_ineligible"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "Common among people who monitor exercise.",
+      "generation_rank": 20,
+      "id": "c15-02-y-20",
+      "name": "fitness tracker",
+      "pair_id": "c15-02-20",
+      "pos": "noun",
+      "rank": null,
+      "token_diff": 0,
+      "x_id": "c15-02",
+      "x_tokens": 2,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.28832159042358396,
+      "y_tokens": 2
+    }
+  ]
+}

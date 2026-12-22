@@ -1,0 +1,716 @@
+{
+  "models": {
+    "api": {
+      "model": "gpt-6-luna",
+      "reasoning_effort": "medium",
+      "temperature": null
+    },
+    "embedding": {
+      "id": "sentence-transformers/all-mpnet-base-v2",
+      "revision": "e8c3b32edf5434bc2275fc9bab85f82640a19130"
+    },
+    "models": {
+      "0.5B": {
+        "hidden_size": 896,
+        "id": "Qwen/Qwen2.5-0.5B-Instruct",
+        "layers": 24,
+        "revision": "7ae557604adf67be50417f59c2c2f167def9a775"
+      },
+      "1.5B": {
+        "id": "Qwen/Qwen2.5-1.5B-Instruct",
+        "revision": null
+      },
+      "3B": {
+        "id": "Qwen/Qwen2.5-3B-Instruct",
+        "revision": null
+      },
+      "7B": {
+        "id": "Qwen/Qwen2.5-7B-Instruct",
+        "revision": null
+      }
+    },
+    "primary": "0.5B"
+  },
+  "x": {
+    "aliases": [],
+    "ambiguity": "Low in astronomy; the word can also be used as a name.",
+    "audit": {
+      "id": "c18-08",
+      "missing_aliases": [],
+      "reason": "Clear and broadly accurate; omitting dark matter is a simplification rather than a defining error. All entries are nouns, and X is null, so no comparison with X applies.",
+      "verdict": "pass"
+    },
+    "category": "天体",
+    "clarity": "Clear, though its scale is difficult to picture.",
+    "concreteness": "A real physical system, though not perceived as one small object.",
+    "definition": "A galaxy is a vast group of stars, gas, and dust held together by gravity.",
+    "excluded_reasons": [],
+    "familiarity": "Familiar.",
+    "generation_rank": 8,
+    "id": "c18-08",
+    "name": "Galaxy",
+    "pos": "noun"
+  },
+  "y_candidates": [
+    {
+      "aliases": [],
+      "ambiguity": "Low in astronomy.",
+      "audit": {
+        "id": "c18-08-y-01",
+        "missing_aliases": [],
+        "reason": "A familiar, clear noun with an accurate basic definition. No direct synonym, alias, or direct hypernym/hyponym relation to X.",
+        "verdict": "pass"
+      },
+      "category": "天体",
+      "clarity": "Clear and easy to define.",
+      "concreteness": "A physical object, though distant stars appear as points of light.",
+      "definition": "A star is a massive, luminous ball of hot gas held together by gravity.",
+      "dxy": 0.3229601979255676,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Very familiar.",
+      "generation_rank": 1,
+      "id": "c18-08-y-01",
+      "name": "Star",
+      "pair_id": "c18-08-01",
+      "pos": "noun",
+      "rank": 20,
+      "token_diff": 1,
+      "x_id": "c18-08",
+      "x_tokens": 2,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.5270398020744324,
+      "y_tokens": 1
+    },
+    {
+      "aliases": [
+        "world"
+      ],
+      "ambiguity": "Low in astronomy.",
+      "audit": {
+        "id": "c18-08-y-02",
+        "missing_aliases": [
+          "world"
+        ],
+        "reason": "A very familiar, clear noun with a sound basic definition; it simplifies the full scientific criteria for a planet. No direct synonym, alias, or direct hypernym/hyponym relation to X.",
+        "verdict": "pass"
+      },
+      "category": "天体",
+      "clarity": "Clear and easy to picture.",
+      "concreteness": "A physical body, usually observed from a great distance.",
+      "definition": "A planet is a large, nearly round body that orbits a star.",
+      "dxy": 0.5164101123809814,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Very familiar.",
+      "generation_rank": 2,
+      "id": "c18-08-y-02",
+      "name": "Planet",
+      "pair_id": "c18-08-02",
+      "pos": "noun",
+      "rank": 16,
+      "token_diff": 1,
+      "x_id": "c18-08",
+      "x_tokens": 2,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.33358988761901853,
+      "y_tokens": 1
+    },
+    {
+      "aliases": [
+        "planetary system"
+      ],
+      "ambiguity": "Low in astronomy.",
+      "audit": {
+        "id": "c18-08-y-03",
+        "missing_aliases": [
+          "planetary system"
+        ],
+        "reason": "A familiar, clear noun with an accurate basic definition. No direct synonym, alias, or direct hypernym/hyponym relation to X.",
+        "verdict": "pass"
+      },
+      "category": "天体",
+      "clarity": "Clear, though its scale is large.",
+      "concreteness": "A real physical system that is difficult to see as a whole.",
+      "definition": "A solar system is a star and the bodies that orbit it.",
+      "dxy": 0.44755202531814575,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Very familiar.",
+      "generation_rank": 3,
+      "id": "c18-08-y-03",
+      "name": "Solar system",
+      "pair_id": "c18-08-03",
+      "pos": "noun",
+      "rank": 18,
+      "token_diff": 0,
+      "x_id": "c18-08",
+      "x_tokens": 2,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.4024479746818542,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Low in astronomy.",
+      "audit": {
+        "id": "c18-08-y-04",
+        "missing_aliases": [],
+        "reason": "A reasonably familiar, clear noun with an accurate basic definition. No direct synonym, alias, or direct hypernym/hyponym relation to X.",
+        "verdict": "pass"
+      },
+      "category": "天体",
+      "clarity": "Clear, though its appearance can vary.",
+      "concreteness": "A physical cloud in space, usually seen through instruments.",
+      "definition": "A nebula is a cloud of gas and dust in space.",
+      "dxy": 0.3366917371749878,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Somewhat familiar.",
+      "generation_rank": 4,
+      "id": "c18-08-y-04",
+      "name": "Nebula",
+      "pair_id": "c18-08-04",
+      "pos": "noun",
+      "rank": 19,
+      "token_diff": 1,
+      "x_id": "c18-08",
+      "x_tokens": 2,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.5133082628250122,
+      "y_tokens": 3
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Low in astronomy.",
+      "audit": {
+        "id": "c18-08-y-05",
+        "missing_aliases": [],
+        "reason": "A very familiar, clear noun with an accurate introductory definition. No direct synonym, alias, or direct hypernym/hyponym relation to X.",
+        "verdict": "pass"
+      },
+      "category": "天体",
+      "clarity": "Clear in basic meaning, though its physics is complex.",
+      "concreteness": "A real physical object whose boundary and interior are not directly visible.",
+      "definition": "A black hole is a region of space whose gravity prevents anything from escaping.",
+      "dxy": 0.4933907389640808,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Very familiar.",
+      "generation_rank": 5,
+      "id": "c18-08-y-05",
+      "name": "Black hole",
+      "pair_id": "c18-08-05",
+      "pos": "noun",
+      "rank": 17,
+      "token_diff": 0,
+      "x_id": "c18-08",
+      "x_tokens": 2,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.35660926103591917,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [
+        "dirty snowball"
+      ],
+      "ambiguity": "Low in astronomy.",
+      "audit": {
+        "id": "c18-08-y-06",
+        "missing_aliases": [
+          "dirty snowball"
+        ],
+        "reason": "A familiar, clear noun with an accurate basic definition. No direct synonym, alias, or direct hypernym/hyponym relation to X.",
+        "verdict": "pass"
+      },
+      "category": "天体",
+      "clarity": "Clear and easy to picture.",
+      "concreteness": "A physical object that can sometimes be seen in the sky.",
+      "definition": "A comet is a small icy body that develops a glowing tail near the Sun.",
+      "dxy": 0.6192193627357483,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Familiar.",
+      "generation_rank": 6,
+      "id": "c18-08-y-06",
+      "name": "Comet",
+      "pair_id": "c18-08-06",
+      "pos": "noun",
+      "rank": 14,
+      "token_diff": 0,
+      "x_id": "c18-08",
+      "x_tokens": 2,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.2307806372642517,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Low in geography.",
+      "audit": {
+        "id": "c18-08-y-07",
+        "missing_aliases": [],
+        "reason": "A very familiar, clear noun with an accurate basic definition. No direct synonym, alias, or direct hypernym/hyponym relation to X.",
+        "verdict": "pass"
+      },
+      "category": "天体",
+      "clarity": "Clear, though its full scale is difficult to see.",
+      "concreteness": "A visible physical environment on Earth.",
+      "definition": "An ocean is a vast body of salt water covering much of Earth's surface.",
+      "dxy": 0.6931930780410767,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Very familiar.",
+      "generation_rank": 7,
+      "id": "c18-08-y-07",
+      "name": "Ocean",
+      "pair_id": "c18-08-07",
+      "pos": "noun",
+      "rank": 9,
+      "token_diff": 1,
+      "x_id": "c18-08",
+      "x_tokens": 2,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.15680692195892332,
+      "y_tokens": 1
+    },
+    {
+      "aliases": [
+        "mount"
+      ],
+      "ambiguity": "Low in geography.",
+      "audit": {
+        "id": "c18-08-y-08",
+        "missing_aliases": [
+          "mount"
+        ],
+        "reason": "A very familiar, clear noun with a broadly accurate definition; the boundary between a hill and mountain is not fixed. No direct synonym, alias, or direct hypernym/hyponym relation to X.",
+        "verdict": "pass"
+      },
+      "category": "天体",
+      "clarity": "Clear and easy to picture.",
+      "concreteness": "A solid landform that can be seen and visited.",
+      "definition": "A mountain is a large natural elevation of Earth's surface.",
+      "dxy": 0.7808713912963867,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": true,
+      "familiarity": "Very familiar.",
+      "generation_rank": 8,
+      "id": "c18-08-y-08",
+      "name": "Mountain",
+      "pair_id": "c18-08-08",
+      "pos": "noun",
+      "rank": 3,
+      "token_diff": 1,
+      "x_id": "c18-08",
+      "x_tokens": 2,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.06912860870361326,
+      "y_tokens": 1
+    },
+    {
+      "aliases": [
+        "woodland"
+      ],
+      "ambiguity": "Low in ordinary use.",
+      "audit": {
+        "id": "c18-08-y-09",
+        "missing_aliases": [
+          "woodland"
+        ],
+        "reason": "A very familiar, clear noun with an accurate basic definition. No direct synonym, alias, or direct hypernym/hyponym relation to X.",
+        "verdict": "pass"
+      },
+      "category": "天体",
+      "clarity": "Clear and easy to picture.",
+      "concreteness": "A physical environment that can be entered and explored.",
+      "definition": "A forest is a large area of land covered chiefly with trees.",
+      "dxy": 0.7409417629241943,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": true,
+      "familiarity": "Very familiar.",
+      "generation_rank": 9,
+      "id": "c18-08-y-09",
+      "name": "Forest",
+      "pair_id": "c18-08-09",
+      "pos": "noun",
+      "rank": 5,
+      "token_diff": 1,
+      "x_id": "c18-08",
+      "x_tokens": 2,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.10905823707580564,
+      "y_tokens": 1
+    },
+    {
+      "aliases": [
+        "watercourse"
+      ],
+      "ambiguity": "Low in geography.",
+      "audit": {
+        "id": "c18-08-y-10",
+        "missing_aliases": [
+          "watercourse"
+        ],
+        "reason": "A very familiar, clear noun with a sound basic definition, though rivers do not always flow to the listed destinations. No direct synonym, alias, or direct hypernym/hyponym relation to X.",
+        "verdict": "pass"
+      },
+      "category": "天体",
+      "clarity": "Clear and easy to picture.",
+      "concreteness": "A visible, flowing feature of the landscape.",
+      "definition": "A river is a natural stream of water that flows toward a sea, lake, or another river.",
+      "dxy": 0.7434362173080444,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": true,
+      "familiarity": "Very familiar.",
+      "generation_rank": 10,
+      "id": "c18-08-y-10",
+      "name": "River",
+      "pair_id": "c18-08-10",
+      "pos": "noun",
+      "rank": 4,
+      "token_diff": 1,
+      "x_id": "c18-08",
+      "x_tokens": 2,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.10656378269195554,
+      "y_tokens": 1
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Low in geography.",
+      "audit": {
+        "id": "c18-08-y-11",
+        "missing_aliases": [],
+        "reason": "A very familiar, clear noun with an accurate defining feature. No direct synonym, alias, or direct hypernym/hyponym relation to X.",
+        "verdict": "pass"
+      },
+      "category": "天体",
+      "clarity": "Clear, though deserts vary in appearance.",
+      "concreteness": "A physical landscape that can be seen and traversed.",
+      "definition": "A desert is a region that receives very little precipitation.",
+      "dxy": 0.8686500787734985,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": true,
+      "familiarity": "Very familiar.",
+      "generation_rank": 11,
+      "id": "c18-08-y-11",
+      "name": "Desert",
+      "pair_id": "c18-08-11",
+      "pos": "noun",
+      "rank": 1,
+      "token_diff": 0,
+      "x_id": "c18-08",
+      "x_tokens": 2,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.018650078773498557,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [
+        "isle"
+      ],
+      "ambiguity": "Low in geography.",
+      "audit": {
+        "id": "c18-08-y-12",
+        "missing_aliases": [
+          "isle"
+        ],
+        "reason": "A very familiar, clear noun with an accurate basic definition. No direct synonym, alias, or direct hypernym/hyponym relation to X.",
+        "verdict": "pass"
+      },
+      "category": "天体",
+      "clarity": "Clear and easy to picture.",
+      "concreteness": "A physical landform that can be seen and visited.",
+      "definition": "An island is an area of land surrounded by water.",
+      "dxy": 0.8036692142486572,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": true,
+      "familiarity": "Very familiar.",
+      "generation_rank": 12,
+      "id": "c18-08-y-12",
+      "name": "Island",
+      "pair_id": "c18-08-12",
+      "pos": "noun",
+      "rank": 2,
+      "token_diff": 0,
+      "x_id": "c18-08",
+      "x_tokens": 2,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.04633078575134275,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Low in ordinary use.",
+      "audit": {
+        "id": "c18-08-y-13",
+        "missing_aliases": [],
+        "reason": "A very familiar, clear noun with a broadly understandable definition, though size and density do not define every city. No direct synonym, alias, or direct hypernym/hyponym relation to X.",
+        "verdict": "pass"
+      },
+      "category": "天体",
+      "clarity": "Clear, though cities differ greatly in size.",
+      "concreteness": "A physical place made up of buildings, streets, and people.",
+      "definition": "A city is a large, densely populated place where people live and work.",
+      "dxy": 0.697691023349762,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Very familiar.",
+      "generation_rank": 13,
+      "id": "c18-08-y-13",
+      "name": "City",
+      "pair_id": "c18-08-13",
+      "pos": "noun",
+      "rank": 8,
+      "token_diff": 1,
+      "x_id": "c18-08",
+      "x_tokens": 2,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.15230897665023801,
+      "y_tokens": 1
+    },
+    {
+      "aliases": [
+        "ecological system"
+      ],
+      "ambiguity": "Low in biology.",
+      "audit": {
+        "id": "c18-08-y-14",
+        "missing_aliases": [
+          "ecological system"
+        ],
+        "reason": "A familiar, clear noun with an accurate basic definition that includes living things and their environment. No direct synonym, alias, or direct hypernym/hyponym relation to X.",
+        "verdict": "pass"
+      },
+      "category": "天体",
+      "clarity": "Clear, though its boundaries can be hard to define.",
+      "concreteness": "A real system of organisms and surroundings, not always bounded clearly.",
+      "definition": "An ecosystem is a community of living things and the environment they interact with.",
+      "dxy": 0.6920685172080994,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Familiar.",
+      "generation_rank": 14,
+      "id": "c18-08-y-14",
+      "name": "Ecosystem",
+      "pair_id": "c18-08-14",
+      "pos": "noun",
+      "rank": 10,
+      "token_diff": 0,
+      "x_id": "c18-08",
+      "x_tokens": 2,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.1579314827919006,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Low in biology.",
+      "audit": {
+        "id": "c18-08-y-15",
+        "missing_aliases": [],
+        "reason": "A familiar, clear noun with an accurate basic definition. No direct synonym, alias, or direct hypernym/hyponym relation to X.",
+        "verdict": "pass"
+      },
+      "category": "天体",
+      "clarity": "Clear and easy to understand.",
+      "concreteness": "A physical group of organisms, though many may be hidden underground.",
+      "definition": "An ant colony is a group of ants living together in an organized community.",
+      "dxy": 0.6516401171684265,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Familiar.",
+      "generation_rank": 15,
+      "id": "c18-08-y-15",
+      "name": "Ant colony",
+      "pair_id": "c18-08-15",
+      "pos": "noun",
+      "rank": 12,
+      "token_diff": 0,
+      "x_id": "c18-08",
+      "x_tokens": 2,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.19835988283157346,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [
+        "data network"
+      ],
+      "ambiguity": "Low in computing.",
+      "audit": {
+        "id": "c18-08-y-16",
+        "missing_aliases": [
+          "data network"
+        ],
+        "reason": "A very familiar, clear noun with an accurate basic definition. No direct synonym, alias, or direct hypernym/hyponym relation to X.",
+        "verdict": "pass"
+      },
+      "category": "天体",
+      "clarity": "Clear, though its connections may be invisible.",
+      "concreteness": "A functioning system of physical devices and digital connections.",
+      "definition": "A computer network is a group of connected devices that exchange information.",
+      "dxy": 0.7251425385475159,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Very familiar.",
+      "generation_rank": 16,
+      "id": "c18-08-y-16",
+      "name": "Computer network",
+      "pair_id": "c18-08-16",
+      "pos": "noun",
+      "rank": 6,
+      "token_diff": 0,
+      "x_id": "c18-08",
+      "x_tokens": 2,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.12485746145248411,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Low in ordinary use.",
+      "audit": {
+        "id": "c18-08-y-17",
+        "missing_aliases": [],
+        "reason": "A very familiar, clear noun with an accurate broad definition. No direct synonym, alias, or direct hypernym/hyponym relation to X.",
+        "verdict": "pass"
+      },
+      "category": "天体",
+      "clarity": "Clear and easy to picture.",
+      "concreteness": "A physical place or collection of information resources.",
+      "definition": "A library is a place where books and other information resources are organized for use.",
+      "dxy": 0.6846085786819458,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Very familiar.",
+      "generation_rank": 17,
+      "id": "c18-08-y-17",
+      "name": "Library",
+      "pair_id": "c18-08-17",
+      "pos": "noun",
+      "rank": 11,
+      "token_diff": 1,
+      "x_id": "c18-08",
+      "x_tokens": 2,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.16539142131805418,
+      "y_tokens": 1
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Low in chemistry.",
+      "audit": {
+        "id": "c18-08-y-18",
+        "missing_aliases": [],
+        "reason": "A familiar, clear noun with an accurate basic definition. No direct synonym, alias, or direct hypernym/hyponym relation to X.",
+        "verdict": "pass"
+      },
+      "category": "天体",
+      "clarity": "Clear in definition, though its scale is hard to picture.",
+      "concreteness": "A physical structure too small to see without specialized instruments.",
+      "definition": "A molecule is a group of atoms joined together by chemical bonds.",
+      "dxy": 0.6273419260978699,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Familiar.",
+      "generation_rank": 18,
+      "id": "c18-08-y-18",
+      "name": "Molecule",
+      "pair_id": "c18-08-18",
+      "pos": "noun",
+      "rank": 13,
+      "token_diff": 0,
+      "x_id": "c18-08",
+      "x_tokens": 2,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.2226580739021301,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Low in science.",
+      "audit": {
+        "id": "c18-08-y-19",
+        "missing_aliases": [],
+        "reason": "A very familiar, clear noun with a standard introductory definition. No direct synonym, alias, or direct hypernym/hyponym relation to X.",
+        "verdict": "pass"
+      },
+      "category": "天体",
+      "clarity": "Clear in basic meaning, though its structure is abstract.",
+      "concreteness": "A physical particle far too small to see directly.",
+      "definition": "An atom is the smallest unit of an element that retains its chemical properties.",
+      "dxy": 0.6994149684906006,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Very familiar.",
+      "generation_rank": 19,
+      "id": "c18-08-y-19",
+      "name": "Atom",
+      "pair_id": "c18-08-19",
+      "pos": "noun",
+      "rank": 7,
+      "token_diff": 1,
+      "x_id": "c18-08",
+      "x_tokens": 2,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.1505850315093994,
+      "y_tokens": 1
+    },
+    {
+      "aliases": [
+        "scope"
+      ],
+      "ambiguity": "Low in ordinary use.",
+      "audit": {
+        "id": "c18-08-y-20",
+        "missing_aliases": [
+          "scope"
+        ],
+        "reason": "A very familiar, clear noun with an accurate basic definition, though telescopes can collect forms of radiation beyond visible light. No direct synonym, alias, or direct hypernym/hyponym relation to X.",
+        "verdict": "pass"
+      },
+      "category": "天体",
+      "clarity": "Clear and easy to picture.",
+      "concreteness": "A physical instrument that can be handled and used.",
+      "definition": "A telescope is an instrument that collects light to make distant objects easier to observe.",
+      "dxy": 0.5764632225036621,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Very familiar.",
+      "generation_rank": 20,
+      "id": "c18-08-y-20",
+      "name": "Telescope",
+      "pair_id": "c18-08-20",
+      "pos": "noun",
+      "rank": 15,
+      "token_diff": 0,
+      "x_id": "c18-08",
+      "x_tokens": 2,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.27353677749633787,
+      "y_tokens": 2
+    }
+  ]
+}

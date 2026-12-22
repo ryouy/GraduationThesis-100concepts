@@ -1,0 +1,750 @@
+{
+  "models": {
+    "api": {
+      "model": "gpt-6-luna",
+      "reasoning_effort": "medium",
+      "temperature": null
+    },
+    "embedding": {
+      "id": "sentence-transformers/all-mpnet-base-v2",
+      "revision": "e8c3b32edf5434bc2275fc9bab85f82640a19130"
+    },
+    "models": {
+      "0.5B": {
+        "hidden_size": 896,
+        "id": "Qwen/Qwen2.5-0.5B-Instruct",
+        "layers": 24,
+        "revision": "7ae557604adf67be50417f59c2c2f167def9a775"
+      },
+      "1.5B": {
+        "id": "Qwen/Qwen2.5-1.5B-Instruct",
+        "revision": null
+      },
+      "3B": {
+        "id": "Qwen/Qwen2.5-3B-Instruct",
+        "revision": null
+      },
+      "7B": {
+        "id": "Qwen/Qwen2.5-7B-Instruct",
+        "revision": null
+      }
+    },
+    "primary": "0.5B"
+  },
+  "x": {
+    "aliases": [],
+    "ambiguity": "Low: clearly refers to a volcanic landform.",
+    "audit": {
+      "id": "c17-07",
+      "missing_aliases": [],
+      "reason": "The definition identifies the relevant eruptive opening and associated landform, and is adequate for the common meaning. The entry is a noun; with X=null, a pairwise relation check is not applicable.",
+      "verdict": "pass"
+    },
+    "category": "自然地形",
+    "clarity": "High: the defining feature is clear.",
+    "concreteness": "High: a physical landform, whether active or extinct.",
+    "definition": "A landform around an opening in the Earth's crust through which lava, ash, or gases can erupt.",
+    "excluded_reasons": [],
+    "familiarity": "High: widely known from geography and everyday use.",
+    "generation_rank": 7,
+    "id": "c17-07",
+    "name": "volcano",
+    "pos": "noun"
+  },
+  "y_candidates": [
+    {
+      "aliases": [],
+      "ambiguity": "Low: a distinct geothermal feature.",
+      "audit": {
+        "id": "c17-07-y-01",
+        "missing_aliases": [],
+        "reason": "A geyser is a familiar geothermal feature, and the definition clearly and accurately describes its periodic eruptions. It is a noun like X and is not synonymous with, an alias of, or a direct hypernym or hyponym of X.",
+        "verdict": "pass"
+      },
+      "category": "自然地形",
+      "clarity": "High: the periodic eruption is distinctive.",
+      "concreteness": "High: a visible natural feature.",
+      "definition": "A hot spring that periodically ejects water and steam into the air.",
+      "dxy": 0.4342920780181885,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "High: widely known from geography.",
+      "generation_rank": 1,
+      "id": "c17-07-y-01",
+      "name": "geyser",
+      "pair_id": "c17-07-01",
+      "pos": "noun",
+      "rank": 9,
+      "token_diff": 1,
+      "x_id": "c17-07",
+      "x_tokens": 2,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.4157079219818115,
+      "y_tokens": 3
+    },
+    {
+      "aliases": [
+        "thermal spring"
+      ],
+      "ambiguity": "Low: a clearly defined geothermal feature.",
+      "audit": {
+        "id": "c17-07-y-02",
+        "missing_aliases": [
+          "thermal spring"
+        ],
+        "reason": "A hot spring is a familiar geothermal feature, and the definition is clear and accurate. It is a noun like X and has no synonym, alias, or direct hypernym or hyponym relation to X.",
+        "verdict": "pass"
+      },
+      "category": "自然地形",
+      "clarity": "High: the defining feature is clear.",
+      "concreteness": "High: a physical body of water.",
+      "definition": "A natural spring whose water is heated by geothermal energy.",
+      "dxy": 0.4284934401512146,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "High: commonly encountered in geography.",
+      "generation_rank": 2,
+      "id": "c17-07-y-02",
+      "name": "hot spring",
+      "pair_id": "c17-07-02",
+      "pos": "noun",
+      "rank": 11,
+      "token_diff": 0,
+      "x_id": "c17-07",
+      "x_tokens": 2,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.4215065598487854,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [
+        "quake",
+        "temblor"
+      ],
+      "ambiguity": "Low: a well-defined geological event.",
+      "audit": {
+        "id": "c17-07-y-03",
+        "missing_aliases": [
+          "quake",
+          "temblor"
+        ],
+        "reason": "Earthquake is a very familiar term, and the definition clearly and accurately describes ground shaking caused by crustal movement. It is a noun like X and has no synonym, alias, or direct hypernym or hyponym relation to X.",
+        "verdict": "pass"
+      },
+      "category": "自然地形",
+      "clarity": "High: the ground movement is explicit.",
+      "concreteness": "Medium: a physical event experienced through shaking.",
+      "definition": "A sudden shaking of the ground caused by movement in the Earth's crust.",
+      "dxy": 0.41119349002838135,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "High: widely known.",
+      "generation_rank": 3,
+      "id": "c17-07-y-03",
+      "name": "earthquake",
+      "pair_id": "c17-07-03",
+      "pos": "noun",
+      "rank": 13,
+      "token_diff": 0,
+      "x_id": "c17-07",
+      "x_tokens": 2,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.43880650997161863,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [
+        "mount"
+      ],
+      "ambiguity": "Low: a familiar landform.",
+      "audit": {
+        "id": "c17-07-y-04",
+        "missing_aliases": [
+          "mount"
+        ],
+        "reason": "Mountain is a very familiar landform, and the definition is clear and broadly accurate. It is a noun like X and is not synonymous with, an alias of, or a direct hypernym or hyponym of X.",
+        "verdict": "pass"
+      },
+      "category": "自然地形",
+      "clarity": "High: its elevated shape is clear.",
+      "concreteness": "High: a large visible landform.",
+      "definition": "A large natural elevation of the Earth's surface rising prominently above surrounding land.",
+      "dxy": 0.3193061351776123,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "High: widely known.",
+      "generation_rank": 4,
+      "id": "c17-07-y-04",
+      "name": "mountain",
+      "pair_id": "c17-07-04",
+      "pos": "noun",
+      "rank": 18,
+      "token_diff": 0,
+      "x_id": "c17-07",
+      "x_tokens": 2,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.5306938648223877,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [
+        "tableland"
+      ],
+      "ambiguity": "Low: a distinct elevated landform.",
+      "audit": {
+        "id": "c17-07-y-05",
+        "missing_aliases": [
+          "tableland"
+        ],
+        "reason": "Plateau is a familiar geographic term, and the definition clearly describes a high, relatively level landform. It is a noun like X and has no synonym, alias, or direct hypernym or hyponym relation to X.",
+        "verdict": "pass"
+      },
+      "category": "自然地形",
+      "clarity": "High: its height and level surface are clear.",
+      "concreteness": "High: a physical region of land.",
+      "definition": "An area of high, relatively level land that rises above the surrounding region.",
+      "dxy": 0.35724949836730957,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Medium: common in geography study.",
+      "generation_rank": 5,
+      "id": "c17-07-y-05",
+      "name": "plateau",
+      "pair_id": "c17-07-05",
+      "pos": "noun",
+      "rank": 15,
+      "token_diff": 0,
+      "x_id": "c17-07",
+      "x_tokens": 2,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.4927505016326904,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [
+        "gorge",
+        "ravine"
+      ],
+      "ambiguity": "Low: a recognizable landform.",
+      "audit": {
+        "id": "c17-07-y-06",
+        "missing_aliases": [
+          "ravine"
+        ],
+        "reason": "Canyon is a familiar landform, and the definition is clear and accurate; gorge is already listed as an alias. It is a noun like X and has no synonym, alias, or direct hypernym or hyponym relation to X.",
+        "verdict": "pass"
+      },
+      "category": "自然地形",
+      "clarity": "High: its shape and formation are clear.",
+      "concreteness": "High: a visible landscape feature.",
+      "definition": "A deep, narrow valley with steep sides, usually carved by a river.",
+      "dxy": 0.3673241138458252,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "High: widely known.",
+      "generation_rank": 6,
+      "id": "c17-07-y-06",
+      "name": "canyon",
+      "pair_id": "c17-07-06",
+      "pos": "noun",
+      "rank": 14,
+      "token_diff": 1,
+      "x_id": "c17-07",
+      "x_tokens": 2,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.4826758861541748,
+      "y_tokens": 3
+    },
+    {
+      "aliases": [
+        "isle"
+      ],
+      "ambiguity": "Low: a clearly defined geographic feature.",
+      "audit": {
+        "id": "c17-07-y-07",
+        "missing_aliases": [
+          "isle"
+        ],
+        "reason": "Island is a very familiar geographic feature, and the definition is clear and accurate. It is a noun like X and has no synonym, alias, or direct hypernym or hyponym relation to X.",
+        "verdict": "pass"
+      },
+      "category": "自然地形",
+      "clarity": "High: the surrounding water defines it.",
+      "concreteness": "High: a physical area of land.",
+      "definition": "A piece of land surrounded by water.",
+      "dxy": 0.5363331437110901,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": true,
+      "familiarity": "High: widely known.",
+      "generation_rank": 7,
+      "id": "c17-07-y-07",
+      "name": "island",
+      "pair_id": "c17-07-07",
+      "pos": "noun",
+      "rank": 3,
+      "token_diff": 0,
+      "x_id": "c17-07",
+      "x_tokens": 2,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.3136668562889099,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Low: a distinct ice formation.",
+      "audit": {
+        "id": "c17-07-y-08",
+        "missing_aliases": [],
+        "reason": "Glacier is a familiar natural feature, and the definition clearly and accurately describes a slow-moving mass of ice over land. It is a noun like X and has no synonym, alias, or direct hypernym or hyponym relation to X.",
+        "verdict": "pass"
+      },
+      "category": "自然地形",
+      "clarity": "High: its size and slow movement are clear.",
+      "concreteness": "High: a visible mass of ice.",
+      "definition": "A large mass of ice that moves slowly over land.",
+      "dxy": 0.4391334056854248,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "High: commonly known from geography.",
+      "generation_rank": 8,
+      "id": "c17-07-y-08",
+      "name": "glacier",
+      "pair_id": "c17-07-08",
+      "pos": "noun",
+      "rank": 8,
+      "token_diff": 0,
+      "x_id": "c17-07",
+      "x_tokens": 2,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.4108665943145752,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [
+        "cavern"
+      ],
+      "ambiguity": "Low: a familiar natural feature.",
+      "audit": {
+        "id": "c17-07-y-09",
+        "missing_aliases": [
+          "cavern"
+        ],
+        "reason": "Cave is a very familiar natural feature, and the definition is clear and broadly accurate. It is a noun like X and has no synonym, alias, or direct hypernym or hyponym relation to X.",
+        "verdict": "pass"
+      },
+      "category": "自然地形",
+      "clarity": "High: the defining hollow is clear.",
+      "concreteness": "High: a physical underground space.",
+      "definition": "A natural hollow or chamber in the ground or in rock.",
+      "dxy": 0.33233797550201416,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "High: widely known.",
+      "generation_rank": 9,
+      "id": "c17-07-y-09",
+      "name": "cave",
+      "pair_id": "c17-07-09",
+      "pos": "noun",
+      "rank": 16,
+      "token_diff": 0,
+      "x_id": "c17-07",
+      "x_tokens": 2,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.5176620244979858,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [
+        "cascade",
+        "falls"
+      ],
+      "ambiguity": "Low: a recognizable water feature.",
+      "audit": {
+        "id": "c17-07-y-10",
+        "missing_aliases": [
+          "falls"
+        ],
+        "reason": "Waterfall is a very familiar water feature, and the definition clearly describes water flowing over a steep drop; cascade is already listed as an alias. It is a noun like X and has no synonym, alias, or direct hypernym or hyponym relation to X.",
+        "verdict": "pass"
+      },
+      "category": "自然地形",
+      "clarity": "High: the falling water defines it.",
+      "concreteness": "High: a visible natural feature.",
+      "definition": "A place where water flows over a steep drop in a river or stream.",
+      "dxy": 0.47303998470306396,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": true,
+      "familiarity": "High: widely known.",
+      "generation_rank": 10,
+      "id": "c17-07-y-10",
+      "name": "waterfall",
+      "pair_id": "c17-07-10",
+      "pos": "noun",
+      "rank": 5,
+      "token_diff": 0,
+      "x_id": "c17-07",
+      "x_tokens": 2,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.376960015296936,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [
+        "watercourse"
+      ],
+      "ambiguity": "Low: a familiar geographic feature.",
+      "audit": {
+        "id": "c17-07-y-11",
+        "missing_aliases": [
+          "watercourse"
+        ],
+        "reason": "River is a very familiar geographic feature, and the definition is clear and broadly accurate. It is a noun like X and has no synonym, alias, or direct hypernym or hyponym relation to X.",
+        "verdict": "pass"
+      },
+      "category": "自然地形",
+      "clarity": "High: its flowing course is clear.",
+      "concreteness": "High: a physical body of flowing water.",
+      "definition": "A large natural stream of water that flows across land toward a sea, lake, or another river.",
+      "dxy": 0.42708826065063477,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "High: widely known.",
+      "generation_rank": 11,
+      "id": "c17-07-y-11",
+      "name": "river",
+      "pair_id": "c17-07-11",
+      "pos": "noun",
+      "rank": 12,
+      "token_diff": 1,
+      "x_id": "c17-07",
+      "x_tokens": 2,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.4229117393493652,
+      "y_tokens": 1
+    },
+    {
+      "aliases": [
+        "loch"
+      ],
+      "ambiguity": "Low: a clearly defined water feature.",
+      "audit": {
+        "id": "c17-07-y-12",
+        "missing_aliases": [
+          "loch"
+        ],
+        "reason": "Lake is a very familiar water feature, and the definition is clear and broadly accurate. It is a noun like X and has no synonym, alias, or direct hypernym or hyponym relation to X.",
+        "verdict": "pass"
+      },
+      "category": "自然地形",
+      "clarity": "High: its enclosed setting is clear.",
+      "concreteness": "High: a physical body of water.",
+      "definition": "A large body of water surrounded by land.",
+      "dxy": 0.5356180667877197,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": true,
+      "familiarity": "High: widely known.",
+      "generation_rank": 12,
+      "id": "c17-07-y-12",
+      "name": "lake",
+      "pair_id": "c17-07-12",
+      "pos": "noun",
+      "rank": 4,
+      "token_diff": 1,
+      "x_id": "c17-07",
+      "x_tokens": 2,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.31438193321228025,
+      "y_tokens": 1
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Low: a recognized climate-defined landscape.",
+      "audit": {
+        "id": "c17-07-y-13",
+        "missing_aliases": [],
+        "reason": "Desert is a very familiar landscape term, and the definition clearly identifies a region with very low precipitation. It is a noun like X and has no synonym, alias, or direct hypernym or hyponym relation to X.",
+        "verdict": "pass"
+      },
+      "category": "自然地形",
+      "clarity": "High: low precipitation is the defining feature.",
+      "concreteness": "High: a physical region.",
+      "definition": "A region of land that receives very little precipitation.",
+      "dxy": 0.428955078125,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "High: widely known.",
+      "generation_rank": 13,
+      "id": "c17-07-y-13",
+      "name": "desert",
+      "pair_id": "c17-07-13",
+      "pos": "noun",
+      "rank": 10,
+      "token_diff": 0,
+      "x_id": "c17-07",
+      "x_tokens": 2,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.421044921875,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [
+        "woodland",
+        "woods"
+      ],
+      "ambiguity": "Low: a familiar natural landscape.",
+      "audit": {
+        "id": "c17-07-y-14",
+        "missing_aliases": [
+          "woods",
+          "woodland"
+        ],
+        "reason": "Forest is a very familiar landscape term, and the definition is clear and accurate. It is a noun like X and has no synonym, alias, or direct hypernym or hyponym relation to X.",
+        "verdict": "pass"
+      },
+      "category": "自然地形",
+      "clarity": "High: its tree cover is clear.",
+      "concreteness": "High: a visible area of vegetation.",
+      "definition": "A large area of land covered mainly with trees.",
+      "dxy": 0.6146196722984314,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": true,
+      "familiarity": "High: widely known.",
+      "generation_rank": 14,
+      "id": "c17-07-y-14",
+      "name": "forest",
+      "pair_id": "c17-07-14",
+      "pos": "noun",
+      "rank": 2,
+      "token_diff": 1,
+      "x_id": "c17-07",
+      "x_tokens": 2,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.23538032770156858,
+      "y_tokens": 1
+    },
+    {
+      "aliases": [
+        "twister"
+      ],
+      "ambiguity": "Low: a distinct weather phenomenon.",
+      "audit": {
+        "id": "c17-07-y-15",
+        "missing_aliases": [
+          "twister"
+        ],
+        "reason": "Tornado is a very familiar weather phenomenon, and the definition clearly describes the usual form. It is a noun like X and has no synonym, alias, or direct hypernym or hyponym relation to X.",
+        "verdict": "pass"
+      },
+      "category": "自然地形",
+      "clarity": "High: its shape and motion are specific.",
+      "concreteness": "High: a visible atmospheric event.",
+      "definition": "A violently rotating column of air extending from a storm cloud to the ground.",
+      "dxy": 0.6800212860107422,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": true,
+      "familiarity": "High: widely known.",
+      "generation_rank": 15,
+      "id": "c17-07-y-15",
+      "name": "tornado",
+      "pair_id": "c17-07-15",
+      "pos": "noun",
+      "rank": 1,
+      "token_diff": 0,
+      "x_id": "c17-07",
+      "x_tokens": 2,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.1699787139892578,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [
+        "tidal wave"
+      ],
+      "ambiguity": "Low: a specific ocean wave event.",
+      "audit": {
+        "id": "c17-07-y-16",
+        "missing_aliases": [
+          "tidal wave"
+        ],
+        "reason": "Tsunami is a very familiar term, and the definition clearly and accurately describes waves caused by sudden seawater displacement. It is a noun like X and has no synonym, alias, or direct hypernym or hyponym relation to X.",
+        "verdict": "pass"
+      },
+      "category": "自然地形",
+      "clarity": "High: its cause and form are clear.",
+      "concreteness": "High: a physical and observable event.",
+      "definition": "A series of large ocean waves caused by a sudden displacement of seawater.",
+      "dxy": 0.45892471075057983,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "High: widely known.",
+      "generation_rank": 16,
+      "id": "c17-07-y-16",
+      "name": "tsunami",
+      "pair_id": "c17-07-16",
+      "pos": "noun",
+      "rank": 6,
+      "token_diff": 0,
+      "x_id": "c17-07",
+      "x_tokens": 2,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.39107528924942014,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [
+        "space rock"
+      ],
+      "ambiguity": "Low: a clearly defined space object on Earth.",
+      "audit": {
+        "id": "c17-07-y-17",
+        "missing_aliases": [
+          "space rock"
+        ],
+        "reason": "Meteorite is a familiar scientific term, and the definition accurately distinguishes material that reaches Earth's surface. It is a noun like X and has no synonym, alias, or direct hypernym or hyponym relation to X.",
+        "verdict": "pass"
+      },
+      "category": "自然地形",
+      "clarity": "High: its origin and destination are clear.",
+      "concreteness": "High: a physical object.",
+      "definition": "A fragment of rock or metal from space that reaches the Earth's surface.",
+      "dxy": 0.3199252486228943,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Medium: commonly known but not often encountered.",
+      "generation_rank": 17,
+      "id": "c17-07-y-17",
+      "name": "meteorite",
+      "pair_id": "c17-07-17",
+      "pos": "noun",
+      "rank": 17,
+      "token_diff": 0,
+      "x_id": "c17-07",
+      "x_tokens": 2,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.5300747513771057,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [
+        "reef"
+      ],
+      "ambiguity": "Low: a recognizable marine feature.",
+      "audit": {
+        "id": "c17-07-y-18",
+        "missing_aliases": [
+          "reef"
+        ],
+        "reason": "Coral reef is a familiar marine feature, and the definition clearly and accurately describes its structure and origin. It is a noun like X and has no synonym, alias, or direct hypernym or hyponym relation to X.",
+        "verdict": "pass"
+      },
+      "category": "自然地形",
+      "clarity": "High: its setting and formation are clear.",
+      "concreteness": "High: a physical underwater structure.",
+      "definition": "A ridge of rock-like material in the sea built largely by coral organisms.",
+      "dxy": 0.45765256881713867,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "High: widely known from nature and geography.",
+      "generation_rank": 18,
+      "id": "c17-07-y-18",
+      "name": "coral reef",
+      "pair_id": "c17-07-18",
+      "pos": "noun",
+      "rank": 7,
+      "token_diff": 1,
+      "x_id": "c17-07",
+      "x_tokens": 2,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.3923474311828613,
+      "y_tokens": 3
+    },
+    {
+      "aliases": [
+        "doline"
+      ],
+      "ambiguity": "Low: a distinct ground feature.",
+      "audit": {
+        "id": "c17-07-y-19",
+        "missing_aliases": [
+          "doline"
+        ],
+        "reason": "Sinkhole is a recognizable geological term, and the definition is clear for the collapse-formed feature, though not every sinkhole forms by collapse. It is a noun like X and has no synonym, alias, or direct hypernym or hyponym relation to X.",
+        "verdict": "pass"
+      },
+      "category": "自然地形",
+      "clarity": "High: its shape and formation are clear.",
+      "concreteness": "High: a physical depression.",
+      "definition": "A hole or depression in the ground formed when the surface collapses.",
+      "dxy": 0.3182133436203003,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Medium: familiar from news and geography.",
+      "generation_rank": 19,
+      "id": "c17-07-y-19",
+      "name": "sinkhole",
+      "pair_id": "c17-07-19",
+      "pos": "noun",
+      "rank": 19,
+      "token_diff": 0,
+      "x_id": "c17-07",
+      "x_tokens": 2,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.5317866563796997,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [
+        "fault line"
+      ],
+      "ambiguity": "Medium: the word has other common meanings.",
+      "audit": {
+        "id": "c17-07-y-20",
+        "missing_aliases": [
+          "fault line"
+        ],
+        "reason": "Fault has other common meanings, but the definition clearly specifies the geological sense and is accurate. It is a noun like X and has no synonym, alias, or direct hypernym or hyponym relation to X.",
+        "verdict": "pass"
+      },
+      "category": "自然地形",
+      "clarity": "High: the geological sense is specific.",
+      "concreteness": "High: a physical fracture in rock.",
+      "definition": "A fracture in the Earth's crust along which blocks of rock have moved.",
+      "dxy": 0.3174512982368469,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Medium: commonly learned in geology.",
+      "generation_rank": 20,
+      "id": "c17-07-y-20",
+      "name": "fault",
+      "pair_id": "c17-07-20",
+      "pos": "noun",
+      "rank": 20,
+      "token_diff": 1,
+      "x_id": "c17-07",
+      "x_tokens": 2,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.532548701763153,
+      "y_tokens": 1
+    }
+  ]
+}

@@ -1,0 +1,733 @@
+{
+  "models": {
+    "api": {
+      "model": "gpt-6-luna",
+      "reasoning_effort": "medium",
+      "temperature": null
+    },
+    "embedding": {
+      "id": "sentence-transformers/all-mpnet-base-v2",
+      "revision": "e8c3b32edf5434bc2275fc9bab85f82640a19130"
+    },
+    "models": {
+      "0.5B": {
+        "hidden_size": 896,
+        "id": "Qwen/Qwen2.5-0.5B-Instruct",
+        "layers": 24,
+        "revision": "7ae557604adf67be50417f59c2c2f167def9a775"
+      },
+      "1.5B": {
+        "id": "Qwen/Qwen2.5-1.5B-Instruct",
+        "revision": null
+      },
+      "3B": {
+        "id": "Qwen/Qwen2.5-3B-Instruct",
+        "revision": null
+      },
+      "7B": {
+        "id": "Qwen/Qwen2.5-7B-Instruct",
+        "revision": null
+      }
+    },
+    "primary": "0.5B"
+  },
+  "x": {
+    "aliases": [
+      "Sol",
+      "the Sun"
+    ],
+    "ambiguity": "Low; usually refers to our solar system’s star.",
+    "audit": {
+      "id": "c18-01",
+      "missing_aliases": [],
+      "reason": "Clear, familiar, and accurate for the Sun; the listed aliases are appropriate.",
+      "verdict": "pass"
+    },
+    "category": "天体",
+    "clarity": "Very clear and unambiguous.",
+    "concreteness": "Highly concrete and directly observable.",
+    "definition": "The Sun is the star at the center of our solar system.",
+    "excluded_reasons": [],
+    "familiarity": "Extremely familiar.",
+    "generation_rank": 1,
+    "id": "c18-01",
+    "name": "Sun",
+    "pos": "noun"
+  },
+  "y_candidates": [
+    {
+      "aliases": [
+        "Luna",
+        "the Moon"
+      ],
+      "ambiguity": "Low; usually means Earth's natural satellite.",
+      "audit": {
+        "id": "c18-01-y-01",
+        "missing_aliases": [],
+        "reason": "A familiar, clear, and accurate definition of the Moon. It is a noun and is neither a synonym nor a direct hypernym or hyponym of the Sun.",
+        "verdict": "pass"
+      },
+      "category": "天体",
+      "clarity": "Very clear and unambiguous.",
+      "concreteness": "Highly concrete and visible in the sky.",
+      "definition": "The Moon is the natural satellite that orbits Earth.",
+      "dxy": 0.545445442199707,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Extremely familiar.",
+      "generation_rank": 1,
+      "id": "c18-01-y-01",
+      "name": "Moon",
+      "pair_id": "c18-01-01",
+      "pos": "noun",
+      "rank": 12,
+      "token_diff": 0,
+      "x_id": "c18-01",
+      "x_tokens": 1,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.30455455780029295,
+      "y_tokens": 1
+    },
+    {
+      "aliases": [
+        "the Earth",
+        "the globe",
+        "the world"
+      ],
+      "ambiguity": "Low; usually means our home planet.",
+      "audit": {
+        "id": "c18-01-y-02",
+        "missing_aliases": [
+          "the world",
+          "the globe"
+        ],
+        "reason": "A familiar and clear definition of Earth as humanity’s home planet. It is a noun and is neither a synonym nor a direct hypernym or hyponym of the Sun.",
+        "verdict": "pass"
+      },
+      "category": "天体",
+      "clarity": "Very clear in ordinary use.",
+      "concreteness": "Highly concrete, though often referring to the whole planet.",
+      "definition": "Earth is the planet on which humans live.",
+      "dxy": 0.5136551260948181,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Extremely familiar.",
+      "generation_rank": 2,
+      "id": "c18-01-y-02",
+      "name": "Earth",
+      "pair_id": "c18-01-02",
+      "pos": "noun",
+      "rank": 15,
+      "token_diff": 0,
+      "x_id": "c18-01",
+      "x_tokens": 1,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.33634487390518186,
+      "y_tokens": 1
+    },
+    {
+      "aliases": [
+        "the Red Planet"
+      ],
+      "ambiguity": "Low; usually means the planet.",
+      "audit": {
+        "id": "c18-01-y-03",
+        "missing_aliases": [],
+        "reason": "A clear and accurate description of Mars. It is a noun and is neither a synonym nor a direct hypernym or hyponym of the Sun.",
+        "verdict": "pass"
+      },
+      "category": "天体",
+      "clarity": "Very clear and recognizable.",
+      "concreteness": "Concrete, though seen directly only as a point of light.",
+      "definition": "Mars is the reddish planet that is fourth from the Sun.",
+      "dxy": 0.5770390033721924,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Extremely familiar.",
+      "generation_rank": 3,
+      "id": "c18-01-y-03",
+      "name": "Mars",
+      "pair_id": "c18-01-03",
+      "pos": "noun",
+      "rank": 9,
+      "token_diff": 1,
+      "x_id": "c18-01",
+      "x_tokens": 1,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.2729609966278076,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [
+        "Jove"
+      ],
+      "ambiguity": "Low; usually means the planet.",
+      "audit": {
+        "id": "c18-01-y-04",
+        "missing_aliases": [
+          "Jove"
+        ],
+        "reason": "A familiar, clear, and accurate definition of Jupiter. It is a noun and is neither a synonym nor a direct hypernym or hyponym of the Sun.",
+        "verdict": "pass"
+      },
+      "category": "天体",
+      "clarity": "Clear in an astronomical context.",
+      "concreteness": "Concrete, though seen directly only as a bright point.",
+      "definition": "Jupiter is the largest planet in the solar system.",
+      "dxy": 0.5402145981788635,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Very familiar.",
+      "generation_rank": 4,
+      "id": "c18-01-y-04",
+      "name": "Jupiter",
+      "pair_id": "c18-01-04",
+      "pos": "noun",
+      "rank": 13,
+      "token_diff": 1,
+      "x_id": "c18-01",
+      "x_tokens": 1,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.30978540182113645,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Low; usually refers to an astronomical object.",
+      "audit": {
+        "id": "c18-01-y-05",
+        "missing_aliases": [],
+        "reason": "A clear and broadly accurate definition of a comet; the tail develops as it approaches the Sun. It is a noun and is neither a synonym nor a direct hypernym or hyponym of the Sun.",
+        "verdict": "pass"
+      },
+      "category": "天体",
+      "clarity": "Clear and readily defined.",
+      "concreteness": "Concrete, though many comets are difficult to see.",
+      "definition": "A comet is a small icy body that develops a glowing tail near the Sun.",
+      "dxy": 0.5461193323135376,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Familiar from science and popular culture.",
+      "generation_rank": 5,
+      "id": "c18-01-y-05",
+      "name": "comet",
+      "pair_id": "c18-01-05",
+      "pos": "noun",
+      "rank": 11,
+      "token_diff": 1,
+      "x_id": "c18-01",
+      "x_tokens": 1,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.3038806676864624,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [
+        "minor planet"
+      ],
+      "ambiguity": "Low in astronomy.",
+      "audit": {
+        "id": "c18-01-y-06",
+        "missing_aliases": [
+          "minor planet"
+        ],
+        "reason": "A familiar and generally accurate definition of an asteroid, though asteroids can also contain substantial metal. It is a noun and is neither a synonym nor a direct hypernym or hyponym of the Sun.",
+        "verdict": "pass"
+      },
+      "category": "天体",
+      "clarity": "Clear and specific.",
+      "concreteness": "Concrete, though usually too distant to see unaided.",
+      "definition": "An asteroid is a small rocky body that orbits the Sun.",
+      "dxy": 0.4951150417327881,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Familiar from science and news.",
+      "generation_rank": 6,
+      "id": "c18-01-y-06",
+      "name": "asteroid",
+      "pair_id": "c18-01-06",
+      "pos": "noun",
+      "rank": 16,
+      "token_diff": 1,
+      "x_id": "c18-01",
+      "x_tokens": 1,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.3548849582672119,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Low in astronomy.",
+      "audit": {
+        "id": "c18-01-y-07",
+        "missing_aliases": [],
+        "reason": "A clear and accurate general definition of a galaxy. It is a noun and is neither a synonym nor a direct hypernym or hyponym of the Sun.",
+        "verdict": "pass"
+      },
+      "category": "天体",
+      "clarity": "Clear, though large in scale.",
+      "concreteness": "A physical object, but too distant to experience directly.",
+      "definition": "A galaxy is a vast system of stars, gas, and dust held together by gravity.",
+      "dxy": 0.5338820815086365,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Very familiar.",
+      "generation_rank": 7,
+      "id": "c18-01-y-07",
+      "name": "galaxy",
+      "pair_id": "c18-01-07",
+      "pos": "noun",
+      "rank": 14,
+      "token_diff": 1,
+      "x_id": "c18-01",
+      "x_tokens": 1,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.3161179184913635,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Low in astronomy.",
+      "audit": {
+        "id": "c18-01-y-08",
+        "missing_aliases": [],
+        "reason": "A familiar and clear definition of a black hole. It is a noun and is neither a synonym nor a direct hypernym or hyponym of the Sun.",
+        "verdict": "pass"
+      },
+      "category": "天体",
+      "clarity": "Clear when defined astronomically.",
+      "concreteness": "A physical phenomenon that cannot be seen directly.",
+      "definition": "A black hole is a region of space whose gravity is so strong that light cannot escape.",
+      "dxy": 0.5770056247711182,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Very familiar from science and fiction.",
+      "generation_rank": 8,
+      "id": "c18-01-y-08",
+      "name": "black hole",
+      "pair_id": "c18-01-08",
+      "pos": "noun",
+      "rank": 10,
+      "token_diff": 1,
+      "x_id": "c18-01",
+      "x_tokens": 1,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.2729943752288818,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Low in astronomy.",
+      "audit": {
+        "id": "c18-01-y-09",
+        "missing_aliases": [],
+        "reason": "A clear and accurate basic definition of a nebula. It is a noun and is neither a synonym nor a direct hypernym or hyponym of the Sun.",
+        "verdict": "pass"
+      },
+      "category": "天体",
+      "clarity": "Clear and specific.",
+      "concreteness": "A physical cloud, though usually far beyond direct experience.",
+      "definition": "A nebula is a cloud of gas and dust in space.",
+      "dxy": 0.608669638633728,
+      "eligible": false,
+      "excluded_reasons": [
+        "token_difference"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "Somewhat familiar.",
+      "generation_rank": 9,
+      "id": "c18-01-y-09",
+      "name": "nebula",
+      "pair_id": "c18-01-09",
+      "pos": "noun",
+      "rank": null,
+      "token_diff": 2,
+      "x_id": "c18-01",
+      "x_tokens": 1,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.24133036136627195,
+      "y_tokens": 3
+    },
+    {
+      "aliases": [
+        "planetary system"
+      ],
+      "ambiguity": "Low in astronomy.",
+      "audit": {
+        "id": "c18-01-y-10",
+        "missing_aliases": [
+          "planetary system"
+        ],
+        "reason": "A clear, familiar general definition of a solar system. It is a noun and is neither a synonym nor a direct hypernym or hyponym of the Sun.",
+        "verdict": "pass"
+      },
+      "category": "天体",
+      "clarity": "Clear and straightforward.",
+      "concreteness": "A physical system too large to observe all at once.",
+      "definition": "A solar system is a star and the objects that orbit it.",
+      "dxy": 0.2736946940422058,
+      "eligible": false,
+      "excluded_reasons": [
+        "token_difference"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "Extremely familiar.",
+      "generation_rank": 10,
+      "id": "c18-01-y-10",
+      "name": "solar system",
+      "pair_id": "c18-01-10",
+      "pos": "noun",
+      "rank": null,
+      "token_diff": 2,
+      "x_id": "c18-01",
+      "x_tokens": 1,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.5763053059577942,
+      "y_tokens": 3
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Low; usually means a wax light source.",
+      "audit": {
+        "id": "c18-01-y-11",
+        "missing_aliases": [],
+        "reason": "A familiar and clear definition of a candle. It is a noun and is neither a synonym nor a direct hypernym or hyponym of the Sun.",
+        "verdict": "pass"
+      },
+      "category": "天体",
+      "clarity": "Very clear and unambiguous.",
+      "concreteness": "Highly concrete and easy to handle.",
+      "definition": "A candle is a stick of wax with a wick that burns to give light.",
+      "dxy": 0.7127393484115601,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": true,
+      "familiarity": "Extremely familiar.",
+      "generation_rank": 11,
+      "id": "c18-01-y-11",
+      "name": "candle",
+      "pair_id": "c18-01-11",
+      "pos": "noun",
+      "rank": 1,
+      "token_diff": 1,
+      "x_id": "c18-01",
+      "x_tokens": 1,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.13726065158843992,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [
+        "bulb",
+        "lamp bulb"
+      ],
+      "ambiguity": "Low; usually means an electric light source.",
+      "audit": {
+        "id": "c18-01-y-12",
+        "missing_aliases": [],
+        "reason": "A clear and accurate definition of a light bulb; the listed aliases are appropriate. It is a noun and is neither a synonym nor a direct hypernym or hyponym of the Sun.",
+        "verdict": "pass"
+      },
+      "category": "天体",
+      "clarity": "Very clear in ordinary use.",
+      "concreteness": "Highly concrete and commonly seen.",
+      "definition": "A light bulb is an electric device that produces light.",
+      "dxy": 0.6734256744384766,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": true,
+      "familiarity": "Extremely familiar.",
+      "generation_rank": 12,
+      "id": "c18-01-y-12",
+      "name": "light bulb",
+      "pair_id": "c18-01-12",
+      "pos": "noun",
+      "rank": 4,
+      "token_diff": 1,
+      "x_id": "c18-01",
+      "x_tokens": 1,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.17657432556152342,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Moderate; it can refer to flames or the process of burning.",
+      "audit": {
+        "id": "c18-01-y-13",
+        "missing_aliases": [],
+        "reason": "A clear and accurate definition of fire in its physical sense. It is a noun and is neither a synonym nor a direct hypernym or hyponym of the Sun.",
+        "verdict": "pass"
+      },
+      "category": "天体",
+      "clarity": "Clear in its common physical sense.",
+      "concreteness": "Directly visible and physically consequential.",
+      "definition": "Fire is the process of burning that produces heat and light.",
+      "dxy": 0.6425256729125977,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Extremely familiar.",
+      "generation_rank": 13,
+      "id": "c18-01-y-13",
+      "name": "fire",
+      "pair_id": "c18-01-13",
+      "pos": "noun",
+      "rank": 6,
+      "token_diff": 0,
+      "x_id": "c18-01",
+      "x_tokens": 1,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.20747432708740232,
+      "y_tokens": 1
+    },
+    {
+      "aliases": [
+        "photovoltaic panel",
+        "PV panel"
+      ],
+      "ambiguity": "Low; usually means a sunlight-powered electrical panel.",
+      "audit": {
+        "id": "c18-01-y-14",
+        "missing_aliases": [
+          "PV panel"
+        ],
+        "reason": "A clear and accurate definition of a solar panel. It is a noun and is neither a synonym nor a direct hypernym or hyponym of the Sun.",
+        "verdict": "pass"
+      },
+      "category": "天体",
+      "clarity": "Clear and specific.",
+      "concreteness": "Highly concrete and observable.",
+      "definition": "A solar panel is a device that converts sunlight into electricity.",
+      "dxy": 0.5559611916542053,
+      "eligible": false,
+      "excluded_reasons": [
+        "token_difference"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "Very familiar.",
+      "generation_rank": 14,
+      "id": "c18-01-y-14",
+      "name": "solar panel",
+      "pair_id": "c18-01-14",
+      "pos": "noun",
+      "rank": null,
+      "token_diff": 2,
+      "x_id": "c18-01",
+      "x_tokens": 1,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.29403880834579466,
+      "y_tokens": 3
+    },
+    {
+      "aliases": [
+        "scope",
+        "spyglass"
+      ],
+      "ambiguity": "Low; usually means an optical viewing instrument.",
+      "audit": {
+        "id": "c18-01-y-15",
+        "missing_aliases": [
+          "scope",
+          "spyglass"
+        ],
+        "reason": "A familiar, clear general definition of a telescope; “appear closer” is an ordinary simplification of its viewing effect. It is a noun and is neither a synonym nor a direct hypernym or hyponym of the Sun.",
+        "verdict": "pass"
+      },
+      "category": "天体",
+      "clarity": "Very clear and straightforward.",
+      "concreteness": "Highly concrete and usable.",
+      "definition": "A telescope is an instrument that makes distant objects appear closer.",
+      "dxy": 0.6006988883018494,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Extremely familiar.",
+      "generation_rank": 15,
+      "id": "c18-01-y-15",
+      "name": "telescope",
+      "pair_id": "c18-01-15",
+      "pos": "noun",
+      "rank": 7,
+      "token_diff": 1,
+      "x_id": "c18-01",
+      "x_tokens": 1,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.2493011116981506,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [
+        "temperature gauge"
+      ],
+      "ambiguity": "Low; usually means a temperature-measuring device.",
+      "audit": {
+        "id": "c18-01-y-16",
+        "missing_aliases": [
+          "temperature gauge"
+        ],
+        "reason": "A familiar, clear, and accurate definition of a thermometer. It is a noun and is neither a synonym nor a direct hypernym or hyponym of the Sun.",
+        "verdict": "pass"
+      },
+      "category": "天体",
+      "clarity": "Very clear and unambiguous.",
+      "concreteness": "Highly concrete and easy to handle.",
+      "definition": "A thermometer is an instrument for measuring temperature.",
+      "dxy": 0.8244341611862183,
+      "eligible": false,
+      "excluded_reasons": [
+        "token_difference"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "Extremely familiar.",
+      "generation_rank": 16,
+      "id": "c18-01-y-16",
+      "name": "thermometer",
+      "pair_id": "c18-01-16",
+      "pos": "noun",
+      "rank": null,
+      "token_diff": 2,
+      "x_id": "c18-01",
+      "x_tokens": 1,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.025565838813781716,
+      "y_tokens": 3
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Low in its common physical sense.",
+      "audit": {
+        "id": "c18-01-y-17",
+        "missing_aliases": [],
+        "reason": "A familiar and clear definition of a shadow. It is a noun and is neither a synonym nor a direct hypernym or hyponym of the Sun.",
+        "verdict": "pass"
+      },
+      "category": "天体",
+      "clarity": "Very clear and easy to understand.",
+      "concreteness": "Directly visible but not a solid object.",
+      "definition": "A shadow is a dark area formed when an object blocks light.",
+      "dxy": 0.6627061367034912,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": true,
+      "familiarity": "Extremely familiar.",
+      "generation_rank": 17,
+      "id": "c18-01-y-17",
+      "name": "shadow",
+      "pair_id": "c18-01-17",
+      "pos": "noun",
+      "rank": 5,
+      "token_diff": 0,
+      "x_id": "c18-01",
+      "x_tokens": 1,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.18729386329650877,
+      "y_tokens": 1
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Low; usually means the familiar flowering plant.",
+      "audit": {
+        "id": "c18-01-y-18",
+        "missing_aliases": [],
+        "reason": "A familiar and clear definition of a sunflower. It is a noun and is neither a synonym nor a direct hypernym or hyponym of the Sun.",
+        "verdict": "pass"
+      },
+      "category": "天体",
+      "clarity": "Very clear and recognizable.",
+      "concreteness": "Highly concrete and directly observable.",
+      "definition": "A sunflower is a tall plant with a large flower head and edible seeds.",
+      "dxy": 0.5948505997657776,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Extremely familiar.",
+      "generation_rank": 18,
+      "id": "c18-01-y-18",
+      "name": "sunflower",
+      "pair_id": "c18-01-18",
+      "pos": "noun",
+      "rank": 8,
+      "token_diff": 1,
+      "x_id": "c18-01",
+      "x_tokens": 1,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.2551494002342224,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Low; usually means one of Earth's major saltwater bodies.",
+      "audit": {
+        "id": "c18-01-y-19",
+        "missing_aliases": [],
+        "reason": "A familiar, clear, and accurate general definition of an ocean. It is a noun and is neither a synonym nor a direct hypernym or hyponym of the Sun.",
+        "verdict": "pass"
+      },
+      "category": "天体",
+      "clarity": "Very clear in ordinary use.",
+      "concreteness": "Highly concrete, though immense in scale.",
+      "definition": "An ocean is a vast body of salt water covering much of Earth's surface.",
+      "dxy": 0.6979310512542725,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": true,
+      "familiarity": "Extremely familiar.",
+      "generation_rank": 19,
+      "id": "c18-01-y-19",
+      "name": "ocean",
+      "pair_id": "c18-01-19",
+      "pos": "noun",
+      "rank": 3,
+      "token_diff": 1,
+      "x_id": "c18-01",
+      "x_tokens": 1,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.15206894874572752,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [
+        "timepiece"
+      ],
+      "ambiguity": "Low; usually means a timekeeping device.",
+      "audit": {
+        "id": "c18-01-y-20",
+        "missing_aliases": [
+          "timepiece"
+        ],
+        "reason": "A familiar, clear, and accurate definition of a clock. It is a noun and is neither a synonym nor a direct hypernym or hyponym of the Sun.",
+        "verdict": "pass"
+      },
+      "category": "天体",
+      "clarity": "Very clear and unambiguous.",
+      "concreteness": "Highly concrete and commonly seen.",
+      "definition": "A clock is a device that shows or measures the time.",
+      "dxy": 0.6982815265655518,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": true,
+      "familiarity": "Extremely familiar.",
+      "generation_rank": 20,
+      "id": "c18-01-y-20",
+      "name": "clock",
+      "pair_id": "c18-01-20",
+      "pos": "noun",
+      "rank": 2,
+      "token_diff": 0,
+      "x_id": "c18-01",
+      "x_tokens": 1,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.15171847343444822,
+      "y_tokens": 1
+    }
+  ]
+}

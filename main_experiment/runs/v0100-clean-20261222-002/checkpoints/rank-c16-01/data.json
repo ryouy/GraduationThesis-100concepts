@@ -1,0 +1,791 @@
+{
+  "models": {
+    "api": {
+      "model": "gpt-6-luna",
+      "reasoning_effort": "medium",
+      "temperature": null
+    },
+    "embedding": {
+      "id": "sentence-transformers/all-mpnet-base-v2",
+      "revision": "e8c3b32edf5434bc2275fc9bab85f82640a19130"
+    },
+    "models": {
+      "0.5B": {
+        "hidden_size": 896,
+        "id": "Qwen/Qwen2.5-0.5B-Instruct",
+        "layers": 24,
+        "revision": "7ae557604adf67be50417f59c2c2f167def9a775"
+      },
+      "1.5B": {
+        "id": "Qwen/Qwen2.5-1.5B-Instruct",
+        "revision": null
+      },
+      "3B": {
+        "id": "Qwen/Qwen2.5-3B-Instruct",
+        "revision": null
+      },
+      "7B": {
+        "id": "Qwen/Qwen2.5-7B-Instruct",
+        "revision": null
+      }
+    },
+    "primary": "0.5B"
+  },
+  "x": {
+    "aliases": [
+      "cell phone",
+      "mobile phone",
+      "smart phone"
+    ],
+    "ambiguity": "Low; refers to a handheld phone with advanced features.",
+    "audit": {
+      "id": "c16-01",
+      "missing_aliases": [
+        "smart phone"
+      ],
+      "reason": "A familiar, clear, broadly accurate definition of the noun. “Cell phone” and “mobile phone” can also refer to non-smartphones, so they are broader than exact synonyms.",
+      "verdict": "pass"
+    },
+    "category": "電子機器",
+    "clarity": "Very clear; the meaning is widely understood.",
+    "concreteness": "Very high; a physical device.",
+    "definition": "A smartphone is a mobile phone with internet access and computer-like functions.",
+    "excluded_reasons": [],
+    "familiarity": "Very high; widely used worldwide.",
+    "generation_rank": 1,
+    "id": "c16-01",
+    "name": "Smartphone",
+    "pos": "noun"
+  },
+  "y_candidates": [
+    {
+      "aliases": [
+        "slate tablet",
+        "tablet",
+        "tablet PC"
+      ],
+      "ambiguity": "Low; clearly refers to a portable touchscreen computer.",
+      "audit": {
+        "id": "c16-01-y-01",
+        "missing_aliases": [
+          "slate tablet"
+        ],
+        "reason": "A familiar, clear, accurate noun definition. A tablet computer is distinct from a smartphone and is neither its synonym nor a direct hypernym or hyponym.",
+        "verdict": "pass"
+      },
+      "category": "電子機器",
+      "clarity": "Very clear; the concept is widely understood.",
+      "concreteness": "Very high; a physical device.",
+      "definition": "A tablet computer is a portable computer with a touchscreen and a flat, handheld form.",
+      "dxy": 0.5240809321403503,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Very high; widely used.",
+      "generation_rank": 1,
+      "id": "c16-01-y-01",
+      "name": "Tablet computer",
+      "pair_id": "c16-01-01",
+      "pos": "noun",
+      "rank": 20,
+      "token_diff": 1,
+      "x_id": "c16-01",
+      "x_tokens": 2,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.32591906785964964,
+      "y_tokens": 3
+    },
+    {
+      "aliases": [
+        "connected watch",
+        "smart watch"
+      ],
+      "ambiguity": "Low; clearly refers to a wearable digital device.",
+      "audit": {
+        "id": "c16-01-y-02",
+        "missing_aliases": [
+          "connected watch"
+        ],
+        "reason": "A familiar, clear, accurate noun definition. A smartwatch is distinct from a smartphone and has no direct hypernym or hyponym relation to it.",
+        "verdict": "pass"
+      },
+      "category": "電子機器",
+      "clarity": "Very clear; the concept is easy to understand.",
+      "concreteness": "Very high; a physical device.",
+      "definition": "A smartwatch is a wrist-worn device that provides digital features such as notifications and fitness tracking.",
+      "dxy": 0.5689252614974976,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "High; commonly recognized.",
+      "generation_rank": 2,
+      "id": "c16-01-y-02",
+      "name": "Smartwatch",
+      "pair_id": "c16-01-02",
+      "pos": "noun",
+      "rank": 13,
+      "token_diff": 0,
+      "x_id": "c16-01",
+      "x_tokens": 2,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.2810747385025024,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [
+        "laptop",
+        "notebook",
+        "notebook computer"
+      ],
+      "ambiguity": "Low; clearly refers to a portable computer.",
+      "audit": {
+        "id": "c16-01-y-03",
+        "missing_aliases": [
+          "notebook"
+        ],
+        "reason": "A familiar, clear, accurate noun definition. A laptop computer is distinct from a smartphone and has no direct hypernym or hyponym relation to it.",
+        "verdict": "pass"
+      },
+      "category": "電子機器",
+      "clarity": "Very clear; the concept is widely understood.",
+      "concreteness": "Very high; a physical device.",
+      "definition": "A laptop computer is a portable personal computer with a hinged screen and keyboard.",
+      "dxy": 0.5326941013336182,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Very high; widely used.",
+      "generation_rank": 3,
+      "id": "c16-01-y-03",
+      "name": "Laptop computer",
+      "pair_id": "c16-01-03",
+      "pos": "noun",
+      "rank": 18,
+      "token_diff": 1,
+      "x_id": "c16-01",
+      "x_tokens": 2,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.3173058986663818,
+      "y_tokens": 3
+    },
+    {
+      "aliases": [
+        "digicam",
+        "digital still camera"
+      ],
+      "ambiguity": "Low; clearly refers to a camera that stores digital images.",
+      "audit": {
+        "id": "c16-01-y-04",
+        "missing_aliases": [
+          "digicam"
+        ],
+        "reason": "A familiar, clear, accurate noun definition. A digital camera is distinct from a smartphone and has no direct hypernym or hyponym relation to it.",
+        "verdict": "pass"
+      },
+      "category": "電子機器",
+      "clarity": "Very clear; the concept is easy to understand.",
+      "concreteness": "Very high; a physical device.",
+      "definition": "A digital camera is a device that records photographs as digital data.",
+      "dxy": 0.5558668971061707,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Very high; commonly recognized.",
+      "generation_rank": 4,
+      "id": "c16-01-y-04",
+      "name": "Digital camera",
+      "pair_id": "c16-01-04",
+      "pos": "noun",
+      "rank": 16,
+      "token_diff": 0,
+      "x_id": "c16-01",
+      "x_tokens": 2,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.2941331028938293,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [
+        "GPS device",
+        "GPS unit",
+        "sat nav",
+        "satellite navigation device"
+      ],
+      "ambiguity": "Low; clearly refers to a navigation device using satellite positioning.",
+      "audit": {
+        "id": "c16-01-y-05",
+        "missing_aliases": [
+          "sat nav",
+          "GPS unit"
+        ],
+        "reason": "A clear, familiar, accurate noun definition for a typical satellite-navigation device. It is distinct from a smartphone and has no direct hypernym or hyponym relation to it.",
+        "verdict": "pass"
+      },
+      "category": "電子機器",
+      "clarity": "Clear; its purpose is easy to understand.",
+      "concreteness": "Very high; usually a physical device.",
+      "definition": "A GPS navigator is a device that uses satellite signals to determine location and provide directions.",
+      "dxy": 0.6697370409965515,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": true,
+      "familiarity": "High; commonly recognized.",
+      "generation_rank": 5,
+      "id": "c16-01-y-05",
+      "name": "GPS navigator",
+      "pair_id": "c16-01-05",
+      "pos": "noun",
+      "rank": 4,
+      "token_diff": 0,
+      "x_id": "c16-01",
+      "x_tokens": 2,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.18026295900344846,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [
+        "fixed-line phone",
+        "landline",
+        "landline phone",
+        "wired telephone"
+      ],
+      "ambiguity": "Low; clearly refers to a fixed-line phone.",
+      "audit": {
+        "id": "c16-01-y-06",
+        "missing_aliases": [
+          "landline phone",
+          "wired telephone"
+        ],
+        "reason": "A familiar, clear, accurate noun definition. A landline telephone is distinct from a smartphone and has no direct hypernym or hyponym relation to it.",
+        "verdict": "pass"
+      },
+      "category": "電子機器",
+      "clarity": "Very clear; the distinction from wireless devices is understandable.",
+      "concreteness": "Very high; a physical device.",
+      "definition": "A landline telephone is a telephone connected to a fixed network by a physical line.",
+      "dxy": 0.5409989953041077,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "High; widely recognized.",
+      "generation_rank": 6,
+      "id": "c16-01-y-06",
+      "name": "Landline telephone",
+      "pair_id": "c16-01-06",
+      "pos": "noun",
+      "rank": 17,
+      "token_diff": 1,
+      "x_id": "c16-01",
+      "x_tokens": 2,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.3090010046958923,
+      "y_tokens": 3
+    },
+    {
+      "aliases": [
+        "television set",
+        "TV",
+        "TV set"
+      ],
+      "ambiguity": "Low; clearly refers to a screen-based entertainment device.",
+      "audit": {
+        "id": "c16-01-y-07",
+        "missing_aliases": [
+          "TV set"
+        ],
+        "reason": "A very familiar, clear, broadly accurate noun definition. A television is distinct from a smartphone and has no direct hypernym or hyponym relation to it.",
+        "verdict": "pass"
+      },
+      "category": "電子機器",
+      "clarity": "Very clear; the concept is widely understood.",
+      "concreteness": "Very high; a physical device.",
+      "definition": "A television is an electronic device that displays video and plays sound from broadcasts or other sources.",
+      "dxy": 0.591951847076416,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Very high; widely used.",
+      "generation_rank": 7,
+      "id": "c16-01-y-07",
+      "name": "Television",
+      "pair_id": "c16-01-07",
+      "pos": "noun",
+      "rank": 11,
+      "token_diff": 0,
+      "x_id": "c16-01",
+      "x_tokens": 2,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.25804815292358396,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [
+        "radio"
+      ],
+      "ambiguity": "Low; clearly refers to a device for receiving radio signals.",
+      "audit": {
+        "id": "c16-01-y-08",
+        "missing_aliases": [],
+        "reason": "A familiar, clear, accurate noun definition. “Radio” can be ambiguous outside this context, but the definition makes the receiver sense clear; it is distinct from a smartphone.",
+        "verdict": "pass"
+      },
+      "category": "電子機器",
+      "clarity": "Clear; the device's purpose is easy to understand.",
+      "concreteness": "Very high; a physical device.",
+      "definition": "A radio receiver is a device that receives radio signals and converts them into sound or other information.",
+      "dxy": 0.593579888343811,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Very high; commonly recognized.",
+      "generation_rank": 8,
+      "id": "c16-01-y-08",
+      "name": "Radio receiver",
+      "pair_id": "c16-01-08",
+      "pos": "noun",
+      "rank": 10,
+      "token_diff": 0,
+      "x_id": "c16-01",
+      "x_tokens": 2,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.25642011165618894,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [
+        "game console",
+        "gaming console",
+        "gaming system"
+      ],
+      "ambiguity": "Low; clearly refers to a device for playing video games.",
+      "audit": {
+        "id": "c16-01-y-09",
+        "missing_aliases": [
+          "gaming system"
+        ],
+        "reason": "A familiar, clear, accurate noun definition. A video game console is distinct from a smartphone and has no direct hypernym or hyponym relation to it.",
+        "verdict": "pass"
+      },
+      "category": "電子機器",
+      "clarity": "Very clear; the concept is easy to understand.",
+      "concreteness": "Very high; a physical device.",
+      "definition": "A video game console is an electronic device designed to run video games on a display.",
+      "dxy": 0.6416069269180298,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Very high; widely recognized.",
+      "generation_rank": 9,
+      "id": "c16-01-y-09",
+      "name": "Video game console",
+      "pair_id": "c16-01-09",
+      "pos": "noun",
+      "rank": 7,
+      "token_diff": 1,
+      "x_id": "c16-01",
+      "x_tokens": 2,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.2083930730819702,
+      "y_tokens": 3
+    },
+    {
+      "aliases": [
+        "earbuds",
+        "earphones",
+        "headset",
+        "over-ear headphones"
+      ],
+      "ambiguity": "Low; clearly refers to personal audio equipment.",
+      "audit": {
+        "id": "c16-01-y-10",
+        "missing_aliases": [
+          "earbuds",
+          "over-ear headphones"
+        ],
+        "reason": "A very familiar, clear, accurate noun definition. “Headset” often includes a microphone, so it is not always an exact synonym, but the definition itself is sound and headphones are distinct from smartphones.",
+        "verdict": "pass"
+      },
+      "category": "電子機器",
+      "clarity": "Very clear; the concept is widely understood.",
+      "concreteness": "Very high; a physical object.",
+      "definition": "Headphones are a pair of speakers worn over or inside the ears to listen to audio.",
+      "dxy": 0.7268844246864319,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": true,
+      "familiarity": "Very high; widely used.",
+      "generation_rank": 10,
+      "id": "c16-01-y-10",
+      "name": "Headphones",
+      "pair_id": "c16-01-10",
+      "pos": "noun",
+      "rank": 3,
+      "token_diff": 0,
+      "x_id": "c16-01",
+      "x_tokens": 2,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.12311557531356809,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [
+        "Wi-Fi router"
+      ],
+      "ambiguity": "Low; clearly refers to a network device that provides wireless access.",
+      "audit": {
+        "id": "c16-01-y-11",
+        "missing_aliases": [],
+        "reason": "A familiar, clear, broadly accurate noun definition of a typical wireless router. It is distinct from a smartphone and has no direct hypernym or hyponym relation to it.",
+        "verdict": "pass"
+      },
+      "category": "電子機器",
+      "clarity": "Clear; its networking role is understandable.",
+      "concreteness": "Very high; a physical device.",
+      "definition": "A wireless router is a device that connects a local network to the internet and sends data over Wi-Fi.",
+      "dxy": 0.5659080743789673,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "High; commonly found in homes and offices.",
+      "generation_rank": 11,
+      "id": "c16-01-y-11",
+      "name": "Wireless router",
+      "pair_id": "c16-01-11",
+      "pos": "noun",
+      "rank": 15,
+      "token_diff": 1,
+      "x_id": "c16-01",
+      "x_tokens": 2,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.2840919256210327,
+      "y_tokens": 3
+    },
+    {
+      "aliases": [
+        "battery pack",
+        "external battery",
+        "portable charger",
+        "power pack"
+      ],
+      "ambiguity": "Low; clearly refers to a portable charging battery.",
+      "audit": {
+        "id": "c16-01-y-12",
+        "missing_aliases": [
+          "external battery",
+          "power pack"
+        ],
+        "reason": "A familiar, clear, accurate noun definition. A power bank is distinct from a smartphone and has no direct hypernym or hyponym relation to it.",
+        "verdict": "pass"
+      },
+      "category": "電子機器",
+      "clarity": "Very clear; the purpose is easy to understand.",
+      "concreteness": "Very high; a physical object.",
+      "definition": "A power bank is a portable battery pack used to charge electronic devices.",
+      "dxy": 0.7565836906433105,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": true,
+      "familiarity": "High; commonly used.",
+      "generation_rank": 12,
+      "id": "c16-01-y-12",
+      "name": "Power bank",
+      "pair_id": "c16-01-12",
+      "pos": "noun",
+      "rank": 2,
+      "token_diff": 0,
+      "x_id": "c16-01",
+      "x_tokens": 2,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.09341630935668943,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [
+        "charge cable",
+        "charger cable",
+        "charging cord"
+      ],
+      "ambiguity": "Low; clearly refers to a cable used for charging.",
+      "audit": {
+        "id": "c16-01-y-13",
+        "missing_aliases": [
+          "charger cable"
+        ],
+        "reason": "A very familiar, clear, broadly accurate noun definition. A charging cable is distinct from a smartphone and has no direct hypernym or hyponym relation to it.",
+        "verdict": "pass"
+      },
+      "category": "電子機器",
+      "clarity": "Very clear; the concept is easy to understand.",
+      "concreteness": "Very high; a physical object.",
+      "definition": "A charging cable is a wire used to transfer electrical power to a device's battery.",
+      "dxy": 0.7572621703147888,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": true,
+      "familiarity": "Very high; commonly used.",
+      "generation_rank": 13,
+      "id": "c16-01-y-13",
+      "name": "Charging cable",
+      "pair_id": "c16-01-13",
+      "pos": "noun",
+      "rank": 1,
+      "token_diff": 1,
+      "x_id": "c16-01",
+      "x_tokens": 2,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.09273782968521116,
+      "y_tokens": 3
+    },
+    {
+      "aliases": [
+        "touch screen",
+        "touch-sensitive screen"
+      ],
+      "ambiguity": "Low; clearly refers to a display that responds to touch.",
+      "audit": {
+        "id": "c16-01-y-14",
+        "missing_aliases": [
+          "touch screen"
+        ],
+        "reason": "A very familiar, clear, accurate noun definition. A touchscreen is a component rather than a kind of smartphone, so it is not a synonym or direct hypernym or hyponym.",
+        "verdict": "pass"
+      },
+      "category": "電子機器",
+      "clarity": "Very clear; the concept is widely understood.",
+      "concreteness": "High; a physical electronic component.",
+      "definition": "A touchscreen is an electronic display that detects input from a finger or stylus.",
+      "dxy": 0.5834311246871948,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Very high; widely encountered.",
+      "generation_rank": 14,
+      "id": "c16-01-y-14",
+      "name": "Touchscreen",
+      "pair_id": "c16-01-14",
+      "pos": "noun",
+      "rank": 12,
+      "token_diff": 0,
+      "x_id": "c16-01",
+      "x_tokens": 2,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.26656887531280515,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [
+        "mic"
+      ],
+      "ambiguity": "Low; clearly refers to a device for capturing sound.",
+      "audit": {
+        "id": "c16-01-y-15",
+        "missing_aliases": [],
+        "reason": "A very familiar, clear, accurate noun definition. A microphone is distinct from a smartphone and has no direct hypernym or hyponym relation to it.",
+        "verdict": "pass"
+      },
+      "category": "電子機器",
+      "clarity": "Very clear; the concept is easy to understand.",
+      "concreteness": "Very high; a physical device.",
+      "definition": "A microphone is a device that converts sound into an electrical signal.",
+      "dxy": 0.6105119585990906,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Very high; widely recognized.",
+      "generation_rank": 15,
+      "id": "c16-01-y-15",
+      "name": "Microphone",
+      "pair_id": "c16-01-15",
+      "pos": "noun",
+      "rank": 8,
+      "token_diff": 0,
+      "x_id": "c16-01",
+      "x_tokens": 2,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.2394880414009094,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [
+        "browser",
+        "internet browser"
+      ],
+      "ambiguity": "Low; clearly refers to software for viewing websites.",
+      "audit": {
+        "id": "c16-01-y-16",
+        "missing_aliases": [],
+        "reason": "A very familiar, clear, accurate noun definition. A web browser is software, not a smartphone or a direct hypernym or hyponym of one.",
+        "verdict": "pass"
+      },
+      "category": "電子機器",
+      "clarity": "Very clear; the concept is widely understood.",
+      "concreteness": "Low; software rather than a physical object.",
+      "definition": "A web browser is a software application used to access and view websites.",
+      "dxy": 0.6004811525344849,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Very high; widely used.",
+      "generation_rank": 16,
+      "id": "c16-01-y-16",
+      "name": "Web browser",
+      "pair_id": "c16-01-16",
+      "pos": "noun",
+      "rank": 9,
+      "token_diff": 0,
+      "x_id": "c16-01",
+      "x_tokens": 2,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.24951884746551511,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [
+        "SMS",
+        "SMS message",
+        "text"
+      ],
+      "ambiguity": "Low; clearly refers to a short electronic written message.",
+      "audit": {
+        "id": "c16-01-y-17",
+        "missing_aliases": [
+          "SMS"
+        ],
+        "reason": "A very familiar, clear, accurate noun definition. A text message is digital content rather than a smartphone, with no direct hypernym or hyponym relation to it.",
+        "verdict": "pass"
+      },
+      "category": "電子機器",
+      "clarity": "Very clear; the concept is widely understood.",
+      "concreteness": "Low; an item of digital information.",
+      "definition": "A text message is a short written communication sent electronically to another person.",
+      "dxy": 0.5307549834251404,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Very high; widely used.",
+      "generation_rank": 17,
+      "id": "c16-01-y-17",
+      "name": "Text message",
+      "pair_id": "c16-01-17",
+      "pos": "noun",
+      "rank": 19,
+      "token_diff": 0,
+      "x_id": "c16-01",
+      "x_tokens": 2,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.3192450165748596,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [
+        "e-wallet",
+        "electronic wallet",
+        "mobile wallet"
+      ],
+      "ambiguity": "Low; clearly refers to a digital payment service.",
+      "audit": {
+        "id": "c16-01-y-18",
+        "missing_aliases": [
+          "mobile wallet"
+        ],
+        "reason": "A familiar, clear noun definition for the common payment-focused sense of digital wallet; the term can also cover wallets holding other digital credentials. It is distinct from a smartphone.",
+        "verdict": "pass"
+      },
+      "category": "電子機器",
+      "clarity": "Clear; its payment function is understandable.",
+      "concreteness": "Low; primarily a software service.",
+      "definition": "A digital wallet is an electronic service that stores payment information for making transactions.",
+      "dxy": 0.6435374021530151,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "High; increasingly common.",
+      "generation_rank": 18,
+      "id": "c16-01-y-18",
+      "name": "Digital wallet",
+      "pair_id": "c16-01-18",
+      "pos": "noun",
+      "rank": 6,
+      "token_diff": 0,
+      "x_id": "c16-01",
+      "x_tokens": 2,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.20646259784698484,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [
+        "ebook reader",
+        "electronic book reader",
+        "electronic reader"
+      ],
+      "ambiguity": "Low; clearly refers to a device for reading digital material.",
+      "audit": {
+        "id": "c16-01-y-19",
+        "missing_aliases": [
+          "electronic book reader"
+        ],
+        "reason": "A familiar, clear, accurate noun definition. An e-reader is distinct from a smartphone and has no direct hypernym or hyponym relation to it.",
+        "verdict": "pass"
+      },
+      "category": "電子機器",
+      "clarity": "Very clear; the device's purpose is easy to understand.",
+      "concreteness": "Very high; a physical device.",
+      "definition": "An e-reader is a portable electronic device designed for reading digital books and documents.",
+      "dxy": 0.568099319934845,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "High; commonly recognized.",
+      "generation_rank": 19,
+      "id": "c16-01-y-19",
+      "name": "E-reader",
+      "pair_id": "c16-01-19",
+      "pos": "noun",
+      "rank": 14,
+      "token_diff": 0,
+      "x_id": "c16-01",
+      "x_tokens": 2,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.281900680065155,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [
+        "activity tracker",
+        "wearable activity tracker"
+      ],
+      "ambiguity": "Low; clearly refers to a wearable activity-monitoring device.",
+      "audit": {
+        "id": "c16-01-y-20",
+        "missing_aliases": [
+          "wearable activity tracker"
+        ],
+        "reason": "A familiar, clear, accurate noun definition. A fitness tracker is distinct from a smartphone and has no direct hypernym or hyponym relation to it.",
+        "verdict": "pass"
+      },
+      "category": "電子機器",
+      "clarity": "Very clear; the purpose is easy to understand.",
+      "concreteness": "Very high; a physical device.",
+      "definition": "A fitness tracker is a wearable device that records activity data such as steps and heart rate.",
+      "dxy": 0.6682335734367371,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": true,
+      "familiarity": "High; commonly used.",
+      "generation_rank": 20,
+      "id": "c16-01-y-20",
+      "name": "Fitness tracker",
+      "pair_id": "c16-01-20",
+      "pos": "noun",
+      "rank": 5,
+      "token_diff": 0,
+      "x_id": "c16-01",
+      "x_tokens": 2,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.18176642656326292,
+      "y_tokens": 2
+    }
+  ]
+}

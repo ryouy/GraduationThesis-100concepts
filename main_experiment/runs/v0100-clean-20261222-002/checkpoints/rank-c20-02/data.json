@@ -1,0 +1,734 @@
+{
+  "models": {
+    "api": {
+      "model": "gpt-6-luna",
+      "reasoning_effort": "medium",
+      "temperature": null
+    },
+    "embedding": {
+      "id": "sentence-transformers/all-mpnet-base-v2",
+      "revision": "e8c3b32edf5434bc2275fc9bab85f82640a19130"
+    },
+    "models": {
+      "0.5B": {
+        "hidden_size": 896,
+        "id": "Qwen/Qwen2.5-0.5B-Instruct",
+        "layers": 24,
+        "revision": "7ae557604adf67be50417f59c2c2f167def9a775"
+      },
+      "1.5B": {
+        "id": "Qwen/Qwen2.5-1.5B-Instruct",
+        "revision": null
+      },
+      "3B": {
+        "id": "Qwen/Qwen2.5-3B-Instruct",
+        "revision": null
+      },
+      "7B": {
+        "id": "Qwen/Qwen2.5-7B-Instruct",
+        "revision": null
+      }
+    },
+    "primary": "0.5B"
+  },
+  "x": {
+    "aliases": [],
+    "ambiguity": "Low; usually means an eating utensil.",
+    "audit": {
+      "id": "c20-02",
+      "missing_aliases": [],
+      "reason": "A familiar, clear, and accurate definition of a spoon.",
+      "verdict": "pass"
+    },
+    "category": "食器",
+    "clarity": "Clear and widely understood.",
+    "concreteness": "High; a tangible object.",
+    "definition": "A spoon is an eating utensil with a small bowl-shaped end and a handle.",
+    "excluded_reasons": [
+      "duplicate_X_name_or_alias"
+    ],
+    "familiarity": "Very familiar in everyday life.",
+    "generation_rank": 2,
+    "id": "c20-02",
+    "name": "spoon",
+    "pos": "noun"
+  },
+  "y_candidates": [
+    {
+      "aliases": [],
+      "ambiguity": "Low; usually means an eating utensil.",
+      "audit": {
+        "id": "c20-02-y-01",
+        "missing_aliases": [],
+        "reason": "Fork is a familiar noun, and the definition clearly and accurately describes it. It is distinct from spoon, with no synonym or direct hypernym/hyponym relation.",
+        "verdict": "pass"
+      },
+      "category": "食器",
+      "clarity": "Clear and widely understood.",
+      "concreteness": "High; a tangible object.",
+      "definition": "A fork is an eating utensil with a handle and several prongs.",
+      "dxy": 0.2681504487991333,
+      "eligible": false,
+      "excluded_reasons": [
+        "X_ineligible"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "Very familiar in everyday life.",
+      "generation_rank": 1,
+      "id": "c20-02-y-01",
+      "name": "fork",
+      "pair_id": "c20-02-01",
+      "pos": "noun",
+      "rank": null,
+      "token_diff": 1,
+      "x_id": "c20-02",
+      "x_tokens": 2,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.5818495512008667,
+      "y_tokens": 1
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Moderate; it can refer to several kinds of cutting tools.",
+      "audit": {
+        "id": "c20-02-y-02",
+        "missing_aliases": [],
+        "reason": "Knife is a familiar noun, and the definition clearly and accurately describes its common cutting-tool sense. It is distinct from spoon, with no synonym or direct hypernym/hyponym relation.",
+        "verdict": "pass"
+      },
+      "category": "食器",
+      "clarity": "Clear in ordinary contexts.",
+      "concreteness": "High; a tangible object.",
+      "definition": "A knife is a tool with a sharp blade used for cutting.",
+      "dxy": 0.5826371312141418,
+      "eligible": false,
+      "excluded_reasons": [
+        "X_ineligible"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "Very familiar in everyday life.",
+      "generation_rank": 2,
+      "id": "c20-02-y-02",
+      "name": "knife",
+      "pair_id": "c20-02-02",
+      "pos": "noun",
+      "rank": null,
+      "token_diff": 1,
+      "x_id": "c20-02",
+      "x_tokens": 2,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.26736286878585813,
+      "y_tokens": 1
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Low; usually means eating utensils.",
+      "audit": {
+        "id": "c20-02-y-03",
+        "missing_aliases": [],
+        "reason": "Chopsticks is a familiar plural noun; the definition clearly describes the pair used for eating. They are distinct from spoon, with no synonym or direct hypernym/hyponym relation.",
+        "verdict": "pass"
+      },
+      "category": "食器",
+      "clarity": "Clear and widely understood.",
+      "concreteness": "High; tangible objects.",
+      "definition": "Chopsticks are a pair of slender sticks used for eating food.",
+      "dxy": 0.3590298295021057,
+      "eligible": false,
+      "excluded_reasons": [
+        "X_ineligible"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "Commonly encountered around the world.",
+      "generation_rank": 3,
+      "id": "c20-02-y-03",
+      "name": "chopsticks",
+      "pair_id": "c20-02-03",
+      "pos": "noun",
+      "rank": null,
+      "token_diff": 1,
+      "x_id": "c20-02",
+      "x_tokens": 2,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.49097017049789426,
+      "y_tokens": 3
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Low; usually means a container for food.",
+      "audit": {
+        "id": "c20-02-y-04",
+        "missing_aliases": [],
+        "reason": "Bowl is a familiar noun, and the definition clearly describes its common food-container sense. It is distinct from spoon, with no synonym or direct hypernym/hyponym relation.",
+        "verdict": "pass"
+      },
+      "category": "食器",
+      "clarity": "Clear and widely understood.",
+      "concreteness": "High; a tangible object.",
+      "definition": "A bowl is a round, deep dish used for holding food or liquid.",
+      "dxy": 0.4507905840873718,
+      "eligible": false,
+      "excluded_reasons": [
+        "X_ineligible"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "Very familiar in everyday life.",
+      "generation_rank": 4,
+      "id": "c20-02-y-04",
+      "name": "bowl",
+      "pair_id": "c20-02-04",
+      "pos": "noun",
+      "rank": null,
+      "token_diff": 0,
+      "x_id": "c20-02",
+      "x_tokens": 2,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.39920941591262815,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Moderate; it has several technical meanings.",
+      "audit": {
+        "id": "c20-02-y-05",
+        "missing_aliases": [],
+        "reason": "Plate is a familiar noun, and the definition clearly and accurately describes its dining sense. It is distinct from spoon, with no synonym or direct hypernym/hyponym relation.",
+        "verdict": "pass"
+      },
+      "category": "食器",
+      "clarity": "Clear in the context of dining.",
+      "concreteness": "High; a tangible object.",
+      "definition": "A plate is a flat dish used for serving or eating food.",
+      "dxy": 0.5066004991531372,
+      "eligible": false,
+      "excluded_reasons": [
+        "X_ineligible"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "Very familiar in everyday life.",
+      "generation_rank": 5,
+      "id": "c20-02-y-05",
+      "name": "plate",
+      "pair_id": "c20-02-05",
+      "pos": "noun",
+      "rank": null,
+      "token_diff": 1,
+      "x_id": "c20-02",
+      "x_tokens": 2,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.34339950084686277,
+      "y_tokens": 1
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Moderate; it can also name a unit of measurement or a trophy.",
+      "audit": {
+        "id": "c20-02-y-06",
+        "missing_aliases": [],
+        "reason": "Cup is a familiar noun, and the definition clearly describes its common drinking-vessel sense. It is distinct from spoon, with no synonym or direct hypernym/hyponym relation.",
+        "verdict": "pass"
+      },
+      "category": "食器",
+      "clarity": "Clear in common usage.",
+      "concreteness": "High; a tangible object.",
+      "definition": "A cup is a small open container used for drinking.",
+      "dxy": 0.48748499155044556,
+      "eligible": false,
+      "excluded_reasons": [
+        "X_ineligible"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "Very familiar in everyday life.",
+      "generation_rank": 6,
+      "id": "c20-02-y-06",
+      "name": "cup",
+      "pair_id": "c20-02-06",
+      "pos": "noun",
+      "rank": null,
+      "token_diff": 1,
+      "x_id": "c20-02",
+      "x_tokens": 2,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.3625150084495544,
+      "y_tokens": 1
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Moderate; it can also refer informally to a person's face.",
+      "audit": {
+        "id": "c20-02-y-07",
+        "missing_aliases": [],
+        "reason": "Mug is a familiar noun, and the definition clearly and accurately describes its common drinking-vessel sense. It is distinct from spoon, with no synonym or direct hypernym/hyponym relation.",
+        "verdict": "pass"
+      },
+      "category": "食器",
+      "clarity": "Clear in the context of drinking.",
+      "concreteness": "High; a tangible object.",
+      "definition": "A mug is a sturdy drinking cup, usually with a handle.",
+      "dxy": 0.4503202438354492,
+      "eligible": false,
+      "excluded_reasons": [
+        "X_ineligible"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "Very familiar in everyday life.",
+      "generation_rank": 7,
+      "id": "c20-02-y-07",
+      "name": "mug",
+      "pair_id": "c20-02-07",
+      "pos": "noun",
+      "rank": null,
+      "token_diff": 0,
+      "x_id": "c20-02",
+      "x_tokens": 2,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.39967975616455076,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [
+        "drinking glass"
+      ],
+      "ambiguity": "High; it can refer to a material, object, or substance.",
+      "audit": {
+        "id": "c20-02-y-08",
+        "missing_aliases": [
+          "drinking glass"
+        ],
+        "reason": "Glass is a familiar noun; the dining context makes the drinking-vessel sense clear, and the definition allows for vessels made of materials other than glass. It is distinct from spoon, with no synonym or direct hypernym/hyponym relation.",
+        "verdict": "pass"
+      },
+      "category": "食器",
+      "clarity": "Clear in a dining context.",
+      "concreteness": "High; a tangible object in this sense.",
+      "definition": "A glass is a drinking vessel made from glass or another material.",
+      "dxy": 0.6087778806686401,
+      "eligible": false,
+      "excluded_reasons": [
+        "X_ineligible"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "Very familiar in everyday life.",
+      "generation_rank": 8,
+      "id": "c20-02-y-08",
+      "name": "glass",
+      "pair_id": "c20-02-08",
+      "pos": "noun",
+      "rank": null,
+      "token_diff": 1,
+      "x_id": "c20-02",
+      "x_tokens": 2,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.24122211933135984,
+      "y_tokens": 1
+    },
+    {
+      "aliases": [
+        "serviette"
+      ],
+      "ambiguity": "Low; usually means an item used at meals.",
+      "audit": {
+        "id": "c20-02-y-09",
+        "missing_aliases": [
+          "serviette"
+        ],
+        "reason": "Napkin is a familiar noun, and the definition clearly and accurately describes its use at meals. It is distinct from spoon, with no synonym or direct hypernym/hyponym relation.",
+        "verdict": "pass"
+      },
+      "category": "食器",
+      "clarity": "Clear and widely understood.",
+      "concreteness": "High; a tangible object.",
+      "definition": "A napkin is a piece of cloth or paper used to wipe the mouth and hands while eating.",
+      "dxy": 0.5137420296669006,
+      "eligible": false,
+      "excluded_reasons": [
+        "X_ineligible"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "Very familiar in everyday life.",
+      "generation_rank": 9,
+      "id": "c20-02-y-09",
+      "name": "napkin",
+      "pair_id": "c20-02-09",
+      "pos": "noun",
+      "rank": null,
+      "token_diff": 0,
+      "x_id": "c20-02",
+      "x_tokens": 2,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.33625797033309934,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [
+        "place mat"
+      ],
+      "ambiguity": "Low; usually means a table covering for one place setting.",
+      "audit": {
+        "id": "c20-02-y-10",
+        "missing_aliases": [],
+        "reason": "Placemat is a familiar noun, and the definition clearly and accurately describes it. It is distinct from spoon, with no synonym or direct hypernym/hyponym relation.",
+        "verdict": "pass"
+      },
+      "category": "食器",
+      "clarity": "Clear and straightforward.",
+      "concreteness": "High; a tangible object.",
+      "definition": "A placemat is a flat covering placed beneath a person's dishes at a table.",
+      "dxy": 0.628452718257904,
+      "eligible": false,
+      "excluded_reasons": [
+        "X_ineligible"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "Common in many homes and restaurants.",
+      "generation_rank": 10,
+      "id": "c20-02-y-10",
+      "name": "placemat",
+      "pair_id": "c20-02-10",
+      "pos": "noun",
+      "rank": null,
+      "token_diff": 1,
+      "x_id": "c20-02",
+      "x_tokens": 2,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.22154728174209593,
+      "y_tokens": 3
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Low; usually means a flat carrying or serving object.",
+      "audit": {
+        "id": "c20-02-y-11",
+        "missing_aliases": [],
+        "reason": "Tray is a familiar noun, and the definition clearly describes its common carrying or serving uses. It is distinct from spoon, with no synonym or direct hypernym/hyponym relation.",
+        "verdict": "pass"
+      },
+      "category": "食器",
+      "clarity": "Clear and widely understood.",
+      "concreteness": "High; a tangible object.",
+      "definition": "A tray is a flat, shallow object used for carrying or serving items.",
+      "dxy": 0.5803263187408447,
+      "eligible": false,
+      "excluded_reasons": [
+        "X_ineligible"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "Common in homes and food-service settings.",
+      "generation_rank": 11,
+      "id": "c20-02-y-11",
+      "name": "tray",
+      "pair_id": "c20-02-11",
+      "pos": "noun",
+      "rank": null,
+      "token_diff": 0,
+      "x_id": "c20-02",
+      "x_tokens": 2,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.26967368125915525,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Moderate; it can also refer to data arranged in rows and columns.",
+      "audit": {
+        "id": "c20-02-y-12",
+        "missing_aliases": [],
+        "reason": "Table is a familiar noun, and the definition clearly and accurately describes its furniture sense. It is distinct from spoon, with no synonym or direct hypernym/hyponym relation.",
+        "verdict": "pass"
+      },
+      "category": "食器",
+      "clarity": "Clear in the furniture sense.",
+      "concreteness": "High; a tangible object.",
+      "definition": "A table is a piece of furniture with a flat top supported by legs.",
+      "dxy": 0.707037091255188,
+      "eligible": false,
+      "excluded_reasons": [
+        "X_ineligible"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "Very familiar in everyday life.",
+      "generation_rank": 12,
+      "id": "c20-02-y-12",
+      "name": "table",
+      "pair_id": "c20-02-12",
+      "pos": "noun",
+      "rank": null,
+      "token_diff": 1,
+      "x_id": "c20-02",
+      "x_tokens": 2,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.142962908744812,
+      "y_tokens": 1
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Moderate; it can also refer to a meeting leader or position.",
+      "audit": {
+        "id": "c20-02-y-13",
+        "missing_aliases": [],
+        "reason": "Chair is a familiar noun, and the definition clearly describes a common type of single-person seat. It is distinct from spoon, with no synonym or direct hypernym/hyponym relation.",
+        "verdict": "pass"
+      },
+      "category": "食器",
+      "clarity": "Clear in the furniture sense.",
+      "concreteness": "High; a tangible object.",
+      "definition": "A chair is a seat for one person, usually with a back and four legs.",
+      "dxy": 0.7125335931777954,
+      "eligible": false,
+      "excluded_reasons": [
+        "X_ineligible"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "Very familiar in everyday life.",
+      "generation_rank": 13,
+      "id": "c20-02-y-13",
+      "name": "chair",
+      "pair_id": "c20-02-13",
+      "pos": "noun",
+      "rank": null,
+      "token_diff": 1,
+      "x_id": "c20-02",
+      "x_tokens": 2,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.13746640682220457,
+      "y_tokens": 1
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Low; usually means a small cooking vessel.",
+      "audit": {
+        "id": "c20-02-y-14",
+        "missing_aliases": [],
+        "reason": "Saucepan is a familiar noun, and the definition clearly and accurately describes the common cooking vessel. It is distinct from spoon, with no synonym or direct hypernym/hyponym relation.",
+        "verdict": "pass"
+      },
+      "category": "食器",
+      "clarity": "Clear and specific.",
+      "concreteness": "High; a tangible object.",
+      "definition": "A saucepan is a deep cooking pan with a long handle and a lid.",
+      "dxy": 0.5362377762794495,
+      "eligible": false,
+      "excluded_reasons": [
+        "X_ineligible"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "Common in household kitchens.",
+      "generation_rank": 14,
+      "id": "c20-02-y-14",
+      "name": "saucepan",
+      "pair_id": "c20-02-14",
+      "pos": "noun",
+      "rank": null,
+      "token_diff": 1,
+      "x_id": "c20-02",
+      "x_tokens": 2,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.3137622237205505,
+      "y_tokens": 3
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Low; usually means a vessel for heating water.",
+      "audit": {
+        "id": "c20-02-y-15",
+        "missing_aliases": [],
+        "reason": "Kettle is a familiar noun, and the definition clearly and accurately describes its common water-heating sense. It is distinct from spoon, with no synonym or direct hypernym/hyponym relation.",
+        "verdict": "pass"
+      },
+      "category": "食器",
+      "clarity": "Clear and widely understood.",
+      "concreteness": "High; a tangible object.",
+      "definition": "A kettle is a vessel used for heating or boiling water.",
+      "dxy": 0.6262692213058472,
+      "eligible": false,
+      "excluded_reasons": [
+        "X_ineligible"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "Common in household kitchens.",
+      "generation_rank": 15,
+      "id": "c20-02-y-15",
+      "name": "kettle",
+      "pair_id": "c20-02-15",
+      "pos": "noun",
+      "rank": null,
+      "token_diff": 0,
+      "x_id": "c20-02",
+      "x_tokens": 2,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.2237307786941528,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [
+        "tea pot"
+      ],
+      "ambiguity": "Low; usually means a vessel for making and pouring tea.",
+      "audit": {
+        "id": "c20-02-y-16",
+        "missing_aliases": [
+          "tea pot"
+        ],
+        "reason": "Teapot is a familiar noun, and the definition clearly and accurately describes the vessel used to brew and serve tea. It is distinct from spoon, with no synonym or direct hypernym/hyponym relation.",
+        "verdict": "pass"
+      },
+      "category": "食器",
+      "clarity": "Clear and specific.",
+      "concreteness": "High; a tangible object.",
+      "definition": "A teapot is a vessel with a spout used for brewing and serving tea.",
+      "dxy": 0.5380373001098633,
+      "eligible": false,
+      "excluded_reasons": [
+        "X_ineligible"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "Common in homes where tea is served.",
+      "generation_rank": 16,
+      "id": "c20-02-y-16",
+      "name": "teapot",
+      "pair_id": "c20-02-16",
+      "pos": "noun",
+      "rank": null,
+      "token_diff": 0,
+      "x_id": "c20-02",
+      "x_tokens": 2,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.3119626998901367,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [
+        "fridge"
+      ],
+      "ambiguity": "Low; usually means a household cooling appliance.",
+      "audit": {
+        "id": "c20-02-y-17",
+        "missing_aliases": [],
+        "reason": "Refrigerator is a familiar noun, and the definition clearly and accurately describes the household appliance. It is distinct from spoon, with no synonym or direct hypernym/hyponym relation.",
+        "verdict": "pass"
+      },
+      "category": "食器",
+      "clarity": "Clear and widely understood.",
+      "concreteness": "High; a tangible object.",
+      "definition": "A refrigerator is an appliance that keeps food and drinks cold.",
+      "dxy": 0.7105157375335693,
+      "eligible": false,
+      "excluded_reasons": [
+        "X_ineligible"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "Very familiar in everyday life.",
+      "generation_rank": 17,
+      "id": "c20-02-y-17",
+      "name": "refrigerator",
+      "pair_id": "c20-02-17",
+      "pos": "noun",
+      "rank": null,
+      "token_diff": 1,
+      "x_id": "c20-02",
+      "x_tokens": 2,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.13948426246643064,
+      "y_tokens": 3
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Low; usually means a liquid dish.",
+      "audit": {
+        "id": "c20-02-y-18",
+        "missing_aliases": [],
+        "reason": "Soup is a familiar mass noun, and the definition clearly describes a common kind of liquid food. It is distinct from spoon, with no synonym or direct hypernym/hyponym relation.",
+        "verdict": "pass"
+      },
+      "category": "食器",
+      "clarity": "Clear and widely understood.",
+      "concreteness": "High; a familiar food.",
+      "definition": "Soup is a liquid food made by cooking ingredients in a broth or other liquid.",
+      "dxy": 0.6870638132095337,
+      "eligible": false,
+      "excluded_reasons": [
+        "X_ineligible"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "Very familiar in many cuisines.",
+      "generation_rank": 18,
+      "id": "c20-02-y-18",
+      "name": "soup",
+      "pair_id": "c20-02-18",
+      "pos": "noun",
+      "rank": null,
+      "token_diff": 1,
+      "x_id": "c20-02",
+      "x_tokens": 2,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.1629361867904663,
+      "y_tokens": 1
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Low; usually means a baked staple food.",
+      "audit": {
+        "id": "c20-02-y-19",
+        "missing_aliases": [],
+        "reason": "Bread is a familiar mass noun, and the definition clearly describes the common baked food. It is distinct from spoon, with no synonym or direct hypernym/hyponym relation.",
+        "verdict": "pass"
+      },
+      "category": "食器",
+      "clarity": "Clear and widely understood.",
+      "concreteness": "High; a familiar food.",
+      "definition": "Bread is a baked food made from flour and water, usually formed into a loaf.",
+      "dxy": 0.8029516339302063,
+      "eligible": false,
+      "excluded_reasons": [
+        "X_ineligible"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "Very familiar in many cultures.",
+      "generation_rank": 19,
+      "id": "c20-02-y-19",
+      "name": "bread",
+      "pair_id": "c20-02-19",
+      "pos": "noun",
+      "rank": null,
+      "token_diff": 1,
+      "x_id": "c20-02",
+      "x_tokens": 2,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.04704836606979368,
+      "y_tokens": 1
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Low; usually means a tool for cleaning teeth.",
+      "audit": {
+        "id": "c20-02-y-20",
+        "missing_aliases": [],
+        "reason": "Toothbrush is a familiar noun, and the definition clearly and accurately describes the cleaning tool. It is distinct from spoon, with no synonym or direct hypernym/hyponym relation.",
+        "verdict": "pass"
+      },
+      "category": "食器",
+      "clarity": "Clear and specific.",
+      "concreteness": "High; a tangible object.",
+      "definition": "A toothbrush is a small brush used for cleaning the teeth.",
+      "dxy": 0.5709543824195862,
+      "eligible": false,
+      "excluded_reasons": [
+        "X_ineligible"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "Very familiar in everyday life.",
+      "generation_rank": 20,
+      "id": "c20-02-y-20",
+      "name": "toothbrush",
+      "pair_id": "c20-02-20",
+      "pos": "noun",
+      "rank": null,
+      "token_diff": 1,
+      "x_id": "c20-02",
+      "x_tokens": 2,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.2790456175804138,
+      "y_tokens": 3
+    }
+  ]
+}

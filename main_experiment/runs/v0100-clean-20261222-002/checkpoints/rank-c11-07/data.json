@@ -1,0 +1,760 @@
+{
+  "models": {
+    "api": {
+      "model": "gpt-6-luna",
+      "reasoning_effort": "medium",
+      "temperature": null
+    },
+    "embedding": {
+      "id": "sentence-transformers/all-mpnet-base-v2",
+      "revision": "e8c3b32edf5434bc2275fc9bab85f82640a19130"
+    },
+    "models": {
+      "0.5B": {
+        "hidden_size": 896,
+        "id": "Qwen/Qwen2.5-0.5B-Instruct",
+        "layers": 24,
+        "revision": "7ae557604adf67be50417f59c2c2f167def9a775"
+      },
+      "1.5B": {
+        "id": "Qwen/Qwen2.5-1.5B-Instruct",
+        "revision": null
+      },
+      "3B": {
+        "id": "Qwen/Qwen2.5-3B-Instruct",
+        "revision": null
+      },
+      "7B": {
+        "id": "Qwen/Qwen2.5-7B-Instruct",
+        "revision": null
+      }
+    },
+    "primary": "0.5B"
+  },
+  "x": {
+    "aliases": [
+      "chopping board"
+    ],
+    "ambiguity": "Low; it refers to a specific food-preparation surface.",
+    "audit": {
+      "id": "c11-07",
+      "missing_aliases": [],
+      "reason": "The definition is clear and accurate, and “chopping board” is an appropriate alternate name; the name is a noun.",
+      "verdict": "pass"
+    },
+    "category": "調理器具",
+    "clarity": "Very clear; its purpose is straightforward.",
+    "concreteness": "High; a tangible kitchen item.",
+    "definition": "A cutting board is a flat surface used for chopping or slicing food.",
+    "excluded_reasons": [],
+    "familiarity": "High; commonly used when preparing food.",
+    "generation_rank": 7,
+    "id": "c11-07",
+    "name": "cutting board",
+    "pos": "noun"
+  },
+  "y_candidates": [
+    {
+      "aliases": [
+        "chef knife",
+        "cook's knife",
+        "French knife"
+      ],
+      "ambiguity": "Low; it refers to a common type of kitchen knife.",
+      "audit": {
+        "id": "c11-07-y-01",
+        "missing_aliases": [
+          "cook's knife",
+          "French knife"
+        ],
+        "reason": "The definition is clear and accurate for a chef's knife. It is a noun and is distinct from the cutting board; neither is a synonym or a direct hypernym or hyponym of the other.",
+        "verdict": "pass"
+      },
+      "category": "調理器具",
+      "clarity": "Very clear; its purpose is straightforward.",
+      "concreteness": "High; a tangible kitchen tool.",
+      "definition": "A chef's knife is a large kitchen knife used for chopping and slicing food.",
+      "dxy": 0.4734801650047302,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "High; commonly used in food preparation.",
+      "generation_rank": 1,
+      "id": "c11-07-y-01",
+      "name": "chef's knife",
+      "pair_id": "c11-07-01",
+      "pos": "noun",
+      "rank": 18,
+      "token_diff": 0,
+      "x_id": "c11-07",
+      "x_tokens": 3,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.37651983499526975,
+      "y_tokens": 3
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Low; it refers to a familiar eating dish.",
+      "audit": {
+        "id": "c11-07-y-02",
+        "missing_aliases": [],
+        "reason": "The definition is clear and accurate. It is a noun and is distinct from the cutting board, with no synonym or direct hypernym or hyponym relation.",
+        "verdict": "pass"
+      },
+      "category": "調理器具",
+      "clarity": "Very clear; its use is familiar.",
+      "concreteness": "High; a tangible household object.",
+      "definition": "A plate is a flat dish used for serving or eating food.",
+      "dxy": 0.48816001415252686,
+      "eligible": false,
+      "excluded_reasons": [
+        "token_difference"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "High; commonly used for meals.",
+      "generation_rank": 2,
+      "id": "c11-07-y-02",
+      "name": "plate",
+      "pair_id": "c11-07-02",
+      "pos": "noun",
+      "rank": null,
+      "token_diff": 2,
+      "x_id": "c11-07",
+      "x_tokens": 3,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.3618399858474731,
+      "y_tokens": 1
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Low; it refers to a bowl used in food preparation.",
+      "audit": {
+        "id": "c11-07-y-03",
+        "missing_aliases": [],
+        "reason": "The definition clearly and accurately describes a mixing bowl. It is a noun and is distinct from the cutting board, with no synonym or direct hypernym or hyponym relation.",
+        "verdict": "pass"
+      },
+      "category": "調理器具",
+      "clarity": "Very clear; its purpose is straightforward.",
+      "concreteness": "High; a tangible kitchen item.",
+      "definition": "A mixing bowl is a deep dish used for combining ingredients.",
+      "dxy": 0.7118620872497559,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": true,
+      "familiarity": "High; commonly used in cooking.",
+      "generation_rank": 3,
+      "id": "c11-07-y-03",
+      "name": "mixing bowl",
+      "pair_id": "c11-07-03",
+      "pos": "noun",
+      "rank": 2,
+      "token_diff": 0,
+      "x_id": "c11-07",
+      "x_tokens": 3,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.13813791275024412,
+      "y_tokens": 3
+    },
+    {
+      "aliases": [
+        "counter",
+        "worktop"
+      ],
+      "ambiguity": "Low; it refers to a kitchen or other work surface.",
+      "audit": {
+        "id": "c11-07-y-04",
+        "missing_aliases": [
+          "worktop"
+        ],
+        "reason": "The definition is clear and accurate for a countertop. It is a noun and is distinct from the cutting board; their shared use as surfaces does not make either a synonym or a direct hypernym or hyponym of the other.",
+        "verdict": "pass"
+      },
+      "category": "調理器具",
+      "clarity": "Clear; its location and use are easy to understand.",
+      "concreteness": "High; a tangible fixed surface.",
+      "definition": "A countertop is a flat work surface fitted above kitchen cabinets.",
+      "dxy": 0.5417470335960388,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "High; common in kitchens.",
+      "generation_rank": 4,
+      "id": "c11-07-y-04",
+      "name": "countertop",
+      "pair_id": "c11-07-04",
+      "pos": "noun",
+      "rank": 15,
+      "token_diff": 0,
+      "x_id": "c11-07",
+      "x_tokens": 3,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.30825296640396116,
+      "y_tokens": 3
+    },
+    {
+      "aliases": [
+        "kitchen towel",
+        "tea towel"
+      ],
+      "ambiguity": "Low; it refers to a cloth used in the kitchen.",
+      "audit": {
+        "id": "c11-07-y-05",
+        "missing_aliases": [],
+        "reason": "The definition is clear and accurate for a dish towel. It is a noun and is distinct from the cutting board, with no synonym or direct hypernym or hyponym relation.",
+        "verdict": "pass"
+      },
+      "category": "調理器具",
+      "clarity": "Very clear; its uses are familiar.",
+      "concreteness": "High; a tangible household textile.",
+      "definition": "A dish towel is a cloth used for drying dishes or wiping surfaces.",
+      "dxy": 0.644610583782196,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "High; commonly found in kitchens.",
+      "generation_rank": 5,
+      "id": "c11-07-y-05",
+      "name": "dish towel",
+      "pair_id": "c11-07-05",
+      "pos": "noun",
+      "rank": 7,
+      "token_diff": 1,
+      "x_id": "c11-07",
+      "x_tokens": 3,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.20538941621780393,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [
+        "cheese grater",
+        "food grater"
+      ],
+      "ambiguity": "Low; it refers to a food-preparation tool.",
+      "audit": {
+        "id": "c11-07-y-06",
+        "missing_aliases": [
+          "cheese grater"
+        ],
+        "reason": "The definition is understandable and accurate, though “sharp-edged holes” would be more precise than “rough or sharp holes.” It is a noun and is distinct from the cutting board, with no synonym or direct hypernym or hyponym relation.",
+        "verdict": "pass"
+      },
+      "category": "調理器具",
+      "clarity": "Clear; its function is easy to understand.",
+      "concreteness": "High; a tangible kitchen utensil.",
+      "definition": "A grater is a kitchen tool with rough or sharp holes for shredding food.",
+      "dxy": 0.5741831064224243,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "High; commonly used to shred ingredients.",
+      "generation_rank": 6,
+      "id": "c11-07-y-06",
+      "name": "grater",
+      "pair_id": "c11-07-06",
+      "pos": "noun",
+      "rank": 12,
+      "token_diff": 1,
+      "x_id": "c11-07",
+      "x_tokens": 3,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.27581689357757566,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [
+        "peeler",
+        "potato peeler"
+      ],
+      "ambiguity": "Low; it refers to a familiar food-preparation tool.",
+      "audit": {
+        "id": "c11-07-y-07",
+        "missing_aliases": [
+          "potato peeler"
+        ],
+        "reason": "The definition is clear and accurate. It is a noun and is distinct from the cutting board, with no synonym or direct hypernym or hyponym relation.",
+        "verdict": "pass"
+      },
+      "category": "調理器具",
+      "clarity": "Very clear; its purpose is straightforward.",
+      "concreteness": "High; a tangible kitchen utensil.",
+      "definition": "A vegetable peeler is a tool used to remove the outer skin of vegetables or fruit.",
+      "dxy": 0.6310989856719971,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "High; commonly used in food preparation.",
+      "generation_rank": 7,
+      "id": "c11-07-y-07",
+      "name": "vegetable peeler",
+      "pair_id": "c11-07-07",
+      "pos": "noun",
+      "rank": 10,
+      "token_diff": 1,
+      "x_id": "c11-07",
+      "x_tokens": 3,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.2189010143280029,
+      "y_tokens": 4
+    },
+    {
+      "aliases": [
+        "pasta strainer",
+        "strainer"
+      ],
+      "ambiguity": "Low; it refers to a utensil used for draining food.",
+      "audit": {
+        "id": "c11-07-y-08",
+        "missing_aliases": [
+          "pasta strainer"
+        ],
+        "reason": "The definition is clear and accurate. “Strainer” is a broader, less specific term, but the colander is a noun distinct from the cutting board and is not its synonym or direct hypernym or hyponym.",
+        "verdict": "pass"
+      },
+      "category": "調理器具",
+      "clarity": "Clear; its function is easy to understand.",
+      "concreteness": "High; a tangible kitchen item.",
+      "definition": "A colander is a bowl-shaped kitchen utensil with holes for draining liquids from food.",
+      "dxy": 0.6375804543495178,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "High; commonly used to drain pasta or vegetables.",
+      "generation_rank": 8,
+      "id": "c11-07-y-08",
+      "name": "colander",
+      "pair_id": "c11-07-08",
+      "pos": "noun",
+      "rank": 8,
+      "token_diff": 1,
+      "x_id": "c11-07",
+      "x_tokens": 3,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.21241954565048216,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [
+        "dough roller"
+      ],
+      "ambiguity": "Low; it refers to a specific baking tool.",
+      "audit": {
+        "id": "c11-07-y-09",
+        "missing_aliases": [
+          "dough roller"
+        ],
+        "reason": "The definition is clear and accurate. It is a noun and is distinct from the cutting board, with no synonym or direct hypernym or hyponym relation.",
+        "verdict": "pass"
+      },
+      "category": "調理器具",
+      "clarity": "Very clear; its purpose is straightforward.",
+      "concreteness": "High; a tangible kitchen utensil.",
+      "definition": "A rolling pin is a cylindrical tool used to flatten dough.",
+      "dxy": 0.5445571541786194,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "High; familiar from baking.",
+      "generation_rank": 9,
+      "id": "c11-07-y-09",
+      "name": "rolling pin",
+      "pair_id": "c11-07-09",
+      "pos": "noun",
+      "rank": 13,
+      "token_diff": 1,
+      "x_id": "c11-07",
+      "x_tokens": 3,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.3054428458213806,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [
+        "pestle and mortar"
+      ],
+      "ambiguity": "Low; it refers to a familiar pair of food-preparation tools.",
+      "audit": {
+        "id": "c11-07-y-10",
+        "missing_aliases": [
+          "pestle and mortar"
+        ],
+        "reason": "The definition clearly and accurately describes the two tools used together. The name is a noun phrase and is distinct from the cutting board, with no synonym or direct hypernym or hyponym relation.",
+        "verdict": "pass"
+      },
+      "category": "調理器具",
+      "clarity": "Clear; their combined function is easy to understand.",
+      "concreteness": "High; tangible kitchen tools.",
+      "definition": "A mortar and pestle are tools used together to crush or grind ingredients.",
+      "dxy": 0.6579810380935669,
+      "eligible": false,
+      "excluded_reasons": [
+        "token_difference"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "Moderate; familiar but not used in every kitchen.",
+      "generation_rank": 10,
+      "id": "c11-07-y-10",
+      "name": "mortar and pestle",
+      "pair_id": "c11-07-10",
+      "pos": "noun",
+      "rank": null,
+      "token_diff": 2,
+      "x_id": "c11-07",
+      "x_tokens": 3,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.19201896190643308,
+      "y_tokens": 5
+    },
+    {
+      "aliases": [
+        "sauce pan",
+        "sauce pot"
+      ],
+      "ambiguity": "Low; it refers to a common type of cooking pan.",
+      "audit": {
+        "id": "c11-07-y-11",
+        "missing_aliases": [
+          "sauce pot"
+        ],
+        "reason": "The definition is clear and accurate for a saucepan. It is a noun and is distinct from the cutting board, with no synonym or direct hypernym or hyponym relation.",
+        "verdict": "pass"
+      },
+      "category": "調理器具",
+      "clarity": "Very clear; its form and use are familiar.",
+      "concreteness": "High; a tangible piece of cookware.",
+      "definition": "A saucepan is a deep cooking pan with a long handle, usually used on a stove.",
+      "dxy": 0.6810499429702759,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": true,
+      "familiarity": "High; commonly used for cooking.",
+      "generation_rank": 11,
+      "id": "c11-07-y-11",
+      "name": "saucepan",
+      "pair_id": "c11-07-11",
+      "pos": "noun",
+      "rank": 5,
+      "token_diff": 0,
+      "x_id": "c11-07",
+      "x_tokens": 3,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.1689500570297241,
+      "y_tokens": 3
+    },
+    {
+      "aliases": [
+        "frypan",
+        "skillet"
+      ],
+      "ambiguity": "Low; it refers to a familiar cooking pan.",
+      "audit": {
+        "id": "c11-07-y-12",
+        "missing_aliases": [
+          "frypan"
+        ],
+        "reason": "The definition is clear and accurate for a frying pan. It is a noun and is distinct from the cutting board, with no synonym or direct hypernym or hyponym relation.",
+        "verdict": "pass"
+      },
+      "category": "調理器具",
+      "clarity": "Very clear; its purpose is straightforward.",
+      "concreteness": "High; a tangible piece of cookware.",
+      "definition": "A frying pan is a shallow pan used for cooking food on a stove.",
+      "dxy": 0.5825709700584412,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "High; commonly used in kitchens.",
+      "generation_rank": 12,
+      "id": "c11-07-y-12",
+      "name": "frying pan",
+      "pair_id": "c11-07-12",
+      "pos": "noun",
+      "rank": 11,
+      "token_diff": 0,
+      "x_id": "c11-07",
+      "x_tokens": 3,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.2674290299415588,
+      "y_tokens": 3
+    },
+    {
+      "aliases": [
+        "flipper",
+        "turner"
+      ],
+      "ambiguity": "Moderate; the word can refer to several flat tools.",
+      "audit": {
+        "id": "c11-07-y-13",
+        "missing_aliases": [
+          "turner",
+          "flipper"
+        ],
+        "reason": "The definition describes a common cooking-utensil sense of “spatula”; the word has other uses, as the stated ambiguity acknowledges. It is a noun and is distinct from the cutting board, with no synonym or direct hypernym or hyponym relation.",
+        "verdict": "pass"
+      },
+      "category": "調理器具",
+      "clarity": "Clear; its typical uses are easy to understand.",
+      "concreteness": "High; a tangible kitchen utensil.",
+      "definition": "A spatula is a broad, flat utensil used to lift, turn, or spread food.",
+      "dxy": 0.5421207547187805,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "High; commonly used in cooking.",
+      "generation_rank": 13,
+      "id": "c11-07-y-13",
+      "name": "spatula",
+      "pair_id": "c11-07-13",
+      "pos": "noun",
+      "rank": 14,
+      "token_diff": 0,
+      "x_id": "c11-07",
+      "x_tokens": 3,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.30787924528121946,
+      "y_tokens": 3
+    },
+    {
+      "aliases": [
+        "measuring jug"
+      ],
+      "ambiguity": "Low; it refers to a kitchen measuring tool.",
+      "audit": {
+        "id": "c11-07-y-14",
+        "missing_aliases": [
+          "measuring jug"
+        ],
+        "reason": "The definition is clear and accurate. It is a noun and is distinct from the cutting board, with no synonym or direct hypernym or hyponym relation.",
+        "verdict": "pass"
+      },
+      "category": "調理器具",
+      "clarity": "Very clear; its purpose is straightforward.",
+      "concreteness": "High; a tangible kitchen item.",
+      "definition": "A measuring cup is a container marked with units for measuring ingredients.",
+      "dxy": 0.6953180432319641,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": true,
+      "familiarity": "High; commonly used in cooking and baking.",
+      "generation_rank": 14,
+      "id": "c11-07-y-14",
+      "name": "measuring cup",
+      "pair_id": "c11-07-14",
+      "pos": "noun",
+      "rank": 4,
+      "token_diff": 0,
+      "x_id": "c11-07",
+      "x_tokens": 3,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.15468195676803587,
+      "y_tokens": 3
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Low; it refers to a specific kitchen appliance.",
+      "audit": {
+        "id": "c11-07-y-15",
+        "missing_aliases": [],
+        "reason": "The definition is clear and accurate. It is a noun and is distinct from the cutting board, with no synonym or direct hypernym or hyponym relation.",
+        "verdict": "pass"
+      },
+      "category": "調理器具",
+      "clarity": "Clear; its general function is easy to understand.",
+      "concreteness": "High; a tangible electrical appliance.",
+      "definition": "A food processor is an electric kitchen appliance that chops, slices, or mixes ingredients.",
+      "dxy": 0.5413172245025635,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "High; common in many home kitchens.",
+      "generation_rank": 15,
+      "id": "c11-07-y-15",
+      "name": "food processor",
+      "pair_id": "c11-07-15",
+      "pos": "noun",
+      "rank": 16,
+      "token_diff": 1,
+      "x_id": "c11-07",
+      "x_tokens": 3,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.3086827754974365,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [
+        "cooking apron"
+      ],
+      "ambiguity": "Low; it refers to a protective garment.",
+      "audit": {
+        "id": "c11-07-y-16",
+        "missing_aliases": [
+          "cooking apron"
+        ],
+        "reason": "The definition is accurate though broad; it describes an apron generally, not only one worn for cooking. It is a noun and is distinct from the cutting board, with no synonym or direct hypernym or hyponym relation.",
+        "verdict": "pass"
+      },
+      "category": "調理器具",
+      "clarity": "Clear; its purpose is easy to understand.",
+      "concreteness": "High; a tangible piece of clothing.",
+      "definition": "An apron is a garment worn over clothing to protect it while working.",
+      "dxy": 0.7336403727531433,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": true,
+      "familiarity": "High; commonly worn during cooking.",
+      "generation_rank": 16,
+      "id": "c11-07-y-16",
+      "name": "apron",
+      "pair_id": "c11-07-16",
+      "pos": "noun",
+      "rank": 1,
+      "token_diff": 1,
+      "x_id": "c11-07",
+      "x_tokens": 3,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.11635962724685667,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [
+        "fridge",
+        "icebox"
+      ],
+      "ambiguity": "Low; it refers to a familiar household appliance.",
+      "audit": {
+        "id": "c11-07-y-17",
+        "missing_aliases": [
+          "icebox"
+        ],
+        "reason": "The definition is clear and accurate. It is a noun and is distinct from the cutting board, with no synonym or direct hypernym or hyponym relation.",
+        "verdict": "pass"
+      },
+      "category": "調理器具",
+      "clarity": "Very clear; its purpose is familiar.",
+      "concreteness": "High; a tangible kitchen appliance.",
+      "definition": "A refrigerator is an appliance that keeps food cold to slow spoilage.",
+      "dxy": 0.6336976289749146,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Very high; found in most homes.",
+      "generation_rank": 17,
+      "id": "c11-07-y-17",
+      "name": "refrigerator",
+      "pair_id": "c11-07-17",
+      "pos": "noun",
+      "rank": 9,
+      "token_diff": 0,
+      "x_id": "c11-07",
+      "x_tokens": 3,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.21630237102508543,
+      "y_tokens": 3
+    },
+    {
+      "aliases": [
+        "sink"
+      ],
+      "ambiguity": "Low; it refers to a familiar kitchen fixture.",
+      "audit": {
+        "id": "c11-07-y-18",
+        "missing_aliases": [],
+        "reason": "The definition is clear and accurate. It is a noun and is distinct from the cutting board, with no synonym or direct hypernym or hyponym relation.",
+        "verdict": "pass"
+      },
+      "category": "調理器具",
+      "clarity": "Very clear; its uses are familiar.",
+      "concreteness": "High; a tangible household fixture.",
+      "definition": "A kitchen sink is a basin used for washing dishes, food, or hands.",
+      "dxy": 0.6964676380157471,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": true,
+      "familiarity": "Very high; common in homes.",
+      "generation_rank": 18,
+      "id": "c11-07-y-18",
+      "name": "kitchen sink",
+      "pair_id": "c11-07-18",
+      "pos": "noun",
+      "rank": 3,
+      "token_diff": 0,
+      "x_id": "c11-07",
+      "x_tokens": 3,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.1535323619842529,
+      "y_tokens": 3
+    },
+    {
+      "aliases": [
+        "dinner table"
+      ],
+      "ambiguity": "Low; it refers to a table intended for meals.",
+      "audit": {
+        "id": "c11-07-y-19",
+        "missing_aliases": [
+          "dinner table"
+        ],
+        "reason": "The definition is clear and accurate. It is a noun and is distinct from the cutting board, with no synonym or direct hypernym or hyponym relation.",
+        "verdict": "pass"
+      },
+      "category": "調理器具",
+      "clarity": "Very clear; its purpose is straightforward.",
+      "concreteness": "High; a tangible piece of furniture.",
+      "definition": "A dining table is a table used for serving or eating meals.",
+      "dxy": 0.48585033416748047,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "High; common in homes.",
+      "generation_rank": 19,
+      "id": "c11-07-y-19",
+      "name": "dining table",
+      "pair_id": "c11-07-19",
+      "pos": "noun",
+      "rank": 17,
+      "token_diff": 0,
+      "x_id": "c11-07",
+      "x_tokens": 3,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.3641496658325195,
+      "y_tokens": 3
+    },
+    {
+      "aliases": [
+        "cookery book",
+        "recipe book"
+      ],
+      "ambiguity": "Low; it refers to a book about preparing food.",
+      "audit": {
+        "id": "c11-07-y-20",
+        "missing_aliases": [
+          "cookery book"
+        ],
+        "reason": "The definition is clear and accurate. It is a noun and is distinct from the cutting board, with no synonym or direct hypernym or hyponym relation.",
+        "verdict": "pass"
+      },
+      "category": "調理器具",
+      "clarity": "Very clear; its purpose is familiar.",
+      "concreteness": "High; a tangible book.",
+      "definition": "A cookbook is a book containing recipes and instructions for preparing food.",
+      "dxy": 0.6790022253990173,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "High; widely recognized as a cooking reference.",
+      "generation_rank": 20,
+      "id": "c11-07-y-20",
+      "name": "cookbook",
+      "pair_id": "c11-07-20",
+      "pos": "noun",
+      "rank": 6,
+      "token_diff": 1,
+      "x_id": "c11-07",
+      "x_tokens": 3,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.17099777460098264,
+      "y_tokens": 2
+    }
+  ]
+}

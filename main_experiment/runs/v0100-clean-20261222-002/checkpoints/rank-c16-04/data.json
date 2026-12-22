@@ -1,0 +1,826 @@
+{
+  "models": {
+    "api": {
+      "model": "gpt-6-luna",
+      "reasoning_effort": "medium",
+      "temperature": null
+    },
+    "embedding": {
+      "id": "sentence-transformers/all-mpnet-base-v2",
+      "revision": "e8c3b32edf5434bc2275fc9bab85f82640a19130"
+    },
+    "models": {
+      "0.5B": {
+        "hidden_size": 896,
+        "id": "Qwen/Qwen2.5-0.5B-Instruct",
+        "layers": 24,
+        "revision": "7ae557604adf67be50417f59c2c2f167def9a775"
+      },
+      "1.5B": {
+        "id": "Qwen/Qwen2.5-1.5B-Instruct",
+        "revision": null
+      },
+      "3B": {
+        "id": "Qwen/Qwen2.5-3B-Instruct",
+        "revision": null
+      },
+      "7B": {
+        "id": "Qwen/Qwen2.5-7B-Instruct",
+        "revision": null
+      }
+    },
+    "primary": "0.5B"
+  },
+  "x": {
+    "aliases": [
+      "notebook",
+      "notebook computer",
+      "notebook PC",
+      "portable computer"
+    ],
+    "ambiguity": "Low; refers to a portable personal computer.",
+    "audit": {
+      "id": "c16-04",
+      "missing_aliases": [
+        "notebook PC",
+        "portable computer"
+      ],
+      "reason": "A familiar and accurate definition of the noun. “Portable computer” is a common near-equivalent, though it can be broader than “laptop.”",
+      "verdict": "pass"
+    },
+    "category": "電子機器",
+    "clarity": "Very clear; its form and purpose are familiar.",
+    "concreteness": "Very high; a physical device.",
+    "definition": "A laptop is a portable computer with a built-in screen and keyboard.",
+    "excluded_reasons": [
+      "duplicate_X_name_or_alias"
+    ],
+    "familiarity": "Very high; commonly used for work and study.",
+    "generation_rank": 4,
+    "id": "c16-04",
+    "name": "Laptop",
+    "pos": "noun"
+  },
+  "y_candidates": [
+    {
+      "aliases": [
+        "desktop",
+        "desktop PC"
+      ],
+      "ambiguity": "Low; refers to a stationary personal computer.",
+      "audit": {
+        "id": "c16-04-y-01",
+        "missing_aliases": [
+          "desktop"
+        ],
+        "reason": "A familiar, clear, and accurate noun definition. A desktop computer is a distinct type of computer, not a synonym or direct hypernym or hyponym of a laptop.",
+        "verdict": "pass"
+      },
+      "category": "電子機器",
+      "clarity": "Very clear; its purpose and form are familiar.",
+      "concreteness": "Very high; a physical device.",
+      "definition": "A desktop computer is a personal computer designed to remain at a desk.",
+      "dxy": 0.4076169729232788,
+      "eligible": false,
+      "excluded_reasons": [
+        "X_ineligible"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "Very high; common in homes and offices.",
+      "generation_rank": 1,
+      "id": "c16-04-y-01",
+      "name": "Desktop computer",
+      "pair_id": "c16-04-01",
+      "pos": "noun",
+      "rank": null,
+      "token_diff": 0,
+      "x_id": "c16-04",
+      "x_tokens": 2,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.44238302707672117,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [
+        "slate",
+        "tablet"
+      ],
+      "ambiguity": "Low; refers to a touchscreen computing device.",
+      "audit": {
+        "id": "c16-04-y-02",
+        "missing_aliases": [
+          "slate"
+        ],
+        "reason": "A familiar, clear, and accurate noun definition. A tablet is distinct from a laptop and is not its direct hypernym or hyponym.",
+        "verdict": "pass"
+      },
+      "category": "電子機器",
+      "clarity": "Very clear; its form and purpose are familiar.",
+      "concreteness": "Very high; a physical device.",
+      "definition": "A tablet computer is a portable device with a touchscreen used for computing.",
+      "dxy": 0.3168102502822876,
+      "eligible": false,
+      "excluded_reasons": [
+        "X_ineligible"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "Very high; commonly used for work and entertainment.",
+      "generation_rank": 2,
+      "id": "c16-04-y-02",
+      "name": "Tablet computer",
+      "pair_id": "c16-04-02",
+      "pos": "noun",
+      "rank": null,
+      "token_diff": 1,
+      "x_id": "c16-04",
+      "x_tokens": 2,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.5331897497177124,
+      "y_tokens": 3
+    },
+    {
+      "aliases": [
+        "mobile phone",
+        "smart phone"
+      ],
+      "ambiguity": "Low; refers to an internet-capable mobile phone.",
+      "audit": {
+        "id": "c16-04-y-03",
+        "missing_aliases": [
+          "mobile phone"
+        ],
+        "reason": "A familiar, clear, and accurate noun definition. A smartphone is not a synonym or direct hypernym or hyponym of a laptop.",
+        "verdict": "pass"
+      },
+      "category": "電子機器",
+      "clarity": "Very clear; its form and purpose are familiar.",
+      "concreteness": "Very high; a physical device.",
+      "definition": "A smartphone is a mobile phone with advanced computing and internet features.",
+      "dxy": 0.5121461153030396,
+      "eligible": false,
+      "excluded_reasons": [
+        "X_ineligible"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "Very high; widely used in daily life.",
+      "generation_rank": 3,
+      "id": "c16-04-y-03",
+      "name": "Smartphone",
+      "pair_id": "c16-04-03",
+      "pos": "noun",
+      "rank": null,
+      "token_diff": 0,
+      "x_id": "c16-04",
+      "x_tokens": 2,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.3378538846969604,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [
+        "digital book reader",
+        "e-book reader",
+        "ebook reader",
+        "electronic reader"
+      ],
+      "ambiguity": "Low; refers to a device for reading digital books.",
+      "audit": {
+        "id": "c16-04-y-04",
+        "missing_aliases": [
+          "e-book reader",
+          "digital book reader"
+        ],
+        "reason": "A clear and accurate noun definition; e-reader is familiar, though less universally familiar than the other concepts. It is distinct from a laptop and not its direct hypernym or hyponym.",
+        "verdict": "pass"
+      },
+      "category": "電子機器",
+      "clarity": "Very clear; its main purpose is specific.",
+      "concreteness": "Very high; a physical device.",
+      "definition": "An e-reader is a portable electronic device designed mainly for reading digital books.",
+      "dxy": 0.5026487112045288,
+      "eligible": false,
+      "excluded_reasons": [
+        "X_ineligible"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "High; commonly used by digital book readers.",
+      "generation_rank": 4,
+      "id": "c16-04-y-04",
+      "name": "E-reader",
+      "pair_id": "c16-04-04",
+      "pos": "noun",
+      "rank": null,
+      "token_diff": 0,
+      "x_id": "c16-04",
+      "x_tokens": 2,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.34735128879547117,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [
+        "computer display",
+        "computer screen",
+        "display",
+        "monitor"
+      ],
+      "ambiguity": "Low; refers to a screen used with a computer.",
+      "audit": {
+        "id": "c16-04-y-05",
+        "missing_aliases": [
+          "display",
+          "computer screen"
+        ],
+        "reason": "A familiar, clear, and accurate noun definition. A monitor is a peripheral, not a synonym or direct hypernym or hyponym of a laptop.",
+        "verdict": "pass"
+      },
+      "category": "電子機器",
+      "clarity": "Very clear; its function is straightforward.",
+      "concreteness": "Very high; a physical device.",
+      "definition": "A computer monitor is a screen that displays visual output from a computer.",
+      "dxy": 0.502197265625,
+      "eligible": false,
+      "excluded_reasons": [
+        "X_ineligible"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "Very high; common in offices and homes.",
+      "generation_rank": 5,
+      "id": "c16-04-y-05",
+      "name": "Computer monitor",
+      "pair_id": "c16-04-05",
+      "pos": "noun",
+      "rank": null,
+      "token_diff": 0,
+      "x_id": "c16-04",
+      "x_tokens": 2,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.347802734375,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [
+        "keyboard"
+      ],
+      "ambiguity": "Low; refers to a computer input device.",
+      "audit": {
+        "id": "c16-04-y-06",
+        "missing_aliases": [],
+        "reason": "A familiar, clear, and accurate noun definition. A keyboard is a peripheral, not a synonym or direct hypernym or hyponym of a laptop.",
+        "verdict": "pass"
+      },
+      "category": "電子機器",
+      "clarity": "Very clear; its function is familiar.",
+      "concreteness": "Very high; a physical device.",
+      "definition": "A computer keyboard is an input device with keys for entering text and commands.",
+      "dxy": 0.4192652106285095,
+      "eligible": false,
+      "excluded_reasons": [
+        "X_ineligible"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "Very high; widely used with computers.",
+      "generation_rank": 6,
+      "id": "c16-04-y-06",
+      "name": "Computer keyboard",
+      "pair_id": "c16-04-06",
+      "pos": "noun",
+      "rank": null,
+      "token_diff": 0,
+      "x_id": "c16-04",
+      "x_tokens": 2,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.43073478937149046,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [
+        "mouse",
+        "pointing device"
+      ],
+      "ambiguity": "Low; the computer device is clear in this context.",
+      "audit": {
+        "id": "c16-04-y-07",
+        "missing_aliases": [
+          "pointing device"
+        ],
+        "reason": "A familiar, clear, and accurate noun definition. The computer context resolves the common animal/device ambiguity; a mouse is not a synonym or direct hypernym or hyponym of a laptop.",
+        "verdict": "pass"
+      },
+      "category": "電子機器",
+      "clarity": "Very clear; its function is familiar.",
+      "concreteness": "Very high; a physical device.",
+      "definition": "A computer mouse is a hand-operated device for moving a pointer on a screen.",
+      "dxy": 0.47502148151397705,
+      "eligible": false,
+      "excluded_reasons": [
+        "X_ineligible"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "Very high; commonly used with computers.",
+      "generation_rank": 7,
+      "id": "c16-04-y-07",
+      "name": "Computer mouse",
+      "pair_id": "c16-04-07",
+      "pos": "noun",
+      "rank": null,
+      "token_diff": 0,
+      "x_id": "c16-04",
+      "x_tokens": 2,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.3749785184860229,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Low; refers to a device that prints documents or images.",
+      "audit": {
+        "id": "c16-04-y-08",
+        "missing_aliases": [],
+        "reason": "A familiar, clear, and accurate noun definition. A printer is not a synonym or direct hypernym or hyponym of a laptop.",
+        "verdict": "pass"
+      },
+      "category": "電子機器",
+      "clarity": "Very clear; its function is straightforward.",
+      "concreteness": "Very high; a physical device.",
+      "definition": "A printer is a device that produces a physical copy of digital text or images.",
+      "dxy": 0.6538883447647095,
+      "eligible": false,
+      "excluded_reasons": [
+        "X_ineligible"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "Very high; common in homes and workplaces.",
+      "generation_rank": 8,
+      "id": "c16-04-y-08",
+      "name": "Printer",
+      "pair_id": "c16-04-08",
+      "pos": "noun",
+      "rank": null,
+      "token_diff": 1,
+      "x_id": "c16-04",
+      "x_tokens": 2,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.1961116552352905,
+      "y_tokens": 1
+    },
+    {
+      "aliases": [
+        "document scanner",
+        "image scanner"
+      ],
+      "ambiguity": "Low; refers to a device for digitizing documents or images.",
+      "audit": {
+        "id": "c16-04-y-09",
+        "missing_aliases": [
+          "document scanner"
+        ],
+        "reason": "A clear and accurate noun definition. The device sense is familiar, and a scanner is not a synonym or direct hypernym or hyponym of a laptop.",
+        "verdict": "pass"
+      },
+      "category": "電子機器",
+      "clarity": "Very clear; its function is specific.",
+      "concreteness": "Very high; a physical device.",
+      "definition": "A scanner is a device that converts printed text or images into digital form.",
+      "dxy": 0.6501320600509644,
+      "eligible": false,
+      "excluded_reasons": [
+        "X_ineligible"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "High; common in offices and many homes.",
+      "generation_rank": 9,
+      "id": "c16-04-y-09",
+      "name": "Scanner",
+      "pair_id": "c16-04-09",
+      "pos": "noun",
+      "rank": null,
+      "token_diff": 1,
+      "x_id": "c16-04",
+      "x_tokens": 2,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.19986793994903562,
+      "y_tokens": 1
+    },
+    {
+      "aliases": [
+        "image projector",
+        "video projector"
+      ],
+      "ambiguity": "Low; refers to an image-projecting device.",
+      "audit": {
+        "id": "c16-04-y-10",
+        "missing_aliases": [
+          "image projector"
+        ],
+        "reason": "A clear and accurate noun definition. Projector can have other meanings, but the definition makes the device sense clear; it is not a synonym or direct hypernym or hyponym of a laptop.",
+        "verdict": "pass"
+      },
+      "category": "電子機器",
+      "clarity": "Very clear; its function is easy to understand.",
+      "concreteness": "Very high; a physical device.",
+      "definition": "A projector is a device that casts an image onto a screen or other surface.",
+      "dxy": 0.5797600150108337,
+      "eligible": false,
+      "excluded_reasons": [
+        "X_ineligible"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "High; often used for presentations and films.",
+      "generation_rank": 10,
+      "id": "c16-04-y-10",
+      "name": "Projector",
+      "pair_id": "c16-04-10",
+      "pos": "noun",
+      "rank": null,
+      "token_diff": 0,
+      "x_id": "c16-04",
+      "x_tokens": 2,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.27023998498916624,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [
+        "network server",
+        "server",
+        "server computer"
+      ],
+      "ambiguity": "Low; refers to a computer serving network requests.",
+      "audit": {
+        "id": "c16-04-y-11",
+        "missing_aliases": [
+          "network server",
+          "server computer"
+        ],
+        "reason": "A clear and accurate noun definition. The computing context distinguishes this sense of server; it is not a synonym or direct hypernym or hyponym of a laptop.",
+        "verdict": "pass"
+      },
+      "category": "電子機器",
+      "clarity": "Clear; its network role is well defined.",
+      "concreteness": "High; it can refer to a physical machine or system.",
+      "definition": "A computer server is a computer that provides data or services to other computers over a network.",
+      "dxy": 0.6541650295257568,
+      "eligible": false,
+      "excluded_reasons": [
+        "X_ineligible"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "High; widely used in business and technology.",
+      "generation_rank": 11,
+      "id": "c16-04-y-11",
+      "name": "Computer server",
+      "pair_id": "c16-04-11",
+      "pos": "noun",
+      "rank": null,
+      "token_diff": 0,
+      "x_id": "c16-04",
+      "x_tokens": 2,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.19583497047424314,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [
+        "data router",
+        "network router"
+      ],
+      "ambiguity": "Low; refers to a device that routes network traffic.",
+      "audit": {
+        "id": "c16-04-y-12",
+        "missing_aliases": [
+          "data router"
+        ],
+        "reason": "A familiar, clear, and accurate noun definition. Router has other technical senses, but the data-routing definition is clear; it is not a synonym or direct hypernym or hyponym of a laptop.",
+        "verdict": "pass"
+      },
+      "category": "電子機器",
+      "clarity": "Clear; its networking function is specific.",
+      "concreteness": "Very high; a physical device.",
+      "definition": "A router is a device that directs data between networks.",
+      "dxy": 0.6966303586959839,
+      "eligible": false,
+      "excluded_reasons": [
+        "X_ineligible"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "Very high; common in homes and offices.",
+      "generation_rank": 12,
+      "id": "c16-04-y-12",
+      "name": "Router",
+      "pair_id": "c16-04-12",
+      "pos": "noun",
+      "rank": null,
+      "token_diff": 1,
+      "x_id": "c16-04",
+      "x_tokens": 2,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.1533696413040161,
+      "y_tokens": 1
+    },
+    {
+      "aliases": [
+        "external hard disk",
+        "external HDD",
+        "portable external drive"
+      ],
+      "ambiguity": "Low; refers to a portable external storage device.",
+      "audit": {
+        "id": "c16-04-y-13",
+        "missing_aliases": [
+          "external hard disk",
+          "portable external drive"
+        ],
+        "reason": "A clear and accurate noun definition. External hard drives are familiar, and this device is not a synonym or direct hypernym or hyponym of a laptop.",
+        "verdict": "pass"
+      },
+      "category": "電子機器",
+      "clarity": "Very clear; its purpose and connection are clear.",
+      "concreteness": "Very high; a physical device.",
+      "definition": "An external hard drive is a storage device that connects to a computer from outside its case.",
+      "dxy": 0.5798584818840027,
+      "eligible": false,
+      "excluded_reasons": [
+        "X_ineligible"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "High; commonly used for storing and backing up files.",
+      "generation_rank": 13,
+      "id": "c16-04-y-13",
+      "name": "External hard drive",
+      "pair_id": "c16-04-13",
+      "pos": "noun",
+      "rank": null,
+      "token_diff": 1,
+      "x_id": "c16-04",
+      "x_tokens": 2,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.2701415181159973,
+      "y_tokens": 3
+    },
+    {
+      "aliases": [
+        "flash drive",
+        "memory stick",
+        "thumb drive",
+        "USB stick"
+      ],
+      "ambiguity": "Low; refers to a small removable storage device.",
+      "audit": {
+        "id": "c16-04-y-14",
+        "missing_aliases": [
+          "USB stick",
+          "memory stick"
+        ],
+        "reason": "A familiar, clear, and accurate noun definition. A USB flash drive is not a synonym or direct hypernym or hyponym of a laptop.",
+        "verdict": "pass"
+      },
+      "category": "電子機器",
+      "clarity": "Very clear; its purpose is familiar.",
+      "concreteness": "Very high; a physical device.",
+      "definition": "A USB flash drive is a small removable device used to store digital files.",
+      "dxy": 0.6166131496429443,
+      "eligible": false,
+      "excluded_reasons": [
+        "X_ineligible"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "Very high; widely used for carrying files.",
+      "generation_rank": 14,
+      "id": "c16-04-y-14",
+      "name": "USB flash drive",
+      "pair_id": "c16-04-14",
+      "pos": "noun",
+      "rank": null,
+      "token_diff": 1,
+      "x_id": "c16-04",
+      "x_tokens": 2,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.23338685035705564,
+      "y_tokens": 3
+    },
+    {
+      "aliases": [
+        "digicam",
+        "digital still camera"
+      ],
+      "ambiguity": "Low; refers to a camera that records digital images.",
+      "audit": {
+        "id": "c16-04-y-15",
+        "missing_aliases": [
+          "digicam"
+        ],
+        "reason": "A familiar, clear, and accurate noun definition. A digital camera is not a synonym or direct hypernym or hyponym of a laptop.",
+        "verdict": "pass"
+      },
+      "category": "電子機器",
+      "clarity": "Very clear; its purpose is familiar.",
+      "concreteness": "Very high; a physical device.",
+      "definition": "A digital camera is a device that captures and stores photographs electronically.",
+      "dxy": 0.6515697240829468,
+      "eligible": false,
+      "excluded_reasons": [
+        "X_ineligible"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "Very high; commonly used for photography.",
+      "generation_rank": 15,
+      "id": "c16-04-y-15",
+      "name": "Digital camera",
+      "pair_id": "c16-04-15",
+      "pos": "noun",
+      "rank": null,
+      "token_diff": 0,
+      "x_id": "c16-04",
+      "x_tokens": 2,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.1984302759170532,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [
+        "earphones",
+        "headset"
+      ],
+      "ambiguity": "Low; refers to personal audio equipment.",
+      "audit": {
+        "id": "c16-04-y-16",
+        "missing_aliases": [
+          "earphones"
+        ],
+        "reason": "A familiar and clear noun definition. The wording describes headphones accurately; headset is a related term but can imply a microphone, so it is not always an exact synonym. Headphones are not a synonym or direct hypernym or hyponym of a laptop.",
+        "verdict": "pass"
+      },
+      "category": "電子機器",
+      "clarity": "Very clear; their form and purpose are familiar.",
+      "concreteness": "Very high; a physical object.",
+      "definition": "Headphones are a pair of audio devices worn over or in the ears.",
+      "dxy": 0.6948725581169128,
+      "eligible": false,
+      "excluded_reasons": [
+        "X_ineligible"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "Very high; widely used for listening to audio.",
+      "generation_rank": 16,
+      "id": "c16-04-y-16",
+      "name": "Headphones",
+      "pair_id": "c16-04-16",
+      "pos": "noun",
+      "rank": null,
+      "token_diff": 0,
+      "x_id": "c16-04",
+      "x_tokens": 2,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.15512744188308714,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Low; refers to a tool for arithmetic and other calculations.",
+      "audit": {
+        "id": "c16-04-y-17",
+        "missing_aliases": [],
+        "reason": "A familiar, clear, and accurate noun definition. A calculator is not a synonym or direct hypernym or hyponym of a laptop.",
+        "verdict": "pass"
+      },
+      "category": "電子機器",
+      "clarity": "Very clear; its purpose is straightforward.",
+      "concreteness": "Very high; a physical device.",
+      "definition": "A calculator is a device used to perform mathematical calculations.",
+      "dxy": 0.6293652653694153,
+      "eligible": false,
+      "excluded_reasons": [
+        "X_ineligible"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "Very high; commonly used in school and work.",
+      "generation_rank": 17,
+      "id": "c16-04-y-17",
+      "name": "Calculator",
+      "pair_id": "c16-04-17",
+      "pos": "noun",
+      "rank": null,
+      "token_diff": 1,
+      "x_id": "c16-04",
+      "x_tokens": 2,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.2206347346305847,
+      "y_tokens": 1
+    },
+    {
+      "aliases": [
+        "television set",
+        "TV",
+        "TV set"
+      ],
+      "ambiguity": "Low; refers to a screen device for viewing programs.",
+      "audit": {
+        "id": "c16-04-y-18",
+        "missing_aliases": [
+          "TV set"
+        ],
+        "reason": "A familiar, clear, and accurate noun definition. Television has other meanings, but the device sense is clear; it is not a synonym or direct hypernym or hyponym of a laptop.",
+        "verdict": "pass"
+      },
+      "category": "電子機器",
+      "clarity": "Very clear; its use is familiar.",
+      "concreteness": "Very high; a physical device.",
+      "definition": "A television is an electronic device that displays broadcast or streamed video and sound.",
+      "dxy": 0.5581504106521606,
+      "eligible": false,
+      "excluded_reasons": [
+        "X_ineligible"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "Very high; common in homes.",
+      "generation_rank": 18,
+      "id": "c16-04-y-18",
+      "name": "Television",
+      "pair_id": "c16-04-18",
+      "pos": "noun",
+      "rank": null,
+      "token_diff": 0,
+      "x_id": "c16-04",
+      "x_tokens": 2,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.29184958934783933,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [
+        "attaché case"
+      ],
+      "ambiguity": "Low; refers to a case for carrying work materials.",
+      "audit": {
+        "id": "c16-04-y-19",
+        "missing_aliases": [
+          "attaché case"
+        ],
+        "reason": "A familiar, clear, and accurate noun definition. Briefcase is a distinct everyday object, not a synonym or direct hypernym or hyponym of a laptop.",
+        "verdict": "pass"
+      },
+      "category": "電子機器",
+      "clarity": "Very clear; its form and use are recognizable.",
+      "concreteness": "Very high; a physical object.",
+      "definition": "A briefcase is a flat-sided case used for carrying documents and work items.",
+      "dxy": 0.5307360887527466,
+      "eligible": false,
+      "excluded_reasons": [
+        "X_ineligible"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "High; a common type of work bag.",
+      "generation_rank": 19,
+      "id": "c16-04-y-19",
+      "name": "Briefcase",
+      "pair_id": "c16-04-19",
+      "pos": "noun",
+      "rank": null,
+      "token_diff": 0,
+      "x_id": "c16-04",
+      "x_tokens": 2,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.3192639112472534,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [
+        "writing desk",
+        "writing table"
+      ],
+      "ambiguity": "Low; refers to furniture used as a work surface.",
+      "audit": {
+        "id": "c16-04-y-20",
+        "missing_aliases": [
+          "writing table"
+        ],
+        "reason": "A familiar, clear, and accurate noun definition. Desk can have several uses, but the definition identifies the furniture sense; it is not a synonym or direct hypernym or hyponym of a laptop.",
+        "verdict": "pass"
+      },
+      "category": "電子機器",
+      "clarity": "Very clear; its form and purpose are familiar.",
+      "concreteness": "Very high; a physical object.",
+      "definition": "A desk is a piece of furniture with a flat surface used for working or writing.",
+      "dxy": 0.5558433532714844,
+      "eligible": false,
+      "excluded_reasons": [
+        "X_ineligible"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "Very high; common in homes, schools, and offices.",
+      "generation_rank": 20,
+      "id": "c16-04-y-20",
+      "name": "Desk",
+      "pair_id": "c16-04-20",
+      "pos": "noun",
+      "rank": null,
+      "token_diff": 1,
+      "x_id": "c16-04",
+      "x_tokens": 2,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.2941566467285156,
+      "y_tokens": 1
+    }
+  ]
+}

@@ -1,0 +1,775 @@
+{
+  "models": {
+    "api": {
+      "model": "gpt-6-luna",
+      "reasoning_effort": "medium",
+      "temperature": null
+    },
+    "embedding": {
+      "id": "sentence-transformers/all-mpnet-base-v2",
+      "revision": "e8c3b32edf5434bc2275fc9bab85f82640a19130"
+    },
+    "models": {
+      "0.5B": {
+        "hidden_size": 896,
+        "id": "Qwen/Qwen2.5-0.5B-Instruct",
+        "layers": 24,
+        "revision": "7ae557604adf67be50417f59c2c2f167def9a775"
+      },
+      "1.5B": {
+        "id": "Qwen/Qwen2.5-1.5B-Instruct",
+        "revision": null
+      },
+      "3B": {
+        "id": "Qwen/Qwen2.5-3B-Instruct",
+        "revision": null
+      },
+      "7B": {
+        "id": "Qwen/Qwen2.5-7B-Instruct",
+        "revision": null
+      }
+    },
+    "primary": "0.5B"
+  },
+  "x": {
+    "aliases": [
+      "television set",
+      "telly",
+      "TV"
+    ],
+    "ambiguity": "Low; commonly refers to the viewing device.",
+    "audit": {
+      "id": "c16-02",
+      "missing_aliases": [
+        "telly"
+      ],
+      "reason": "A familiar and understandable definition of the viewing device. The wording is slightly imprecise in saying a television “displays” sound, but the intended meaning is clear.",
+      "verdict": "pass"
+    },
+    "category": "電子機器",
+    "clarity": "Very clear; the device and its purpose are familiar.",
+    "concreteness": "Very high; a physical device.",
+    "definition": "A television is an electronic device that receives and displays video and sound.",
+    "excluded_reasons": [],
+    "familiarity": "Very high; found in many homes.",
+    "generation_rank": 2,
+    "id": "c16-02",
+    "name": "Television",
+    "pos": "noun"
+  },
+  "y_candidates": [
+    {
+      "aliases": [
+        "radio set",
+        "wireless"
+      ],
+      "ambiguity": "Low; commonly refers to an audio receiver.",
+      "audit": {
+        "id": "c16-02-y-01",
+        "missing_aliases": [
+          "wireless"
+        ],
+        "reason": "Familiar, clear, and accurate for the broadcast-receiving audio device. It is a noun and is neither synonymous with nor a direct hypernym or hyponym of television.",
+        "verdict": "pass"
+      },
+      "category": "電子機器",
+      "clarity": "Clear; its audio-broadcast function is familiar.",
+      "concreteness": "Very high; a physical device.",
+      "definition": "A radio is an electronic device that receives and plays audio broadcasts.",
+      "dxy": 0.4169013500213623,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Very high; widely known.",
+      "generation_rank": 1,
+      "id": "c16-02-y-01",
+      "name": "Radio",
+      "pair_id": "c16-02-01",
+      "pos": "noun",
+      "rank": 19,
+      "token_diff": 1,
+      "x_id": "c16-02",
+      "x_tokens": 2,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.4330986499786377,
+      "y_tokens": 1
+    },
+    {
+      "aliases": [
+        "computer display",
+        "computer screen",
+        "display",
+        "monitor"
+      ],
+      "ambiguity": "Low; commonly refers to a computer display.",
+      "audit": {
+        "id": "c16-02-y-02",
+        "missing_aliases": [
+          "computer display",
+          "display"
+        ],
+        "reason": "Familiar and clearly defined; a computer monitor displays images from a computer. It is a noun and is distinct from television, not a direct hypernym or hyponym.",
+        "verdict": "pass"
+      },
+      "category": "電子機器",
+      "clarity": "Clear; its display function is familiar.",
+      "concreteness": "Very high; a physical device.",
+      "definition": "A computer monitor is a screen that displays images from a computer.",
+      "dxy": 0.41819244623184204,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Very high; commonly used with computers.",
+      "generation_rank": 2,
+      "id": "c16-02-y-02",
+      "name": "Computer monitor",
+      "pair_id": "c16-02-02",
+      "pos": "noun",
+      "rank": 18,
+      "token_diff": 0,
+      "x_id": "c16-02",
+      "x_tokens": 2,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.43180755376815794,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [
+        "cell phone",
+        "cellphone",
+        "mobile phone",
+        "smart phone"
+      ],
+      "ambiguity": "Low; commonly refers to an internet-connected mobile phone.",
+      "audit": {
+        "id": "c16-02-y-03",
+        "missing_aliases": [
+          "cell phone",
+          "cellphone",
+          "mobile phone"
+        ],
+        "reason": "Familiar and clear. The definition captures a typical smartphone, though not every smartphone has the same capabilities. It is a noun and distinct from television.",
+        "verdict": "pass"
+      },
+      "category": "電子機器",
+      "clarity": "Clear; a familiar handheld communication device.",
+      "concreteness": "Very high; a physical device.",
+      "definition": "A smartphone is a mobile phone that runs apps and connects to the internet.",
+      "dxy": 0.5766513347625732,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Very high; widely used.",
+      "generation_rank": 3,
+      "id": "c16-02-y-03",
+      "name": "Smartphone",
+      "pair_id": "c16-02-03",
+      "pos": "noun",
+      "rank": 12,
+      "token_diff": 0,
+      "x_id": "c16-02",
+      "x_tokens": 2,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.27334866523742674,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [
+        "laptop computer",
+        "notebook",
+        "notebook computer"
+      ],
+      "ambiguity": "Low; commonly refers to a portable computer.",
+      "audit": {
+        "id": "c16-02-y-04",
+        "missing_aliases": [
+          "notebook"
+        ],
+        "reason": "Familiar, clear, and accurate for a typical laptop. It is a noun and is not synonymous with or a direct hypernym or hyponym of television.",
+        "verdict": "pass"
+      },
+      "category": "電子機器",
+      "clarity": "Clear; its portable design is familiar.",
+      "concreteness": "Very high; a physical device.",
+      "definition": "A laptop is a portable computer with a built-in screen and keyboard.",
+      "dxy": 0.5705967545509338,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Very high; widely used.",
+      "generation_rank": 4,
+      "id": "c16-02-y-04",
+      "name": "Laptop",
+      "pair_id": "c16-02-04",
+      "pos": "noun",
+      "rank": 13,
+      "token_diff": 0,
+      "x_id": "c16-02",
+      "x_tokens": 2,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.27940324544906614,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [
+        "tablet computer",
+        "tablet PC"
+      ],
+      "ambiguity": "Medium; the word can also refer to a medicine or a flat slab.",
+      "audit": {
+        "id": "c16-02-y-05",
+        "missing_aliases": [
+          "tablet PC"
+        ],
+        "reason": "The definition is clear and accurate for an electronic tablet; the name has other common meanings, as noted. It is a noun and distinct from television.",
+        "verdict": "pass"
+      },
+      "category": "電子機器",
+      "clarity": "Clear when understood as an electronic device.",
+      "concreteness": "Very high; a physical device.",
+      "definition": "A tablet is a portable computer operated mainly through a touchscreen.",
+      "dxy": 0.5994775295257568,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "High; commonly used for browsing and apps.",
+      "generation_rank": 5,
+      "id": "c16-02-y-05",
+      "name": "Tablet",
+      "pair_id": "c16-02-05",
+      "pos": "noun",
+      "rank": 11,
+      "token_diff": 0,
+      "x_id": "c16-02",
+      "x_tokens": 2,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.25052247047424314,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [
+        "image projector",
+        "video projector"
+      ],
+      "ambiguity": "Low; commonly refers to an image-projecting device.",
+      "audit": {
+        "id": "c16-02-y-06",
+        "missing_aliases": [
+          "video projector"
+        ],
+        "reason": "Familiar and clear. The definition accurately describes a projector, though it applies broadly to image-projecting devices. It is a noun and distinct from television.",
+        "verdict": "pass"
+      },
+      "category": "電子機器",
+      "clarity": "Clear; its image-casting purpose is easy to understand.",
+      "concreteness": "Very high; a physical device.",
+      "definition": "A projector is a device that casts images onto a screen or other surface.",
+      "dxy": 0.5131796002388,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "High; often seen in classrooms and theaters.",
+      "generation_rank": 6,
+      "id": "c16-02-y-06",
+      "name": "Projector",
+      "pair_id": "c16-02-06",
+      "pos": "noun",
+      "rank": 16,
+      "token_diff": 0,
+      "x_id": "c16-02",
+      "x_tokens": 2,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.33682039976119993,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [
+        "digicam",
+        "digital photographic camera"
+      ],
+      "ambiguity": "Low; commonly refers to an electronic camera.",
+      "audit": {
+        "id": "c16-02-y-07",
+        "missing_aliases": [
+          "digicam"
+        ],
+        "reason": "Familiar, clear, and accurate for a digital camera. It is a noun and is not synonymous with or a direct hypernym or hyponym of television.",
+        "verdict": "pass"
+      },
+      "category": "電子機器",
+      "clarity": "Clear; its photography function is familiar.",
+      "concreteness": "Very high; a physical device.",
+      "definition": "A digital camera is a device that records photographs as electronic files.",
+      "dxy": 0.6090364456176758,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Very high; widely known.",
+      "generation_rank": 7,
+      "id": "c16-02-y-07",
+      "name": "Digital camera",
+      "pair_id": "c16-02-07",
+      "pos": "noun",
+      "rank": 10,
+      "token_diff": 0,
+      "x_id": "c16-02",
+      "x_tokens": 2,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.2409635543823242,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [
+        "speaker"
+      ],
+      "ambiguity": "Medium; the word can also refer to a person speaking to a crowd.",
+      "audit": {
+        "id": "c16-02-y-08",
+        "missing_aliases": [],
+        "reason": "The definition accurately describes a loudspeaker. The name can refer to a person, but the device sense is clear. It is a noun and distinct from television.",
+        "verdict": "pass"
+      },
+      "category": "電子機器",
+      "clarity": "Clear when understood as an audio device.",
+      "concreteness": "Very high; a physical device.",
+      "definition": "A loudspeaker is a device that converts electrical signals into audible sound.",
+      "dxy": 0.544487714767456,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Very high; commonly found in homes and public places.",
+      "generation_rank": 8,
+      "id": "c16-02-y-08",
+      "name": "Loudspeaker",
+      "pair_id": "c16-02-08",
+      "pos": "noun",
+      "rank": 15,
+      "token_diff": 1,
+      "x_id": "c16-02",
+      "x_tokens": 2,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.3055122852325439,
+      "y_tokens": 3
+    },
+    {
+      "aliases": [
+        "earbuds",
+        "earphones",
+        "headsets"
+      ],
+      "ambiguity": "Low; commonly refers to personal audio equipment.",
+      "audit": {
+        "id": "c16-02-y-09",
+        "missing_aliases": [
+          "earbuds"
+        ],
+        "reason": "Familiar and clear; the definition describes headphones worn over or in the ears. It is a noun and distinct from television.",
+        "verdict": "pass"
+      },
+      "category": "電子機器",
+      "clarity": "Clear; their personal listening purpose is familiar.",
+      "concreteness": "Very high; a physical item.",
+      "definition": "Headphones are a pair of speakers worn over or in the ears.",
+      "dxy": 0.7206499576568604,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Very high; widely used.",
+      "generation_rank": 9,
+      "id": "c16-02-y-09",
+      "name": "Headphones",
+      "pair_id": "c16-02-09",
+      "pos": "noun",
+      "rank": 6,
+      "token_diff": 0,
+      "x_id": "c16-02",
+      "x_tokens": 2,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.12935004234313963,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [
+        "game console",
+        "gaming console",
+        "gaming system"
+      ],
+      "ambiguity": "Low; commonly refers to a dedicated gaming device.",
+      "audit": {
+        "id": "c16-02-y-10",
+        "missing_aliases": [
+          "gaming system"
+        ],
+        "reason": "Familiar, clear, and accurate for a dedicated video-game device. It is a noun and is not synonymous with or a direct hypernym or hyponym of television.",
+        "verdict": "pass"
+      },
+      "category": "電子機器",
+      "clarity": "Clear; its gaming purpose is familiar.",
+      "concreteness": "Very high; a physical device.",
+      "definition": "A video game console is an electronic device designed to play video games.",
+      "dxy": 0.5038885474205017,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Very high; widely known.",
+      "generation_rank": 10,
+      "id": "c16-02-y-10",
+      "name": "Video game console",
+      "pair_id": "c16-02-10",
+      "pos": "noun",
+      "rank": 17,
+      "token_diff": 1,
+      "x_id": "c16-02",
+      "x_tokens": 2,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.34611145257949827,
+      "y_tokens": 3
+    },
+    {
+      "aliases": [
+        "fridge",
+        "icebox"
+      ],
+      "ambiguity": "Low; commonly refers to a household cooling appliance.",
+      "audit": {
+        "id": "c16-02-y-11",
+        "missing_aliases": [
+          "icebox"
+        ],
+        "reason": "Familiar, clear, and accurate. It is a noun and is distinct from television, not a direct hypernym or hyponym.",
+        "verdict": "pass"
+      },
+      "category": "電子機器",
+      "clarity": "Clear; its food-storage function is familiar.",
+      "concreteness": "Very high; a physical appliance.",
+      "definition": "A refrigerator is an appliance that keeps food cold.",
+      "dxy": 0.605544924736023,
+      "eligible": false,
+      "excluded_reasons": [
+        "token_difference"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "Very high; found in many homes.",
+      "generation_rank": 11,
+      "id": "c16-02-y-11",
+      "name": "Refrigerator",
+      "pair_id": "c16-02-11",
+      "pos": "noun",
+      "rank": null,
+      "token_diff": 2,
+      "x_id": "c16-02",
+      "x_tokens": 2,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.24445507526397703,
+      "y_tokens": 4
+    },
+    {
+      "aliases": [
+        "microwave"
+      ],
+      "ambiguity": "Low; commonly refers to a kitchen appliance.",
+      "audit": {
+        "id": "c16-02-y-12",
+        "missing_aliases": [],
+        "reason": "Familiar, clear, and accurate for a microwave oven. It is a noun and distinct from television.",
+        "verdict": "pass"
+      },
+      "category": "電子機器",
+      "clarity": "Clear; its food-heating function is familiar.",
+      "concreteness": "Very high; a physical appliance.",
+      "definition": "A microwave oven is an appliance that heats food using microwave energy.",
+      "dxy": 0.5675588250160217,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Very high; common in homes and kitchens.",
+      "generation_rank": 12,
+      "id": "c16-02-y-12",
+      "name": "Microwave oven",
+      "pair_id": "c16-02-12",
+      "pos": "noun",
+      "rank": 14,
+      "token_diff": 1,
+      "x_id": "c16-02",
+      "x_tokens": 2,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.28244117498397825,
+      "y_tokens": 3
+    },
+    {
+      "aliases": [
+        "laundry machine",
+        "washer"
+      ],
+      "ambiguity": "Low; commonly refers to a laundry appliance.",
+      "audit": {
+        "id": "c16-02-y-13",
+        "missing_aliases": [
+          "laundry machine"
+        ],
+        "reason": "Familiar and clear. The definition describes a common way washing machines clean clothes. It is a noun and distinct from television.",
+        "verdict": "pass"
+      },
+      "category": "電子機器",
+      "clarity": "Clear; its laundry-cleaning purpose is familiar.",
+      "concreteness": "Very high; a physical appliance.",
+      "definition": "A washing machine is an appliance that cleans clothes with water and detergent.",
+      "dxy": 0.6656494140625,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Very high; common in many homes.",
+      "generation_rank": 13,
+      "id": "c16-02-y-13",
+      "name": "Washing machine",
+      "pair_id": "c16-02-13",
+      "pos": "noun",
+      "rank": 9,
+      "token_diff": 1,
+      "x_id": "c16-02",
+      "x_tokens": 2,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.18435058593749998,
+      "y_tokens": 3
+    },
+    {
+      "aliases": [
+        "reading lamp",
+        "table lamp"
+      ],
+      "ambiguity": "Low; commonly refers to a lamp used on a desk or table.",
+      "audit": {
+        "id": "c16-02-y-14",
+        "missing_aliases": [
+          "reading lamp"
+        ],
+        "reason": "Familiar, clear, and accurate for a desk lamp. It is a noun and is not synonymous with or a direct hypernym or hyponym of television.",
+        "verdict": "pass"
+      },
+      "category": "電子機器",
+      "clarity": "Clear; its lighting purpose is familiar.",
+      "concreteness": "Very high; a physical object.",
+      "definition": "A desk lamp is a small light designed to illuminate a work surface.",
+      "dxy": 0.7526472806930542,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": true,
+      "familiarity": "High; common in homes and offices.",
+      "generation_rank": 14,
+      "id": "c16-02-y-14",
+      "name": "Desk lamp",
+      "pair_id": "c16-02-14",
+      "pos": "noun",
+      "rank": 3,
+      "token_diff": 0,
+      "x_id": "c16-02",
+      "x_tokens": 2,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.09735271930694578,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [
+        "clock"
+      ],
+      "ambiguity": "Low; commonly refers to a clock mounted on a wall.",
+      "audit": {
+        "id": "c16-02-y-15",
+        "missing_aliases": [],
+        "reason": "Familiar, clear, and accurate for a wall clock. It is a noun and distinct from television.",
+        "verdict": "pass"
+      },
+      "category": "電子機器",
+      "clarity": "Clear; its timekeeping function is familiar.",
+      "concreteness": "Very high; a physical object.",
+      "definition": "A wall clock is a timekeeping device designed to hang on a wall.",
+      "dxy": 0.7173064351081848,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Very high; commonly found indoors.",
+      "generation_rank": 15,
+      "id": "c16-02-y-15",
+      "name": "Wall clock",
+      "pair_id": "c16-02-15",
+      "pos": "noun",
+      "rank": 7,
+      "token_diff": 0,
+      "x_id": "c16-02",
+      "x_tokens": 2,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.13269356489181516,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Low; commonly refers to a bound written work.",
+      "audit": {
+        "id": "c16-02-y-16",
+        "missing_aliases": [],
+        "reason": "Familiar and clear for a bound, printed book; the wording describes the physical sense rather than digital books. It is a noun and distinct from television.",
+        "verdict": "pass"
+      },
+      "category": "電子機器",
+      "clarity": "Clear; its form and use are familiar.",
+      "concreteness": "High; usually a physical object.",
+      "definition": "A book is a set of written or printed pages bound together.",
+      "dxy": 0.7215784788131714,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": true,
+      "familiarity": "Very high; widely read and recognized.",
+      "generation_rank": 16,
+      "id": "c16-02-y-16",
+      "name": "Book",
+      "pair_id": "c16-02-16",
+      "pos": "noun",
+      "rank": 5,
+      "token_diff": 1,
+      "x_id": "c16-02",
+      "x_tokens": 2,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.1284215211868286,
+      "y_tokens": 1
+    },
+    {
+      "aliases": [
+        "daily paper",
+        "paper"
+      ],
+      "ambiguity": "Low; commonly refers to a printed news publication.",
+      "audit": {
+        "id": "c16-02-y-17",
+        "missing_aliases": [
+          "paper"
+        ],
+        "reason": "Familiar, clear, and accurate for a printed newspaper. It is a noun and distinct from television.",
+        "verdict": "pass"
+      },
+      "category": "電子機器",
+      "clarity": "Clear; its news-reporting purpose is familiar.",
+      "concreteness": "High; commonly a physical printed item.",
+      "definition": "A newspaper is a regularly published paper that reports news and other information.",
+      "dxy": 0.698759138584137,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Very high; a familiar form of news media.",
+      "generation_rank": 17,
+      "id": "c16-02-y-17",
+      "name": "Newspaper",
+      "pair_id": "c16-02-17",
+      "pos": "noun",
+      "rank": 8,
+      "token_diff": 1,
+      "x_id": "c16-02",
+      "x_tokens": 2,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.15124086141586301,
+      "y_tokens": 3
+    },
+    {
+      "aliases": [
+        "couch",
+        "settee"
+      ],
+      "ambiguity": "Low; commonly refers to a living-room seat.",
+      "audit": {
+        "id": "c16-02-y-18",
+        "missing_aliases": [
+          "settee"
+        ],
+        "reason": "Familiar, clear, and accurate for a sofa. It is a noun and is not synonymous with or a direct hypernym or hyponym of television.",
+        "verdict": "pass"
+      },
+      "category": "電子機器",
+      "clarity": "Clear; its seating function is familiar.",
+      "concreteness": "Very high; a physical piece of furniture.",
+      "definition": "A sofa is a long upholstered seat designed for several people.",
+      "dxy": 0.8123621344566345,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": true,
+      "familiarity": "Very high; common in homes.",
+      "generation_rank": 18,
+      "id": "c16-02-y-18",
+      "name": "Sofa",
+      "pair_id": "c16-02-18",
+      "pos": "noun",
+      "rank": 1,
+      "token_diff": 1,
+      "x_id": "c16-02",
+      "x_tokens": 2,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.037637865543365456,
+      "y_tokens": 3
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Medium; the word also has meanings in computing and other contexts.",
+      "audit": {
+        "id": "c16-02-y-19",
+        "missing_aliases": [],
+        "reason": "The architectural sense is clearly defined; the word has other common meanings, as noted. It is a noun and distinct from television.",
+        "verdict": "pass"
+      },
+      "category": "電子機器",
+      "clarity": "Clear in its architectural sense.",
+      "concreteness": "Very high; a physical feature of a building.",
+      "definition": "A window is an opening in a wall fitted with glass to admit light.",
+      "dxy": 0.7236983776092529,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": true,
+      "familiarity": "Very high; present in most buildings.",
+      "generation_rank": 19,
+      "id": "c16-02-y-19",
+      "name": "Window",
+      "pair_id": "c16-02-19",
+      "pos": "noun",
+      "rank": 4,
+      "token_diff": 1,
+      "x_id": "c16-02",
+      "x_tokens": 2,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.12630162239074705,
+      "y_tokens": 1
+    },
+    {
+      "aliases": [
+        "advertising board",
+        "hoarding"
+      ],
+      "ambiguity": "Low; commonly refers to a large outdoor advertisement display.",
+      "audit": {
+        "id": "c16-02-y-20",
+        "missing_aliases": [
+          "hoarding"
+        ],
+        "reason": "Familiar, clear, and accurate for an outdoor advertising board. It is a noun and distinct from television.",
+        "verdict": "pass"
+      },
+      "category": "電子機器",
+      "clarity": "Clear; its advertising purpose is familiar.",
+      "concreteness": "Very high; a physical structure.",
+      "definition": "A billboard is a large outdoor board used to display advertisements.",
+      "dxy": 0.7583564519882202,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": true,
+      "familiarity": "High; commonly seen beside roads and in cities.",
+      "generation_rank": 20,
+      "id": "c16-02-y-20",
+      "name": "Billboard",
+      "pair_id": "c16-02-20",
+      "pos": "noun",
+      "rank": 2,
+      "token_diff": 0,
+      "x_id": "c16-02",
+      "x_tokens": 2,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.09164354801177976,
+      "y_tokens": 2
+    }
+  ]
+}

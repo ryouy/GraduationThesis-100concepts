@@ -1,0 +1,732 @@
+{
+  "models": {
+    "api": {
+      "model": "gpt-6-luna",
+      "reasoning_effort": "medium",
+      "temperature": null
+    },
+    "embedding": {
+      "id": "sentence-transformers/all-mpnet-base-v2",
+      "revision": "e8c3b32edf5434bc2275fc9bab85f82640a19130"
+    },
+    "models": {
+      "0.5B": {
+        "hidden_size": 896,
+        "id": "Qwen/Qwen2.5-0.5B-Instruct",
+        "layers": 24,
+        "revision": "7ae557604adf67be50417f59c2c2f167def9a775"
+      },
+      "1.5B": {
+        "id": "Qwen/Qwen2.5-1.5B-Instruct",
+        "revision": null
+      },
+      "3B": {
+        "id": "Qwen/Qwen2.5-3B-Instruct",
+        "revision": null
+      },
+      "7B": {
+        "id": "Qwen/Qwen2.5-7B-Instruct",
+        "revision": null
+      }
+    },
+    "primary": "0.5B"
+  },
+  "x": {
+    "aliases": [],
+    "ambiguity": "Low in astronomy; it also has common nonastronomical meanings.",
+    "audit": {
+      "id": "c18-03",
+      "missing_aliases": [],
+      "reason": "A clear, familiar, broadly accurate basic definition. The description simplifies stellar composition, but is suitable for ordinary English. All entries are nouns, and X is null, so no comparison with X applies.",
+      "verdict": "pass"
+    },
+    "category": "天体",
+    "clarity": "Clear in an astronomical context.",
+    "concreteness": "Concrete, though most stars appear as points of light.",
+    "definition": "A star is a large, hot ball of gas that gives off light.",
+    "excluded_reasons": [],
+    "familiarity": "Extremely familiar.",
+    "generation_rank": 3,
+    "id": "c18-03",
+    "name": "Star",
+    "pos": "noun"
+  },
+  "y_candidates": [
+    {
+      "aliases": [
+        "world"
+      ],
+      "ambiguity": "Low in astronomy.",
+      "audit": {
+        "id": "c18-03-y-01",
+        "missing_aliases": [
+          "world"
+        ],
+        "reason": "Planet is an extremely familiar noun, and the definition is clear and broadly accurate for general use. It is not a synonym, alias, or direct hypernym or hyponym of star.",
+        "verdict": "pass"
+      },
+      "category": "天体",
+      "clarity": "Clear in an astronomical context.",
+      "concreteness": "Concrete, though usually seen as a point of light.",
+      "definition": "A planet is a large, nearly spherical body that orbits a star.",
+      "dxy": 0.3935737609863281,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Extremely familiar.",
+      "generation_rank": 1,
+      "id": "c18-03-y-01",
+      "name": "Planet",
+      "pair_id": "c18-03-01",
+      "pos": "noun",
+      "rank": 15,
+      "token_diff": 0,
+      "x_id": "c18-03",
+      "x_tokens": 1,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.45642623901367185,
+      "y_tokens": 1
+    },
+    {
+      "aliases": [
+        "natural satellite"
+      ],
+      "ambiguity": "Moderate because it can also refer to Earth's moon.",
+      "audit": {
+        "id": "c18-03-y-02",
+        "missing_aliases": [
+          "natural satellite"
+        ],
+        "reason": "Moon is an extremely familiar noun, and the definition is clear and broadly accurate for general use. It is not a synonym, alias, or direct hypernym or hyponym of star.",
+        "verdict": "pass"
+      },
+      "category": "天体",
+      "clarity": "Clear in an astronomical context.",
+      "concreteness": "Concrete, though distant moons may be seen only as points of light.",
+      "definition": "A moon is a natural body that orbits a planet.",
+      "dxy": 0.6029122471809387,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": true,
+      "familiarity": "Extremely familiar.",
+      "generation_rank": 2,
+      "id": "c18-03-y-02",
+      "name": "Moon",
+      "pair_id": "c18-03-02",
+      "pos": "noun",
+      "rank": 2,
+      "token_diff": 0,
+      "x_id": "c18-03",
+      "x_tokens": 1,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.24708775281906126,
+      "y_tokens": 1
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Low in astronomy.",
+      "audit": {
+        "id": "c18-03-y-03",
+        "missing_aliases": [],
+        "reason": "Comet is a familiar noun, and the definition is clear and broadly accurate as a basic description. It is not a synonym, alias, or direct hypernym or hyponym of star.",
+        "verdict": "pass"
+      },
+      "category": "天体",
+      "clarity": "Clear in an astronomical context.",
+      "concreteness": "Concrete, though usually observed from far away.",
+      "definition": "A comet is an icy body that orbits a star and can form a glowing tail.",
+      "dxy": 0.43832331895828247,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Very familiar.",
+      "generation_rank": 3,
+      "id": "c18-03-y-03",
+      "name": "Comet",
+      "pair_id": "c18-03-03",
+      "pos": "noun",
+      "rank": 11,
+      "token_diff": 1,
+      "x_id": "c18-03",
+      "x_tokens": 1,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.4116766810417175,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [
+        "minor planet"
+      ],
+      "ambiguity": "Low in astronomy.",
+      "audit": {
+        "id": "c18-03-y-04",
+        "missing_aliases": [
+          "minor planet"
+        ],
+        "reason": "Asteroid is a familiar noun, and the definition is clear and broadly accurate as a basic description. It is not a synonym, alias, or direct hypernym or hyponym of star.",
+        "verdict": "pass"
+      },
+      "category": "天体",
+      "clarity": "Clear in an astronomical context.",
+      "concreteness": "Concrete, though generally too small to see without instruments.",
+      "definition": "An asteroid is a small rocky body that orbits the Sun.",
+      "dxy": 0.5408418774604797,
+      "eligible": false,
+      "excluded_reasons": [
+        "token_difference"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "Very familiar.",
+      "generation_rank": 4,
+      "id": "c18-03-y-04",
+      "name": "Asteroid",
+      "pair_id": "c18-03-04",
+      "pos": "noun",
+      "rank": null,
+      "token_diff": 2,
+      "x_id": "c18-03",
+      "x_tokens": 1,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.30915812253952024,
+      "y_tokens": 3
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Low in astronomy.",
+      "audit": {
+        "id": "c18-03-y-05",
+        "missing_aliases": [],
+        "reason": "Galaxy is a familiar noun, and the definition is clear and broadly accurate; omitting dark matter is a simplification. It is not a synonym, alias, or direct hypernym or hyponym of star.",
+        "verdict": "pass"
+      },
+      "category": "天体",
+      "clarity": "Clear in an astronomical context.",
+      "concreteness": "Concrete but immense and distant.",
+      "definition": "A galaxy is a vast system of stars, gas, and dust held together by gravity.",
+      "dxy": 0.4035751223564148,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Very familiar.",
+      "generation_rank": 5,
+      "id": "c18-03-y-05",
+      "name": "Galaxy",
+      "pair_id": "c18-03-05",
+      "pos": "noun",
+      "rank": 14,
+      "token_diff": 1,
+      "x_id": "c18-03",
+      "x_tokens": 1,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.4464248776435852,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Low in astronomy.",
+      "audit": {
+        "id": "c18-03-y-06",
+        "missing_aliases": [],
+        "reason": "Nebula is a somewhat familiar noun, and the definition is clear and broadly accurate. It is not a synonym, alias, or direct hypernym or hyponym of star.",
+        "verdict": "pass"
+      },
+      "category": "天体",
+      "clarity": "Clear in an astronomical context.",
+      "concreteness": "Concrete but diffuse and distant.",
+      "definition": "A nebula is a large cloud of gas and dust in space.",
+      "dxy": 0.43165767192840576,
+      "eligible": false,
+      "excluded_reasons": [
+        "token_difference"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "Somewhat familiar.",
+      "generation_rank": 6,
+      "id": "c18-03-y-06",
+      "name": "Nebula",
+      "pair_id": "c18-03-06",
+      "pos": "noun",
+      "rank": null,
+      "token_diff": 2,
+      "x_id": "c18-03",
+      "x_tokens": 1,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.4183423280715942,
+      "y_tokens": 3
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Low in astronomy.",
+      "audit": {
+        "id": "c18-03-y-07",
+        "missing_aliases": [],
+        "reason": "Constellation is a familiar noun, and the definition gives its common meaning clearly; it simplifies the formal astronomical meaning. It is not a synonym, alias, or direct hypernym or hyponym of star.",
+        "verdict": "pass"
+      },
+      "category": "天体",
+      "clarity": "Clear in an astronomical context.",
+      "concreteness": "Abstract as a pattern, though its stars are physical objects.",
+      "definition": "A constellation is a recognized pattern of stars seen in the sky.",
+      "dxy": 0.5240975022315979,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Very familiar.",
+      "generation_rank": 7,
+      "id": "c18-03-y-07",
+      "name": "Constellation",
+      "pair_id": "c18-03-07",
+      "pos": "noun",
+      "rank": 8,
+      "token_diff": 1,
+      "x_id": "c18-03",
+      "x_tokens": 1,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.3259024977684021,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Low in astronomy.",
+      "audit": {
+        "id": "c18-03-y-08",
+        "missing_aliases": [],
+        "reason": "Solar system is an extremely familiar noun phrase, and the definition is clear and broadly accurate. It is not a synonym, alias, or direct hypernym or hyponym of star.",
+        "verdict": "pass"
+      },
+      "category": "天体",
+      "clarity": "Clear in an astronomical context.",
+      "concreteness": "Concrete but vast and difficult to perceive as a whole.",
+      "definition": "A solar system is a star and the objects that orbit it.",
+      "dxy": 0.40358662605285645,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Extremely familiar.",
+      "generation_rank": 8,
+      "id": "c18-03-y-08",
+      "name": "Solar system",
+      "pair_id": "c18-03-08",
+      "pos": "noun",
+      "rank": 13,
+      "token_diff": 1,
+      "x_id": "c18-03",
+      "x_tokens": 1,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.44641337394714353,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Low in astronomy.",
+      "audit": {
+        "id": "c18-03-y-09",
+        "missing_aliases": [],
+        "reason": "Black hole is a familiar noun phrase, and the definition is clear and suitable as a basic description, though simplified. It is not a synonym, alias, or direct hypernym or hyponym of star.",
+        "verdict": "pass"
+      },
+      "category": "天体",
+      "clarity": "Clear in an astronomical context.",
+      "concreteness": "Physical but not directly visible.",
+      "definition": "A black hole is an object in space whose gravity is so strong that nothing can escape it.",
+      "dxy": 0.4778331518173218,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Very familiar.",
+      "generation_rank": 9,
+      "id": "c18-03-y-09",
+      "name": "Black hole",
+      "pair_id": "c18-03-09",
+      "pos": "noun",
+      "rank": 10,
+      "token_diff": 1,
+      "x_id": "c18-03",
+      "x_tokens": 1,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.3721668481826782,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [
+        "falling star",
+        "shooting star"
+      ],
+      "ambiguity": "Low in astronomy, though the term is sometimes confused with related objects.",
+      "audit": {
+        "id": "c18-03-y-10",
+        "missing_aliases": [
+          "shooting star",
+          "falling star"
+        ],
+        "reason": "Meteor is a familiar noun, and the definition clearly gives the common meaning; describing the space rock as burning is a simplified account of the process. It is not a synonym, alias, or direct hypernym or hyponym of star.",
+        "verdict": "pass"
+      },
+      "category": "天体",
+      "clarity": "Clear in an astronomical context.",
+      "concreteness": "A visible event caused by physical matter.",
+      "definition": "A meteor is a streak of light made when a space rock burns in a planet's atmosphere.",
+      "dxy": 0.41758251190185547,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Very familiar.",
+      "generation_rank": 10,
+      "id": "c18-03-y-10",
+      "name": "Meteor",
+      "pair_id": "c18-03-10",
+      "pos": "noun",
+      "rank": 12,
+      "token_diff": 0,
+      "x_id": "c18-03",
+      "x_tokens": 1,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.4324174880981445,
+      "y_tokens": 1
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Low in astronomy.",
+      "audit": {
+        "id": "c18-03-y-11",
+        "missing_aliases": [],
+        "reason": "Meteorite is a familiar noun, and the definition is clear and broadly accurate. It is not a synonym, alias, or direct hypernym or hyponym of star.",
+        "verdict": "pass"
+      },
+      "category": "天体",
+      "clarity": "Clear in an astronomical context.",
+      "concreteness": "Concrete and often tangible.",
+      "definition": "A meteorite is a piece of space rock that survives its passage through an atmosphere and reaches the ground.",
+      "dxy": 0.589934229850769,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": true,
+      "familiarity": "Somewhat familiar.",
+      "generation_rank": 11,
+      "id": "c18-03-y-11",
+      "name": "Meteorite",
+      "pair_id": "c18-03-11",
+      "pos": "noun",
+      "rank": 4,
+      "token_diff": 1,
+      "x_id": "c18-03",
+      "x_tokens": 1,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.26006577014923093,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Low.",
+      "audit": {
+        "id": "c18-03-y-12",
+        "missing_aliases": [],
+        "reason": "Telescope is a familiar noun, and the definition is clear and accurate for ordinary optical telescopes, though it does not cover every kind of telescope. It is not a synonym, alias, or direct hypernym or hyponym of star.",
+        "verdict": "pass"
+      },
+      "category": "天体",
+      "clarity": "Clear in an astronomy context.",
+      "concreteness": "Concrete and tangible.",
+      "definition": "A telescope is an instrument that gathers and magnifies light from distant objects.",
+      "dxy": 0.4926331043243408,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Very familiar.",
+      "generation_rank": 12,
+      "id": "c18-03-y-12",
+      "name": "Telescope",
+      "pair_id": "c18-03-12",
+      "pos": "noun",
+      "rank": 9,
+      "token_diff": 1,
+      "x_id": "c18-03",
+      "x_tokens": 1,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.35736689567565916,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [
+        "orbital path"
+      ],
+      "ambiguity": "Moderate because the word has several technical uses.",
+      "audit": {
+        "id": "c18-03-y-13",
+        "missing_aliases": [
+          "orbital path"
+        ],
+        "reason": "Orbit is a familiar noun, and the definition is clear and broadly accurate. It is not a synonym, alias, or direct hypernym or hyponym of star.",
+        "verdict": "pass"
+      },
+      "category": "天体",
+      "clarity": "Clear in an astronomical context.",
+      "concreteness": "Abstract as a path, but tied to physical motion.",
+      "definition": "An orbit is the curved path of an object moving around another object in space.",
+      "dxy": 0.5996794104576111,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": true,
+      "familiarity": "Very familiar.",
+      "generation_rank": 13,
+      "id": "c18-03-y-13",
+      "name": "Orbit",
+      "pair_id": "c18-03-13",
+      "pos": "noun",
+      "rank": 3,
+      "token_diff": 1,
+      "x_id": "c18-03",
+      "x_tokens": 1,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.2503205895423889,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [
+        "cosmos"
+      ],
+      "ambiguity": "Low in science.",
+      "audit": {
+        "id": "c18-03-y-14",
+        "missing_aliases": [
+          "cosmos"
+        ],
+        "reason": "Universe is an extremely familiar noun, and the definition is clear and broadly accurate. It is not a synonym, alias, or direct hypernym or hyponym of star.",
+        "verdict": "pass"
+      },
+      "category": "天体",
+      "clarity": "Clear in a scientific context.",
+      "concreteness": "Enormous and abstract as a whole.",
+      "definition": "The universe is the totality of space, time, matter, and energy.",
+      "dxy": 0.653404951095581,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": true,
+      "familiarity": "Extremely familiar.",
+      "generation_rank": 14,
+      "id": "c18-03-y-14",
+      "name": "Universe",
+      "pair_id": "c18-03-14",
+      "pos": "noun",
+      "rank": 1,
+      "token_diff": 1,
+      "x_id": "c18-03",
+      "x_tokens": 1,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.19659504890441892,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [
+        "outer space"
+      ],
+      "ambiguity": "Moderate because it has many everyday meanings.",
+      "audit": {
+        "id": "c18-03-y-15",
+        "missing_aliases": [
+          "outer space"
+        ],
+        "reason": "Space is an extremely familiar noun with several meanings; the definition clearly specifies the astronomical sense of outer space. It is not a synonym, alias, or direct hypernym or hyponym of star.",
+        "verdict": "pass"
+      },
+      "category": "天体",
+      "clarity": "Clear in an astronomy context.",
+      "concreteness": "Vast and difficult to perceive directly.",
+      "definition": "Space is the vast region beyond Earth's atmosphere where celestial objects are found.",
+      "dxy": 0.5322806239128113,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Extremely familiar.",
+      "generation_rank": 15,
+      "id": "c18-03-y-15",
+      "name": "Space",
+      "pair_id": "c18-03-15",
+      "pos": "noun",
+      "rank": 7,
+      "token_diff": 0,
+      "x_id": "c18-03",
+      "x_tokens": 1,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.3177193760871887,
+      "y_tokens": 1
+    },
+    {
+      "aliases": [
+        "northern lights",
+        "polar lights",
+        "southern lights"
+      ],
+      "ambiguity": "Moderate because Aurora is also a name.",
+      "audit": {
+        "id": "c18-03-y-16",
+        "missing_aliases": [
+          "polar lights",
+          "northern lights",
+          "southern lights"
+        ],
+        "reason": "Aurora is a familiar noun, and the definition is clear and broadly accurate. It is not a synonym, alias, or direct hypernym or hyponym of star.",
+        "verdict": "pass"
+      },
+      "category": "天体",
+      "clarity": "Clear in a science context.",
+      "concreteness": "A visible atmospheric display.",
+      "definition": "An aurora is a colored display of light in the sky caused by charged particles interacting with a planet's atmosphere.",
+      "dxy": 0.6064310073852539,
+      "eligible": false,
+      "excluded_reasons": [
+        "token_difference"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "Familiar to many people.",
+      "generation_rank": 16,
+      "id": "c18-03-y-16",
+      "name": "Aurora",
+      "pair_id": "c18-03-16",
+      "pos": "noun",
+      "rank": null,
+      "token_diff": 2,
+      "x_id": "c18-03",
+      "x_tokens": 1,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.24356899261474607,
+      "y_tokens": 3
+    },
+    {
+      "aliases": [
+        "lightning bolt"
+      ],
+      "ambiguity": "Low.",
+      "audit": {
+        "id": "c18-03-y-17",
+        "missing_aliases": [
+          "lightning bolt"
+        ],
+        "reason": "Lightning is an extremely familiar noun, and the definition is clear and broadly accurate. It is not a synonym, alias, or direct hypernym or hyponym of star.",
+        "verdict": "pass"
+      },
+      "category": "天体",
+      "clarity": "Clear in an everyday or scientific context.",
+      "concreteness": "A vivid, visible natural event.",
+      "definition": "Lightning is a sudden flash of light produced by an electrical discharge in the atmosphere.",
+      "dxy": 0.581716775894165,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": true,
+      "familiarity": "Extremely familiar.",
+      "generation_rank": 17,
+      "id": "c18-03-y-17",
+      "name": "Lightning",
+      "pair_id": "c18-03-17",
+      "pos": "noun",
+      "rank": 5,
+      "token_diff": 1,
+      "x_id": "c18-03",
+      "x_tokens": 1,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.26828322410583494,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Low.",
+      "audit": {
+        "id": "c18-03-y-18",
+        "missing_aliases": [],
+        "reason": "Candle is an extremely familiar noun, but the definition may be too narrow: candles can be made from materials other than wax and come in forms other than sticks. It is not a synonym, alias, or direct hypernym or hyponym of star.",
+        "verdict": "uncertain"
+      },
+      "category": "天体",
+      "clarity": "Clear in everyday English.",
+      "concreteness": "Concrete and tangible.",
+      "definition": "A candle is a stick of wax with a wick that produces light when burned.",
+      "dxy": 0.5438811182975769,
+      "eligible": false,
+      "excluded_reasons": [
+        "concept_audit_uncertain"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "Extremely familiar.",
+      "generation_rank": 18,
+      "id": "c18-03-y-18",
+      "name": "Candle",
+      "pair_id": "c18-03-18",
+      "pos": "noun",
+      "rank": null,
+      "token_diff": 1,
+      "x_id": "c18-03",
+      "x_tokens": 1,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.3061188817024231,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [
+        "lightbulb"
+      ],
+      "ambiguity": "Low.",
+      "audit": {
+        "id": "c18-03-y-19",
+        "missing_aliases": [
+          "lightbulb"
+        ],
+        "reason": "Light bulb is an extremely familiar noun phrase, and the definition is clear and broadly accurate. It is not a synonym, alias, or direct hypernym or hyponym of star.",
+        "verdict": "pass"
+      },
+      "category": "天体",
+      "clarity": "Clear in everyday English.",
+      "concreteness": "Concrete and tangible.",
+      "definition": "A light bulb is an electric device that produces light.",
+      "dxy": 0.5569204092025757,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Extremely familiar.",
+      "generation_rank": 19,
+      "id": "c18-03-y-19",
+      "name": "Light bulb",
+      "pair_id": "c18-03-19",
+      "pos": "noun",
+      "rank": 6,
+      "token_diff": 1,
+      "x_id": "c18-03",
+      "x_tokens": 1,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.2930795907974243,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Moderate because the word has several common meanings.",
+      "audit": {
+        "id": "c18-03-y-20",
+        "missing_aliases": [],
+        "reason": "Fire is an extremely familiar noun, but the definition inaccurately describes it as heat and light: heat is not visible, and fire is the combustion process rather than its heat and light alone. It is not a synonym, alias, or direct hypernym or hyponym of star.",
+        "verdict": "fail"
+      },
+      "category": "天体",
+      "clarity": "Clear in everyday English.",
+      "concreteness": "A visible physical process.",
+      "definition": "Fire is the visible heat and light produced by burning material.",
+      "dxy": 0.5473542809486389,
+      "eligible": false,
+      "excluded_reasons": [
+        "concept_audit_fail"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "Extremely familiar.",
+      "generation_rank": 20,
+      "id": "c18-03-y-20",
+      "name": "Fire",
+      "pair_id": "c18-03-20",
+      "pos": "noun",
+      "rank": null,
+      "token_diff": 0,
+      "x_id": "c18-03",
+      "x_tokens": 1,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.30264571905136106,
+      "y_tokens": 1
+    }
+  ]
+}

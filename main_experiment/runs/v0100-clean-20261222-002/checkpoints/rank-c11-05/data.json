@@ -1,0 +1,737 @@
+{
+  "models": {
+    "api": {
+      "model": "gpt-6-luna",
+      "reasoning_effort": "medium",
+      "temperature": null
+    },
+    "embedding": {
+      "id": "sentence-transformers/all-mpnet-base-v2",
+      "revision": "e8c3b32edf5434bc2275fc9bab85f82640a19130"
+    },
+    "models": {
+      "0.5B": {
+        "hidden_size": 896,
+        "id": "Qwen/Qwen2.5-0.5B-Instruct",
+        "layers": 24,
+        "revision": "7ae557604adf67be50417f59c2c2f167def9a775"
+      },
+      "1.5B": {
+        "id": "Qwen/Qwen2.5-1.5B-Instruct",
+        "revision": null
+      },
+      "3B": {
+        "id": "Qwen/Qwen2.5-3B-Instruct",
+        "revision": null
+      },
+      "7B": {
+        "id": "Qwen/Qwen2.5-7B-Instruct",
+        "revision": null
+      }
+    },
+    "primary": "0.5B"
+  },
+  "x": {
+    "aliases": [],
+    "ambiguity": "Low; it refers to a specific handled cooking vessel.",
+    "audit": {
+      "id": "c11-05",
+      "missing_aliases": [],
+      "reason": "The definition clearly and accurately describes a saucepan; the name is a noun.",
+      "verdict": "pass"
+    },
+    "category": "調理器具",
+    "clarity": "High; its form and typical uses are clear.",
+    "concreteness": "High; a tangible piece of cookware.",
+    "definition": "A saucepan is a deep cooking pan with a long handle, used for heating liquids or cooking food.",
+    "excluded_reasons": [],
+    "familiarity": "High; commonly found in home kitchens.",
+    "generation_rank": 5,
+    "id": "c11-05",
+    "name": "saucepan",
+    "pos": "noun"
+  },
+  "y_candidates": [
+    {
+      "aliases": [
+        "fry pan",
+        "frypan",
+        "skillet"
+      ],
+      "ambiguity": "Low; it refers to a familiar cooking vessel.",
+      "audit": {
+        "id": "c11-05-y-01",
+        "missing_aliases": [
+          "fry pan",
+          "frypan"
+        ],
+        "reason": "The definition accurately describes a frying pan, and the noun is familiar and clear. It is distinct from a saucepan, with no direct hypernym or hyponym relation.",
+        "verdict": "pass"
+      },
+      "category": "調理器具",
+      "clarity": "High; its shape and use are clear.",
+      "concreteness": "High; a tangible kitchen item.",
+      "definition": "A frying pan is a shallow cooking vessel with a long handle, used for frying food.",
+      "dxy": 0.23925793170928955,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "High; common in home kitchens.",
+      "generation_rank": 1,
+      "id": "c11-05-y-01",
+      "name": "frying pan",
+      "pair_id": "c11-05-01",
+      "pos": "noun",
+      "rank": 17,
+      "token_diff": 0,
+      "x_id": "c11-05",
+      "x_tokens": 3,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.6107420682907104,
+      "y_tokens": 3
+    },
+    {
+      "aliases": [
+        "stock pot"
+      ],
+      "ambiguity": "Low; it refers to a specific kind of pot.",
+      "audit": {
+        "id": "c11-05-y-02",
+        "missing_aliases": [
+          "stock pot"
+        ],
+        "reason": "The definition accurately describes a stockpot, and the noun is familiar and clear. It is distinct from a saucepan, with no direct hypernym or hyponym relation.",
+        "verdict": "pass"
+      },
+      "category": "調理器具",
+      "clarity": "High; its size and typical uses are clear.",
+      "concreteness": "High; a tangible cooking vessel.",
+      "definition": "A stockpot is a large, deep pot used for making stock, soup, or other foods.",
+      "dxy": 0.35869717597961426,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "High; commonly used in kitchens.",
+      "generation_rank": 2,
+      "id": "c11-05-y-02",
+      "name": "stockpot",
+      "pair_id": "c11-05-02",
+      "pos": "noun",
+      "rank": 16,
+      "token_diff": 1,
+      "x_id": "c11-05",
+      "x_tokens": 3,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.4913028240203857,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [
+        "French oven"
+      ],
+      "ambiguity": "Low; it refers to a familiar cooking pot.",
+      "audit": {
+        "id": "c11-05-y-03",
+        "missing_aliases": [],
+        "reason": "The definition accurately describes a Dutch oven, and the noun is familiar and clear. It is distinct from a saucepan, with no direct hypernym or hyponym relation.",
+        "verdict": "pass"
+      },
+      "category": "調理器具",
+      "clarity": "High; its form and uses are clear.",
+      "concreteness": "High; a tangible cooking vessel.",
+      "definition": "A Dutch oven is a heavy pot with a lid used for slow cooking or baking.",
+      "dxy": 0.42641234397888184,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "High; widely known as cookware.",
+      "generation_rank": 3,
+      "id": "c11-05-y-03",
+      "name": "Dutch oven",
+      "pair_id": "c11-05-03",
+      "pos": "noun",
+      "rank": 13,
+      "token_diff": 0,
+      "x_id": "c11-05",
+      "x_tokens": 3,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.42358765602111814,
+      "y_tokens": 3
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Low; it refers to a specific cooking vessel.",
+      "audit": {
+        "id": "c11-05-y-04",
+        "missing_aliases": [],
+        "reason": "The definition accurately describes a wok, and the noun is familiar and clear. It is distinct from a saucepan, with no direct hypernym or hyponym relation.",
+        "verdict": "pass"
+      },
+      "category": "調理器具",
+      "clarity": "High; its shape and typical use are clear.",
+      "concreteness": "High; a tangible kitchen item.",
+      "definition": "A wok is a deep, rounded cooking pan used especially for stir-frying.",
+      "dxy": 0.3848136067390442,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "High; common in many kitchens.",
+      "generation_rank": 4,
+      "id": "c11-05-y-04",
+      "name": "wok",
+      "pair_id": "c11-05-04",
+      "pos": "noun",
+      "rank": 15,
+      "token_diff": 1,
+      "x_id": "c11-05",
+      "x_tokens": 3,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.4651863932609558,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [
+        "tea kettle",
+        "teakettle"
+      ],
+      "ambiguity": "Low; it refers to a familiar household vessel.",
+      "audit": {
+        "id": "c11-05-y-05",
+        "missing_aliases": [
+          "tea kettle",
+          "teakettle"
+        ],
+        "reason": "The definition accurately describes a kettle, and the noun is familiar and clear. It is distinct from a saucepan, with no direct hypernym or hyponym relation.",
+        "verdict": "pass"
+      },
+      "category": "調理器具",
+      "clarity": "High; its primary use is clear.",
+      "concreteness": "High; a tangible household item.",
+      "definition": "A kettle is a vessel used for heating or boiling water.",
+      "dxy": 0.5108538269996643,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "High; commonly found in homes.",
+      "generation_rank": 5,
+      "id": "c11-05-y-05",
+      "name": "kettle",
+      "pair_id": "c11-05-05",
+      "pos": "noun",
+      "rank": 8,
+      "token_diff": 1,
+      "x_id": "c11-05",
+      "x_tokens": 3,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.33914617300033567,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [
+        "baking dish",
+        "casserole"
+      ],
+      "ambiguity": "Low; it refers to a specific cooking dish.",
+      "audit": {
+        "id": "c11-05-y-06",
+        "missing_aliases": [
+          "baking dish"
+        ],
+        "reason": "The definition accurately describes a casserole dish, and the noun is familiar and clear. It is distinct from a saucepan, with no direct hypernym or hyponym relation.",
+        "verdict": "pass"
+      },
+      "category": "調理器具",
+      "clarity": "High; its form and uses are clear.",
+      "concreteness": "High; a tangible kitchen item.",
+      "definition": "A casserole dish is a deep ovenproof dish used for baking and serving food.",
+      "dxy": 0.42791545391082764,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "High; commonly used for home cooking.",
+      "generation_rank": 6,
+      "id": "c11-05-y-06",
+      "name": "casserole dish",
+      "pair_id": "c11-05-06",
+      "pos": "noun",
+      "rank": 12,
+      "token_diff": 1,
+      "x_id": "c11-05",
+      "x_tokens": 3,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.42208454608917234,
+      "y_tokens": 4
+    },
+    {
+      "aliases": [
+        "baking tray",
+        "cookie sheet",
+        "sheet pan"
+      ],
+      "ambiguity": "Low; it refers to a familiar baking utensil.",
+      "audit": {
+        "id": "c11-05-y-07",
+        "missing_aliases": [
+          "cookie sheet"
+        ],
+        "reason": "The definition accurately describes a baking sheet, and the noun is familiar and clear. It is distinct from a saucepan, with no direct hypernym or hyponym relation.",
+        "verdict": "pass"
+      },
+      "category": "調理器具",
+      "clarity": "High; its shape and use are clear.",
+      "concreteness": "High; a tangible kitchen item.",
+      "definition": "A baking sheet is a flat metal pan used for baking food in an oven.",
+      "dxy": 0.5119757652282715,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "High; common in home kitchens.",
+      "generation_rank": 7,
+      "id": "c11-05-y-07",
+      "name": "baking sheet",
+      "pair_id": "c11-05-07",
+      "pos": "noun",
+      "rank": 7,
+      "token_diff": 0,
+      "x_id": "c11-05",
+      "x_tokens": 3,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.3380242347717285,
+      "y_tokens": 3
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Low; it refers to a specific kitchen utensil.",
+      "audit": {
+        "id": "c11-05-y-08",
+        "missing_aliases": [],
+        "reason": "The definition accurately describes a colander, and the noun is familiar and clear. It is distinct from a saucepan, with no direct hypernym or hyponym relation.",
+        "verdict": "pass"
+      },
+      "category": "調理器具",
+      "clarity": "High; its construction and purpose are clear.",
+      "concreteness": "High; a tangible kitchen item.",
+      "definition": "A colander is a bowl-shaped kitchen utensil with holes for draining liquid from food.",
+      "dxy": 0.4363926649093628,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "High; commonly used to drain food.",
+      "generation_rank": 8,
+      "id": "c11-05-y-08",
+      "name": "colander",
+      "pair_id": "c11-05-08",
+      "pos": "noun",
+      "rank": 10,
+      "token_diff": 1,
+      "x_id": "c11-05",
+      "x_tokens": 3,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.4136073350906372,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [
+        "soup ladle"
+      ],
+      "ambiguity": "Low; it refers to a familiar serving utensil.",
+      "audit": {
+        "id": "c11-05-y-09",
+        "missing_aliases": [
+          "soup ladle"
+        ],
+        "reason": "The definition accurately describes a ladle, and the noun is familiar and clear. It is distinct from a saucepan, with no direct hypernym or hyponym relation.",
+        "verdict": "pass"
+      },
+      "category": "調理器具",
+      "clarity": "High; its form and use are clear.",
+      "concreteness": "High; a tangible kitchen tool.",
+      "definition": "A ladle is a large spoon with a deep bowl used for serving liquids.",
+      "dxy": 0.5265971422195435,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "High; common in home kitchens.",
+      "generation_rank": 9,
+      "id": "c11-05-y-09",
+      "name": "ladle",
+      "pair_id": "c11-05-09",
+      "pos": "noun",
+      "rank": 6,
+      "token_diff": 1,
+      "x_id": "c11-05",
+      "x_tokens": 3,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.3234028577804565,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [
+        "flipper",
+        "turner"
+      ],
+      "ambiguity": "Medium; the word can refer to several utensil shapes.",
+      "audit": {
+        "id": "c11-05-y-10",
+        "missing_aliases": [
+          "turner",
+          "flipper"
+        ],
+        "reason": "The definition gives a clear, broadly accurate description of a spatula. The noun has multiple utensil senses, but the definition narrows its cooking use; it is distinct from a saucepan.",
+        "verdict": "pass"
+      },
+      "category": "調理器具",
+      "clarity": "High; its general function is clear.",
+      "concreteness": "High; a tangible kitchen tool.",
+      "definition": "A spatula is a flat kitchen utensil used for lifting, turning, or spreading food.",
+      "dxy": 0.45221251249313354,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "High; widely used in cooking.",
+      "generation_rank": 10,
+      "id": "c11-05-y-10",
+      "name": "spatula",
+      "pair_id": "c11-05-10",
+      "pos": "noun",
+      "rank": 9,
+      "token_diff": 0,
+      "x_id": "c11-05",
+      "x_tokens": 3,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.39778748750686643,
+      "y_tokens": 3
+    },
+    {
+      "aliases": [
+        "chopping board"
+      ],
+      "ambiguity": "Low; it refers to a familiar food-preparation surface.",
+      "audit": {
+        "id": "c11-05-y-11",
+        "missing_aliases": [],
+        "reason": "The definition accurately describes a cutting board, and the noun is familiar and clear. It is distinct from a saucepan, with no direct hypernym or hyponym relation.",
+        "verdict": "pass"
+      },
+      "category": "調理器具",
+      "clarity": "High; its purpose is clear.",
+      "concreteness": "High; a tangible kitchen item.",
+      "definition": "A cutting board is a flat surface used for cutting or preparing food.",
+      "dxy": 0.6679776906967163,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": true,
+      "familiarity": "High; common in home kitchens.",
+      "generation_rank": 11,
+      "id": "c11-05-y-11",
+      "name": "cutting board",
+      "pair_id": "c11-05-11",
+      "pos": "noun",
+      "rank": 1,
+      "token_diff": 0,
+      "x_id": "c11-05",
+      "x_tokens": 3,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.18202230930328367,
+      "y_tokens": 3
+    },
+    {
+      "aliases": [
+        "cooker",
+        "range"
+      ],
+      "ambiguity": "Medium; it can refer to different kinds of cooking appliance.",
+      "audit": {
+        "id": "c11-05-y-12",
+        "missing_aliases": [
+          "range"
+        ],
+        "reason": "The definition accurately describes a stove in its cooking-appliance sense. The noun can refer to different appliance types, but the definition is clear and it is distinct from a saucepan.",
+        "verdict": "pass"
+      },
+      "category": "調理器具",
+      "clarity": "High; its general function is clear.",
+      "concreteness": "High; a tangible household appliance.",
+      "definition": "A stove is an appliance that provides heat for cooking food.",
+      "dxy": 0.4062286615371704,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "High; found in most kitchens.",
+      "generation_rank": 12,
+      "id": "c11-05-y-12",
+      "name": "stove",
+      "pair_id": "c11-05-12",
+      "pos": "noun",
+      "rank": 14,
+      "token_diff": 1,
+      "x_id": "c11-05",
+      "x_tokens": 3,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.44377133846282957,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Low; it refers to a familiar cooking appliance.",
+      "audit": {
+        "id": "c11-05-y-13",
+        "missing_aliases": [],
+        "reason": "The definition accurately describes an oven, and the noun is familiar and clear. It is distinct from a saucepan, with no direct hypernym or hyponym relation.",
+        "verdict": "pass"
+      },
+      "category": "調理器具",
+      "clarity": "High; its function is clear.",
+      "concreteness": "High; a tangible household appliance.",
+      "definition": "An oven is an enclosed appliance used for cooking or heating food.",
+      "dxy": 0.47320497035980225,
+      "eligible": false,
+      "excluded_reasons": [
+        "token_difference"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "High; common in home kitchens.",
+      "generation_rank": 13,
+      "id": "c11-05-y-13",
+      "name": "oven",
+      "pair_id": "c11-05-13",
+      "pos": "noun",
+      "rank": null,
+      "token_diff": 2,
+      "x_id": "c11-05",
+      "x_tokens": 3,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.37679502964019773,
+      "y_tokens": 1
+    },
+    {
+      "aliases": [
+        "tea pot"
+      ],
+      "ambiguity": "Low; it refers to a specific serving vessel.",
+      "audit": {
+        "id": "c11-05-y-14",
+        "missing_aliases": [
+          "tea pot"
+        ],
+        "reason": "The definition accurately describes a teapot, and the noun is familiar and clear. It is distinct from a saucepan, with no direct hypernym or hyponym relation.",
+        "verdict": "pass"
+      },
+      "category": "調理器具",
+      "clarity": "High; its form and purpose are clear.",
+      "concreteness": "High; a tangible household item.",
+      "definition": "A teapot is a vessel with a spout used for brewing and serving tea.",
+      "dxy": 0.43149495124816895,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "High; widely recognized.",
+      "generation_rank": 14,
+      "id": "c11-05-y-14",
+      "name": "teapot",
+      "pair_id": "c11-05-14",
+      "pos": "noun",
+      "rank": 11,
+      "token_diff": 1,
+      "x_id": "c11-05",
+      "x_tokens": 3,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.41850504875183103,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Low; it refers to a familiar drinking vessel.",
+      "audit": {
+        "id": "c11-05-y-15",
+        "missing_aliases": [],
+        "reason": "The definition accurately describes a mug in its common use, and the noun is familiar and clear. It is distinct from a saucepan, with no direct hypernym or hyponym relation.",
+        "verdict": "pass"
+      },
+      "category": "調理器具",
+      "clarity": "High; its form and use are clear.",
+      "concreteness": "High; a tangible household item.",
+      "definition": "A mug is a sturdy cup with a handle used for drinking hot beverages.",
+      "dxy": 0.5571798086166382,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": true,
+      "familiarity": "High; common in homes and workplaces.",
+      "generation_rank": 15,
+      "id": "c11-05-y-15",
+      "name": "mug",
+      "pair_id": "c11-05-15",
+      "pos": "noun",
+      "rank": 4,
+      "token_diff": 1,
+      "x_id": "c11-05",
+      "x_tokens": 3,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.2928201913833618,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Low; it refers to a familiar type of food.",
+      "audit": {
+        "id": "c11-05-y-16",
+        "missing_aliases": [],
+        "reason": "The definition gives a familiar, generally accurate description of soup; some soups are not made by cooking their ingredients, but this is not a material ambiguity for the concept. It is distinct from a saucepan.",
+        "verdict": "pass"
+      },
+      "category": "調理器具",
+      "clarity": "High; its basic nature is clear.",
+      "concreteness": "High; a tangible prepared food.",
+      "definition": "Soup is a liquid food made by cooking ingredients in a broth or other liquid.",
+      "dxy": 0.57486891746521,
+      "eligible": false,
+      "excluded_reasons": [
+        "token_difference"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "High; commonly eaten around the world.",
+      "generation_rank": 16,
+      "id": "c11-05-y-16",
+      "name": "soup",
+      "pair_id": "c11-05-16",
+      "pos": "noun",
+      "rank": null,
+      "token_diff": 2,
+      "x_id": "c11-05",
+      "x_tokens": 3,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.27513108253479,
+      "y_tokens": 1
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Low; it refers to a familiar kind of dish.",
+      "audit": {
+        "id": "c11-05-y-17",
+        "missing_aliases": [],
+        "reason": "The definition accurately describes stew as a slowly cooked dish, and the noun is familiar and clear. It is distinct from a saucepan, with no direct hypernym or hyponym relation.",
+        "verdict": "pass"
+      },
+      "category": "調理器具",
+      "clarity": "High; its ingredients and preparation are clear.",
+      "concreteness": "High; a tangible prepared food.",
+      "definition": "A stew is a dish of meat or vegetables cooked slowly in liquid.",
+      "dxy": 0.5494513511657715,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": true,
+      "familiarity": "High; commonly prepared at home.",
+      "generation_rank": 17,
+      "id": "c11-05-y-17",
+      "name": "stew",
+      "pair_id": "c11-05-17",
+      "pos": "noun",
+      "rank": 5,
+      "token_diff": 1,
+      "x_id": "c11-05",
+      "x_tokens": 3,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.3005486488342285,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Low; it refers to a widely eaten grain.",
+      "audit": {
+        "id": "c11-05-y-18",
+        "missing_aliases": [],
+        "reason": "The definition accurately describes rice as a commonly eaten grain, and the noun is familiar and clear. It is distinct from a saucepan, with no direct hypernym or hyponym relation.",
+        "verdict": "pass"
+      },
+      "category": "調理器具",
+      "clarity": "High; its identity and use are clear.",
+      "concreteness": "High; a tangible food ingredient.",
+      "definition": "Rice is a grain that is commonly cooked and eaten as food.",
+      "dxy": 0.6359657645225525,
+      "eligible": false,
+      "excluded_reasons": [
+        "token_difference"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "High; eaten around the world.",
+      "generation_rank": 18,
+      "id": "c11-05-y-18",
+      "name": "rice",
+      "pair_id": "c11-05-18",
+      "pos": "noun",
+      "rank": null,
+      "token_diff": 2,
+      "x_id": "c11-05",
+      "x_tokens": 3,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.2140342354774475,
+      "y_tokens": 1
+    },
+    {
+      "aliases": [
+        "sink"
+      ],
+      "ambiguity": "Low; it refers to a specific household fixture.",
+      "audit": {
+        "id": "c11-05-y-19",
+        "missing_aliases": [
+          "sink"
+        ],
+        "reason": "The definition accurately describes a kitchen sink, and the noun is familiar and clear. It is distinct from a saucepan, with no direct hypernym or hyponym relation.",
+        "verdict": "pass"
+      },
+      "category": "調理器具",
+      "clarity": "High; its location and purpose are clear.",
+      "concreteness": "High; a tangible kitchen fixture.",
+      "definition": "A kitchen sink is a basin used for washing dishes and preparing food.",
+      "dxy": 0.5738330483436584,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": true,
+      "familiarity": "High; found in most homes.",
+      "generation_rank": 19,
+      "id": "c11-05-y-19",
+      "name": "kitchen sink",
+      "pair_id": "c11-05-19",
+      "pos": "noun",
+      "rank": 3,
+      "token_diff": 0,
+      "x_id": "c11-05",
+      "x_tokens": 3,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.27616695165634153,
+      "y_tokens": 3
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Medium; different types measure temperature in different settings.",
+      "audit": {
+        "id": "c11-05-y-20",
+        "missing_aliases": [],
+        "reason": "The definition accurately describes a thermometer, and the noun is familiar and clear despite applying to instruments used in different settings. It is distinct from a saucepan, with no direct hypernym or hyponym relation.",
+        "verdict": "pass"
+      },
+      "category": "調理器具",
+      "clarity": "High; its basic function is clear.",
+      "concreteness": "High; a tangible measuring instrument.",
+      "definition": "A thermometer is an instrument used to measure temperature.",
+      "dxy": 0.6376836895942688,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": true,
+      "familiarity": "High; commonly used at home and elsewhere.",
+      "generation_rank": 20,
+      "id": "c11-05-y-20",
+      "name": "thermometer",
+      "pair_id": "c11-05-20",
+      "pos": "noun",
+      "rank": 2,
+      "token_diff": 0,
+      "x_id": "c11-05",
+      "x_tokens": 3,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.21231631040573118,
+      "y_tokens": 3
+    }
+  ]
+}

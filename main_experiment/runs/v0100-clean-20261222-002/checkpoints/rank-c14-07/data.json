@@ -1,0 +1,745 @@
+{
+  "models": {
+    "api": {
+      "model": "gpt-6-luna",
+      "reasoning_effort": "medium",
+      "temperature": null
+    },
+    "embedding": {
+      "id": "sentence-transformers/all-mpnet-base-v2",
+      "revision": "e8c3b32edf5434bc2275fc9bab85f82640a19130"
+    },
+    "models": {
+      "0.5B": {
+        "hidden_size": 896,
+        "id": "Qwen/Qwen2.5-0.5B-Instruct",
+        "layers": 24,
+        "revision": "7ae557604adf67be50417f59c2c2f167def9a775"
+      },
+      "1.5B": {
+        "id": "Qwen/Qwen2.5-1.5B-Instruct",
+        "revision": null
+      },
+      "3B": {
+        "id": "Qwen/Qwen2.5-3B-Instruct",
+        "revision": null
+      },
+      "7B": {
+        "id": "Qwen/Qwen2.5-7B-Instruct",
+        "revision": null
+      }
+    },
+    "primary": "0.5B"
+  },
+  "x": {
+    "aliases": [
+      "electric drill",
+      "power drill"
+    ],
+    "ambiguity": "Medium: it can also refer to a practice exercise.",
+    "audit": {
+      "id": "c14-07",
+      "missing_aliases": [
+        "electric drill"
+      ],
+      "reason": "The definition is too restrictive: drills commonly make holes in materials such as wood, not just hard materials. “Power drill” is a narrower type, rather than an exact alternate name for every drill.",
+      "verdict": "fail"
+    },
+    "category": "工具",
+    "clarity": "Clear: its main function is easy to understand.",
+    "concreteness": "High: a physical object.",
+    "definition": "A drill is a tool used for making holes in hard materials.",
+    "excluded_reasons": [
+      "concept_audit_fail"
+    ],
+    "familiarity": "High: widely recognized as a household and work tool.",
+    "generation_rank": 7,
+    "id": "c14-07",
+    "name": "drill",
+    "pos": "noun"
+  },
+  "y_candidates": [
+    {
+      "aliases": [
+        "screw driver"
+      ],
+      "ambiguity": "Low: it usually refers to a tool.",
+      "audit": {
+        "id": "c14-07-y-01",
+        "missing_aliases": [
+          "screw driver"
+        ],
+        "reason": "A familiar, clearly defined hand tool. The definition is accurate, and it is a noun with no synonym, alias, or direct hypernym/hyponym relation to X.",
+        "verdict": "pass"
+      },
+      "category": "工具",
+      "clarity": "Clear: its main function is easy to understand.",
+      "concreteness": "High: a physical object.",
+      "definition": "A screwdriver is a hand tool used to turn screws.",
+      "dxy": 0.4305770993232727,
+      "eligible": false,
+      "excluded_reasons": [
+        "X_ineligible"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "High: widely used at home and work.",
+      "generation_rank": 1,
+      "id": "c14-07-y-01",
+      "name": "screwdriver",
+      "pair_id": "c14-07-01",
+      "pos": "noun",
+      "rank": null,
+      "token_diff": 1,
+      "x_id": "c14-07",
+      "x_tokens": 2,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.4194229006767273,
+      "y_tokens": 3
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Low: it usually refers to a striking tool.",
+      "audit": {
+        "id": "c14-07-y-02",
+        "missing_aliases": [],
+        "reason": "A familiar tool, clearly and accurately defined. It is a noun and is not synonymous with, or a direct hypernym or hyponym of, X.",
+        "verdict": "pass"
+      },
+      "category": "工具",
+      "clarity": "Clear: its basic use is easy to understand.",
+      "concreteness": "High: a physical object.",
+      "definition": "A hammer is a tool with a weighted head used for striking objects.",
+      "dxy": 0.5073729753494263,
+      "eligible": false,
+      "excluded_reasons": [
+        "X_ineligible"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "High: widely recognized as a common tool.",
+      "generation_rank": 2,
+      "id": "c14-07-y-02",
+      "name": "hammer",
+      "pair_id": "c14-07-02",
+      "pos": "noun",
+      "rank": null,
+      "token_diff": 1,
+      "x_id": "c14-07",
+      "x_tokens": 2,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.3426270246505737,
+      "y_tokens": 1
+    },
+    {
+      "aliases": [
+        "spanner"
+      ],
+      "ambiguity": "Low: it usually refers to a tool.",
+      "audit": {
+        "id": "c14-07-y-03",
+        "missing_aliases": [
+          "spanner"
+        ],
+        "reason": "A familiar tool, clearly and accurately defined. It is a noun and is not synonymous with, or a direct hypernym or hyponym of, X.",
+        "verdict": "pass"
+      },
+      "category": "工具",
+      "clarity": "Clear: its main function is easy to understand.",
+      "concreteness": "High: a physical object.",
+      "definition": "A wrench is a tool used to grip and turn nuts or bolts.",
+      "dxy": 0.5343616008758545,
+      "eligible": false,
+      "excluded_reasons": [
+        "X_ineligible"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "High: commonly used for repairs.",
+      "generation_rank": 3,
+      "id": "c14-07-y-03",
+      "name": "wrench",
+      "pair_id": "c14-07-03",
+      "pos": "noun",
+      "rank": null,
+      "token_diff": 0,
+      "x_id": "c14-07",
+      "x_tokens": 2,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.3156383991241455,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Medium: it can also refer to the past tense of “see.”",
+      "audit": {
+        "id": "c14-07-y-04",
+        "missing_aliases": [],
+        "reason": "The tool meaning is clear and accurately defined; the stated ambiguity is reasonable. It is a noun and has no direct synonym or hypernym/hyponym relation to X.",
+        "verdict": "pass"
+      },
+      "category": "工具",
+      "clarity": "Clear: its tool meaning is easy to understand.",
+      "concreteness": "High: a physical object.",
+      "definition": "A saw is a tool with a toothed edge used for cutting materials.",
+      "dxy": 0.48712998628616333,
+      "eligible": false,
+      "excluded_reasons": [
+        "X_ineligible"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "High: widely recognized as a cutting tool.",
+      "generation_rank": 4,
+      "id": "c14-07-y-04",
+      "name": "saw",
+      "pair_id": "c14-07-04",
+      "pos": "noun",
+      "rank": null,
+      "token_diff": 0,
+      "x_id": "c14-07",
+      "x_tokens": 2,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.36287001371383665,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Low: it usually refers to a cutting tool.",
+      "audit": {
+        "id": "c14-07-y-05",
+        "missing_aliases": [],
+        "reason": "A clear, accurate definition of a familiar tool. It is a noun and has no direct synonym or hypernym/hyponym relation to X.",
+        "verdict": "pass"
+      },
+      "category": "工具",
+      "clarity": "Clear: its basic purpose is easy to understand.",
+      "concreteness": "High: a physical object.",
+      "definition": "A chisel is a tool with a sharp edge used to cut or shape hard materials.",
+      "dxy": 0.5022289752960205,
+      "eligible": false,
+      "excluded_reasons": [
+        "X_ineligible"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "Medium: familiar to people who do woodworking or masonry.",
+      "generation_rank": 5,
+      "id": "c14-07-y-05",
+      "name": "chisel",
+      "pair_id": "c14-07-05",
+      "pos": "noun",
+      "rank": null,
+      "token_diff": 0,
+      "x_id": "c14-07",
+      "x_tokens": 2,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.34777102470397947,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Low: it usually refers to a hand tool.",
+      "audit": {
+        "id": "c14-07-y-06",
+        "missing_aliases": [],
+        "reason": "A familiar hand tool, clearly and accurately defined. It is a noun and is not synonymous with, or a direct hypernym or hyponym of, X.",
+        "verdict": "pass"
+      },
+      "category": "工具",
+      "clarity": "Clear: its main uses are easy to understand.",
+      "concreteness": "High: a physical object.",
+      "definition": "Pliers are a hand tool used to grip, bend, or cut objects.",
+      "dxy": 0.6299814581871033,
+      "eligible": false,
+      "excluded_reasons": [
+        "X_ineligible"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "High: commonly found in tool kits.",
+      "generation_rank": 6,
+      "id": "c14-07-y-06",
+      "name": "pliers",
+      "pair_id": "c14-07-06",
+      "pos": "noun",
+      "rank": null,
+      "token_diff": 1,
+      "x_id": "c14-07",
+      "x_tokens": 2,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.2200185418128967,
+      "y_tokens": 1
+    },
+    {
+      "aliases": [
+        "tape measure"
+      ],
+      "ambiguity": "Low: it usually refers to a measuring instrument.",
+      "audit": {
+        "id": "c14-07-y-07",
+        "missing_aliases": [],
+        "reason": "The definition is clear and accurate, and the supplied alias is an established alternate name. It is a noun and has no direct synonym or hypernym/hyponym relation to X.",
+        "verdict": "pass"
+      },
+      "category": "工具",
+      "clarity": "Clear: its purpose is easy to understand.",
+      "concreteness": "High: a physical object.",
+      "definition": "A measuring tape is a flexible strip marked with units for measuring length.",
+      "dxy": 0.7522560954093933,
+      "eligible": false,
+      "excluded_reasons": [
+        "X_ineligible"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "High: commonly used at home and on job sites.",
+      "generation_rank": 7,
+      "id": "c14-07-y-07",
+      "name": "measuring tape",
+      "pair_id": "c14-07-07",
+      "pos": "noun",
+      "rank": null,
+      "token_diff": 1,
+      "x_id": "c14-07",
+      "x_tokens": 2,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.09774390459060667,
+      "y_tokens": 3
+    },
+    {
+      "aliases": [
+        "bubble level",
+        "level"
+      ],
+      "ambiguity": "Medium: “level” has several other common meanings.",
+      "audit": {
+        "id": "c14-07-y-08",
+        "missing_aliases": [],
+        "reason": "A familiar measuring instrument, clearly and accurately defined. The supplied aliases are appropriate; it is a noun with no direct synonym or hypernym/hyponym relation to X.",
+        "verdict": "pass"
+      },
+      "category": "工具",
+      "clarity": "Clear: its measuring purpose is easy to understand.",
+      "concreteness": "High: a physical object.",
+      "definition": "A spirit level is an instrument used to check whether a surface is horizontal or vertical.",
+      "dxy": 0.8742392063140869,
+      "eligible": false,
+      "excluded_reasons": [
+        "X_ineligible"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "High: commonly used in building and home projects.",
+      "generation_rank": 8,
+      "id": "c14-07-y-08",
+      "name": "spirit level",
+      "pair_id": "c14-07-08",
+      "pos": "noun",
+      "rank": null,
+      "token_diff": 0,
+      "x_id": "c14-07",
+      "x_tokens": 2,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.024239206314086936,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Low: it usually refers to a holding device.",
+      "audit": {
+        "id": "c14-07-y-09",
+        "missing_aliases": [],
+        "reason": "The definition is clear and accurate, and the stated ambiguity is reasonable. It is a noun and has no direct synonym or hypernym/hyponym relation to X.",
+        "verdict": "pass"
+      },
+      "category": "工具",
+      "clarity": "Clear: its function is easy to understand.",
+      "concreteness": "High: a physical object.",
+      "definition": "A clamp is a device used to hold objects firmly in place.",
+      "dxy": 0.728281557559967,
+      "eligible": false,
+      "excluded_reasons": [
+        "X_ineligible"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "Medium: common in workshops and repair work.",
+      "generation_rank": 9,
+      "id": "c14-07-y-09",
+      "name": "clamp",
+      "pair_id": "c14-07-09",
+      "pos": "noun",
+      "rank": null,
+      "token_diff": 1,
+      "x_id": "c14-07",
+      "x_tokens": 2,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.12171844244003294,
+      "y_tokens": 1
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Low: it usually refers to a surface-finishing tool.",
+      "audit": {
+        "id": "c14-07-y-10",
+        "missing_aliases": [],
+        "reason": "A clear, accurate definition of a familiar tool. It is a noun and has no direct synonym or hypernym/hyponym relation to X.",
+        "verdict": "pass"
+      },
+      "category": "工具",
+      "clarity": "Clear: its purpose is easy to understand.",
+      "concreteness": "High: a physical object.",
+      "definition": "A sander is a tool used to smooth surfaces with abrasive material.",
+      "dxy": 0.5116057395935059,
+      "eligible": false,
+      "excluded_reasons": [
+        "X_ineligible"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "Medium: familiar to people who do woodworking or renovations.",
+      "generation_rank": 10,
+      "id": "c14-07-y-10",
+      "name": "sander",
+      "pair_id": "c14-07-10",
+      "pos": "noun",
+      "rank": null,
+      "token_diff": 0,
+      "x_id": "c14-07",
+      "x_tokens": 2,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.3383942604064941,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Low: it usually refers to a shaping machine.",
+      "audit": {
+        "id": "c14-07-y-11",
+        "missing_aliases": [],
+        "reason": "The definition accurately describes a lathe and is clear. It is a noun and has no direct synonym or hypernym/hyponym relation to X.",
+        "verdict": "pass"
+      },
+      "category": "工具",
+      "clarity": "Clear: its basic operation is easy to describe.",
+      "concreteness": "High: a physical machine.",
+      "definition": "A lathe is a machine that shapes material by rotating it against a cutting tool.",
+      "dxy": 0.5619009733200073,
+      "eligible": false,
+      "excluded_reasons": [
+        "X_ineligible"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "Medium: common in workshops but less familiar to some people.",
+      "generation_rank": 11,
+      "id": "c14-07-y-11",
+      "name": "lathe",
+      "pair_id": "c14-07-11",
+      "pos": "noun",
+      "rank": null,
+      "token_diff": 0,
+      "x_id": "c14-07",
+      "x_tokens": 2,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.28809902667999265,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [
+        "nailer"
+      ],
+      "ambiguity": "Low: it usually refers to a fastening tool.",
+      "audit": {
+        "id": "c14-07-y-12",
+        "missing_aliases": [],
+        "reason": "A clear, accurate definition of a fastening tool. The supplied alias is appropriate; it is a noun with no direct synonym or hypernym/hyponym relation to X.",
+        "verdict": "pass"
+      },
+      "category": "工具",
+      "clarity": "Clear: its main function is easy to understand.",
+      "concreteness": "High: a physical object.",
+      "definition": "A nail gun is a powered tool that drives nails into materials.",
+      "dxy": 0.4572716951370239,
+      "eligible": false,
+      "excluded_reasons": [
+        "X_ineligible"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "Medium: familiar from construction and home improvement.",
+      "generation_rank": 12,
+      "id": "c14-07-y-12",
+      "name": "nail gun",
+      "pair_id": "c14-07-12",
+      "pos": "noun",
+      "rank": null,
+      "token_diff": 1,
+      "x_id": "c14-07",
+      "x_tokens": 2,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.39272830486297605,
+      "y_tokens": 3
+    },
+    {
+      "aliases": [],
+      "ambiguity": "High: it can also refer to a document or a digital record.",
+      "audit": {
+        "id": "c14-07-y-13",
+        "missing_aliases": [],
+        "reason": "The tool definition is clear and accurate; the stated ambiguity is reasonable. It is a noun and has no direct synonym or hypernym/hyponym relation to X.",
+        "verdict": "pass"
+      },
+      "category": "工具",
+      "clarity": "Clear: the tool meaning has a straightforward purpose.",
+      "concreteness": "High: the tool is a physical object.",
+      "definition": "A file is a hand tool with a rough surface used to shape or smooth material.",
+      "dxy": 0.6112757921218872,
+      "eligible": false,
+      "excluded_reasons": [
+        "X_ineligible"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "High: the tool is commonly used for shaping materials.",
+      "generation_rank": 13,
+      "id": "c14-07-y-13",
+      "name": "file",
+      "pair_id": "c14-07-13",
+      "pos": "noun",
+      "rank": null,
+      "token_diff": 1,
+      "x_id": "c14-07",
+      "x_tokens": 2,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.23872420787811277,
+      "y_tokens": 1
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Low: it usually refers to a digging tool.",
+      "audit": {
+        "id": "c14-07-y-14",
+        "missing_aliases": [],
+        "reason": "A familiar tool, clearly and accurately defined. It is a noun and is not synonymous with, or a direct hypernym or hyponym of, X.",
+        "verdict": "pass"
+      },
+      "category": "工具",
+      "clarity": "Clear: its main uses are easy to understand.",
+      "concreteness": "High: a physical object.",
+      "definition": "A shovel is a tool with a broad blade used for digging or moving loose material.",
+      "dxy": 0.4936697483062744,
+      "eligible": false,
+      "excluded_reasons": [
+        "X_ineligible"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "High: widely recognized as a garden and construction tool.",
+      "generation_rank": 14,
+      "id": "c14-07-y-14",
+      "name": "shovel",
+      "pair_id": "c14-07-14",
+      "pos": "noun",
+      "rank": null,
+      "token_diff": 0,
+      "x_id": "c14-07",
+      "x_tokens": 2,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.35633025169372556,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Low: it usually refers to a climbing structure.",
+      "audit": {
+        "id": "c14-07-y-15",
+        "missing_aliases": [],
+        "reason": "A familiar structure, clearly and accurately defined. It is a noun and has no direct synonym or hypernym/hyponym relation to X.",
+        "verdict": "pass"
+      },
+      "category": "工具",
+      "clarity": "Clear: its purpose is easy to understand.",
+      "concreteness": "High: a physical object.",
+      "definition": "A ladder is a structure with rungs used for climbing to higher places.",
+      "dxy": 0.7191476821899414,
+      "eligible": false,
+      "excluded_reasons": [
+        "X_ineligible"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "High: commonly used at home and at work.",
+      "generation_rank": 15,
+      "id": "c14-07-y-15",
+      "name": "ladder",
+      "pair_id": "c14-07-15",
+      "pos": "noun",
+      "rank": null,
+      "token_diff": 0,
+      "x_id": "c14-07",
+      "x_tokens": 2,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.13085231781005857,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [
+        "work bench"
+      ],
+      "ambiguity": "Low: it usually refers to a work surface.",
+      "audit": {
+        "id": "c14-07-y-16",
+        "missing_aliases": [],
+        "reason": "A clear, accurate definition of a work surface. The supplied alternate spelling is appropriate; it is a noun with no direct synonym or hypernym/hyponym relation to X.",
+        "verdict": "pass"
+      },
+      "category": "工具",
+      "clarity": "Clear: its function is easy to understand.",
+      "concreteness": "High: a physical object.",
+      "definition": "A workbench is a sturdy table used for carrying out manual tasks.",
+      "dxy": 0.7203752994537354,
+      "eligible": false,
+      "excluded_reasons": [
+        "X_ineligible"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "Medium: common in workshops and garages.",
+      "generation_rank": 16,
+      "id": "c14-07-y-16",
+      "name": "workbench",
+      "pair_id": "c14-07-16",
+      "pos": "noun",
+      "rank": null,
+      "token_diff": 0,
+      "x_id": "c14-07",
+      "x_tokens": 2,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.12962470054626463,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Low: it usually refers to an electrically heated tool.",
+      "audit": {
+        "id": "c14-07-y-17",
+        "missing_aliases": [],
+        "reason": "A clear and accurate definition of a familiar specialized tool. It is a noun and has no direct synonym or hypernym/hyponym relation to X.",
+        "verdict": "pass"
+      },
+      "category": "工具",
+      "clarity": "Clear: its purpose is easy to understand.",
+      "concreteness": "High: a physical object.",
+      "definition": "A soldering iron is a heated tool used to melt solder for joining materials.",
+      "dxy": 0.6589974761009216,
+      "eligible": false,
+      "excluded_reasons": [
+        "X_ineligible",
+        "token_difference"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "Medium: familiar to people who repair electronics.",
+      "generation_rank": 17,
+      "id": "c14-07-y-17",
+      "name": "soldering iron",
+      "pair_id": "c14-07-17",
+      "pos": "noun",
+      "rank": null,
+      "token_diff": 2,
+      "x_id": "c14-07",
+      "x_tokens": 2,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.19100252389907835,
+      "y_tokens": 4
+    },
+    {
+      "aliases": [
+        "box cutter"
+      ],
+      "ambiguity": "Low: it usually refers to a general-purpose cutting tool.",
+      "audit": {
+        "id": "c14-07-y-18",
+        "missing_aliases": [],
+        "reason": "The definition is clear and accurate, and the supplied alias is appropriate. It is a noun and has no direct synonym or hypernym/hyponym relation to X.",
+        "verdict": "pass"
+      },
+      "category": "工具",
+      "clarity": "Clear: its main use is easy to understand.",
+      "concreteness": "High: a physical object.",
+      "definition": "A utility knife is a cutting tool with a replaceable blade.",
+      "dxy": 0.6652989983558655,
+      "eligible": false,
+      "excluded_reasons": [
+        "X_ineligible"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "High: commonly used for household and packaging tasks.",
+      "generation_rank": 18,
+      "id": "c14-07-y-18",
+      "name": "utility knife",
+      "pair_id": "c14-07-18",
+      "pos": "noun",
+      "rank": null,
+      "token_diff": 0,
+      "x_id": "c14-07",
+      "x_tokens": 2,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.1847010016441345,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [
+        "bike"
+      ],
+      "ambiguity": "Low: it usually refers to a pedal-powered vehicle.",
+      "audit": {
+        "id": "c14-07-y-19",
+        "missing_aliases": [],
+        "reason": "A familiar vehicle, clearly and accurately defined. The supplied alias is appropriate; it is a noun and has no direct synonym or hypernym/hyponym relation to X.",
+        "verdict": "pass"
+      },
+      "category": "工具",
+      "clarity": "Clear: its form and use are easy to understand.",
+      "concreteness": "High: a physical object.",
+      "definition": "A bicycle is a two-wheeled vehicle powered by pedaling.",
+      "dxy": 0.8804940581321716,
+      "eligible": false,
+      "excluded_reasons": [
+        "X_ineligible"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "High: widely recognized as a common vehicle.",
+      "generation_rank": 19,
+      "id": "c14-07-y-19",
+      "name": "bicycle",
+      "pair_id": "c14-07-19",
+      "pos": "noun",
+      "rank": null,
+      "token_diff": 0,
+      "x_id": "c14-07",
+      "x_tokens": 2,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.030494058132171653,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Low: it usually refers to an image-capturing device.",
+      "audit": {
+        "id": "c14-07-y-20",
+        "missing_aliases": [],
+        "reason": "A familiar device, clearly and accurately defined. It is a noun and has no direct synonym or hypernym/hyponym relation to X.",
+        "verdict": "pass"
+      },
+      "category": "工具",
+      "clarity": "Clear: its purpose is easy to understand.",
+      "concreteness": "High: a physical object.",
+      "definition": "A camera is a device used to capture photographs or videos.",
+      "dxy": 0.7395973205566406,
+      "eligible": false,
+      "excluded_reasons": [
+        "X_ineligible"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "High: widely used in daily life.",
+      "generation_rank": 20,
+      "id": "c14-07-y-20",
+      "name": "camera",
+      "pair_id": "c14-07-20",
+      "pos": "noun",
+      "rank": null,
+      "token_diff": 1,
+      "x_id": "c14-07",
+      "x_tokens": 2,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.11040267944335935,
+      "y_tokens": 1
+    }
+  ]
+}

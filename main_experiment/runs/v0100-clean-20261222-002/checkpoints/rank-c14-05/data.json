@@ -1,0 +1,720 @@
+{
+  "models": {
+    "api": {
+      "model": "gpt-6-luna",
+      "reasoning_effort": "medium",
+      "temperature": null
+    },
+    "embedding": {
+      "id": "sentence-transformers/all-mpnet-base-v2",
+      "revision": "e8c3b32edf5434bc2275fc9bab85f82640a19130"
+    },
+    "models": {
+      "0.5B": {
+        "hidden_size": 896,
+        "id": "Qwen/Qwen2.5-0.5B-Instruct",
+        "layers": 24,
+        "revision": "7ae557604adf67be50417f59c2c2f167def9a775"
+      },
+      "1.5B": {
+        "id": "Qwen/Qwen2.5-1.5B-Instruct",
+        "revision": null
+      },
+      "3B": {
+        "id": "Qwen/Qwen2.5-3B-Instruct",
+        "revision": null
+      },
+      "7B": {
+        "id": "Qwen/Qwen2.5-7B-Instruct",
+        "revision": null
+      }
+    },
+    "primary": "0.5B"
+  },
+  "x": {
+    "aliases": [
+      "spanner"
+    ],
+    "ambiguity": "Low: usually refers to a tool for turning fasteners.",
+    "audit": {
+      "id": "c14-05",
+      "missing_aliases": [],
+      "reason": "Wrench is a familiar noun, and the definition accurately describes its common use. “Spanner” is a valid regional alternate name.",
+      "verdict": "pass"
+    },
+    "category": "工具",
+    "clarity": "Clear: its main purpose is easy to understand.",
+    "concreteness": "High: a physical object.",
+    "definition": "A wrench is a tool used for turning nuts and bolts.",
+    "excluded_reasons": [],
+    "familiarity": "High: widely recognized as a repair tool.",
+    "generation_rank": 5,
+    "id": "c14-05",
+    "name": "wrench",
+    "pos": "noun"
+  },
+  "y_candidates": [
+    {
+      "aliases": [],
+      "ambiguity": "Low: clearly refers to a screw-turning tool.",
+      "audit": {
+        "id": "c14-05-y-01",
+        "missing_aliases": [],
+        "reason": "A familiar noun; the definition clearly and accurately describes its common function. It is a noun and is neither synonymous with nor a direct hypernym or hyponym of the context concept.",
+        "verdict": "pass"
+      },
+      "category": "工具",
+      "clarity": "Clear: its main purpose is easy to understand.",
+      "concreteness": "High: a physical hand tool.",
+      "definition": "A screwdriver is a hand tool used to turn screws.",
+      "dxy": 0.30865931510925293,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "High: commonly used in homes and workshops.",
+      "generation_rank": 1,
+      "id": "c14-05-y-01",
+      "name": "screwdriver",
+      "pair_id": "c14-05-01",
+      "pos": "noun",
+      "rank": 19,
+      "token_diff": 1,
+      "x_id": "c14-05",
+      "x_tokens": 2,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.541340684890747,
+      "y_tokens": 3
+    },
+    {
+      "aliases": [
+        "pair of pliers"
+      ],
+      "ambiguity": "Low: commonly refers to a gripping hand tool.",
+      "audit": {
+        "id": "c14-05-y-02",
+        "missing_aliases": [
+          "pair of pliers"
+        ],
+        "reason": "A familiar noun, and the definition accurately describes the tool’s common gripping and bending functions. The plural form is standard for the name of this tool.",
+        "verdict": "pass"
+      },
+      "category": "工具",
+      "clarity": "Clear: its basic function is easy to understand.",
+      "concreteness": "High: a physical hand tool.",
+      "definition": "Pliers are a hand tool used for gripping and bending objects.",
+      "dxy": 0.5007963180541992,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "High: widely recognized as a repair tool.",
+      "generation_rank": 2,
+      "id": "c14-05-y-02",
+      "name": "pliers",
+      "pair_id": "c14-05-02",
+      "pos": "noun",
+      "rank": 15,
+      "token_diff": 1,
+      "x_id": "c14-05",
+      "x_tokens": 2,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.34920368194580076,
+      "y_tokens": 1
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Low: usually refers to a striking tool.",
+      "audit": {
+        "id": "c14-05-y-03",
+        "missing_aliases": [],
+        "reason": "A highly familiar noun; the definition clearly describes a common hammer and its use.",
+        "verdict": "pass"
+      },
+      "category": "工具",
+      "clarity": "Clear: its purpose is easy to picture.",
+      "concreteness": "High: a physical object.",
+      "definition": "A hammer is a tool with a heavy head used for striking objects.",
+      "dxy": 0.5876513719558716,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "High: widely recognized and commonly used.",
+      "generation_rank": 3,
+      "id": "c14-05-y-03",
+      "name": "hammer",
+      "pair_id": "c14-05-03",
+      "pos": "noun",
+      "rank": 7,
+      "token_diff": 1,
+      "x_id": "c14-05",
+      "x_tokens": 2,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.2623486280441284,
+      "y_tokens": 1
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Medium: it can also refer to a practice exercise.",
+      "audit": {
+        "id": "c14-05-y-04",
+        "missing_aliases": [],
+        "reason": "A familiar noun with a clear, accurate tool-specific definition. The word has other meanings, but the definition resolves the intended sense.",
+        "verdict": "pass"
+      },
+      "category": "工具",
+      "clarity": "Clear: its tool-related function is familiar.",
+      "concreteness": "High: a physical tool.",
+      "definition": "A drill is a tool used to bore holes in materials.",
+      "dxy": 0.5450583696365356,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "High: commonly used for building and repairs.",
+      "generation_rank": 4,
+      "id": "c14-05-y-04",
+      "name": "drill",
+      "pair_id": "c14-05-04",
+      "pos": "noun",
+      "rank": 10,
+      "token_diff": 0,
+      "x_id": "c14-05",
+      "x_tokens": 2,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.30494163036346433,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Medium: the word can also refer to a saying.",
+      "audit": {
+        "id": "c14-05-y-05",
+        "missing_aliases": [],
+        "reason": "A familiar noun; the definition accurately describes a common saw and distinguishes the tool sense despite the word’s other meanings.",
+        "verdict": "pass"
+      },
+      "category": "工具",
+      "clarity": "Clear: its basic use is easy to understand.",
+      "concreteness": "High: a physical cutting tool.",
+      "definition": "A saw is a tool with a toothed blade used for cutting materials.",
+      "dxy": 0.5403620004653931,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "High: widely recognized as a workshop tool.",
+      "generation_rank": 5,
+      "id": "c14-05-y-05",
+      "name": "saw",
+      "pair_id": "c14-05-05",
+      "pos": "noun",
+      "rank": 13,
+      "token_diff": 0,
+      "x_id": "c14-05",
+      "x_tokens": 2,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.3096379995346069,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [
+        "jimmy bar",
+        "pry bar",
+        "wrecking bar"
+      ],
+      "ambiguity": "Low: clearly refers to a prying tool.",
+      "audit": {
+        "id": "c14-05-y-06",
+        "missing_aliases": [
+          "wrecking bar",
+          "jimmy bar"
+        ],
+        "reason": "A familiar noun, and the definition clearly describes the common prying tool. “Pry bar” is a valid alternate name.",
+        "verdict": "pass"
+      },
+      "category": "工具",
+      "clarity": "Clear: its main use is easy to picture.",
+      "concreteness": "High: a physical metal tool.",
+      "definition": "A crowbar is a metal bar used to pry or lift objects.",
+      "dxy": 0.5214763879776001,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "High: commonly seen in repair and demolition work.",
+      "generation_rank": 6,
+      "id": "c14-05-y-06",
+      "name": "crowbar",
+      "pair_id": "c14-05-06",
+      "pos": "noun",
+      "rank": 14,
+      "token_diff": 0,
+      "x_id": "c14-05",
+      "x_tokens": 2,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.3285236120223999,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [
+        "measuring tape",
+        "tape"
+      ],
+      "ambiguity": "Low: clearly refers to a measuring instrument.",
+      "audit": {
+        "id": "c14-05-y-07",
+        "missing_aliases": [
+          "tape"
+        ],
+        "reason": "A familiar noun; the definition clearly and accurately describes the measuring instrument. “Measuring tape” is a valid alternate name.",
+        "verdict": "pass"
+      },
+      "category": "工具",
+      "clarity": "Clear: its purpose is straightforward.",
+      "concreteness": "High: a physical measuring tool.",
+      "definition": "A tape measure is a flexible marked strip used to measure length.",
+      "dxy": 0.7723772525787354,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": true,
+      "familiarity": "High: commonly used in homes and construction.",
+      "generation_rank": 7,
+      "id": "c14-05-y-07",
+      "name": "tape measure",
+      "pair_id": "c14-05-07",
+      "pos": "noun",
+      "rank": 4,
+      "token_diff": 0,
+      "x_id": "c14-05",
+      "x_tokens": 2,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.07762274742126463,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [
+        "bubble level",
+        "spirit level"
+      ],
+      "ambiguity": "Medium: it has several common meanings.",
+      "audit": {
+        "id": "c14-05-y-08",
+        "missing_aliases": [
+          "bubble level"
+        ],
+        "reason": "A familiar noun; the definition accurately describes the measuring-tool sense, and “spirit level” disambiguates it. The word’s other common meanings do not make the definition unclear.",
+        "verdict": "pass"
+      },
+      "category": "工具",
+      "clarity": "Clear: its tool-related function is specific.",
+      "concreteness": "High: a physical measuring instrument.",
+      "definition": "A level is an instrument used to check whether a surface is horizontal or vertical.",
+      "dxy": 0.8374883532524109,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": true,
+      "familiarity": "High: familiar to people doing repairs or construction.",
+      "generation_rank": 8,
+      "id": "c14-05-y-08",
+      "name": "level",
+      "pair_id": "c14-05-08",
+      "pos": "noun",
+      "rank": 2,
+      "token_diff": 1,
+      "x_id": "c14-05",
+      "x_tokens": 2,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.012511646747589089,
+      "y_tokens": 1
+    },
+    {
+      "aliases": [],
+      "ambiguity": "High: it can also mean an electrical outlet or a body cavity.",
+      "audit": {
+        "id": "c14-05-y-09",
+        "missing_aliases": [],
+        "reason": "A familiar noun in tool contexts. The definition identifies the socket used with fasteners, though it could be more explicit that the socket is turned with a driver or wrench. The tool sense is sufficiently clear.",
+        "verdict": "pass"
+      },
+      "category": "工具",
+      "clarity": "Clear: its tool-related use is easy to describe.",
+      "concreteness": "High: a physical fitting.",
+      "definition": "A socket is a hollow fitting shaped to turn a particular fastener.",
+      "dxy": 0.49385571479797363,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Medium: familiar to people who use tool sets.",
+      "generation_rank": 9,
+      "id": "c14-05-y-09",
+      "name": "socket",
+      "pair_id": "c14-05-09",
+      "pos": "noun",
+      "rank": 16,
+      "token_diff": 1,
+      "x_id": "c14-05",
+      "x_tokens": 2,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.35614428520202634,
+      "y_tokens": 1
+    },
+    {
+      "aliases": [],
+      "ambiguity": "High: it can also refer to an edible seed or a person.",
+      "audit": {
+        "id": "c14-05-y-10",
+        "missing_aliases": [],
+        "reason": "A familiar noun; the definition accurately describes the common fastener sense despite the word’s other meanings.",
+        "verdict": "pass"
+      },
+      "category": "工具",
+      "clarity": "Clear: its fastener meaning is straightforward.",
+      "concreteness": "High: a physical fastener.",
+      "definition": "A nut is a small metal fastener with a threaded hole.",
+      "dxy": 0.4002689719200134,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "High: commonly encountered in repairs and construction.",
+      "generation_rank": 10,
+      "id": "c14-05-y-10",
+      "name": "nut",
+      "pair_id": "c14-05-10",
+      "pos": "noun",
+      "rank": 18,
+      "token_diff": 1,
+      "x_id": "c14-05",
+      "x_tokens": 2,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.44973102807998655,
+      "y_tokens": 1
+    },
+    {
+      "aliases": [],
+      "ambiguity": "High: it can also refer to a sliding door bar or a sudden dash.",
+      "audit": {
+        "id": "c14-05-y-11",
+        "missing_aliases": [],
+        "reason": "The definition is too restrictive: bolts are not always secured with a nut and can instead engage a tapped hole. The noun and intended fastener sense are clear.",
+        "verdict": "fail"
+      },
+      "category": "工具",
+      "clarity": "Clear: its fastener function is easy to understand.",
+      "concreteness": "High: a physical fastener.",
+      "definition": "A bolt is a threaded metal fastener designed to be secured with a nut.",
+      "dxy": 0.4200233221054077,
+      "eligible": false,
+      "excluded_reasons": [
+        "concept_audit_fail"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "High: widely recognized as a hardware item.",
+      "generation_rank": 11,
+      "id": "c14-05-y-11",
+      "name": "bolt",
+      "pair_id": "c14-05-11",
+      "pos": "noun",
+      "rank": null,
+      "token_diff": 1,
+      "x_id": "c14-05",
+      "x_tokens": 2,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.42997667789459226,
+      "y_tokens": 1
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Medium: the word also has unrelated informal meanings.",
+      "audit": {
+        "id": "c14-05-y-12",
+        "missing_aliases": [],
+        "reason": "A familiar noun; the definition accurately describes a common threaded fastener and clarifies the intended sense.",
+        "verdict": "pass"
+      },
+      "category": "工具",
+      "clarity": "Clear: its function is familiar.",
+      "concreteness": "High: a physical fastener.",
+      "definition": "A screw is a threaded fastener driven into material by turning it.",
+      "dxy": 0.43918031454086304,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "High: commonly used in assembly and repairs.",
+      "generation_rank": 12,
+      "id": "c14-05-y-12",
+      "name": "screw",
+      "pair_id": "c14-05-12",
+      "pos": "noun",
+      "rank": 17,
+      "token_diff": 0,
+      "x_id": "c14-05",
+      "x_tokens": 2,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.41081968545913694,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [
+        "vice"
+      ],
+      "ambiguity": "Medium: the spelling varies by regional usage.",
+      "audit": {
+        "id": "c14-05-y-13",
+        "missing_aliases": [],
+        "reason": "A familiar workshop noun; the definition clearly and accurately describes the holding device. “Vice” is the standard alternate spelling in some regional usage.",
+        "verdict": "pass"
+      },
+      "category": "工具",
+      "clarity": "Clear: its holding function is easy to understand.",
+      "concreteness": "High: a physical workshop device.",
+      "definition": "A vise is a device with jaws that hold an object firmly in place.",
+      "dxy": 0.5436722040176392,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Medium: common in workshops but less so in homes.",
+      "generation_rank": 13,
+      "id": "c14-05-y-13",
+      "name": "vise",
+      "pair_id": "c14-05-13",
+      "pos": "noun",
+      "rank": 11,
+      "token_diff": 0,
+      "x_id": "c14-05",
+      "x_tokens": 2,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.3063277959823608,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [
+        "tool chest"
+      ],
+      "ambiguity": "Low: usually refers to a tool-storage container.",
+      "audit": {
+        "id": "c14-05-y-14",
+        "missing_aliases": [],
+        "reason": "A highly familiar noun; the definition accurately describes a container for storing and carrying tools. “Tool chest” is a valid alternate name.",
+        "verdict": "pass"
+      },
+      "category": "工具",
+      "clarity": "Clear: its purpose is straightforward.",
+      "concreteness": "High: a physical container.",
+      "definition": "A toolbox is a container used for storing and carrying tools.",
+      "dxy": 0.5435982346534729,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "High: commonly found in homes and workshops.",
+      "generation_rank": 14,
+      "id": "c14-05-y-14",
+      "name": "toolbox",
+      "pair_id": "c14-05-14",
+      "pos": "noun",
+      "rank": 12,
+      "token_diff": 1,
+      "x_id": "c14-05",
+      "x_tokens": 2,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.3064017653465271,
+      "y_tokens": 1
+    },
+    {
+      "aliases": [],
+      "ambiguity": "High: it has many meanings beyond the lock-operating object.",
+      "audit": {
+        "id": "c14-05-y-15",
+        "missing_aliases": [],
+        "reason": "A highly familiar noun; the definition accurately describes the common lock-operating sense, despite the word’s many other meanings.",
+        "verdict": "pass"
+      },
+      "category": "工具",
+      "clarity": "Clear: its lock-related meaning is familiar.",
+      "concreteness": "High: a small physical object.",
+      "definition": "A key is a shaped piece of metal used to operate a lock.",
+      "dxy": 0.5608718395233154,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "High: used by most people.",
+      "generation_rank": 15,
+      "id": "c14-05-y-15",
+      "name": "key",
+      "pair_id": "c14-05-15",
+      "pos": "noun",
+      "rank": 8,
+      "token_diff": 1,
+      "x_id": "c14-05",
+      "x_tokens": 2,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.28912816047668455,
+      "y_tokens": 1
+    },
+    {
+      "aliases": [
+        "pair of scissors"
+      ],
+      "ambiguity": "Low: clearly refers to a two-bladed cutting instrument.",
+      "audit": {
+        "id": "c14-05-y-16",
+        "missing_aliases": [
+          "pair of scissors"
+        ],
+        "reason": "A highly familiar noun; the definition accurately describes the common cutting instrument. The plural form is standard for this item.",
+        "verdict": "pass"
+      },
+      "category": "工具",
+      "clarity": "Clear: its form and purpose are familiar.",
+      "concreteness": "High: a physical object.",
+      "definition": "Scissors are a cutting instrument made of two blades joined at a pivot.",
+      "dxy": 0.6590436100959778,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "High: commonly used at home and school.",
+      "generation_rank": 16,
+      "id": "c14-05-y-16",
+      "name": "scissors",
+      "pair_id": "c14-05-16",
+      "pos": "noun",
+      "rank": 6,
+      "token_diff": 0,
+      "x_id": "c14-05",
+      "x_tokens": 2,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.1909563899040222,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [
+        "bike",
+        "cycle"
+      ],
+      "ambiguity": "Low: usually refers to a two-wheeled pedal vehicle.",
+      "audit": {
+        "id": "c14-05-y-17",
+        "missing_aliases": [
+          "cycle"
+        ],
+        "reason": "A highly familiar noun; the definition clearly and accurately describes the pedal-powered vehicle. “Bike” is a common alternate name.",
+        "verdict": "pass"
+      },
+      "category": "工具",
+      "clarity": "Clear: its defining features are familiar.",
+      "concreteness": "High: a physical vehicle.",
+      "definition": "A bicycle is a vehicle with two wheels powered by pedals.",
+      "dxy": 0.8799766302108765,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": true,
+      "familiarity": "High: widely used for transport and recreation.",
+      "generation_rank": 17,
+      "id": "c14-05-y-17",
+      "name": "bicycle",
+      "pair_id": "c14-05-17",
+      "pos": "noun",
+      "rank": 3,
+      "token_diff": 0,
+      "x_id": "c14-05",
+      "x_tokens": 2,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.029976630210876487,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [
+        "tap"
+      ],
+      "ambiguity": "Medium: its common name varies by region.",
+      "audit": {
+        "id": "c14-05-y-18",
+        "missing_aliases": [],
+        "reason": "A highly familiar noun; the definition accurately describes the plumbing fixture. “Tap” is a valid regional alternate name.",
+        "verdict": "pass"
+      },
+      "category": "工具",
+      "clarity": "Clear: its function is easy to understand.",
+      "concreteness": "High: a physical plumbing fixture.",
+      "definition": "A faucet is a device that controls the flow of water from a pipe.",
+      "dxy": 0.7511048316955566,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": true,
+      "familiarity": "High: found in most kitchens and bathrooms.",
+      "generation_rank": 18,
+      "id": "c14-05-y-18",
+      "name": "faucet",
+      "pair_id": "c14-05-18",
+      "pos": "noun",
+      "rank": 5,
+      "token_diff": 1,
+      "x_id": "c14-05",
+      "x_tokens": 2,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.09889516830444334,
+      "y_tokens": 3
+    },
+    {
+      "aliases": [
+        "cog"
+      ],
+      "ambiguity": "High: it can also refer to equipment or a vehicle setting.",
+      "audit": {
+        "id": "c14-05-y-19",
+        "missing_aliases": [
+          "cog"
+        ],
+        "reason": "A familiar mechanical noun; the definition accurately describes a common gear and its function. “Cog” is an obvious alternate name in this sense.",
+        "verdict": "pass"
+      },
+      "category": "工具",
+      "clarity": "Clear: its basic mechanical role is understandable.",
+      "concreteness": "High: a physical mechanical part.",
+      "definition": "A gear is a toothed wheel that transfers motion to another part.",
+      "dxy": 0.5488187074661255,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Medium: familiar as a mechanical component.",
+      "generation_rank": 19,
+      "id": "c14-05-y-19",
+      "name": "gear",
+      "pair_id": "c14-05-19",
+      "pos": "noun",
+      "rank": 9,
+      "token_diff": 1,
+      "x_id": "c14-05",
+      "x_tokens": 2,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.3011812925338745,
+      "y_tokens": 1
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Low: commonly refers to a climbing structure.",
+      "audit": {
+        "id": "c14-05-y-20",
+        "missing_aliases": [],
+        "reason": "A highly familiar noun; the definition clearly and accurately describes the climbing structure.",
+        "verdict": "pass"
+      },
+      "category": "工具",
+      "clarity": "Clear: its purpose is easy to picture.",
+      "concreteness": "High: a physical object.",
+      "definition": "A ladder is a structure with rungs used for climbing to a higher place.",
+      "dxy": 0.8416563868522644,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": true,
+      "familiarity": "High: widely used for household and building tasks.",
+      "generation_rank": 20,
+      "id": "c14-05-y-20",
+      "name": "ladder",
+      "pair_id": "c14-05-20",
+      "pos": "noun",
+      "rank": 1,
+      "token_diff": 0,
+      "x_id": "c14-05",
+      "x_tokens": 2,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.008343613147735573,
+      "y_tokens": 2
+    }
+  ]
+}

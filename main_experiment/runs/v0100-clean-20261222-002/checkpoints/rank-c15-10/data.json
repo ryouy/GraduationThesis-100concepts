@@ -1,0 +1,731 @@
+{
+  "models": {
+    "api": {
+      "model": "gpt-6-luna",
+      "reasoning_effort": "medium",
+      "temperature": null
+    },
+    "embedding": {
+      "id": "sentence-transformers/all-mpnet-base-v2",
+      "revision": "e8c3b32edf5434bc2275fc9bab85f82640a19130"
+    },
+    "models": {
+      "0.5B": {
+        "hidden_size": 896,
+        "id": "Qwen/Qwen2.5-0.5B-Instruct",
+        "layers": 24,
+        "revision": "7ae557604adf67be50417f59c2c2f167def9a775"
+      },
+      "1.5B": {
+        "id": "Qwen/Qwen2.5-1.5B-Instruct",
+        "revision": null
+      },
+      "3B": {
+        "id": "Qwen/Qwen2.5-3B-Instruct",
+        "revision": null
+      },
+      "7B": {
+        "id": "Qwen/Qwen2.5-7B-Instruct",
+        "revision": null
+      }
+    },
+    "primary": "0.5B"
+  },
+  "x": {
+    "aliases": [
+      "hand weight"
+    ],
+    "ambiguity": "Low; the exercise equipment meaning is clear.",
+    "audit": {
+      "id": "c15-10",
+      "missing_aliases": [],
+      "reason": "“Dumbbell” is a familiar English noun. The definition accurately describes the common hand-held exercise weight, and “hand weight” is included as an alternate name.",
+      "verdict": "pass"
+    },
+    "category": "スポーツ用品",
+    "clarity": "Clear, specific term.",
+    "concreteness": "Highly concrete and easy to picture.",
+    "definition": "A short bar with a weight at each end, held in one hand for exercise.",
+    "excluded_reasons": [],
+    "familiarity": "Familiar to many people.",
+    "generation_rank": 10,
+    "id": "c15-10",
+    "name": "dumbbell",
+    "pos": "noun"
+  },
+  "y_candidates": [
+    {
+      "aliases": [],
+      "ambiguity": "Low; the exercise equipment meaning is clear.",
+      "audit": {
+        "id": "c15-10-y-01",
+        "missing_aliases": [],
+        "reason": "“Barbell” is a familiar noun, and the definition accurately describes the exercise weight. It is a separate term from “dumbbell,” not a synonym, alias, or direct hypernym or hyponym.",
+        "verdict": "pass"
+      },
+      "category": "スポーツ用品",
+      "clarity": "A clear name for a common piece of exercise equipment.",
+      "concreteness": "Highly concrete and easy to picture.",
+      "definition": "A long bar with weights attached at both ends that is lifted for exercise.",
+      "dxy": 0.106559157371521,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Familiar to many people.",
+      "generation_rank": 1,
+      "id": "c15-10-y-01",
+      "name": "barbell",
+      "pair_id": "c15-10-01",
+      "pos": "noun",
+      "rank": 18,
+      "token_diff": 1,
+      "x_id": "c15-10",
+      "x_tokens": 3,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.743440842628479,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [
+        "kettle bell"
+      ],
+      "ambiguity": "Low; the exercise equipment meaning is clear.",
+      "audit": {
+        "id": "c15-10-y-02",
+        "missing_aliases": [
+          "kettle bell"
+        ],
+        "reason": "“Kettlebell” is a familiar noun, and the definition accurately describes the exercise weight. It is not a synonym, alias, or direct hypernym or hyponym of “dumbbell.”",
+        "verdict": "pass"
+      },
+      "category": "スポーツ用品",
+      "clarity": "A specific and easily recognizable exercise item.",
+      "concreteness": "Highly concrete and easy to picture.",
+      "definition": "A heavy ball-shaped weight with a handle used for exercise.",
+      "dxy": 0.2209356427192688,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Familiar to many people who exercise.",
+      "generation_rank": 2,
+      "id": "c15-10-y-02",
+      "name": "kettlebell",
+      "pair_id": "c15-10-02",
+      "pos": "noun",
+      "rank": 16,
+      "token_diff": 0,
+      "x_id": "c15-10",
+      "x_tokens": 3,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.6290643572807312,
+      "y_tokens": 3
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Low in an exercise context.",
+      "audit": {
+        "id": "c15-10-y-03",
+        "missing_aliases": [],
+        "reason": "“Weight plate” is a clear noun, and the definition accurately describes a plate used with a weightlifting bar. It is not a synonym, alias, or direct hypernym or hyponym of “dumbbell.”",
+        "verdict": "pass"
+      },
+      "category": "スポーツ用品",
+      "clarity": "A clear description of a standard weightlifting item.",
+      "concreteness": "Highly concrete and easy to picture.",
+      "definition": "A flat, heavy disc with a hole in the middle that fits onto a weightlifting bar.",
+      "dxy": 0.3435255289077759,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Familiar to people who use weightlifting equipment.",
+      "generation_rank": 3,
+      "id": "c15-10-y-03",
+      "name": "weight plate",
+      "pair_id": "c15-10-03",
+      "pos": "noun",
+      "rank": 15,
+      "token_diff": 1,
+      "x_id": "c15-10",
+      "x_tokens": 3,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.5064744710922241,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [
+        "exercise band"
+      ],
+      "ambiguity": "Low; the exercise equipment meaning is clear.",
+      "audit": {
+        "id": "c15-10-y-04",
+        "missing_aliases": [],
+        "reason": "“Resistance band” is a familiar noun, and the definition clearly describes its elastic resistance function. “Exercise band” is an appropriate alternate name, and the term is not a synonym, alias, or direct hypernym or hyponym of “dumbbell.”",
+        "verdict": "pass"
+      },
+      "category": "スポーツ用品",
+      "clarity": "A clear name for a common portable exercise tool.",
+      "concreteness": "Concrete and easy to picture.",
+      "definition": "A flexible strip or loop of elastic material used to provide resistance during exercise.",
+      "dxy": 0.45263081789016724,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Familiar to many people who exercise.",
+      "generation_rank": 4,
+      "id": "c15-10-y-04",
+      "name": "resistance band",
+      "pair_id": "c15-10-04",
+      "pos": "noun",
+      "rank": 12,
+      "token_diff": 0,
+      "x_id": "c15-10",
+      "x_tokens": 3,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.39736918210983274,
+      "y_tokens": 3
+    },
+    {
+      "aliases": [
+        "skipping rope"
+      ],
+      "ambiguity": "Low; the exercise equipment meaning is clear.",
+      "audit": {
+        "id": "c15-10-y-05",
+        "missing_aliases": [],
+        "reason": "“Jump rope” is a familiar noun, and the definition accurately describes the equipment. “Skipping rope” is an appropriate alternate name, and the term is not a synonym, alias, or direct hypernym or hyponym of “dumbbell.”",
+        "verdict": "pass"
+      },
+      "category": "スポーツ用品",
+      "clarity": "A straightforward name for a recognizable piece of equipment.",
+      "concreteness": "Highly concrete and easy to picture.",
+      "definition": "A cord with handles that a person swings over the body while jumping.",
+      "dxy": 0.4693947434425354,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Very familiar to many people.",
+      "generation_rank": 5,
+      "id": "c15-10-y-05",
+      "name": "jump rope",
+      "pair_id": "c15-10-05",
+      "pos": "noun",
+      "rank": 11,
+      "token_diff": 1,
+      "x_id": "c15-10",
+      "x_tokens": 3,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.3806052565574646,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [
+        "med ball"
+      ],
+      "ambiguity": "Low in a fitness context.",
+      "audit": {
+        "id": "c15-10-y-06",
+        "missing_aliases": [
+          "med ball"
+        ],
+        "reason": "“Medicine ball” is a familiar noun, and the definition accurately describes the general form and use of the exercise ball. It is not a synonym, alias, or direct hypernym or hyponym of “dumbbell.”",
+        "verdict": "pass"
+      },
+      "category": "スポーツ用品",
+      "clarity": "A specific and easy-to-understand exercise term.",
+      "concreteness": "Highly concrete and easy to picture.",
+      "definition": "A heavy, round ball used for exercise and physical training.",
+      "dxy": 0.3908591866493225,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Familiar to many people who exercise.",
+      "generation_rank": 6,
+      "id": "c15-10-y-06",
+      "name": "medicine ball",
+      "pair_id": "c15-10-06",
+      "pos": "noun",
+      "rank": 13,
+      "token_diff": 1,
+      "x_id": "c15-10",
+      "x_tokens": 3,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.45914081335067747,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [
+        "exercise mat"
+      ],
+      "ambiguity": "Low; the exercise accessory meaning is clear.",
+      "audit": {
+        "id": "c15-10-y-07",
+        "missing_aliases": [
+          "exercise mat"
+        ],
+        "reason": "“Yoga mat” is a familiar noun, and the definition clearly describes its common use. It is not a synonym, alias, or direct hypernym or hyponym of “dumbbell.”",
+        "verdict": "pass"
+      },
+      "category": "スポーツ用品",
+      "clarity": "A common object with a clear purpose.",
+      "concreteness": "Highly concrete and easy to picture.",
+      "definition": "A padded mat used on the floor for yoga and other exercises.",
+      "dxy": 0.5510940551757812,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Familiar to many people.",
+      "generation_rank": 7,
+      "id": "c15-10-y-07",
+      "name": "yoga mat",
+      "pair_id": "c15-10-07",
+      "pos": "noun",
+      "rank": 9,
+      "token_diff": 0,
+      "x_id": "c15-10",
+      "x_tokens": 3,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.29890594482421873,
+      "y_tokens": 3
+    },
+    {
+      "aliases": [
+        "running machine"
+      ],
+      "ambiguity": "Low in a fitness context.",
+      "audit": {
+        "id": "c15-10-y-08",
+        "missing_aliases": [
+          "running machine"
+        ],
+        "reason": "“Treadmill” is a familiar noun, and the definition accurately describes the common exercise machine. It is not a synonym, alias, or direct hypernym or hyponym of “dumbbell.”",
+        "verdict": "pass"
+      },
+      "category": "スポーツ用品",
+      "clarity": "A clear name for a common exercise machine.",
+      "concreteness": "Highly concrete and easy to picture.",
+      "definition": "A machine with a moving belt that lets a person walk or run in place.",
+      "dxy": 0.514378547668457,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Familiar to many people.",
+      "generation_rank": 8,
+      "id": "c15-10-y-08",
+      "name": "treadmill",
+      "pair_id": "c15-10-08",
+      "pos": "noun",
+      "rank": 10,
+      "token_diff": 0,
+      "x_id": "c15-10",
+      "x_tokens": 3,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.33562145233154295,
+      "y_tokens": 3
+    },
+    {
+      "aliases": [
+        "weight bench",
+        "workout bench"
+      ],
+      "ambiguity": "Low in a fitness context.",
+      "audit": {
+        "id": "c15-10-y-09",
+        "missing_aliases": [
+          "weight bench"
+        ],
+        "reason": "“Exercise bench” is a clear noun, and the definition accurately describes a bench used for strength training. “Workout bench” is an appropriate alternate name, and the term is not a synonym, alias, or direct hypernym or hyponym of “dumbbell.”",
+        "verdict": "pass"
+      },
+      "category": "スポーツ用品",
+      "clarity": "A specific term for a recognizable piece of gym equipment.",
+      "concreteness": "Highly concrete and easy to picture.",
+      "definition": "A sturdy bench used to support a person during strength-training exercises.",
+      "dxy": 0.3717689514160156,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Familiar to people who use a gym.",
+      "generation_rank": 9,
+      "id": "c15-10-y-09",
+      "name": "exercise bench",
+      "pair_id": "c15-10-09",
+      "pos": "noun",
+      "rank": 14,
+      "token_diff": 1,
+      "x_id": "c15-10",
+      "x_tokens": 3,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.47823104858398435,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [
+        "chin-up bar"
+      ],
+      "ambiguity": "Low; the exercise equipment meaning is clear.",
+      "audit": {
+        "id": "c15-10-y-10",
+        "missing_aliases": [],
+        "reason": "“Pull-up bar” is a familiar noun, and the definition accurately describes the apparatus. “Chin-up bar” is an appropriate alternate name, and the term is not a synonym, alias, or direct hypernym or hyponym of “dumbbell.”",
+        "verdict": "pass"
+      },
+      "category": "スポーツ用品",
+      "clarity": "A clear name for a recognizable training apparatus.",
+      "concreteness": "Highly concrete and easy to picture.",
+      "definition": "A horizontal bar that a person grasps to perform pull-ups and similar exercises.",
+      "dxy": 0.1817481517791748,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Familiar to many people who exercise.",
+      "generation_rank": 10,
+      "id": "c15-10-y-10",
+      "name": "pull-up bar",
+      "pair_id": "c15-10-10",
+      "pos": "noun",
+      "rank": 17,
+      "token_diff": 0,
+      "x_id": "c15-10",
+      "x_tokens": 3,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.6682518482208252,
+      "y_tokens": 3
+    },
+    {
+      "aliases": [
+        "bike"
+      ],
+      "ambiguity": "Low; the common vehicle meaning is clear.",
+      "audit": {
+        "id": "c15-10-y-11",
+        "missing_aliases": [],
+        "reason": "“Bicycle” is a familiar noun, and the definition accurately describes the vehicle. “Bike” is an appropriate alternate name, and the term is not a synonym, alias, or direct hypernym or hyponym of “dumbbell.”",
+        "verdict": "pass"
+      },
+      "category": "スポーツ用品",
+      "clarity": "A common, clearly defined object.",
+      "concreteness": "Highly concrete and easy to picture.",
+      "definition": "A vehicle with two wheels that is powered by a person turning pedals.",
+      "dxy": 0.7808635234832764,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": true,
+      "familiarity": "Very familiar to people of all ages.",
+      "generation_rank": 11,
+      "id": "c15-10-y-11",
+      "name": "bicycle",
+      "pair_id": "c15-10-11",
+      "pos": "noun",
+      "rank": 2,
+      "token_diff": 1,
+      "x_id": "c15-10",
+      "x_tokens": 3,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.06913647651672361,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [
+        "athletic helmet"
+      ],
+      "ambiguity": "Low in a sports context.",
+      "audit": {
+        "id": "c15-10-y-12",
+        "missing_aliases": [],
+        "reason": "“Sports helmet” is a clear noun, and the broad definition accurately describes protective headwear used in sports. It is not a synonym, alias, or direct hypernym or hyponym of “dumbbell.”",
+        "verdict": "pass"
+      },
+      "category": "スポーツ用品",
+      "clarity": "A clear name for a common piece of protective gear.",
+      "concreteness": "Highly concrete and easy to picture.",
+      "definition": "A hard protective covering worn on the head during sports.",
+      "dxy": 0.6176475286483765,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Familiar to many people.",
+      "generation_rank": 12,
+      "id": "c15-10-y-12",
+      "name": "sports helmet",
+      "pair_id": "c15-10-12",
+      "pos": "noun",
+      "rank": 6,
+      "token_diff": 1,
+      "x_id": "c15-10",
+      "x_tokens": 3,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.2323524713516235,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [
+        "drinking bottle"
+      ],
+      "ambiguity": "Low; the common container meaning is clear.",
+      "audit": {
+        "id": "c15-10-y-13",
+        "missing_aliases": [
+          "drinking bottle"
+        ],
+        "reason": "“Water bottle” is a familiar noun, and the definition accurately describes its common purpose. It is not a synonym, alias, or direct hypernym or hyponym of “dumbbell.”",
+        "verdict": "pass"
+      },
+      "category": "スポーツ用品",
+      "clarity": "A simple, everyday object with a clear purpose.",
+      "concreteness": "Highly concrete and easy to picture.",
+      "definition": "A portable container used for carrying drinking water.",
+      "dxy": 0.6320263147354126,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": true,
+      "familiarity": "Very familiar to many people.",
+      "generation_rank": 13,
+      "id": "c15-10-y-13",
+      "name": "water bottle",
+      "pair_id": "c15-10-13",
+      "pos": "noun",
+      "rank": 4,
+      "token_diff": 1,
+      "x_id": "c15-10",
+      "x_tokens": 3,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.21797368526458738,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Low; the timing device meaning is clear.",
+      "audit": {
+        "id": "c15-10-y-14",
+        "missing_aliases": [],
+        "reason": "“Stopwatch” is a familiar noun, and the definition accurately describes its time-measuring function. It is not a synonym, alias, or direct hypernym or hyponym of “dumbbell.”",
+        "verdict": "pass"
+      },
+      "category": "スポーツ用品",
+      "clarity": "A specific name for a common timing instrument.",
+      "concreteness": "Concrete and easy to picture.",
+      "definition": "A handheld timekeeping device used to measure how long an event takes.",
+      "dxy": 0.5716086030006409,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Familiar to many people.",
+      "generation_rank": 14,
+      "id": "c15-10-y-14",
+      "name": "stopwatch",
+      "pair_id": "c15-10-14",
+      "pos": "noun",
+      "rank": 8,
+      "token_diff": 1,
+      "x_id": "c15-10",
+      "x_tokens": 3,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.2783913969993591,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [
+        "knapsack",
+        "rucksack"
+      ],
+      "ambiguity": "Low; the common bag meaning is clear.",
+      "audit": {
+        "id": "c15-10-y-15",
+        "missing_aliases": [
+          "knapsack"
+        ],
+        "reason": "“Backpack” is a familiar noun, and the definition clearly describes the bag. “Rucksack” is an appropriate alternate name, and the term is not a synonym, alias, or direct hypernym or hyponym of “dumbbell.”",
+        "verdict": "pass"
+      },
+      "category": "スポーツ用品",
+      "clarity": "A common object described in a straightforward way.",
+      "concreteness": "Highly concrete and easy to picture.",
+      "definition": "A bag carried on the back with shoulder straps.",
+      "dxy": 0.6029216051101685,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Very familiar to many people.",
+      "generation_rank": 15,
+      "id": "c15-10-y-15",
+      "name": "backpack",
+      "pair_id": "c15-10-15",
+      "pos": "noun",
+      "rank": 7,
+      "token_diff": 1,
+      "x_id": "c15-10",
+      "x_tokens": 3,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.24707839488983152,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Low; the common hand-tool meaning is clear.",
+      "audit": {
+        "id": "c15-10-y-16",
+        "missing_aliases": [],
+        "reason": "“Hammer” is a familiar noun, and the definition accurately describes the common hand tool. It is not a synonym, alias, or direct hypernym or hyponym of “dumbbell.”",
+        "verdict": "pass"
+      },
+      "category": "スポーツ用品",
+      "clarity": "A clear name for a common household and workshop tool.",
+      "concreteness": "Highly concrete and easy to picture.",
+      "definition": "A hand tool with a heavy head used for striking objects.",
+      "dxy": 0.5412355661392212,
+      "eligible": false,
+      "excluded_reasons": [
+        "token_difference"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "Very familiar to many people.",
+      "generation_rank": 16,
+      "id": "c15-10-y-16",
+      "name": "hammer",
+      "pair_id": "c15-10-16",
+      "pos": "noun",
+      "rank": null,
+      "token_diff": 2,
+      "x_id": "c15-10",
+      "x_tokens": 3,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.3087644338607788,
+      "y_tokens": 1
+    },
+    {
+      "aliases": [
+        "torch"
+      ],
+      "ambiguity": "Low in American English; the portable light meaning is clear.",
+      "audit": {
+        "id": "c15-10-y-17",
+        "missing_aliases": [],
+        "reason": "“Flashlight” is a familiar noun, and the definition accurately describes the portable electric light. “Torch” is an appropriate regional alternate name, and the term is not a synonym, alias, or direct hypernym or hyponym of “dumbbell.”",
+        "verdict": "pass"
+      },
+      "category": "スポーツ用品",
+      "clarity": "A common object with a clear function.",
+      "concreteness": "Highly concrete and easy to picture.",
+      "definition": "A portable electric light powered by batteries.",
+      "dxy": 0.7141875624656677,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": true,
+      "familiarity": "Very familiar to many people.",
+      "generation_rank": 17,
+      "id": "c15-10-y-17",
+      "name": "flashlight",
+      "pair_id": "c15-10-17",
+      "pos": "noun",
+      "rank": 3,
+      "token_diff": 1,
+      "x_id": "c15-10",
+      "x_tokens": 3,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.13581243753433225,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [
+        "skillet"
+      ],
+      "ambiguity": "Low; the cooking utensil meaning is clear.",
+      "audit": {
+        "id": "c15-10-y-18",
+        "missing_aliases": [],
+        "reason": "“Frying pan” is a familiar noun, and the definition accurately describes the cooking utensil. “Skillet” is an appropriate alternate name, and the term is not a synonym, alias, or direct hypernym or hyponym of “dumbbell.”",
+        "verdict": "pass"
+      },
+      "category": "スポーツ用品",
+      "clarity": "A recognizable kitchen object described precisely.",
+      "concreteness": "Highly concrete and easy to picture.",
+      "definition": "A shallow, flat-bottomed pan with a long handle used for cooking food.",
+      "dxy": 0.6315760016441345,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": true,
+      "familiarity": "Very familiar to many people.",
+      "generation_rank": 18,
+      "id": "c15-10-y-18",
+      "name": "frying pan",
+      "pair_id": "c15-10-18",
+      "pos": "noun",
+      "rank": 5,
+      "token_diff": 0,
+      "x_id": "c15-10",
+      "x_tokens": 3,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.21842399835586546,
+      "y_tokens": 3
+    },
+    {
+      "aliases": [
+        "mic",
+        "mike"
+      ],
+      "ambiguity": "Low; the audio device meaning is clear.",
+      "audit": {
+        "id": "c15-10-y-19",
+        "missing_aliases": [
+          "mike"
+        ],
+        "reason": "“Microphone” is a familiar noun, and the definition accurately describes its function. “Mic” is an appropriate shortened name, and the term is not a synonym, alias, or direct hypernym or hyponym of “dumbbell.”",
+        "verdict": "pass"
+      },
+      "category": "スポーツ用品",
+      "clarity": "A specific name for a widely used audio device.",
+      "concreteness": "Concrete and easy to picture.",
+      "definition": "A device that converts sound into an electrical signal for recording or amplification.",
+      "dxy": 0.7931228876113892,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": true,
+      "familiarity": "Familiar to many people.",
+      "generation_rank": 19,
+      "id": "c15-10-y-19",
+      "name": "microphone",
+      "pair_id": "c15-10-19",
+      "pos": "noun",
+      "rank": 1,
+      "token_diff": 1,
+      "x_id": "c15-10",
+      "x_tokens": 3,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.05687711238861082,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Low; the printed reading material meaning is clear.",
+      "audit": {
+        "id": "c15-10-y-20",
+        "missing_aliases": [],
+        "reason": "“Book” is a familiar noun, and the definition accurately describes a bound set of written or printed pages. It is not a synonym, alias, or direct hypernym or hyponym of “dumbbell.”",
+        "verdict": "pass"
+      },
+      "category": "スポーツ用品",
+      "clarity": "A common object with a simple, clear definition.",
+      "concreteness": "Highly concrete and easy to picture.",
+      "definition": "A set of written or printed pages bound together inside a cover.",
+      "dxy": 0.7979779243469238,
+      "eligible": false,
+      "excluded_reasons": [
+        "token_difference"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "Very familiar to people of all ages.",
+      "generation_rank": 20,
+      "id": "c15-10-y-20",
+      "name": "book",
+      "pair_id": "c15-10-20",
+      "pos": "noun",
+      "rank": null,
+      "token_diff": 2,
+      "x_id": "c15-10",
+      "x_tokens": 3,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.05202207565307615,
+      "y_tokens": 1
+    }
+  ]
+}

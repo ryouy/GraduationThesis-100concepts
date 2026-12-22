@@ -1,0 +1,748 @@
+{
+  "models": {
+    "api": {
+      "model": "gpt-6-luna",
+      "reasoning_effort": "medium",
+      "temperature": null
+    },
+    "embedding": {
+      "id": "sentence-transformers/all-mpnet-base-v2",
+      "revision": "e8c3b32edf5434bc2275fc9bab85f82640a19130"
+    },
+    "models": {
+      "0.5B": {
+        "hidden_size": 896,
+        "id": "Qwen/Qwen2.5-0.5B-Instruct",
+        "layers": 24,
+        "revision": "7ae557604adf67be50417f59c2c2f167def9a775"
+      },
+      "1.5B": {
+        "id": "Qwen/Qwen2.5-1.5B-Instruct",
+        "revision": null
+      },
+      "3B": {
+        "id": "Qwen/Qwen2.5-3B-Instruct",
+        "revision": null
+      },
+      "7B": {
+        "id": "Qwen/Qwen2.5-7B-Instruct",
+        "revision": null
+      }
+    },
+    "primary": "0.5B"
+  },
+  "x": {
+    "aliases": [
+      "aircraft pilot",
+      "aviator"
+    ],
+    "ambiguity": "Can also refer to someone who operates a boat.",
+    "audit": {
+      "id": "c19-08",
+      "missing_aliases": [],
+      "reason": "A familiar noun with a clear and accurate aircraft-related definition. The word has other senses, but the definition resolves the relevant ambiguity.",
+      "verdict": "pass"
+    },
+    "category": "職業",
+    "clarity": "A clear occupation when used for aircraft.",
+    "concreteness": "A clearly identifiable person.",
+    "definition": "A person trained to operate an aircraft.",
+    "excluded_reasons": [],
+    "familiarity": "Very familiar in everyday English.",
+    "generation_rank": 8,
+    "id": "c19-08",
+    "name": "pilot",
+    "pos": "noun"
+  },
+  "y_candidates": [
+    {
+      "aliases": [
+        "air traffic control officer",
+        "air traffic control specialist",
+        "air traffic controller (ATC)"
+      ],
+      "ambiguity": "Usually refers to an aviation occupation.",
+      "audit": {
+        "id": "c19-08-y-01",
+        "missing_aliases": [
+          "air traffic control specialist",
+          "air traffic controller (ATC)"
+        ],
+        "reason": "A familiar noun with a clear, accurate definition of an aviation occupation. It is distinct from an aircraft pilot.",
+        "verdict": "pass"
+      },
+      "category": "職業",
+      "clarity": "A clear occupation closely related to aviation.",
+      "concreteness": "A clearly identifiable person.",
+      "definition": "A person who directs the movement of aircraft in controlled airspace and at airports.",
+      "dxy": 0.47088706493377686,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Commonly known.",
+      "generation_rank": 1,
+      "id": "c19-08-y-01",
+      "name": "air traffic controller",
+      "pair_id": "c19-08-01",
+      "pos": "noun",
+      "rank": 17,
+      "token_diff": 1,
+      "x_id": "c19-08",
+      "x_tokens": 2,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.3791129350662231,
+      "y_tokens": 3
+    },
+    {
+      "aliases": [
+        "air hostess",
+        "cabin crew member",
+        "steward",
+        "stewardess"
+      ],
+      "ambiguity": "Usually refers to a commercial aviation occupation.",
+      "audit": {
+        "id": "c19-08-y-02",
+        "missing_aliases": [
+          "steward",
+          "stewardess",
+          "air hostess"
+        ],
+        "reason": "A familiar noun with a clear and accurate definition. The listed alias is appropriate, and the occupation is distinct from an aircraft pilot.",
+        "verdict": "pass"
+      },
+      "category": "職業",
+      "clarity": "A clear aircraft-related occupation.",
+      "concreteness": "A clearly identifiable person.",
+      "definition": "A person who looks after passengers aboard an aircraft.",
+      "dxy": 0.3781224489212036,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Very familiar in everyday English.",
+      "generation_rank": 2,
+      "id": "c19-08-y-02",
+      "name": "flight attendant",
+      "pair_id": "c19-08-02",
+      "pos": "noun",
+      "rank": 18,
+      "token_diff": 0,
+      "x_id": "c19-08",
+      "x_tokens": 2,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.47187755107879636,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [
+        "aircraft maintenance technician",
+        "airplane mechanic",
+        "aviation mechanic"
+      ],
+      "ambiguity": "Usually refers to a person who maintains aircraft.",
+      "audit": {
+        "id": "c19-08-y-03",
+        "missing_aliases": [
+          "aircraft maintenance technician"
+        ],
+        "reason": "A familiar noun with a clear and accurate definition of aircraft maintenance work. It is distinct from an aircraft pilot.",
+        "verdict": "pass"
+      },
+      "category": "職業",
+      "clarity": "A clear occupation in aviation.",
+      "concreteness": "A clearly identifiable person.",
+      "definition": "A person who inspects and repairs aircraft.",
+      "dxy": 0.3195297122001648,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Commonly known.",
+      "generation_rank": 3,
+      "id": "c19-08-y-03",
+      "name": "aircraft mechanic",
+      "pair_id": "c19-08-03",
+      "pos": "noun",
+      "rank": 20,
+      "token_diff": 1,
+      "x_id": "c19-08",
+      "x_tokens": 2,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.5304702877998352,
+      "y_tokens": 3
+    },
+    {
+      "aliases": [
+        "cosmonaut",
+        "space traveler"
+      ],
+      "ambiguity": "Usually refers to a trained space traveler.",
+      "audit": {
+        "id": "c19-08-y-04",
+        "missing_aliases": [
+          "cosmonaut"
+        ],
+        "reason": "A familiar noun with a clear definition. The occupation is distinct from an aircraft pilot.",
+        "verdict": "pass"
+      },
+      "category": "職業",
+      "clarity": "A clear occupation related to spaceflight.",
+      "concreteness": "A clearly identifiable person.",
+      "definition": "A person trained to travel and work in space.",
+      "dxy": 0.32381272315979004,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Very familiar in everyday English.",
+      "generation_rank": 4,
+      "id": "c19-08-y-04",
+      "name": "astronaut",
+      "pair_id": "c19-08-04",
+      "pos": "noun",
+      "rank": 19,
+      "token_diff": 0,
+      "x_id": "c19-08",
+      "x_tokens": 2,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.5261872768402099,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Can refer to navigation by air, sea, or land.",
+      "audit": {
+        "id": "c19-08-y-05",
+        "missing_aliases": [],
+        "reason": "A familiar noun with a clear, broadly accurate definition. Its scope includes navigation by different modes of travel, but it is not synonymous with an aircraft pilot.",
+        "verdict": "pass"
+      },
+      "category": "職業",
+      "clarity": "A clear role involving travel and route planning.",
+      "concreteness": "A clearly identifiable person.",
+      "definition": "A person who plans and directs the course of a journey.",
+      "dxy": 0.6787352561950684,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Commonly known.",
+      "generation_rank": 5,
+      "id": "c19-08-y-05",
+      "name": "navigator",
+      "pair_id": "c19-08-05",
+      "pos": "noun",
+      "rank": 6,
+      "token_diff": 1,
+      "x_id": "c19-08",
+      "x_tokens": 2,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.17126474380493162,
+      "y_tokens": 1
+    },
+    {
+      "aliases": [
+        "master of a ship",
+        "ship's captain",
+        "shipmaster"
+      ],
+      "ambiguity": "Usually means the commanding officer of a vessel.",
+      "audit": {
+        "id": "c19-08-y-06",
+        "missing_aliases": [
+          "shipmaster",
+          "master of a ship"
+        ],
+        "reason": "A familiar noun with a clear and accurate maritime definition. It is distinct from an aircraft pilot.",
+        "verdict": "pass"
+      },
+      "category": "職業",
+      "clarity": "A clear maritime occupation.",
+      "concreteness": "A clearly identifiable person.",
+      "definition": "The person in command of a ship.",
+      "dxy": 0.5402851104736328,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Very familiar in everyday English.",
+      "generation_rank": 6,
+      "id": "c19-08-y-06",
+      "name": "ship captain",
+      "pair_id": "c19-08-06",
+      "pos": "noun",
+      "rank": 16,
+      "token_diff": 0,
+      "x_id": "c19-08",
+      "x_tokens": 2,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.30971488952636717,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [
+        "railway conductor",
+        "railway guard",
+        "train guard"
+      ],
+      "ambiguity": "In some places, the title can refer to different railway duties.",
+      "audit": {
+        "id": "c19-08-y-07",
+        "missing_aliases": [
+          "train guard",
+          "railway guard"
+        ],
+        "reason": "A familiar noun with a generally accurate definition; railway duties vary by region, as the ambiguity note indicates. It is distinct from an aircraft pilot.",
+        "verdict": "pass"
+      },
+      "category": "職業",
+      "clarity": "A clear occupation in rail transport.",
+      "concreteness": "A clearly identifiable person.",
+      "definition": "A person responsible for overseeing the operation of a train and its passengers.",
+      "dxy": 0.5814877152442932,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Commonly known.",
+      "generation_rank": 7,
+      "id": "c19-08-y-07",
+      "name": "train conductor",
+      "pair_id": "c19-08-07",
+      "pos": "noun",
+      "rank": 15,
+      "token_diff": 0,
+      "x_id": "c19-08",
+      "x_tokens": 2,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.26851228475570676,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [
+        "bus operator"
+      ],
+      "ambiguity": "Usually refers to someone who drives a passenger bus.",
+      "audit": {
+        "id": "c19-08-y-08",
+        "missing_aliases": [],
+        "reason": "A familiar noun with a clear and accurate definition. The listed alias is appropriate, and the occupation is distinct from an aircraft pilot.",
+        "verdict": "pass"
+      },
+      "category": "職業",
+      "clarity": "A clear transport occupation.",
+      "concreteness": "A clearly identifiable person.",
+      "definition": "A person whose job is to drive a bus.",
+      "dxy": 0.6507965326309204,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Very familiar in everyday English.",
+      "generation_rank": 8,
+      "id": "c19-08-y-08",
+      "name": "bus driver",
+      "pair_id": "c19-08-08",
+      "pos": "noun",
+      "rank": 9,
+      "token_diff": 0,
+      "x_id": "c19-08",
+      "x_tokens": 2,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.19920346736907957,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Usually refers to a physician who specializes in surgery.",
+      "audit": {
+        "id": "c19-08-y-09",
+        "missing_aliases": [],
+        "reason": "A very familiar noun with a clear and accurate definition of a medical occupation. It is distinct from an aircraft pilot.",
+        "verdict": "pass"
+      },
+      "category": "職業",
+      "clarity": "A clear medical occupation.",
+      "concreteness": "A clearly identifiable person.",
+      "definition": "A doctor who performs operations on patients.",
+      "dxy": 0.6604888439178467,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Very familiar in everyday English.",
+      "generation_rank": 9,
+      "id": "c19-08-y-09",
+      "name": "surgeon",
+      "pair_id": "c19-08-09",
+      "pos": "noun",
+      "rank": 7,
+      "token_diff": 1,
+      "x_id": "c19-08",
+      "x_tokens": 2,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.1895111560821533,
+      "y_tokens": 3
+    },
+    {
+      "aliases": [
+        "fireman",
+        "firewoman"
+      ],
+      "ambiguity": "The gender-neutral term is standard.",
+      "audit": {
+        "id": "c19-08-y-10",
+        "missing_aliases": [],
+        "reason": "A very familiar noun with a clear and accurate definition. The listed gendered alternatives are recognizable, and the occupation is distinct from an aircraft pilot.",
+        "verdict": "pass"
+      },
+      "category": "職業",
+      "clarity": "A clear emergency-service occupation.",
+      "concreteness": "A clearly identifiable person.",
+      "definition": "A person whose job is to put out fires and help in emergencies.",
+      "dxy": 0.6552746295928955,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Very familiar in everyday English.",
+      "generation_rank": 10,
+      "id": "c19-08-y-10",
+      "name": "firefighter",
+      "pair_id": "c19-08-10",
+      "pos": "noun",
+      "rank": 8,
+      "token_diff": 0,
+      "x_id": "c19-08",
+      "x_tokens": 2,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.19472537040710447,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [
+        "educator"
+      ],
+      "ambiguity": "Can refer to people who teach in many settings.",
+      "audit": {
+        "id": "c19-08-y-11",
+        "missing_aliases": [],
+        "reason": "A very familiar noun with a clear, accurate definition. The listed alias is broad but relevant, and the occupation is distinct from an aircraft pilot.",
+        "verdict": "pass"
+      },
+      "category": "職業",
+      "clarity": "A clear occupation in education.",
+      "concreteness": "A clearly identifiable person.",
+      "definition": "A person who helps others learn, especially in a school.",
+      "dxy": 0.6330310106277466,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Very familiar in everyday English.",
+      "generation_rank": 11,
+      "id": "c19-08-y-11",
+      "name": "teacher",
+      "pair_id": "c19-08-11",
+      "pos": "noun",
+      "rank": 11,
+      "token_diff": 1,
+      "x_id": "c19-08",
+      "x_tokens": 2,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.2169689893722534,
+      "y_tokens": 1
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Can describe a professional or an enthusiastic amateur.",
+      "audit": {
+        "id": "c19-08-y-12",
+        "missing_aliases": [],
+        "reason": "A very familiar noun with a clear and accurate definition that allows for both professional and amateur photographers. It is distinct from an aircraft pilot.",
+        "verdict": "pass"
+      },
+      "category": "職業",
+      "clarity": "A clear occupation involving images.",
+      "concreteness": "A clearly identifiable person.",
+      "definition": "A person who takes photographs, especially as a job.",
+      "dxy": 0.723723292350769,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": true,
+      "familiarity": "Very familiar in everyday English.",
+      "generation_rank": 12,
+      "id": "c19-08-y-12",
+      "name": "photographer",
+      "pair_id": "c19-08-12",
+      "pos": "noun",
+      "rank": 2,
+      "token_diff": 0,
+      "x_id": "c19-08",
+      "x_tokens": 2,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.12627670764923093,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [
+        "mariner",
+        "seafarer"
+      ],
+      "ambiguity": "Can refer to a maritime worker or a person who sails for recreation.",
+      "audit": {
+        "id": "c19-08-y-13",
+        "missing_aliases": [
+          "mariner"
+        ],
+        "reason": "A very familiar noun with a broad but accurate definition. The listed alias is appropriate, and the role is distinct from an aircraft pilot.",
+        "verdict": "pass"
+      },
+      "category": "職業",
+      "clarity": "A clear person-related concept associated with ships.",
+      "concreteness": "A clearly identifiable person.",
+      "definition": "A person who works or travels on a ship.",
+      "dxy": 0.5925368070602417,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Very familiar in everyday English.",
+      "generation_rank": 13,
+      "id": "c19-08-y-13",
+      "name": "sailor",
+      "pair_id": "c19-08-13",
+      "pos": "noun",
+      "rank": 13,
+      "token_diff": 1,
+      "x_id": "c19-08",
+      "x_tokens": 2,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.2574631929397583,
+      "y_tokens": 3
+    },
+    {
+      "aliases": [
+        "traveler"
+      ],
+      "ambiguity": "Can refer to someone traveling by air, land, or water.",
+      "audit": {
+        "id": "c19-08-y-14",
+        "missing_aliases": [],
+        "reason": "A very familiar noun with a clear definition distinguishing a passenger from a vehicle operator. It is not synonymous with an aircraft pilot.",
+        "verdict": "pass"
+      },
+      "category": "職業",
+      "clarity": "A clear travel-related role distinct from the operator.",
+      "concreteness": "A clearly identifiable person.",
+      "definition": "A person traveling in a vehicle without operating it.",
+      "dxy": 0.6199082732200623,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Very familiar in everyday English.",
+      "generation_rank": 14,
+      "id": "c19-08-y-14",
+      "name": "passenger",
+      "pair_id": "c19-08-14",
+      "pos": "noun",
+      "rank": 12,
+      "token_diff": 0,
+      "x_id": "c19-08",
+      "x_tokens": 2,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.23009172677993772,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [
+        "chopper"
+      ],
+      "ambiguity": "Can refer to civilian or military aircraft of this kind.",
+      "audit": {
+        "id": "c19-08-y-15",
+        "missing_aliases": [],
+        "reason": "A very familiar noun with a clear and accurate definition of an aircraft type. It is distinct from an aircraft pilot.",
+        "verdict": "pass"
+      },
+      "category": "職業",
+      "clarity": "A clear type of aircraft.",
+      "concreteness": "A visible, physical vehicle.",
+      "definition": "An aircraft that is lifted and propelled by rotating blades.",
+      "dxy": 0.589937150478363,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Very familiar in everyday English.",
+      "generation_rank": 15,
+      "id": "c19-08-y-15",
+      "name": "helicopter",
+      "pair_id": "c19-08-15",
+      "pos": "noun",
+      "rank": 14,
+      "token_diff": 0,
+      "x_id": "c19-08",
+      "x_tokens": 2,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.26006284952163694,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [
+        "airstrip"
+      ],
+      "ambiguity": "Can also refer to a platform used by models.",
+      "audit": {
+        "id": "c19-08-y-16",
+        "missing_aliases": [],
+        "reason": "A very familiar noun with a clear and accurate definition. The listed alias is appropriate, and the object is distinct from an aircraft pilot.",
+        "verdict": "pass"
+      },
+      "category": "職業",
+      "clarity": "A clear airport feature.",
+      "concreteness": "A visible, physical structure.",
+      "definition": "A prepared strip of ground on which aircraft take off and land.",
+      "dxy": 0.6871618628501892,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": true,
+      "familiarity": "Very familiar in everyday English.",
+      "generation_rank": 16,
+      "id": "c19-08-y-16",
+      "name": "runway",
+      "pair_id": "c19-08-16",
+      "pos": "noun",
+      "rank": 5,
+      "token_diff": 0,
+      "x_id": "c19-08",
+      "x_tokens": 2,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.16283813714981077,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [
+        "flight deck"
+      ],
+      "ambiguity": "The term is also used for control areas in some other vehicles.",
+      "audit": {
+        "id": "c19-08-y-17",
+        "missing_aliases": [],
+        "reason": "A very familiar noun with a clear and accurate aircraft-related definition. The listed alias is appropriate, and the object is distinct from an aircraft pilot.",
+        "verdict": "pass"
+      },
+      "category": "職業",
+      "clarity": "A clear aircraft component.",
+      "concreteness": "A physical part of an aircraft.",
+      "definition": "The compartment in an aircraft where its controls are located.",
+      "dxy": 0.6330586671829224,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Very familiar in everyday English.",
+      "generation_rank": 17,
+      "id": "c19-08-y-17",
+      "name": "cockpit",
+      "pair_id": "c19-08-17",
+      "pos": "noun",
+      "rank": 10,
+      "token_diff": 0,
+      "x_id": "c19-08",
+      "x_tokens": 2,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.21694133281707761,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [
+        "airfield"
+      ],
+      "ambiguity": "An airfield may lack the passenger facilities of a large airport.",
+      "audit": {
+        "id": "c19-08-y-18",
+        "missing_aliases": [],
+        "reason": "A very familiar noun with a generally accurate definition of an airport. The listed alias is related but can refer more broadly to a place for aircraft, and the location is distinct from an aircraft pilot.",
+        "verdict": "pass"
+      },
+      "category": "職業",
+      "clarity": "A clear location associated with air travel.",
+      "concreteness": "A visible, physical place.",
+      "definition": "A place where aircraft take off and land and where passengers can board them.",
+      "dxy": 0.7130531668663025,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": true,
+      "familiarity": "Very familiar in everyday English.",
+      "generation_rank": 18,
+      "id": "c19-08-y-18",
+      "name": "airport",
+      "pair_id": "c19-08-18",
+      "pos": "noun",
+      "rank": 4,
+      "token_diff": 1,
+      "x_id": "c19-08",
+      "x_tokens": 2,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.1369468331336975,
+      "y_tokens": 1
+    },
+    {
+      "aliases": [
+        "air carrier"
+      ],
+      "ambiguity": "Can refer to the company or, informally, its brand.",
+      "audit": {
+        "id": "c19-08-y-19",
+        "missing_aliases": [],
+        "reason": "A very familiar noun with a clear and accurate definition of an air transport company. The listed alias is appropriate, and the organization is distinct from an aircraft pilot.",
+        "verdict": "pass"
+      },
+      "category": "職業",
+      "clarity": "A clear business in air transport.",
+      "concreteness": "An identifiable organization.",
+      "definition": "A company that provides regular air transport for passengers or cargo.",
+      "dxy": 0.7155957221984863,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": true,
+      "familiarity": "Very familiar in everyday English.",
+      "generation_rank": 19,
+      "id": "c19-08-y-19",
+      "name": "airline",
+      "pair_id": "c19-08-19",
+      "pos": "noun",
+      "rank": 3,
+      "token_diff": 0,
+      "x_id": "c19-08",
+      "x_tokens": 2,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.13440427780151365,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [
+        "chute"
+      ],
+      "ambiguity": "Can refer to equipment used for sport, rescue, or military purposes.",
+      "audit": {
+        "id": "c19-08-y-20",
+        "missing_aliases": [
+          "chute"
+        ],
+        "reason": "A very familiar noun with a clear and accurate definition. The equipment is distinct from an aircraft pilot.",
+        "verdict": "pass"
+      },
+      "category": "職業",
+      "clarity": "A clear object associated with air travel and descent.",
+      "concreteness": "A tangible piece of equipment.",
+      "definition": "A device that slows the fall of a person or object through the air.",
+      "dxy": 0.7812712788581848,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": true,
+      "familiarity": "Very familiar in everyday English.",
+      "generation_rank": 20,
+      "id": "c19-08-y-20",
+      "name": "parachute",
+      "pair_id": "c19-08-20",
+      "pos": "noun",
+      "rank": 1,
+      "token_diff": 1,
+      "x_id": "c19-08",
+      "x_tokens": 2,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.06872872114181516,
+      "y_tokens": 3
+    }
+  ]
+}

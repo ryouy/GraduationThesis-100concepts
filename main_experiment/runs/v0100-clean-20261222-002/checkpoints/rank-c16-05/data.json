@@ -1,0 +1,741 @@
+{
+  "models": {
+    "api": {
+      "model": "gpt-6-luna",
+      "reasoning_effort": "medium",
+      "temperature": null
+    },
+    "embedding": {
+      "id": "sentence-transformers/all-mpnet-base-v2",
+      "revision": "e8c3b32edf5434bc2275fc9bab85f82640a19130"
+    },
+    "models": {
+      "0.5B": {
+        "hidden_size": 896,
+        "id": "Qwen/Qwen2.5-0.5B-Instruct",
+        "layers": 24,
+        "revision": "7ae557604adf67be50417f59c2c2f167def9a775"
+      },
+      "1.5B": {
+        "id": "Qwen/Qwen2.5-1.5B-Instruct",
+        "revision": null
+      },
+      "3B": {
+        "id": "Qwen/Qwen2.5-3B-Instruct",
+        "revision": null
+      },
+      "7B": {
+        "id": "Qwen/Qwen2.5-7B-Instruct",
+        "revision": null
+      }
+    },
+    "primary": "0.5B"
+  },
+  "x": {
+    "aliases": [
+      "tablet computer"
+    ],
+    "ambiguity": "Medium; the word can also refer to a small solid dose of medicine.",
+    "audit": {
+      "id": "c16-05",
+      "missing_aliases": [],
+      "reason": "Clear and broadly accurate in the electronics context. The definition describes a common tablet form; attachable keyboards do not make it inaccurate, and the alternate medicine sense is acknowledged.",
+      "verdict": "pass"
+    },
+    "category": "電子機器",
+    "clarity": "Clear when used in an electronics context.",
+    "concreteness": "Very high; a physical device.",
+    "definition": "A tablet is a portable computer with a touchscreen and no built-in physical keyboard.",
+    "excluded_reasons": [],
+    "familiarity": "High; a common personal device.",
+    "generation_rank": 5,
+    "id": "c16-05",
+    "name": "Tablet",
+    "pos": "noun"
+  },
+  "y_candidates": [
+    {
+      "aliases": [
+        "laptop",
+        "notebook computer"
+      ],
+      "ambiguity": "Low; the term clearly refers to a portable computer.",
+      "audit": {
+        "id": "c16-05-y-01",
+        "missing_aliases": [],
+        "reason": "A familiar device, clearly and accurately defined. It is a noun and is neither synonymous with nor a direct hypernym or hyponym of a tablet.",
+        "verdict": "pass"
+      },
+      "category": "電子機器",
+      "clarity": "Clear in everyday technology contexts.",
+      "concreteness": "Very high; a physical device.",
+      "definition": "A laptop computer is a portable computer with a hinged screen and a built-in keyboard.",
+      "dxy": 0.3803672790527344,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "High; a common personal device.",
+      "generation_rank": 1,
+      "id": "c16-05-y-01",
+      "name": "Laptop computer",
+      "pair_id": "c16-05-01",
+      "pos": "noun",
+      "rank": 20,
+      "token_diff": 1,
+      "x_id": "c16-05",
+      "x_tokens": 2,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.4696327209472656,
+      "y_tokens": 3
+    },
+    {
+      "aliases": [
+        "mobile phone",
+        "smart phone"
+      ],
+      "ambiguity": "Low; the term commonly refers to an internet-connected phone.",
+      "audit": {
+        "id": "c16-05-y-02",
+        "missing_aliases": [],
+        "reason": "A highly familiar device, clearly and accurately defined. It is a noun and is neither synonymous with nor a direct hypernym or hyponym of a tablet; “mobile phone” is broader than smartphone but is commonly used for one.",
+        "verdict": "pass"
+      },
+      "category": "電子機器",
+      "clarity": "Clear in everyday technology contexts.",
+      "concreteness": "Very high; a physical device.",
+      "definition": "A smartphone is a mobile phone that runs applications and connects to the internet.",
+      "dxy": 0.5842538475990295,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "High; a common personal device.",
+      "generation_rank": 2,
+      "id": "c16-05-y-02",
+      "name": "Smartphone",
+      "pair_id": "c16-05-02",
+      "pos": "noun",
+      "rank": 13,
+      "token_diff": 0,
+      "x_id": "c16-05",
+      "x_tokens": 2,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.26574615240097044,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [
+        "e-book reader",
+        "ebook reader",
+        "electronic reader"
+      ],
+      "ambiguity": "Low; the term clearly refers to a digital reading device.",
+      "audit": {
+        "id": "c16-05-y-03",
+        "missing_aliases": [
+          "e-book reader"
+        ],
+        "reason": "A familiar device, clearly and accurately defined. It is a noun and is neither synonymous with nor a direct hypernym or hyponym of a tablet.",
+        "verdict": "pass"
+      },
+      "category": "電子機器",
+      "clarity": "Clear in consumer technology contexts.",
+      "concreteness": "Very high; a physical device.",
+      "definition": "An e-reader is a portable electronic device designed primarily for reading digital books.",
+      "dxy": 0.5099318623542786,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "High; a common consumer device.",
+      "generation_rank": 3,
+      "id": "c16-05-y-03",
+      "name": "E-reader",
+      "pair_id": "c16-05-03",
+      "pos": "noun",
+      "rank": 17,
+      "token_diff": 0,
+      "x_id": "c16-05",
+      "x_tokens": 2,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.3400681376457214,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [
+        "handheld console",
+        "handheld game console",
+        "handheld gaming system"
+      ],
+      "ambiguity": "Low; the term clearly refers to a handheld gaming device.",
+      "audit": {
+        "id": "c16-05-y-04",
+        "missing_aliases": [
+          "handheld console"
+        ],
+        "reason": "A familiar device, clearly and accurately defined. It is a noun and is neither synonymous with nor a direct hypernym or hyponym of a tablet.",
+        "verdict": "pass"
+      },
+      "category": "電子機器",
+      "clarity": "Clear in gaming contexts.",
+      "concreteness": "Very high; a physical device.",
+      "definition": "A portable game console is a handheld electronic device designed for playing video games.",
+      "dxy": 0.5593193769454956,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "High; a familiar consumer device.",
+      "generation_rank": 4,
+      "id": "c16-05-y-04",
+      "name": "Portable game console",
+      "pair_id": "c16-05-04",
+      "pos": "noun",
+      "rank": 14,
+      "token_diff": 1,
+      "x_id": "c16-05",
+      "x_tokens": 2,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.2906806230545044,
+      "y_tokens": 3
+    },
+    {
+      "aliases": [
+        "desktop",
+        "desktop PC"
+      ],
+      "ambiguity": "Low; the term commonly refers to a stationary personal computer.",
+      "audit": {
+        "id": "c16-05-y-05",
+        "missing_aliases": [],
+        "reason": "A familiar device, clearly and accurately defined. It is a noun and is neither synonymous with nor a direct hypernym or hyponym of a tablet.",
+        "verdict": "pass"
+      },
+      "category": "電子機器",
+      "clarity": "Clear in everyday technology contexts.",
+      "concreteness": "Very high; a physical device.",
+      "definition": "A desktop computer is a personal computer designed to remain in one location during use.",
+      "dxy": 0.6009795069694519,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "High; a common type of computer.",
+      "generation_rank": 5,
+      "id": "c16-05-y-05",
+      "name": "Desktop computer",
+      "pair_id": "c16-05-05",
+      "pos": "noun",
+      "rank": 12,
+      "token_diff": 0,
+      "x_id": "c16-05",
+      "x_tokens": 2,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.24902049303054807,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [
+        "smart watch"
+      ],
+      "ambiguity": "Low; the term clearly refers to a wearable electronic device.",
+      "audit": {
+        "id": "c16-05-y-06",
+        "missing_aliases": [],
+        "reason": "A familiar wearable, clearly and accurately defined. It is a noun and is neither synonymous with nor a direct hypernym or hyponym of a tablet.",
+        "verdict": "pass"
+      },
+      "category": "電子機器",
+      "clarity": "Clear in consumer technology contexts.",
+      "concreteness": "Very high; a physical device.",
+      "definition": "A smartwatch is a wrist-worn electronic device that provides digital functions such as notifications and fitness tracking.",
+      "dxy": 0.6780358552932739,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": true,
+      "familiarity": "High; a common wearable device.",
+      "generation_rank": 6,
+      "id": "c16-05-y-06",
+      "name": "Smartwatch",
+      "pair_id": "c16-05-06",
+      "pos": "noun",
+      "rank": 4,
+      "token_diff": 0,
+      "x_id": "c16-05",
+      "x_tokens": 2,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.17196414470672605,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [
+        "digital photographic camera"
+      ],
+      "ambiguity": "Low; the term clearly refers to an electronic camera.",
+      "audit": {
+        "id": "c16-05-y-07",
+        "missing_aliases": [],
+        "reason": "A familiar device, clearly and accurately defined. It is a noun and is neither synonymous with nor a direct hypernym or hyponym of a tablet.",
+        "verdict": "pass"
+      },
+      "category": "電子機器",
+      "clarity": "Clear in photography contexts.",
+      "concreteness": "Very high; a physical device.",
+      "definition": "A digital camera is a device that records photographs as electronic image files.",
+      "dxy": 0.6617175340652466,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": true,
+      "familiarity": "High; a familiar electronic device.",
+      "generation_rank": 7,
+      "id": "c16-05-y-07",
+      "name": "Digital camera",
+      "pair_id": "c16-05-07",
+      "pos": "noun",
+      "rank": 5,
+      "token_diff": 0,
+      "x_id": "c16-05",
+      "x_tokens": 2,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.1882824659347534,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [
+        "keyboard"
+      ],
+      "ambiguity": "Medium; the word can also refer to musical instruments.",
+      "audit": {
+        "id": "c16-05-y-08",
+        "missing_aliases": [],
+        "reason": "A familiar input device, clearly and accurately defined. It is a noun and is neither synonymous with nor a direct hypernym or hyponym of a tablet.",
+        "verdict": "pass"
+      },
+      "category": "電子機器",
+      "clarity": "Clear when used in a computing context.",
+      "concreteness": "Very high; a physical input device.",
+      "definition": "A computer keyboard is an input device with keys used to enter text and commands.",
+      "dxy": 0.38838744163513184,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "High; a common computer accessory.",
+      "generation_rank": 8,
+      "id": "c16-05-y-08",
+      "name": "Computer keyboard",
+      "pair_id": "c16-05-08",
+      "pos": "noun",
+      "rank": 19,
+      "token_diff": 0,
+      "x_id": "c16-05",
+      "x_tokens": 2,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.46161255836486814,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [
+        "mouse"
+      ],
+      "ambiguity": "Medium; the word can also refer to a small animal.",
+      "audit": {
+        "id": "c16-05-y-09",
+        "missing_aliases": [],
+        "reason": "A familiar input device, clearly and accurately defined. It is a noun and is neither synonymous with nor a direct hypernym or hyponym of a tablet.",
+        "verdict": "pass"
+      },
+      "category": "電子機器",
+      "clarity": "Clear when used in a computing context.",
+      "concreteness": "Very high; a physical input device.",
+      "definition": "A computer mouse is a hand-operated input device used to control a pointer on a screen.",
+      "dxy": 0.544640302658081,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "High; a common computer accessory.",
+      "generation_rank": 9,
+      "id": "c16-05-y-09",
+      "name": "Computer mouse",
+      "pair_id": "c16-05-09",
+      "pos": "noun",
+      "rank": 15,
+      "token_diff": 0,
+      "x_id": "c16-05",
+      "x_tokens": 2,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.3053596973419189,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [
+        "digital pen",
+        "tablet pen"
+      ],
+      "ambiguity": "Medium; the word has several uses, including for writing tools.",
+      "audit": {
+        "id": "c16-05-y-10",
+        "missing_aliases": [],
+        "reason": "A familiar tool, clearly and accurately defined for touch-screen use. It is a noun and is neither synonymous with nor a direct hypernym or hyponym of a tablet.",
+        "verdict": "pass"
+      },
+      "category": "電子機器",
+      "clarity": "Clear in touch-screen technology contexts.",
+      "concreteness": "Very high; a physical tool.",
+      "definition": "A stylus is a pen-shaped tool used to select items or write on a touch-sensitive surface.",
+      "dxy": 0.5158544778823853,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Medium; common among users of touch-screen devices.",
+      "generation_rank": 10,
+      "id": "c16-05-y-10",
+      "name": "Stylus",
+      "pair_id": "c16-05-10",
+      "pos": "noun",
+      "rank": 16,
+      "token_diff": 1,
+      "x_id": "c16-05",
+      "x_tokens": 2,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.3341455221176147,
+      "y_tokens": 3
+    },
+    {
+      "aliases": [
+        "touch screen",
+        "touch-sensitive screen"
+      ],
+      "ambiguity": "Low; the term clearly refers to an interactive display.",
+      "audit": {
+        "id": "c16-05-y-11",
+        "missing_aliases": [],
+        "reason": "A familiar display component, clearly and accurately defined. It is a noun and is neither synonymous with nor a direct hypernym or hyponym of a tablet.",
+        "verdict": "pass"
+      },
+      "category": "電子機器",
+      "clarity": "Clear in electronics contexts.",
+      "concreteness": "High; a physical display component.",
+      "definition": "A touchscreen is a display that detects input from a finger or other touch-sensitive object.",
+      "dxy": 0.47472596168518066,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "High; a familiar interface technology.",
+      "generation_rank": 11,
+      "id": "c16-05-y-11",
+      "name": "Touchscreen",
+      "pair_id": "c16-05-11",
+      "pos": "noun",
+      "rank": 18,
+      "token_diff": 0,
+      "x_id": "c16-05",
+      "x_tokens": 2,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.3752740383148193,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [
+        "computer display",
+        "monitor"
+      ],
+      "ambiguity": "Medium; the word can also refer to a person or a measuring device.",
+      "audit": {
+        "id": "c16-05-y-12",
+        "missing_aliases": [],
+        "reason": "A familiar device, clearly and accurately defined. It is a noun and is neither synonymous with nor a direct hypernym or hyponym of a tablet.",
+        "verdict": "pass"
+      },
+      "category": "電子機器",
+      "clarity": "Clear when used in a computing context.",
+      "concreteness": "Very high; a physical display device.",
+      "definition": "A computer monitor is a screen that displays visual output from a computer.",
+      "dxy": 0.6610068082809448,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "High; a common computer accessory.",
+      "generation_rank": 12,
+      "id": "c16-05-y-12",
+      "name": "Computer monitor",
+      "pair_id": "c16-05-12",
+      "pos": "noun",
+      "rank": 6,
+      "token_diff": 0,
+      "x_id": "c16-05",
+      "x_tokens": 2,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.18899319171905515,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [
+        "computer printer"
+      ],
+      "ambiguity": "Low; the term commonly refers to a document-printing device.",
+      "audit": {
+        "id": "c16-05-y-13",
+        "missing_aliases": [],
+        "reason": "A familiar device, clearly and accurately defined. It is a noun and is neither synonymous with nor a direct hypernym or hyponym of a tablet.",
+        "verdict": "pass"
+      },
+      "category": "電子機器",
+      "clarity": "Clear in office or technology contexts.",
+      "concreteness": "Very high; a physical device.",
+      "definition": "A printer is a device that produces a physical copy of digital text or images.",
+      "dxy": 0.6401313543319702,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "High; a common office and home device.",
+      "generation_rank": 13,
+      "id": "c16-05-y-13",
+      "name": "Printer",
+      "pair_id": "c16-05-13",
+      "pos": "noun",
+      "rank": 9,
+      "token_diff": 1,
+      "x_id": "c16-05",
+      "x_tokens": 2,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.20986864566802976,
+      "y_tokens": 1
+    },
+    {
+      "aliases": [
+        "earphones",
+        "headset"
+      ],
+      "ambiguity": "Medium; a headset may also include a microphone.",
+      "audit": {
+        "id": "c16-05-y-14",
+        "missing_aliases": [],
+        "reason": "A familiar audio device, clearly defined; the definition covers common over-ear and in-ear forms. It is a noun and is neither synonymous with nor a direct hypernym or hyponym of a tablet.",
+        "verdict": "pass"
+      },
+      "category": "電子機器",
+      "clarity": "Clear in audio contexts.",
+      "concreteness": "Very high; a physical audio device.",
+      "definition": "Headphones are a pair of audio transducers worn over or inside the ears.",
+      "dxy": 0.7863756418228149,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": true,
+      "familiarity": "High; a common personal accessory.",
+      "generation_rank": 14,
+      "id": "c16-05-y-14",
+      "name": "Headphones",
+      "pair_id": "c16-05-14",
+      "pos": "noun",
+      "rank": 1,
+      "token_diff": 0,
+      "x_id": "c16-05",
+      "x_tokens": 2,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.06362435817718504,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [
+        "television set",
+        "TV"
+      ],
+      "ambiguity": "Low; the term commonly refers to a viewing device.",
+      "audit": {
+        "id": "c16-05-y-15",
+        "missing_aliases": [],
+        "reason": "A highly familiar device, clearly and accurately defined. It is a noun and is neither synonymous with nor a direct hypernym or hyponym of a tablet.",
+        "verdict": "pass"
+      },
+      "category": "電子機器",
+      "clarity": "Clear in everyday contexts.",
+      "concreteness": "Very high; a physical electronic device.",
+      "definition": "A television is an electronic device that receives and displays audiovisual broadcasts or other video content.",
+      "dxy": 0.6502276062965393,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "High; a common household device.",
+      "generation_rank": 15,
+      "id": "c16-05-y-15",
+      "name": "Television",
+      "pair_id": "c16-05-15",
+      "pos": "noun",
+      "rank": 8,
+      "token_diff": 0,
+      "x_id": "c16-05",
+      "x_tokens": 2,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.19977239370346067,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [
+        "electronic calculator"
+      ],
+      "ambiguity": "Low; the term commonly refers to a calculation device.",
+      "audit": {
+        "id": "c16-05-y-16",
+        "missing_aliases": [],
+        "reason": "A familiar tool, clearly and accurately defined. It is a noun and is neither synonymous with nor a direct hypernym or hyponym of a tablet.",
+        "verdict": "pass"
+      },
+      "category": "電子機器",
+      "clarity": "Clear in mathematics and technology contexts.",
+      "concreteness": "High; it can refer to a handheld device or software.",
+      "definition": "A calculator is a device used to perform arithmetic operations.",
+      "dxy": 0.6379290819168091,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "High; a familiar everyday tool.",
+      "generation_rank": 16,
+      "id": "c16-05-y-16",
+      "name": "Calculator",
+      "pair_id": "c16-05-16",
+      "pos": "noun",
+      "rank": 10,
+      "token_diff": 1,
+      "x_id": "c16-05",
+      "x_tokens": 2,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.2120709180831909,
+      "y_tokens": 1
+    },
+    {
+      "aliases": [
+        "GPS navigator",
+        "sat-nav",
+        "satellite navigation device"
+      ],
+      "ambiguity": "Low; the term clearly refers to a positioning and navigation device.",
+      "audit": {
+        "id": "c16-05-y-17",
+        "missing_aliases": [
+          "sat-nav"
+        ],
+        "reason": "A familiar navigation device, clearly and accurately defined. It is a noun and is neither synonymous with nor a direct hypernym or hyponym of a tablet.",
+        "verdict": "pass"
+      },
+      "category": "電子機器",
+      "clarity": "Clear in travel and technology contexts.",
+      "concreteness": "Very high; a physical electronic device.",
+      "definition": "A GPS navigation device uses satellite positioning to help determine a location or route.",
+      "dxy": 0.7578092813491821,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": true,
+      "familiarity": "High; a familiar navigation tool.",
+      "generation_rank": 17,
+      "id": "c16-05-y-17",
+      "name": "GPS navigation device",
+      "pair_id": "c16-05-17",
+      "pos": "noun",
+      "rank": 2,
+      "token_diff": 1,
+      "x_id": "c16-05",
+      "x_tokens": 2,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.09219071865081785,
+      "y_tokens": 3
+    },
+    {
+      "aliases": [
+        "Wi-Fi router",
+        "wireless network router"
+      ],
+      "ambiguity": "Low; the term clearly refers to a networking device.",
+      "audit": {
+        "id": "c16-05-y-18",
+        "missing_aliases": [],
+        "reason": "A familiar networking device, clearly and accurately defined. It is a noun and is neither synonymous with nor a direct hypernym or hyponym of a tablet.",
+        "verdict": "pass"
+      },
+      "category": "電子機器",
+      "clarity": "Clear in networking contexts.",
+      "concreteness": "Very high; a physical network device.",
+      "definition": "A wireless router directs network traffic and connects devices to a local network without cables.",
+      "dxy": 0.7331289052963257,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": true,
+      "familiarity": "High; a common home networking device.",
+      "generation_rank": 18,
+      "id": "c16-05-y-18",
+      "name": "Wireless router",
+      "pair_id": "c16-05-18",
+      "pos": "noun",
+      "rank": 3,
+      "token_diff": 1,
+      "x_id": "c16-05",
+      "x_tokens": 2,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.1168710947036743,
+      "y_tokens": 3
+    },
+    {
+      "aliases": [
+        "digital media player",
+        "portable music player"
+      ],
+      "ambiguity": "Low; the term clearly refers to a handheld media device.",
+      "audit": {
+        "id": "c16-05-y-19",
+        "missing_aliases": [],
+        "reason": "A recognizable device, clearly and accurately defined. It is a noun and is neither synonymous with nor a direct hypernym or hyponym of a tablet.",
+        "verdict": "pass"
+      },
+      "category": "電子機器",
+      "clarity": "Clear in consumer technology contexts.",
+      "concreteness": "Very high; a physical device.",
+      "definition": "A portable media player is a handheld device designed to store and play digital audio or video.",
+      "dxy": 0.6211073398590088,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Medium; a recognizable type of consumer electronics.",
+      "generation_rank": 19,
+      "id": "c16-05-y-19",
+      "name": "Portable media player",
+      "pair_id": "c16-05-19",
+      "pos": "noun",
+      "rank": 11,
+      "token_diff": 1,
+      "x_id": "c16-05",
+      "x_tokens": 2,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.2288926601409912,
+      "y_tokens": 3
+    },
+    {
+      "aliases": [
+        "connected speaker",
+        "voice-controlled speaker"
+      ],
+      "ambiguity": "Low; the term commonly refers to an internet-connected voice assistant device.",
+      "audit": {
+        "id": "c16-05-y-20",
+        "missing_aliases": [],
+        "reason": "A familiar device, clearly and accurately defined. It is a noun and is neither synonymous with nor a direct hypernym or hyponym of a tablet.",
+        "verdict": "pass"
+      },
+      "category": "電子機器",
+      "clarity": "Clear in consumer technology contexts.",
+      "concreteness": "Very high; a physical electronic device.",
+      "definition": "A smart speaker is a speaker with an internet connection and voice-controlled digital functions.",
+      "dxy": 0.6562496423721313,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "High; a common household device.",
+      "generation_rank": 20,
+      "id": "c16-05-y-20",
+      "name": "Smart speaker",
+      "pair_id": "c16-05-20",
+      "pos": "noun",
+      "rank": 7,
+      "token_diff": 0,
+      "x_id": "c16-05",
+      "x_tokens": 2,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.19375035762786863,
+      "y_tokens": 2
+    }
+  ]
+}

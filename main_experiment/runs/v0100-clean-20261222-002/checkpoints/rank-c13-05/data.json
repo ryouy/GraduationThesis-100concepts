@@ -1,0 +1,737 @@
+{
+  "models": {
+    "api": {
+      "model": "gpt-6-luna",
+      "reasoning_effort": "medium",
+      "temperature": null
+    },
+    "embedding": {
+      "id": "sentence-transformers/all-mpnet-base-v2",
+      "revision": "e8c3b32edf5434bc2275fc9bab85f82640a19130"
+    },
+    "models": {
+      "0.5B": {
+        "hidden_size": 896,
+        "id": "Qwen/Qwen2.5-0.5B-Instruct",
+        "layers": 24,
+        "revision": "7ae557604adf67be50417f59c2c2f167def9a775"
+      },
+      "1.5B": {
+        "id": "Qwen/Qwen2.5-1.5B-Instruct",
+        "revision": null
+      },
+      "3B": {
+        "id": "Qwen/Qwen2.5-3B-Instruct",
+        "revision": null
+      },
+      "7B": {
+        "id": "Qwen/Qwen2.5-7B-Instruct",
+        "revision": null
+      }
+    },
+    "primary": "0.5B"
+  },
+  "x": {
+    "aliases": [],
+    "ambiguity": "Low; clearly a lodging building.",
+    "audit": {
+      "id": "c13-05",
+      "missing_aliases": [],
+      "reason": "A familiar, clear noun definition for a hotel.",
+      "verdict": "pass"
+    },
+    "category": "建築物",
+    "clarity": "Very clear.",
+    "concreteness": "High; a physical structure.",
+    "definition": "A building where guests pay to stay for a short time.",
+    "excluded_reasons": [],
+    "familiarity": "Very familiar.",
+    "generation_rank": 5,
+    "id": "c13-05",
+    "name": "hotel",
+    "pos": "noun"
+  },
+  "y_candidates": [
+    {
+      "aliases": [
+        "dining establishment",
+        "eatery"
+      ],
+      "ambiguity": "Low; a place serving meals.",
+      "audit": {
+        "id": "c13-05-y-01",
+        "missing_aliases": [
+          "eatery",
+          "dining establishment"
+        ],
+        "reason": "Restaurant is a familiar noun, and the definition clearly describes a dining establishment. It is not synonymous with, nor a direct hypernym or hyponym of, hotel.",
+        "verdict": "pass"
+      },
+      "category": "建築物",
+      "clarity": "Very clear.",
+      "concreteness": "High; a physical establishment.",
+      "definition": "A place where people pay to have meals prepared and served.",
+      "dxy": 0.37372779846191406,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Very familiar.",
+      "generation_rank": 1,
+      "id": "c13-05-y-01",
+      "name": "restaurant",
+      "pair_id": "c13-05-01",
+      "pos": "noun",
+      "rank": 15,
+      "token_diff": 0,
+      "x_id": "c13-05",
+      "x_tokens": 1,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.4762722015380859,
+      "y_tokens": 1
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Low; a facility for air travel.",
+      "audit": {
+        "id": "c13-05-y-02",
+        "missing_aliases": [],
+        "reason": "Airport is a familiar noun, and the definition clearly describes a place for aircraft and air travel. It is not synonymous with, nor a direct hypernym or hyponym of, hotel.",
+        "verdict": "pass"
+      },
+      "category": "建築物",
+      "clarity": "Very clear.",
+      "concreteness": "High; a physical site.",
+      "definition": "A place where aircraft take off and land and passengers travel by air.",
+      "dxy": 0.6250425577163696,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": true,
+      "familiarity": "Very familiar.",
+      "generation_rank": 2,
+      "id": "c13-05-y-02",
+      "name": "airport",
+      "pair_id": "c13-05-02",
+      "pos": "noun",
+      "rank": 4,
+      "token_diff": 0,
+      "x_id": "c13-05",
+      "x_tokens": 1,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.22495744228363035,
+      "y_tokens": 1
+    },
+    {
+      "aliases": [
+        "train station"
+      ],
+      "ambiguity": "Low; a facility for train travel.",
+      "audit": {
+        "id": "c13-05-y-03",
+        "missing_aliases": [],
+        "reason": "Railway station is a familiar noun, and the definition clearly describes a place where passengers get on and off trains. Train station is already supplied as an alternate name. It is not synonymous with, nor a direct hypernym or hyponym of, hotel.",
+        "verdict": "pass"
+      },
+      "category": "建築物",
+      "clarity": "Very clear.",
+      "concreteness": "High; a physical structure.",
+      "definition": "A place where passengers board and leave trains.",
+      "dxy": 0.6020098924636841,
+      "eligible": false,
+      "excluded_reasons": [
+        "token_difference"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "Very familiar.",
+      "generation_rank": 3,
+      "id": "c13-05-y-03",
+      "name": "railway station",
+      "pair_id": "c13-05-03",
+      "pos": "noun",
+      "rank": null,
+      "token_diff": 2,
+      "x_id": "c13-05",
+      "x_tokens": 1,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.2479901075363159,
+      "y_tokens": 3
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Low; a medical care facility.",
+      "audit": {
+        "id": "c13-05-y-04",
+        "missing_aliases": [],
+        "reason": "Hospital is a familiar noun, and the definition clearly describes a facility providing medical care. It is not synonymous with, nor a direct hypernym or hyponym of, hotel.",
+        "verdict": "pass"
+      },
+      "category": "建築物",
+      "clarity": "Very clear.",
+      "concreteness": "High; a physical structure.",
+      "definition": "A building where sick or injured people receive medical care.",
+      "dxy": 0.4336099624633789,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Very familiar.",
+      "generation_rank": 4,
+      "id": "c13-05-y-04",
+      "name": "hospital",
+      "pair_id": "c13-05-04",
+      "pos": "noun",
+      "rank": 14,
+      "token_diff": 0,
+      "x_id": "c13-05",
+      "x_tokens": 1,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.41639003753662107,
+      "y_tokens": 1
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Low; an educational institution or its building.",
+      "audit": {
+        "id": "c13-05-y-05",
+        "missing_aliases": [],
+        "reason": "School is a familiar noun, and the definition clearly describes a place for teaching and learning. It is not synonymous with, nor a direct hypernym or hyponym of, hotel.",
+        "verdict": "pass"
+      },
+      "category": "建築物",
+      "clarity": "Clear.",
+      "concreteness": "High; often a physical building.",
+      "definition": "A place where people go to learn and teachers give lessons.",
+      "dxy": 0.5964874625205994,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Very familiar.",
+      "generation_rank": 5,
+      "id": "c13-05-y-05",
+      "name": "school",
+      "pair_id": "c13-05-05",
+      "pos": "noun",
+      "rank": 7,
+      "token_diff": 0,
+      "x_id": "c13-05",
+      "x_tokens": 1,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.2535125374794006,
+      "y_tokens": 1
+    },
+    {
+      "aliases": [
+        "office block"
+      ],
+      "ambiguity": "Low; a building used for office work.",
+      "audit": {
+        "id": "c13-05-y-06",
+        "missing_aliases": [],
+        "reason": "Office building is a familiar noun, and the definition clearly describes a building used for office work. Office block is already supplied as an alternate name. It is not synonymous with, nor a direct hypernym or hyponym of, hotel.",
+        "verdict": "pass"
+      },
+      "category": "建築物",
+      "clarity": "Very clear.",
+      "concreteness": "High; a physical structure.",
+      "definition": "A building where people work in offices.",
+      "dxy": 0.4946187734603882,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Very familiar.",
+      "generation_rank": 6,
+      "id": "c13-05-y-06",
+      "name": "office building",
+      "pair_id": "c13-05-06",
+      "pos": "noun",
+      "rank": 10,
+      "token_diff": 1,
+      "x_id": "c13-05",
+      "x_tokens": 1,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.3553812265396118,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [
+        "apartment block",
+        "block of flats"
+      ],
+      "ambiguity": "Low; a residential building.",
+      "audit": {
+        "id": "c13-05-y-07",
+        "missing_aliases": [
+          "block of flats"
+        ],
+        "reason": "Apartment building is a familiar noun, and the definition clearly describes a residential building divided into separate homes. Apartment block is already supplied as an alternate name. It is not synonymous with, nor a direct hypernym or hyponym of, hotel.",
+        "verdict": "pass"
+      },
+      "category": "建築物",
+      "clarity": "Very clear.",
+      "concreteness": "High; a physical structure.",
+      "definition": "A building containing separate homes for different residents.",
+      "dxy": 0.3623197078704834,
+      "eligible": false,
+      "excluded_reasons": [
+        "token_difference"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "Very familiar.",
+      "generation_rank": 7,
+      "id": "c13-05-y-07",
+      "name": "apartment building",
+      "pair_id": "c13-05-07",
+      "pos": "noun",
+      "rank": null,
+      "token_diff": 2,
+      "x_id": "c13-05",
+      "x_tokens": 1,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.4876802921295166,
+      "y_tokens": 3
+    },
+    {
+      "aliases": [
+        "dorm",
+        "hall of residence",
+        "residence hall"
+      ],
+      "ambiguity": "Low; student housing.",
+      "audit": {
+        "id": "c13-05-y-08",
+        "missing_aliases": [
+          "residence hall",
+          "hall of residence"
+        ],
+        "reason": "Dormitory is a familiar noun, and the definition clearly describes student housing. Dorm is already supplied as an alternate name. It is not synonymous with, nor a direct hypernym or hyponym of, hotel.",
+        "verdict": "pass"
+      },
+      "category": "建築物",
+      "clarity": "Clear.",
+      "concreteness": "High; a physical building.",
+      "definition": "A building where students live while attending a school or college.",
+      "dxy": 0.3801342248916626,
+      "eligible": false,
+      "excluded_reasons": [
+        "token_difference"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "Familiar.",
+      "generation_rank": 8,
+      "id": "c13-05-y-08",
+      "name": "dormitory",
+      "pair_id": "c13-05-08",
+      "pos": "noun",
+      "rank": null,
+      "token_diff": 2,
+      "x_id": "c13-05",
+      "x_tokens": 1,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.4698657751083374,
+      "y_tokens": 3
+    },
+    {
+      "aliases": [
+        "correctional facility",
+        "jail",
+        "penitentiary"
+      ],
+      "ambiguity": "Low; a place of confinement.",
+      "audit": {
+        "id": "c13-05-y-09",
+        "missing_aliases": [
+          "penitentiary",
+          "correctional facility"
+        ],
+        "reason": "Prison is a familiar noun and the definition is broadly clear, though it simplifies the concept. Jail is sometimes used as an alternate name, but in many contexts it refers to a distinct facility, so the supplied alias is not reliably interchangeable. Prison is not synonymous with, nor a direct hypernym or hyponym of, hotel.",
+        "verdict": "uncertain"
+      },
+      "category": "建築物",
+      "clarity": "Very clear.",
+      "concreteness": "High; a physical facility.",
+      "definition": "A building where people are kept as punishment for crimes.",
+      "dxy": 0.4351324439048767,
+      "eligible": false,
+      "excluded_reasons": [
+        "concept_audit_uncertain"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "Very familiar.",
+      "generation_rank": 9,
+      "id": "c13-05-y-09",
+      "name": "prison",
+      "pair_id": "c13-05-09",
+      "pos": "noun",
+      "rank": null,
+      "token_diff": 1,
+      "x_id": "c13-05",
+      "x_tokens": 1,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.41486755609512327,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Low; a place for public exhibitions.",
+      "audit": {
+        "id": "c13-05-y-10",
+        "missing_aliases": [],
+        "reason": "Museum is a familiar noun, and the definition clearly describes a place displaying objects of interest. It is not synonymous with, nor a direct hypernym or hyponym of, hotel.",
+        "verdict": "pass"
+      },
+      "category": "建築物",
+      "clarity": "Clear.",
+      "concreteness": "High; a physical institution.",
+      "definition": "A place where objects of historical, scientific, or artistic interest are displayed.",
+      "dxy": 0.620729923248291,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": true,
+      "familiarity": "Very familiar.",
+      "generation_rank": 10,
+      "id": "c13-05-y-10",
+      "name": "museum",
+      "pair_id": "c13-05-10",
+      "pos": "noun",
+      "rank": 5,
+      "token_diff": 1,
+      "x_id": "c13-05",
+      "x_tokens": 1,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.22927007675170896,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Low; a place for books and reading.",
+      "audit": {
+        "id": "c13-05-y-11",
+        "missing_aliases": [],
+        "reason": "Library is a familiar noun, and the definition clearly describes a place for accessing books and other materials. It is not synonymous with, nor a direct hypernym or hyponym of, hotel.",
+        "verdict": "pass"
+      },
+      "category": "建築物",
+      "clarity": "Very clear.",
+      "concreteness": "High; often a physical building.",
+      "definition": "A place where people can read or borrow books and other materials.",
+      "dxy": 0.4832420349121094,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Very familiar.",
+      "generation_rank": 11,
+      "id": "c13-05-y-11",
+      "name": "library",
+      "pair_id": "c13-05-11",
+      "pos": "noun",
+      "rank": 12,
+      "token_diff": 0,
+      "x_id": "c13-05",
+      "x_tokens": 1,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.3667579650878906,
+      "y_tokens": 1
+    },
+    {
+      "aliases": [
+        "theatre"
+      ],
+      "ambiguity": "Low; a venue for performances.",
+      "audit": {
+        "id": "c13-05-y-12",
+        "missing_aliases": [],
+        "reason": "Theater is a familiar noun, and the definition clearly describes a venue for plays and performances. Theatre is already supplied as the British spelling. It is not synonymous with, nor a direct hypernym or hyponym of, hotel.",
+        "verdict": "pass"
+      },
+      "category": "建築物",
+      "clarity": "Clear.",
+      "concreteness": "High; a physical building.",
+      "definition": "A building where people watch plays or other performances.",
+      "dxy": 0.4648256301879883,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Very familiar.",
+      "generation_rank": 12,
+      "id": "c13-05-y-12",
+      "name": "theater",
+      "pair_id": "c13-05-12",
+      "pos": "noun",
+      "rank": 13,
+      "token_diff": 1,
+      "x_id": "c13-05",
+      "x_tokens": 1,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.3851743698120117,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [
+        "mall",
+        "shopping center",
+        "shopping centre"
+      ],
+      "ambiguity": "Low; a complex of shops.",
+      "audit": {
+        "id": "c13-05-y-13",
+        "missing_aliases": [
+          "shopping centre"
+        ],
+        "reason": "Shopping mall is a familiar noun, and the definition clearly describes a large complex of shops and businesses. Mall and shopping center are already supplied as alternate names. It is not synonymous with, nor a direct hypernym or hyponym of, hotel.",
+        "verdict": "pass"
+      },
+      "category": "建築物",
+      "clarity": "Very clear.",
+      "concreteness": "High; a physical building.",
+      "definition": "A large building containing many shops and other businesses.",
+      "dxy": 0.491939902305603,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Very familiar.",
+      "generation_rank": 13,
+      "id": "c13-05-y-13",
+      "name": "shopping mall",
+      "pair_id": "c13-05-13",
+      "pos": "noun",
+      "rank": 11,
+      "token_diff": 1,
+      "x_id": "c13-05",
+      "x_tokens": 1,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.35806009769439695,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Low; a venue for large events.",
+      "audit": {
+        "id": "c13-05-y-14",
+        "missing_aliases": [],
+        "reason": "Stadium is a familiar noun, and the definition clearly describes a large venue with seating for spectators. It is not synonymous with, nor a direct hypernym or hyponym of, hotel.",
+        "verdict": "pass"
+      },
+      "category": "建築物",
+      "clarity": "Clear.",
+      "concreteness": "High; a physical structure.",
+      "definition": "A large structure with seats for people watching sports or other events.",
+      "dxy": 0.6151936054229736,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Very familiar.",
+      "generation_rank": 14,
+      "id": "c13-05-y-14",
+      "name": "stadium",
+      "pair_id": "c13-05-14",
+      "pos": "noun",
+      "rank": 6,
+      "token_diff": 1,
+      "x_id": "c13-05",
+      "x_tokens": 1,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.23480639457702634,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [
+        "camping ground",
+        "camping site",
+        "campsite"
+      ],
+      "ambiguity": "Low; a place for camping.",
+      "audit": {
+        "id": "c13-05-y-15",
+        "missing_aliases": [
+          "campsite",
+          "camping site"
+        ],
+        "reason": "Campground is a familiar noun, and the definition clearly describes an outdoor area for camping. Camping ground is already supplied as an alternate name. It is not synonymous with, nor a direct hypernym or hyponym of, hotel.",
+        "verdict": "pass"
+      },
+      "category": "建築物",
+      "clarity": "Clear.",
+      "concreteness": "High; a physical outdoor site.",
+      "definition": "An outdoor area where people can pitch tents or park recreational vehicles.",
+      "dxy": 0.5650589466094971,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Familiar.",
+      "generation_rank": 15,
+      "id": "c13-05-y-15",
+      "name": "campground",
+      "pair_id": "c13-05-15",
+      "pos": "noun",
+      "rank": 8,
+      "token_diff": 1,
+      "x_id": "c13-05",
+      "x_tokens": 1,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.2849410533905029,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Low; a ship used for leisure travel.",
+      "audit": {
+        "id": "c13-05-y-16",
+        "missing_aliases": [],
+        "reason": "Cruise ship is a familiar noun, and the definition clearly describes a passenger ship used for pleasure trips. It is not synonymous with, nor a direct hypernym or hyponym of, hotel.",
+        "verdict": "pass"
+      },
+      "category": "建築物",
+      "clarity": "Clear.",
+      "concreteness": "High; a physical vessel.",
+      "definition": "A large ship that carries passengers on pleasure trips.",
+      "dxy": 0.6140291690826416,
+      "eligible": false,
+      "excluded_reasons": [
+        "token_difference"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "Familiar.",
+      "generation_rank": 16,
+      "id": "c13-05-y-16",
+      "name": "cruise ship",
+      "pair_id": "c13-05-16",
+      "pos": "noun",
+      "rank": null,
+      "token_diff": 2,
+      "x_id": "c13-05",
+      "x_tokens": 1,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.23597083091735838,
+      "y_tokens": 3
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Low; a portable shelter.",
+      "audit": {
+        "id": "c13-05-y-17",
+        "missing_aliases": [],
+        "reason": "Tent is a very familiar noun, and the definition clearly describes a portable shelter. It is not synonymous with, nor a direct hypernym or hyponym of, hotel.",
+        "verdict": "pass"
+      },
+      "category": "建築物",
+      "clarity": "Very clear.",
+      "concreteness": "High; a physical object.",
+      "definition": "A portable shelter made of cloth or similar material stretched over a frame.",
+      "dxy": 0.6750174760818481,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": true,
+      "familiarity": "Very familiar.",
+      "generation_rank": 17,
+      "id": "c13-05-y-17",
+      "name": "tent",
+      "pair_id": "c13-05-17",
+      "pos": "noun",
+      "rank": 3,
+      "token_diff": 0,
+      "x_id": "c13-05",
+      "x_tokens": 1,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.17498252391815183,
+      "y_tokens": 1
+    },
+    {
+      "aliases": [
+        "travel case",
+        "valise"
+      ],
+      "ambiguity": "Low; a type of travel bag.",
+      "audit": {
+        "id": "c13-05-y-18",
+        "missing_aliases": [
+          "valise"
+        ],
+        "reason": "Suitcase is a very familiar noun, and the definition clearly describes a travel bag. Travel case is already supplied as an alternate name. It is not synonymous with, nor a direct hypernym or hyponym of, hotel.",
+        "verdict": "pass"
+      },
+      "category": "建築物",
+      "clarity": "Very clear.",
+      "concreteness": "High; a physical object.",
+      "definition": "A rectangular bag used for carrying clothes and other belongings while traveling.",
+      "dxy": 0.7251879572868347,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": true,
+      "familiarity": "Very familiar.",
+      "generation_rank": 18,
+      "id": "c13-05-y-18",
+      "name": "suitcase",
+      "pair_id": "c13-05-18",
+      "pos": "noun",
+      "rank": 2,
+      "token_diff": 1,
+      "x_id": "c13-05",
+      "x_tokens": 1,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.12481204271316526,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Low; an international travel document.",
+      "audit": {
+        "id": "c13-05-y-19",
+        "missing_aliases": [],
+        "reason": "Passport is a very familiar noun, and the definition clearly identifies it as an official travel document. It is not synonymous with, nor a direct hypernym or hyponym of, hotel.",
+        "verdict": "pass"
+      },
+      "category": "建築物",
+      "clarity": "Very clear.",
+      "concreteness": "High; a physical document.",
+      "definition": "An official document that identifies a person traveling between countries.",
+      "dxy": 0.8232468962669373,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": true,
+      "familiarity": "Very familiar.",
+      "generation_rank": 19,
+      "id": "c13-05-y-19",
+      "name": "passport",
+      "pair_id": "c13-05-19",
+      "pos": "noun",
+      "rank": 1,
+      "token_diff": 0,
+      "x_id": "c13-05",
+      "x_tokens": 1,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.026753103733062722,
+      "y_tokens": 1
+    },
+    {
+      "aliases": [
+        "travel bureau"
+      ],
+      "ambiguity": "Low; a business providing travel arrangements.",
+      "audit": {
+        "id": "c13-05-y-20",
+        "missing_aliases": [],
+        "reason": "Travel agency is a familiar noun, and the definition clearly describes a business arranging trips and travel services. Travel bureau is already supplied as an alternate name. It is not synonymous with, nor a direct hypernym or hyponym of, hotel.",
+        "verdict": "pass"
+      },
+      "category": "建築物",
+      "clarity": "Clear.",
+      "concreteness": "Medium; a business that may have a physical office.",
+      "definition": "A business that arranges trips and travel services for customers.",
+      "dxy": 0.555179238319397,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Familiar.",
+      "generation_rank": 20,
+      "id": "c13-05-y-20",
+      "name": "travel agency",
+      "pair_id": "c13-05-20",
+      "pos": "noun",
+      "rank": 9,
+      "token_diff": 1,
+      "x_id": "c13-05",
+      "x_tokens": 1,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.294820761680603,
+      "y_tokens": 2
+    }
+  ]
+}

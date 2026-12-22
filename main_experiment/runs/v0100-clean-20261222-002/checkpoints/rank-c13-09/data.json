@@ -1,0 +1,726 @@
+{
+  "models": {
+    "api": {
+      "model": "gpt-6-luna",
+      "reasoning_effort": "medium",
+      "temperature": null
+    },
+    "embedding": {
+      "id": "sentence-transformers/all-mpnet-base-v2",
+      "revision": "e8c3b32edf5434bc2275fc9bab85f82640a19130"
+    },
+    "models": {
+      "0.5B": {
+        "hidden_size": 896,
+        "id": "Qwen/Qwen2.5-0.5B-Instruct",
+        "layers": 24,
+        "revision": "7ae557604adf67be50417f59c2c2f167def9a775"
+      },
+      "1.5B": {
+        "id": "Qwen/Qwen2.5-1.5B-Instruct",
+        "revision": null
+      },
+      "3B": {
+        "id": "Qwen/Qwen2.5-3B-Instruct",
+        "revision": null
+      },
+      "7B": {
+        "id": "Qwen/Qwen2.5-7B-Instruct",
+        "revision": null
+      }
+    },
+    "primary": "0.5B"
+  },
+  "x": {
+    "aliases": [
+      "shop"
+    ],
+    "ambiguity": "Moderate; it can also mean a business or supply of goods.",
+    "audit": {
+      "id": "c13-09",
+      "missing_aliases": [],
+      "reason": "A familiar, clear definition of the retail-building sense of the noun. The listed alias is appropriate.",
+      "verdict": "pass"
+    },
+    "category": "建築物",
+    "clarity": "Clear in this sense.",
+    "concreteness": "High; a physical structure.",
+    "definition": "A building where goods are sold to customers.",
+    "excluded_reasons": [],
+    "familiarity": "Very familiar.",
+    "generation_rank": 9,
+    "id": "c13-09",
+    "name": "store",
+    "pos": "noun"
+  },
+  "y_candidates": [
+    {
+      "aliases": [
+        "eatery"
+      ],
+      "ambiguity": "Low; usually means an eating establishment.",
+      "audit": {
+        "id": "c13-09-y-01",
+        "missing_aliases": [
+          "eatery"
+        ],
+        "reason": "A familiar, clear, accurate definition of the noun; it is distinct from a store and has no direct synonym, hypernym, or hyponym relation to X.",
+        "verdict": "pass"
+      },
+      "category": "建築物",
+      "clarity": "Clear and easy to distinguish from a store.",
+      "concreteness": "High; a physical place.",
+      "definition": "A place where meals are prepared and served to customers.",
+      "dxy": 0.3489682674407959,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Very familiar.",
+      "generation_rank": 1,
+      "id": "c13-09-y-01",
+      "name": "restaurant",
+      "pair_id": "c13-09-01",
+      "pos": "noun",
+      "rank": 16,
+      "token_diff": 0,
+      "x_id": "c13-09",
+      "x_tokens": 1,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.5010317325592041,
+      "y_tokens": 1
+    },
+    {
+      "aliases": [
+        "mall",
+        "shopping center",
+        "shopping centre"
+      ],
+      "ambiguity": "Low; usually means a complex of shops.",
+      "audit": {
+        "id": "c13-09-y-02",
+        "missing_aliases": [
+          "mall",
+          "shopping centre"
+        ],
+        "reason": "A familiar, clear definition of the noun. A mall contains stores but is not a store; there is no direct synonym, hypernym, or hyponym relation to X.",
+        "verdict": "pass"
+      },
+      "category": "建築物",
+      "clarity": "Clear; it contains stores rather than being one store.",
+      "concreteness": "High; a physical complex.",
+      "definition": "A large complex containing many shops and shared public areas.",
+      "dxy": 0.3656034469604492,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Very familiar.",
+      "generation_rank": 2,
+      "id": "c13-09-y-02",
+      "name": "shopping mall",
+      "pair_id": "c13-09-02",
+      "pos": "noun",
+      "rank": 15,
+      "token_diff": 1,
+      "x_id": "c13-09",
+      "x_tokens": 1,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.48439655303955076,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [
+        "storehouse"
+      ],
+      "ambiguity": "Low; usually means a storage building.",
+      "audit": {
+        "id": "c13-09-y-03",
+        "missing_aliases": [
+          "storehouse"
+        ],
+        "reason": "A familiar, clear, accurate definition of the noun; it is distinct from a store and has no direct synonym, hypernym, or hyponym relation to X.",
+        "verdict": "pass"
+      },
+      "category": "建築物",
+      "clarity": "Clear and closely related to the storage of goods.",
+      "concreteness": "High; a physical building.",
+      "definition": "A large building used for storing goods.",
+      "dxy": 0.21366381645202637,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Very familiar.",
+      "generation_rank": 3,
+      "id": "c13-09-y-03",
+      "name": "warehouse",
+      "pair_id": "c13-09-03",
+      "pos": "noun",
+      "rank": 19,
+      "token_diff": 0,
+      "x_id": "c13-09",
+      "x_tokens": 1,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.6363361835479736,
+      "y_tokens": 1
+    },
+    {
+      "aliases": [
+        "office block"
+      ],
+      "ambiguity": "Low; usually means a building for offices.",
+      "audit": {
+        "id": "c13-09-y-04",
+        "missing_aliases": [],
+        "reason": "A familiar, clear, accurate definition of the noun. The listed alias is appropriate, and the concept has no direct synonym, hypernym, or hyponym relation to X.",
+        "verdict": "pass"
+      },
+      "category": "建築物",
+      "clarity": "Clear and distinct from a retail building.",
+      "concreteness": "High; a physical building.",
+      "definition": "A building containing rooms where people do business or administrative work.",
+      "dxy": 0.2871665954589844,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Very familiar.",
+      "generation_rank": 4,
+      "id": "c13-09-y-04",
+      "name": "office building",
+      "pair_id": "c13-09-04",
+      "pos": "noun",
+      "rank": 17,
+      "token_diff": 1,
+      "x_id": "c13-09",
+      "x_tokens": 1,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.5628334045410156,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [
+        "manufacturing plant",
+        "plant"
+      ],
+      "ambiguity": "Low; usually means a place of production.",
+      "audit": {
+        "id": "c13-09-y-05",
+        "missing_aliases": [
+          "plant"
+        ],
+        "reason": "A familiar, clear, accurate definition of the noun. The listed alias is appropriate, and the concept has no direct synonym, hypernym, or hyponym relation to X.",
+        "verdict": "pass"
+      },
+      "category": "建築物",
+      "clarity": "Clear; it makes goods rather than selling them to customers.",
+      "concreteness": "High; a physical industrial site.",
+      "definition": "A building or group of buildings where goods are manufactured.",
+      "dxy": 0.2328869104385376,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Very familiar.",
+      "generation_rank": 5,
+      "id": "c13-09-y-05",
+      "name": "factory",
+      "pair_id": "c13-09-05",
+      "pos": "noun",
+      "rank": 18,
+      "token_diff": 0,
+      "x_id": "c13-09",
+      "x_tokens": 1,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.6171130895614624,
+      "y_tokens": 1
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Moderate; it can also mean the side of a river.",
+      "audit": {
+        "id": "c13-09-y-06",
+        "missing_aliases": [],
+        "reason": "A familiar and clear definition of the financial-institution sense of the noun. Its other common sense is noted; it has no direct synonym, hypernym, or hyponym relation to X.",
+        "verdict": "pass"
+      },
+      "category": "建築物",
+      "clarity": "Clear in the financial sense.",
+      "concreteness": "Medium; it can mean either an institution or its building.",
+      "definition": "A business that keeps money and provides financial services.",
+      "dxy": 0.4844796657562256,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Very familiar.",
+      "generation_rank": 6,
+      "id": "c13-09-y-06",
+      "name": "bank",
+      "pair_id": "c13-09-06",
+      "pos": "noun",
+      "rank": 9,
+      "token_diff": 0,
+      "x_id": "c13-09",
+      "x_tokens": 1,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.3655203342437744,
+      "y_tokens": 1
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Low; usually means a public or institutional collection of materials.",
+      "audit": {
+        "id": "c13-09-y-07",
+        "missing_aliases": [],
+        "reason": "A familiar, clear, accurate definition of the noun; it is distinct from a store and has no direct synonym, hypernym, or hyponym relation to X.",
+        "verdict": "pass"
+      },
+      "category": "建築物",
+      "clarity": "Clear and distinct from a commercial business.",
+      "concreteness": "High; commonly a physical place.",
+      "definition": "A place where people can read, borrow, or consult books and other materials.",
+      "dxy": 0.5120665431022644,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Very familiar.",
+      "generation_rank": 7,
+      "id": "c13-09-y-07",
+      "name": "library",
+      "pair_id": "c13-09-07",
+      "pos": "noun",
+      "rank": 7,
+      "token_diff": 0,
+      "x_id": "c13-09",
+      "x_tokens": 1,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.3379334568977356,
+      "y_tokens": 1
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Low; usually means a place providing postal services.",
+      "audit": {
+        "id": "c13-09-y-08",
+        "missing_aliases": [],
+        "reason": "A familiar, clear, accurate definition of the noun; it is distinct from a store and has no direct synonym, hypernym, or hyponym relation to X.",
+        "verdict": "pass"
+      },
+      "category": "建築物",
+      "clarity": "Clear and easy to distinguish from a store.",
+      "concreteness": "High; a physical place.",
+      "definition": "A public office where mail is accepted, sorted, or delivered.",
+      "dxy": 0.5818402767181396,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": true,
+      "familiarity": "Very familiar.",
+      "generation_rank": 8,
+      "id": "c13-09-y-08",
+      "name": "post office",
+      "pair_id": "c13-09-08",
+      "pos": "noun",
+      "rank": 4,
+      "token_diff": 1,
+      "x_id": "c13-09",
+      "x_tokens": 1,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.26815972328186033,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Low; usually means a place providing paid lodging.",
+      "audit": {
+        "id": "c13-09-y-09",
+        "missing_aliases": [],
+        "reason": "A familiar, clear, accurate definition of the noun; it is distinct from a store and has no direct synonym, hypernym, or hyponym relation to X.",
+        "verdict": "pass"
+      },
+      "category": "建築物",
+      "clarity": "Clear and distinct from a retail building.",
+      "concreteness": "High; a physical building.",
+      "definition": "A building where people pay to stay overnight.",
+      "dxy": 0.37097978591918945,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Very familiar.",
+      "generation_rank": 9,
+      "id": "c13-09-y-09",
+      "name": "hotel",
+      "pair_id": "c13-09-09",
+      "pos": "noun",
+      "rank": 14,
+      "token_diff": 0,
+      "x_id": "c13-09",
+      "x_tokens": 1,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.4790202140808105,
+      "y_tokens": 1
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Low; usually means a place providing medical care.",
+      "audit": {
+        "id": "c13-09-y-10",
+        "missing_aliases": [],
+        "reason": "A familiar, clear, accurate definition of the noun; it is distinct from a store and has no direct synonym, hypernym, or hyponym relation to X.",
+        "verdict": "pass"
+      },
+      "category": "建築物",
+      "clarity": "Clear and distinct in purpose.",
+      "concreteness": "High; a physical institution and building.",
+      "definition": "A medical institution where sick or injured people receive treatment.",
+      "dxy": 0.5818479657173157,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": true,
+      "familiarity": "Very familiar.",
+      "generation_rank": 10,
+      "id": "c13-09-y-10",
+      "name": "hospital",
+      "pair_id": "c13-09-10",
+      "pos": "noun",
+      "rank": 3,
+      "token_diff": 0,
+      "x_id": "c13-09",
+      "x_tokens": 1,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.2681520342826843,
+      "y_tokens": 1
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Moderate; it can also mean a group sharing a style or belief.",
+      "audit": {
+        "id": "c13-09-y-11",
+        "missing_aliases": [],
+        "reason": "A familiar, clear definition of the educational sense of the noun. Its other common senses are noted; it has no direct synonym, hypernym, or hyponym relation to X.",
+        "verdict": "pass"
+      },
+      "category": "建築物",
+      "clarity": "Clear in the educational sense.",
+      "concreteness": "High; commonly a physical place.",
+      "definition": "A place where children or adults receive instruction.",
+      "dxy": 0.5303616523742676,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Very familiar.",
+      "generation_rank": 11,
+      "id": "c13-09-y-11",
+      "name": "school",
+      "pair_id": "c13-09-11",
+      "pos": "noun",
+      "rank": 6,
+      "token_diff": 0,
+      "x_id": "c13-09",
+      "x_tokens": 1,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.3196383476257324,
+      "y_tokens": 1
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Low; usually means an institution displaying collections.",
+      "audit": {
+        "id": "c13-09-y-12",
+        "missing_aliases": [],
+        "reason": "A familiar, clear, accurate definition of the noun; it is distinct from a store and has no direct synonym, hypernym, or hyponym relation to X.",
+        "verdict": "pass"
+      },
+      "category": "建築物",
+      "clarity": "Clear and distinct from a retail establishment.",
+      "concreteness": "High; commonly a physical place.",
+      "definition": "A place where objects of historical, artistic, or scientific interest are displayed.",
+      "dxy": 0.5079024434089661,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Very familiar.",
+      "generation_rank": 12,
+      "id": "c13-09-y-12",
+      "name": "museum",
+      "pair_id": "c13-09-12",
+      "pos": "noun",
+      "rank": 8,
+      "token_diff": 1,
+      "x_id": "c13-09",
+      "x_tokens": 1,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.3420975565910339,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [
+        "playhouse",
+        "theatre"
+      ],
+      "ambiguity": "Moderate; it can also mean the art of dramatic performance.",
+      "audit": {
+        "id": "c13-09-y-13",
+        "missing_aliases": [
+          "playhouse"
+        ],
+        "reason": "A familiar, clear definition of the venue sense of the noun. The listed spelling variant is appropriate; it has no direct synonym, hypernym, or hyponym relation to X.",
+        "verdict": "pass"
+      },
+      "category": "建築物",
+      "clarity": "Clear in the venue sense.",
+      "concreteness": "High; commonly a physical venue.",
+      "definition": "A building or venue where plays, films, or other performances are presented.",
+      "dxy": 0.4634292721748352,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Very familiar.",
+      "generation_rank": 13,
+      "id": "c13-09-y-13",
+      "name": "theater",
+      "pair_id": "c13-09-13",
+      "pos": "noun",
+      "rank": 10,
+      "token_diff": 1,
+      "x_id": "c13-09",
+      "x_tokens": 1,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.3865707278251648,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [
+        "aerodrome",
+        "airfield"
+      ],
+      "ambiguity": "Low; usually means a facility for air travel.",
+      "audit": {
+        "id": "c13-09-y-14",
+        "missing_aliases": [
+          "aerodrome"
+        ],
+        "reason": "A familiar, clear, accurate definition of the noun; it is distinct from a store and has no direct synonym, hypernym, or hyponym relation to X.",
+        "verdict": "pass"
+      },
+      "category": "建築物",
+      "clarity": "Clear and distinct from a retail building.",
+      "concreteness": "High; a physical transportation facility.",
+      "definition": "A place where aircraft take off and land and passengers travel by air.",
+      "dxy": 0.5639631748199463,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": true,
+      "familiarity": "Very familiar.",
+      "generation_rank": 14,
+      "id": "c13-09-y-14",
+      "name": "airport",
+      "pair_id": "c13-09-14",
+      "pos": "noun",
+      "rank": 5,
+      "token_diff": 0,
+      "x_id": "c13-09",
+      "x_tokens": 1,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.2860368251800537,
+      "y_tokens": 1
+    },
+    {
+      "aliases": [
+        "rail station",
+        "railway station"
+      ],
+      "ambiguity": "Low; usually means a passenger rail facility.",
+      "audit": {
+        "id": "c13-09-y-15",
+        "missing_aliases": [
+          "rail station"
+        ],
+        "reason": "A familiar, clear, accurate definition of the noun. The listed alias is appropriate, and the concept has no direct synonym, hypernym, or hyponym relation to X.",
+        "verdict": "pass"
+      },
+      "category": "建築物",
+      "clarity": "Clear and easy to distinguish from a store.",
+      "concreteness": "High; a physical transportation facility.",
+      "definition": "A place where trains stop for passengers to board or leave.",
+      "dxy": 0.5882554054260254,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": true,
+      "familiarity": "Very familiar.",
+      "generation_rank": 15,
+      "id": "c13-09-y-15",
+      "name": "train station",
+      "pair_id": "c13-09-15",
+      "pos": "noun",
+      "rank": 2,
+      "token_diff": 1,
+      "x_id": "c13-09",
+      "x_tokens": 1,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.2617445945739746,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Moderate; it can also mean a Christian religious community.",
+      "audit": {
+        "id": "c13-09-y-16",
+        "missing_aliases": [],
+        "reason": "A familiar, clear definition of the Christian building sense of the noun. Its other common sense is noted; it has no direct synonym, hypernym, or hyponym relation to X.",
+        "verdict": "pass"
+      },
+      "category": "建築物",
+      "clarity": "Clear in the building sense.",
+      "concreteness": "High; commonly a physical building.",
+      "definition": "A building used for Christian worship and religious activities.",
+      "dxy": 0.4171701669692993,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Very familiar.",
+      "generation_rank": 16,
+      "id": "c13-09-y-16",
+      "name": "church",
+      "pair_id": "c13-09-16",
+      "pos": "noun",
+      "rank": 13,
+      "token_diff": 0,
+      "x_id": "c13-09",
+      "x_tokens": 1,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.43282983303070066,
+      "y_tokens": 1
+    },
+    {
+      "aliases": [
+        "court building"
+      ],
+      "ambiguity": "Low; usually means a building used by a court.",
+      "audit": {
+        "id": "c13-09-y-17",
+        "missing_aliases": [],
+        "reason": "A familiar, clear, accurate definition of the noun. The listed alias is appropriate, and the concept has no direct synonym, hypernym, or hyponym relation to X.",
+        "verdict": "pass"
+      },
+      "category": "建築物",
+      "clarity": "Clear and distinct from a commercial building.",
+      "concreteness": "High; a physical building.",
+      "definition": "A building where legal cases are heard and official court business is conducted.",
+      "dxy": 0.4364050626754761,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Familiar.",
+      "generation_rank": 17,
+      "id": "c13-09-y-17",
+      "name": "courthouse",
+      "pair_id": "c13-09-17",
+      "pos": "noun",
+      "rank": 11,
+      "token_diff": 1,
+      "x_id": "c13-09",
+      "x_tokens": 1,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.4135949373245239,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [
+        "apartment block",
+        "apartment house",
+        "block of flats"
+      ],
+      "ambiguity": "Low; usually means a residential building with multiple units.",
+      "audit": {
+        "id": "c13-09-y-18",
+        "missing_aliases": [
+          "apartment block",
+          "apartment house"
+        ],
+        "reason": "A familiar, clear, accurate definition of the noun. The listed alias is appropriate, and the concept has no direct synonym, hypernym, or hyponym relation to X.",
+        "verdict": "pass"
+      },
+      "category": "建築物",
+      "clarity": "Clear and distinct in its residential purpose.",
+      "concreteness": "High; a physical building.",
+      "definition": "A building divided into separate homes for multiple households.",
+      "dxy": 0.4471614956855774,
+      "eligible": false,
+      "excluded_reasons": [
+        "token_difference"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "Very familiar.",
+      "generation_rank": 18,
+      "id": "c13-09-y-18",
+      "name": "apartment building",
+      "pair_id": "c13-09-18",
+      "pos": "noun",
+      "rank": null,
+      "token_diff": 2,
+      "x_id": "c13-09",
+      "x_tokens": 1,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.4028385043144226,
+      "y_tokens": 3
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Low; usually means land used for agriculture.",
+      "audit": {
+        "id": "c13-09-y-19",
+        "missing_aliases": [],
+        "reason": "A familiar, clear, accurate definition of the noun; it is distinct from a store and has no direct synonym, hypernym, or hyponym relation to X.",
+        "verdict": "pass"
+      },
+      "category": "建築物",
+      "clarity": "Clear and distinct from a retail building.",
+      "concreteness": "High; a physical tract of land.",
+      "definition": "A tract of land used to grow crops or raise animals.",
+      "dxy": 0.662797212600708,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": true,
+      "familiarity": "Very familiar.",
+      "generation_rank": 19,
+      "id": "c13-09-y-19",
+      "name": "farm",
+      "pair_id": "c13-09-19",
+      "pos": "noun",
+      "rank": 1,
+      "token_diff": 0,
+      "x_id": "c13-09",
+      "x_tokens": 1,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.18720278739929197,
+      "y_tokens": 1
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Moderate; it can mean a vehicle-repair business or a home structure.",
+      "audit": {
+        "id": "c13-09-y-20",
+        "missing_aliases": [],
+        "reason": "A familiar, clear definition of the building or enclosed-space sense of the noun. Its other common senses are noted; it has no direct synonym, hypernym, or hyponym relation to X.",
+        "verdict": "pass"
+      },
+      "category": "建築物",
+      "clarity": "Clear in the building sense.",
+      "concreteness": "High; commonly a physical space.",
+      "definition": "A building or enclosed space where vehicles are kept or repaired.",
+      "dxy": 0.4288126230239868,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Very familiar.",
+      "generation_rank": 20,
+      "id": "c13-09-y-20",
+      "name": "garage",
+      "pair_id": "c13-09-20",
+      "pos": "noun",
+      "rank": 12,
+      "token_diff": 1,
+      "x_id": "c13-09",
+      "x_tokens": 1,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.42118737697601316,
+      "y_tokens": 2
+    }
+  ]
+}

@@ -1,0 +1,740 @@
+{
+  "models": {
+    "api": {
+      "model": "gpt-6-luna",
+      "reasoning_effort": "medium",
+      "temperature": null
+    },
+    "embedding": {
+      "id": "sentence-transformers/all-mpnet-base-v2",
+      "revision": "e8c3b32edf5434bc2275fc9bab85f82640a19130"
+    },
+    "models": {
+      "0.5B": {
+        "hidden_size": 896,
+        "id": "Qwen/Qwen2.5-0.5B-Instruct",
+        "layers": 24,
+        "revision": "7ae557604adf67be50417f59c2c2f167def9a775"
+      },
+      "1.5B": {
+        "id": "Qwen/Qwen2.5-1.5B-Instruct",
+        "revision": null
+      },
+      "3B": {
+        "id": "Qwen/Qwen2.5-3B-Instruct",
+        "revision": null
+      },
+      "7B": {
+        "id": "Qwen/Qwen2.5-7B-Instruct",
+        "revision": null
+      }
+    },
+    "primary": "0.5B"
+  },
+  "x": {
+    "aliases": [
+      "athletic shoe",
+      "sneaker",
+      "trainer"
+    ],
+    "ambiguity": "Low; the term clearly refers to footwear.",
+    "audit": {
+      "id": "c15-05",
+      "missing_aliases": [],
+      "reason": "“Sports shoe” is a familiar English noun phrase. The definition is clear and accurate; the listed alternatives cover common regional names.",
+      "verdict": "pass"
+    },
+    "category": "スポーツ用品",
+    "clarity": "Clear, common term.",
+    "concreteness": "Highly concrete and easy to picture.",
+    "definition": "A shoe designed to provide support and grip during physical activity.",
+    "excluded_reasons": [],
+    "familiarity": "Very familiar worldwide.",
+    "generation_rank": 5,
+    "id": "c15-05",
+    "name": "sports shoe",
+    "pos": "noun"
+  },
+  "y_candidates": [
+    {
+      "aliases": [],
+      "ambiguity": "Low; a common item of clothing.",
+      "audit": {
+        "id": "c15-05-y-01",
+        "missing_aliases": [],
+        "reason": "“Sock” is a familiar noun, and the definition is clear and broadly accurate. It is distinct from a sports shoe and has no direct hypernym or hyponym relation to it.",
+        "verdict": "pass"
+      },
+      "category": "スポーツ用品",
+      "clarity": "Clear, common term.",
+      "concreteness": "Highly concrete and easy to picture.",
+      "definition": "A knitted covering worn on the foot inside a shoe.",
+      "dxy": 0.30096834897994995,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Very familiar worldwide.",
+      "generation_rank": 1,
+      "id": "c15-05-y-01",
+      "name": "sock",
+      "pair_id": "c15-05-01",
+      "pos": "noun",
+      "rank": 19,
+      "token_diff": 1,
+      "x_id": "c15-05",
+      "x_tokens": 2,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.54903165102005,
+      "y_tokens": 1
+    },
+    {
+      "aliases": [
+        "bike"
+      ],
+      "ambiguity": "Low; a familiar two-wheeled vehicle.",
+      "audit": {
+        "id": "c15-05-y-02",
+        "missing_aliases": [],
+        "reason": "“Bicycle” is a familiar noun, and the definition accurately describes a pedal-propelled, two-wheeled vehicle. “Bike” is a common alternate name; the concept is distinct from a sports shoe.",
+        "verdict": "pass"
+      },
+      "category": "スポーツ用品",
+      "clarity": "Clear, common term.",
+      "concreteness": "Highly concrete and easy to picture.",
+      "definition": "A vehicle with two wheels that is propelled by pedals.",
+      "dxy": 0.678939700126648,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": true,
+      "familiarity": "Very familiar worldwide.",
+      "generation_rank": 2,
+      "id": "c15-05-y-02",
+      "name": "bicycle",
+      "pair_id": "c15-05-02",
+      "pos": "noun",
+      "rank": 5,
+      "token_diff": 0,
+      "x_id": "c15-05",
+      "x_tokens": 2,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.17106029987335203,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Low; a common form of head protection.",
+      "audit": {
+        "id": "c15-05-y-03",
+        "missing_aliases": [],
+        "reason": "“Helmet” is a familiar noun, and the definition clearly and accurately describes protective headwear. It is distinct from a sports shoe.",
+        "verdict": "pass"
+      },
+      "category": "スポーツ用品",
+      "clarity": "Clear, common term.",
+      "concreteness": "Highly concrete and easy to picture.",
+      "definition": "A hard protective covering worn on the head.",
+      "dxy": 0.4596704840660095,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Very familiar worldwide.",
+      "generation_rank": 3,
+      "id": "c15-05-y-03",
+      "name": "helmet",
+      "pair_id": "c15-05-03",
+      "pos": "noun",
+      "rank": 18,
+      "token_diff": 0,
+      "x_id": "c15-05",
+      "x_tokens": 2,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.39032951593399046,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [
+        "knapsack",
+        "rucksack"
+      ],
+      "ambiguity": "Low; a familiar kind of bag.",
+      "audit": {
+        "id": "c15-05-y-04",
+        "missing_aliases": [
+          "knapsack"
+        ],
+        "reason": "“Backpack” is a familiar noun, and the definition is clear and accurate. “Rucksack” is a common alternate name; the concept is distinct from a sports shoe.",
+        "verdict": "pass"
+      },
+      "category": "スポーツ用品",
+      "clarity": "Clear, common term.",
+      "concreteness": "Highly concrete and easy to picture.",
+      "definition": "A bag carried on the back with shoulder straps.",
+      "dxy": 0.6632593274116516,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Very familiar worldwide.",
+      "generation_rank": 4,
+      "id": "c15-05-y-04",
+      "name": "backpack",
+      "pair_id": "c15-05-04",
+      "pos": "noun",
+      "rank": 6,
+      "token_diff": 0,
+      "x_id": "c15-05",
+      "x_tokens": 2,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.18674067258834837,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [
+        "tennis racquet"
+      ],
+      "ambiguity": "Low; a recognizable piece of sports equipment.",
+      "audit": {
+        "id": "c15-05-y-05",
+        "missing_aliases": [
+          "tennis racquet"
+        ],
+        "reason": "“Tennis racket” is a familiar noun phrase, and the definition clearly identifies the equipment and its use. The concept is distinct from a sports shoe.",
+        "verdict": "pass"
+      },
+      "category": "スポーツ用品",
+      "clarity": "Clear, common term.",
+      "concreteness": "Highly concrete and easy to picture.",
+      "definition": "A racket with a handled frame and strings used to hit a ball in tennis.",
+      "dxy": 0.5573570132255554,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Widely familiar.",
+      "generation_rank": 5,
+      "id": "c15-05-y-05",
+      "name": "tennis racket",
+      "pair_id": "c15-05-05",
+      "pos": "noun",
+      "rank": 11,
+      "token_diff": 1,
+      "x_id": "c15-05",
+      "x_tokens": 2,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.29264298677444456,
+      "y_tokens": 3
+    },
+    {
+      "aliases": [
+        "football"
+      ],
+      "ambiguity": "Low; the context identifies the sport.",
+      "audit": {
+        "id": "c15-05-y-06",
+        "missing_aliases": [],
+        "reason": "“Soccer ball” is a familiar noun phrase, and the definition is clear and accurate. “Football” is a regional alternate name that can be ambiguous across English varieties; the concept is distinct from a sports shoe.",
+        "verdict": "pass"
+      },
+      "category": "スポーツ用品",
+      "clarity": "Clear, common term.",
+      "concreteness": "Highly concrete and easy to picture.",
+      "definition": "A round ball used to play soccer.",
+      "dxy": 0.5665354132652283,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Very familiar worldwide.",
+      "generation_rank": 6,
+      "id": "c15-05-y-06",
+      "name": "soccer ball",
+      "pair_id": "c15-05-06",
+      "pos": "noun",
+      "rank": 10,
+      "token_diff": 1,
+      "x_id": "c15-05",
+      "x_tokens": 2,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.2834645867347717,
+      "y_tokens": 3
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Low; a familiar wheeled board.",
+      "audit": {
+        "id": "c15-05-y-07",
+        "missing_aliases": [],
+        "reason": "“Skateboard” is a familiar noun, and the definition clearly and accurately describes the board and how it is ridden. It is distinct from a sports shoe.",
+        "verdict": "pass"
+      },
+      "category": "スポーツ用品",
+      "clarity": "Clear, common term.",
+      "concreteness": "Highly concrete and easy to picture.",
+      "definition": "A short board mounted on wheels and ridden while standing.",
+      "dxy": 0.7031553983688354,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": true,
+      "familiarity": "Widely familiar.",
+      "generation_rank": 7,
+      "id": "c15-05-y-07",
+      "name": "skateboard",
+      "pair_id": "c15-05-07",
+      "pos": "noun",
+      "rank": 4,
+      "token_diff": 1,
+      "x_id": "c15-05",
+      "x_tokens": 2,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.14684460163116453,
+      "y_tokens": 3
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Low; a common container for water.",
+      "audit": {
+        "id": "c15-05-y-08",
+        "missing_aliases": [],
+        "reason": "“Water bottle” is a familiar noun phrase, and the definition clearly and accurately describes a portable drinking-water container. It is distinct from a sports shoe.",
+        "verdict": "pass"
+      },
+      "category": "スポーツ用品",
+      "clarity": "Clear, common term.",
+      "concreteness": "Highly concrete and easy to picture.",
+      "definition": "A portable container used for carrying drinking water.",
+      "dxy": 0.5519583225250244,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Very familiar worldwide.",
+      "generation_rank": 8,
+      "id": "c15-05-y-08",
+      "name": "water bottle",
+      "pair_id": "c15-05-08",
+      "pos": "noun",
+      "rank": 12,
+      "token_diff": 0,
+      "x_id": "c15-05",
+      "x_tokens": 2,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.29804167747497556,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Low; a familiar timing device.",
+      "audit": {
+        "id": "c15-05-y-09",
+        "missing_aliases": [],
+        "reason": "“Stopwatch” is a familiar noun, and the definition clearly and accurately describes a device for measuring elapsed time. It is distinct from a sports shoe.",
+        "verdict": "pass"
+      },
+      "category": "スポーツ用品",
+      "clarity": "Clear, common term.",
+      "concreteness": "Highly concrete and easy to picture.",
+      "definition": "A handheld timepiece used to measure elapsed time.",
+      "dxy": 0.5935732126235962,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Widely familiar.",
+      "generation_rank": 9,
+      "id": "c15-05-y-09",
+      "name": "stopwatch",
+      "pair_id": "c15-05-09",
+      "pos": "noun",
+      "rank": 8,
+      "token_diff": 0,
+      "x_id": "c15-05",
+      "x_tokens": 2,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.2564267873764038,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [
+        "gym"
+      ],
+      "ambiguity": "Low; a familiar indoor sports space.",
+      "audit": {
+        "id": "c15-05-y-10",
+        "missing_aliases": [],
+        "reason": "“Gymnasium” is a familiar noun, and the definition clearly describes an indoor space for exercise and sports. “Gym” is a common alternate name; the concept is distinct from a sports shoe.",
+        "verdict": "pass"
+      },
+      "category": "スポーツ用品",
+      "clarity": "Clear, common term.",
+      "concreteness": "Concrete and easy to picture.",
+      "definition": "A large indoor room or building used for exercise and sports.",
+      "dxy": 0.599867582321167,
+      "eligible": false,
+      "excluded_reasons": [
+        "token_difference"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "Very familiar worldwide.",
+      "generation_rank": 10,
+      "id": "c15-05-y-10",
+      "name": "gymnasium",
+      "pair_id": "c15-05-10",
+      "pos": "noun",
+      "rank": null,
+      "token_diff": 2,
+      "x_id": "c15-05",
+      "x_tokens": 2,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.250132417678833,
+      "y_tokens": 4
+    },
+    {
+      "aliases": [
+        "baseball mitt",
+        "fielder's glove"
+      ],
+      "ambiguity": "Low; a recognizable piece of baseball equipment.",
+      "audit": {
+        "id": "c15-05-y-11",
+        "missing_aliases": [
+          "fielder's glove"
+        ],
+        "reason": "“Baseball glove” is a familiar noun phrase, and the definition clearly and accurately describes its use. “Baseball mitt” is a common alternate name; the concept is distinct from a sports shoe.",
+        "verdict": "pass"
+      },
+      "category": "スポーツ用品",
+      "clarity": "Clear, common term.",
+      "concreteness": "Highly concrete and easy to picture.",
+      "definition": "A padded glove worn by a player to catch a baseball.",
+      "dxy": 0.5268861055374146,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Widely familiar.",
+      "generation_rank": 11,
+      "id": "c15-05-y-11",
+      "name": "baseball glove",
+      "pair_id": "c15-05-11",
+      "pos": "noun",
+      "rank": 14,
+      "token_diff": 1,
+      "x_id": "c15-05",
+      "x_tokens": 2,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.3231138944625854,
+      "y_tokens": 3
+    },
+    {
+      "aliases": [
+        "basket",
+        "basketball goal"
+      ],
+      "ambiguity": "Low; a recognizable basketball target.",
+      "audit": {
+        "id": "c15-05-y-12",
+        "missing_aliases": [
+          "basketball goal",
+          "basket"
+        ],
+        "reason": "“Basketball hoop” is a familiar noun phrase, and the definition clearly describes the target used in basketball. The concept is distinct from a sports shoe.",
+        "verdict": "pass"
+      },
+      "category": "スポーツ用品",
+      "clarity": "Clear, common term.",
+      "concreteness": "Highly concrete and easy to picture.",
+      "definition": "A raised circular ring and net through which players try to throw a basketball.",
+      "dxy": 0.7375612258911133,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": true,
+      "familiarity": "Widely familiar.",
+      "generation_rank": 12,
+      "id": "c15-05-y-12",
+      "name": "basketball hoop",
+      "pair_id": "c15-05-12",
+      "pos": "noun",
+      "rank": 2,
+      "token_diff": 1,
+      "x_id": "c15-05",
+      "x_tokens": 2,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.1124387741088867,
+      "y_tokens": 3
+    },
+    {
+      "aliases": [
+        "brolly"
+      ],
+      "ambiguity": "Low; a common portable canopy.",
+      "audit": {
+        "id": "c15-05-y-13",
+        "missing_aliases": [
+          "brolly"
+        ],
+        "reason": "“Umbrella” is a familiar noun, and the definition clearly and accurately describes a canopy for protection from rain or sunlight. It is distinct from a sports shoe.",
+        "verdict": "pass"
+      },
+      "category": "スポーツ用品",
+      "clarity": "Clear, common term.",
+      "concreteness": "Highly concrete and easy to picture.",
+      "definition": "A folding canopy used for protection from rain or sunlight.",
+      "dxy": 0.5698897838592529,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Very familiar worldwide.",
+      "generation_rank": 13,
+      "id": "c15-05-y-13",
+      "name": "umbrella",
+      "pair_id": "c15-05-13",
+      "pos": "noun",
+      "rank": 9,
+      "token_diff": 0,
+      "x_id": "c15-05",
+      "x_tokens": 2,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.28011021614074705,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [
+        "watch"
+      ],
+      "ambiguity": "Low; a familiar wearable timepiece.",
+      "audit": {
+        "id": "c15-05-y-14",
+        "missing_aliases": [],
+        "reason": "“Wristwatch” is a familiar noun, and the definition clearly and accurately describes a timepiece worn on the wrist. “Watch” is a common alternate name; the concept is distinct from a sports shoe.",
+        "verdict": "pass"
+      },
+      "category": "スポーツ用品",
+      "clarity": "Clear, common term.",
+      "concreteness": "Highly concrete and easy to picture.",
+      "definition": "A small timepiece worn on a strap around the wrist.",
+      "dxy": 0.5022704601287842,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Very familiar worldwide.",
+      "generation_rank": 14,
+      "id": "c15-05-y-14",
+      "name": "wristwatch",
+      "pair_id": "c15-05-14",
+      "pos": "noun",
+      "rank": 16,
+      "token_diff": 1,
+      "x_id": "c15-05",
+      "x_tokens": 2,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.3477295398712158,
+      "y_tokens": 3
+    },
+    {
+      "aliases": [
+        "tee",
+        "tee shirt"
+      ],
+      "ambiguity": "Low; a familiar type of shirt.",
+      "audit": {
+        "id": "c15-05-y-15",
+        "missing_aliases": [
+          "tee"
+        ],
+        "reason": "“T-shirt” is a familiar noun, and the definition clearly describes a common shirt style. “Tee shirt” is a spelling variant; the concept is distinct from a sports shoe.",
+        "verdict": "pass"
+      },
+      "category": "スポーツ用品",
+      "clarity": "Clear, common term.",
+      "concreteness": "Highly concrete and easy to picture.",
+      "definition": "A lightweight knitted shirt with short sleeves and no collar.",
+      "dxy": 0.7342770099639893,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": true,
+      "familiarity": "Very familiar worldwide.",
+      "generation_rank": 15,
+      "id": "c15-05-y-15",
+      "name": "T-shirt",
+      "pair_id": "c15-05-15",
+      "pos": "noun",
+      "rank": 3,
+      "token_diff": 0,
+      "x_id": "c15-05",
+      "x_tokens": 2,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.11572299003601072,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [
+        "hiking path"
+      ],
+      "ambiguity": "Low; a path used for walking outdoors.",
+      "audit": {
+        "id": "c15-05-y-16",
+        "missing_aliases": [
+          "hiking path"
+        ],
+        "reason": "“Hiking trail” is a familiar noun phrase, and the definition clearly describes a path intended for walking in natural areas. It is distinct from a sports shoe.",
+        "verdict": "pass"
+      },
+      "category": "スポーツ用品",
+      "clarity": "Clear, common term.",
+      "concreteness": "Concrete and easy to picture.",
+      "definition": "A path through the countryside or wilderness intended for walking.",
+      "dxy": 0.7480095624923706,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": true,
+      "familiarity": "Widely familiar.",
+      "generation_rank": 16,
+      "id": "c15-05-y-16",
+      "name": "hiking trail",
+      "pair_id": "c15-05-16",
+      "pos": "noun",
+      "rank": 1,
+      "token_diff": 1,
+      "x_id": "c15-05",
+      "x_tokens": 2,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.10199043750762937,
+      "y_tokens": 3
+    },
+    {
+      "aliases": [
+        "bike pump"
+      ],
+      "ambiguity": "Low; a common tool for inflating tires.",
+      "audit": {
+        "id": "c15-05-y-17",
+        "missing_aliases": [
+          "bike pump"
+        ],
+        "reason": "“Bicycle pump” is a familiar noun phrase, and the definition clearly and accurately describes a device for inflating bicycle tires. It is distinct from a sports shoe.",
+        "verdict": "pass"
+      },
+      "category": "スポーツ用品",
+      "clarity": "Clear, common term.",
+      "concreteness": "Highly concrete and easy to picture.",
+      "definition": "A device used to force air into a bicycle tire.",
+      "dxy": 0.5332354307174683,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Widely familiar.",
+      "generation_rank": 17,
+      "id": "c15-05-y-17",
+      "name": "bicycle pump",
+      "pair_id": "c15-05-17",
+      "pos": "noun",
+      "rank": 13,
+      "token_diff": 1,
+      "x_id": "c15-05",
+      "x_tokens": 2,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.3167645692825317,
+      "y_tokens": 3
+    },
+    {
+      "aliases": [
+        "exercise mat"
+      ],
+      "ambiguity": "Low; a recognizable exercise surface.",
+      "audit": {
+        "id": "c15-05-y-18",
+        "missing_aliases": [
+          "exercise mat"
+        ],
+        "reason": "“Yoga mat” is a familiar noun phrase, and the definition clearly describes a mat used for yoga exercises. It is distinct from a sports shoe.",
+        "verdict": "pass"
+      },
+      "category": "スポーツ用品",
+      "clarity": "Clear, common term.",
+      "concreteness": "Highly concrete and easy to picture.",
+      "definition": "A cushioned mat used as a surface for yoga exercises.",
+      "dxy": 0.47756677865982056,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Widely familiar.",
+      "generation_rank": 18,
+      "id": "c15-05-y-18",
+      "name": "yoga mat",
+      "pair_id": "c15-05-18",
+      "pos": "noun",
+      "rank": 17,
+      "token_diff": 1,
+      "x_id": "c15-05",
+      "x_tokens": 2,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.3724332213401794,
+      "y_tokens": 3
+    },
+    {
+      "aliases": [
+        "swim goggles"
+      ],
+      "ambiguity": "Low; a familiar item used for swimming.",
+      "audit": {
+        "id": "c15-05-y-19",
+        "missing_aliases": [
+          "swim goggles"
+        ],
+        "reason": "“Swimming goggles” is a familiar noun phrase, and the definition clearly and accurately describes protective eyewear for swimming. The concept is distinct from a sports shoe.",
+        "verdict": "pass"
+      },
+      "category": "スポーツ用品",
+      "clarity": "Clear, common term.",
+      "concreteness": "Highly concrete and easy to picture.",
+      "definition": "Protective eyewear that keeps water out of the eyes while swimming.",
+      "dxy": 0.5250279903411865,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Widely familiar.",
+      "generation_rank": 19,
+      "id": "c15-05-y-19",
+      "name": "swimming goggles",
+      "pair_id": "c15-05-19",
+      "pos": "noun",
+      "rank": 15,
+      "token_diff": 1,
+      "x_id": "c15-05",
+      "x_tokens": 2,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.32497200965881345,
+      "y_tokens": 3
+    },
+    {
+      "aliases": [
+        "lunch box",
+        "lunch pail"
+      ],
+      "ambiguity": "Low; a common container for packed food.",
+      "audit": {
+        "id": "c15-05-y-20",
+        "missing_aliases": [
+          "lunch pail"
+        ],
+        "reason": "“Lunchbox” is a familiar noun, and the definition clearly and accurately describes a container for carrying a meal. “Lunch box” is a common alternate spelling; the concept is distinct from a sports shoe.",
+        "verdict": "pass"
+      },
+      "category": "スポーツ用品",
+      "clarity": "Clear, common term.",
+      "concreteness": "Highly concrete and easy to picture.",
+      "definition": "A small container used for carrying a meal.",
+      "dxy": 0.5951524972915649,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Very familiar worldwide.",
+      "generation_rank": 20,
+      "id": "c15-05-y-20",
+      "name": "lunchbox",
+      "pair_id": "c15-05-20",
+      "pos": "noun",
+      "rank": 7,
+      "token_diff": 1,
+      "x_id": "c15-05",
+      "x_tokens": 2,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.25484750270843504,
+      "y_tokens": 3
+    }
+  ]
+}

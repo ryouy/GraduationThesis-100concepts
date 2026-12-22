@@ -1,0 +1,729 @@
+{
+  "models": {
+    "api": {
+      "model": "gpt-6-luna",
+      "reasoning_effort": "medium",
+      "temperature": null
+    },
+    "embedding": {
+      "id": "sentence-transformers/all-mpnet-base-v2",
+      "revision": "e8c3b32edf5434bc2275fc9bab85f82640a19130"
+    },
+    "models": {
+      "0.5B": {
+        "hidden_size": 896,
+        "id": "Qwen/Qwen2.5-0.5B-Instruct",
+        "layers": 24,
+        "revision": "7ae557604adf67be50417f59c2c2f167def9a775"
+      },
+      "1.5B": {
+        "id": "Qwen/Qwen2.5-1.5B-Instruct",
+        "revision": null
+      },
+      "3B": {
+        "id": "Qwen/Qwen2.5-3B-Instruct",
+        "revision": null
+      },
+      "7B": {
+        "id": "Qwen/Qwen2.5-7B-Instruct",
+        "revision": null
+      }
+    },
+    "primary": "0.5B"
+  },
+  "x": {
+    "aliases": [],
+    "ambiguity": "Low; the sports context identifies its use.",
+    "audit": {
+      "id": "c15-03",
+      "missing_aliases": [],
+      "reason": "“Helmet” is a familiar English noun. The definition is clear and accurate for sports use, though it describes a broad class of protective head coverings.",
+      "verdict": "pass"
+    },
+    "category": "スポーツ用品",
+    "clarity": "Clear, common term.",
+    "concreteness": "Highly concrete and easy to picture.",
+    "definition": "A hard protective covering worn on the head during some sports.",
+    "excluded_reasons": [],
+    "familiarity": "Very familiar to most people.",
+    "generation_rank": 3,
+    "id": "c15-03",
+    "name": "helmet",
+    "pos": "noun"
+  },
+  "y_candidates": [
+    {
+      "aliases": [
+        "protective goggles",
+        "safety goggles"
+      ],
+      "ambiguity": "Low; the term usually refers to close-fitting protective eyewear.",
+      "audit": {
+        "id": "c15-03-y-01",
+        "missing_aliases": [
+          "safety goggles"
+        ],
+        "reason": "“Goggles” is a familiar noun, and the definition clearly and accurately describes protective eyewear. It is neither synonymous with nor a direct hypernym or hyponym of “helmet.”",
+        "verdict": "pass"
+      },
+      "category": "スポーツ用品",
+      "clarity": "Clear, common term.",
+      "concreteness": "Highly concrete and easy to picture.",
+      "definition": "Protective eyewear that fits closely around the eyes.",
+      "dxy": 0.33932721614837646,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Very familiar to most people.",
+      "generation_rank": 1,
+      "id": "c15-03-y-01",
+      "name": "goggles",
+      "pair_id": "c15-03-01",
+      "pos": "noun",
+      "rank": 14,
+      "token_diff": 0,
+      "x_id": "c15-03",
+      "x_tokens": 2,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.5106727838516235,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [
+        "mouth guard",
+        "mouth protector"
+      ],
+      "ambiguity": "Low; the sports use is clear.",
+      "audit": {
+        "id": "c15-03-y-02",
+        "missing_aliases": [
+          "mouth guard"
+        ],
+        "reason": "“Mouthguard” is a familiar noun, and the definition clearly describes a sports mouth protector. It is neither synonymous with nor a direct hypernym or hyponym of “helmet.”",
+        "verdict": "pass"
+      },
+      "category": "スポーツ用品",
+      "clarity": "Clear, common term.",
+      "concreteness": "Highly concrete and easy to picture.",
+      "definition": "A protective device worn over the teeth during sports.",
+      "dxy": 0.23443341255187988,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Familiar to many people.",
+      "generation_rank": 2,
+      "id": "c15-03-y-02",
+      "name": "mouthguard",
+      "pair_id": "c15-03-02",
+      "pos": "noun",
+      "rank": 18,
+      "token_diff": 0,
+      "x_id": "c15-03",
+      "x_tokens": 2,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.6155665874481201,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [
+        "shin pad",
+        "shinpad"
+      ],
+      "ambiguity": "Low; the term clearly names protective sports equipment.",
+      "audit": {
+        "id": "c15-03-y-03",
+        "missing_aliases": [
+          "shinpad",
+          "shin pad"
+        ],
+        "reason": "“Shin guard” is a familiar noun, and the definition clearly and accurately describes protective sports gear. It is neither synonymous with nor a direct hypernym or hyponym of “helmet.”",
+        "verdict": "pass"
+      },
+      "category": "スポーツ用品",
+      "clarity": "Clear and specific.",
+      "concreteness": "Highly concrete and easy to picture.",
+      "definition": "A protective covering worn over the shin during sports.",
+      "dxy": 0.1863778829574585,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Familiar to many people.",
+      "generation_rank": 3,
+      "id": "c15-03-y-03",
+      "name": "shin guard",
+      "pair_id": "c15-03-03",
+      "pos": "noun",
+      "rank": 20,
+      "token_diff": 1,
+      "x_id": "c15-03",
+      "x_tokens": 2,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.6636221170425415,
+      "y_tokens": 3
+    },
+    {
+      "aliases": [
+        "kneepad"
+      ],
+      "ambiguity": "Low; the protective function is clear.",
+      "audit": {
+        "id": "c15-03-y-04",
+        "missing_aliases": [
+          "kneepad"
+        ],
+        "reason": "“Knee pad” is a familiar noun, and the definition clearly and accurately describes padded knee protection. It is neither synonymous with nor a direct hypernym or hyponym of “helmet.”",
+        "verdict": "pass"
+      },
+      "category": "スポーツ用品",
+      "clarity": "Clear, common term.",
+      "concreteness": "Highly concrete and easy to picture.",
+      "definition": "A padded covering worn over the knee to protect it.",
+      "dxy": 0.26059818267822266,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Very familiar to most people.",
+      "generation_rank": 4,
+      "id": "c15-03-y-04",
+      "name": "knee pad",
+      "pair_id": "c15-03-04",
+      "pos": "noun",
+      "rank": 17,
+      "token_diff": 1,
+      "x_id": "c15-03",
+      "x_tokens": 2,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.5894018173217773,
+      "y_tokens": 3
+    },
+    {
+      "aliases": [
+        "elbow guard"
+      ],
+      "ambiguity": "Low; the term clearly describes protective gear.",
+      "audit": {
+        "id": "c15-03-y-05",
+        "missing_aliases": [],
+        "reason": "“Elbow pad” is a familiar noun, and the definition clearly and accurately describes padded elbow protection. It is neither synonymous with nor a direct hypernym or hyponym of “helmet.”",
+        "verdict": "pass"
+      },
+      "category": "スポーツ用品",
+      "clarity": "Clear and specific.",
+      "concreteness": "Highly concrete and easy to picture.",
+      "definition": "A padded covering worn over the elbow to protect it.",
+      "dxy": 0.22446608543395996,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Familiar to many people.",
+      "generation_rank": 5,
+      "id": "c15-03-y-05",
+      "name": "elbow pad",
+      "pair_id": "c15-03-05",
+      "pos": "noun",
+      "rank": 19,
+      "token_diff": 1,
+      "x_id": "c15-03",
+      "x_tokens": 2,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.62553391456604,
+      "y_tokens": 3
+    },
+    {
+      "aliases": [
+        "life vest"
+      ],
+      "ambiguity": "Low; the term has a clear safety meaning.",
+      "audit": {
+        "id": "c15-03-y-06",
+        "missing_aliases": [
+          "life vest"
+        ],
+        "reason": "“Life jacket” is a familiar noun, and the definition accurately describes a buoyant garment intended to help keep someone afloat. It is neither synonymous with nor a direct hypernym or hyponym of “helmet.”",
+        "verdict": "pass"
+      },
+      "category": "スポーツ用品",
+      "clarity": "Clear, common term.",
+      "concreteness": "Highly concrete and easy to picture.",
+      "definition": "A buoyant garment worn to help keep a person afloat in water.",
+      "dxy": 0.4289587736129761,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Very familiar to most people.",
+      "generation_rank": 6,
+      "id": "c15-03-y-06",
+      "name": "life jacket",
+      "pair_id": "c15-03-06",
+      "pos": "noun",
+      "rank": 12,
+      "token_diff": 0,
+      "x_id": "c15-03",
+      "x_tokens": 2,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.4210412263870239,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Medium; gloves vary by purpose and design.",
+      "audit": {
+        "id": "c15-03-y-07",
+        "missing_aliases": [],
+        "reason": "“Glove” is a very familiar noun, and the definition clearly describes a hand covering with separate finger sections. It is neither synonymous with nor a direct hypernym or hyponym of “helmet.”",
+        "verdict": "pass"
+      },
+      "category": "スポーツ用品",
+      "clarity": "Clear, common term.",
+      "concreteness": "Highly concrete and easy to picture.",
+      "definition": "A covering worn on the hand, with separate sections for the fingers.",
+      "dxy": 0.3305208086967468,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Very familiar to most people.",
+      "generation_rank": 7,
+      "id": "c15-03-y-07",
+      "name": "glove",
+      "pair_id": "c15-03-07",
+      "pos": "noun",
+      "rank": 16,
+      "token_diff": 0,
+      "x_id": "c15-03",
+      "x_tokens": 2,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.5194791913032532,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [
+        "spiked shoe",
+        "studded shoe"
+      ],
+      "ambiguity": "Medium; the word can also name a fastening device.",
+      "audit": {
+        "id": "c15-03-y-08",
+        "missing_aliases": [
+          "studded shoe"
+        ],
+        "reason": "“Cleat” is a familiar noun, and the sports-context definition accurately describes a shoe with projecting studs for grip. It is neither synonymous with nor a direct hypernym or hyponym of “helmet.”",
+        "verdict": "pass"
+      },
+      "category": "スポーツ用品",
+      "clarity": "Clear in a sports context.",
+      "concreteness": "Highly concrete and easy to picture.",
+      "definition": "A sports shoe with projecting studs on its sole for grip.",
+      "dxy": 0.48365020751953125,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Familiar to many people.",
+      "generation_rank": 8,
+      "id": "c15-03-y-08",
+      "name": "cleat",
+      "pair_id": "c15-03-08",
+      "pos": "noun",
+      "rank": 11,
+      "token_diff": 0,
+      "x_id": "c15-03",
+      "x_tokens": 2,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.36634979248046873,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Medium; the word can also refer to the sound it makes.",
+      "audit": {
+        "id": "c15-03-y-09",
+        "missing_aliases": [],
+        "reason": "“Whistle” is a very familiar noun, and the definition clearly describes the sound-producing device. Its other common meaning, the sound itself, is noted; it is neither synonymous with nor a direct hypernym or hyponym of “helmet.”",
+        "verdict": "pass"
+      },
+      "category": "スポーツ用品",
+      "clarity": "Clear, common term.",
+      "concreteness": "Highly concrete and easy to picture.",
+      "definition": "A small device that makes a sharp sound when air is blown through it.",
+      "dxy": 0.5913711786270142,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Very familiar to most people.",
+      "generation_rank": 9,
+      "id": "c15-03-y-09",
+      "name": "whistle",
+      "pair_id": "c15-03-09",
+      "pos": "noun",
+      "rank": 7,
+      "token_diff": 0,
+      "x_id": "c15-03",
+      "x_tokens": 2,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.2586288213729858,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Low; the timing function is clear.",
+      "audit": {
+        "id": "c15-03-y-10",
+        "missing_aliases": [],
+        "reason": "“Stopwatch” is a very familiar noun, and the definition clearly and accurately describes a timepiece used to measure elapsed time. It is neither synonymous with nor a direct hypernym or hyponym of “helmet.”",
+        "verdict": "pass"
+      },
+      "category": "スポーツ用品",
+      "clarity": "Clear, common term.",
+      "concreteness": "Highly concrete and easy to picture.",
+      "definition": "A handheld timepiece used to measure elapsed time.",
+      "dxy": 0.665263831615448,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": true,
+      "familiarity": "Very familiar to most people.",
+      "generation_rank": 10,
+      "id": "c15-03-y-10",
+      "name": "stopwatch",
+      "pair_id": "c15-03-10",
+      "pos": "noun",
+      "rank": 4,
+      "token_diff": 0,
+      "x_id": "c15-03",
+      "x_tokens": 2,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.18473616838455198,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [
+        "racquet"
+      ],
+      "ambiguity": "Medium; the word has other unrelated meanings.",
+      "audit": {
+        "id": "c15-03-y-11",
+        "missing_aliases": [],
+        "reason": "“Racket” is a familiar noun, and the definition clearly and accurately describes the strung sports implement. The listed alternate spelling is valid; it is neither synonymous with nor a direct hypernym or hyponym of “helmet.”",
+        "verdict": "pass"
+      },
+      "category": "スポーツ用品",
+      "clarity": "Clear in a sports context.",
+      "concreteness": "Highly concrete and easy to picture.",
+      "definition": "A strung implement used to hit a ball or shuttlecock in a game.",
+      "dxy": 0.5283313989639282,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Very familiar to most people.",
+      "generation_rank": 11,
+      "id": "c15-03-y-11",
+      "name": "racket",
+      "pair_id": "c15-03-11",
+      "pos": "noun",
+      "rank": 10,
+      "token_diff": 0,
+      "x_id": "c15-03",
+      "x_tokens": 2,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.32166860103607176,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Medium; the word has several meanings beyond sports equipment.",
+      "audit": {
+        "id": "c15-03-y-12",
+        "missing_aliases": [],
+        "reason": "“Ball” is an extremely familiar noun, and the definition accurately describes the common game and sports object. Its broader meanings are noted; it is neither synonymous with nor a direct hypernym or hyponym of “helmet.”",
+        "verdict": "pass"
+      },
+      "category": "スポーツ用品",
+      "clarity": "Clear, common term.",
+      "concreteness": "Highly concrete and easy to picture.",
+      "definition": "A usually round object used in many games and sports.",
+      "dxy": 0.338964581489563,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Extremely familiar to most people.",
+      "generation_rank": 12,
+      "id": "c15-03-y-12",
+      "name": "ball",
+      "pair_id": "c15-03-12",
+      "pos": "noun",
+      "rank": 15,
+      "token_diff": 1,
+      "x_id": "c15-03",
+      "x_tokens": 2,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.511035418510437,
+      "y_tokens": 1
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Medium; the word has several uses in sports and elsewhere.",
+      "audit": {
+        "id": "c15-03-y-13",
+        "missing_aliases": [],
+        "reason": "“Net” is a familiar noun, and the definition clearly describes a mesh barrier with common uses that include sports. Its other uses are noted; it is neither synonymous with nor a direct hypernym or hyponym of “helmet.”",
+        "verdict": "pass"
+      },
+      "category": "スポーツ用品",
+      "clarity": "Clear, common term.",
+      "concreteness": "Highly concrete and easy to picture.",
+      "definition": "A mesh barrier used to catch, support, or divide things.",
+      "dxy": 0.5343073606491089,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Very familiar to most people.",
+      "generation_rank": 13,
+      "id": "c15-03-y-13",
+      "name": "net",
+      "pair_id": "c15-03-13",
+      "pos": "noun",
+      "rank": 9,
+      "token_diff": 1,
+      "x_id": "c15-03",
+      "x_tokens": 2,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.3156926393508911,
+      "y_tokens": 1
+    },
+    {
+      "aliases": [
+        "bike"
+      ],
+      "ambiguity": "Low; the meaning is clear.",
+      "audit": {
+        "id": "c15-03-y-14",
+        "missing_aliases": [],
+        "reason": "“Bicycle” is an extremely familiar noun, and the definition clearly and accurately describes a pedal-driven, two-wheeled vehicle. The listed short form is valid; it is neither synonymous with nor a direct hypernym or hyponym of “helmet.”",
+        "verdict": "pass"
+      },
+      "category": "スポーツ用品",
+      "clarity": "Clear, common term.",
+      "concreteness": "Highly concrete and easy to picture.",
+      "definition": "A two-wheeled vehicle moved by turning pedals.",
+      "dxy": 0.9258091449737549,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": true,
+      "familiarity": "Extremely familiar to most people.",
+      "generation_rank": 14,
+      "id": "c15-03-y-14",
+      "name": "bicycle",
+      "pair_id": "c15-03-14",
+      "pos": "noun",
+      "rank": 3,
+      "token_diff": 0,
+      "x_id": "c15-03",
+      "x_tokens": 2,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.0758091449737549,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Low; the meaning is clear.",
+      "audit": {
+        "id": "c15-03-y-15",
+        "missing_aliases": [],
+        "reason": "“Skateboard” is a very familiar noun, and the definition clearly and accurately describes the wheeled board ridden while standing. It is neither synonymous with nor a direct hypernym or hyponym of “helmet.”",
+        "verdict": "pass"
+      },
+      "category": "スポーツ用品",
+      "clarity": "Clear, common term.",
+      "concreteness": "Highly concrete and easy to picture.",
+      "definition": "A short board with wheels that a person rides while standing.",
+      "dxy": 0.783653736114502,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": true,
+      "familiarity": "Very familiar to most people.",
+      "generation_rank": 15,
+      "id": "c15-03-y-15",
+      "name": "skateboard",
+      "pair_id": "c15-03-15",
+      "pos": "noun",
+      "rank": 2,
+      "token_diff": 1,
+      "x_id": "c15-03",
+      "x_tokens": 2,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.06634626388549802,
+      "y_tokens": 3
+    },
+    {
+      "aliases": [
+        "bat"
+      ],
+      "ambiguity": "Low; the sports context is specific.",
+      "audit": {
+        "id": "c15-03-y-16",
+        "missing_aliases": [
+          "bat"
+        ],
+        "reason": "“Baseball bat” is a familiar noun, and the definition clearly and accurately identifies the implement used to hit a baseball. It is neither synonymous with nor a direct hypernym or hyponym of “helmet.”",
+        "verdict": "pass"
+      },
+      "category": "スポーツ用品",
+      "clarity": "Clear and specific.",
+      "concreteness": "Highly concrete and easy to picture.",
+      "definition": "A smooth club used to hit a ball in baseball.",
+      "dxy": 0.6630264520645142,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": true,
+      "familiarity": "Very familiar to most people.",
+      "generation_rank": 16,
+      "id": "c15-03-y-16",
+      "name": "baseball bat",
+      "pair_id": "c15-03-16",
+      "pos": "noun",
+      "rank": 5,
+      "token_diff": 1,
+      "x_id": "c15-03",
+      "x_tokens": 2,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.18697354793548582,
+      "y_tokens": 3
+    },
+    {
+      "aliases": [
+        "pool"
+      ],
+      "ambiguity": "Medium; the short form can refer to other kinds of pool.",
+      "audit": {
+        "id": "c15-03-y-17",
+        "missing_aliases": [],
+        "reason": "“Swimming pool” is an extremely familiar noun, and the definition clearly and accurately describes a constructed basin for swimming. The listed short form is valid; it is neither synonymous with nor a direct hypernym or hyponym of “helmet.”",
+        "verdict": "pass"
+      },
+      "category": "スポーツ用品",
+      "clarity": "Clear, common term.",
+      "concreteness": "Highly concrete and easy to picture.",
+      "definition": "A constructed basin filled with water for swimming.",
+      "dxy": 0.8312724828720093,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": true,
+      "familiarity": "Extremely familiar to most people.",
+      "generation_rank": 17,
+      "id": "c15-03-y-17",
+      "name": "swimming pool",
+      "pair_id": "c15-03-17",
+      "pos": "noun",
+      "rank": 1,
+      "token_diff": 1,
+      "x_id": "c15-03",
+      "x_tokens": 2,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.0187275171279907,
+      "y_tokens": 3
+    },
+    {
+      "aliases": [
+        "sports shirt",
+        "team shirt"
+      ],
+      "ambiguity": "Medium; the word has other meanings.",
+      "audit": {
+        "id": "c15-03-y-18",
+        "missing_aliases": [
+          "team shirt"
+        ],
+        "reason": "“Jersey” is a very familiar noun, and the definition clearly describes a player’s shirt worn as part of a sports uniform. Its other meanings are noted; it is neither synonymous with nor a direct hypernym or hyponym of “helmet.”",
+        "verdict": "pass"
+      },
+      "category": "スポーツ用品",
+      "clarity": "Clear in a sports context.",
+      "concreteness": "Highly concrete and easy to picture.",
+      "definition": "A shirt worn by a player as part of a sports uniform.",
+      "dxy": 0.38904041051864624,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Very familiar to most people.",
+      "generation_rank": 18,
+      "id": "c15-03-y-18",
+      "name": "jersey",
+      "pair_id": "c15-03-18",
+      "pos": "noun",
+      "rank": 13,
+      "token_diff": 0,
+      "x_id": "c15-03",
+      "x_tokens": 2,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.46095958948135374,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [
+        "prize",
+        "prize cup"
+      ],
+      "ambiguity": "Low; the award meaning is clear.",
+      "audit": {
+        "id": "c15-03-y-19",
+        "missing_aliases": [
+          "prize"
+        ],
+        "reason": "“Trophy” is a very familiar noun, and the definition clearly and accurately describes an object awarded for winning a competition. It is neither synonymous with nor a direct hypernym or hyponym of “helmet.”",
+        "verdict": "pass"
+      },
+      "category": "スポーツ用品",
+      "clarity": "Clear, common term.",
+      "concreteness": "Highly concrete and easy to picture.",
+      "definition": "An object awarded as a prize for winning a competition.",
+      "dxy": 0.547157347202301,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Very familiar to most people.",
+      "generation_rank": 19,
+      "id": "c15-03-y-19",
+      "name": "trophy",
+      "pair_id": "c15-03-19",
+      "pos": "noun",
+      "rank": 8,
+      "token_diff": 0,
+      "x_id": "c15-03",
+      "x_tokens": 2,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.30284265279769895,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [
+        "rucksack"
+      ],
+      "ambiguity": "Low; the meaning is clear.",
+      "audit": {
+        "id": "c15-03-y-20",
+        "missing_aliases": [],
+        "reason": "“Backpack” is an extremely familiar noun, and the definition clearly and accurately describes a shoulder-strap bag carried on the back. The listed alternate name is valid; it is neither synonymous with nor a direct hypernym or hyponym of “helmet.”",
+        "verdict": "pass"
+      },
+      "category": "スポーツ用品",
+      "clarity": "Clear, common term.",
+      "concreteness": "Highly concrete and easy to picture.",
+      "definition": "A bag carried on the back with shoulder straps.",
+      "dxy": 0.6218109726905823,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Extremely familiar to most people.",
+      "generation_rank": 20,
+      "id": "c15-03-y-20",
+      "name": "backpack",
+      "pair_id": "c15-03-20",
+      "pos": "noun",
+      "rank": 6,
+      "token_diff": 0,
+      "x_id": "c15-03",
+      "x_tokens": 2,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.2281890273094177,
+      "y_tokens": 2
+    }
+  ]
+}

@@ -1,0 +1,759 @@
+{
+  "models": {
+    "api": {
+      "model": "gpt-6-luna",
+      "reasoning_effort": "medium",
+      "temperature": null
+    },
+    "embedding": {
+      "id": "sentence-transformers/all-mpnet-base-v2",
+      "revision": "e8c3b32edf5434bc2275fc9bab85f82640a19130"
+    },
+    "models": {
+      "0.5B": {
+        "hidden_size": 896,
+        "id": "Qwen/Qwen2.5-0.5B-Instruct",
+        "layers": 24,
+        "revision": "7ae557604adf67be50417f59c2c2f167def9a775"
+      },
+      "1.5B": {
+        "id": "Qwen/Qwen2.5-1.5B-Instruct",
+        "revision": null
+      },
+      "3B": {
+        "id": "Qwen/Qwen2.5-3B-Instruct",
+        "revision": null
+      },
+      "7B": {
+        "id": "Qwen/Qwen2.5-7B-Instruct",
+        "revision": null
+      }
+    },
+    "primary": "0.5B"
+  },
+  "x": {
+    "aliases": [],
+    "ambiguity": "Moderate; it can also mean a collection of books.",
+    "audit": {
+      "id": "c13-08",
+      "missing_aliases": [],
+      "reason": "The definition restricts a library to resources kept for public use, excluding libraries serving private, academic, or other limited user groups. The noun is familiar and the intended building sense is clear.",
+      "verdict": "fail"
+    },
+    "category": "建築物",
+    "clarity": "Clear in this sense.",
+    "concreteness": "High; a physical structure.",
+    "definition": "A building where books and other resources are kept for public use.",
+    "excluded_reasons": [
+      "concept_audit_fail"
+    ],
+    "familiarity": "Very familiar.",
+    "generation_rank": 8,
+    "id": "c13-08",
+    "name": "library",
+    "pos": "noun"
+  },
+  "y_candidates": [
+    {
+      "aliases": [
+        "bookshop"
+      ],
+      "ambiguity": "Low; it may also refer to an online book retailer.",
+      "audit": {
+        "id": "c13-08-y-01",
+        "missing_aliases": [],
+        "reason": "“Bookstore” is a familiar noun, and the definition accurately and clearly describes a shop that sells books. It is distinct from a library and has no direct hypernym or hyponym relationship to it.",
+        "verdict": "pass"
+      },
+      "category": "建築物",
+      "clarity": "Clear and distinct from a library.",
+      "concreteness": "High; a physical shop.",
+      "definition": "A shop where books are sold.",
+      "dxy": 0.37573862075805664,
+      "eligible": false,
+      "excluded_reasons": [
+        "X_ineligible"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "Very familiar.",
+      "generation_rank": 1,
+      "id": "c13-08-y-01",
+      "name": "bookstore",
+      "pair_id": "c13-08-01",
+      "pos": "noun",
+      "rank": null,
+      "token_diff": 1,
+      "x_id": "c13-08",
+      "x_tokens": 1,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.47426137924194334,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Low; it can also refer to the institution that operates the building.",
+      "audit": {
+        "id": "c13-08-y-02",
+        "missing_aliases": [],
+        "reason": "“Museum” is a familiar noun, and the definition clearly describes a place for displaying objects of interest. It is distinct from a library and has no direct hypernym or hyponym relationship to it.",
+        "verdict": "pass"
+      },
+      "category": "建築物",
+      "clarity": "Clear and closely related as a public cultural place.",
+      "concreteness": "High; a physical building.",
+      "definition": "A building where objects of historical, scientific, or artistic interest are displayed.",
+      "dxy": 0.2890854477882385,
+      "eligible": false,
+      "excluded_reasons": [
+        "X_ineligible"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "Very familiar.",
+      "generation_rank": 2,
+      "id": "c13-08-y-02",
+      "name": "museum",
+      "pair_id": "c13-08-02",
+      "pos": "noun",
+      "rank": null,
+      "token_diff": 1,
+      "x_id": "c13-08",
+      "x_tokens": 1,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.5609145522117615,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [
+        "records repository"
+      ],
+      "ambiguity": "Moderate; it can also mean the records themselves.",
+      "audit": {
+        "id": "c13-08-y-03",
+        "missing_aliases": [
+          "records repository"
+        ],
+        "reason": "“Archive” is a familiar noun, and the definition accurately describes a place for preserving records. The possible collection sense is ordinary ambiguity, not a major clarity problem. It is distinct from a library and has no direct hypernym or hyponym relationship to it.",
+        "verdict": "pass"
+      },
+      "category": "建築物",
+      "clarity": "Clear, though its focus is preservation rather than general public use.",
+      "concreteness": "High; it may refer to a physical place or stored records.",
+      "definition": "A place where historical records and documents are preserved.",
+      "dxy": 0.30671846866607666,
+      "eligible": false,
+      "excluded_reasons": [
+        "X_ineligible"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "Familiar.",
+      "generation_rank": 3,
+      "id": "c13-08-y-03",
+      "name": "archive",
+      "pair_id": "c13-08-03",
+      "pos": "noun",
+      "rank": null,
+      "token_diff": 0,
+      "x_id": "c13-08",
+      "x_tokens": 1,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.5432815313339233,
+      "y_tokens": 1
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Moderate; it can also mean a group sharing a style of thought.",
+      "audit": {
+        "id": "c13-08-y-04",
+        "missing_aliases": [],
+        "reason": "“School” is a very familiar noun, and the definition clearly describes a place of instruction. It is distinct from a library and has no direct hypernym or hyponym relationship to it.",
+        "verdict": "pass"
+      },
+      "category": "建築物",
+      "clarity": "Clear and moderately related as a place for learning.",
+      "concreteness": "High; it commonly refers to a physical institution or building.",
+      "definition": "A place where children or adults receive instruction.",
+      "dxy": 0.46824216842651367,
+      "eligible": false,
+      "excluded_reasons": [
+        "X_ineligible"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "Very familiar.",
+      "generation_rank": 4,
+      "id": "c13-08-y-04",
+      "name": "school",
+      "pair_id": "c13-08-04",
+      "pos": "noun",
+      "rank": null,
+      "token_diff": 0,
+      "x_id": "c13-08",
+      "x_tokens": 1,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.3817578315734863,
+      "y_tokens": 1
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Low; it can refer to the institution or its campus.",
+      "audit": {
+        "id": "c13-08-y-05",
+        "missing_aliases": [],
+        "reason": "“University” is a very familiar noun, and the definition accurately and clearly describes an institution of higher education offering degrees. It is distinct from a library and has no direct hypernym or hyponym relationship to it.",
+        "verdict": "pass"
+      },
+      "category": "建築物",
+      "clarity": "Clear and related through education and research.",
+      "concreteness": "Medium; it is an institution with a physical campus.",
+      "definition": "An institution of higher education that offers degree programs.",
+      "dxy": 0.6540663242340088,
+      "eligible": false,
+      "excluded_reasons": [
+        "X_ineligible"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "Very familiar.",
+      "generation_rank": 5,
+      "id": "c13-08-y-05",
+      "name": "university",
+      "pair_id": "c13-08-05",
+      "pos": "noun",
+      "rank": null,
+      "token_diff": 1,
+      "x_id": "c13-08",
+      "x_tokens": 1,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.1959336757659912,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [
+        "community centre"
+      ],
+      "ambiguity": "Low; it can also refer to the organization operating the building.",
+      "audit": {
+        "id": "c13-08-y-06",
+        "missing_aliases": [],
+        "reason": "“Community center” is a familiar noun, and the definition clearly describes a public gathering place for local activities and services. It is distinct from a library and has no direct hypernym or hyponym relationship to it.",
+        "verdict": "pass"
+      },
+      "category": "建築物",
+      "clarity": "Clear and related as a public community resource.",
+      "concreteness": "High; a physical public building.",
+      "definition": "A public building where local people gather for activities and services.",
+      "dxy": 0.4421427249908447,
+      "eligible": false,
+      "excluded_reasons": [
+        "X_ineligible"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "Familiar.",
+      "generation_rank": 6,
+      "id": "c13-08-y-06",
+      "name": "community center",
+      "pair_id": "c13-08-06",
+      "pos": "noun",
+      "rank": null,
+      "token_diff": 1,
+      "x_id": "c13-08",
+      "x_tokens": 1,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.40785727500915525,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Moderate; it may also mean an online collection of images.",
+      "audit": {
+        "id": "c13-08-y-07",
+        "missing_aliases": [],
+        "reason": "“Art gallery” is a familiar noun, and the definition clearly describes a place for viewing art. Its possible online sense is ordinary ambiguity. It is distinct from a library and has no direct hypernym or hyponym relationship to it.",
+        "verdict": "pass"
+      },
+      "category": "建築物",
+      "clarity": "Clear and related through public access to cultural materials.",
+      "concreteness": "High; it commonly refers to a physical exhibition space.",
+      "definition": "A place where works of art are displayed for viewing.",
+      "dxy": 0.3969489336013794,
+      "eligible": false,
+      "excluded_reasons": [
+        "X_ineligible"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "Familiar.",
+      "generation_rank": 7,
+      "id": "c13-08-y-07",
+      "name": "art gallery",
+      "pair_id": "c13-08-07",
+      "pos": "noun",
+      "rank": null,
+      "token_diff": 1,
+      "x_id": "c13-08",
+      "x_tokens": 1,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.4530510663986206,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [
+        "court house"
+      ],
+      "ambiguity": "Low; it may also refer to the court operating there.",
+      "audit": {
+        "id": "c13-08-y-08",
+        "missing_aliases": [
+          "court house"
+        ],
+        "reason": "“Courthouse” is a very familiar noun, and the definition accurately and clearly describes a building where legal cases are heard and decided. It is distinct from a library and has no direct hypernym or hyponym relationship to it.",
+        "verdict": "pass"
+      },
+      "category": "建築物",
+      "clarity": "Clear and distinct from a library.",
+      "concreteness": "High; a physical building.",
+      "definition": "A building where legal cases are heard and decided.",
+      "dxy": 0.3975944519042969,
+      "eligible": false,
+      "excluded_reasons": [
+        "X_ineligible"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "Very familiar.",
+      "generation_rank": 8,
+      "id": "c13-08-y-08",
+      "name": "courthouse",
+      "pair_id": "c13-08-08",
+      "pos": "noun",
+      "rank": null,
+      "token_diff": 1,
+      "x_id": "c13-08",
+      "x_tokens": 1,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.4524055480957031,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Low; it may refer to the institution as well as the building.",
+      "audit": {
+        "id": "c13-08-y-09",
+        "missing_aliases": [],
+        "reason": "“Hospital” is a very familiar noun, and the definition clearly describes a place providing medical care. It is distinct from a library and has no direct hypernym or hyponym relationship to it.",
+        "verdict": "pass"
+      },
+      "category": "建築物",
+      "clarity": "Clear and distinct in purpose.",
+      "concreteness": "High; a physical care facility.",
+      "definition": "A place where people receive medical care and treatment.",
+      "dxy": 0.5050820112228394,
+      "eligible": false,
+      "excluded_reasons": [
+        "X_ineligible"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "Very familiar.",
+      "generation_rank": 9,
+      "id": "c13-08-y-09",
+      "name": "hospital",
+      "pair_id": "c13-08-09",
+      "pos": "noun",
+      "rank": null,
+      "token_diff": 0,
+      "x_id": "c13-08",
+      "x_tokens": 1,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.3449179887771606,
+      "y_tokens": 1
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Low; it can also refer to the postal service branch.",
+      "audit": {
+        "id": "c13-08-y-10",
+        "missing_aliases": [],
+        "reason": "“Post office” is a very familiar noun, and the definition clearly describes a public place for mailing services. Its institution sense is ordinary ambiguity. It is distinct from a library and has no direct hypernym or hyponym relationship to it.",
+        "verdict": "pass"
+      },
+      "category": "建築物",
+      "clarity": "Clear and distinct, with a similar public-service role.",
+      "concreteness": "High; a physical public building.",
+      "definition": "A public place where people send and receive mail.",
+      "dxy": 0.4470027685165405,
+      "eligible": false,
+      "excluded_reasons": [
+        "X_ineligible"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "Very familiar.",
+      "generation_rank": 10,
+      "id": "c13-08-y-10",
+      "name": "post office",
+      "pair_id": "c13-08-10",
+      "pos": "noun",
+      "rank": null,
+      "token_diff": 1,
+      "x_id": "c13-08",
+      "x_tokens": 1,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.40299723148345945,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [
+        "playhouse",
+        "theatre"
+      ],
+      "ambiguity": "Moderate; it can also mean the art of dramatic performance.",
+      "audit": {
+        "id": "c13-08-y-11",
+        "missing_aliases": [
+          "playhouse"
+        ],
+        "reason": "“Theater” is a very familiar noun, and the definition clearly describes a venue for performances. Its performance-art sense is ordinary ambiguity. It is distinct from a library and has no direct hypernym or hyponym relationship to it.",
+        "verdict": "pass"
+      },
+      "category": "建築物",
+      "clarity": "Clear and distinct from a library.",
+      "concreteness": "High; it commonly refers to a physical venue.",
+      "definition": "A building or venue where plays and other performances are presented.",
+      "dxy": 0.45580530166625977,
+      "eligible": false,
+      "excluded_reasons": [
+        "X_ineligible"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "Very familiar.",
+      "generation_rank": 11,
+      "id": "c13-08-y-11",
+      "name": "theater",
+      "pair_id": "c13-08-11",
+      "pos": "noun",
+      "rank": null,
+      "token_diff": 1,
+      "x_id": "c13-08",
+      "x_tokens": 1,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.3941946983337402,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [
+        "cafe",
+        "coffee shop",
+        "coffeehouse"
+      ],
+      "ambiguity": "Low; the term can also describe an online social space.",
+      "audit": {
+        "id": "c13-08-y-12",
+        "missing_aliases": [
+          "coffee shop",
+          "coffeehouse"
+        ],
+        "reason": "“Café” is a very familiar noun, and the definition clearly describes a small food-and-drink establishment. Its online sense is noted, and the definition remains understandable. It is distinct from a library and has no direct hypernym or hyponym relationship to it.",
+        "verdict": "pass"
+      },
+      "category": "建築物",
+      "clarity": "Clear and moderately related as a place for public gathering.",
+      "concreteness": "High; a physical place serving food and drinks.",
+      "definition": "A small restaurant where people can buy drinks and light meals.",
+      "dxy": 0.668125331401825,
+      "eligible": false,
+      "excluded_reasons": [
+        "X_ineligible"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "Very familiar.",
+      "generation_rank": 12,
+      "id": "c13-08-y-12",
+      "name": "café",
+      "pair_id": "c13-08-12",
+      "pos": "noun",
+      "rank": null,
+      "token_diff": 1,
+      "x_id": "c13-08",
+      "x_tokens": 1,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.18187466859817503,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [
+        "grocery store"
+      ],
+      "ambiguity": "Low; it usually refers to a physical retail store.",
+      "audit": {
+        "id": "c13-08-y-13",
+        "missing_aliases": [
+          "grocery store"
+        ],
+        "reason": "“Supermarket” is a very familiar noun, and the definition clearly describes a large food and household-goods shop. It is distinct from a library and has no direct hypernym or hyponym relationship to it.",
+        "verdict": "pass"
+      },
+      "category": "建築物",
+      "clarity": "Clear and distinct in purpose.",
+      "concreteness": "High; a physical shop.",
+      "definition": "A large shop that sells food and household goods.",
+      "dxy": 0.5394961833953857,
+      "eligible": false,
+      "excluded_reasons": [
+        "X_ineligible"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "Very familiar.",
+      "generation_rank": 13,
+      "id": "c13-08-y-13",
+      "name": "supermarket",
+      "pair_id": "c13-08-13",
+      "pos": "noun",
+      "rank": null,
+      "token_diff": 1,
+      "x_id": "c13-08",
+      "x_tokens": 1,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.31050381660461424,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [
+        "railway station"
+      ],
+      "ambiguity": "Low; it may refer to the building or the transport facility.",
+      "audit": {
+        "id": "c13-08-y-14",
+        "missing_aliases": [],
+        "reason": "“Train station” is a very familiar noun, and the definition accurately and clearly describes a place where passengers board and leave trains. It is distinct from a library and has no direct hypernym or hyponym relationship to it.",
+        "verdict": "pass"
+      },
+      "category": "建築物",
+      "clarity": "Clear and distinct from a library.",
+      "concreteness": "High; a physical transport facility.",
+      "definition": "A place where passengers board and leave trains.",
+      "dxy": 0.587039589881897,
+      "eligible": false,
+      "excluded_reasons": [
+        "X_ineligible"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "Very familiar.",
+      "generation_rank": 14,
+      "id": "c13-08-y-14",
+      "name": "train station",
+      "pair_id": "c13-08-14",
+      "pos": "noun",
+      "rank": null,
+      "token_diff": 1,
+      "x_id": "c13-08",
+      "x_tokens": 1,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.262960410118103,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Moderate; it can also mean a vehicle storage area.",
+      "audit": {
+        "id": "c13-08-y-15",
+        "missing_aliases": [],
+        "reason": "“Park” is a very familiar noun, and the definition clearly describes land set aside for public recreation. Its vehicle-storage sense is ordinary ambiguity. It is distinct from a library and has no direct hypernym or hyponym relationship to it.",
+        "verdict": "pass"
+      },
+      "category": "建築物",
+      "clarity": "Clear and related through public access.",
+      "concreteness": "High; a physical outdoor space.",
+      "definition": "An area of land set aside for public recreation.",
+      "dxy": 0.4474913477897644,
+      "eligible": false,
+      "excluded_reasons": [
+        "X_ineligible"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "Very familiar.",
+      "generation_rank": 15,
+      "id": "c13-08-y-15",
+      "name": "park",
+      "pair_id": "c13-08-15",
+      "pos": "noun",
+      "rank": null,
+      "token_diff": 0,
+      "x_id": "c13-08",
+      "x_tokens": 1,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.4025086522102356,
+      "y_tokens": 1
+    },
+    {
+      "aliases": [
+        "zoological garden",
+        "zoological park"
+      ],
+      "ambiguity": "Low; it can also be used figuratively for a chaotic place.",
+      "audit": {
+        "id": "c13-08-y-16",
+        "missing_aliases": [
+          "zoological garden"
+        ],
+        "reason": "“Zoo” is a very familiar noun, and the definition accurately and clearly describes a place where living animals are kept for public viewing. It is distinct from a library and has no direct hypernym or hyponym relationship to it.",
+        "verdict": "pass"
+      },
+      "category": "建築物",
+      "clarity": "Clear and related as a public educational place.",
+      "concreteness": "High; a physical public attraction.",
+      "definition": "A place where living animals are kept and shown to the public.",
+      "dxy": 0.40875953435897827,
+      "eligible": false,
+      "excluded_reasons": [
+        "X_ineligible"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "Very familiar.",
+      "generation_rank": 16,
+      "id": "c13-08-y-16",
+      "name": "zoo",
+      "pair_id": "c13-08-16",
+      "pos": "noun",
+      "rank": null,
+      "token_diff": 1,
+      "x_id": "c13-08",
+      "x_tokens": 1,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.4412404656410217,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Moderate; it can also mean a Christian religious organization.",
+      "audit": {
+        "id": "c13-08-y-17",
+        "missing_aliases": [],
+        "reason": "“Church” is a very familiar noun, and the definition clearly describes a building used for Christian worship. The religious-organization sense is ordinary ambiguity. It is distinct from a library and has no direct hypernym or hyponym relationship to it.",
+        "verdict": "pass"
+      },
+      "category": "建築物",
+      "clarity": "Clear and distinct in purpose.",
+      "concreteness": "High; it commonly refers to a physical building.",
+      "definition": "A building used for Christian worship and religious gatherings.",
+      "dxy": 0.36177289485931396,
+      "eligible": false,
+      "excluded_reasons": [
+        "X_ineligible"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "Very familiar.",
+      "generation_rank": 17,
+      "id": "c13-08-y-17",
+      "name": "church",
+      "pair_id": "c13-08-17",
+      "pos": "noun",
+      "rank": null,
+      "token_diff": 0,
+      "x_id": "c13-08",
+      "x_tokens": 1,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.488227105140686,
+      "y_tokens": 1
+    },
+    {
+      "aliases": [
+        "office block"
+      ],
+      "ambiguity": "Low; it usually refers to a commercial or institutional building.",
+      "audit": {
+        "id": "c13-08-y-18",
+        "missing_aliases": [],
+        "reason": "“Office building” is a very familiar noun, and the definition clearly describes a building containing workplaces. It is distinct from a library and has no direct hypernym or hyponym relationship to it.",
+        "verdict": "pass"
+      },
+      "category": "建築物",
+      "clarity": "Clear and only loosely related as a public-facing facility.",
+      "concreteness": "High; a physical building.",
+      "definition": "A building containing workplaces for businesses or other organizations.",
+      "dxy": 0.37741994857788086,
+      "eligible": false,
+      "excluded_reasons": [
+        "X_ineligible"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "Very familiar.",
+      "generation_rank": 18,
+      "id": "c13-08-y-18",
+      "name": "office building",
+      "pair_id": "c13-08-18",
+      "pos": "noun",
+      "rank": null,
+      "token_diff": 1,
+      "x_id": "c13-08",
+      "x_tokens": 1,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.4725800514221191,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Moderate; it can also refer to a digital work or a record of information.",
+      "audit": {
+        "id": "c13-08-y-19",
+        "missing_aliases": [],
+        "reason": "“Book” is a very familiar noun, and the definition accurately describes the conventional printed volume sense; the stated digital sense is a recognized extension. It is not a synonym, alias, direct hypernym, or direct hyponym of a library.",
+        "verdict": "pass"
+      },
+      "category": "建築物",
+      "clarity": "Clear and closely related as a common library resource.",
+      "concreteness": "High; it is a physical object, though it can also be digital.",
+      "definition": "A set of written or printed pages bound together.",
+      "dxy": 0.45988667011260986,
+      "eligible": false,
+      "excluded_reasons": [
+        "X_ineligible"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "Very familiar.",
+      "generation_rank": 19,
+      "id": "c13-08-y-19",
+      "name": "book",
+      "pair_id": "c13-08-19",
+      "pos": "noun",
+      "rank": null,
+      "token_diff": 0,
+      "x_id": "c13-08",
+      "x_tokens": 1,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.3901133298873901,
+      "y_tokens": 1
+    },
+    {
+      "aliases": [
+        "data bank"
+      ],
+      "ambiguity": "Low; it usually refers to a digital information system.",
+      "audit": {
+        "id": "c13-08-y-20",
+        "missing_aliases": [
+          "data bank"
+        ],
+        "reason": "“Database” is a familiar noun, and the definition clearly and accurately describes an organized collection of information for retrieval and use. It is distinct from a library and has no direct hypernym or hyponym relationship to it.",
+        "verdict": "pass"
+      },
+      "category": "建築物",
+      "clarity": "Clear and related through the storage and retrieval of information.",
+      "concreteness": "Low; it is primarily an abstract or digital resource.",
+      "definition": "An organized collection of information stored for retrieval and use.",
+      "dxy": 0.5074942111968994,
+      "eligible": false,
+      "excluded_reasons": [
+        "X_ineligible"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "Familiar.",
+      "generation_rank": 20,
+      "id": "c13-08-y-20",
+      "name": "database",
+      "pair_id": "c13-08-20",
+      "pos": "noun",
+      "rank": null,
+      "token_diff": 0,
+      "x_id": "c13-08",
+      "x_tokens": 1,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.34250578880310056,
+      "y_tokens": 1
+    }
+  ]
+}

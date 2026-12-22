@@ -1,0 +1,742 @@
+{
+  "models": {
+    "api": {
+      "model": "gpt-6-luna",
+      "reasoning_effort": "medium",
+      "temperature": null
+    },
+    "embedding": {
+      "id": "sentence-transformers/all-mpnet-base-v2",
+      "revision": "e8c3b32edf5434bc2275fc9bab85f82640a19130"
+    },
+    "models": {
+      "0.5B": {
+        "hidden_size": 896,
+        "id": "Qwen/Qwen2.5-0.5B-Instruct",
+        "layers": 24,
+        "revision": "7ae557604adf67be50417f59c2c2f167def9a775"
+      },
+      "1.5B": {
+        "id": "Qwen/Qwen2.5-1.5B-Instruct",
+        "revision": null
+      },
+      "3B": {
+        "id": "Qwen/Qwen2.5-3B-Instruct",
+        "revision": null
+      },
+      "7B": {
+        "id": "Qwen/Qwen2.5-7B-Instruct",
+        "revision": null
+      }
+    },
+    "primary": "0.5B"
+  },
+  "x": {
+    "aliases": [
+      "Earth's Moon",
+      "Luna",
+      "natural satellite"
+    ],
+    "ambiguity": "Moderate; can mean Earth’s Moon or any natural satellite.",
+    "audit": {
+      "id": "c18-02",
+      "missing_aliases": [
+        "Earth's Moon",
+        "Luna"
+      ],
+      "reason": "Clear and broadly accurate as a general definition of a moon; it also covers the familiar specific use for Earth's Moon. All entries are nouns, and X is null, so no comparison with X applies.",
+      "verdict": "pass"
+    },
+    "category": "天体",
+    "clarity": "Clear, though it has both general and specific uses.",
+    "concreteness": "Concrete and observable.",
+    "definition": "A moon is a natural object that orbits a planet.",
+    "excluded_reasons": [],
+    "familiarity": "Extremely familiar.",
+    "generation_rank": 2,
+    "id": "c18-02",
+    "name": "Moon",
+    "pos": "noun"
+  },
+  "y_candidates": [
+    {
+      "aliases": [
+        "the Earth",
+        "the world"
+      ],
+      "ambiguity": "Usually refers to our planet.",
+      "audit": {
+        "id": "c18-02-y-01",
+        "missing_aliases": [],
+        "reason": "Clear and accurate for ordinary use; Earth is a planet inhabited by humans. It is a noun and is neither a synonym, alias, nor direct hypernym or hyponym of Moon.",
+        "verdict": "pass"
+      },
+      "category": "天体",
+      "clarity": "Clear and widely understood.",
+      "concreteness": "Concrete and observable.",
+      "definition": "Earth is the planet on which humans live.",
+      "dxy": 0.5516890287399292,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Extremely familiar.",
+      "generation_rank": 1,
+      "id": "c18-02-y-01",
+      "name": "Earth",
+      "pair_id": "c18-02-01",
+      "pos": "noun",
+      "rank": 13,
+      "token_diff": 0,
+      "x_id": "c18-02",
+      "x_tokens": 1,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.2983109712600708,
+      "y_tokens": 1
+    },
+    {
+      "aliases": [
+        "daystar",
+        "Sol"
+      ],
+      "ambiguity": "Usually refers to the star in our solar system.",
+      "audit": {
+        "id": "c18-02-y-02",
+        "missing_aliases": [
+          "daystar"
+        ],
+        "reason": "Clear and accurate. It is a noun and is neither a synonym, alias, nor direct hypernym or hyponym of Moon.",
+        "verdict": "pass"
+      },
+      "category": "天体",
+      "clarity": "Clear and widely understood.",
+      "concreteness": "Concrete and observable.",
+      "definition": "The Sun is the star at the center of our solar system.",
+      "dxy": 0.5195757746696472,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Extremely familiar.",
+      "generation_rank": 2,
+      "id": "c18-02-y-02",
+      "name": "Sun",
+      "pair_id": "c18-02-02",
+      "pos": "noun",
+      "rank": 15,
+      "token_diff": 0,
+      "x_id": "c18-02",
+      "x_tokens": 1,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.33042422533035276,
+      "y_tokens": 1
+    },
+    {
+      "aliases": [
+        "the Red Planet"
+      ],
+      "ambiguity": "Usually refers to the planet.",
+      "audit": {
+        "id": "c18-02-y-03",
+        "missing_aliases": [],
+        "reason": "Clear and accurate. It is a noun and is neither a synonym, alias, nor direct hypernym or hyponym of Moon.",
+        "verdict": "pass"
+      },
+      "category": "天体",
+      "clarity": "Clear in an astronomy context.",
+      "concreteness": "Concrete and observable.",
+      "definition": "Mars is the fourth planet from the Sun.",
+      "dxy": 0.6474143862724304,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": true,
+      "familiarity": "Very familiar.",
+      "generation_rank": 3,
+      "id": "c18-02-y-03",
+      "name": "Mars",
+      "pair_id": "c18-02-03",
+      "pos": "noun",
+      "rank": 3,
+      "token_diff": 1,
+      "x_id": "c18-02",
+      "x_tokens": 1,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.20258561372756956,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [
+        "minor planet",
+        "planetoid"
+      ],
+      "ambiguity": "Usually refers to a rocky solar-system body.",
+      "audit": {
+        "id": "c18-02-y-04",
+        "missing_aliases": [
+          "planetoid"
+        ],
+        "reason": "A clear, broadly accurate definition; “minor planet” is a common alternate name, though its use can be broader than asteroid. It is a noun and is neither a synonym, alias, nor direct hypernym or hyponym of Moon.",
+        "verdict": "pass"
+      },
+      "category": "天体",
+      "clarity": "Clear in an astronomy context.",
+      "concreteness": "Concrete, though often observed through instruments.",
+      "definition": "An asteroid is a small rocky object that orbits the Sun.",
+      "dxy": 0.4036519527435303,
+      "eligible": false,
+      "excluded_reasons": [
+        "token_difference"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "Familiar to many people.",
+      "generation_rank": 4,
+      "id": "c18-02-y-04",
+      "name": "Asteroid",
+      "pair_id": "c18-02-04",
+      "pos": "noun",
+      "rank": null,
+      "token_diff": 2,
+      "x_id": "c18-02",
+      "x_tokens": 1,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.4463480472564697,
+      "y_tokens": 3
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Usually refers to an icy solar-system body.",
+      "audit": {
+        "id": "c18-02-y-05",
+        "missing_aliases": [],
+        "reason": "Clear and accurate: comets orbit the Sun and may develop a glowing tail. It is a noun and is neither a synonym, alias, nor direct hypernym or hyponym of Moon.",
+        "verdict": "pass"
+      },
+      "category": "天体",
+      "clarity": "Clear and distinctive.",
+      "concreteness": "Concrete and occasionally visible in the sky.",
+      "definition": "A comet is an icy object that orbits the Sun and can form a glowing tail.",
+      "dxy": 0.5252935290336609,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Familiar to many people.",
+      "generation_rank": 5,
+      "id": "c18-02-y-05",
+      "name": "Comet",
+      "pair_id": "c18-02-05",
+      "pos": "noun",
+      "rank": 14,
+      "token_diff": 1,
+      "x_id": "c18-02",
+      "x_tokens": 1,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.3247064709663391,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Can also refer to a famous performer or symbol.",
+      "audit": {
+        "id": "c18-02-y-06",
+        "missing_aliases": [],
+        "reason": "Clear and broadly accurate as a familiar, simplified definition. It is a noun and is neither a synonym, alias, nor direct hypernym or hyponym of Moon.",
+        "verdict": "pass"
+      },
+      "category": "天体",
+      "clarity": "Clear, though it has other common meanings.",
+      "concreteness": "Concrete and observable.",
+      "definition": "A star is a large, hot ball of gas that produces light.",
+      "dxy": 0.6004620790481567,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Extremely familiar.",
+      "generation_rank": 6,
+      "id": "c18-02-y-06",
+      "name": "Star",
+      "pair_id": "c18-02-06",
+      "pos": "noun",
+      "rank": 8,
+      "token_diff": 0,
+      "x_id": "c18-02",
+      "x_tokens": 1,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.24953792095184324,
+      "y_tokens": 1
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Can also refer to a name or product.",
+      "audit": {
+        "id": "c18-02-y-07",
+        "missing_aliases": [],
+        "reason": "Clear and accurate as a concise general definition. It is a noun and is neither a synonym, alias, nor direct hypernym or hyponym of Moon.",
+        "verdict": "pass"
+      },
+      "category": "天体",
+      "clarity": "Clear in an astronomy context.",
+      "concreteness": "Concrete but observed at great distances.",
+      "definition": "A galaxy is a vast system of stars, gas, and dust held together by gravity.",
+      "dxy": 0.6144458651542664,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Familiar to many people.",
+      "generation_rank": 7,
+      "id": "c18-02-y-07",
+      "name": "Galaxy",
+      "pair_id": "c18-02-07",
+      "pos": "noun",
+      "rank": 6,
+      "token_diff": 1,
+      "x_id": "c18-02",
+      "x_tokens": 1,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.23555413484573362,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Can refer to different kinds of astronomical events.",
+      "audit": {
+        "id": "c18-02-y-08",
+        "missing_aliases": [],
+        "reason": "Clear and broadly accurate for eclipses; the definition describes the central blocking event. It is a noun and is neither a synonym, alias, nor direct hypernym or hyponym of Moon.",
+        "verdict": "pass"
+      },
+      "category": "天体",
+      "clarity": "Clear, though the specific type may vary.",
+      "concreteness": "Observable as a physical event.",
+      "definition": "An eclipse is an event in which one celestial body blocks the light from another.",
+      "dxy": 0.4841264486312866,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Very familiar.",
+      "generation_rank": 8,
+      "id": "c18-02-y-08",
+      "name": "Eclipse",
+      "pair_id": "c18-02-08",
+      "pos": "noun",
+      "rank": 16,
+      "token_diff": 1,
+      "x_id": "c18-02",
+      "x_tokens": 1,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.36587355136871336,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [
+        "ebb and flow"
+      ],
+      "ambiguity": "Can also refer to a current or a surge of activity.",
+      "audit": {
+        "id": "c18-02-y-09",
+        "missing_aliases": [
+          "ebb and flow"
+        ],
+        "reason": "Clear and accurate as a general description, though it omits the causes and other effects of tides. It is a noun and is neither a synonym, alias, nor direct hypernym or hyponym of Moon.",
+        "verdict": "pass"
+      },
+      "category": "天体",
+      "clarity": "Clear in a coastal context.",
+      "concreteness": "Observable as a natural event.",
+      "definition": "A tide is the regular rise and fall of the sea.",
+      "dxy": 0.5964239835739136,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Very familiar.",
+      "generation_rank": 9,
+      "id": "c18-02-y-09",
+      "name": "Tide",
+      "pair_id": "c18-02-09",
+      "pos": "noun",
+      "rank": 9,
+      "token_diff": 1,
+      "x_id": "c18-02",
+      "x_tokens": 1,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.2535760164260864,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Can refer to impact features or volcanic openings.",
+      "audit": {
+        "id": "c18-02-y-10",
+        "missing_aliases": [],
+        "reason": "Clear and accurate; craters can occur on the ground or celestial surfaces and have different causes. It is a noun and is neither a synonym, alias, nor direct hypernym or hyponym of Moon.",
+        "verdict": "pass"
+      },
+      "category": "天体",
+      "clarity": "Clear, though its cause can vary.",
+      "concreteness": "Concrete and observable.",
+      "definition": "A crater is a bowl-shaped hollow in the ground or on a celestial surface.",
+      "dxy": 0.5753600597381592,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Familiar to many people.",
+      "generation_rank": 10,
+      "id": "c18-02-y-10",
+      "name": "Crater",
+      "pair_id": "c18-02-10",
+      "pos": "noun",
+      "rank": 12,
+      "token_diff": 1,
+      "x_id": "c18-02",
+      "x_tokens": 1,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.2746399402618408,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [
+        "orbital path"
+      ],
+      "ambiguity": "Can also mean a sphere of influence.",
+      "audit": {
+        "id": "c18-02-y-11",
+        "missing_aliases": [
+          "orbital path"
+        ],
+        "reason": "Clear and broadly accurate as a general description of an orbital path. It is a noun and is neither a synonym, alias, nor direct hypernym or hyponym of Moon.",
+        "verdict": "pass"
+      },
+      "category": "天体",
+      "clarity": "Clear in an astronomy context.",
+      "concreteness": "A physical path described by a scientific concept.",
+      "definition": "An orbit is the curved path of one object around another in space.",
+      "dxy": 0.4084457755088806,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Familiar to many people.",
+      "generation_rank": 11,
+      "id": "c18-02-y-11",
+      "name": "Orbit",
+      "pair_id": "c18-02-11",
+      "pos": "noun",
+      "rank": 17,
+      "token_diff": 1,
+      "x_id": "c18-02",
+      "x_tokens": 1,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.44155422449111936,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [
+        "scope",
+        "spyglass"
+      ],
+      "ambiguity": "Can refer to optical or other kinds of instruments.",
+      "audit": {
+        "id": "c18-02-y-12",
+        "missing_aliases": [
+          "scope",
+          "spyglass"
+        ],
+        "reason": "Clear as a familiar simplified definition; telescopes enable distant objects to appear larger or easier to observe. It is a noun and is neither a synonym, alias, nor direct hypernym or hyponym of Moon.",
+        "verdict": "pass"
+      },
+      "category": "天体",
+      "clarity": "Clear and widely understood.",
+      "concreteness": "Concrete and usable.",
+      "definition": "A telescope is an instrument that makes distant objects appear closer.",
+      "dxy": 0.5959072113037109,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Very familiar.",
+      "generation_rank": 12,
+      "id": "c18-02-y-12",
+      "name": "Telescope",
+      "pair_id": "c18-02-12",
+      "pos": "noun",
+      "rank": 10,
+      "token_diff": 1,
+      "x_id": "c18-02",
+      "x_tokens": 1,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.25409278869628904,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [
+        "space vehicle",
+        "spaceship"
+      ],
+      "ambiguity": "Can include crewed and uncrewed vehicles.",
+      "audit": {
+        "id": "c18-02-y-13",
+        "missing_aliases": [
+          "spaceship"
+        ],
+        "reason": "Clear and accurate. It is a noun and is neither a synonym, alias, nor direct hypernym or hyponym of Moon.",
+        "verdict": "pass"
+      },
+      "category": "天体",
+      "clarity": "Clear in a space-exploration context.",
+      "concreteness": "Concrete and observable.",
+      "definition": "A spacecraft is a vehicle designed to travel beyond Earth's atmosphere.",
+      "dxy": 0.592066764831543,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Familiar to many people.",
+      "generation_rank": 13,
+      "id": "c18-02-y-13",
+      "name": "Spacecraft",
+      "pair_id": "c18-02-13",
+      "pos": "noun",
+      "rank": 11,
+      "token_diff": 1,
+      "x_id": "c18-02",
+      "x_tokens": 1,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.257933235168457,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [
+        "falling star",
+        "shooting star"
+      ],
+      "ambiguity": "Often confused with the space rock that produces it.",
+      "audit": {
+        "id": "c18-02-y-14",
+        "missing_aliases": [
+          "falling star"
+        ],
+        "reason": "The definition is familiar but scientifically simplified: a meteor is the luminous phenomenon associated with a meteoroid entering the atmosphere, and “burns” can misleadingly suggest ordinary combustion. It is a noun and is neither a synonym, alias, nor direct hypernym or hyponym of Moon.",
+        "verdict": "uncertain"
+      },
+      "category": "天体",
+      "clarity": "Clear, though commonly confused with related terms.",
+      "concreteness": "Observable as a brief event.",
+      "definition": "A meteor is a streak of light produced when a space rock burns in Earth's atmosphere.",
+      "dxy": 0.5813233852386475,
+      "eligible": false,
+      "excluded_reasons": [
+        "concept_audit_uncertain"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "Very familiar.",
+      "generation_rank": 14,
+      "id": "c18-02-y-14",
+      "name": "Meteor",
+      "pair_id": "c18-02-14",
+      "pos": "noun",
+      "rank": null,
+      "token_diff": 0,
+      "x_id": "c18-02",
+      "x_tokens": 1,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.2686766147613525,
+      "y_tokens": 1
+    },
+    {
+      "aliases": [
+        "ring system"
+      ],
+      "ambiguity": "Can refer to ring systems around different planets.",
+      "audit": {
+        "id": "c18-02-y-15",
+        "missing_aliases": [],
+        "reason": "Clear and broadly accurate as a concise description of a planetary ring. It is a noun phrase and is neither a synonym, alias, nor direct hypernym or hyponym of Moon.",
+        "verdict": "pass"
+      },
+      "category": "天体",
+      "clarity": "Clear in an astronomy context.",
+      "concreteness": "Concrete but usually observed through instruments.",
+      "definition": "A planetary ring is a flat band of dust and small particles orbiting a planet.",
+      "dxy": 0.5421448945999146,
+      "eligible": false,
+      "excluded_reasons": [
+        "token_difference"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "Familiar to many people.",
+      "generation_rank": 15,
+      "id": "c18-02-y-15",
+      "name": "Planetary ring",
+      "pair_id": "c18-02-15",
+      "pos": "noun",
+      "rank": null,
+      "token_diff": 2,
+      "x_id": "c18-02",
+      "x_tokens": 1,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.3078551054000854,
+      "y_tokens": 3
+    },
+    {
+      "aliases": [
+        "sea"
+      ],
+      "ambiguity": "Can refer to a particular ocean or to the global body of seawater.",
+      "audit": {
+        "id": "c18-02-y-16",
+        "missing_aliases": [
+          "sea"
+        ],
+        "reason": "Clear and broadly accurate for an ocean, though oceans vary in size and the wording is somewhat general. It is a noun and is neither a synonym, alias, nor direct hypernym or hyponym of Moon.",
+        "verdict": "pass"
+      },
+      "category": "天体",
+      "clarity": "Clear and widely understood.",
+      "concreteness": "Concrete and directly observable.",
+      "definition": "An ocean is a vast body of salt water covering much of Earth's surface.",
+      "dxy": 0.6103668212890625,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Extremely familiar.",
+      "generation_rank": 16,
+      "id": "c18-02-y-16",
+      "name": "Ocean",
+      "pair_id": "c18-02-16",
+      "pos": "noun",
+      "rank": 7,
+      "token_diff": 0,
+      "x_id": "c18-02",
+      "x_tokens": 1,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.23963317871093748,
+      "y_tokens": 1
+    },
+    {
+      "aliases": [],
+      "ambiguity": "The boundary between a mountain and a hill is not fixed.",
+      "audit": {
+        "id": "c18-02-y-17",
+        "missing_aliases": [],
+        "reason": "Clear and accurate in ordinary usage; the mountain–hill distinction is not sharply defined. It is a noun and is neither a synonym, alias, nor direct hypernym or hyponym of Moon.",
+        "verdict": "pass"
+      },
+      "category": "天体",
+      "clarity": "Clear in ordinary usage.",
+      "concreteness": "Concrete and directly observable.",
+      "definition": "A mountain is a large natural elevation of Earth's surface.",
+      "dxy": 0.633008599281311,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": true,
+      "familiarity": "Extremely familiar.",
+      "generation_rank": 17,
+      "id": "c18-02-y-17",
+      "name": "Mountain",
+      "pair_id": "c18-02-17",
+      "pos": "noun",
+      "rank": 5,
+      "token_diff": 0,
+      "x_id": "c18-02",
+      "x_tokens": 1,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.21699140071868894,
+      "y_tokens": 1
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Can also refer to online data storage.",
+      "audit": {
+        "id": "c18-02-y-18",
+        "missing_aliases": [],
+        "reason": "Clear and accurate as a common definition of a visible atmospheric cloud. It is a noun and is neither a synonym, alias, nor direct hypernym or hyponym of Moon.",
+        "verdict": "pass"
+      },
+      "category": "天体",
+      "clarity": "Clear, though it has a common technical meaning.",
+      "concreteness": "Concrete and observable.",
+      "definition": "A cloud is a visible mass of tiny water droplets or ice crystals in the sky.",
+      "dxy": 0.6364887356758118,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": true,
+      "familiarity": "Extremely familiar.",
+      "generation_rank": 18,
+      "id": "c18-02-y-18",
+      "name": "Cloud",
+      "pair_id": "c18-02-18",
+      "pos": "noun",
+      "rank": 4,
+      "token_diff": 0,
+      "x_id": "c18-02",
+      "x_tokens": 1,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.2135112643241882,
+      "y_tokens": 1
+    },
+    {
+      "aliases": [
+        "timepiece"
+      ],
+      "ambiguity": "Can refer to many kinds of timekeeping devices.",
+      "audit": {
+        "id": "c18-02-y-19",
+        "missing_aliases": [
+          "timepiece"
+        ],
+        "reason": "Clear and accurate as a general definition. It is a noun and is neither a synonym, alias, nor direct hypernym or hyponym of Moon.",
+        "verdict": "pass"
+      },
+      "category": "天体",
+      "clarity": "Clear and widely understood.",
+      "concreteness": "Concrete and usable.",
+      "definition": "A clock is an instrument that measures and displays time.",
+      "dxy": 0.7393723726272583,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": true,
+      "familiarity": "Extremely familiar.",
+      "generation_rank": 19,
+      "id": "c18-02-y-19",
+      "name": "Clock",
+      "pair_id": "c18-02-19",
+      "pos": "noun",
+      "rank": 1,
+      "token_diff": 0,
+      "x_id": "c18-02",
+      "x_tokens": 1,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.11062762737274168,
+      "y_tokens": 1
+    },
+    {
+      "aliases": [
+        "looking glass"
+      ],
+      "ambiguity": "Can also refer to something that closely resembles another thing.",
+      "audit": {
+        "id": "c18-02-y-20",
+        "missing_aliases": [
+          "looking glass"
+        ],
+        "reason": "Clear and broadly accurate, though some mirrors do not form a conventional image. It is a noun and is neither a synonym, alias, nor direct hypernym or hyponym of Moon.",
+        "verdict": "pass"
+      },
+      "category": "天体",
+      "clarity": "Clear, though it has figurative uses.",
+      "concreteness": "Concrete and usable.",
+      "definition": "A mirror is a smooth surface that reflects light to form an image.",
+      "dxy": 0.6474809050559998,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": true,
+      "familiarity": "Extremely familiar.",
+      "generation_rank": 20,
+      "id": "c18-02-y-20",
+      "name": "Mirror",
+      "pair_id": "c18-02-20",
+      "pos": "noun",
+      "rank": 2,
+      "token_diff": 0,
+      "x_id": "c18-02",
+      "x_tokens": 1,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.20251909494400022,
+      "y_tokens": 1
+    }
+  ]
+}

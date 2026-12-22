@@ -1,0 +1,752 @@
+{
+  "models": {
+    "api": {
+      "model": "gpt-6-luna",
+      "reasoning_effort": "medium",
+      "temperature": null
+    },
+    "embedding": {
+      "id": "sentence-transformers/all-mpnet-base-v2",
+      "revision": "e8c3b32edf5434bc2275fc9bab85f82640a19130"
+    },
+    "models": {
+      "0.5B": {
+        "hidden_size": 896,
+        "id": "Qwen/Qwen2.5-0.5B-Instruct",
+        "layers": 24,
+        "revision": "7ae557604adf67be50417f59c2c2f167def9a775"
+      },
+      "1.5B": {
+        "id": "Qwen/Qwen2.5-1.5B-Instruct",
+        "revision": null
+      },
+      "3B": {
+        "id": "Qwen/Qwen2.5-3B-Instruct",
+        "revision": null
+      },
+      "7B": {
+        "id": "Qwen/Qwen2.5-7B-Instruct",
+        "revision": null
+      }
+    },
+    "primary": "0.5B"
+  },
+  "x": {
+    "aliases": [
+      "sharpener"
+    ],
+    "ambiguity": "Low; usually means a tool for sharpening pencils.",
+    "audit": {
+      "id": "c12-10",
+      "missing_aliases": [],
+      "reason": "A familiar noun with a clear and accurate definition. “Sharpener” is a common shortened name in context.",
+      "verdict": "pass"
+    },
+    "category": "文房具",
+    "clarity": "Very clear and easy to understand.",
+    "concreteness": "High; a small, tangible tool.",
+    "definition": "A pencil sharpener is a tool that sharpens the point of a pencil.",
+    "excluded_reasons": [],
+    "familiarity": "High; commonly found with school supplies.",
+    "generation_rank": 10,
+    "id": "c12-10",
+    "name": "pencil sharpener",
+    "pos": "noun"
+  },
+  "y_candidates": [
+    {
+      "aliases": [
+        "lead pencil"
+      ],
+      "ambiguity": "Low; commonly refers to a graphite writing instrument.",
+      "audit": {
+        "id": "c12-10-y-01",
+        "missing_aliases": [
+          "lead pencil"
+        ],
+        "reason": "A familiar noun with a clear, accurate definition. It is distinct from a pencil sharpener and is not its synonym, alias, or direct hypernym or hyponym.",
+        "verdict": "pass"
+      },
+      "category": "文房具",
+      "clarity": "Very clear and easy to understand.",
+      "concreteness": "High; a tangible writing instrument.",
+      "definition": "A pencil is a writing instrument with a graphite core inside a casing.",
+      "dxy": 0.3138446807861328,
+      "eligible": false,
+      "excluded_reasons": [
+        "token_difference"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "High; widely used for writing and drawing.",
+      "generation_rank": 1,
+      "id": "c12-10-y-01",
+      "name": "pencil",
+      "pair_id": "c12-10-01",
+      "pos": "noun",
+      "rank": null,
+      "token_diff": 2,
+      "x_id": "c12-10",
+      "x_tokens": 4,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.5361553192138672,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Low; commonly refers to an ink writing instrument.",
+      "audit": {
+        "id": "c12-10-y-02",
+        "missing_aliases": [],
+        "reason": "A familiar noun with a clear, accurate definition. It is distinct from a pencil sharpener and is not its synonym, alias, or direct hypernym or hyponym.",
+        "verdict": "pass"
+      },
+      "category": "文房具",
+      "clarity": "Very clear and easy to understand.",
+      "concreteness": "High; a tangible writing instrument.",
+      "definition": "A pen is a writing instrument that applies ink to a surface.",
+      "dxy": 0.43632012605667114,
+      "eligible": false,
+      "excluded_reasons": [
+        "token_difference"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "High; commonly used for writing.",
+      "generation_rank": 2,
+      "id": "c12-10-y-02",
+      "name": "pen",
+      "pair_id": "c12-10-02",
+      "pos": "noun",
+      "rank": null,
+      "token_diff": 3,
+      "x_id": "c12-10",
+      "x_tokens": 4,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.41367987394332884,
+      "y_tokens": 1
+    },
+    {
+      "aliases": [
+        "rule"
+      ],
+      "ambiguity": "Low; commonly refers to a measuring tool.",
+      "audit": {
+        "id": "c12-10-y-03",
+        "missing_aliases": [
+          "rule"
+        ],
+        "reason": "A familiar noun with a clear, accurate definition. It is distinct from a pencil sharpener and is not its synonym, alias, or direct hypernym or hyponym.",
+        "verdict": "pass"
+      },
+      "category": "文房具",
+      "clarity": "Very clear and easy to understand.",
+      "concreteness": "High; a tangible measuring tool.",
+      "definition": "A ruler is a straight tool marked with units for measuring length.",
+      "dxy": 0.6194413900375366,
+      "eligible": false,
+      "excluded_reasons": [
+        "token_difference"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "High; commonly found in school supplies.",
+      "generation_rank": 3,
+      "id": "c12-10-y-03",
+      "name": "ruler",
+      "pair_id": "c12-10-03",
+      "pos": "noun",
+      "rank": null,
+      "token_diff": 2,
+      "x_id": "c12-10",
+      "x_tokens": 4,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.23055860996246336,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [
+        "rubber"
+      ],
+      "ambiguity": "Low; commonly refers to an object that removes writing marks.",
+      "audit": {
+        "id": "c12-10-y-04",
+        "missing_aliases": [],
+        "reason": "A familiar noun with a clear, accurate definition. “Rubber” is a common alternate name in some varieties of English. It is distinct from a pencil sharpener.",
+        "verdict": "pass"
+      },
+      "category": "文房具",
+      "clarity": "Very clear and easy to understand.",
+      "concreteness": "High; a small, tangible object.",
+      "definition": "An eraser is an object used to remove pencil marks from a surface.",
+      "dxy": 0.36340397596359253,
+      "eligible": false,
+      "excluded_reasons": [
+        "token_difference"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "High; commonly used with pencils.",
+      "generation_rank": 4,
+      "id": "c12-10-y-04",
+      "name": "eraser",
+      "pair_id": "c12-10-04",
+      "pos": "noun",
+      "rank": null,
+      "token_diff": 2,
+      "x_id": "c12-10",
+      "x_tokens": 4,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.48659602403640745,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Low; commonly refers to a paper-fastening device.",
+      "audit": {
+        "id": "c12-10-y-05",
+        "missing_aliases": [],
+        "reason": "A familiar noun with a clear, accurate definition. It is distinct from a pencil sharpener and is not its synonym, alias, or direct hypernym or hyponym.",
+        "verdict": "pass"
+      },
+      "category": "文房具",
+      "clarity": "Very clear and easy to understand.",
+      "concreteness": "High; a tangible desk device.",
+      "definition": "A stapler is a device that fastens sheets of paper together with staples.",
+      "dxy": 0.5563218593597412,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": true,
+      "familiarity": "High; common in offices and classrooms.",
+      "generation_rank": 5,
+      "id": "c12-10-y-05",
+      "name": "stapler",
+      "pair_id": "c12-10-05",
+      "pos": "noun",
+      "rank": 3,
+      "token_diff": 1,
+      "x_id": "c12-10",
+      "x_tokens": 4,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.29367814064025877,
+      "y_tokens": 3
+    },
+    {
+      "aliases": [
+        "paperclip"
+      ],
+      "ambiguity": "Low; commonly refers to a small paper-fastening wire.",
+      "audit": {
+        "id": "c12-10-y-06",
+        "missing_aliases": [],
+        "reason": "A familiar noun with a clear, accurate definition. “Paperclip” is a standard closed spelling, and the item is distinct from a pencil sharpener.",
+        "verdict": "pass"
+      },
+      "category": "文房具",
+      "clarity": "Very clear and easy to understand.",
+      "concreteness": "High; a small, tangible metal object.",
+      "definition": "A paper clip is a small bent wire used to hold sheets of paper together.",
+      "dxy": 0.6085548400878906,
+      "eligible": false,
+      "excluded_reasons": [
+        "token_difference"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "High; commonly found with office supplies.",
+      "generation_rank": 6,
+      "id": "c12-10-y-06",
+      "name": "paper clip",
+      "pair_id": "c12-10-06",
+      "pos": "noun",
+      "rank": null,
+      "token_diff": 2,
+      "x_id": "c12-10",
+      "x_tokens": 4,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.24144515991210935,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Low; commonly refers to a book of pages for notes.",
+      "audit": {
+        "id": "c12-10-y-07",
+        "missing_aliases": [],
+        "reason": "A familiar noun with a clear, accurate definition. It is distinct from a pencil sharpener and is not its synonym, alias, or direct hypernym or hyponym.",
+        "verdict": "pass"
+      },
+      "category": "文房具",
+      "clarity": "Very clear and easy to understand.",
+      "concreteness": "High; a tangible collection of pages.",
+      "definition": "A notebook is a set of bound pages used for writing or drawing.",
+      "dxy": 0.6517567038536072,
+      "eligible": false,
+      "excluded_reasons": [
+        "token_difference"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "High; commonly used at school and work.",
+      "generation_rank": 7,
+      "id": "c12-10-y-07",
+      "name": "notebook",
+      "pair_id": "c12-10-07",
+      "pos": "noun",
+      "rank": null,
+      "token_diff": 2,
+      "x_id": "c12-10",
+      "x_tokens": 4,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.1982432961463928,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [
+        "pair of scissors"
+      ],
+      "ambiguity": "Low; commonly refers to a cutting tool.",
+      "audit": {
+        "id": "c12-10-y-08",
+        "missing_aliases": [
+          "pair of scissors"
+        ],
+        "reason": "A familiar plural-form noun with a clear, accurate definition. It is distinct from a pencil sharpener and is not its synonym, alias, or direct hypernym or hyponym.",
+        "verdict": "pass"
+      },
+      "category": "文房具",
+      "clarity": "Very clear and easy to understand.",
+      "concreteness": "High; a tangible handheld tool.",
+      "definition": "Scissors are a hand-operated tool with two blades used for cutting.",
+      "dxy": 0.5911141633987427,
+      "eligible": false,
+      "excluded_reasons": [
+        "token_difference"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "High; commonly found in homes and classrooms.",
+      "generation_rank": 8,
+      "id": "c12-10-y-08",
+      "name": "scissors",
+      "pair_id": "c12-10-08",
+      "pos": "noun",
+      "rank": null,
+      "token_diff": 2,
+      "x_id": "c12-10",
+      "x_tokens": 4,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.2588858366012573,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Low; commonly refers to a solid adhesive applicator.",
+      "audit": {
+        "id": "c12-10-y-09",
+        "missing_aliases": [],
+        "reason": "A familiar noun with a clear, accurate definition. It is distinct from a pencil sharpener and is not its synonym, alias, or direct hypernym or hyponym.",
+        "verdict": "pass"
+      },
+      "category": "文房具",
+      "clarity": "Very clear and easy to understand.",
+      "concreteness": "High; a tangible stationery item.",
+      "definition": "A glue stick is a solid adhesive in a twist-up tube.",
+      "dxy": 0.6888677477836609,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": true,
+      "familiarity": "High; common in schools and craft supplies.",
+      "generation_rank": 9,
+      "id": "c12-10-y-09",
+      "name": "glue stick",
+      "pair_id": "c12-10-09",
+      "pos": "noun",
+      "rank": 1,
+      "token_diff": 1,
+      "x_id": "c12-10",
+      "x_tokens": 4,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.1611322522163391,
+      "y_tokens": 3
+    },
+    {
+      "aliases": [
+        "wax crayon"
+      ],
+      "ambiguity": "Low; commonly refers to a colored drawing stick.",
+      "audit": {
+        "id": "c12-10-y-10",
+        "missing_aliases": [
+          "wax crayon"
+        ],
+        "reason": "A familiar noun with a clear, accurate definition. It is distinct from a pencil sharpener and is not its synonym, alias, or direct hypernym or hyponym.",
+        "verdict": "pass"
+      },
+      "category": "文房具",
+      "clarity": "Very clear and easy to understand.",
+      "concreteness": "High; a small, tangible drawing tool.",
+      "definition": "A crayon is a colored stick of wax or similar material used for drawing.",
+      "dxy": 0.49390900135040283,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": true,
+      "familiarity": "High; commonly used by children for coloring.",
+      "generation_rank": 10,
+      "id": "c12-10-y-10",
+      "name": "crayon",
+      "pair_id": "c12-10-10",
+      "pos": "noun",
+      "rank": 5,
+      "token_diff": 1,
+      "x_id": "c12-10",
+      "x_tokens": 4,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.35609099864959715,
+      "y_tokens": 3
+    },
+    {
+      "aliases": [
+        "felt-tip pen",
+        "marker pen"
+      ],
+      "ambiguity": "Low; commonly refers to an ink writing or drawing instrument.",
+      "audit": {
+        "id": "c12-10-y-11",
+        "missing_aliases": [
+          "marker pen"
+        ],
+        "reason": "A familiar noun with a clear, accurate definition. “Felt-tip pen” is a common alternate name; “marker pen” is another. It is distinct from a pencil sharpener.",
+        "verdict": "pass"
+      },
+      "category": "文房具",
+      "clarity": "Very clear and easy to understand.",
+      "concreteness": "High; a tangible writing instrument.",
+      "definition": "A marker is a writing instrument that uses a porous tip to apply ink.",
+      "dxy": 0.5314146280288696,
+      "eligible": false,
+      "excluded_reasons": [
+        "token_difference"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "High; widely used for writing and drawing.",
+      "generation_rank": 11,
+      "id": "c12-10-y-11",
+      "name": "marker",
+      "pair_id": "c12-10-11",
+      "pos": "noun",
+      "rank": null,
+      "token_diff": 3,
+      "x_id": "c12-10",
+      "x_tokens": 4,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.31858537197113035,
+      "y_tokens": 1
+    },
+    {
+      "aliases": [
+        "drawing compass",
+        "pair of compasses"
+      ],
+      "ambiguity": "Low; the name specifies the mathematical drawing instrument.",
+      "audit": {
+        "id": "c12-10-y-12",
+        "missing_aliases": [
+          "pair of compasses"
+        ],
+        "reason": "A clear, accurate noun definition. “Drawing compass” is a suitable alternate name. It is distinct from a pencil sharpener and is not its synonym, alias, or direct hypernym or hyponym.",
+        "verdict": "pass"
+      },
+      "category": "文房具",
+      "clarity": "Clear and easy to understand.",
+      "concreteness": "High; a tangible drafting instrument.",
+      "definition": "A geometry compass is a hinged instrument used to draw circles and arcs.",
+      "dxy": 0.6054347157478333,
+      "eligible": false,
+      "excluded_reasons": [
+        "token_difference"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "Moderate; often used in geometry classes.",
+      "generation_rank": 12,
+      "id": "c12-10-y-12",
+      "name": "geometry compass",
+      "pair_id": "c12-10-12",
+      "pos": "noun",
+      "rank": null,
+      "token_diff": 2,
+      "x_id": "c12-10",
+      "x_tokens": 4,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.24456528425216673,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Low; commonly refers to a device for arithmetic.",
+      "audit": {
+        "id": "c12-10-y-13",
+        "missing_aliases": [],
+        "reason": "A familiar noun with a clear, accurate definition. It is distinct from a pencil sharpener and is not its synonym, alias, or direct hypernym or hyponym.",
+        "verdict": "pass"
+      },
+      "category": "文房具",
+      "clarity": "Very clear and easy to understand.",
+      "concreteness": "High; a tangible electronic or mechanical device.",
+      "definition": "A calculator is a device used to perform mathematical calculations.",
+      "dxy": 0.5979248881340027,
+      "eligible": false,
+      "excluded_reasons": [
+        "token_difference"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "High; commonly used at school and work.",
+      "generation_rank": 13,
+      "id": "c12-10-y-13",
+      "name": "calculator",
+      "pair_id": "c12-10-13",
+      "pos": "noun",
+      "rank": null,
+      "token_diff": 3,
+      "x_id": "c12-10",
+      "x_tokens": 4,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.2520751118659973,
+      "y_tokens": 1
+    },
+    {
+      "aliases": [
+        "hole puncher",
+        "paper punch"
+      ],
+      "ambiguity": "Low; commonly refers to a paper-punching tool.",
+      "audit": {
+        "id": "c12-10-y-14",
+        "missing_aliases": [
+          "hole puncher"
+        ],
+        "reason": "A clear, accurate noun definition. “Paper punch” is a common alternate name. It is distinct from a pencil sharpener.",
+        "verdict": "pass"
+      },
+      "category": "文房具",
+      "clarity": "Very clear and easy to understand.",
+      "concreteness": "High; a tangible office tool.",
+      "definition": "A hole punch is a tool that makes holes in sheets of paper.",
+      "dxy": 0.6918081045150757,
+      "eligible": false,
+      "excluded_reasons": [
+        "token_difference"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "Moderate; common in offices and classrooms.",
+      "generation_rank": 14,
+      "id": "c12-10-y-14",
+      "name": "hole punch",
+      "pair_id": "c12-10-14",
+      "pos": "noun",
+      "rank": null,
+      "token_diff": 2,
+      "x_id": "c12-10",
+      "x_tokens": 4,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.1581918954849243,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Low; commonly refers to a device for holding and cutting tape.",
+      "audit": {
+        "id": "c12-10-y-15",
+        "missing_aliases": [],
+        "reason": "A familiar noun with a clear, accurate definition. It is distinct from a pencil sharpener and is not its synonym, alias, or direct hypernym or hyponym.",
+        "verdict": "pass"
+      },
+      "category": "文房具",
+      "clarity": "Very clear and easy to understand.",
+      "concreteness": "High; a tangible desk accessory.",
+      "definition": "A tape dispenser is a device that holds a roll of tape and helps cut pieces from it.",
+      "dxy": 0.6870484352111816,
+      "eligible": false,
+      "excluded_reasons": [
+        "token_difference"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "High; common in homes and offices.",
+      "generation_rank": 15,
+      "id": "c12-10-y-15",
+      "name": "tape dispenser",
+      "pair_id": "c12-10-15",
+      "pos": "noun",
+      "rank": null,
+      "token_diff": 2,
+      "x_id": "c12-10",
+      "x_tokens": 4,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.16295156478881834,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [
+        "table lamp"
+      ],
+      "ambiguity": "Low; commonly refers to a lamp for a desk or work area.",
+      "audit": {
+        "id": "c12-10-y-16",
+        "missing_aliases": [],
+        "reason": "A familiar noun with a clear, accurate definition. “Table lamp” is a common alternate name in this context. It is distinct from a pencil sharpener.",
+        "verdict": "pass"
+      },
+      "category": "文房具",
+      "clarity": "Very clear and easy to understand.",
+      "concreteness": "High; a tangible lighting device.",
+      "definition": "A desk lamp is a lamp designed to provide light over a work surface.",
+      "dxy": 0.7067056894302368,
+      "eligible": false,
+      "excluded_reasons": [
+        "token_difference"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "High; commonly used at home and work.",
+      "generation_rank": 16,
+      "id": "c12-10-y-16",
+      "name": "desk lamp",
+      "pair_id": "c12-10-16",
+      "pos": "noun",
+      "rank": null,
+      "token_diff": 2,
+      "x_id": "c12-10",
+      "x_tokens": 4,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.14329431056976316,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Low; commonly refers to a tool for driving screws.",
+      "audit": {
+        "id": "c12-10-y-17",
+        "missing_aliases": [],
+        "reason": "A familiar noun with a clear, accurate definition. It is distinct from a pencil sharpener and is not its synonym, alias, or direct hypernym or hyponym.",
+        "verdict": "pass"
+      },
+      "category": "文房具",
+      "clarity": "Very clear and easy to understand.",
+      "concreteness": "High; a tangible handheld tool.",
+      "definition": "A screwdriver is a hand tool used to turn screws.",
+      "dxy": 0.4870370626449585,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "High; commonly found in toolkits.",
+      "generation_rank": 17,
+      "id": "c12-10-y-17",
+      "name": "screwdriver",
+      "pair_id": "c12-10-17",
+      "pos": "noun",
+      "rank": 6,
+      "token_diff": 1,
+      "x_id": "c12-10",
+      "x_tokens": 4,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.3629629373550415,
+      "y_tokens": 3
+    },
+    {
+      "aliases": [
+        "cook's knife"
+      ],
+      "ambiguity": "Low; the name specifies a knife used for food preparation.",
+      "audit": {
+        "id": "c12-10-y-18",
+        "missing_aliases": [],
+        "reason": "A familiar noun with a clear, accurate definition. “Cook’s knife” is a recognizable alternate name. It is distinct from a pencil sharpener and is not its synonym, alias, or direct hypernym or hyponym.",
+        "verdict": "pass"
+      },
+      "category": "文房具",
+      "clarity": "Very clear and easy to understand.",
+      "concreteness": "High; a tangible kitchen tool.",
+      "definition": "A kitchen knife is a bladed tool used to cut or prepare food.",
+      "dxy": 0.6059238314628601,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": true,
+      "familiarity": "High; commonly used in food preparation.",
+      "generation_rank": 18,
+      "id": "c12-10-y-18",
+      "name": "kitchen knife",
+      "pair_id": "c12-10-18",
+      "pos": "noun",
+      "rank": 2,
+      "token_diff": 1,
+      "x_id": "c12-10",
+      "x_tokens": 4,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.24407616853713987,
+      "y_tokens": 3
+    },
+    {
+      "aliases": [
+        "handsaw"
+      ],
+      "ambiguity": "Low; the name specifies a manually operated saw.",
+      "audit": {
+        "id": "c12-10-y-19",
+        "missing_aliases": [],
+        "reason": "A familiar noun with a clear, accurate definition. “Handsaw” is a standard closed spelling. It is distinct from a pencil sharpener.",
+        "verdict": "pass"
+      },
+      "category": "文房具",
+      "clarity": "Very clear and easy to understand.",
+      "concreteness": "High; a tangible cutting tool.",
+      "definition": "A hand saw is a tool with a toothed blade used for cutting material by hand.",
+      "dxy": 0.6421242356300354,
+      "eligible": false,
+      "excluded_reasons": [
+        "token_difference"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "High; commonly known as a basic workshop tool.",
+      "generation_rank": 19,
+      "id": "c12-10-y-19",
+      "name": "hand saw",
+      "pair_id": "c12-10-19",
+      "pos": "noun",
+      "rank": null,
+      "token_diff": 2,
+      "x_id": "c12-10",
+      "x_tokens": 4,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.20787576436996458,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [
+        "nail clippers",
+        "nail cutter"
+      ],
+      "ambiguity": "Low; commonly refers to a tool for trimming nails.",
+      "audit": {
+        "id": "c12-10-y-20",
+        "missing_aliases": [
+          "nail clippers"
+        ],
+        "reason": "A familiar noun with a clear, accurate definition. “Nail cutter” is a common alternate name. It is distinct from a pencil sharpener.",
+        "verdict": "pass"
+      },
+      "category": "文房具",
+      "clarity": "Very clear and easy to understand.",
+      "concreteness": "High; a small, tangible personal-care tool.",
+      "definition": "A nail clipper is a small hinged tool used to trim fingernails or toenails.",
+      "dxy": 0.4977957010269165,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": true,
+      "familiarity": "High; commonly found in homes and grooming kits.",
+      "generation_rank": 20,
+      "id": "c12-10-y-20",
+      "name": "nail clipper",
+      "pair_id": "c12-10-20",
+      "pos": "noun",
+      "rank": 4,
+      "token_diff": 0,
+      "x_id": "c12-10",
+      "x_tokens": 4,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.3522042989730835,
+      "y_tokens": 4
+    }
+  ]
+}

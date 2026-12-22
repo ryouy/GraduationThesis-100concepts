@@ -1,0 +1,775 @@
+{
+  "models": {
+    "api": {
+      "model": "gpt-6-luna",
+      "reasoning_effort": "medium",
+      "temperature": null
+    },
+    "embedding": {
+      "id": "sentence-transformers/all-mpnet-base-v2",
+      "revision": "e8c3b32edf5434bc2275fc9bab85f82640a19130"
+    },
+    "models": {
+      "0.5B": {
+        "hidden_size": 896,
+        "id": "Qwen/Qwen2.5-0.5B-Instruct",
+        "layers": 24,
+        "revision": "7ae557604adf67be50417f59c2c2f167def9a775"
+      },
+      "1.5B": {
+        "id": "Qwen/Qwen2.5-1.5B-Instruct",
+        "revision": null
+      },
+      "3B": {
+        "id": "Qwen/Qwen2.5-3B-Instruct",
+        "revision": null
+      },
+      "7B": {
+        "id": "Qwen/Qwen2.5-7B-Instruct",
+        "revision": null
+      }
+    },
+    "primary": "0.5B"
+  },
+  "x": {
+    "aliases": [
+      "felt-tip pen",
+      "marker pen"
+    ],
+    "ambiguity": "Moderate; it can also refer to a sign or indicator.",
+    "audit": {
+      "id": "c12-09",
+      "missing_aliases": [
+        "marker pen"
+      ],
+      "reason": "The definition is clear but too narrow: markers can have fine tips and need not make thick lines. “Marker pen” is also an obvious alternate name not listed.",
+      "verdict": "fail"
+    },
+    "category": "文房具",
+    "clarity": "Clear in a stationery context.",
+    "concreteness": "High; a familiar physical writing tool.",
+    "definition": "A marker is a pen with a broad tip that makes thick, colored lines.",
+    "excluded_reasons": [
+      "concept_audit_fail"
+    ],
+    "familiarity": "High; commonly used for writing and drawing.",
+    "generation_rank": 9,
+    "id": "c12-09",
+    "name": "marker",
+    "pos": "noun"
+  },
+  "y_candidates": [
+    {
+      "aliases": [
+        "lead pencil"
+      ],
+      "ambiguity": "Low; usually refers to a writing tool.",
+      "audit": {
+        "id": "c12-09-y-01",
+        "missing_aliases": [
+          "lead pencil"
+        ],
+        "reason": "A familiar noun with a clear, generally accurate definition. It is distinct from a marker, not its synonym or a direct hypernym or hyponym.",
+        "verdict": "pass"
+      },
+      "category": "文房具",
+      "clarity": "Clear in a writing context.",
+      "concreteness": "High; a familiar physical object.",
+      "definition": "A pencil is a writing tool with a graphite core that leaves marks on paper.",
+      "dxy": 0.322351336479187,
+      "eligible": false,
+      "excluded_reasons": [
+        "X_ineligible"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "High; commonly used for writing and drawing.",
+      "generation_rank": 1,
+      "id": "c12-09-y-01",
+      "name": "pencil",
+      "pair_id": "c12-09-01",
+      "pos": "noun",
+      "rank": null,
+      "token_diff": 1,
+      "x_id": "c12-09",
+      "x_tokens": 1,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.527648663520813,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [
+        "ball pen",
+        "biro"
+      ],
+      "ambiguity": "Low; usually refers to an ink pen.",
+      "audit": {
+        "id": "c12-09-y-02",
+        "missing_aliases": [
+          "ball pen"
+        ],
+        "reason": "A familiar noun with a clear and accurate description of how it applies ink. It is distinct from a marker, not its synonym or a direct hypernym or hyponym.",
+        "verdict": "pass"
+      },
+      "category": "文房具",
+      "clarity": "Clear in a stationery context.",
+      "concreteness": "High; a familiar physical object.",
+      "definition": "A ballpoint pen is a writing tool that uses a small rolling ball to apply ink to a surface.",
+      "dxy": 0.38800227642059326,
+      "eligible": false,
+      "excluded_reasons": [
+        "X_ineligible",
+        "token_difference"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "High; commonly used for writing.",
+      "generation_rank": 2,
+      "id": "c12-09-y-02",
+      "name": "ballpoint pen",
+      "pair_id": "c12-09-02",
+      "pos": "noun",
+      "rank": null,
+      "token_diff": 2,
+      "x_id": "c12-09",
+      "x_tokens": 1,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.4619977235794067,
+      "y_tokens": 3
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Low; usually refers to an ink pen.",
+      "audit": {
+        "id": "c12-09-y-03",
+        "missing_aliases": [],
+        "reason": "A familiar noun with a clear, accurate definition. It is distinct from a marker, not its synonym or a direct hypernym or hyponym.",
+        "verdict": "pass"
+      },
+      "category": "文房具",
+      "clarity": "Clear in a writing context.",
+      "concreteness": "High; a tangible writing tool.",
+      "definition": "A fountain pen is a writing tool that feeds liquid ink to a nib.",
+      "dxy": 0.4765418767929077,
+      "eligible": false,
+      "excluded_reasons": [
+        "X_ineligible",
+        "token_difference"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "High; widely recognized.",
+      "generation_rank": 3,
+      "id": "c12-09-y-03",
+      "name": "fountain pen",
+      "pair_id": "c12-09-03",
+      "pos": "noun",
+      "rank": null,
+      "token_diff": 2,
+      "x_id": "c12-09",
+      "x_tokens": 1,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.37345812320709226,
+      "y_tokens": 3
+    },
+    {
+      "aliases": [
+        "wax crayon"
+      ],
+      "ambiguity": "Low; usually refers to a coloring stick.",
+      "audit": {
+        "id": "c12-09-y-04",
+        "missing_aliases": [
+          "wax crayon"
+        ],
+        "reason": "A familiar noun with a clear, generally accurate definition in an art or school context. It is distinct from a marker, not its synonym or a direct hypernym or hyponym.",
+        "verdict": "pass"
+      },
+      "category": "文房具",
+      "clarity": "Clear in an art or school context.",
+      "concreteness": "High; a familiar physical object.",
+      "definition": "A crayon is a stick of colored wax used for drawing or coloring.",
+      "dxy": 0.4807499647140503,
+      "eligible": false,
+      "excluded_reasons": [
+        "X_ineligible",
+        "token_difference"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "High; commonly used by children.",
+      "generation_rank": 4,
+      "id": "c12-09-y-04",
+      "name": "crayon",
+      "pair_id": "c12-09-04",
+      "pos": "noun",
+      "rank": null,
+      "token_diff": 2,
+      "x_id": "c12-09",
+      "x_tokens": 1,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.3692500352859497,
+      "y_tokens": 3
+    },
+    {
+      "aliases": [
+        "colouring pencil"
+      ],
+      "ambiguity": "Low; usually refers to an art supply.",
+      "audit": {
+        "id": "c12-09-y-05",
+        "missing_aliases": [],
+        "reason": "A familiar noun with a clear, accurate definition. The supplied alternate name covers the common British spelling. It is distinct from a marker, not its synonym or a direct hypernym or hyponym.",
+        "verdict": "pass"
+      },
+      "category": "文房具",
+      "clarity": "Clear in an art or school context.",
+      "concreteness": "High; a familiar physical object.",
+      "definition": "A colored pencil is a pencil with a colored core used for drawing or coloring.",
+      "dxy": 0.49517393112182617,
+      "eligible": false,
+      "excluded_reasons": [
+        "X_ineligible",
+        "token_difference"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "High; commonly used for coloring.",
+      "generation_rank": 5,
+      "id": "c12-09-y-05",
+      "name": "colored pencil",
+      "pair_id": "c12-09-05",
+      "pos": "noun",
+      "rank": null,
+      "token_diff": 2,
+      "x_id": "c12-09",
+      "x_tokens": 1,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.3548260688781738,
+      "y_tokens": 3
+    },
+    {
+      "aliases": [
+        "chalk stick"
+      ],
+      "ambiguity": "Moderate; it can also name the natural mineral.",
+      "audit": {
+        "id": "c12-09-y-06",
+        "missing_aliases": [],
+        "reason": "A familiar noun with a clear definition for chalk used as a writing material. The natural mineral sense creates some ambiguity, but does not make the definition inaccurate. It is distinct from a marker, not its synonym or a direct hypernym or hyponym.",
+        "verdict": "pass"
+      },
+      "category": "文房具",
+      "clarity": "Clear when used as a writing material.",
+      "concreteness": "High; a tangible material.",
+      "definition": "Chalk is a soft material formed into sticks for writing or drawing on rough surfaces.",
+      "dxy": 0.4994526505470276,
+      "eligible": false,
+      "excluded_reasons": [
+        "X_ineligible"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "High; commonly associated with classrooms.",
+      "generation_rank": 6,
+      "id": "c12-09-y-06",
+      "name": "chalk",
+      "pair_id": "c12-09-06",
+      "pos": "noun",
+      "rank": null,
+      "token_diff": 0,
+      "x_id": "c12-09",
+      "x_tokens": 1,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.3505473494529724,
+      "y_tokens": 1
+    },
+    {
+      "aliases": [
+        "paint brush"
+      ],
+      "ambiguity": "Low; usually refers to a painting tool.",
+      "audit": {
+        "id": "c12-09-y-07",
+        "missing_aliases": [],
+        "reason": "A familiar noun with a clear and accurate definition. The listed spelling variant is an obvious alternate name. It is distinct from a marker, not its synonym or a direct hypernym or hyponym.",
+        "verdict": "pass"
+      },
+      "category": "文房具",
+      "clarity": "Clear in an art or painting context.",
+      "concreteness": "High; a familiar physical object.",
+      "definition": "A paintbrush is a tool with bristles used to spread paint.",
+      "dxy": 0.5213568806648254,
+      "eligible": false,
+      "excluded_reasons": [
+        "X_ineligible"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "High; commonly used in art and decorating.",
+      "generation_rank": 7,
+      "id": "c12-09-y-07",
+      "name": "paintbrush",
+      "pair_id": "c12-09-07",
+      "pos": "noun",
+      "rank": null,
+      "token_diff": 1,
+      "x_id": "c12-09",
+      "x_tokens": 1,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.32864311933517454,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [
+        "rule",
+        "straightedge"
+      ],
+      "ambiguity": "Moderate; it can also refer to a person who governs.",
+      "audit": {
+        "id": "c12-09-y-08",
+        "missing_aliases": [
+          "rule"
+        ],
+        "reason": "A familiar noun with a clear, accurate definition in a stationery context. It is distinct from a marker, not its synonym or a direct hypernym or hyponym.",
+        "verdict": "pass"
+      },
+      "category": "文房具",
+      "clarity": "Clear in a stationery context.",
+      "concreteness": "High; a familiar physical object.",
+      "definition": "A ruler is a straight, marked tool used to measure length or draw lines.",
+      "dxy": 0.47293806076049805,
+      "eligible": false,
+      "excluded_reasons": [
+        "X_ineligible"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "High; commonly used in schools and offices.",
+      "generation_rank": 8,
+      "id": "c12-09-y-08",
+      "name": "ruler",
+      "pair_id": "c12-09-08",
+      "pos": "noun",
+      "rank": null,
+      "token_diff": 1,
+      "x_id": "c12-09",
+      "x_tokens": 1,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.37706193923950193,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [
+        "rubber"
+      ],
+      "ambiguity": "Moderate; “rubber” has other common meanings.",
+      "audit": {
+        "id": "c12-09-y-09",
+        "missing_aliases": [],
+        "reason": "A familiar noun with a clear and accurate definition. The listed British alternate name is appropriate; its other common sense does not obscure the stationery meaning. It is distinct from a marker, not its synonym or a direct hypernym or hyponym.",
+        "verdict": "pass"
+      },
+      "category": "文房具",
+      "clarity": "Clear in a stationery context.",
+      "concreteness": "High; a familiar physical object.",
+      "definition": "An eraser is an object used to remove pencil marks from paper.",
+      "dxy": 0.4374854564666748,
+      "eligible": false,
+      "excluded_reasons": [
+        "X_ineligible"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "High; commonly used with pencils.",
+      "generation_rank": 9,
+      "id": "c12-09-y-09",
+      "name": "eraser",
+      "pair_id": "c12-09-09",
+      "pos": "noun",
+      "rank": null,
+      "token_diff": 1,
+      "x_id": "c12-09",
+      "x_tokens": 1,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.4125145435333252,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [
+        "sharpener"
+      ],
+      "ambiguity": "Low; usually refers to a pencil tool.",
+      "audit": {
+        "id": "c12-09-y-10",
+        "missing_aliases": [],
+        "reason": "A familiar noun with a clear, accurate definition. It is distinct from a marker, not its synonym or a direct hypernym or hyponym.",
+        "verdict": "pass"
+      },
+      "category": "文房具",
+      "clarity": "Clear in a stationery context.",
+      "concreteness": "High; a tangible tool.",
+      "definition": "A pencil sharpener is a device that trims the end of a pencil to expose its core.",
+      "dxy": 0.5386549234390259,
+      "eligible": false,
+      "excluded_reasons": [
+        "X_ineligible",
+        "token_difference"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "High; commonly found in schools and homes.",
+      "generation_rank": 10,
+      "id": "c12-09-y-10",
+      "name": "pencil sharpener",
+      "pair_id": "c12-09-10",
+      "pos": "noun",
+      "rank": null,
+      "token_diff": 3,
+      "x_id": "c12-09",
+      "x_tokens": 1,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.3113450765609741,
+      "y_tokens": 4
+    },
+    {
+      "aliases": [
+        "exercise book",
+        "notepad"
+      ],
+      "ambiguity": "Low; usually refers to a book for writing.",
+      "audit": {
+        "id": "c12-09-y-11",
+        "missing_aliases": [
+          "exercise book"
+        ],
+        "reason": "A familiar noun with a clear and accurate definition. The supplied alternate name is common, though usage can vary by region. It is distinct from a marker, not its synonym or a direct hypernym or hyponym.",
+        "verdict": "pass"
+      },
+      "category": "文房具",
+      "clarity": "Clear in a stationery context.",
+      "concreteness": "High; a familiar physical object.",
+      "definition": "A notebook is a book of blank or lined pages used for writing notes.",
+      "dxy": 0.5818377733230591,
+      "eligible": false,
+      "excluded_reasons": [
+        "X_ineligible"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "High; commonly used for school or work.",
+      "generation_rank": 11,
+      "id": "c12-09-y-11",
+      "name": "notebook",
+      "pair_id": "c12-09-11",
+      "pos": "noun",
+      "rank": null,
+      "token_diff": 1,
+      "x_id": "c12-09",
+      "x_tokens": 1,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.2681622266769409,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [
+        "file card"
+      ],
+      "ambiguity": "Low; usually refers to a small information card.",
+      "audit": {
+        "id": "c12-09-y-12",
+        "missing_aliases": [],
+        "reason": "A familiar noun with a clear and accurate definition. The listed alternate name is suitable. It is distinct from a marker, not its synonym or a direct hypernym or hyponym.",
+        "verdict": "pass"
+      },
+      "category": "文房具",
+      "clarity": "Clear in a stationery context.",
+      "concreteness": "High; a tangible paper product.",
+      "definition": "An index card is a small, stiff card used for notes or organized information.",
+      "dxy": 0.7178254127502441,
+      "eligible": false,
+      "excluded_reasons": [
+        "X_ineligible"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "Moderate; common in study and filing tasks.",
+      "generation_rank": 12,
+      "id": "c12-09-y-12",
+      "name": "index card",
+      "pair_id": "c12-09-12",
+      "pos": "noun",
+      "rank": null,
+      "token_diff": 1,
+      "x_id": "c12-09",
+      "x_tokens": 1,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.13217458724975584,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Low; usually refers to a paper mail container.",
+      "audit": {
+        "id": "c12-09-y-13",
+        "missing_aliases": [],
+        "reason": "A familiar noun with a clear, accurate definition in a mailing context. It is distinct from a marker, not its synonym or a direct hypernym or hyponym.",
+        "verdict": "pass"
+      },
+      "category": "文房具",
+      "clarity": "Clear in a mailing context.",
+      "concreteness": "High; a familiar physical object.",
+      "definition": "An envelope is a flat paper container used to hold and send a letter or document.",
+      "dxy": 0.7496536374092102,
+      "eligible": false,
+      "excluded_reasons": [
+        "X_ineligible"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "High; commonly used for sending mail.",
+      "generation_rank": 13,
+      "id": "c12-09-y-13",
+      "name": "envelope",
+      "pair_id": "c12-09-13",
+      "pos": "noun",
+      "rank": null,
+      "token_diff": 1,
+      "x_id": "c12-09",
+      "x_tokens": 1,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.10034636259078977,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [
+        "stapling machine"
+      ],
+      "ambiguity": "Low; usually refers to an office tool.",
+      "audit": {
+        "id": "c12-09-y-14",
+        "missing_aliases": [
+          "stapling machine"
+        ],
+        "reason": "A familiar noun with a clear and accurate definition. It is distinct from a marker, not its synonym or a direct hypernym or hyponym.",
+        "verdict": "pass"
+      },
+      "category": "文房具",
+      "clarity": "Clear in a stationery context.",
+      "concreteness": "High; a familiar physical object.",
+      "definition": "A stapler is a device that fastens sheets of paper with metal staples.",
+      "dxy": 0.7534811496734619,
+      "eligible": false,
+      "excluded_reasons": [
+        "X_ineligible",
+        "token_difference"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "High; commonly found in offices and schools.",
+      "generation_rank": 14,
+      "id": "c12-09-y-14",
+      "name": "stapler",
+      "pair_id": "c12-09-14",
+      "pos": "noun",
+      "rank": null,
+      "token_diff": 2,
+      "x_id": "c12-09",
+      "x_tokens": 1,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.09651885032653806,
+      "y_tokens": 3
+    },
+    {
+      "aliases": [
+        "paperclip"
+      ],
+      "ambiguity": "Low; usually refers to a paper fastener.",
+      "audit": {
+        "id": "c12-09-y-15",
+        "missing_aliases": [],
+        "reason": "A familiar noun with a clear, accurate definition. The listed closed spelling is an obvious alternate form. It is distinct from a marker, not its synonym or a direct hypernym or hyponym.",
+        "verdict": "pass"
+      },
+      "category": "文房具",
+      "clarity": "Clear in a stationery context.",
+      "concreteness": "High; a small physical object.",
+      "definition": "A paper clip is a bent piece of wire used to hold sheets of paper together.",
+      "dxy": 0.7155420780181885,
+      "eligible": false,
+      "excluded_reasons": [
+        "X_ineligible"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "High; commonly used in offices and schools.",
+      "generation_rank": 15,
+      "id": "c12-09-y-15",
+      "name": "paper clip",
+      "pair_id": "c12-09-15",
+      "pos": "noun",
+      "rank": null,
+      "token_diff": 1,
+      "x_id": "c12-09",
+      "x_tokens": 1,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.1344579219818115,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Low; usually refers to a cutting tool.",
+      "audit": {
+        "id": "c12-09-y-16",
+        "missing_aliases": [],
+        "reason": "A familiar noun with a clear, accurate definition. The plural form is standard for this tool. It is distinct from a marker, not its synonym or a direct hypernym or hyponym.",
+        "verdict": "pass"
+      },
+      "category": "文房具",
+      "clarity": "Clear in a tool or stationery context.",
+      "concreteness": "High; a familiar physical object.",
+      "definition": "Scissors are a cutting tool made of two blades joined by a pivot.",
+      "dxy": 0.8391394019126892,
+      "eligible": false,
+      "excluded_reasons": [
+        "X_ineligible"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "High; commonly used at home and school.",
+      "generation_rank": 16,
+      "id": "c12-09-y-16",
+      "name": "scissors",
+      "pair_id": "c12-09-16",
+      "pos": "noun",
+      "rank": null,
+      "token_diff": 1,
+      "x_id": "c12-09",
+      "x_tokens": 1,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.010860598087310769,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Low; usually refers to a solid adhesive.",
+      "audit": {
+        "id": "c12-09-y-17",
+        "missing_aliases": [],
+        "reason": "A familiar noun with a clear and accurate definition. It is distinct from a marker, not its synonym or a direct hypernym or hyponym.",
+        "verdict": "pass"
+      },
+      "category": "文房具",
+      "clarity": "Clear in a stationery context.",
+      "concreteness": "High; a familiar physical object.",
+      "definition": "A glue stick is a solid adhesive in a twist-up tube used to join lightweight materials.",
+      "dxy": 0.6898953914642334,
+      "eligible": false,
+      "excluded_reasons": [
+        "X_ineligible",
+        "token_difference"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "High; commonly used for crafts and schoolwork.",
+      "generation_rank": 17,
+      "id": "c12-09-y-17",
+      "name": "glue stick",
+      "pair_id": "c12-09-17",
+      "pos": "noun",
+      "rank": null,
+      "token_diff": 2,
+      "x_id": "c12-09",
+      "x_tokens": 1,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.16010460853576658,
+      "y_tokens": 3
+    },
+    {
+      "aliases": [
+        "tape holder"
+      ],
+      "ambiguity": "Low; usually refers to an office tool.",
+      "audit": {
+        "id": "c12-09-y-18",
+        "missing_aliases": [
+          "tape holder"
+        ],
+        "reason": "A familiar noun with a clear, accurate definition. It is distinct from a marker, not its synonym or a direct hypernym or hyponym.",
+        "verdict": "pass"
+      },
+      "category": "文房具",
+      "clarity": "Clear in an office context.",
+      "concreteness": "High; a tangible desk object.",
+      "definition": "A tape dispenser is a device that holds a roll of adhesive tape and helps cut off pieces.",
+      "dxy": 0.7948171496391296,
+      "eligible": false,
+      "excluded_reasons": [
+        "X_ineligible"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "Moderate; common in offices and homes.",
+      "generation_rank": 18,
+      "id": "c12-09-y-18",
+      "name": "tape dispenser",
+      "pair_id": "c12-09-18",
+      "pos": "noun",
+      "rank": null,
+      "token_diff": 1,
+      "x_id": "c12-09",
+      "x_tokens": 1,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.05518285036087034,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Low; usually refers to a calculation device.",
+      "audit": {
+        "id": "c12-09-y-19",
+        "missing_aliases": [],
+        "reason": "A familiar noun with a clear, accurate definition. It is distinct from a marker, not its synonym or a direct hypernym or hyponym.",
+        "verdict": "pass"
+      },
+      "category": "文房具",
+      "clarity": "Clear in a school or office context.",
+      "concreteness": "High; a familiar physical device.",
+      "definition": "A calculator is a device used to perform mathematical operations.",
+      "dxy": 0.7595670223236084,
+      "eligible": false,
+      "excluded_reasons": [
+        "X_ineligible"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "High; commonly used in school and work.",
+      "generation_rank": 19,
+      "id": "c12-09-y-19",
+      "name": "calculator",
+      "pair_id": "c12-09-19",
+      "pos": "noun",
+      "rank": null,
+      "token_diff": 0,
+      "x_id": "c12-09",
+      "x_tokens": 1,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.09043297767639158,
+      "y_tokens": 1
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Low; usually refers to a document-producing machine.",
+      "audit": {
+        "id": "c12-09-y-20",
+        "missing_aliases": [],
+        "reason": "A familiar noun with a clear, generally accurate definition. It describes a common use without implying that printers can only print on paper. It is distinct from a marker, not its synonym or a direct hypernym or hyponym.",
+        "verdict": "pass"
+      },
+      "category": "文房具",
+      "clarity": "Clear in an office or computing context.",
+      "concreteness": "High; a tangible office device.",
+      "definition": "A printer is a machine that produces text or images on paper.",
+      "dxy": 0.6797869801521301,
+      "eligible": false,
+      "excluded_reasons": [
+        "X_ineligible"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "High; commonly used at home and work.",
+      "generation_rank": 20,
+      "id": "c12-09-y-20",
+      "name": "printer",
+      "pair_id": "c12-09-20",
+      "pos": "noun",
+      "rank": null,
+      "token_diff": 0,
+      "x_id": "c12-09",
+      "x_tokens": 1,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.17021301984786985,
+      "y_tokens": 1
+    }
+  ]
+}

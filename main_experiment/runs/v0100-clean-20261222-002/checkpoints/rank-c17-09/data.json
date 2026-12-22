@@ -1,0 +1,718 @@
+{
+  "models": {
+    "api": {
+      "model": "gpt-6-luna",
+      "reasoning_effort": "medium",
+      "temperature": null
+    },
+    "embedding": {
+      "id": "sentence-transformers/all-mpnet-base-v2",
+      "revision": "e8c3b32edf5434bc2275fc9bab85f82640a19130"
+    },
+    "models": {
+      "0.5B": {
+        "hidden_size": 896,
+        "id": "Qwen/Qwen2.5-0.5B-Instruct",
+        "layers": 24,
+        "revision": "7ae557604adf67be50417f59c2c2f167def9a775"
+      },
+      "1.5B": {
+        "id": "Qwen/Qwen2.5-1.5B-Instruct",
+        "revision": null
+      },
+      "3B": {
+        "id": "Qwen/Qwen2.5-3B-Instruct",
+        "revision": null
+      },
+      "7B": {
+        "id": "Qwen/Qwen2.5-7B-Instruct",
+        "revision": null
+      }
+    },
+    "primary": "0.5B"
+  },
+  "x": {
+    "aliases": [],
+    "ambiguity": "Low: clearly refers to land that projects into water.",
+    "audit": {
+      "id": "c17-09",
+      "missing_aliases": [],
+      "reason": "The definition accurately describes a peninsula and distinguishes it from an island by its connection to a larger land area. The entry is a noun; with X=null, a pairwise relation check is not applicable.",
+      "verdict": "pass"
+    },
+    "category": "自然地形",
+    "clarity": "High: the defining shape is easy to understand.",
+    "concreteness": "High: a physically visible landform.",
+    "definition": "An area of land surrounded by water on most sides and joined to a larger area of land.",
+    "excluded_reasons": [],
+    "familiarity": "High: a common geography term.",
+    "generation_rank": 9,
+    "id": "c17-09",
+    "name": "peninsula",
+    "pos": "noun"
+  },
+  "y_candidates": [
+    {
+      "aliases": [
+        "isle"
+      ],
+      "ambiguity": "Low: a clearly defined landform.",
+      "audit": {
+        "id": "c17-09-y-01",
+        "missing_aliases": [
+          "isle"
+        ],
+        "reason": "A familiar, clear, and accurate definition of an island. It is a noun and is neither synonymous with nor a direct hypernym or hyponym of the noun peninsula.",
+        "verdict": "pass"
+      },
+      "category": "自然地形",
+      "clarity": "High: its defining boundary is easy to understand.",
+      "concreteness": "High: a visible physical feature.",
+      "definition": "A piece of land completely surrounded by water.",
+      "dxy": 0.18292665481567383,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "High: a common geography term.",
+      "generation_rank": 1,
+      "id": "c17-09-y-01",
+      "name": "island",
+      "pair_id": "c17-09-01",
+      "pos": "noun",
+      "rank": 16,
+      "token_diff": 0,
+      "x_id": "c17-09",
+      "x_tokens": 2,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.6670733451843261,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Low: a distinct landform.",
+      "audit": {
+        "id": "c17-09-y-02",
+        "missing_aliases": [],
+        "reason": "A clear and accurate definition of an isthmus; the term is less familiar than some other geography terms but established. It is a noun and has no direct synonym or hypernym/hyponym relation to peninsula.",
+        "verdict": "pass"
+      },
+      "category": "自然地形",
+      "clarity": "High: its connecting shape is easy to understand.",
+      "concreteness": "High: a visible physical feature.",
+      "definition": "A narrow strip of land connecting two larger land areas.",
+      "dxy": 0.2629472017288208,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Medium: common in geography contexts.",
+      "generation_rank": 2,
+      "id": "c17-09-y-02",
+      "name": "isthmus",
+      "pair_id": "c17-09-02",
+      "pos": "noun",
+      "rank": 13,
+      "token_diff": 1,
+      "x_id": "c17-09",
+      "x_tokens": 2,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.5870527982711792,
+      "y_tokens": 3
+    },
+    {
+      "aliases": [
+        "headland",
+        "promontory"
+      ],
+      "ambiguity": "Low: a recognizable coastal feature.",
+      "audit": {
+        "id": "c17-09-y-03",
+        "missing_aliases": [
+          "headland",
+          "promontory"
+        ],
+        "reason": "A familiar and understandable definition of a cape, though broad enough to describe some other projecting landforms. It is a noun, not a synonym or direct hypernym/hyponym of peninsula.",
+        "verdict": "pass"
+      },
+      "category": "自然地形",
+      "clarity": "High: its coastal position is easy to understand.",
+      "concreteness": "High: a visible physical feature.",
+      "definition": "A point of land that extends into a body of water.",
+      "dxy": 0.16202998161315918,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "High: a common geography term.",
+      "generation_rank": 3,
+      "id": "c17-09-y-03",
+      "name": "cape",
+      "pair_id": "c17-09-03",
+      "pos": "noun",
+      "rank": 18,
+      "token_diff": 1,
+      "x_id": "c17-09",
+      "x_tokens": 2,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.6879700183868408,
+      "y_tokens": 1
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Low: a familiar coastal feature.",
+      "audit": {
+        "id": "c17-09-y-04",
+        "missing_aliases": [],
+        "reason": "A familiar, clear, and accurate definition of a bay. It is a noun and has no direct synonym or hypernym/hyponym relation to peninsula.",
+        "verdict": "pass"
+      },
+      "category": "自然地形",
+      "clarity": "High: its relation to the shore is easy to understand.",
+      "concreteness": "High: a visible physical feature.",
+      "definition": "A part of a body of water partly enclosed by land.",
+      "dxy": 0.10951125621795654,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "High: a common geography term.",
+      "generation_rank": 4,
+      "id": "c17-09-y-04",
+      "name": "bay",
+      "pair_id": "c17-09-04",
+      "pos": "noun",
+      "rank": 19,
+      "token_diff": 1,
+      "x_id": "c17-09",
+      "x_tokens": 2,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.7404887437820434,
+      "y_tokens": 1
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Low: a recognizable body of water.",
+      "audit": {
+        "id": "c17-09-y-05",
+        "missing_aliases": [],
+        "reason": "A familiar and clear definition of a gulf; the definition is broadly accurate, although gulfs vary in shape and degree of enclosure. It is a noun and is not a direct synonym or hypernym/hyponym of peninsula.",
+        "verdict": "pass"
+      },
+      "category": "自然地形",
+      "clarity": "High: its broad coastal shape is easy to understand.",
+      "concreteness": "High: a visible physical feature.",
+      "definition": "A large area of sea partly enclosed by land.",
+      "dxy": 0.1738440990447998,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "High: a common geography term.",
+      "generation_rank": 5,
+      "id": "c17-09-y-05",
+      "name": "gulf",
+      "pair_id": "c17-09-05",
+      "pos": "noun",
+      "rank": 17,
+      "token_diff": 0,
+      "x_id": "c17-09",
+      "x_tokens": 2,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.6761559009552002,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Low: a distinct waterway.",
+      "audit": {
+        "id": "c17-09-y-06",
+        "missing_aliases": [],
+        "reason": "A clear and accurate definition of a strait. It is a noun, somewhat more specialized than everyday geography vocabulary, and has no direct synonym or hypernym/hyponym relation to peninsula.",
+        "verdict": "pass"
+      },
+      "category": "自然地形",
+      "clarity": "High: its connecting role is easy to understand.",
+      "concreteness": "High: a visible physical feature.",
+      "definition": "A narrow passage of water connecting two larger bodies of water.",
+      "dxy": 0.3948761820793152,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": true,
+      "familiarity": "Medium: widely used in geography.",
+      "generation_rank": 6,
+      "id": "c17-09-y-06",
+      "name": "strait",
+      "pair_id": "c17-09-06",
+      "pos": "noun",
+      "rank": 4,
+      "token_diff": 0,
+      "x_id": "c17-09",
+      "x_tokens": 2,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.4551238179206848,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [
+        "waterway"
+      ],
+      "ambiguity": "Medium: the word has several common meanings.",
+      "audit": {
+        "id": "c17-09-y-07",
+        "missing_aliases": [
+          "waterway"
+        ],
+        "reason": "The definition gives a recognizable geographic sense of channel, though the word is highly ambiguous without context. It is a noun and is not a direct synonym or hypernym/hyponym of peninsula.",
+        "verdict": "pass"
+      },
+      "category": "自然地形",
+      "clarity": "Medium: its geographic meaning depends on context.",
+      "concreteness": "High: a visible physical feature.",
+      "definition": "A stretch of water that connects two larger bodies of water.",
+      "dxy": 0.27882373332977295,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "High: a common English word.",
+      "generation_rank": 7,
+      "id": "c17-09-y-07",
+      "name": "channel",
+      "pair_id": "c17-09-07",
+      "pos": "noun",
+      "rank": 11,
+      "token_diff": 1,
+      "x_id": "c17-09",
+      "x_tokens": 2,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.571176266670227,
+      "y_tokens": 1
+    },
+    {
+      "aliases": [
+        "island group"
+      ],
+      "ambiguity": "Low: a clearly defined geographic grouping.",
+      "audit": {
+        "id": "c17-09-y-08",
+        "missing_aliases": [
+          "island group"
+        ],
+        "reason": "A clear and accurate definition of an archipelago; the term may be less familiar to some readers but is established. It is a noun and has no direct synonym or hypernym/hyponym relation to peninsula.",
+        "verdict": "pass"
+      },
+      "category": "自然地形",
+      "clarity": "High: its grouping of islands is easy to understand.",
+      "concreteness": "High: a visible collection of landforms.",
+      "definition": "A group of islands clustered together in a body of water.",
+      "dxy": 0.4652349352836609,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": true,
+      "familiarity": "Medium: familiar from geography.",
+      "generation_rank": 8,
+      "id": "c17-09-y-08",
+      "name": "archipelago",
+      "pair_id": "c17-09-08",
+      "pos": "noun",
+      "rank": 2,
+      "token_diff": 1,
+      "x_id": "c17-09",
+      "x_tokens": 2,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.3847650647163391,
+      "y_tokens": 3
+    },
+    {
+      "aliases": [
+        "river delta"
+      ],
+      "ambiguity": "Medium: the word also names a Greek letter.",
+      "audit": {
+        "id": "c17-09-y-09",
+        "missing_aliases": [
+          "river delta"
+        ],
+        "reason": "A familiar and clear definition of a river delta. It accurately identifies the depositional landform, and the stated ambiguity with the Greek letter is real. It is a noun and has no direct synonym or hypernym/hyponym relation to peninsula.",
+        "verdict": "pass"
+      },
+      "category": "自然地形",
+      "clarity": "High: its formation and location are easy to describe.",
+      "concreteness": "High: a visible landform.",
+      "definition": "A landform formed where a river deposits sediment at its mouth.",
+      "dxy": 0.34774672985076904,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "High: a common geography term.",
+      "generation_rank": 9,
+      "id": "c17-09-y-09",
+      "name": "delta",
+      "pair_id": "c17-09-09",
+      "pos": "noun",
+      "rank": 9,
+      "token_diff": 1,
+      "x_id": "c17-09",
+      "x_tokens": 2,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.5022532701492309,
+      "y_tokens": 1
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Low: a distinct coastal water feature.",
+      "audit": {
+        "id": "c17-09-y-10",
+        "missing_aliases": [],
+        "reason": "A clear, broadly accurate definition of an estuary, though estuaries are more generally described as coastal waters where river freshwater mixes with seawater. It is a noun and has no direct synonym or hypernym/hyponym relation to peninsula.",
+        "verdict": "pass"
+      },
+      "category": "自然地形",
+      "clarity": "High: its location and waters are clearly specified.",
+      "concreteness": "High: a visible physical feature.",
+      "definition": "The tidal mouth of a river where freshwater mixes with seawater.",
+      "dxy": 0.3571714162826538,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Medium: common in environmental contexts.",
+      "generation_rank": 10,
+      "id": "c17-09-y-10",
+      "name": "estuary",
+      "pair_id": "c17-09-10",
+      "pos": "noun",
+      "rank": 8,
+      "token_diff": 0,
+      "x_id": "c17-09",
+      "x_tokens": 2,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.49282858371734617,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Low: a recognizable coastal feature.",
+      "audit": {
+        "id": "c17-09-y-11",
+        "missing_aliases": [],
+        "reason": "A familiar and understandable definition of a lagoon. It describes a common type, though lagoons are not always separated from the sea by the same kind of barrier. It is a noun and is not a direct synonym or hypernym/hyponym of peninsula.",
+        "verdict": "pass"
+      },
+      "category": "自然地形",
+      "clarity": "High: its position behind a barrier is easy to understand.",
+      "concreteness": "High: a visible physical feature.",
+      "definition": "A shallow body of water separated from the sea by a barrier.",
+      "dxy": 0.26691484451293945,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "High: a familiar geography term.",
+      "generation_rank": 11,
+      "id": "c17-09-y-11",
+      "name": "lagoon",
+      "pair_id": "c17-09-11",
+      "pos": "noun",
+      "rank": 12,
+      "token_diff": 0,
+      "x_id": "c17-09",
+      "x_tokens": 2,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.5830851554870605,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [
+        "fiord"
+      ],
+      "ambiguity": "Low: a distinct coastal landform.",
+      "audit": {
+        "id": "c17-09-y-12",
+        "missing_aliases": [
+          "fiord"
+        ],
+        "reason": "A recognizable and clear definition of a fjord, though it omits the characteristic glacial origin and steep sides are not always cliffs. It is a noun and has no direct synonym or hypernym/hyponym relation to peninsula.",
+        "verdict": "pass"
+      },
+      "category": "自然地形",
+      "clarity": "High: its shape and surroundings are clearly described.",
+      "concreteness": "High: a visible physical feature.",
+      "definition": "A long, narrow sea inlet bordered by steep cliffs.",
+      "dxy": 0.4534422755241394,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": true,
+      "familiarity": "Medium: familiar from geography.",
+      "generation_rank": 12,
+      "id": "c17-09-y-12",
+      "name": "fjord",
+      "pair_id": "c17-09-12",
+      "pos": "noun",
+      "rank": 3,
+      "token_diff": 1,
+      "x_id": "c17-09",
+      "x_tokens": 2,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.3965577244758606,
+      "y_tokens": 3
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Low: a recognizable marine feature.",
+      "audit": {
+        "id": "c17-09-y-13",
+        "missing_aliases": [],
+        "reason": "A familiar and clear definition of a reef, though reefs need not be near the surface and can be made of materials other than rock or coral. It is a noun and has no direct synonym or hypernym/hyponym relation to peninsula.",
+        "verdict": "pass"
+      },
+      "category": "自然地形",
+      "clarity": "High: its material and position are easy to understand.",
+      "concreteness": "High: a physical underwater or coastal structure.",
+      "definition": "A ridge of rock or coral near the surface of the sea.",
+      "dxy": 0.3590225577354431,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "High: a common nature term.",
+      "generation_rank": 13,
+      "id": "c17-09-y-13",
+      "name": "reef",
+      "pair_id": "c17-09-13",
+      "pos": "noun",
+      "rank": 7,
+      "token_diff": 0,
+      "x_id": "c17-09",
+      "x_tokens": 2,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.49097744226455686,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Low: a distinct coral formation.",
+      "audit": {
+        "id": "c17-09-y-14",
+        "missing_aliases": [],
+        "reason": "A clear and broadly accurate definition of an atoll, a familiar term in geography and nature contexts. It is a noun and is not a direct synonym or hypernym/hyponym of peninsula.",
+        "verdict": "pass"
+      },
+      "category": "自然地形",
+      "clarity": "High: its ring shape and lagoon are clearly described.",
+      "concreteness": "High: a visible physical feature.",
+      "definition": "A ring-shaped coral island or chain of coral islands enclosing a lagoon.",
+      "dxy": 0.3632861375808716,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Medium: known from geography and nature contexts.",
+      "generation_rank": 14,
+      "id": "c17-09-y-14",
+      "name": "atoll",
+      "pair_id": "c17-09-14",
+      "pos": "noun",
+      "rank": 6,
+      "token_diff": 0,
+      "x_id": "c17-09",
+      "x_tokens": 2,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.4867138624191284,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Low: a clearly recognizable landform.",
+      "audit": {
+        "id": "c17-09-y-15",
+        "missing_aliases": [],
+        "reason": "A familiar and clear general definition of a mountain, although the exact threshold for a mountain is not fixed. It is a noun and has no direct synonym or hypernym/hyponym relation to peninsula.",
+        "verdict": "pass"
+      },
+      "category": "自然地形",
+      "clarity": "High: its raised shape is easy to understand.",
+      "concreteness": "High: a prominent physical feature.",
+      "definition": "A large natural elevation of the Earth's surface rising steeply above its surroundings.",
+      "dxy": 0.3946589231491089,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": true,
+      "familiarity": "High: a very common geography term.",
+      "generation_rank": 15,
+      "id": "c17-09-y-15",
+      "name": "mountain",
+      "pair_id": "c17-09-15",
+      "pos": "noun",
+      "rank": 5,
+      "token_diff": 0,
+      "x_id": "c17-09",
+      "x_tokens": 2,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.4553410768508911,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [
+        "dale",
+        "vale"
+      ],
+      "ambiguity": "Low: a familiar landform.",
+      "audit": {
+        "id": "c17-09-y-16",
+        "missing_aliases": [
+          "dale",
+          "vale"
+        ],
+        "reason": "A familiar and clear definition of a valley. The river is correctly described as common rather than necessary. It is a noun and is not a direct synonym or hypernym/hyponym of peninsula.",
+        "verdict": "pass"
+      },
+      "category": "自然地形",
+      "clarity": "High: its position between higher land is clear.",
+      "concreteness": "High: a visible physical feature.",
+      "definition": "A low area of land between hills or mountains, often containing a river.",
+      "dxy": 0.24304848909378052,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "High: a common geography term.",
+      "generation_rank": 16,
+      "id": "c17-09-y-16",
+      "name": "valley",
+      "pair_id": "c17-09-16",
+      "pos": "noun",
+      "rank": 14,
+      "token_diff": 0,
+      "x_id": "c17-09",
+      "x_tokens": 2,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.6069515109062195,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [
+        "tableland"
+      ],
+      "ambiguity": "Low: a distinct elevated landform.",
+      "audit": {
+        "id": "c17-09-y-17",
+        "missing_aliases": [
+          "tableland"
+        ],
+        "reason": "A familiar and clear definition of a plateau, though the height of a plateau is relative. It is a noun and has no direct synonym or hypernym/hyponym relation to peninsula.",
+        "verdict": "pass"
+      },
+      "category": "自然地形",
+      "clarity": "High: its height and flat surface are easy to understand.",
+      "concreteness": "High: a visible physical feature.",
+      "definition": "An area of high land with a broad, relatively level surface.",
+      "dxy": 0.24062639474868774,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "High: a common geography term.",
+      "generation_rank": 17,
+      "id": "c17-09-y-17",
+      "name": "plateau",
+      "pair_id": "c17-09-17",
+      "pos": "noun",
+      "rank": 15,
+      "token_diff": 0,
+      "x_id": "c17-09",
+      "x_tokens": 2,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.6093736052513122,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [
+        "gorge"
+      ],
+      "ambiguity": "Low: a clearly recognizable landform.",
+      "audit": {
+        "id": "c17-09-y-18",
+        "missing_aliases": [
+          "gorge"
+        ],
+        "reason": "A familiar and clear definition of a canyon. It describes a common form, while river carving is not universal. It is a noun and is not a direct synonym or hypernym/hyponym of peninsula.",
+        "verdict": "pass"
+      },
+      "category": "自然地形",
+      "clarity": "High: its depth and steep sides are clearly described.",
+      "concreteness": "High: a visible physical feature.",
+      "definition": "A deep, narrow valley with steep sides, often carved by a river.",
+      "dxy": 0.3264400362968445,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "High: a familiar geography term.",
+      "generation_rank": 18,
+      "id": "c17-09-y-18",
+      "name": "canyon",
+      "pair_id": "c17-09-18",
+      "pos": "noun",
+      "rank": 10,
+      "token_diff": 1,
+      "x_id": "c17-09",
+      "x_tokens": 2,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.5235599637031555,
+      "y_tokens": 3
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Low: a distinct geological feature.",
+      "audit": {
+        "id": "c17-09-y-19",
+        "missing_aliases": [],
+        "reason": "The word is familiar and the definition is clear, but it defines an opening in Earth's crust (a volcanic vent) rather than a volcano itself, which is the associated landform or volcanic system. It is a noun and has no direct synonym or hypernym/hyponym relation to peninsula.",
+        "verdict": "fail"
+      },
+      "category": "自然地形",
+      "clarity": "High: its structure and activity are easy to understand.",
+      "concreteness": "High: a physical feature, whether active or dormant.",
+      "definition": "An opening in the Earth's crust through which lava, ash, and gases can erupt.",
+      "dxy": 0.4574230909347534,
+      "eligible": false,
+      "excluded_reasons": [
+        "concept_audit_fail"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "High: a common nature term.",
+      "generation_rank": 19,
+      "id": "c17-09-y-19",
+      "name": "volcano",
+      "pair_id": "c17-09-19",
+      "pos": "noun",
+      "rank": null,
+      "token_diff": 0,
+      "x_id": "c17-09",
+      "x_tokens": 2,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.39257690906524656,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Low: a distinct natural feature.",
+      "audit": {
+        "id": "c17-09-y-20",
+        "missing_aliases": [],
+        "reason": "A familiar, clear, and accurate general definition of a glacier. It is a noun and has no direct synonym or hypernym/hyponym relation to peninsula.",
+        "verdict": "pass"
+      },
+      "category": "自然地形",
+      "clarity": "High: its material and movement are clearly described.",
+      "concreteness": "High: a visible mass of ice.",
+      "definition": "A large, slowly moving mass of ice formed from compacted snow.",
+      "dxy": 0.560562252998352,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": true,
+      "familiarity": "High: a common geography term.",
+      "generation_rank": 20,
+      "id": "c17-09-y-20",
+      "name": "glacier",
+      "pair_id": "c17-09-20",
+      "pos": "noun",
+      "rank": 1,
+      "token_diff": 0,
+      "x_id": "c17-09",
+      "x_tokens": 2,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.2894377470016479,
+      "y_tokens": 2
+    }
+  ]
+}

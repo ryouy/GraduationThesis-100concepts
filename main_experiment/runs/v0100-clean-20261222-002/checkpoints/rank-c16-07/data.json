@@ -1,0 +1,785 @@
+{
+  "models": {
+    "api": {
+      "model": "gpt-6-luna",
+      "reasoning_effort": "medium",
+      "temperature": null
+    },
+    "embedding": {
+      "id": "sentence-transformers/all-mpnet-base-v2",
+      "revision": "e8c3b32edf5434bc2275fc9bab85f82640a19130"
+    },
+    "models": {
+      "0.5B": {
+        "hidden_size": 896,
+        "id": "Qwen/Qwen2.5-0.5B-Instruct",
+        "layers": 24,
+        "revision": "7ae557604adf67be50417f59c2c2f167def9a775"
+      },
+      "1.5B": {
+        "id": "Qwen/Qwen2.5-1.5B-Instruct",
+        "revision": null
+      },
+      "3B": {
+        "id": "Qwen/Qwen2.5-3B-Instruct",
+        "revision": null
+      },
+      "7B": {
+        "id": "Qwen/Qwen2.5-7B-Instruct",
+        "revision": null
+      }
+    },
+    "primary": "0.5B"
+  },
+  "x": {
+    "aliases": [
+      "radio receiver",
+      "radio set",
+      "wireless"
+    ],
+    "ambiguity": "Medium; the word can also refer to radio broadcasting.",
+    "audit": {
+      "id": "c16-07",
+      "missing_aliases": [
+        "radio set",
+        "wireless"
+      ],
+      "reason": "A clear and broadly accurate definition of the audio-device sense of the noun. The broadcast-medium sense is a genuine ambiguity outside that context.",
+      "verdict": "pass"
+    },
+    "category": "電子機器",
+    "clarity": "Clear when used to mean an audio device.",
+    "concreteness": "Very high; a physical device.",
+    "definition": "A radio is an electronic device that receives and plays broadcast audio.",
+    "excluded_reasons": [],
+    "familiarity": "High; a long-established household device.",
+    "generation_rank": 7,
+    "id": "c16-07",
+    "name": "Radio",
+    "pos": "noun"
+  },
+  "y_candidates": [
+    {
+      "aliases": [
+        "television set",
+        "TV",
+        "TV set"
+      ],
+      "ambiguity": "Low; usually refers to the display device.",
+      "audit": {
+        "id": "c16-07-y-01",
+        "missing_aliases": [
+          "TV set"
+        ],
+        "reason": "Clear, familiar, and accurate for the device sense. The definition and name are nouns; it is distinct from radio and is not its synonym, alias, direct hypernym, or direct hyponym.",
+        "verdict": "pass"
+      },
+      "category": "電子機器",
+      "clarity": "Clear when used for a device that displays video.",
+      "concreteness": "Very high; a physical device.",
+      "definition": "A television is an electronic device that displays moving images and plays sound from broadcast or recorded sources.",
+      "dxy": 0.39812731742858887,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "High; a common household device.",
+      "generation_rank": 1,
+      "id": "c16-07-y-01",
+      "name": "Television",
+      "pair_id": "c16-07-01",
+      "pos": "noun",
+      "rank": 13,
+      "token_diff": 1,
+      "x_id": "c16-07",
+      "x_tokens": 1,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.4518726825714111,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [
+        "speaker"
+      ],
+      "ambiguity": "Low; commonly refers to an audio output device.",
+      "audit": {
+        "id": "c16-07-y-02",
+        "missing_aliases": [],
+        "reason": "Clear, familiar, and accurate. The definition and name are nouns; it is distinct from radio and is not its synonym, alias, direct hypernym, or direct hyponym.",
+        "verdict": "pass"
+      },
+      "category": "電子機器",
+      "clarity": "Clear when used for a device that plays audio aloud.",
+      "concreteness": "Very high; a physical device.",
+      "definition": "A loudspeaker is a device that converts electrical audio signals into audible sound.",
+      "dxy": 0.5207799673080444,
+      "eligible": false,
+      "excluded_reasons": [
+        "token_difference"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "High; widely used in homes and public spaces.",
+      "generation_rank": 2,
+      "id": "c16-07-y-02",
+      "name": "Loudspeaker",
+      "pair_id": "c16-07-02",
+      "pos": "noun",
+      "rank": null,
+      "token_diff": 2,
+      "x_id": "c16-07",
+      "x_tokens": 1,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.32922003269195554,
+      "y_tokens": 3
+    },
+    {
+      "aliases": [
+        "cans",
+        "earphones",
+        "headsets"
+      ],
+      "ambiguity": "Low; commonly refers to personal audio equipment.",
+      "audit": {
+        "id": "c16-07-y-03",
+        "missing_aliases": [
+          "cans"
+        ],
+        "reason": "Clear, familiar, and accurate for headphones, including over-ear and in-ear types. The definition and name are nouns; it is distinct from radio and is not its synonym, alias, direct hypernym, or direct hyponym.",
+        "verdict": "pass"
+      },
+      "category": "電子機器",
+      "clarity": "Clear when used for personal listening equipment.",
+      "concreteness": "Very high; a physical device.",
+      "definition": "Headphones are a pair of audio devices worn over or in the ears to let one person listen to sound.",
+      "dxy": 0.5427882671356201,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "High; commonly used with phones and computers.",
+      "generation_rank": 3,
+      "id": "c16-07-y-03",
+      "name": "Headphones",
+      "pair_id": "c16-07-03",
+      "pos": "noun",
+      "rank": 8,
+      "token_diff": 1,
+      "x_id": "c16-07",
+      "x_tokens": 1,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.30721173286437986,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [
+        "hi-fi system",
+        "stereo"
+      ],
+      "ambiguity": "Medium; it can refer to a complete setup or one component.",
+      "audit": {
+        "id": "c16-07-y-04",
+        "missing_aliases": [],
+        "reason": "The definition is clear but overbroad: stereo ordinarily refers to reproduction through two channels, not any system using two or more channels. The definition and name are nouns; the concept is distinct from radio and is not its synonym, alias, direct hypernym, or direct hyponym.",
+        "verdict": "fail"
+      },
+      "category": "電子機器",
+      "clarity": "Clear when used for a multi-component audio system.",
+      "concreteness": "High; usually a collection of physical devices.",
+      "definition": "A stereo system is a set of audio components that reproduces sound through two or more channels.",
+      "dxy": 0.5350072979927063,
+      "eligible": false,
+      "excluded_reasons": [
+        "concept_audit_fail",
+        "token_difference"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "High; a familiar home audio setup.",
+      "generation_rank": 4,
+      "id": "c16-07-y-04",
+      "name": "Stereo system",
+      "pair_id": "c16-07-04",
+      "pos": "noun",
+      "rank": null,
+      "token_diff": 2,
+      "x_id": "c16-07",
+      "x_tokens": 1,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.3149927020072937,
+      "y_tokens": 3
+    },
+    {
+      "aliases": [
+        "phonograph",
+        "record player",
+        "vinyl player"
+      ],
+      "ambiguity": "Medium; the word can also name a rotating platform.",
+      "audit": {
+        "id": "c16-07-y-05",
+        "missing_aliases": [
+          "vinyl player"
+        ],
+        "reason": "Clear, familiar, and accurate. The definition and name are nouns; it is distinct from radio and is not its synonym, alias, direct hypernym, or direct hyponym.",
+        "verdict": "pass"
+      },
+      "category": "電子機器",
+      "clarity": "Clear when used for a device that plays vinyl records.",
+      "concreteness": "Very high; a physical device.",
+      "definition": "A turntable is a device that rotates a vinyl record so a stylus can reproduce its recorded sound.",
+      "dxy": 0.5981265306472778,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "High; a familiar music-playing device.",
+      "generation_rank": 5,
+      "id": "c16-07-y-05",
+      "name": "Turntable",
+      "pair_id": "c16-07-05",
+      "pos": "noun",
+      "rank": 7,
+      "token_diff": 1,
+      "x_id": "c16-07",
+      "x_tokens": 1,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.25187346935272215,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [
+        "CD deck",
+        "compact disc player"
+      ],
+      "ambiguity": "Low; usually refers to a device for playing discs.",
+      "audit": {
+        "id": "c16-07-y-06",
+        "missing_aliases": [
+          "CD deck"
+        ],
+        "reason": "Clear, familiar, and accurate. The definition and name are nouns; it is distinct from radio and is not its synonym, alias, direct hypernym, or direct hyponym.",
+        "verdict": "pass"
+      },
+      "category": "電子機器",
+      "clarity": "Clear when used for a compact-disc audio player.",
+      "concreteness": "Very high; a physical device.",
+      "definition": "A CD player is an electronic device that reads and plays audio stored on compact discs.",
+      "dxy": 0.4084033966064453,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "High; a well-known home and portable device.",
+      "generation_rank": 6,
+      "id": "c16-07-y-06",
+      "name": "CD player",
+      "pair_id": "c16-07-06",
+      "pos": "noun",
+      "rank": 12,
+      "token_diff": 1,
+      "x_id": "c16-07",
+      "x_tokens": 1,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.44159660339355467,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [
+        "digital media player",
+        "MP3 player"
+      ],
+      "ambiguity": "Low; refers to a portable device for digital media.",
+      "audit": {
+        "id": "c16-07-y-07",
+        "missing_aliases": [],
+        "reason": "Clear, familiar, and accurate for a handheld device that plays digital audio or video. The definition and name are nouns; it is distinct from radio and is not its synonym, alias, direct hypernym, or direct hyponym.",
+        "verdict": "pass"
+      },
+      "category": "電子機器",
+      "clarity": "Clear when used for a handheld digital media device.",
+      "concreteness": "Very high; a physical device.",
+      "definition": "A portable media player is a handheld electronic device that stores and plays digital audio or video files.",
+      "dxy": 0.5072605013847351,
+      "eligible": false,
+      "excluded_reasons": [
+        "token_difference"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "High; a familiar type of personal electronics.",
+      "generation_rank": 7,
+      "id": "c16-07-y-07",
+      "name": "Portable media player",
+      "pair_id": "c16-07-07",
+      "pos": "noun",
+      "rank": null,
+      "token_diff": 2,
+      "x_id": "c16-07",
+      "x_tokens": 1,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.34273949861526487,
+      "y_tokens": 3
+    },
+    {
+      "aliases": [
+        "cell phone",
+        "cellphone",
+        "mobile phone",
+        "smart phone"
+      ],
+      "ambiguity": "Low; commonly refers to an internet-capable mobile phone.",
+      "audit": {
+        "id": "c16-07-y-08",
+        "missing_aliases": [
+          "cell phone",
+          "cellphone"
+        ],
+        "reason": "Clear and familiar; the definition is broadly accurate for a modern smartphone. The definition and name are nouns; it is distinct from radio and is not its synonym, alias, direct hypernym, or direct hyponym.",
+        "verdict": "pass"
+      },
+      "category": "電子機器",
+      "clarity": "Clear when used for a modern internet-connected phone.",
+      "concreteness": "Very high; a physical device.",
+      "definition": "A smartphone is a mobile phone that runs software and provides internet access alongside calling and messaging.",
+      "dxy": 0.5190795063972473,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Very high; widely used in everyday life.",
+      "generation_rank": 8,
+      "id": "c16-07-y-08",
+      "name": "Smartphone",
+      "pair_id": "c16-07-08",
+      "pos": "noun",
+      "rank": 9,
+      "token_diff": 1,
+      "x_id": "c16-07",
+      "x_tokens": 1,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.33092049360275266,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [
+        "phone",
+        "telephone set"
+      ],
+      "ambiguity": "Medium; it can refer to a handset or the communication service.",
+      "audit": {
+        "id": "c16-07-y-09",
+        "missing_aliases": [
+          "telephone set"
+        ],
+        "reason": "Clear, familiar, and broadly accurate, though the term can cover different kinds of telephone. The definition and name are nouns; it is distinct from radio and is not its synonym, alias, direct hypernym, or direct hyponym.",
+        "verdict": "pass"
+      },
+      "category": "電子機器",
+      "clarity": "Clear when used for a device used to make calls.",
+      "concreteness": "High; often refers to a physical device.",
+      "definition": "A telephone is a device that sends and receives speech over a communications network.",
+      "dxy": 0.42500704526901245,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Very high; a long-established communication device.",
+      "generation_rank": 9,
+      "id": "c16-07-y-09",
+      "name": "Telephone",
+      "pair_id": "c16-07-09",
+      "pos": "noun",
+      "rank": 11,
+      "token_diff": 0,
+      "x_id": "c16-07",
+      "x_tokens": 1,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.4249929547309875,
+      "y_tokens": 1
+    },
+    {
+      "aliases": [
+        "mic",
+        "mike"
+      ],
+      "ambiguity": "Low; commonly refers to an audio input device.",
+      "audit": {
+        "id": "c16-07-y-10",
+        "missing_aliases": [
+          "mike"
+        ],
+        "reason": "Clear, familiar, and accurate. The definition and name are nouns; it is distinct from radio and is not its synonym, alias, direct hypernym, or direct hyponym.",
+        "verdict": "pass"
+      },
+      "category": "電子機器",
+      "clarity": "Clear when used for a device that captures sound.",
+      "concreteness": "Very high; a physical device.",
+      "definition": "A microphone is a device that converts sound into an electrical signal for recording or transmission.",
+      "dxy": 0.5027415752410889,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "High; widely used for recording and speaking.",
+      "generation_rank": 10,
+      "id": "c16-07-y-10",
+      "name": "Microphone",
+      "pair_id": "c16-07-10",
+      "pos": "noun",
+      "rank": 10,
+      "token_diff": 1,
+      "x_id": "c16-07",
+      "x_tokens": 1,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.3472584247589111,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [
+        "alarm"
+      ],
+      "ambiguity": "Low; usually refers to a timekeeping device with an alarm.",
+      "audit": {
+        "id": "c16-07-y-11",
+        "missing_aliases": [],
+        "reason": "Clear, familiar, and accurate. The definition and name are nouns; it is distinct from radio and is not its synonym, alias, direct hypernym, or direct hyponym.",
+        "verdict": "pass"
+      },
+      "category": "電子機器",
+      "clarity": "Clear when used for a clock with a timed alert.",
+      "concreteness": "Very high; a physical device.",
+      "definition": "An alarm clock is a clock that can produce a signal at a set time to wake or alert someone.",
+      "dxy": 0.6188625693321228,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": true,
+      "familiarity": "High; a common household item.",
+      "generation_rank": 11,
+      "id": "c16-07-y-11",
+      "name": "Alarm clock",
+      "pair_id": "c16-07-11",
+      "pos": "noun",
+      "rank": 5,
+      "token_diff": 1,
+      "x_id": "c16-07",
+      "x_tokens": 1,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.23113743066787718,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [
+        "computing device",
+        "PC"
+      ],
+      "ambiguity": "Medium; it can refer to many kinds of machines.",
+      "audit": {
+        "id": "c16-07-y-12",
+        "missing_aliases": [
+          "PC"
+        ],
+        "reason": "Clear, familiar, and accurate. The definition and name are nouns; it is distinct from radio and is not its synonym, alias, direct hypernym, or direct hyponym.",
+        "verdict": "pass"
+      },
+      "category": "電子機器",
+      "clarity": "Clear when used for a programmable data-processing device.",
+      "concreteness": "Very high; a physical device.",
+      "definition": "A computer is an electronic machine that processes data according to instructions.",
+      "dxy": 0.6012051105499268,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Very high; widely used at home and work.",
+      "generation_rank": 12,
+      "id": "c16-07-y-12",
+      "name": "Computer",
+      "pair_id": "c16-07-12",
+      "pos": "noun",
+      "rank": 6,
+      "token_diff": 0,
+      "x_id": "c16-07",
+      "x_tokens": 1,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.24879488945007322,
+      "y_tokens": 1
+    },
+    {
+      "aliases": [
+        "photo camera",
+        "photographic camera"
+      ],
+      "ambiguity": "Medium; the word can also refer to a room or legislative body.",
+      "audit": {
+        "id": "c16-07-y-13",
+        "missing_aliases": [
+          "photo camera"
+        ],
+        "reason": "Clear, familiar, and accurate for the image-making device sense; the stated ambiguity is genuine. The definition and name are nouns; it is distinct from radio and is not its synonym, alias, direct hypernym, or direct hyponym.",
+        "verdict": "pass"
+      },
+      "category": "電子機器",
+      "clarity": "Clear when used for a device that records images.",
+      "concreteness": "Very high; a physical device.",
+      "definition": "A camera is a device that captures still images or video.",
+      "dxy": 0.7136452198028564,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": true,
+      "familiarity": "Very high; a common image-making device.",
+      "generation_rank": 13,
+      "id": "c16-07-y-13",
+      "name": "Camera",
+      "pair_id": "c16-07-13",
+      "pos": "noun",
+      "rank": 1,
+      "token_diff": 0,
+      "x_id": "c16-07",
+      "x_tokens": 1,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.13635478019714353,
+      "y_tokens": 1
+    },
+    {
+      "aliases": [
+        "image projector"
+      ],
+      "ambiguity": "Medium; it can refer to different types of image or light projection devices.",
+      "audit": {
+        "id": "c16-07-y-14",
+        "missing_aliases": [],
+        "reason": "Clear and familiar; the definition is accurate for the image-projecting sense. The definition and name are nouns; it is distinct from radio and is not its synonym, alias, direct hypernym, or direct hyponym.",
+        "verdict": "pass"
+      },
+      "category": "電子機器",
+      "clarity": "Clear when used for a device that displays a large projected image.",
+      "concreteness": "Very high; a physical device.",
+      "definition": "A projector is a device that casts an image onto a screen or other surface.",
+      "dxy": 0.6822744607925415,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": true,
+      "familiarity": "High; commonly used in classrooms and theaters.",
+      "generation_rank": 14,
+      "id": "c16-07-y-14",
+      "name": "Projector",
+      "pair_id": "c16-07-14",
+      "pos": "noun",
+      "rank": 4,
+      "token_diff": 1,
+      "x_id": "c16-07",
+      "x_tokens": 1,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.16772553920745847,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [
+        "game console",
+        "games console",
+        "video game console"
+      ],
+      "ambiguity": "Low; refers to a device made for playing video games.",
+      "audit": {
+        "id": "c16-07-y-15",
+        "missing_aliases": [
+          "games console"
+        ],
+        "reason": "Clear, familiar, and accurate. The definition and name are nouns; it is distinct from radio and is not its synonym, alias, direct hypernym, or direct hyponym.",
+        "verdict": "pass"
+      },
+      "category": "電子機器",
+      "clarity": "Clear when used for dedicated video game hardware.",
+      "concreteness": "Very high; a physical device.",
+      "definition": "A gaming console is an electronic device designed to run video games on a display.",
+      "dxy": 0.6219449639320374,
+      "eligible": false,
+      "excluded_reasons": [
+        "token_difference"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "High; a common entertainment device.",
+      "generation_rank": 15,
+      "id": "c16-07-y-15",
+      "name": "Gaming console",
+      "pair_id": "c16-07-15",
+      "pos": "noun",
+      "rank": null,
+      "token_diff": 2,
+      "x_id": "c16-07",
+      "x_tokens": 1,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.22805503606796262,
+      "y_tokens": 3
+    },
+    {
+      "aliases": [
+        "fridge"
+      ],
+      "ambiguity": "Low; commonly refers to a household cooling appliance.",
+      "audit": {
+        "id": "c16-07-y-16",
+        "missing_aliases": [],
+        "reason": "Clear, familiar, and accurate. The definition and name are nouns; it is distinct from radio and is not its synonym, alias, direct hypernym, or direct hyponym.",
+        "verdict": "pass"
+      },
+      "category": "電子機器",
+      "clarity": "Clear when used for an appliance that stores food at low temperatures.",
+      "concreteness": "Very high; a physical appliance.",
+      "definition": "A refrigerator is an insulated appliance that keeps food and drinks cold.",
+      "dxy": 0.6932399272918701,
+      "eligible": false,
+      "excluded_reasons": [
+        "token_difference"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "Very high; a standard household appliance.",
+      "generation_rank": 16,
+      "id": "c16-07-y-16",
+      "name": "Refrigerator",
+      "pair_id": "c16-07-16",
+      "pos": "noun",
+      "rank": null,
+      "token_diff": 3,
+      "x_id": "c16-07",
+      "x_tokens": 1,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.15676007270812986,
+      "y_tokens": 4
+    },
+    {
+      "aliases": [
+        "clothes washer",
+        "washer"
+      ],
+      "ambiguity": "Low; commonly refers to a household laundry appliance.",
+      "audit": {
+        "id": "c16-07-y-17",
+        "missing_aliases": [
+          "clothes washer"
+        ],
+        "reason": "Clear, familiar, and accurate. The definition and name are nouns; it is distinct from radio and is not its synonym, alias, direct hypernym, or direct hyponym.",
+        "verdict": "pass"
+      },
+      "category": "電子機器",
+      "clarity": "Clear when used for an appliance that washes clothes.",
+      "concreteness": "Very high; a physical appliance.",
+      "definition": "A washing machine is an appliance that cleans clothes by washing them in water or another cleaning solution.",
+      "dxy": 0.7150458097457886,
+      "eligible": false,
+      "excluded_reasons": [
+        "token_difference"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "Very high; a standard household appliance.",
+      "generation_rank": 17,
+      "id": "c16-07-y-17",
+      "name": "Washing machine",
+      "pair_id": "c16-07-17",
+      "pos": "noun",
+      "rank": null,
+      "token_diff": 2,
+      "x_id": "c16-07",
+      "x_tokens": 1,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.1349541902542114,
+      "y_tokens": 3
+    },
+    {
+      "aliases": [
+        "fan"
+      ],
+      "ambiguity": "Medium; the word can also refer to an admirer of someone or something.",
+      "audit": {
+        "id": "c16-07-y-18",
+        "missing_aliases": [],
+        "reason": "Clear, familiar, and accurate; the stated ambiguity is genuine. The definition and name are nouns; it is distinct from radio and is not its synonym, alias, direct hypernym, or direct hyponym.",
+        "verdict": "pass"
+      },
+      "category": "電子機器",
+      "clarity": "Clear when used for a powered air-moving device.",
+      "concreteness": "Very high; a physical device.",
+      "definition": "An electric fan is a device that moves air using rotating blades powered by electricity.",
+      "dxy": 0.6823900938034058,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": true,
+      "familiarity": "High; a common household and office device.",
+      "generation_rank": 18,
+      "id": "c16-07-y-18",
+      "name": "Electric fan",
+      "pair_id": "c16-07-18",
+      "pos": "noun",
+      "rank": 3,
+      "token_diff": 1,
+      "x_id": "c16-07",
+      "x_tokens": 1,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.16760990619659422,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [
+        "hand torch",
+        "torch"
+      ],
+      "ambiguity": "Medium; the common term varies by region and can have other meanings.",
+      "audit": {
+        "id": "c16-07-y-19",
+        "missing_aliases": [
+          "hand torch"
+        ],
+        "reason": "Clear, familiar, and accurate; the regional variation in terminology is genuine. The definition and name are nouns; it is distinct from radio and is not its synonym, alias, direct hypernym, or direct hyponym.",
+        "verdict": "pass"
+      },
+      "category": "電子機器",
+      "clarity": "Clear when used for a handheld electric light.",
+      "concreteness": "Very high; a physical device.",
+      "definition": "A flashlight is a portable battery-powered device that produces a beam of light.",
+      "dxy": 0.6948271989822388,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": true,
+      "familiarity": "High; a familiar portable light source.",
+      "generation_rank": 19,
+      "id": "c16-07-y-19",
+      "name": "Flashlight",
+      "pair_id": "c16-07-19",
+      "pos": "noun",
+      "rank": 2,
+      "token_diff": 1,
+      "x_id": "c16-07",
+      "x_tokens": 1,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.1551728010177612,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [
+        "temperature controller"
+      ],
+      "ambiguity": "Low; commonly refers to a temperature-control device.",
+      "audit": {
+        "id": "c16-07-y-20",
+        "missing_aliases": [
+          "temperature controller"
+        ],
+        "reason": "Clear, familiar, and accurate. The definition and name are nouns; it is distinct from radio and is not its synonym, alias, direct hypernym, or direct hyponym.",
+        "verdict": "pass"
+      },
+      "category": "電子機器",
+      "clarity": "Clear when used for a device that controls room temperature.",
+      "concreteness": "High; a physical control device.",
+      "definition": "A thermostat is a device that regulates temperature by controlling a heating or cooling system.",
+      "dxy": 0.6830594539642334,
+      "eligible": false,
+      "excluded_reasons": [
+        "token_difference"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "High; commonly found in homes and buildings.",
+      "generation_rank": 20,
+      "id": "c16-07-y-20",
+      "name": "Thermostat",
+      "pair_id": "c16-07-20",
+      "pos": "noun",
+      "rank": null,
+      "token_diff": 2,
+      "x_id": "c16-07",
+      "x_tokens": 1,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.16694054603576658,
+      "y_tokens": 3
+    }
+  ]
+}

@@ -1,0 +1,756 @@
+{
+  "models": {
+    "api": {
+      "model": "gpt-6-luna",
+      "reasoning_effort": "medium",
+      "temperature": null
+    },
+    "embedding": {
+      "id": "sentence-transformers/all-mpnet-base-v2",
+      "revision": "e8c3b32edf5434bc2275fc9bab85f82640a19130"
+    },
+    "models": {
+      "0.5B": {
+        "hidden_size": 896,
+        "id": "Qwen/Qwen2.5-0.5B-Instruct",
+        "layers": 24,
+        "revision": "7ae557604adf67be50417f59c2c2f167def9a775"
+      },
+      "1.5B": {
+        "id": "Qwen/Qwen2.5-1.5B-Instruct",
+        "revision": null
+      },
+      "3B": {
+        "id": "Qwen/Qwen2.5-3B-Instruct",
+        "revision": null
+      },
+      "7B": {
+        "id": "Qwen/Qwen2.5-7B-Instruct",
+        "revision": null
+      }
+    },
+    "primary": "0.5B"
+  },
+  "x": {
+    "aliases": [
+      "cooking tongs",
+      "kitchen tongs"
+    ],
+    "ambiguity": "Low in a cooking context; the gripping shape identifies the utensil.",
+    "audit": {
+      "id": "c11-10",
+      "missing_aliases": [
+        "cooking tongs"
+      ],
+      "reason": "The definition clearly and accurately describes tongs; the plural noun is correctly reflected by “are.” X is null, so pairwise comparisons do not apply.",
+      "verdict": "pass"
+    },
+    "category": "調理器具",
+    "clarity": "High; their shape and function are easy to picture.",
+    "concreteness": "High; a tangible handheld object.",
+    "definition": "Tongs are a utensil with two arms joined at one end, used for gripping and lifting food.",
+    "excluded_reasons": [],
+    "familiarity": "Moderately high; commonly used for handling hot food.",
+    "generation_rank": 10,
+    "id": "c11-10",
+    "name": "tongs",
+    "pos": "noun"
+  },
+  "y_candidates": [
+    {
+      "aliases": [
+        "egg whisk",
+        "wire whisk"
+      ],
+      "ambiguity": "Low; the familiar kitchen tool is easy to identify.",
+      "audit": {
+        "id": "c11-10-y-01",
+        "missing_aliases": [
+          "egg whisk",
+          "wire whisk"
+        ],
+        "reason": "The definition is clear and accurate, and whisk is a familiar noun. It is not synonymous with or a direct hypernym or hyponym of tongs.",
+        "verdict": "pass"
+      },
+      "category": "調理器具",
+      "clarity": "High; its shape and purpose are clear.",
+      "concreteness": "High; a tangible handheld utensil.",
+      "definition": "A whisk is a kitchen utensil made of loops of wire, used for beating or mixing ingredients.",
+      "dxy": 0.502994179725647,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "High; common in home kitchens.",
+      "generation_rank": 1,
+      "id": "c11-10-y-01",
+      "name": "whisk",
+      "pair_id": "c11-10-01",
+      "pos": "noun",
+      "rank": 17,
+      "token_diff": 0,
+      "x_id": "c11-10",
+      "x_tokens": 2,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.347005820274353,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [
+        "soup ladle"
+      ],
+      "ambiguity": "Low; its bowl and long handle make it recognizable.",
+      "audit": {
+        "id": "c11-10-y-02",
+        "missing_aliases": [
+          "soup ladle"
+        ],
+        "reason": "The definition clearly and accurately describes a ladle, a familiar noun. It has no direct synonym or hypernym/hyponym relation to tongs.",
+        "verdict": "pass"
+      },
+      "category": "調理器具",
+      "clarity": "High; its form and use are easy to picture.",
+      "concreteness": "High; a tangible kitchen utensil.",
+      "definition": "A ladle is a long-handled utensil with a deep bowl, used for serving liquids.",
+      "dxy": 0.4827576279640198,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "High; commonly used for serving soup.",
+      "generation_rank": 2,
+      "id": "c11-10-y-02",
+      "name": "ladle",
+      "pair_id": "c11-10-02",
+      "pos": "noun",
+      "rank": 18,
+      "token_diff": 0,
+      "x_id": "c11-10",
+      "x_tokens": 2,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.3672423720359802,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [
+        "draining spoon"
+      ],
+      "ambiguity": "Low; the openings distinguish it from an ordinary spoon.",
+      "audit": {
+        "id": "c11-10-y-03",
+        "missing_aliases": [
+          "draining spoon"
+        ],
+        "reason": "The definition is clear and accurate; slotted spoon is a noun and not a synonym or direct hypernym or hyponym of tongs.",
+        "verdict": "pass"
+      },
+      "category": "調理器具",
+      "clarity": "High; its shape and function are straightforward.",
+      "concreteness": "High; a tangible kitchen utensil.",
+      "definition": "A slotted spoon is a spoon with openings in its bowl, used to lift solid food from liquid.",
+      "dxy": 0.40172868967056274,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Moderate; common in many kitchens.",
+      "generation_rank": 3,
+      "id": "c11-10-y-03",
+      "name": "slotted spoon",
+      "pair_id": "c11-10-03",
+      "pos": "noun",
+      "rank": 19,
+      "token_diff": 1,
+      "x_id": "c11-10",
+      "x_tokens": 2,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.44827131032943723,
+      "y_tokens": 3
+    },
+    {
+      "aliases": [
+        "potato peeler",
+        "vegetable peeler"
+      ],
+      "ambiguity": "Low in a kitchen context; its purpose is recognizable.",
+      "audit": {
+        "id": "c11-10-y-04",
+        "missing_aliases": [
+          "potato peeler"
+        ],
+        "reason": "The definition clearly and accurately describes a peeler. The noun has the same part of speech as tongs and is unrelated to it by synonymy or direct hypernymy/hyponymy.",
+        "verdict": "pass"
+      },
+      "category": "調理器具",
+      "clarity": "High; its basic function is easy to understand.",
+      "concreteness": "High; a small physical tool.",
+      "definition": "A peeler is a handheld tool with a blade used to remove the skin from fruits and vegetables.",
+      "dxy": 0.6171028017997742,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "High; commonly used to prepare produce.",
+      "generation_rank": 4,
+      "id": "c11-10-y-04",
+      "name": "peeler",
+      "pair_id": "c11-10-04",
+      "pos": "noun",
+      "rank": 8,
+      "token_diff": 0,
+      "x_id": "c11-10",
+      "x_tokens": 2,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.2328971982002258,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [
+        "pasta strainer",
+        "strainer"
+      ],
+      "ambiguity": "Low; its perforated bowl shape is distinctive.",
+      "audit": {
+        "id": "c11-10-y-05",
+        "missing_aliases": [
+          "strainer",
+          "pasta strainer"
+        ],
+        "reason": "The definition is clear and accurate, and colander is a familiar noun. It is not a synonym or direct hypernym or hyponym of tongs.",
+        "verdict": "pass"
+      },
+      "category": "調理器具",
+      "clarity": "High; its appearance and use are easy to picture.",
+      "concreteness": "High; a tangible kitchen object.",
+      "definition": "A colander is a bowl-shaped container with holes, used to drain liquid from food.",
+      "dxy": 0.6030709743499756,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "High; commonly used to drain pasta.",
+      "generation_rank": 5,
+      "id": "c11-10-y-05",
+      "name": "colander",
+      "pair_id": "c11-10-05",
+      "pos": "noun",
+      "rank": 10,
+      "token_diff": 0,
+      "x_id": "c11-10",
+      "x_tokens": 2,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.2469290256500244,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [
+        "chopping board"
+      ],
+      "ambiguity": "Low; its role in food preparation is clear.",
+      "audit": {
+        "id": "c11-10-y-06",
+        "missing_aliases": [],
+        "reason": "The definition clearly and accurately describes a cutting board. Chopping board is already listed as an alternate name; there is no direct relation to tongs.",
+        "verdict": "pass"
+      },
+      "category": "調理器具",
+      "clarity": "High; the object and its purpose are simple.",
+      "concreteness": "High; a tangible kitchen object.",
+      "definition": "A cutting board is a flat surface used for cutting or preparing food.",
+      "dxy": 0.6502218246459961,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "High; widely used in home cooking.",
+      "generation_rank": 6,
+      "id": "c11-10-y-06",
+      "name": "cutting board",
+      "pair_id": "c11-10-06",
+      "pos": "noun",
+      "rank": 6,
+      "token_diff": 1,
+      "x_id": "c11-10",
+      "x_tokens": 2,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.19977817535400388,
+      "y_tokens": 3
+    },
+    {
+      "aliases": [
+        "sauce pot"
+      ],
+      "ambiguity": "Low; its shape and cooking use are familiar.",
+      "audit": {
+        "id": "c11-10-y-07",
+        "missing_aliases": [
+          "sauce pot"
+        ],
+        "reason": "The definition is clear and accurate, and saucepan is a familiar noun. It is not synonymous with or a direct hypernym or hyponym of tongs.",
+        "verdict": "pass"
+      },
+      "category": "調理器具",
+      "clarity": "High; its form and function are clear.",
+      "concreteness": "High; a tangible cooking vessel.",
+      "definition": "A saucepan is a deep cooking pan with a long handle, used for heating food on a stove.",
+      "dxy": 0.5097124576568604,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "High; common household cookware.",
+      "generation_rank": 7,
+      "id": "c11-10-y-07",
+      "name": "saucepan",
+      "pair_id": "c11-10-07",
+      "pos": "noun",
+      "rank": 14,
+      "token_diff": 1,
+      "x_id": "c11-10",
+      "x_tokens": 2,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.3402875423431396,
+      "y_tokens": 3
+    },
+    {
+      "aliases": [
+        "frypan",
+        "skillet"
+      ],
+      "ambiguity": "Low; its familiar shape identifies it.",
+      "audit": {
+        "id": "c11-10-y-08",
+        "missing_aliases": [
+          "frypan"
+        ],
+        "reason": "The definition clearly and accurately describes a frying pan. Skillet is already listed as an alternate name; the concept is not directly related to tongs by synonymy or hypernymy/hyponymy.",
+        "verdict": "pass"
+      },
+      "category": "調理器具",
+      "clarity": "High; its use is easy to understand.",
+      "concreteness": "High; a tangible cooking vessel.",
+      "definition": "A frying pan is a shallow, flat-bottomed pan used for cooking food on a stove.",
+      "dxy": 0.5975061058998108,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "High; common in everyday cooking.",
+      "generation_rank": 8,
+      "id": "c11-10-y-08",
+      "name": "frying pan",
+      "pair_id": "c11-10-08",
+      "pos": "noun",
+      "rank": 11,
+      "token_diff": 1,
+      "x_id": "c11-10",
+      "x_tokens": 2,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.2524938941001892,
+      "y_tokens": 3
+    },
+    {
+      "aliases": [
+        "oven glove"
+      ],
+      "ambiguity": "Low in a kitchen context; its protective use is clear.",
+      "audit": {
+        "id": "c11-10-y-09",
+        "missing_aliases": [],
+        "reason": "The definition is clear and accurate, and oven mitt is a familiar noun. Oven glove is already listed as an alternate name; it is not a synonym or direct hypernym or hyponym of tongs.",
+        "verdict": "pass"
+      },
+      "category": "調理器具",
+      "clarity": "High; its purpose is easy to picture.",
+      "concreteness": "High; a tangible fabric item.",
+      "definition": "An oven mitt is a padded hand covering used to handle hot cookware.",
+      "dxy": 0.5422731041908264,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "High; common kitchen safety equipment.",
+      "generation_rank": 9,
+      "id": "c11-10-y-09",
+      "name": "oven mitt",
+      "pair_id": "c11-10-09",
+      "pos": "noun",
+      "rank": 13,
+      "token_diff": 0,
+      "x_id": "c11-10",
+      "x_tokens": 2,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.30772689580917356,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [
+        "cooking thermometer",
+        "meat thermometer"
+      ],
+      "ambiguity": "Low in a cooking context; its measuring purpose is clear.",
+      "audit": {
+        "id": "c11-10-y-10",
+        "missing_aliases": [
+          "meat thermometer"
+        ],
+        "reason": "The definition clearly and accurately describes a food thermometer. Cooking thermometer is already listed; the noun is not a synonym or direct hypernym or hyponym of tongs.",
+        "verdict": "pass"
+      },
+      "category": "調理器具",
+      "clarity": "High; its function is stated directly.",
+      "concreteness": "High; a tangible measuring device.",
+      "definition": "A food thermometer is a device used to measure the internal temperature of food.",
+      "dxy": 0.6199218034744263,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Moderate; commonly used when checking cooked food.",
+      "generation_rank": 10,
+      "id": "c11-10-y-10",
+      "name": "food thermometer",
+      "pair_id": "c11-10-10",
+      "pos": "noun",
+      "rank": 7,
+      "token_diff": 0,
+      "x_id": "c11-10",
+      "x_tokens": 2,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.2300781965255737,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [
+        "barbecue",
+        "BBQ grill",
+        "grill"
+      ],
+      "ambiguity": "Moderate; the term can refer to the appliance or the cooking event.",
+      "audit": {
+        "id": "c11-10-y-11",
+        "missing_aliases": [
+          "BBQ grill",
+          "grill"
+        ],
+        "reason": "The definition accurately describes a barbecue grill. The term barbecue can also refer to an event, as noted, but the definition makes the appliance sense clear; it is unrelated to tongs by synonymy or direct hypernymy/hyponymy.",
+        "verdict": "pass"
+      },
+      "category": "調理器具",
+      "clarity": "High; its basic structure and use are clear.",
+      "concreteness": "High; a physical cooking appliance.",
+      "definition": "A barbecue grill is an outdoor cooking appliance with a grate over a heat source.",
+      "dxy": 0.6689590215682983,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": true,
+      "familiarity": "High; widely used for outdoor cooking.",
+      "generation_rank": 11,
+      "id": "c11-10-y-11",
+      "name": "barbecue grill",
+      "pair_id": "c11-10-11",
+      "pos": "noun",
+      "rank": 5,
+      "token_diff": 1,
+      "x_id": "c11-10",
+      "x_tokens": 2,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.18104097843170164,
+      "y_tokens": 3
+    },
+    {
+      "aliases": [
+        "tray"
+      ],
+      "ambiguity": "Low; its carrying purpose is familiar.",
+      "audit": {
+        "id": "c11-10-y-12",
+        "missing_aliases": [
+          "tray"
+        ],
+        "reason": "The definition is clear and accurate, and serving tray is a familiar noun. It has no direct synonym or hypernym/hyponym relation to tongs.",
+        "verdict": "pass"
+      },
+      "category": "調理器具",
+      "clarity": "High; its shape and use are easy to picture.",
+      "concreteness": "High; a tangible household object.",
+      "definition": "A serving tray is a flat, portable surface used to carry food or drinks.",
+      "dxy": 0.5089777708053589,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "High; commonly used for serving food.",
+      "generation_rank": 12,
+      "id": "c11-10-y-12",
+      "name": "serving tray",
+      "pair_id": "c11-10-12",
+      "pos": "noun",
+      "rank": 15,
+      "token_diff": 1,
+      "x_id": "c11-10",
+      "x_tokens": 2,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.3410222291946411,
+      "y_tokens": 3
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Low in a dining context; its use is familiar.",
+      "audit": {
+        "id": "c11-10-y-13",
+        "missing_aliases": [],
+        "reason": "The definition clearly and accurately describes a plate, a familiar noun. It is not a synonym or direct hypernym or hyponym of tongs.",
+        "verdict": "pass"
+      },
+      "category": "調理器具",
+      "clarity": "High; the object is easy to identify.",
+      "concreteness": "High; a tangible household object.",
+      "definition": "A plate is a flat dish used for holding or serving food.",
+      "dxy": 0.5075410604476929,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Very high; used in everyday meals.",
+      "generation_rank": 13,
+      "id": "c11-10-y-13",
+      "name": "plate",
+      "pair_id": "c11-10-13",
+      "pos": "noun",
+      "rank": 16,
+      "token_diff": 1,
+      "x_id": "c11-10",
+      "x_tokens": 2,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.3424589395523071,
+      "y_tokens": 1
+    },
+    {
+      "aliases": [
+        "tea kettle"
+      ],
+      "ambiguity": "Moderate; it may refer to stovetop or electric models.",
+      "audit": {
+        "id": "c11-10-y-14",
+        "missing_aliases": [
+          "tea kettle"
+        ],
+        "reason": "The definition is clear and accurate for the general term kettle, though it covers both stovetop and electric models. Kettle is a noun unrelated to tongs by synonymy or direct hypernymy/hyponymy.",
+        "verdict": "pass"
+      },
+      "category": "調理器具",
+      "clarity": "High; its main function is straightforward.",
+      "concreteness": "High; a tangible household vessel.",
+      "definition": "A kettle is a vessel used to heat or boil water.",
+      "dxy": 0.6729141473770142,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": true,
+      "familiarity": "High; common in kitchens.",
+      "generation_rank": 14,
+      "id": "c11-10-y-14",
+      "name": "kettle",
+      "pair_id": "c11-10-14",
+      "pos": "noun",
+      "rank": 4,
+      "token_diff": 0,
+      "x_id": "c11-10",
+      "x_tokens": 2,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.17708585262298582,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Low; the pinching tool is recognizable.",
+      "audit": {
+        "id": "c11-10-y-15",
+        "missing_aliases": [],
+        "reason": "The definition clearly and accurately describes tweezers. The noun has the same part of speech as tongs but is not its synonym or direct hypernym or hyponym.",
+        "verdict": "pass"
+      },
+      "category": "調理器具",
+      "clarity": "High; its shape and action are easy to picture.",
+      "concreteness": "High; a tangible handheld tool.",
+      "definition": "Tweezers are a small tool with two joined arms, used for gripping or plucking small objects.",
+      "dxy": 0.5516310334205627,
+      "eligible": false,
+      "excluded_reasons": [
+        "token_difference"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "High; widely used for grooming and small tasks.",
+      "generation_rank": 15,
+      "id": "c11-10-y-15",
+      "name": "tweezers",
+      "pair_id": "c11-10-15",
+      "pos": "noun",
+      "rank": null,
+      "token_diff": 2,
+      "x_id": "c11-10",
+      "x_tokens": 2,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.29836896657943723,
+      "y_tokens": 4
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Low; the hinged tool is distinctive.",
+      "audit": {
+        "id": "c11-10-y-16",
+        "missing_aliases": [],
+        "reason": "The definition clearly and accurately describes pliers, a familiar noun. Although pliers and tongs have related gripping functions, they are not synonyms or direct hypernyms or hyponyms.",
+        "verdict": "pass"
+      },
+      "category": "調理器具",
+      "clarity": "High; its structure and uses are easy to understand.",
+      "concreteness": "High; a tangible hand tool.",
+      "definition": "Pliers are a hand tool with hinged jaws, used for gripping, bending, or cutting objects.",
+      "dxy": 0.5763914585113525,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "High; common in toolboxes.",
+      "generation_rank": 16,
+      "id": "c11-10-y-16",
+      "name": "pliers",
+      "pair_id": "c11-10-16",
+      "pos": "noun",
+      "rank": 12,
+      "token_diff": 1,
+      "x_id": "c11-10",
+      "x_tokens": 2,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.27360854148864744,
+      "y_tokens": 1
+    },
+    {
+      "aliases": [
+        "clothes peg",
+        "clothes pin"
+      ],
+      "ambiguity": "Low; its laundry use is familiar.",
+      "audit": {
+        "id": "c11-10-y-17",
+        "missing_aliases": [
+          "clothes pin"
+        ],
+        "reason": "The definition is clear and accurate, and clothespin is a familiar noun. Clothes peg is already listed as an alternate name; it is unrelated to tongs by synonymy or direct hypernymy/hyponymy.",
+        "verdict": "pass"
+      },
+      "category": "調理器具",
+      "clarity": "High; its purpose is direct and specific.",
+      "concreteness": "High; a small physical object.",
+      "definition": "A clothespin is a small fastener used to attach laundry to a clothesline.",
+      "dxy": 0.7293399572372437,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": true,
+      "familiarity": "High; commonly used for hanging laundry.",
+      "generation_rank": 17,
+      "id": "c11-10-y-17",
+      "name": "clothespin",
+      "pair_id": "c11-10-17",
+      "pos": "noun",
+      "rank": 3,
+      "token_diff": 1,
+      "x_id": "c11-10",
+      "x_tokens": 2,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.12066004276275633,
+      "y_tokens": 3
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Low; the office tool is easy to identify.",
+      "audit": {
+        "id": "c11-10-y-18",
+        "missing_aliases": [],
+        "reason": "The definition clearly and accurately describes a stapler, a familiar noun. It is not a synonym or direct hypernym or hyponym of tongs.",
+        "verdict": "pass"
+      },
+      "category": "調理器具",
+      "clarity": "High; its function is easy to understand.",
+      "concreteness": "High; a tangible handheld device.",
+      "definition": "A stapler is a device that fastens sheets of paper together with metal staples.",
+      "dxy": 0.8028807640075684,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": true,
+      "familiarity": "High; common in offices and homes.",
+      "generation_rank": 18,
+      "id": "c11-10-y-18",
+      "name": "stapler",
+      "pair_id": "c11-10-18",
+      "pos": "noun",
+      "rank": 2,
+      "token_diff": 1,
+      "x_id": "c11-10",
+      "x_tokens": 2,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.04711923599243162,
+      "y_tokens": 3
+    },
+    {
+      "aliases": [
+        "garden rake"
+      ],
+      "ambiguity": "Moderate; designs vary by gardening task.",
+      "audit": {
+        "id": "c11-10-y-19",
+        "missing_aliases": [
+          "garden rake"
+        ],
+        "reason": "The definition is clear and accurate, and rake is a familiar noun. It is unrelated to tongs by synonymy or direct hypernymy/hyponymy.",
+        "verdict": "pass"
+      },
+      "category": "調理器具",
+      "clarity": "High; its shape and uses are clear.",
+      "concreteness": "High; a tangible outdoor tool.",
+      "definition": "A rake is a long-handled garden tool with a row of teeth, used to gather leaves or level soil.",
+      "dxy": 0.613852858543396,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "High; commonly used in gardens.",
+      "generation_rank": 19,
+      "id": "c11-10-y-19",
+      "name": "rake",
+      "pair_id": "c11-10-19",
+      "pos": "noun",
+      "rank": 9,
+      "token_diff": 0,
+      "x_id": "c11-10",
+      "x_tokens": 2,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.23614714145660398,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [
+        "tire pump",
+        "tyre pump"
+      ],
+      "ambiguity": "Low; its purpose is clear from its name.",
+      "audit": {
+        "id": "c11-10-y-20",
+        "missing_aliases": [
+          "tire pump",
+          "tyre pump"
+        ],
+        "reason": "The definition clearly and accurately describes a bicycle pump. It is a noun, not a synonym or direct hypernym or hyponym of tongs.",
+        "verdict": "pass"
+      },
+      "category": "調理器具",
+      "clarity": "High; its function is concise and specific.",
+      "concreteness": "High; a tangible mechanical device.",
+      "definition": "A bicycle pump is a device that forces air into a bicycle tire.",
+      "dxy": 0.8847127556800842,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": true,
+      "familiarity": "Moderate; familiar to many bicycle owners.",
+      "generation_rank": 20,
+      "id": "c11-10-y-20",
+      "name": "bicycle pump",
+      "pair_id": "c11-10-20",
+      "pos": "noun",
+      "rank": 1,
+      "token_diff": 1,
+      "x_id": "c11-10",
+      "x_tokens": 2,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.03471275568008425,
+      "y_tokens": 3
+    }
+  ]
+}

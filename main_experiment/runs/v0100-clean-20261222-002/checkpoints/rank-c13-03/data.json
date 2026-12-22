@@ -1,0 +1,742 @@
+{
+  "models": {
+    "api": {
+      "model": "gpt-6-luna",
+      "reasoning_effort": "medium",
+      "temperature": null
+    },
+    "embedding": {
+      "id": "sentence-transformers/all-mpnet-base-v2",
+      "revision": "e8c3b32edf5434bc2275fc9bab85f82640a19130"
+    },
+    "models": {
+      "0.5B": {
+        "hidden_size": 896,
+        "id": "Qwen/Qwen2.5-0.5B-Instruct",
+        "layers": 24,
+        "revision": "7ae557604adf67be50417f59c2c2f167def9a775"
+      },
+      "1.5B": {
+        "id": "Qwen/Qwen2.5-1.5B-Instruct",
+        "revision": null
+      },
+      "3B": {
+        "id": "Qwen/Qwen2.5-3B-Instruct",
+        "revision": null
+      },
+      "7B": {
+        "id": "Qwen/Qwen2.5-7B-Instruct",
+        "revision": null
+      }
+    },
+    "primary": "0.5B"
+  },
+  "x": {
+    "aliases": [],
+    "ambiguity": "Low; clearly a medical building.",
+    "audit": {
+      "id": "c13-03",
+      "missing_aliases": [],
+      "reason": "A familiar, clear noun definition that accurately describes a hospital.",
+      "verdict": "pass"
+    },
+    "category": "建築物",
+    "clarity": "Very clear.",
+    "concreteness": "High; a physical structure.",
+    "definition": "A building where sick or injured people receive medical care.",
+    "excluded_reasons": [],
+    "familiarity": "Very familiar.",
+    "generation_rank": 3,
+    "id": "c13-03",
+    "name": "hospital",
+    "pos": "noun"
+  },
+  "y_candidates": [
+    {
+      "aliases": [
+        "schoolhouse"
+      ],
+      "ambiguity": "Low; commonly understood as an educational institution.",
+      "audit": {
+        "id": "c13-03-y-01",
+        "missing_aliases": [
+          "schoolhouse"
+        ],
+        "reason": "Familiar, clear noun; the definition accurately describes a school building. It is not synonymous with, an alias of, or a direct hypernym or hyponym of hospital.",
+        "verdict": "pass"
+      },
+      "category": "建築物",
+      "clarity": "Clear and straightforward.",
+      "concreteness": "High; often a physical building.",
+      "definition": "A building where students receive instruction.",
+      "dxy": 0.4861857295036316,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Very familiar.",
+      "generation_rank": 1,
+      "id": "c13-03-y-01",
+      "name": "school",
+      "pair_id": "c13-03-01",
+      "pos": "noun",
+      "rank": 12,
+      "token_diff": 0,
+      "x_id": "c13-03",
+      "x_tokens": 1,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.3638142704963684,
+      "y_tokens": 1
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Low; a familiar lodging business.",
+      "audit": {
+        "id": "c13-03-y-02",
+        "missing_aliases": [],
+        "reason": "Familiar, clear noun; the definition accurately describes a hotel, with little ambiguity. It is not synonymous with, an alias of, or a direct hypernym or hyponym of hospital.",
+        "verdict": "pass"
+      },
+      "category": "建築物",
+      "clarity": "Clear and straightforward.",
+      "concreteness": "High; a physical building.",
+      "definition": "A building where travelers pay to stay overnight.",
+      "dxy": 0.4669671058654785,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Very familiar.",
+      "generation_rank": 2,
+      "id": "c13-03-y-02",
+      "name": "hotel",
+      "pair_id": "c13-03-02",
+      "pos": "noun",
+      "rank": 13,
+      "token_diff": 0,
+      "x_id": "c13-03",
+      "x_tokens": 1,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.38303289413452146,
+      "y_tokens": 1
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Low; commonly understood as a place for books.",
+      "audit": {
+        "id": "c13-03-y-03",
+        "missing_aliases": [],
+        "reason": "Familiar, clear noun; the definition accurately describes a library, though libraries may be buildings or other kinds of places. It is not synonymous with, an alias of, or a direct hypernym or hyponym of hospital.",
+        "verdict": "pass"
+      },
+      "category": "建築物",
+      "clarity": "Clear and straightforward.",
+      "concreteness": "High; often a physical building.",
+      "definition": "A place where people can read or borrow books.",
+      "dxy": 0.6158260107040405,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": true,
+      "familiarity": "Very familiar.",
+      "generation_rank": 3,
+      "id": "c13-03-y-03",
+      "name": "library",
+      "pair_id": "c13-03-03",
+      "pos": "noun",
+      "rank": 1,
+      "token_diff": 0,
+      "x_id": "c13-03",
+      "x_tokens": 1,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.23417398929595945,
+      "y_tokens": 1
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Low; a familiar transportation facility.",
+      "audit": {
+        "id": "c13-03-y-04",
+        "missing_aliases": [],
+        "reason": "Familiar, clear noun; the definition accurately describes an airport. It is not synonymous with, an alias of, or a direct hypernym or hyponym of hospital.",
+        "verdict": "pass"
+      },
+      "category": "建築物",
+      "clarity": "Clear and straightforward.",
+      "concreteness": "High; a physical site with buildings and runways.",
+      "definition": "A place where aircraft take off and land and passengers begin or end journeys.",
+      "dxy": 0.6157453060150146,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": true,
+      "familiarity": "Very familiar.",
+      "generation_rank": 4,
+      "id": "c13-03-y-04",
+      "name": "airport",
+      "pair_id": "c13-03-04",
+      "pos": "noun",
+      "rank": 2,
+      "token_diff": 0,
+      "x_id": "c13-03",
+      "x_tokens": 1,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.23425469398498533,
+      "y_tokens": 1
+    },
+    {
+      "aliases": [
+        "railroad station",
+        "railway station"
+      ],
+      "ambiguity": "Low; a familiar transportation facility.",
+      "audit": {
+        "id": "c13-03-y-05",
+        "missing_aliases": [
+          "railway station",
+          "railroad station"
+        ],
+        "reason": "Familiar, clear noun; the definition accurately describes a train station. It is not synonymous with, an alias of, or a direct hypernym or hyponym of hospital.",
+        "verdict": "pass"
+      },
+      "category": "建築物",
+      "clarity": "Clear and straightforward.",
+      "concreteness": "High; often a physical building.",
+      "definition": "A place where passengers board and leave trains.",
+      "dxy": 0.5714580416679382,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": true,
+      "familiarity": "Very familiar.",
+      "generation_rank": 5,
+      "id": "c13-03-y-05",
+      "name": "train station",
+      "pair_id": "c13-03-05",
+      "pos": "noun",
+      "rank": 4,
+      "token_diff": 1,
+      "x_id": "c13-03",
+      "x_tokens": 1,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.27854195833206175,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Low; commonly understood as a place for exhibits.",
+      "audit": {
+        "id": "c13-03-y-06",
+        "missing_aliases": [],
+        "reason": "Familiar, clear noun; the definition accurately describes a museum. It is not synonymous with, an alias of, or a direct hypernym or hyponym of hospital.",
+        "verdict": "pass"
+      },
+      "category": "建築物",
+      "clarity": "Clear and straightforward.",
+      "concreteness": "High; often a physical building.",
+      "definition": "A building where objects of historical, scientific, or artistic interest are displayed.",
+      "dxy": 0.502257227897644,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Very familiar.",
+      "generation_rank": 6,
+      "id": "c13-03-y-06",
+      "name": "museum",
+      "pair_id": "c13-03-06",
+      "pos": "noun",
+      "rank": 9,
+      "token_diff": 1,
+      "x_id": "c13-03",
+      "x_tokens": 1,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.34774277210235593,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Low; a familiar place of confinement.",
+      "audit": {
+        "id": "c13-03-y-07",
+        "missing_aliases": [],
+        "reason": "Familiar, clear noun; the definition accurately describes a prison, though confinement can also occur before conviction. It is not synonymous with, an alias of, or a direct hypernym or hyponym of hospital.",
+        "verdict": "pass"
+      },
+      "category": "建築物",
+      "clarity": "Clear and straightforward.",
+      "concreteness": "High; typically a physical facility.",
+      "definition": "A place where people are confined as punishment for crimes.",
+      "dxy": 0.6011425852775574,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": true,
+      "familiarity": "Very familiar.",
+      "generation_rank": 7,
+      "id": "c13-03-y-07",
+      "name": "prison",
+      "pair_id": "c13-03-07",
+      "pos": "noun",
+      "rank": 3,
+      "token_diff": 1,
+      "x_id": "c13-03",
+      "x_tokens": 1,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.2488574147224426,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [
+        "fire hall",
+        "firehouse"
+      ],
+      "ambiguity": "Low; a familiar emergency-services building.",
+      "audit": {
+        "id": "c13-03-y-08",
+        "missing_aliases": [
+          "firehouse",
+          "fire hall"
+        ],
+        "reason": "Familiar, clear noun; the definition accurately describes a fire station. It is not synonymous with, an alias of, or a direct hypernym or hyponym of hospital.",
+        "verdict": "pass"
+      },
+      "category": "建築物",
+      "clarity": "Clear and straightforward.",
+      "concreteness": "High; a physical building.",
+      "definition": "A building where firefighters and their equipment are based.",
+      "dxy": 0.4022800922393799,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Familiar.",
+      "generation_rank": 8,
+      "id": "c13-03-y-08",
+      "name": "fire station",
+      "pair_id": "c13-03-08",
+      "pos": "noun",
+      "rank": 14,
+      "token_diff": 1,
+      "x_id": "c13-03",
+      "x_tokens": 1,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.4477199077606201,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [
+        "police station house"
+      ],
+      "ambiguity": "Low; a familiar public-services building.",
+      "audit": {
+        "id": "c13-03-y-09",
+        "missing_aliases": [
+          "police station house"
+        ],
+        "reason": "Familiar, clear noun; the definition accurately describes a police station, though “handle public matters” is somewhat broad. It is not synonymous with, an alias of, or a direct hypernym or hyponym of hospital.",
+        "verdict": "pass"
+      },
+      "category": "建築物",
+      "clarity": "Clear and straightforward.",
+      "concreteness": "High; a physical building.",
+      "definition": "A building where police officers work and handle public matters.",
+      "dxy": 0.4521677494049072,
+      "eligible": false,
+      "excluded_reasons": [
+        "token_difference"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "Very familiar.",
+      "generation_rank": 9,
+      "id": "c13-03-y-09",
+      "name": "police station",
+      "pair_id": "c13-03-09",
+      "pos": "noun",
+      "rank": null,
+      "token_diff": 2,
+      "x_id": "c13-03",
+      "x_tokens": 1,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.39783225059509275,
+      "y_tokens": 3
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Low; commonly understood as a place of Christian worship.",
+      "audit": {
+        "id": "c13-03-y-10",
+        "missing_aliases": [],
+        "reason": "Familiar, clear noun; the definition accurately describes a church building used for Christian worship. It is not synonymous with, an alias of, or a direct hypernym or hyponym of hospital.",
+        "verdict": "pass"
+      },
+      "category": "建築物",
+      "clarity": "Clear and straightforward.",
+      "concreteness": "High; a physical building.",
+      "definition": "A building where Christians gather for worship.",
+      "dxy": 0.4980437159538269,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Very familiar.",
+      "generation_rank": 10,
+      "id": "c13-03-y-10",
+      "name": "church",
+      "pair_id": "c13-03-10",
+      "pos": "noun",
+      "rank": 11,
+      "token_diff": 0,
+      "x_id": "c13-03",
+      "x_tokens": 1,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.3519562840461731,
+      "y_tokens": 1
+    },
+    {
+      "aliases": [
+        "plant"
+      ],
+      "ambiguity": "Low; a familiar place of production.",
+      "audit": {
+        "id": "c13-03-y-11",
+        "missing_aliases": [
+          "plant"
+        ],
+        "reason": "Familiar, clear noun; the definition accurately describes a factory, including a site made up of multiple buildings. It is not synonymous with, an alias of, or a direct hypernym or hyponym of hospital.",
+        "verdict": "pass"
+      },
+      "category": "建築物",
+      "clarity": "Clear and straightforward.",
+      "concreteness": "High; a physical industrial site.",
+      "definition": "A building or group of buildings where goods are made.",
+      "dxy": 0.5130318403244019,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Very familiar.",
+      "generation_rank": 11,
+      "id": "c13-03-y-11",
+      "name": "factory",
+      "pair_id": "c13-03-11",
+      "pos": "noun",
+      "rank": 8,
+      "token_diff": 0,
+      "x_id": "c13-03",
+      "x_tokens": 1,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.3369681596755981,
+      "y_tokens": 1
+    },
+    {
+      "aliases": [
+        "office block"
+      ],
+      "ambiguity": "Low; a familiar workplace building.",
+      "audit": {
+        "id": "c13-03-y-12",
+        "missing_aliases": [
+          "office block"
+        ],
+        "reason": "Familiar, clear noun; the definition accurately describes an office building. It is not synonymous with, an alias of, or a direct hypernym or hyponym of hospital.",
+        "verdict": "pass"
+      },
+      "category": "建築物",
+      "clarity": "Clear and straightforward.",
+      "concreteness": "High; a physical building.",
+      "definition": "A building where people work at desks for businesses or organizations.",
+      "dxy": 0.39417266845703125,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Familiar.",
+      "generation_rank": 12,
+      "id": "c13-03-y-12",
+      "name": "office building",
+      "pair_id": "c13-03-12",
+      "pos": "noun",
+      "rank": 15,
+      "token_diff": 1,
+      "x_id": "c13-03",
+      "x_tokens": 1,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.45582733154296873,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [
+        "mall",
+        "shopping center",
+        "shopping centre"
+      ],
+      "ambiguity": "Low; a familiar retail complex.",
+      "audit": {
+        "id": "c13-03-y-13",
+        "missing_aliases": [
+          "shopping center",
+          "shopping centre",
+          "mall"
+        ],
+        "reason": "Familiar, clear noun; the definition accurately describes a shopping mall. It is not synonymous with, an alias of, or a direct hypernym or hyponym of hospital.",
+        "verdict": "pass"
+      },
+      "category": "建築物",
+      "clarity": "Clear and straightforward.",
+      "concreteness": "High; a physical building.",
+      "definition": "A large building containing many shops and other businesses.",
+      "dxy": 0.49951279163360596,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Very familiar.",
+      "generation_rank": 13,
+      "id": "c13-03-y-13",
+      "name": "shopping mall",
+      "pair_id": "c13-03-13",
+      "pos": "noun",
+      "rank": 10,
+      "token_diff": 1,
+      "x_id": "c13-03",
+      "x_tokens": 1,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.350487208366394,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [
+        "eatery"
+      ],
+      "ambiguity": "Low; a familiar place to eat.",
+      "audit": {
+        "id": "c13-03-y-14",
+        "missing_aliases": [
+          "eatery"
+        ],
+        "reason": "Familiar, clear noun; the definition accurately describes a restaurant, though it focuses on meals prepared and served on site. It is not synonymous with, an alias of, or a direct hypernym or hyponym of hospital.",
+        "verdict": "pass"
+      },
+      "category": "建築物",
+      "clarity": "Clear and straightforward.",
+      "concreteness": "High; often a physical establishment.",
+      "definition": "A place where people pay to have meals prepared and served.",
+      "dxy": 0.5441740155220032,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Very familiar.",
+      "generation_rank": 14,
+      "id": "c13-03-y-14",
+      "name": "restaurant",
+      "pair_id": "c13-03-14",
+      "pos": "noun",
+      "rank": 6,
+      "token_diff": 0,
+      "x_id": "c13-03",
+      "x_tokens": 1,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.3058259844779968,
+      "y_tokens": 1
+    },
+    {
+      "aliases": [
+        "chemist's",
+        "drugstore"
+      ],
+      "ambiguity": "Low; commonly understood as a place to obtain medicines.",
+      "audit": {
+        "id": "c13-03-y-15",
+        "missing_aliases": [
+          "drugstore",
+          "chemist's"
+        ],
+        "reason": "Familiar, clear noun; the definition accurately describes a pharmacy as a retail shop. It is not synonymous with, an alias of, or a direct hypernym or hyponym of hospital.",
+        "verdict": "pass"
+      },
+      "category": "建築物",
+      "clarity": "Clear and straightforward.",
+      "concreteness": "High; often a physical shop.",
+      "definition": "A shop where medicines and health-related products are sold.",
+      "dxy": 0.37833845615386963,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Very familiar.",
+      "generation_rank": 15,
+      "id": "c13-03-y-15",
+      "name": "pharmacy",
+      "pair_id": "c13-03-15",
+      "pos": "noun",
+      "rank": 16,
+      "token_diff": 1,
+      "x_id": "c13-03",
+      "x_tokens": 1,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.47166154384613035,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Low; a familiar emergency vehicle.",
+      "audit": {
+        "id": "c13-03-y-16",
+        "missing_aliases": [],
+        "reason": "Familiar, clear noun; the definition accurately describes an ambulance. It is not synonymous with, an alias of, or a direct hypernym or hyponym of hospital.",
+        "verdict": "pass"
+      },
+      "category": "建築物",
+      "clarity": "Clear and straightforward.",
+      "concreteness": "High; a physical vehicle.",
+      "definition": "A vehicle equipped to transport sick or injured people for medical care.",
+      "dxy": 0.3254817724227905,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Very familiar.",
+      "generation_rank": 16,
+      "id": "c13-03-y-16",
+      "name": "ambulance",
+      "pair_id": "c13-03-16",
+      "pos": "noun",
+      "rank": 17,
+      "token_diff": 1,
+      "x_id": "c13-03",
+      "x_tokens": 1,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.5245182275772095,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [
+        "physician"
+      ],
+      "ambiguity": "Low; commonly understood as a medical professional.",
+      "audit": {
+        "id": "c13-03-y-17",
+        "missing_aliases": [
+          "physician"
+        ],
+        "reason": "Familiar, clear noun; the definition accurately describes a medical doctor. It is not synonymous with, an alias of, or a direct hypernym or hyponym of hospital.",
+        "verdict": "pass"
+      },
+      "category": "建築物",
+      "clarity": "Clear and straightforward.",
+      "concreteness": "High; a person.",
+      "definition": "A person trained and licensed to diagnose and treat illness.",
+      "dxy": 0.5283474326133728,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Very familiar.",
+      "generation_rank": 17,
+      "id": "c13-03-y-17",
+      "name": "doctor",
+      "pair_id": "c13-03-17",
+      "pos": "noun",
+      "rank": 7,
+      "token_diff": 0,
+      "x_id": "c13-03",
+      "x_tokens": 1,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.3216525673866272,
+      "y_tokens": 1
+    },
+    {
+      "aliases": [
+        "care home",
+        "rest home"
+      ],
+      "ambiguity": "Low; a familiar residential care setting.",
+      "audit": {
+        "id": "c13-03-y-18",
+        "missing_aliases": [
+          "care home",
+          "rest home"
+        ],
+        "reason": "Familiar, clear noun; the definition accurately describes a nursing home, though care and terminology vary by region. It is not synonymous with, an alias of, or a direct hypernym or hyponym of hospital.",
+        "verdict": "pass"
+      },
+      "category": "建築物",
+      "clarity": "Clear and straightforward.",
+      "concreteness": "High; typically a physical facility.",
+      "definition": "A residential facility where older or ill people receive ongoing personal care.",
+      "dxy": 0.37538349628448486,
+      "eligible": false,
+      "excluded_reasons": [
+        "token_difference"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "Familiar.",
+      "generation_rank": 18,
+      "id": "c13-03-y-18",
+      "name": "nursing home",
+      "pair_id": "c13-03-18",
+      "pos": "noun",
+      "rank": null,
+      "token_diff": 3,
+      "x_id": "c13-03",
+      "x_tokens": 1,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.4746165037155151,
+      "y_tokens": 4
+    },
+    {
+      "aliases": [
+        "lab"
+      ],
+      "ambiguity": "Low; commonly understood as a place for scientific work.",
+      "audit": {
+        "id": "c13-03-y-19",
+        "missing_aliases": [
+          "lab"
+        ],
+        "reason": "Familiar, clear noun; the definition accurately describes a laboratory. It is not synonymous with, an alias of, or a direct hypernym or hyponym of hospital.",
+        "verdict": "pass"
+      },
+      "category": "建築物",
+      "clarity": "Clear and straightforward.",
+      "concreteness": "High; a physical room or building.",
+      "definition": "A room or building equipped for scientific research and experiments.",
+      "dxy": 0.48568159341812134,
+      "eligible": false,
+      "excluded_reasons": [
+        "token_difference"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "Familiar.",
+      "generation_rank": 19,
+      "id": "c13-03-y-19",
+      "name": "laboratory",
+      "pair_id": "c13-03-19",
+      "pos": "noun",
+      "rank": null,
+      "token_diff": 2,
+      "x_id": "c13-03",
+      "x_tokens": 1,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.36431840658187864,
+      "y_tokens": 3
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Low; a familiar sports venue.",
+      "audit": {
+        "id": "c13-03-y-20",
+        "missing_aliases": [],
+        "reason": "Familiar, clear noun; the definition accurately describes a stadium. It is not synonymous with, an alias of, or a direct hypernym or hyponym of hospital.",
+        "verdict": "pass"
+      },
+      "category": "建築物",
+      "clarity": "Clear and straightforward.",
+      "concreteness": "High; a physical structure.",
+      "definition": "A large structure with seating for spectators at sporting events.",
+      "dxy": 0.5666583776473999,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": true,
+      "familiarity": "Very familiar.",
+      "generation_rank": 20,
+      "id": "c13-03-y-20",
+      "name": "stadium",
+      "pair_id": "c13-03-20",
+      "pos": "noun",
+      "rank": 5,
+      "token_diff": 1,
+      "x_id": "c13-03",
+      "x_tokens": 1,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.2833416223526001,
+      "y_tokens": 2
+    }
+  ]
+}

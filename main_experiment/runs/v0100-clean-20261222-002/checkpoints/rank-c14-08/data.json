@@ -1,0 +1,721 @@
+{
+  "models": {
+    "api": {
+      "model": "gpt-6-luna",
+      "reasoning_effort": "medium",
+      "temperature": null
+    },
+    "embedding": {
+      "id": "sentence-transformers/all-mpnet-base-v2",
+      "revision": "e8c3b32edf5434bc2275fc9bab85f82640a19130"
+    },
+    "models": {
+      "0.5B": {
+        "hidden_size": 896,
+        "id": "Qwen/Qwen2.5-0.5B-Instruct",
+        "layers": 24,
+        "revision": "7ae557604adf67be50417f59c2c2f167def9a775"
+      },
+      "1.5B": {
+        "id": "Qwen/Qwen2.5-1.5B-Instruct",
+        "revision": null
+      },
+      "3B": {
+        "id": "Qwen/Qwen2.5-3B-Instruct",
+        "revision": null
+      },
+      "7B": {
+        "id": "Qwen/Qwen2.5-7B-Instruct",
+        "revision": null
+      }
+    },
+    "primary": "0.5B"
+  },
+  "x": {
+    "aliases": [
+      "pair of pliers"
+    ],
+    "ambiguity": "Low: usually refers to a gripping hand tool.",
+    "audit": {
+      "id": "c14-08",
+      "missing_aliases": [
+        "pair of pliers"
+      ],
+      "reason": "Pliers is correctly treated as a plural noun, and the definition accurately describes its common gripping and bending uses.",
+      "verdict": "pass"
+    },
+    "category": "工具",
+    "clarity": "Clear: its basic use is easy to picture.",
+    "concreteness": "High: a physical object.",
+    "definition": "Pliers are a hand tool used for gripping and bending objects.",
+    "excluded_reasons": [],
+    "familiarity": "High: commonly known as a repair tool.",
+    "generation_rank": 8,
+    "id": "c14-08",
+    "name": "pliers",
+    "pos": "plural noun"
+  },
+  "y_candidates": [
+    {
+      "aliases": [
+        "spanners"
+      ],
+      "ambiguity": "Low: usually refers to tools for turning fasteners.",
+      "audit": {
+        "id": "c14-08-y-01",
+        "missing_aliases": [],
+        "reason": "Wrenches are familiar tools, and the definition is clear and accurate. The plural-noun part of speech matches pliers; neither term is a synonym, alias, nor direct hypernym or hyponym of the other.",
+        "verdict": "pass"
+      },
+      "category": "工具",
+      "clarity": "Clear: its purpose is easy to picture.",
+      "concreteness": "High: a physical tool.",
+      "definition": "Wrenches are hand tools used for turning nuts and bolts.",
+      "dxy": 0.4528058171272278,
+      "eligible": false,
+      "excluded_reasons": [
+        "token_difference"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "High: commonly used in repairs.",
+      "generation_rank": 1,
+      "id": "c14-08-y-01",
+      "name": "wrenches",
+      "pair_id": "c14-08-01",
+      "pos": "plural noun",
+      "rank": null,
+      "token_diff": 2,
+      "x_id": "c14-08",
+      "x_tokens": 1,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.3971941828727722,
+      "y_tokens": 3
+    },
+    {
+      "aliases": [
+        "screw drivers"
+      ],
+      "ambiguity": "Low: usually refers to tools for driving screws.",
+      "audit": {
+        "id": "c14-08-y-02",
+        "missing_aliases": [
+          "screw drivers"
+        ],
+        "reason": "Screwdrivers are familiar tools, and the definition is clear and accurate. The plural-noun part of speech matches pliers; neither term is a synonym, alias, nor direct hypernym or hyponym of the other.",
+        "verdict": "pass"
+      },
+      "category": "工具",
+      "clarity": "Clear: its basic use is easy to picture.",
+      "concreteness": "High: a physical tool.",
+      "definition": "Screwdrivers are hand tools used for turning screws.",
+      "dxy": 0.4086397886276245,
+      "eligible": false,
+      "excluded_reasons": [
+        "token_difference"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "High: commonly found in toolkits.",
+      "generation_rank": 2,
+      "id": "c14-08-y-02",
+      "name": "screwdrivers",
+      "pair_id": "c14-08-02",
+      "pos": "plural noun",
+      "rank": null,
+      "token_diff": 2,
+      "x_id": "c14-08",
+      "x_tokens": 1,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.44136021137237547,
+      "y_tokens": 3
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Low: usually refers to striking tools.",
+      "audit": {
+        "id": "c14-08-y-03",
+        "missing_aliases": [],
+        "reason": "Hammers are familiar tools, and the definition is clear and accurate. The plural-noun part of speech matches pliers; neither term is a synonym, alias, nor direct hypernym or hyponym of the other.",
+        "verdict": "pass"
+      },
+      "category": "工具",
+      "clarity": "Clear: its shape and purpose are familiar.",
+      "concreteness": "High: a physical object.",
+      "definition": "Hammers are tools with a heavy head used for striking objects.",
+      "dxy": 0.6142775416374207,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": true,
+      "familiarity": "High: commonly used for household repairs.",
+      "generation_rank": 3,
+      "id": "c14-08-y-03",
+      "name": "hammers",
+      "pair_id": "c14-08-03",
+      "pos": "plural noun",
+      "rank": 4,
+      "token_diff": 1,
+      "x_id": "c14-08",
+      "x_tokens": 1,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.23572245836257932,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Low: usually refers to a two-bladed cutting tool.",
+      "audit": {
+        "id": "c14-08-y-04",
+        "missing_aliases": [],
+        "reason": "Scissors are familiar, and the definition clearly and accurately describes their basic construction and use. The plural-noun part of speech matches pliers; neither term is a synonym, alias, nor direct hypernym or hyponym of the other.",
+        "verdict": "pass"
+      },
+      "category": "工具",
+      "clarity": "Clear: its shape and use are easy to picture.",
+      "concreteness": "High: a physical object.",
+      "definition": "Scissors are a cutting tool made of two pivoted blades.",
+      "dxy": 0.6114354133605957,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": true,
+      "familiarity": "High: commonly used at home and school.",
+      "generation_rank": 4,
+      "id": "c14-08-y-04",
+      "name": "scissors",
+      "pair_id": "c14-08-04",
+      "pos": "plural noun",
+      "rank": 5,
+      "token_diff": 1,
+      "x_id": "c14-08",
+      "x_tokens": 1,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.23856458663940427,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Low: usually refers to devices that secure objects.",
+      "audit": {
+        "id": "c14-08-y-05",
+        "missing_aliases": [],
+        "reason": "Clamps are familiar devices, and the definition is clear and accurate. The plural-noun part of speech matches pliers; neither term is a synonym, alias, nor direct hypernym or hyponym of the other.",
+        "verdict": "pass"
+      },
+      "category": "工具",
+      "clarity": "Clear: their holding function is easy to understand.",
+      "concreteness": "High: a physical object.",
+      "definition": "Clamps are devices used to hold objects firmly in place.",
+      "dxy": 0.500637412071228,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Medium: familiar from workshops and repairs.",
+      "generation_rank": 5,
+      "id": "c14-08-y-05",
+      "name": "clamps",
+      "pair_id": "c14-08-05",
+      "pos": "plural noun",
+      "rank": 11,
+      "token_diff": 1,
+      "x_id": "c14-08",
+      "x_tokens": 1,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.34936258792877195,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [
+        "vices"
+      ],
+      "ambiguity": "Medium: the word has a less common spelling variant.",
+      "audit": {
+        "id": "c14-08-y-06",
+        "missing_aliases": [],
+        "reason": "Vises are recognizable workshop devices, and the definition is clear and accurate. The spelling variant is noted. The plural-noun part of speech matches pliers; neither term is a synonym, alias, nor direct hypernym or hyponym of the other.",
+        "verdict": "pass"
+      },
+      "category": "工具",
+      "clarity": "Clear: their purpose is easy to picture.",
+      "concreteness": "High: a physical workshop device.",
+      "definition": "Vises are devices with jaws that hold an object firmly for work.",
+      "dxy": 0.5075134038925171,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Medium: familiar to people who do workshop projects.",
+      "generation_rank": 6,
+      "id": "c14-08-y-06",
+      "name": "vises",
+      "pair_id": "c14-08-06",
+      "pos": "plural noun",
+      "rank": 9,
+      "token_diff": 1,
+      "x_id": "c14-08",
+      "x_tokens": 1,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.3424865961074829,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [
+        "measuring tapes"
+      ],
+      "ambiguity": "Low: usually refers to flexible measuring tools.",
+      "audit": {
+        "id": "c14-08-y-07",
+        "missing_aliases": [],
+        "reason": "Tape measures are familiar tools, and the definition is clear and accurate. The plural-noun part of speech matches pliers; neither term is a synonym, alias, nor direct hypernym or hyponym of the other.",
+        "verdict": "pass"
+      },
+      "category": "工具",
+      "clarity": "Clear: its form and use are easy to picture.",
+      "concreteness": "High: a physical object.",
+      "definition": "Tape measures are flexible strips marked with units for measuring length.",
+      "dxy": 0.6607111692428589,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": true,
+      "familiarity": "High: commonly used for measuring rooms and objects.",
+      "generation_rank": 7,
+      "id": "c14-08-y-07",
+      "name": "tape measures",
+      "pair_id": "c14-08-07",
+      "pos": "plural noun",
+      "rank": 3,
+      "token_diff": 1,
+      "x_id": "c14-08",
+      "x_tokens": 1,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.1892888307571411,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [
+        "hand saws"
+      ],
+      "ambiguity": "Low: usually refers to manually operated saws.",
+      "audit": {
+        "id": "c14-08-y-08",
+        "missing_aliases": [],
+        "reason": "Handsaws are familiar tools, and the definition clearly describes their common use. The plural-noun part of speech matches pliers; neither term is a synonym, alias, nor direct hypernym or hyponym of the other.",
+        "verdict": "pass"
+      },
+      "category": "工具",
+      "clarity": "Clear: its basic function is easy to understand.",
+      "concreteness": "High: a physical tool.",
+      "definition": "Handsaws are tools with toothed blades used for cutting wood.",
+      "dxy": 0.5069286227226257,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "High: commonly recognized as woodworking tools.",
+      "generation_rank": 8,
+      "id": "c14-08-y-08",
+      "name": "handsaws",
+      "pair_id": "c14-08-08",
+      "pos": "plural noun",
+      "rank": 10,
+      "token_diff": 1,
+      "x_id": "c14-08",
+      "x_tokens": 1,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.34307137727737425,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Medium: the word can also refer to practice exercises.",
+      "audit": {
+        "id": "c14-08-y-09",
+        "missing_aliases": [],
+        "reason": "Drills are familiar tools, and the definition is clear and accurate for the tool sense; the other common sense is acknowledged. The plural-noun part of speech matches pliers; neither term is a synonym, alias, nor direct hypernym or hyponym of the other.",
+        "verdict": "pass"
+      },
+      "category": "工具",
+      "clarity": "Clear: its tool meaning is easy to picture.",
+      "concreteness": "High: a physical tool.",
+      "definition": "Drills are tools that make holes by rotating a cutting bit.",
+      "dxy": 0.6108308434486389,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "High: commonly used in construction and repairs.",
+      "generation_rank": 9,
+      "id": "c14-08-y-09",
+      "name": "drills",
+      "pair_id": "c14-08-09",
+      "pos": "plural noun",
+      "rank": 6,
+      "token_diff": 1,
+      "x_id": "c14-08",
+      "x_tokens": 1,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.23916915655136106,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Low: usually refers to edged shaping tools.",
+      "audit": {
+        "id": "c14-08-y-10",
+        "missing_aliases": [],
+        "reason": "Chisels are recognizable tools, and the definition is clear and accurate. The plural-noun part of speech matches pliers; neither term is a synonym, alias, nor direct hypernym or hyponym of the other.",
+        "verdict": "pass"
+      },
+      "category": "工具",
+      "clarity": "Clear: its shape and purpose are understandable.",
+      "concreteness": "High: a physical tool.",
+      "definition": "Chisels are tools with sharpened edges used for cutting or shaping hard materials.",
+      "dxy": 0.5591323375701904,
+      "eligible": false,
+      "excluded_reasons": [
+        "token_difference"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "Medium: familiar from woodworking and masonry.",
+      "generation_rank": 10,
+      "id": "c14-08-y-10",
+      "name": "chisels",
+      "pair_id": "c14-08-10",
+      "pos": "plural noun",
+      "rank": null,
+      "token_diff": 2,
+      "x_id": "c14-08",
+      "x_tokens": 1,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.29086766242980955,
+      "y_tokens": 3
+    },
+    {
+      "aliases": [
+        "paint brushes"
+      ],
+      "ambiguity": "Low: usually refers to brushes for painting.",
+      "audit": {
+        "id": "c14-08-y-11",
+        "missing_aliases": [],
+        "reason": "Paintbrushes are familiar, and the definition is clear and accurate. The plural-noun part of speech matches pliers; neither term is a synonym, alias, nor direct hypernym or hyponym of the other.",
+        "verdict": "pass"
+      },
+      "category": "工具",
+      "clarity": "Clear: its use is easy to picture.",
+      "concreteness": "High: a physical object.",
+      "definition": "Paintbrushes are brushes used to apply paint to a surface.",
+      "dxy": 0.7277451157569885,
+      "eligible": false,
+      "excluded_reasons": [
+        "token_difference"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "High: commonly used in art and home decorating.",
+      "generation_rank": 11,
+      "id": "c14-08-y-11",
+      "name": "paintbrushes",
+      "pair_id": "c14-08-11",
+      "pos": "plural noun",
+      "rank": null,
+      "token_diff": 2,
+      "x_id": "c14-08",
+      "x_tokens": 1,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.12225488424301145,
+      "y_tokens": 3
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Low: usually refers to climbing structures.",
+      "audit": {
+        "id": "c14-08-y-12",
+        "missing_aliases": [],
+        "reason": "Ladders are familiar, and the definition clearly and accurately describes their form and use. The plural-noun part of speech matches pliers; neither term is a synonym, alias, nor direct hypernym or hyponym of the other.",
+        "verdict": "pass"
+      },
+      "category": "工具",
+      "clarity": "Clear: its form and purpose are familiar.",
+      "concreteness": "High: a physical object.",
+      "definition": "Ladders are structures with rungs used for climbing to a higher place.",
+      "dxy": 0.8743278384208679,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": true,
+      "familiarity": "High: commonly used for reaching elevated places.",
+      "generation_rank": 12,
+      "id": "c14-08-y-12",
+      "name": "ladders",
+      "pair_id": "c14-08-12",
+      "pos": "plural noun",
+      "rank": 1,
+      "token_diff": 1,
+      "x_id": "c14-08",
+      "x_tokens": 1,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.024327838420867942,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [
+        "bikes"
+      ],
+      "ambiguity": "Low: usually refers to pedal-powered vehicles.",
+      "audit": {
+        "id": "c14-08-y-13",
+        "missing_aliases": [],
+        "reason": "Bicycles are very familiar, and the definition is clear and accurate. The plural-noun part of speech matches pliers; neither term is a synonym, alias, nor direct hypernym or hyponym of the other.",
+        "verdict": "pass"
+      },
+      "category": "工具",
+      "clarity": "Clear: its basic form is easy to picture.",
+      "concreteness": "High: a physical object.",
+      "definition": "Bicycles are two-wheeled vehicles propelled by pedals.",
+      "dxy": 0.937095046043396,
+      "eligible": false,
+      "excluded_reasons": [
+        "token_difference"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "High: widely used for transport and recreation.",
+      "generation_rank": 13,
+      "id": "c14-08-y-13",
+      "name": "bicycles",
+      "pair_id": "c14-08-13",
+      "pos": "plural noun",
+      "rank": null,
+      "token_diff": 2,
+      "x_id": "c14-08",
+      "x_tokens": 1,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.08709504604339602,
+      "y_tokens": 3
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Medium: the word can also refer to keyboard buttons or musical pitches.",
+      "audit": {
+        "id": "c14-08-y-14",
+        "missing_aliases": [],
+        "reason": "Keys are familiar, and the definition is clear and accurate for the lock-operating sense; other common senses are acknowledged. The plural-noun part of speech matches pliers; neither term is a synonym, alias, nor direct hypernym or hyponym of the other.",
+        "verdict": "pass"
+      },
+      "category": "工具",
+      "clarity": "Clear: the lock-operating meaning is familiar.",
+      "concreteness": "High: a physical object.",
+      "definition": "Keys are small shaped objects used to operate locks.",
+      "dxy": 0.6042046546936035,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "High: commonly used to secure doors and containers.",
+      "generation_rank": 14,
+      "id": "c14-08-y-14",
+      "name": "keys",
+      "pair_id": "c14-08-14",
+      "pos": "plural noun",
+      "rank": 7,
+      "token_diff": 0,
+      "x_id": "c14-08",
+      "x_tokens": 1,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.24579534530639646,
+      "y_tokens": 1
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Low: usually refers to devices for removing bottle caps.",
+      "audit": {
+        "id": "c14-08-y-15",
+        "missing_aliases": [],
+        "reason": "Bottle openers are familiar, and the definition is clear and accurate. The plural-noun part of speech matches pliers; neither term is a synonym, alias, nor direct hypernym or hyponym of the other.",
+        "verdict": "pass"
+      },
+      "category": "工具",
+      "clarity": "Clear: its purpose is easy to picture.",
+      "concreteness": "High: a physical object.",
+      "definition": "Bottle openers are tools designed to remove caps from bottles.",
+      "dxy": 0.5663909912109375,
+      "eligible": false,
+      "excluded_reasons": [
+        "token_difference"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "High: commonly found in kitchens and bars.",
+      "generation_rank": 15,
+      "id": "c14-08-y-15",
+      "name": "bottle openers",
+      "pair_id": "c14-08-15",
+      "pos": "plural noun",
+      "rank": null,
+      "token_diff": 3,
+      "x_id": "c14-08",
+      "x_tokens": 1,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.2836090087890625,
+      "y_tokens": 4
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Medium: the word can also refer to medical or plant structures.",
+      "audit": {
+        "id": "c14-08-y-16",
+        "missing_aliases": [],
+        "reason": "Needles are familiar, and the definition is clear and accurate for the sewing sense; other common senses are acknowledged. The plural-noun part of speech matches pliers; neither term is a synonym, alias, nor direct hypernym or hyponym of the other.",
+        "verdict": "pass"
+      },
+      "category": "工具",
+      "clarity": "Clear: its sewing use is easy to understand.",
+      "concreteness": "High: a physical object.",
+      "definition": "Needles are slender pointed tools used for sewing or stitching.",
+      "dxy": 0.586744487285614,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "High: commonly associated with sewing.",
+      "generation_rank": 16,
+      "id": "c14-08-y-16",
+      "name": "needles",
+      "pair_id": "c14-08-16",
+      "pos": "plural noun",
+      "rank": 8,
+      "token_diff": 1,
+      "x_id": "c14-08",
+      "x_tokens": 1,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.26325551271438596,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Low: usually refers to paper-fastening devices.",
+      "audit": {
+        "id": "c14-08-y-17",
+        "missing_aliases": [],
+        "reason": "Staplers are familiar office devices, and the definition is clear and accurate. The plural-noun part of speech matches pliers; neither term is a synonym, alias, nor direct hypernym or hyponym of the other.",
+        "verdict": "pass"
+      },
+      "category": "工具",
+      "clarity": "Clear: its function is easy to picture.",
+      "concreteness": "High: a physical object.",
+      "definition": "Staplers are devices that fasten sheets of paper with metal staples.",
+      "dxy": 0.604129433631897,
+      "eligible": false,
+      "excluded_reasons": [
+        "token_difference"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "High: common office equipment.",
+      "generation_rank": 17,
+      "id": "c14-08-y-17",
+      "name": "staplers",
+      "pair_id": "c14-08-17",
+      "pos": "plural noun",
+      "rank": null,
+      "token_diff": 2,
+      "x_id": "c14-08",
+      "x_tokens": 1,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.245870566368103,
+      "y_tokens": 3
+    },
+    {
+      "aliases": [
+        "torches"
+      ],
+      "ambiguity": "Medium: the alternative name varies by region.",
+      "audit": {
+        "id": "c14-08-y-18",
+        "missing_aliases": [],
+        "reason": "Flashlights are familiar, and the definition is clear and accurate; the regional alternate name is noted. The plural-noun part of speech matches pliers; neither term is a synonym, alias, nor direct hypernym or hyponym of the other.",
+        "verdict": "pass"
+      },
+      "category": "工具",
+      "clarity": "Clear: its purpose is easy to picture.",
+      "concreteness": "High: a physical object.",
+      "definition": "Flashlights are portable devices that produce a beam of light.",
+      "dxy": 0.7599116563796997,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": true,
+      "familiarity": "High: commonly used for portable lighting.",
+      "generation_rank": 18,
+      "id": "c14-08-y-18",
+      "name": "flashlights",
+      "pair_id": "c14-08-18",
+      "pos": "plural noun",
+      "rank": 2,
+      "token_diff": 1,
+      "x_id": "c14-08",
+      "x_tokens": 1,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.09008834362030027,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [
+        "mugs"
+      ],
+      "ambiguity": "Low: usually refers to handled drinking cups.",
+      "audit": {
+        "id": "c14-08-y-19",
+        "missing_aliases": [],
+        "reason": "Coffee mugs are familiar, and the definition is clear and accurate. The plural-noun part of speech matches pliers; neither term is a synonym, alias, nor direct hypernym or hyponym of the other.",
+        "verdict": "pass"
+      },
+      "category": "工具",
+      "clarity": "Clear: its shape and use are familiar.",
+      "concreteness": "High: a physical object.",
+      "definition": "Coffee mugs are sturdy cups used for drinking hot beverages.",
+      "dxy": 0.868255615234375,
+      "eligible": false,
+      "excluded_reasons": [
+        "token_difference"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "High: commonly used in homes and offices.",
+      "generation_rank": 19,
+      "id": "c14-08-y-19",
+      "name": "coffee mugs",
+      "pair_id": "c14-08-19",
+      "pos": "plural noun",
+      "rank": null,
+      "token_diff": 2,
+      "x_id": "c14-08",
+      "x_tokens": 1,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.018255615234375022,
+      "y_tokens": 3
+    },
+    {
+      "aliases": [
+        "oaks"
+      ],
+      "ambiguity": "Low: usually refers to trees of the oak group.",
+      "audit": {
+        "id": "c14-08-y-20",
+        "missing_aliases": [],
+        "reason": "Oak trees are familiar and the definition is clear, but it is inaccurate to state generally that they have lobed leaves: some oak species have unlobed leaves. The plural-noun part of speech matches pliers; neither term is a synonym, alias, nor direct hypernym or hyponym of the other.",
+        "verdict": "fail"
+      },
+      "category": "工具",
+      "clarity": "Clear: their appearance is easy to imagine.",
+      "concreteness": "High: a physical living thing.",
+      "definition": "Oak trees are large trees that produce acorns and have lobed leaves.",
+      "dxy": 0.936495304107666,
+      "eligible": false,
+      "excluded_reasons": [
+        "concept_audit_fail",
+        "token_difference"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "High: widely known trees.",
+      "generation_rank": 20,
+      "id": "c14-08-y-20",
+      "name": "oak trees",
+      "pair_id": "c14-08-20",
+      "pos": "plural noun",
+      "rank": null,
+      "token_diff": 2,
+      "x_id": "c14-08",
+      "x_tokens": 1,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.08649530410766604,
+      "y_tokens": 3
+    }
+  ]
+}

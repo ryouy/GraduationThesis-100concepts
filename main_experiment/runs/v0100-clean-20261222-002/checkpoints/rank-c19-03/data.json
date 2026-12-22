@@ -1,0 +1,794 @@
+{
+  "models": {
+    "api": {
+      "model": "gpt-6-luna",
+      "reasoning_effort": "medium",
+      "temperature": null
+    },
+    "embedding": {
+      "id": "sentence-transformers/all-mpnet-base-v2",
+      "revision": "e8c3b32edf5434bc2275fc9bab85f82640a19130"
+    },
+    "models": {
+      "0.5B": {
+        "hidden_size": 896,
+        "id": "Qwen/Qwen2.5-0.5B-Instruct",
+        "layers": 24,
+        "revision": "7ae557604adf67be50417f59c2c2f167def9a775"
+      },
+      "1.5B": {
+        "id": "Qwen/Qwen2.5-1.5B-Instruct",
+        "revision": null
+      },
+      "3B": {
+        "id": "Qwen/Qwen2.5-3B-Instruct",
+        "revision": null
+      },
+      "7B": {
+        "id": "Qwen/Qwen2.5-7B-Instruct",
+        "revision": null
+      }
+    },
+    "primary": "0.5B"
+  },
+  "x": {
+    "aliases": [
+      "cop",
+      "law enforcement officer",
+      "policeman",
+      "policewoman"
+    ],
+    "ambiguity": "The exact duties vary by place.",
+    "audit": {
+      "id": "c19-03",
+      "missing_aliases": [
+        "law enforcement officer"
+      ],
+      "reason": "A familiar noun with a clear, broadly accurate definition; duties vary by jurisdiction, as noted.",
+      "verdict": "pass"
+    },
+    "category": "職業",
+    "clarity": "A recognizable occupation.",
+    "concreteness": "A clearly identifiable person.",
+    "definition": "A person whose job is to enforce the law and protect the public.",
+    "excluded_reasons": [],
+    "familiarity": "Very familiar in everyday English.",
+    "generation_rank": 3,
+    "id": "c19-03",
+    "name": "police officer",
+    "pos": "noun"
+  },
+  "y_candidates": [
+    {
+      "aliases": [
+        "fireman",
+        "firewoman"
+      ],
+      "ambiguity": "Duties can include rescue work as well as firefighting.",
+      "audit": {
+        "id": "c19-03-y-01",
+        "missing_aliases": [],
+        "reason": "A familiar noun with a clear, broadly accurate definition. The rescue-work caveat is appropriate, and it is neither synonymous with nor a direct hypernym or hyponym of police officer.",
+        "verdict": "pass"
+      },
+      "category": "職業",
+      "clarity": "A recognizable emergency-services occupation.",
+      "concreteness": "A clearly identifiable person.",
+      "definition": "A person whose job is to put out fires and help people in emergencies.",
+      "dxy": 0.3489554524421692,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Very familiar in everyday English.",
+      "generation_rank": 1,
+      "id": "c19-03-y-01",
+      "name": "firefighter",
+      "pair_id": "c19-03-01",
+      "pos": "noun",
+      "rank": 12,
+      "token_diff": 1,
+      "x_id": "c19-03",
+      "x_tokens": 3,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.5010445475578308,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [
+        "emergency medical technician",
+        "EMT",
+        "medic"
+      ],
+      "ambiguity": "Training and duties vary by location.",
+      "audit": {
+        "id": "c19-03-y-02",
+        "missing_aliases": [
+          "medic"
+        ],
+        "reason": "The definition is clear, but EMT is not consistently synonymous with paramedic; in some English-speaking systems they denote distinct levels of training or practice.",
+        "verdict": "fail"
+      },
+      "category": "職業",
+      "clarity": "A recognizable medical occupation.",
+      "concreteness": "A clearly identifiable person.",
+      "definition": "A trained medical worker who gives emergency care to sick or injured people.",
+      "dxy": 0.47811245918273926,
+      "eligible": false,
+      "excluded_reasons": [
+        "concept_audit_fail"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "Commonly known in everyday English.",
+      "generation_rank": 2,
+      "id": "c19-03-y-02",
+      "name": "paramedic",
+      "pair_id": "c19-03-02",
+      "pos": "noun",
+      "rank": null,
+      "token_diff": 1,
+      "x_id": "c19-03",
+      "x_tokens": 3,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.3718875408172607,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [
+        "justice"
+      ],
+      "ambiguity": "The role and authority vary across legal systems.",
+      "audit": {
+        "id": "c19-03-y-03",
+        "missing_aliases": [
+          "justice"
+        ],
+        "reason": "A familiar noun with a clear, broadly accurate definition. The variation in legal authority is appropriately noted, and it is not a synonym or direct hypernym or hyponym of police officer.",
+        "verdict": "pass"
+      },
+      "category": "職業",
+      "clarity": "A recognizable legal occupation.",
+      "concreteness": "A clearly identifiable person.",
+      "definition": "A public official who decides cases in a court of law.",
+      "dxy": 0.25023341178894043,
+      "eligible": false,
+      "excluded_reasons": [
+        "token_difference"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "Very familiar in everyday English.",
+      "generation_rank": 3,
+      "id": "c19-03-y-03",
+      "name": "judge",
+      "pair_id": "c19-03-03",
+      "pos": "noun",
+      "rank": null,
+      "token_diff": 2,
+      "x_id": "c19-03",
+      "x_tokens": 3,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.5997665882110595,
+      "y_tokens": 1
+    },
+    {
+      "aliases": [
+        "attorney",
+        "barrister",
+        "counsel",
+        "solicitor"
+      ],
+      "ambiguity": "The title and licensing rules vary by jurisdiction.",
+      "audit": {
+        "id": "c19-03-y-04",
+        "missing_aliases": [
+          "solicitor",
+          "barrister",
+          "counsel"
+        ],
+        "reason": "A familiar noun with a clear, broadly accurate definition. Licensing and professional titles vary by jurisdiction, and it is not a synonym or direct hypernym or hyponym of police officer.",
+        "verdict": "pass"
+      },
+      "category": "職業",
+      "clarity": "A recognizable legal occupation.",
+      "concreteness": "A clearly identifiable person.",
+      "definition": "A person trained and licensed to give legal advice or represent clients.",
+      "dxy": 0.37951433658599854,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Very familiar in everyday English.",
+      "generation_rank": 4,
+      "id": "c19-03-y-04",
+      "name": "lawyer",
+      "pair_id": "c19-03-04",
+      "pos": "noun",
+      "rank": 11,
+      "token_diff": 1,
+      "x_id": "c19-03",
+      "x_tokens": 3,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.47048566341400144,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [
+        "educator",
+        "instructor",
+        "schoolteacher"
+      ],
+      "ambiguity": "The age group and subject taught can vary.",
+      "audit": {
+        "id": "c19-03-y-05",
+        "missing_aliases": [
+          "schoolteacher"
+        ],
+        "reason": "A familiar noun with a clear, broadly accurate definition. It is the same part of speech as police officer and is not a synonym or direct hypernym or hyponym of it.",
+        "verdict": "pass"
+      },
+      "category": "職業",
+      "clarity": "A recognizable education occupation.",
+      "concreteness": "A clearly identifiable person.",
+      "definition": "A person whose job is to help students learn.",
+      "dxy": 0.5044547319412231,
+      "eligible": false,
+      "excluded_reasons": [
+        "token_difference"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "Very familiar in everyday English.",
+      "generation_rank": 5,
+      "id": "c19-03-y-05",
+      "name": "teacher",
+      "pair_id": "c19-03-05",
+      "pos": "noun",
+      "rank": null,
+      "token_diff": 2,
+      "x_id": "c19-03",
+      "x_tokens": 3,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.34554526805877683,
+      "y_tokens": 1
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Training and responsibilities vary by role and location.",
+      "audit": {
+        "id": "c19-03-y-06",
+        "missing_aliases": [],
+        "reason": "A familiar noun with a clear, broadly accurate definition. The role varies, as noted, and it is not a synonym or direct hypernym or hyponym of police officer.",
+        "verdict": "pass"
+      },
+      "category": "職業",
+      "clarity": "A recognizable health-care occupation.",
+      "concreteness": "A clearly identifiable person.",
+      "definition": "A trained health worker who cares for people who are ill or injured.",
+      "dxy": 0.46935224533081055,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Very familiar in everyday English.",
+      "generation_rank": 6,
+      "id": "c19-03-y-06",
+      "name": "nurse",
+      "pair_id": "c19-03-06",
+      "pos": "noun",
+      "rank": 7,
+      "token_diff": 1,
+      "x_id": "c19-03",
+      "x_tokens": 3,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.38064775466918943,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [
+        "service member"
+      ],
+      "ambiguity": "Military duties differ between forces and assignments.",
+      "audit": {
+        "id": "c19-03-y-07",
+        "missing_aliases": [
+          "service member"
+        ],
+        "reason": "A familiar noun with a clear definition of a military role. It is not a synonym or direct hypernym or hyponym of police officer.",
+        "verdict": "pass"
+      },
+      "category": "職業",
+      "clarity": "A recognizable military role.",
+      "concreteness": "A clearly identifiable person.",
+      "definition": "A member of an army who is trained to serve in military operations.",
+      "dxy": 0.444912314414978,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Very familiar in everyday English.",
+      "generation_rank": 7,
+      "id": "c19-03-y-07",
+      "name": "soldier",
+      "pair_id": "c19-03-07",
+      "pos": "noun",
+      "rank": 8,
+      "token_diff": 1,
+      "x_id": "c19-03",
+      "x_tokens": 3,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.40508768558502195,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [
+        "newsperson",
+        "reporter"
+      ],
+      "ambiguity": "Journalists may work in print, broadcast, or online media.",
+      "audit": {
+        "id": "c19-03-y-08",
+        "missing_aliases": [
+          "newsperson"
+        ],
+        "reason": "A familiar noun with a clear, broadly accurate definition. It is not a synonym or direct hypernym or hyponym of police officer.",
+        "verdict": "pass"
+      },
+      "category": "職業",
+      "clarity": "A recognizable media occupation.",
+      "concreteness": "A clearly identifiable person.",
+      "definition": "A person who gathers and reports news for the public.",
+      "dxy": 0.43321001529693604,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Commonly known in everyday English.",
+      "generation_rank": 8,
+      "id": "c19-03-y-08",
+      "name": "journalist",
+      "pair_id": "c19-03-08",
+      "pos": "noun",
+      "rank": 9,
+      "token_diff": 1,
+      "x_id": "c19-03",
+      "x_tokens": 3,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.41678998470306394,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [
+        "professional cook"
+      ],
+      "ambiguity": "The job can involve different levels of responsibility.",
+      "audit": {
+        "id": "c19-03-y-09",
+        "missing_aliases": [],
+        "reason": "A familiar noun with a clear definition. The definition is somewhat circular, but accurately identifies the occupation; it is not a synonym or direct hypernym or hyponym of police officer.",
+        "verdict": "pass"
+      },
+      "category": "職業",
+      "clarity": "A recognizable food-service occupation.",
+      "concreteness": "A clearly identifiable person.",
+      "definition": "A professional cook who prepares food, often in a restaurant.",
+      "dxy": 0.4847230911254883,
+      "eligible": false,
+      "excluded_reasons": [
+        "token_difference"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "Very familiar in everyday English.",
+      "generation_rank": 9,
+      "id": "c19-03-y-09",
+      "name": "chef",
+      "pair_id": "c19-03-09",
+      "pos": "noun",
+      "rank": null,
+      "token_diff": 2,
+      "x_id": "c19-03",
+      "x_tokens": 3,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.3652769088745117,
+      "y_tokens": 1
+    },
+    {
+      "aliases": [
+        "auto mechanic",
+        "motor mechanic",
+        "repair technician"
+      ],
+      "ambiguity": "Mechanics may specialize in different machines or vehicles.",
+      "audit": {
+        "id": "c19-03-y-10",
+        "missing_aliases": [
+          "auto mechanic",
+          "motor mechanic"
+        ],
+        "reason": "A familiar noun with a clear, broadly accurate definition. The specialization caveat is appropriate, and it is not a synonym or direct hypernym or hyponym of police officer.",
+        "verdict": "pass"
+      },
+      "category": "職業",
+      "clarity": "A recognizable repair occupation.",
+      "concreteness": "A clearly identifiable person.",
+      "definition": "A person whose job is to repair and maintain machines or vehicles.",
+      "dxy": 0.48347586393356323,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Very familiar in everyday English.",
+      "generation_rank": 10,
+      "id": "c19-03-y-10",
+      "name": "mechanic",
+      "pair_id": "c19-03-10",
+      "pos": "noun",
+      "rank": 6,
+      "token_diff": 0,
+      "x_id": "c19-03",
+      "x_tokens": 3,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.36652413606643675,
+      "y_tokens": 3
+    },
+    {
+      "aliases": [
+        "electrical contractor"
+      ],
+      "ambiguity": "Licensing and permitted work vary by location.",
+      "audit": {
+        "id": "c19-03-y-11",
+        "missing_aliases": [
+          "electrical contractor"
+        ],
+        "reason": "A commonly known noun with a clear, broadly accurate definition. It is not a synonym or direct hypernym or hyponym of police officer.",
+        "verdict": "pass"
+      },
+      "category": "職業",
+      "clarity": "A recognizable skilled trade.",
+      "concreteness": "A clearly identifiable person.",
+      "definition": "A skilled worker who installs and repairs electrical wiring and equipment.",
+      "dxy": 0.5298742055892944,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": true,
+      "familiarity": "Commonly known in everyday English.",
+      "generation_rank": 11,
+      "id": "c19-03-y-11",
+      "name": "electrician",
+      "pair_id": "c19-03-11",
+      "pos": "noun",
+      "rank": 4,
+      "token_diff": 1,
+      "x_id": "c19-03",
+      "x_tokens": 3,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.32012579441070554,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [
+        "aircraft pilot",
+        "aviator"
+      ],
+      "ambiguity": "The type of aircraft and work can vary.",
+      "audit": {
+        "id": "c19-03-y-12",
+        "missing_aliases": [
+          "aviator"
+        ],
+        "reason": "A familiar noun with a clear, accurate definition. It is not a synonym or direct hypernym or hyponym of police officer.",
+        "verdict": "pass"
+      },
+      "category": "職業",
+      "clarity": "A recognizable aviation occupation.",
+      "concreteness": "A clearly identifiable person.",
+      "definition": "A person trained to operate an aircraft.",
+      "dxy": 0.7442286014556885,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": true,
+      "familiarity": "Very familiar in everyday English.",
+      "generation_rank": 12,
+      "id": "c19-03-y-12",
+      "name": "pilot",
+      "pair_id": "c19-03-12",
+      "pos": "noun",
+      "rank": 1,
+      "token_diff": 1,
+      "x_id": "c19-03",
+      "x_tokens": 3,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.1057713985443115,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [
+        "agricultural worker",
+        "grower"
+      ],
+      "ambiguity": "Farms vary in size, methods, and products.",
+      "audit": {
+        "id": "c19-03-y-13",
+        "missing_aliases": [
+          "grower"
+        ],
+        "reason": "A familiar noun with a clear, broadly accurate definition. It is not a synonym or direct hypernym or hyponym of police officer.",
+        "verdict": "pass"
+      },
+      "category": "職業",
+      "clarity": "A recognizable agricultural occupation.",
+      "concreteness": "A clearly identifiable person.",
+      "definition": "A person who grows crops or raises animals for food or other products.",
+      "dxy": 0.5518749356269836,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": true,
+      "familiarity": "Very familiar in everyday English.",
+      "generation_rank": 13,
+      "id": "c19-03-y-13",
+      "name": "farmer",
+      "pair_id": "c19-03-13",
+      "pos": "noun",
+      "rank": 3,
+      "token_diff": 1,
+      "x_id": "c19-03",
+      "x_tokens": 3,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.29812506437301634,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Responsibilities vary between types of libraries.",
+      "audit": {
+        "id": "c19-03-y-14",
+        "missing_aliases": [],
+        "reason": "A commonly known noun with a clear definition, though managing a library is not a duty of every librarian. It is not a synonym or direct hypernym or hyponym of police officer.",
+        "verdict": "pass"
+      },
+      "category": "職業",
+      "clarity": "A recognizable information-services occupation.",
+      "concreteness": "A clearly identifiable person.",
+      "definition": "A person who manages a library and helps people use its resources.",
+      "dxy": 0.43314802646636963,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Commonly known in everyday English.",
+      "generation_rank": 14,
+      "id": "c19-03-y-14",
+      "name": "librarian",
+      "pair_id": "c19-03-14",
+      "pos": "noun",
+      "rank": 10,
+      "token_diff": 1,
+      "x_id": "c19-03",
+      "x_tokens": 3,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.41685197353363035,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [
+        "checkout clerk",
+        "checkout operator",
+        "till operator"
+      ],
+      "ambiguity": "The work may include other customer-service duties.",
+      "audit": {
+        "id": "c19-03-y-15",
+        "missing_aliases": [
+          "till operator",
+          "checkout operator"
+        ],
+        "reason": "A familiar noun with a clear, broadly accurate definition. It is not a synonym or direct hypernym or hyponym of police officer.",
+        "verdict": "pass"
+      },
+      "category": "職業",
+      "clarity": "A recognizable retail occupation.",
+      "concreteness": "A clearly identifiable person.",
+      "definition": "A worker who takes payments from customers in a shop or business.",
+      "dxy": 0.5051788091659546,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": true,
+      "familiarity": "Very familiar in everyday English.",
+      "generation_rank": 15,
+      "id": "c19-03-y-15",
+      "name": "cashier",
+      "pair_id": "c19-03-15",
+      "pos": "noun",
+      "rank": 5,
+      "token_diff": 1,
+      "x_id": "c19-03",
+      "x_tokens": 3,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.3448211908340454,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [],
+      "ambiguity": "The title and licensing rules vary by location.",
+      "audit": {
+        "id": "c19-03-y-16",
+        "missing_aliases": [],
+        "reason": "A commonly known noun with a clear, broadly accurate definition. It is not a synonym or direct hypernym or hyponym of police officer.",
+        "verdict": "pass"
+      },
+      "category": "職業",
+      "clarity": "A recognizable design occupation.",
+      "concreteness": "A clearly identifiable person.",
+      "definition": "A person who designs buildings and plans how they will be built.",
+      "dxy": 0.5768746137619019,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": true,
+      "familiarity": "Commonly known in everyday English.",
+      "generation_rank": 16,
+      "id": "c19-03-y-16",
+      "name": "architect",
+      "pair_id": "c19-03-16",
+      "pos": "noun",
+      "rank": 2,
+      "token_diff": 1,
+      "x_id": "c19-03",
+      "x_tokens": 3,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.2731253862380981,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [
+        "dad",
+        "father",
+        "mom",
+        "mother"
+      ],
+      "ambiguity": "The word can refer to a biological or caregiving relationship.",
+      "audit": {
+        "id": "c19-03-y-17",
+        "missing_aliases": [
+          "mom",
+          "dad"
+        ],
+        "reason": "The noun and definition describe a family role, not an occupation, contrary to the stated category. It is not a synonym or direct hypernym or hyponym of police officer.",
+        "verdict": "fail"
+      },
+      "category": "職業",
+      "clarity": "A familiar family role.",
+      "concreteness": "A clearly identifiable person.",
+      "definition": "A person who has a child or takes responsibility for raising one.",
+      "dxy": 0.5632059574127197,
+      "eligible": false,
+      "excluded_reasons": [
+        "concept_audit_fail",
+        "token_difference"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "Very familiar in everyday English.",
+      "generation_rank": 17,
+      "id": "c19-03-y-17",
+      "name": "parent",
+      "pair_id": "c19-03-17",
+      "pos": "noun",
+      "rank": null,
+      "token_diff": 2,
+      "x_id": "c19-03",
+      "x_tokens": 3,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.28679404258728025,
+      "y_tokens": 1
+    },
+    {
+      "aliases": [
+        "canine",
+        "domestic dog",
+        "pooch"
+      ],
+      "ambiguity": "The word covers many breeds and sizes.",
+      "audit": {
+        "id": "c19-03-y-18",
+        "missing_aliases": [
+          "pooch",
+          "domestic dog"
+        ],
+        "reason": "The familiar noun has a clear, broadly accurate definition, but it describes an animal rather than an occupation, contrary to the stated category. It is not a synonym or direct hypernym or hyponym of police officer.",
+        "verdict": "fail"
+      },
+      "category": "職業",
+      "clarity": "A common, recognizable animal.",
+      "concreteness": "A clearly identifiable animal.",
+      "definition": "A domesticated animal often kept as a companion.",
+      "dxy": 0.6224730610847473,
+      "eligible": false,
+      "excluded_reasons": [
+        "concept_audit_fail",
+        "token_difference"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "Very familiar in everyday English.",
+      "generation_rank": 18,
+      "id": "c19-03-y-18",
+      "name": "dog",
+      "pair_id": "c19-03-18",
+      "pos": "noun",
+      "rank": null,
+      "token_diff": 2,
+      "x_id": "c19-03",
+      "x_tokens": 3,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.22752693891525266,
+      "y_tokens": 1
+    },
+    {
+      "aliases": [
+        "court building",
+        "court house"
+      ],
+      "ambiguity": "Courthouses can house different kinds of courts.",
+      "audit": {
+        "id": "c19-03-y-19",
+        "missing_aliases": [
+          "court house"
+        ],
+        "reason": "The noun and definition describe a building, not an occupation, contrary to the stated category. It is not a synonym or direct hypernym or hyponym of police officer.",
+        "verdict": "fail"
+      },
+      "category": "職業",
+      "clarity": "A recognizable public building.",
+      "concreteness": "A clearly identifiable building.",
+      "definition": "A building where courts hold hearings and trials.",
+      "dxy": 0.7355242371559143,
+      "eligible": false,
+      "excluded_reasons": [
+        "concept_audit_fail"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "Commonly known in everyday English.",
+      "generation_rank": 19,
+      "id": "c19-03-y-19",
+      "name": "courthouse",
+      "pair_id": "c19-03-19",
+      "pos": "noun",
+      "rank": null,
+      "token_diff": 1,
+      "x_id": "c19-03",
+      "x_tokens": 3,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.11447576284408567,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [
+        "signal light",
+        "stoplight",
+        "traffic signal"
+      ],
+      "ambiguity": "Signal designs and rules vary by location.",
+      "audit": {
+        "id": "c19-03-y-20",
+        "missing_aliases": [
+          "signal light"
+        ],
+        "reason": "The noun and definition describe a traffic-control device, not an occupation, contrary to the stated category. It is not a synonym or direct hypernym or hyponym of police officer.",
+        "verdict": "fail"
+      },
+      "category": "職業",
+      "clarity": "A recognizable traffic-control device.",
+      "concreteness": "A clearly identifiable road device.",
+      "definition": "A signal that uses colored lights to control road traffic.",
+      "dxy": 0.6759650707244873,
+      "eligible": false,
+      "excluded_reasons": [
+        "concept_audit_fail"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "Very familiar in everyday English.",
+      "generation_rank": 20,
+      "id": "c19-03-y-20",
+      "name": "traffic light",
+      "pair_id": "c19-03-20",
+      "pos": "noun",
+      "rank": null,
+      "token_diff": 1,
+      "x_id": "c19-03",
+      "x_tokens": 3,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.17403492927551267,
+      "y_tokens": 2
+    }
+  ]
+}

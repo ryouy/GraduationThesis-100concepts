@@ -1,0 +1,748 @@
+{
+  "models": {
+    "api": {
+      "model": "gpt-6-luna",
+      "reasoning_effort": "medium",
+      "temperature": null
+    },
+    "embedding": {
+      "id": "sentence-transformers/all-mpnet-base-v2",
+      "revision": "e8c3b32edf5434bc2275fc9bab85f82640a19130"
+    },
+    "models": {
+      "0.5B": {
+        "hidden_size": 896,
+        "id": "Qwen/Qwen2.5-0.5B-Instruct",
+        "layers": 24,
+        "revision": "7ae557604adf67be50417f59c2c2f167def9a775"
+      },
+      "1.5B": {
+        "id": "Qwen/Qwen2.5-1.5B-Instruct",
+        "revision": null
+      },
+      "3B": {
+        "id": "Qwen/Qwen2.5-3B-Instruct",
+        "revision": null
+      },
+      "7B": {
+        "id": "Qwen/Qwen2.5-7B-Instruct",
+        "revision": null
+      }
+    },
+    "primary": "0.5B"
+  },
+  "x": {
+    "aliases": [
+      "drinking cup"
+    ],
+    "ambiguity": "Low; usually means a drinking vessel.",
+    "audit": {
+      "id": "c20-05",
+      "missing_aliases": [
+        "drinking cup"
+      ],
+      "reason": "The definition incorrectly makes a handle essential: many ordinary cups, such as disposable drinking cups, have no handle.",
+      "verdict": "fail"
+    },
+    "category": "食器",
+    "clarity": "Clear and widely understood.",
+    "concreteness": "High; a tangible object.",
+    "definition": "A cup is a small container with a handle used for drinking.",
+    "excluded_reasons": [
+      "concept_audit_fail"
+    ],
+    "familiarity": "Very familiar in everyday life.",
+    "generation_rank": 5,
+    "id": "c20-05",
+    "name": "cup",
+    "pos": "noun"
+  },
+  "y_candidates": [
+    {
+      "aliases": [],
+      "ambiguity": "Low; usually means a flat dish for food.",
+      "audit": {
+        "id": "c20-05-y-01",
+        "missing_aliases": [],
+        "reason": "The definition is clear and accurate for a plate. It is a familiar noun and is neither a synonym, alias, nor direct hypernym or hyponym of cup.",
+        "verdict": "pass"
+      },
+      "category": "食器",
+      "clarity": "Clear and widely understood.",
+      "concreteness": "High; a tangible object.",
+      "definition": "A plate is a flat dish used for serving or eating food.",
+      "dxy": 0.6393409371376038,
+      "eligible": false,
+      "excluded_reasons": [
+        "X_ineligible"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "Very familiar in everyday life.",
+      "generation_rank": 1,
+      "id": "c20-05-y-01",
+      "name": "plate",
+      "pair_id": "c20-05-01",
+      "pos": "noun",
+      "rank": null,
+      "token_diff": 0,
+      "x_id": "c20-05",
+      "x_tokens": 1,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.21065906286239622,
+      "y_tokens": 1
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Low; usually means a rounded food dish.",
+      "audit": {
+        "id": "c20-05-y-02",
+        "missing_aliases": [],
+        "reason": "The definition is clear and accurate for a bowl. It is a familiar noun and is neither a synonym, alias, nor direct hypernym or hyponym of cup.",
+        "verdict": "pass"
+      },
+      "category": "食器",
+      "clarity": "Clear and widely understood.",
+      "concreteness": "High; a tangible object.",
+      "definition": "A bowl is a rounded dish used for holding or serving food.",
+      "dxy": 0.5001665353775024,
+      "eligible": false,
+      "excluded_reasons": [
+        "X_ineligible"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "Very familiar in everyday life.",
+      "generation_rank": 2,
+      "id": "c20-05-y-02",
+      "name": "bowl",
+      "pair_id": "c20-05-02",
+      "pos": "noun",
+      "rank": null,
+      "token_diff": 1,
+      "x_id": "c20-05",
+      "x_tokens": 1,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.34983346462249754,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Low; usually means a small dish for a cup.",
+      "audit": {
+        "id": "c20-05-y-03",
+        "missing_aliases": [],
+        "reason": "The definition clearly and accurately describes a saucer. It is a familiar noun and is distinct from cup, not a direct hypernym or hyponym.",
+        "verdict": "pass"
+      },
+      "category": "食器",
+      "clarity": "Clear and easy to understand.",
+      "concreteness": "High; a tangible object.",
+      "definition": "A saucer is a small, shallow dish placed beneath a cup.",
+      "dxy": 0.3604939579963684,
+      "eligible": false,
+      "excluded_reasons": [
+        "X_ineligible"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "Familiar in homes and cafés.",
+      "generation_rank": 3,
+      "id": "c20-05-y-03",
+      "name": "saucer",
+      "pair_id": "c20-05-03",
+      "pos": "noun",
+      "rank": null,
+      "token_diff": 1,
+      "x_id": "c20-05",
+      "x_tokens": 1,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.48950604200363157,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Low; usually means an eating utensil.",
+      "audit": {
+        "id": "c20-05-y-04",
+        "missing_aliases": [],
+        "reason": "The definition is clear and accurate for a spoon. It is a familiar noun and is neither a synonym, alias, nor direct hypernym or hyponym of cup.",
+        "verdict": "pass"
+      },
+      "category": "食器",
+      "clarity": "Clear and widely understood.",
+      "concreteness": "High; a tangible object.",
+      "definition": "A spoon is an eating utensil with a small bowl-shaped end.",
+      "dxy": 0.3860349655151367,
+      "eligible": false,
+      "excluded_reasons": [
+        "X_ineligible"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "Very familiar in everyday life.",
+      "generation_rank": 4,
+      "id": "c20-05-y-04",
+      "name": "spoon",
+      "pair_id": "c20-05-04",
+      "pos": "noun",
+      "rank": null,
+      "token_diff": 1,
+      "x_id": "c20-05",
+      "x_tokens": 1,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.46396503448486326,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Low; usually means an eating utensil.",
+      "audit": {
+        "id": "c20-05-y-05",
+        "missing_aliases": [],
+        "reason": "The definition is clear and accurate for a fork. It is a familiar noun and is neither a synonym, alias, nor direct hypernym or hyponym of cup.",
+        "verdict": "pass"
+      },
+      "category": "食器",
+      "clarity": "Clear and widely understood.",
+      "concreteness": "High; a tangible object.",
+      "definition": "A fork is an eating utensil with a handle and several pointed prongs.",
+      "dxy": 0.501604437828064,
+      "eligible": false,
+      "excluded_reasons": [
+        "X_ineligible"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "Very familiar in everyday life.",
+      "generation_rank": 5,
+      "id": "c20-05-y-05",
+      "name": "fork",
+      "pair_id": "c20-05-05",
+      "pos": "noun",
+      "rank": null,
+      "token_diff": 0,
+      "x_id": "c20-05",
+      "x_tokens": 1,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.348395562171936,
+      "y_tokens": 1
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Low; usually means a bladed cutting tool.",
+      "audit": {
+        "id": "c20-05-y-06",
+        "missing_aliases": [],
+        "reason": "The definition is clear and accurate for a knife. It is a familiar noun and is neither a synonym, alias, nor direct hypernym or hyponym of cup.",
+        "verdict": "pass"
+      },
+      "category": "食器",
+      "clarity": "Clear and widely understood.",
+      "concreteness": "High; a tangible object.",
+      "definition": "A knife is a tool with a sharp blade used for cutting.",
+      "dxy": 0.7306400537490845,
+      "eligible": false,
+      "excluded_reasons": [
+        "X_ineligible"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "Very familiar in everyday life.",
+      "generation_rank": 6,
+      "id": "c20-05-y-06",
+      "name": "knife",
+      "pair_id": "c20-05-06",
+      "pos": "noun",
+      "rank": null,
+      "token_diff": 0,
+      "x_id": "c20-05",
+      "x_tokens": 1,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.1193599462509155,
+      "y_tokens": 1
+    },
+    {
+      "aliases": [
+        "jug"
+      ],
+      "ambiguity": "Low; usually means a container for pouring liquids.",
+      "audit": {
+        "id": "c20-05-y-07",
+        "missing_aliases": [],
+        "reason": "The definition is clear and accurate for a pitcher. The listed alias jug is appropriate; pitcher is a familiar noun and is distinct from cup.",
+        "verdict": "pass"
+      },
+      "category": "食器",
+      "clarity": "Clear and easy to understand.",
+      "concreteness": "High; a tangible object.",
+      "definition": "A pitcher is a handled container used for pouring liquids.",
+      "dxy": 0.3433372378349304,
+      "eligible": false,
+      "excluded_reasons": [
+        "X_ineligible"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "Familiar in homes and kitchens.",
+      "generation_rank": 7,
+      "id": "c20-05-y-07",
+      "name": "pitcher",
+      "pair_id": "c20-05-07",
+      "pos": "noun",
+      "rank": null,
+      "token_diff": 1,
+      "x_id": "c20-05",
+      "x_tokens": 1,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.5066627621650696,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [
+        "tea pot"
+      ],
+      "ambiguity": "Low; usually means a vessel for preparing tea.",
+      "audit": {
+        "id": "c20-05-y-08",
+        "missing_aliases": [],
+        "reason": "The definition clearly and accurately describes a teapot. The listed tea pot is an alternate spelling; teapot is a familiar noun and is distinct from cup.",
+        "verdict": "pass"
+      },
+      "category": "食器",
+      "clarity": "Clear and widely understood.",
+      "concreteness": "High; a tangible object.",
+      "definition": "A teapot is a container used for brewing and serving tea.",
+      "dxy": 0.44683361053466797,
+      "eligible": false,
+      "excluded_reasons": [
+        "X_ineligible"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "Familiar in many homes.",
+      "generation_rank": 8,
+      "id": "c20-05-y-08",
+      "name": "teapot",
+      "pair_id": "c20-05-08",
+      "pos": "noun",
+      "rank": null,
+      "token_diff": 1,
+      "x_id": "c20-05",
+      "x_tokens": 1,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.403166389465332,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Low; usually means a container for liquids.",
+      "audit": {
+        "id": "c20-05-y-09",
+        "missing_aliases": [],
+        "reason": "The definition is clear and generally accurate for a bottle. It is a familiar noun and is neither a synonym, alias, nor direct hypernym or hyponym of cup.",
+        "verdict": "pass"
+      },
+      "category": "食器",
+      "clarity": "Clear and widely understood.",
+      "concreteness": "High; a tangible object.",
+      "definition": "A bottle is a narrow-necked container for storing liquids.",
+      "dxy": 0.4073277711868286,
+      "eligible": false,
+      "excluded_reasons": [
+        "X_ineligible"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "Very familiar in everyday life.",
+      "generation_rank": 9,
+      "id": "c20-05-y-09",
+      "name": "bottle",
+      "pair_id": "c20-05-09",
+      "pos": "noun",
+      "rank": null,
+      "token_diff": 1,
+      "x_id": "c20-05",
+      "x_tokens": 1,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.44267222881317136,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Low; usually means a wide-mouthed storage container.",
+      "audit": {
+        "id": "c20-05-y-10",
+        "missing_aliases": [],
+        "reason": "The definition is clear and accurate for a jar. It is a familiar noun and is neither a synonym, alias, nor direct hypernym or hyponym of cup.",
+        "verdict": "pass"
+      },
+      "category": "食器",
+      "clarity": "Clear and easy to understand.",
+      "concreteness": "High; a tangible object.",
+      "definition": "A jar is a wide-mouthed container used for storing food or other items.",
+      "dxy": 0.5652787089347839,
+      "eligible": false,
+      "excluded_reasons": [
+        "X_ineligible"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "Very familiar in homes and kitchens.",
+      "generation_rank": 10,
+      "id": "c20-05-y-10",
+      "name": "jar",
+      "pair_id": "c20-05-10",
+      "pos": "noun",
+      "rank": null,
+      "token_diff": 0,
+      "x_id": "c20-05",
+      "x_tokens": 1,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.28472129106521604,
+      "y_tokens": 1
+    },
+    {
+      "aliases": [
+        "tea kettle"
+      ],
+      "ambiguity": "Low; usually means a device or container for heating water.",
+      "audit": {
+        "id": "c20-05-y-11",
+        "missing_aliases": [],
+        "reason": "The definition is clear and broadly accurate for a kettle. The listed tea kettle is an alternate name; kettle is a familiar noun and is distinct from cup.",
+        "verdict": "pass"
+      },
+      "category": "食器",
+      "clarity": "Clear and widely understood.",
+      "concreteness": "High; a tangible object.",
+      "definition": "A kettle is a container used for heating water.",
+      "dxy": 0.4714674949645996,
+      "eligible": false,
+      "excluded_reasons": [
+        "X_ineligible"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "Very familiar in many homes.",
+      "generation_rank": 11,
+      "id": "c20-05-y-11",
+      "name": "kettle",
+      "pair_id": "c20-05-11",
+      "pos": "noun",
+      "rank": null,
+      "token_diff": 1,
+      "x_id": "c20-05",
+      "x_tokens": 1,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.37853250503540037,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [
+        "vacuum bottle",
+        "vacuum flask"
+      ],
+      "ambiguity": "Low; usually means an insulated drink container.",
+      "audit": {
+        "id": "c20-05-y-12",
+        "missing_aliases": [
+          "vacuum bottle"
+        ],
+        "reason": "The definition is clear and accurate for a thermos. Vacuum flask is an appropriate alternate name; thermos is a familiar noun and is distinct from cup.",
+        "verdict": "pass"
+      },
+      "category": "食器",
+      "clarity": "Clear and easy to understand.",
+      "concreteness": "High; a tangible object.",
+      "definition": "A thermos is an insulated container that keeps drinks hot or cold.",
+      "dxy": 0.5091270208358765,
+      "eligible": false,
+      "excluded_reasons": [
+        "X_ineligible"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "Familiar to many people.",
+      "generation_rank": 12,
+      "id": "c20-05-y-12",
+      "name": "thermos",
+      "pair_id": "c20-05-12",
+      "pos": "noun",
+      "rank": null,
+      "token_diff": 1,
+      "x_id": "c20-05",
+      "x_tokens": 1,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.3408729791641235,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [
+        "drinking straw"
+      ],
+      "ambiguity": "Medium; it can also mean dried plant stalks.",
+      "audit": {
+        "id": "c20-05-y-13",
+        "missing_aliases": [],
+        "reason": "The definition is clear in the stated drinking context and accurately describes a straw. The listed drinking straw disambiguates the other common meaning; straw is a familiar noun and is distinct from cup.",
+        "verdict": "pass"
+      },
+      "category": "食器",
+      "clarity": "Clear when used in a dining context.",
+      "concreteness": "High; a tangible object.",
+      "definition": "A straw is a thin tube used for drinking liquids.",
+      "dxy": 0.4446890354156494,
+      "eligible": false,
+      "excluded_reasons": [
+        "X_ineligible"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "Very familiar in everyday life.",
+      "generation_rank": 13,
+      "id": "c20-05-y-13",
+      "name": "straw",
+      "pair_id": "c20-05-13",
+      "pos": "noun",
+      "rank": null,
+      "token_diff": 1,
+      "x_id": "c20-05",
+      "x_tokens": 1,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.40531096458435056,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [
+        "serviette"
+      ],
+      "ambiguity": "Low; usually means a dining cloth or paper.",
+      "audit": {
+        "id": "c20-05-y-14",
+        "missing_aliases": [],
+        "reason": "The definition is clear and accurate for a napkin. Serviette is an appropriate alternate name; napkin is a familiar noun and is distinct from cup.",
+        "verdict": "pass"
+      },
+      "category": "食器",
+      "clarity": "Clear and widely understood.",
+      "concreteness": "High; a tangible object.",
+      "definition": "A napkin is a piece of cloth or paper used to wipe the mouth and hands while eating.",
+      "dxy": 0.5882658958435059,
+      "eligible": false,
+      "excluded_reasons": [
+        "X_ineligible"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "Very familiar in everyday life.",
+      "generation_rank": 14,
+      "id": "c20-05-y-14",
+      "name": "napkin",
+      "pair_id": "c20-05-14",
+      "pos": "noun",
+      "rank": null,
+      "token_diff": 1,
+      "x_id": "c20-05",
+      "x_tokens": 1,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.2617341041564941,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [
+        "table mat"
+      ],
+      "ambiguity": "Low; usually means a mat used at a place setting.",
+      "audit": {
+        "id": "c20-05-y-15",
+        "missing_aliases": [],
+        "reason": "The definition is clear and accurate for a placemat. The listed table mat is an appropriate alternate name; placemat is a familiar noun and is distinct from cup.",
+        "verdict": "pass"
+      },
+      "category": "食器",
+      "clarity": "Clear and easy to understand.",
+      "concreteness": "High; a tangible object.",
+      "definition": "A placemat is a flat covering placed on a table beneath a person's dishes.",
+      "dxy": 0.6766870021820068,
+      "eligible": false,
+      "excluded_reasons": [
+        "X_ineligible",
+        "token_difference"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "Familiar in many homes.",
+      "generation_rank": 15,
+      "id": "c20-05-y-15",
+      "name": "placemat",
+      "pair_id": "c20-05-15",
+      "pos": "noun",
+      "rank": null,
+      "token_diff": 2,
+      "x_id": "c20-05",
+      "x_tokens": 1,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.17331299781799314,
+      "y_tokens": 3
+    },
+    {
+      "aliases": [
+        "lunch box"
+      ],
+      "ambiguity": "Low; usually means a container for carrying food.",
+      "audit": {
+        "id": "c20-05-y-16",
+        "missing_aliases": [],
+        "reason": "The definition is clear and accurate for a lunchbox. The listed lunch box is an alternate spelling; lunchbox is a familiar noun and is distinct from cup.",
+        "verdict": "pass"
+      },
+      "category": "食器",
+      "clarity": "Clear and widely understood.",
+      "concreteness": "High; a tangible object.",
+      "definition": "A lunchbox is a portable container used to carry a meal.",
+      "dxy": 0.566231369972229,
+      "eligible": false,
+      "excluded_reasons": [
+        "X_ineligible",
+        "token_difference"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "Very familiar to many people.",
+      "generation_rank": 16,
+      "id": "c20-05-y-16",
+      "name": "lunchbox",
+      "pair_id": "c20-05-16",
+      "pos": "noun",
+      "rank": null,
+      "token_diff": 2,
+      "x_id": "c20-05",
+      "x_tokens": 1,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.283768630027771,
+      "y_tokens": 3
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Low; usually means a piece of furniture.",
+      "audit": {
+        "id": "c20-05-y-17",
+        "missing_aliases": [],
+        "reason": "The definition is clear and describes a common table. It is a familiar noun and is neither a synonym, alias, nor direct hypernym or hyponym of cup.",
+        "verdict": "pass"
+      },
+      "category": "食器",
+      "clarity": "Clear and widely understood.",
+      "concreteness": "High; a tangible object.",
+      "definition": "A table is a piece of furniture with a flat top supported by legs.",
+      "dxy": 0.6511635780334473,
+      "eligible": false,
+      "excluded_reasons": [
+        "X_ineligible"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "Very familiar in everyday life.",
+      "generation_rank": 17,
+      "id": "c20-05-y-17",
+      "name": "table",
+      "pair_id": "c20-05-17",
+      "pos": "noun",
+      "rank": null,
+      "token_diff": 0,
+      "x_id": "c20-05",
+      "x_tokens": 1,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.1988364219665527,
+      "y_tokens": 1
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Low; usually means a piece of seating furniture.",
+      "audit": {
+        "id": "c20-05-y-18",
+        "missing_aliases": [],
+        "reason": "The definition is clear and accurate for a typical chair; “usually” allows for variations. It is a familiar noun and is distinct from cup.",
+        "verdict": "pass"
+      },
+      "category": "食器",
+      "clarity": "Clear and widely understood.",
+      "concreteness": "High; a tangible object.",
+      "definition": "A chair is a seat for one person, usually with a back and legs.",
+      "dxy": 0.6884121894836426,
+      "eligible": false,
+      "excluded_reasons": [
+        "X_ineligible"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "Very familiar in everyday life.",
+      "generation_rank": 18,
+      "id": "c20-05-y-18",
+      "name": "chair",
+      "pair_id": "c20-05-18",
+      "pos": "noun",
+      "rank": null,
+      "token_diff": 0,
+      "x_id": "c20-05",
+      "x_tokens": 1,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.1615878105163574,
+      "y_tokens": 1
+    },
+    {
+      "aliases": [
+        "brolly"
+      ],
+      "ambiguity": "Low; usually means a portable protective canopy.",
+      "audit": {
+        "id": "c20-05-y-19",
+        "missing_aliases": [
+          "brolly"
+        ],
+        "reason": "The definition makes folding a necessary feature, but umbrellas also include non-folding types such as beach umbrellas. Umbrella is a familiar noun and is distinct from cup.",
+        "verdict": "fail"
+      },
+      "category": "食器",
+      "clarity": "Clear and widely understood.",
+      "concreteness": "High; a tangible object.",
+      "definition": "An umbrella is a folding canopy used for protection from rain or sun.",
+      "dxy": 0.710311233997345,
+      "eligible": false,
+      "excluded_reasons": [
+        "concept_audit_fail",
+        "X_ineligible"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "Very familiar in everyday life.",
+      "generation_rank": 19,
+      "id": "c20-05-y-19",
+      "name": "umbrella",
+      "pair_id": "c20-05-19",
+      "pos": "noun",
+      "rank": null,
+      "token_diff": 1,
+      "x_id": "c20-05",
+      "x_tokens": 1,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.139688766002655,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Low; usually means a bound set of pages.",
+      "audit": {
+        "id": "c20-05-y-20",
+        "missing_aliases": [],
+        "reason": "The definition clearly describes the common physical sense of a book. It is a familiar noun and is neither a synonym, alias, nor direct hypernym or hyponym of cup.",
+        "verdict": "pass"
+      },
+      "category": "食器",
+      "clarity": "Clear and widely understood.",
+      "concreteness": "High; a tangible object.",
+      "definition": "A book is a set of written or printed pages bound together.",
+      "dxy": 0.7946923971176147,
+      "eligible": false,
+      "excluded_reasons": [
+        "X_ineligible"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "Very familiar in everyday life.",
+      "generation_rank": 20,
+      "id": "c20-05-y-20",
+      "name": "book",
+      "pair_id": "c20-05-20",
+      "pos": "noun",
+      "rank": null,
+      "token_diff": 0,
+      "x_id": "c20-05",
+      "x_tokens": 1,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.05530760288238523,
+      "y_tokens": 1
+    }
+  ]
+}

@@ -1,0 +1,761 @@
+{
+  "models": {
+    "api": {
+      "model": "gpt-6-luna",
+      "reasoning_effort": "medium",
+      "temperature": null
+    },
+    "embedding": {
+      "id": "sentence-transformers/all-mpnet-base-v2",
+      "revision": "e8c3b32edf5434bc2275fc9bab85f82640a19130"
+    },
+    "models": {
+      "0.5B": {
+        "hidden_size": 896,
+        "id": "Qwen/Qwen2.5-0.5B-Instruct",
+        "layers": 24,
+        "revision": "7ae557604adf67be50417f59c2c2f167def9a775"
+      },
+      "1.5B": {
+        "id": "Qwen/Qwen2.5-1.5B-Instruct",
+        "revision": null
+      },
+      "3B": {
+        "id": "Qwen/Qwen2.5-3B-Instruct",
+        "revision": null
+      },
+      "7B": {
+        "id": "Qwen/Qwen2.5-7B-Instruct",
+        "revision": null
+      }
+    },
+    "primary": "0.5B"
+  },
+  "x": {
+    "aliases": [
+      "cans",
+      "earphones",
+      "headset"
+    ],
+    "ambiguity": "Medium; a headset may also include a microphone.",
+    "audit": {
+      "id": "c16-08",
+      "missing_aliases": [
+        "cans"
+      ],
+      "reason": "A clear, familiar definition, and “headphones” is correctly treated as a plural noun. “Earphones” and “headset” overlap in use but are not exact synonyms in every context.",
+      "verdict": "pass"
+    },
+    "category": "電子機器",
+    "clarity": "Very clear; the device and use are familiar.",
+    "concreteness": "Very high; a physical device.",
+    "definition": "Headphones are a pair of electronic audio devices worn over or in the ears.",
+    "excluded_reasons": [],
+    "familiarity": "High; widely used for listening to audio.",
+    "generation_rank": 8,
+    "id": "c16-08",
+    "name": "Headphones",
+    "pos": "plural noun"
+  },
+  "y_candidates": [
+    {
+      "aliases": [
+        "audio speakers",
+        "loudspeakers"
+      ],
+      "ambiguity": "Low; clearly refers to audio output devices.",
+      "audit": {
+        "id": "c16-08-y-01",
+        "missing_aliases": [
+          "audio speakers"
+        ],
+        "reason": "Clear, familiar plural noun. The definition accurately describes speakers; they need not be used specifically in a room. It is neither a synonym nor a direct hypernym or hyponym of headphones.",
+        "verdict": "pass"
+      },
+      "category": "電子機器",
+      "clarity": "Very clear; the function is familiar.",
+      "concreteness": "Very high; a physical device.",
+      "definition": "Speakers convert electrical audio signals into sound that can be heard in a room.",
+      "dxy": 0.6056537628173828,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "High; common in homes and public spaces.",
+      "generation_rank": 1,
+      "id": "c16-08-y-01",
+      "name": "Speakers",
+      "pair_id": "c16-08-01",
+      "pos": "plural noun",
+      "rank": 16,
+      "token_diff": 0,
+      "x_id": "c16-08",
+      "x_tokens": 2,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.24434623718261717,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [
+        "mics"
+      ],
+      "ambiguity": "Low; clearly refers to sound-input devices.",
+      "audit": {
+        "id": "c16-08-y-02",
+        "missing_aliases": [],
+        "reason": "Clear, familiar plural noun. The definition accurately describes microphones and their common uses. It is neither a synonym nor a direct hypernym or hyponym of headphones.",
+        "verdict": "pass"
+      },
+      "category": "電子機器",
+      "clarity": "Very clear; the purpose is familiar.",
+      "concreteness": "Very high; a physical device.",
+      "definition": "Microphones convert sound into electrical signals for recording or transmission.",
+      "dxy": 0.6193549633026123,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "High; widely used for recording and communication.",
+      "generation_rank": 2,
+      "id": "c16-08-y-02",
+      "name": "Microphones",
+      "pair_id": "c16-08-02",
+      "pos": "plural noun",
+      "rank": 14,
+      "token_diff": 0,
+      "x_id": "c16-08",
+      "x_tokens": 2,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.23064503669738767,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [
+        "radio receivers",
+        "radio sets"
+      ],
+      "ambiguity": "Medium; the word can also refer to radio broadcasting.",
+      "audit": {
+        "id": "c16-08-y-03",
+        "missing_aliases": [
+          "radio sets"
+        ],
+        "reason": "Clear, familiar plural noun. The definition describes the common device sense; the name can also refer to radio broadcasting, as noted. It is neither a synonym nor a direct hypernym or hyponym of headphones.",
+        "verdict": "pass"
+      },
+      "category": "電子機器",
+      "clarity": "Clear; the receiving function is easy to understand.",
+      "concreteness": "Very high; commonly refers to a physical device.",
+      "definition": "Radios receive broadcasts and convert them into sound.",
+      "dxy": 0.7005571722984314,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "High; a familiar household device.",
+      "generation_rank": 3,
+      "id": "c16-08-y-03",
+      "name": "Radios",
+      "pair_id": "c16-08-03",
+      "pos": "plural noun",
+      "rank": 9,
+      "token_diff": 0,
+      "x_id": "c16-08",
+      "x_tokens": 2,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.14944282770156858,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [
+        "cell phones",
+        "mobile phones",
+        "smart mobiles"
+      ],
+      "ambiguity": "Low; clearly refers to internet-capable mobile phones.",
+      "audit": {
+        "id": "c16-08-y-04",
+        "missing_aliases": [
+          "smart mobiles"
+        ],
+        "reason": "The plural noun and definition are understandable, but running software and connecting to the internet do not clearly distinguish smartphones from other mobile phones. The listed alternatives “mobile phones” and “cell phones” are broader than smartphones.",
+        "verdict": "uncertain"
+      },
+      "category": "電子機器",
+      "clarity": "Very clear; a familiar modern device.",
+      "concreteness": "Very high; a physical device.",
+      "definition": "Smartphones are mobile phones that run software and connect to the internet.",
+      "dxy": 0.6750953793525696,
+      "eligible": false,
+      "excluded_reasons": [
+        "concept_audit_uncertain"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "Very high; widely used.",
+      "generation_rank": 4,
+      "id": "c16-08-y-04",
+      "name": "Smartphones",
+      "pair_id": "c16-08-04",
+      "pos": "plural noun",
+      "rank": null,
+      "token_diff": 0,
+      "x_id": "c16-08",
+      "x_tokens": 2,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.1749046206474304,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [
+        "tablet computers"
+      ],
+      "ambiguity": "Medium; the word also refers to solid doses of medicine.",
+      "audit": {
+        "id": "c16-08-y-05",
+        "missing_aliases": [],
+        "reason": "Clear, familiar plural noun. The definition accurately describes the common computing sense and the potential medicine-related ambiguity is acknowledged. It is neither a synonym nor a direct hypernym or hyponym of headphones.",
+        "verdict": "pass"
+      },
+      "category": "電子機器",
+      "clarity": "Clear; the computing sense is familiar.",
+      "concreteness": "Very high; a physical device.",
+      "definition": "Tablets are portable computers with a touchscreen and a flat, handheld design.",
+      "dxy": 0.7499533891677856,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": true,
+      "familiarity": "High; a common type of portable computer.",
+      "generation_rank": 5,
+      "id": "c16-08-y-05",
+      "name": "Tablets",
+      "pair_id": "c16-08-05",
+      "pos": "plural noun",
+      "rank": 3,
+      "token_diff": 0,
+      "x_id": "c16-08",
+      "x_tokens": 2,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.10004661083221433,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [
+        "notebook computers",
+        "notebooks"
+      ],
+      "ambiguity": "Low; clearly refers to portable computers.",
+      "audit": {
+        "id": "c16-08-y-06",
+        "missing_aliases": [
+          "notebooks"
+        ],
+        "reason": "Clear, familiar plural noun. The definition accurately describes the usual hinged portable-computer design. It is neither a synonym nor a direct hypernym or hyponym of headphones.",
+        "verdict": "pass"
+      },
+      "category": "電子機器",
+      "clarity": "Very clear; the form and use are familiar.",
+      "concreteness": "Very high; a physical device.",
+      "definition": "Laptops are portable computers with a screen and keyboard joined by a hinge.",
+      "dxy": 0.700535774230957,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Very high; widely used.",
+      "generation_rank": 6,
+      "id": "c16-08-y-06",
+      "name": "Laptops",
+      "pair_id": "c16-08-06",
+      "pos": "plural noun",
+      "rank": 10,
+      "token_diff": 0,
+      "x_id": "c16-08",
+      "x_tokens": 2,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.14946422576904295,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [
+        "television sets",
+        "TV sets",
+        "TVs"
+      ],
+      "ambiguity": "Low; clearly refers to video-display devices.",
+      "audit": {
+        "id": "c16-08-y-07",
+        "missing_aliases": [
+          "TV sets"
+        ],
+        "reason": "Clear, familiar plural noun. The definition accurately describes televisions, including the fact that sound playback is not universal. It is neither a synonym nor a direct hypernym or hyponym of headphones.",
+        "verdict": "pass"
+      },
+      "category": "電子機器",
+      "clarity": "Very clear; the device is familiar.",
+      "concreteness": "Very high; a physical device.",
+      "definition": "Televisions are electronic devices that display video and often play accompanying sound.",
+      "dxy": 0.6650604009628296,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Very high; common household electronics.",
+      "generation_rank": 7,
+      "id": "c16-08-y-07",
+      "name": "Televisions",
+      "pair_id": "c16-08-07",
+      "pos": "plural noun",
+      "rank": 13,
+      "token_diff": 0,
+      "x_id": "c16-08",
+      "x_tokens": 2,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.1849395990371704,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [
+        "sound bars"
+      ],
+      "ambiguity": "Low; clearly refers to a type of audio equipment.",
+      "audit": {
+        "id": "c16-08-y-08",
+        "missing_aliases": [],
+        "reason": "Clear plural noun. The definition accurately describes the common soundbar device and its typical purpose. It is neither a synonym nor a direct hypernym or hyponym of headphones.",
+        "verdict": "pass"
+      },
+      "category": "電子機器",
+      "clarity": "Clear; the use is straightforward.",
+      "concreteness": "Very high; a physical device.",
+      "definition": "Soundbars are long, narrow speaker units designed to improve television audio.",
+      "dxy": 0.7166003584861755,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Medium; common but not found in every home.",
+      "generation_rank": 8,
+      "id": "c16-08-y-08",
+      "name": "Soundbars",
+      "pair_id": "c16-08-08",
+      "pos": "plural noun",
+      "rank": 7,
+      "token_diff": 0,
+      "x_id": "c16-08",
+      "x_tokens": 2,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.13339964151382444,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [
+        "amps",
+        "audio amps"
+      ],
+      "ambiguity": "Medium; the word can refer to devices for signals other than audio.",
+      "audit": {
+        "id": "c16-08-y-09",
+        "missing_aliases": [
+          "audio amps"
+        ],
+        "reason": "Clear plural noun. The definition accurately describes audio amplifiers; the name can refer to amplifiers for other signals, as noted. It is neither a synonym nor a direct hypernym or hyponym of headphones.",
+        "verdict": "pass"
+      },
+      "category": "電子機器",
+      "clarity": "Clear; the basic function is easy to understand.",
+      "concreteness": "High; usually refers to physical electronic equipment.",
+      "definition": "Amplifiers increase the strength of electrical audio signals.",
+      "dxy": 0.7197250723838806,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": true,
+      "familiarity": "Medium; familiar to music and audio enthusiasts.",
+      "generation_rank": 9,
+      "id": "c16-08-y-09",
+      "name": "Amplifiers",
+      "pair_id": "c16-08-09",
+      "pos": "plural noun",
+      "rank": 5,
+      "token_diff": 1,
+      "x_id": "c16-08",
+      "x_tokens": 2,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.13027492761611936,
+      "y_tokens": 3
+    },
+    {
+      "aliases": [
+        "record players",
+        "vinyl players"
+      ],
+      "ambiguity": "Medium; the word can also refer to rotating platforms.",
+      "audit": {
+        "id": "c16-08-y-10",
+        "missing_aliases": [
+          "vinyl players"
+        ],
+        "reason": "Clear plural noun. The definition accurately describes turntables used to play vinyl records. It is neither a synonym nor a direct hypernym or hyponym of headphones.",
+        "verdict": "pass"
+      },
+      "category": "電子機器",
+      "clarity": "Clear; the audio use is familiar.",
+      "concreteness": "Very high; a physical device.",
+      "definition": "Turntables rotate vinyl records so a stylus can read their recorded sound.",
+      "dxy": 0.7518634796142578,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": true,
+      "familiarity": "High; associated with playing vinyl records.",
+      "generation_rank": 10,
+      "id": "c16-08-y-10",
+      "name": "Turntables",
+      "pair_id": "c16-08-10",
+      "pos": "plural noun",
+      "rank": 2,
+      "token_diff": 0,
+      "x_id": "c16-08",
+      "x_tokens": 2,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.09813652038574217,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [
+        "compact disc players"
+      ],
+      "ambiguity": "Low; clearly refers to devices that play compact discs.",
+      "audit": {
+        "id": "c16-08-y-11",
+        "missing_aliases": [],
+        "reason": "Clear, familiar plural noun. The definition accurately describes the common audio use of CD players. It is neither a synonym nor a direct hypernym or hyponym of headphones.",
+        "verdict": "pass"
+      },
+      "category": "電子機器",
+      "clarity": "Very clear; the purpose is explicit.",
+      "concreteness": "Very high; a physical device.",
+      "definition": "CD players read digital audio stored on compact discs and play it as sound.",
+      "dxy": 0.6805264949798584,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "High; a familiar type of audio player.",
+      "generation_rank": 11,
+      "id": "c16-08-y-11",
+      "name": "CD players",
+      "pair_id": "c16-08-11",
+      "pos": "plural noun",
+      "rank": 11,
+      "token_diff": 0,
+      "x_id": "c16-08",
+      "x_tokens": 2,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.16947350502014158,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [
+        "digital audio players",
+        "portable MP3 players"
+      ],
+      "ambiguity": "Low; clearly refers to portable digital audio devices.",
+      "audit": {
+        "id": "c16-08-y-12",
+        "missing_aliases": [
+          "digital audio players"
+        ],
+        "reason": "Clear, familiar plural noun. The definition accurately describes portable players for MP3 and other digital audio files. It is neither a synonym nor a direct hypernym or hyponym of headphones.",
+        "verdict": "pass"
+      },
+      "category": "電子機器",
+      "clarity": "Very clear; the function is familiar.",
+      "concreteness": "Very high; a physical device.",
+      "definition": "MP3 players are portable devices that store and play digital audio files.",
+      "dxy": 0.5921236872673035,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "High; widely recognized portable electronics.",
+      "generation_rank": 12,
+      "id": "c16-08-y-12",
+      "name": "MP3 players",
+      "pair_id": "c16-08-12",
+      "pos": "plural noun",
+      "rank": 17,
+      "token_diff": 1,
+      "x_id": "c16-08",
+      "x_tokens": 2,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.2578763127326965,
+      "y_tokens": 3
+    },
+    {
+      "aliases": [
+        "video game consoles",
+        "video game systems"
+      ],
+      "ambiguity": "Low; clearly refers to gaming devices.",
+      "audit": {
+        "id": "c16-08-y-13",
+        "missing_aliases": [
+          "video game systems"
+        ],
+        "reason": "Clear, familiar plural noun. The definition accurately describes game consoles, though some have an integrated display rather than relying on a separate one. It is neither a synonym nor a direct hypernym or hyponym of headphones.",
+        "verdict": "pass"
+      },
+      "category": "電子機器",
+      "clarity": "Very clear; the purpose is familiar.",
+      "concreteness": "Very high; a physical device.",
+      "definition": "Game consoles are electronic devices designed to run video games on a display.",
+      "dxy": 0.7149507999420166,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Very high; common entertainment electronics.",
+      "generation_rank": 13,
+      "id": "c16-08-y-13",
+      "name": "Game consoles",
+      "pair_id": "c16-08-13",
+      "pos": "plural noun",
+      "rank": 8,
+      "token_diff": 0,
+      "x_id": "c16-08",
+      "x_tokens": 2,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.13504920005798338,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [
+        "computer keyboards"
+      ],
+      "ambiguity": "Medium; the word can also refer to musical instruments.",
+      "audit": {
+        "id": "c16-08-y-14",
+        "missing_aliases": [],
+        "reason": "Clear plural noun. The definition accurately describes computer keyboards, and the musical-instrument sense is acknowledged. It is neither a synonym nor a direct hypernym or hyponym of headphones.",
+        "verdict": "pass"
+      },
+      "category": "電子機器",
+      "clarity": "Clear; the computer-input sense is familiar.",
+      "concreteness": "Very high; a physical device.",
+      "definition": "Keyboards are sets of keys used to enter characters or commands into a computer.",
+      "dxy": 0.7493828535079956,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": true,
+      "familiarity": "Very high; commonly used with computers.",
+      "generation_rank": 14,
+      "id": "c16-08-y-14",
+      "name": "Keyboards",
+      "pair_id": "c16-08-14",
+      "pos": "plural noun",
+      "rank": 4,
+      "token_diff": 0,
+      "x_id": "c16-08",
+      "x_tokens": 2,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.10061714649200437,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [
+        "computer mouse devices",
+        "mice"
+      ],
+      "ambiguity": "Medium; the word also names small animals.",
+      "audit": {
+        "id": "c16-08-y-15",
+        "missing_aliases": [],
+        "reason": "Clear, familiar plural noun. The definition accurately describes computer mice; the animal sense is acknowledged. It is neither a synonym nor a direct hypernym or hyponym of headphones.",
+        "verdict": "pass"
+      },
+      "category": "電子機器",
+      "clarity": "Clear; the computer sense is familiar.",
+      "concreteness": "Very high; a physical device.",
+      "definition": "Computer mice are handheld pointing devices used to control a cursor on a screen.",
+      "dxy": 0.717366099357605,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Very high; a common computer accessory.",
+      "generation_rank": 15,
+      "id": "c16-08-y-15",
+      "name": "Computer mice",
+      "pair_id": "c16-08-15",
+      "pos": "plural noun",
+      "rank": 6,
+      "token_diff": 0,
+      "x_id": "c16-08",
+      "x_tokens": 2,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.132633900642395,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [
+        "web cameras"
+      ],
+      "ambiguity": "Low; clearly refers to cameras used for online video.",
+      "audit": {
+        "id": "c16-08-y-16",
+        "missing_aliases": [],
+        "reason": "Clear, familiar plural noun. The definition accurately describes webcams and their common use. It is neither a synonym nor a direct hypernym or hyponym of headphones.",
+        "verdict": "pass"
+      },
+      "category": "電子機器",
+      "clarity": "Very clear; the use is familiar.",
+      "concreteness": "Very high; a physical device.",
+      "definition": "Webcams are cameras that capture live video for use with computers or networks.",
+      "dxy": 0.8495560884475708,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": true,
+      "familiarity": "High; common in video calls.",
+      "generation_rank": 16,
+      "id": "c16-08-y-16",
+      "name": "Webcams",
+      "pair_id": "c16-08-16",
+      "pos": "plural noun",
+      "rank": 1,
+      "token_diff": 0,
+      "x_id": "c16-08",
+      "x_tokens": 2,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.000443911552429177,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [
+        "smart watches"
+      ],
+      "ambiguity": "Low; clearly refers to connected wrist-worn devices.",
+      "audit": {
+        "id": "c16-08-y-17",
+        "missing_aliases": [],
+        "reason": "Clear plural noun. The definition accurately describes smartwatches without implying a specific set of digital features. It is neither a synonym nor a direct hypernym or hyponym of headphones.",
+        "verdict": "pass"
+      },
+      "category": "電子機器",
+      "clarity": "Clear; the basic form and function are familiar.",
+      "concreteness": "Very high; a physical device.",
+      "definition": "Smartwatches are wrist-worn devices that combine timekeeping with digital features.",
+      "dxy": 0.6192068457603455,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "High; increasingly common wearable electronics.",
+      "generation_rank": 17,
+      "id": "c16-08-y-17",
+      "name": "Smartwatches",
+      "pair_id": "c16-08-17",
+      "pos": "plural noun",
+      "rank": 15,
+      "token_diff": 1,
+      "x_id": "c16-08",
+      "x_tokens": 2,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.23079315423965452,
+      "y_tokens": 3
+    },
+    {
+      "aliases": [
+        "hearing devices",
+        "hearing instruments"
+      ],
+      "ambiguity": "Low; clearly refers to devices that assist hearing.",
+      "audit": {
+        "id": "c16-08-y-18",
+        "missing_aliases": [
+          "hearing instruments"
+        ],
+        "reason": "Clear, familiar plural noun. The definition gives an accurate general description of hearing aids. They are not synonyms or direct hypernyms or hyponyms of headphones.",
+        "verdict": "pass"
+      },
+      "category": "電子機器",
+      "clarity": "Very clear; the purpose is explicit.",
+      "concreteness": "Very high; a physical device.",
+      "definition": "Hearing aids are small electronic devices that make sounds easier for a wearer to hear.",
+      "dxy": 0.49155139923095703,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "High; widely recognized assistive devices.",
+      "generation_rank": 18,
+      "id": "c16-08-y-18",
+      "name": "Hearing aids",
+      "pair_id": "c16-08-18",
+      "pos": "plural noun",
+      "rank": 18,
+      "token_diff": 1,
+      "x_id": "c16-08",
+      "x_tokens": 2,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.35844860076904295,
+      "y_tokens": 3
+    },
+    {
+      "aliases": [
+        "ear plugs"
+      ],
+      "ambiguity": "Low; clearly refers to devices that block sound.",
+      "audit": {
+        "id": "c16-08-y-19",
+        "missing_aliases": [],
+        "reason": "Clear, familiar plural noun. The definition accurately describes earplugs and their sound-reduction purpose. They are neither synonyms nor direct hypernyms or hyponyms of headphones.",
+        "verdict": "pass"
+      },
+      "category": "電子機器",
+      "clarity": "Very clear; the function is familiar.",
+      "concreteness": "Very high; a physical object.",
+      "definition": "Earplugs are small pieces inserted into the ears to reduce incoming sound.",
+      "dxy": 0.3231548070907593,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "High; commonly used for noise reduction.",
+      "generation_rank": 19,
+      "id": "c16-08-y-19",
+      "name": "Earplugs",
+      "pair_id": "c16-08-19",
+      "pos": "plural noun",
+      "rank": 19,
+      "token_diff": 1,
+      "x_id": "c16-08",
+      "x_tokens": 2,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.5268451929092407,
+      "y_tokens": 3
+    },
+    {
+      "aliases": [
+        "audio recorders",
+        "digital voice recorders",
+        "voice recorders"
+      ],
+      "ambiguity": "Medium; recorders can capture video or other data as well as sound.",
+      "audit": {
+        "id": "c16-08-y-20",
+        "missing_aliases": [
+          "digital voice recorders"
+        ],
+        "reason": "Clear plural noun. The definition identifies the sound-recording sense, though “recorders” can refer to devices for other media or data, as noted. It is neither a synonym nor a direct hypernym or hyponym of headphones.",
+        "verdict": "pass"
+      },
+      "category": "電子機器",
+      "clarity": "Clear; the audio-recording use is easy to understand.",
+      "concreteness": "Very high; a physical device.",
+      "definition": "Portable recorders are handheld devices that capture sound for later playback.",
+      "dxy": 0.6703310608863831,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Medium; common in journalism and field recording.",
+      "generation_rank": 20,
+      "id": "c16-08-y-20",
+      "name": "Portable recorders",
+      "pair_id": "c16-08-20",
+      "pos": "plural noun",
+      "rank": 12,
+      "token_diff": 1,
+      "x_id": "c16-08",
+      "x_tokens": 2,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.17966893911361692,
+      "y_tokens": 3
+    }
+  ]
+}

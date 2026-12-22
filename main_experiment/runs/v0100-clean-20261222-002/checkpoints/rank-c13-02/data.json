@@ -1,0 +1,734 @@
+{
+  "models": {
+    "api": {
+      "model": "gpt-6-luna",
+      "reasoning_effort": "medium",
+      "temperature": null
+    },
+    "embedding": {
+      "id": "sentence-transformers/all-mpnet-base-v2",
+      "revision": "e8c3b32edf5434bc2275fc9bab85f82640a19130"
+    },
+    "models": {
+      "0.5B": {
+        "hidden_size": 896,
+        "id": "Qwen/Qwen2.5-0.5B-Instruct",
+        "layers": 24,
+        "revision": "7ae557604adf67be50417f59c2c2f167def9a775"
+      },
+      "1.5B": {
+        "id": "Qwen/Qwen2.5-1.5B-Instruct",
+        "revision": null
+      },
+      "3B": {
+        "id": "Qwen/Qwen2.5-3B-Instruct",
+        "revision": null
+      },
+      "7B": {
+        "id": "Qwen/Qwen2.5-7B-Instruct",
+        "revision": null
+      }
+    },
+    "primary": "0.5B"
+  },
+  "x": {
+    "aliases": [],
+    "ambiguity": "Low; clearly an educational building.",
+    "audit": {
+      "id": "c13-02",
+      "missing_aliases": [],
+      "reason": "A familiar, clear noun definition for a school building.",
+      "verdict": "pass"
+    },
+    "category": "建築物",
+    "clarity": "Very clear.",
+    "concreteness": "High; a physical structure.",
+    "definition": "A building where students are taught.",
+    "excluded_reasons": [],
+    "familiarity": "Very familiar.",
+    "generation_rank": 2,
+    "id": "c13-02",
+    "name": "school",
+    "pos": "noun"
+  },
+  "y_candidates": [
+    {
+      "aliases": [
+        "schoolroom"
+      ],
+      "ambiguity": "Low; a clearly defined teaching space.",
+      "audit": {
+        "id": "c13-02-y-01",
+        "missing_aliases": [
+          "schoolroom"
+        ],
+        "reason": "A familiar, clear noun definition of a room used for teaching. It is accurate and distinct from a school, with no direct synonym or hypernym/hyponym relation to X.",
+        "verdict": "pass"
+      },
+      "category": "建築物",
+      "clarity": "Very clear.",
+      "concreteness": "High; a physical room.",
+      "definition": "A room where a group of students is taught.",
+      "dxy": 0.15206187963485718,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Very familiar.",
+      "generation_rank": 1,
+      "id": "c13-02-y-01",
+      "name": "classroom",
+      "pair_id": "c13-02-01",
+      "pos": "noun",
+      "rank": 19,
+      "token_diff": 1,
+      "x_id": "c13-02",
+      "x_tokens": 1,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.6979381203651428,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Low; a familiar place for reading and borrowing materials.",
+      "audit": {
+        "id": "c13-02-y-02",
+        "missing_aliases": [],
+        "reason": "A familiar, clear noun definition of a place that keeps materials for public use. It is accurate and distinct from a school, with no direct synonym or hypernym/hyponym relation to X.",
+        "verdict": "pass"
+      },
+      "category": "建築物",
+      "clarity": "Very clear.",
+      "concreteness": "High; a physical place.",
+      "definition": "A building or room where books and other materials are kept for people to use.",
+      "dxy": 0.45004868507385254,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Very familiar.",
+      "generation_rank": 2,
+      "id": "c13-02-y-02",
+      "name": "library",
+      "pair_id": "c13-02-02",
+      "pos": "noun",
+      "rank": 17,
+      "token_diff": 0,
+      "x_id": "c13-02",
+      "x_tokens": 1,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.39995131492614744,
+      "y_tokens": 1
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Low; a clearly defined public building.",
+      "audit": {
+        "id": "c13-02-y-03",
+        "missing_aliases": [],
+        "reason": "A familiar, clear noun definition of a building where objects of interest are displayed. It is accurate and distinct from a school, with no direct synonym or hypernym/hyponym relation to X.",
+        "verdict": "pass"
+      },
+      "category": "建築物",
+      "clarity": "Very clear.",
+      "concreteness": "High; a physical structure.",
+      "definition": "A building where objects of historical, artistic, or scientific interest are displayed.",
+      "dxy": 0.4997217059135437,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Very familiar.",
+      "generation_rank": 3,
+      "id": "c13-02-y-03",
+      "name": "museum",
+      "pair_id": "c13-02-03",
+      "pos": "noun",
+      "rank": 15,
+      "token_diff": 1,
+      "x_id": "c13-02",
+      "x_tokens": 1,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.3502782940864563,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Low; a familiar medical facility.",
+      "audit": {
+        "id": "c13-02-y-04",
+        "missing_aliases": [],
+        "reason": "A familiar, clear noun definition of a building providing medical care. It is accurate, though not every care recipient is necessarily sick or injured; it is distinct from a school, with no direct synonym or hypernym/hyponym relation to X.",
+        "verdict": "pass"
+      },
+      "category": "建築物",
+      "clarity": "Very clear.",
+      "concreteness": "High; a physical structure.",
+      "definition": "A building where sick or injured people receive medical care.",
+      "dxy": 0.5418593883514404,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Very familiar.",
+      "generation_rank": 4,
+      "id": "c13-02-y-04",
+      "name": "hospital",
+      "pair_id": "c13-02-04",
+      "pos": "noun",
+      "rank": 10,
+      "token_diff": 0,
+      "x_id": "c13-02",
+      "x_tokens": 1,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.30814061164855955,
+      "y_tokens": 1
+    },
+    {
+      "aliases": [
+        "medical office"
+      ],
+      "ambiguity": "Low; a clearly defined medical facility.",
+      "audit": {
+        "id": "c13-02-y-05",
+        "missing_aliases": [
+          "medical office"
+        ],
+        "reason": "A clear noun definition of a place providing medical advice or treatment. It is accurate and distinct from a school, with no direct synonym or hypernym/hyponym relation to X.",
+        "verdict": "pass"
+      },
+      "category": "建築物",
+      "clarity": "Clear.",
+      "concreteness": "High; a physical place.",
+      "definition": "A place where people receive medical advice or treatment.",
+      "dxy": 0.7131856679916382,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": true,
+      "familiarity": "Very familiar.",
+      "generation_rank": 5,
+      "id": "c13-02-y-05",
+      "name": "clinic",
+      "pair_id": "c13-02-05",
+      "pos": "noun",
+      "rank": 4,
+      "token_diff": 0,
+      "x_id": "c13-02",
+      "x_tokens": 1,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.1368143320083618,
+      "y_tokens": 1
+    },
+    {
+      "aliases": [
+        "office block"
+      ],
+      "ambiguity": "Low; a familiar type of workplace building.",
+      "audit": {
+        "id": "c13-02-y-06",
+        "missing_aliases": [],
+        "reason": "A familiar, clear noun definition of a workplace building. It is accurate, though somewhat narrower than all possible office buildings; it is distinct from a school, with no direct synonym or hypernym/hyponym relation to X.",
+        "verdict": "pass"
+      },
+      "category": "建築物",
+      "clarity": "Very clear.",
+      "concreteness": "High; a physical structure.",
+      "definition": "A building where people work at desks or conduct business.",
+      "dxy": 0.411166250705719,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Very familiar.",
+      "generation_rank": 6,
+      "id": "c13-02-y-06",
+      "name": "office building",
+      "pair_id": "c13-02-06",
+      "pos": "noun",
+      "rank": 18,
+      "token_diff": 1,
+      "x_id": "c13-02",
+      "x_tokens": 1,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.438833749294281,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [
+        "plant"
+      ],
+      "ambiguity": "Low; a clearly defined industrial building.",
+      "audit": {
+        "id": "c13-02-y-07",
+        "missing_aliases": [
+          "plant"
+        ],
+        "reason": "A familiar, clear noun definition of a building where goods are manufactured. It is accurate and distinct from a school, with no direct synonym or hypernym/hyponym relation to X.",
+        "verdict": "pass"
+      },
+      "category": "建築物",
+      "clarity": "Very clear.",
+      "concreteness": "High; a physical structure.",
+      "definition": "A building where goods are made using machines or workers.",
+      "dxy": 0.5732647180557251,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Very familiar.",
+      "generation_rank": 7,
+      "id": "c13-02-y-07",
+      "name": "factory",
+      "pair_id": "c13-02-07",
+      "pos": "noun",
+      "rank": 8,
+      "token_diff": 0,
+      "x_id": "c13-02",
+      "x_tokens": 1,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.2767352819442749,
+      "y_tokens": 1
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Low; a familiar religious building.",
+      "audit": {
+        "id": "c13-02-y-08",
+        "missing_aliases": [],
+        "reason": "A familiar, clear noun definition of a Christian place of worship. It is accurate and distinct from a school, with no direct synonym or hypernym/hyponym relation to X.",
+        "verdict": "pass"
+      },
+      "category": "建築物",
+      "clarity": "Very clear.",
+      "concreteness": "High; a physical structure.",
+      "definition": "A building where Christians gather for religious services.",
+      "dxy": 0.5105974674224854,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Very familiar.",
+      "generation_rank": 8,
+      "id": "c13-02-y-08",
+      "name": "church",
+      "pair_id": "c13-02-08",
+      "pos": "noun",
+      "rank": 12,
+      "token_diff": 0,
+      "x_id": "c13-02",
+      "x_tokens": 1,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.3394025325775146,
+      "y_tokens": 1
+    },
+    {
+      "aliases": [
+        "masjid"
+      ],
+      "ambiguity": "Low; a clearly defined religious building.",
+      "audit": {
+        "id": "c13-02-y-09",
+        "missing_aliases": [
+          "masjid"
+        ],
+        "reason": "A clear noun definition of a Muslim place of worship. It is accurate and distinct from a school, with no direct synonym or hypernym/hyponym relation to X.",
+        "verdict": "pass"
+      },
+      "category": "建築物",
+      "clarity": "Very clear.",
+      "concreteness": "High; a physical structure.",
+      "definition": "A building where Muslims gather for prayer.",
+      "dxy": 0.5010819435119629,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Familiar.",
+      "generation_rank": 9,
+      "id": "c13-02-y-09",
+      "name": "mosque",
+      "pair_id": "c13-02-09",
+      "pos": "noun",
+      "rank": 14,
+      "token_diff": 1,
+      "x_id": "c13-02",
+      "x_tokens": 1,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.3489180564880371,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [
+        "dwelling",
+        "home",
+        "residence"
+      ],
+      "ambiguity": "Low; a familiar residential building.",
+      "audit": {
+        "id": "c13-02-y-10",
+        "missing_aliases": [
+          "residence",
+          "dwelling"
+        ],
+        "reason": "A familiar, clear noun definition of a residential building. It is accurate for a typical house, though the wording is somewhat narrower than all houses; it is distinct from a school, with no direct synonym or hypernym/hyponym relation to X.",
+        "verdict": "pass"
+      },
+      "category": "建築物",
+      "clarity": "Very clear.",
+      "concreteness": "High; a physical structure.",
+      "definition": "A building where one person or family lives.",
+      "dxy": 0.532602071762085,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Very familiar.",
+      "generation_rank": 10,
+      "id": "c13-02-y-10",
+      "name": "house",
+      "pair_id": "c13-02-10",
+      "pos": "noun",
+      "rank": 11,
+      "token_diff": 0,
+      "x_id": "c13-02",
+      "x_tokens": 1,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.317397928237915,
+      "y_tokens": 1
+    },
+    {
+      "aliases": [
+        "apartment block",
+        "block of flats"
+      ],
+      "ambiguity": "Low; a clearly defined residential building.",
+      "audit": {
+        "id": "c13-02-y-11",
+        "missing_aliases": [
+          "block of flats"
+        ],
+        "reason": "A familiar, clear noun definition of a building containing separate homes. It is accurate and distinct from a school, with no direct synonym or hypernym/hyponym relation to X.",
+        "verdict": "pass"
+      },
+      "category": "建築物",
+      "clarity": "Very clear.",
+      "concreteness": "High; a physical structure.",
+      "definition": "A building divided into separate homes for different households.",
+      "dxy": 0.6084997653961182,
+      "eligible": false,
+      "excluded_reasons": [
+        "token_difference"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "Very familiar.",
+      "generation_rank": 11,
+      "id": "c13-02-y-11",
+      "name": "apartment building",
+      "pair_id": "c13-02-11",
+      "pos": "noun",
+      "rank": null,
+      "token_diff": 2,
+      "x_id": "c13-02",
+      "x_tokens": 1,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.2415002346038818,
+      "y_tokens": 3
+    },
+    {
+      "aliases": [
+        "inn"
+      ],
+      "ambiguity": "Low; a familiar place for temporary lodging.",
+      "audit": {
+        "id": "c13-02-y-12",
+        "missing_aliases": [
+          "inn"
+        ],
+        "reason": "A familiar, clear noun definition of a building offering paid overnight accommodation. It is accurate and distinct from a school, with no direct synonym or hypernym/hyponym relation to X.",
+        "verdict": "pass"
+      },
+      "category": "建築物",
+      "clarity": "Very clear.",
+      "concreteness": "High; a physical structure.",
+      "definition": "A building where travelers can pay to stay overnight.",
+      "dxy": 0.630021333694458,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": true,
+      "familiarity": "Very familiar.",
+      "generation_rank": 12,
+      "id": "c13-02-y-12",
+      "name": "hotel",
+      "pair_id": "c13-02-12",
+      "pos": "noun",
+      "rank": 5,
+      "token_diff": 0,
+      "x_id": "c13-02",
+      "x_tokens": 1,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.21997866630554197,
+      "y_tokens": 1
+    },
+    {
+      "aliases": [
+        "eatery"
+      ],
+      "ambiguity": "Low; a familiar place for eating out.",
+      "audit": {
+        "id": "c13-02-y-13",
+        "missing_aliases": [
+          "eatery"
+        ],
+        "reason": "A familiar, clear noun definition of an establishment where meals are prepared and served for payment. It is accurate and distinct from a school, with no direct synonym or hypernym/hyponym relation to X.",
+        "verdict": "pass"
+      },
+      "category": "建築物",
+      "clarity": "Very clear.",
+      "concreteness": "High; a physical place.",
+      "definition": "A place where people pay to eat meals prepared for them.",
+      "dxy": 0.7265784740447998,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": true,
+      "familiarity": "Very familiar.",
+      "generation_rank": 13,
+      "id": "c13-02-y-13",
+      "name": "restaurant",
+      "pair_id": "c13-02-13",
+      "pos": "noun",
+      "rank": 2,
+      "token_diff": 0,
+      "x_id": "c13-02",
+      "x_tokens": 1,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.12342152595520017,
+      "y_tokens": 1
+    },
+    {
+      "aliases": [
+        "cinema",
+        "movie theatre"
+      ],
+      "ambiguity": "Low; a familiar entertainment venue.",
+      "audit": {
+        "id": "c13-02-y-14",
+        "missing_aliases": [
+          "movie theatre"
+        ],
+        "reason": "A familiar, clear noun definition of a building where films are screened for audiences. It is accurate and distinct from a school, with no direct synonym or hypernym/hyponym relation to X.",
+        "verdict": "pass"
+      },
+      "category": "建築物",
+      "clarity": "Very clear.",
+      "concreteness": "High; a physical structure.",
+      "definition": "A building where films are shown to an audience.",
+      "dxy": 0.4956764578819275,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Very familiar.",
+      "generation_rank": 14,
+      "id": "c13-02-y-14",
+      "name": "movie theater",
+      "pair_id": "c13-02-14",
+      "pos": "noun",
+      "rank": 16,
+      "token_diff": 1,
+      "x_id": "c13-02",
+      "x_tokens": 1,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.3543235421180725,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Low; a clearly defined event venue.",
+      "audit": {
+        "id": "c13-02-y-15",
+        "missing_aliases": [],
+        "reason": "A familiar, clear noun definition of a large venue for sporting or other events. It is accurate and distinct from a school, with no direct synonym or hypernym/hyponym relation to X.",
+        "verdict": "pass"
+      },
+      "category": "建築物",
+      "clarity": "Very clear.",
+      "concreteness": "High; a physical structure.",
+      "definition": "A large structure where people watch sports or other events.",
+      "dxy": 0.5952732563018799,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Very familiar.",
+      "generation_rank": 15,
+      "id": "c13-02-y-15",
+      "name": "stadium",
+      "pair_id": "c13-02-15",
+      "pos": "noun",
+      "rank": 6,
+      "token_diff": 1,
+      "x_id": "c13-02",
+      "x_tokens": 1,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.2547267436981201,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Low; a familiar transportation facility.",
+      "audit": {
+        "id": "c13-02-y-16",
+        "missing_aliases": [],
+        "reason": "A familiar, clear noun definition of an aircraft facility. It is accurate for a typical airport and distinct from a school, with no direct synonym or hypernym/hyponym relation to X.",
+        "verdict": "pass"
+      },
+      "category": "建築物",
+      "clarity": "Very clear.",
+      "concreteness": "High; a physical site with structures.",
+      "definition": "A place with runways and buildings where aircraft take off and land.",
+      "dxy": 0.721352219581604,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": true,
+      "familiarity": "Very familiar.",
+      "generation_rank": 16,
+      "id": "c13-02-y-16",
+      "name": "airport",
+      "pair_id": "c13-02-16",
+      "pos": "noun",
+      "rank": 3,
+      "token_diff": 0,
+      "x_id": "c13-02",
+      "x_tokens": 1,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.12864778041839597,
+      "y_tokens": 1
+    },
+    {
+      "aliases": [
+        "railroad station",
+        "railway station"
+      ],
+      "ambiguity": "Low; a familiar transportation facility.",
+      "audit": {
+        "id": "c13-02-y-17",
+        "missing_aliases": [
+          "railroad station"
+        ],
+        "reason": "A familiar, clear noun definition of a place where passengers board and leave trains. It is accurate and distinct from a school, with no direct synonym or hypernym/hyponym relation to X.",
+        "verdict": "pass"
+      },
+      "category": "建築物",
+      "clarity": "Very clear.",
+      "concreteness": "High; a physical place.",
+      "definition": "A place where passengers board and leave trains.",
+      "dxy": 0.7453280687332153,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": true,
+      "familiarity": "Very familiar.",
+      "generation_rank": 17,
+      "id": "c13-02-y-17",
+      "name": "train station",
+      "pair_id": "c13-02-17",
+      "pos": "noun",
+      "rank": 1,
+      "token_diff": 1,
+      "x_id": "c13-02",
+      "x_tokens": 1,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.10467193126678465,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Low; a clearly defined public building.",
+      "audit": {
+        "id": "c13-02-y-18",
+        "missing_aliases": [],
+        "reason": "A clear noun definition of a building where legal cases are heard and decided. It is accurate and distinct from a school, with no direct synonym or hypernym/hyponym relation to X.",
+        "verdict": "pass"
+      },
+      "category": "建築物",
+      "clarity": "Very clear.",
+      "concreteness": "High; a physical structure.",
+      "definition": "A building where legal cases are heard and decided.",
+      "dxy": 0.5664503574371338,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Familiar.",
+      "generation_rank": 18,
+      "id": "c13-02-y-18",
+      "name": "courthouse",
+      "pair_id": "c13-02-18",
+      "pos": "noun",
+      "rank": 9,
+      "token_diff": 1,
+      "x_id": "c13-02",
+      "x_tokens": 1,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.2835496425628662,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [
+        "penitentiary"
+      ],
+      "ambiguity": "Low; a clearly defined secure facility.",
+      "audit": {
+        "id": "c13-02-y-19",
+        "missing_aliases": [
+          "penitentiary"
+        ],
+        "reason": "A familiar, clear noun definition of a place for the confinement of people convicted of crimes. The wording does not cover all people held in prisons, such as those awaiting trial, but is a reasonable conventional description; it is distinct from a school, with no direct synonym or hypernym/hyponym relation to X.",
+        "verdict": "pass"
+      },
+      "category": "建築物",
+      "clarity": "Very clear.",
+      "concreteness": "High; a physical structure.",
+      "definition": "A building where people are kept as punishment for crimes.",
+      "dxy": 0.5831801891326904,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Very familiar.",
+      "generation_rank": 19,
+      "id": "c13-02-y-19",
+      "name": "prison",
+      "pair_id": "c13-02-19",
+      "pos": "noun",
+      "rank": 7,
+      "token_diff": 1,
+      "x_id": "c13-02",
+      "x_tokens": 1,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.26681981086730955,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [
+        "firehouse"
+      ],
+      "ambiguity": "Low; a familiar emergency-service building.",
+      "audit": {
+        "id": "c13-02-y-20",
+        "missing_aliases": [
+          "firehouse"
+        ],
+        "reason": "A familiar, clear noun definition of a base for firefighters and their equipment. It is accurate and distinct from a school, with no direct synonym or hypernym/hyponym relation to X.",
+        "verdict": "pass"
+      },
+      "category": "建築物",
+      "clarity": "Very clear.",
+      "concreteness": "High; a physical structure.",
+      "definition": "A building where firefighters and their equipment are based.",
+      "dxy": 0.5089713931083679,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Very familiar.",
+      "generation_rank": 20,
+      "id": "c13-02-y-20",
+      "name": "fire station",
+      "pair_id": "c13-02-20",
+      "pos": "noun",
+      "rank": 13,
+      "token_diff": 1,
+      "x_id": "c13-02",
+      "x_tokens": 1,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.34102860689163206,
+      "y_tokens": 2
+    }
+  ]
+}

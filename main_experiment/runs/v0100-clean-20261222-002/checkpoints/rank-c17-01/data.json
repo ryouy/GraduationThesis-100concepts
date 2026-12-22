@@ -1,0 +1,729 @@
+{
+  "models": {
+    "api": {
+      "model": "gpt-6-luna",
+      "reasoning_effort": "medium",
+      "temperature": null
+    },
+    "embedding": {
+      "id": "sentence-transformers/all-mpnet-base-v2",
+      "revision": "e8c3b32edf5434bc2275fc9bab85f82640a19130"
+    },
+    "models": {
+      "0.5B": {
+        "hidden_size": 896,
+        "id": "Qwen/Qwen2.5-0.5B-Instruct",
+        "layers": 24,
+        "revision": "7ae557604adf67be50417f59c2c2f167def9a775"
+      },
+      "1.5B": {
+        "id": "Qwen/Qwen2.5-1.5B-Instruct",
+        "revision": null
+      },
+      "3B": {
+        "id": "Qwen/Qwen2.5-3B-Instruct",
+        "revision": null
+      },
+      "7B": {
+        "id": "Qwen/Qwen2.5-7B-Instruct",
+        "revision": null
+      }
+    },
+    "primary": "0.5B"
+  },
+  "x": {
+    "aliases": [
+      "mount"
+    ],
+    "ambiguity": "Low: clearly refers to a large raised landform.",
+    "audit": {
+      "id": "c17-01",
+      "missing_aliases": [
+        "mount"
+      ],
+      "reason": "The definition is clear and broadly accurate for the common noun “mountain.” The entry is a noun; with X=null, a pairwise relation check is not applicable.",
+      "verdict": "pass"
+    },
+    "category": "自然地形",
+    "clarity": "Very high: the meaning is straightforward.",
+    "concreteness": "High: a physically visible landform.",
+    "definition": "A large natural elevation of the Earth's surface, rising prominently above the surrounding land.",
+    "excluded_reasons": [],
+    "familiarity": "Very high: a common everyday word.",
+    "generation_rank": 1,
+    "id": "c17-01",
+    "name": "mountain",
+    "pos": "noun"
+  },
+  "y_candidates": [
+    {
+      "aliases": [
+        "vale"
+      ],
+      "ambiguity": "Low: a familiar landform with a clear meaning.",
+      "audit": {
+        "id": "c17-01-y-01",
+        "missing_aliases": [
+          "vale"
+        ],
+        "reason": "Familiar noun; the definition is clear and accurate, and it is neither synonymous with nor a direct hypernym or hyponym of the reference concept.",
+        "verdict": "pass"
+      },
+      "category": "自然地形",
+      "clarity": "Very clear: the definition identifies its position and shape.",
+      "concreteness": "High: a visible natural feature.",
+      "definition": "A low area of land between hills or mountains, often containing a river.",
+      "dxy": 0.3624539375305176,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "High: a common geographic term.",
+      "generation_rank": 1,
+      "id": "c17-01-y-01",
+      "name": "valley",
+      "pair_id": "c17-01-01",
+      "pos": "noun",
+      "rank": 12,
+      "token_diff": 0,
+      "x_id": "c17-01",
+      "x_tokens": 2,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.4875460624694824,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [
+        "tableland"
+      ],
+      "ambiguity": "Low: a distinct elevated landform.",
+      "audit": {
+        "id": "c17-01-y-02",
+        "missing_aliases": [
+          "tableland"
+        ],
+        "reason": "Recognizable noun; the definition is clear and accurate. It is not a synonym or direct hypernym or hyponym of the reference concept.",
+        "verdict": "pass"
+      },
+      "category": "自然地形",
+      "clarity": "Clear: the defining height and flat surface are stated.",
+      "concreteness": "High: a physically visible landform.",
+      "definition": "An area of high land with a broad, relatively flat surface.",
+      "dxy": 0.19607484340667725,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Moderate: widely recognized but less common in everyday speech.",
+      "generation_rank": 2,
+      "id": "c17-01-y-02",
+      "name": "plateau",
+      "pair_id": "c17-01-02",
+      "pos": "noun",
+      "rank": 19,
+      "token_diff": 0,
+      "x_id": "c17-01",
+      "x_tokens": 2,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.6539251565933227,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [
+        "gorge"
+      ],
+      "ambiguity": "Low: a clearly defined landform.",
+      "audit": {
+        "id": "c17-01-y-03",
+        "missing_aliases": [
+          "gorge"
+        ],
+        "reason": "Familiar noun; the definition is clear and broadly accurate. It is not a synonym or direct hypernym or hyponym of the reference concept.",
+        "verdict": "pass"
+      },
+      "category": "自然地形",
+      "clarity": "Very clear: its shape and formation are described.",
+      "concreteness": "High: a visible natural feature.",
+      "definition": "A deep, narrow valley with steep sides, often carved by a river.",
+      "dxy": 0.41978567838668823,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "High: a well-known geographic term.",
+      "generation_rank": 3,
+      "id": "c17-01-y-03",
+      "name": "canyon",
+      "pair_id": "c17-01-03",
+      "pos": "noun",
+      "rank": 10,
+      "token_diff": 1,
+      "x_id": "c17-01",
+      "x_tokens": 2,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.43021432161331175,
+      "y_tokens": 3
+    },
+    {
+      "aliases": [
+        "flatland"
+      ],
+      "ambiguity": "Low: a familiar type of landform.",
+      "audit": {
+        "id": "c17-01-y-04",
+        "missing_aliases": [
+          "flatland"
+        ],
+        "reason": "Familiar noun; the definition is clear and accurate. It is not a synonym or direct hypernym or hyponym of the reference concept.",
+        "verdict": "pass"
+      },
+      "category": "自然地形",
+      "clarity": "Very clear: the flat terrain is plainly described.",
+      "concreteness": "High: a visible expanse of land.",
+      "definition": "A broad area of mostly flat land with few changes in elevation.",
+      "dxy": 0.2854353189468384,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "High: a common everyday word.",
+      "generation_rank": 4,
+      "id": "c17-01-y-04",
+      "name": "plain",
+      "pair_id": "c17-01-04",
+      "pos": "noun",
+      "rank": 17,
+      "token_diff": 1,
+      "x_id": "c17-01",
+      "x_tokens": 2,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.5645646810531616,
+      "y_tokens": 1
+    },
+    {
+      "aliases": [
+        "precipice"
+      ],
+      "ambiguity": "Low: a recognizable physical feature.",
+      "audit": {
+        "id": "c17-01-y-05",
+        "missing_aliases": [
+          "precipice"
+        ],
+        "reason": "Familiar noun; the definition is clear and accurate. It is not a synonym or direct hypernym or hyponym of the reference concept.",
+        "verdict": "pass"
+      },
+      "category": "自然地形",
+      "clarity": "Clear: its steepness and typical setting are stated.",
+      "concreteness": "High: a visible landform.",
+      "definition": "A steep rock face or slope, often found at the edge of land.",
+      "dxy": 0.3366320729255676,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "High: a common word.",
+      "generation_rank": 5,
+      "id": "c17-01-y-05",
+      "name": "cliff",
+      "pair_id": "c17-01-05",
+      "pos": "noun",
+      "rank": 16,
+      "token_diff": 0,
+      "x_id": "c17-01",
+      "x_tokens": 2,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.5133679270744324,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [
+        "ridgeline"
+      ],
+      "ambiguity": "Moderate: the term can describe several kinds of raised lines.",
+      "audit": {
+        "id": "c17-01-y-06",
+        "missing_aliases": [
+          "ridgeline"
+        ],
+        "reason": "Familiar geographic noun; the definition is clear and broadly accurate despite allowing varied ridge forms. It is not a synonym or direct hypernym or hyponym of the reference concept.",
+        "verdict": "pass"
+      },
+      "category": "自然地形",
+      "clarity": "Clear: the elongated raised shape is specified.",
+      "concreteness": "High: a visible landform.",
+      "definition": "A long, narrow stretch of raised land, often forming the top of a slope.",
+      "dxy": 0.2312479019165039,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Moderate: common in geographic descriptions.",
+      "generation_rank": 6,
+      "id": "c17-01-y-06",
+      "name": "ridge",
+      "pair_id": "c17-01-06",
+      "pos": "noun",
+      "rank": 18,
+      "token_diff": 1,
+      "x_id": "c17-01",
+      "x_tokens": 2,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.6187520980834961,
+      "y_tokens": 1
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Low: a recognizable geological feature.",
+      "audit": {
+        "id": "c17-01-y-07",
+        "missing_aliases": [],
+        "reason": "Familiar noun; the definition clearly describes a volcanic vent and is an accepted sense of the term. It is not a synonym or direct hypernym or hyponym of the reference concept.",
+        "verdict": "pass"
+      },
+      "category": "自然地形",
+      "clarity": "Clear: the opening and its activity are described.",
+      "concreteness": "High: a physical feature of the Earth's surface.",
+      "definition": "An opening in Earth's crust through which molten rock, ash, and gases can erupt.",
+      "dxy": 0.36228156089782715,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "High: a common science and everyday word.",
+      "generation_rank": 7,
+      "id": "c17-01-y-07",
+      "name": "volcano",
+      "pair_id": "c17-01-07",
+      "pos": "noun",
+      "rank": 13,
+      "token_diff": 0,
+      "x_id": "c17-01",
+      "x_tokens": 2,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.48771843910217283,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Low: a distinct body of moving ice.",
+      "audit": {
+        "id": "c17-01-y-08",
+        "missing_aliases": [],
+        "reason": "Recognizable noun; the definition is clear and accurate. It is not a synonym or direct hypernym or hyponym of the reference concept.",
+        "verdict": "pass"
+      },
+      "category": "自然地形",
+      "clarity": "Very clear: its material and movement are stated.",
+      "concreteness": "High: a visible natural feature.",
+      "definition": "A large mass of ice that moves slowly over land.",
+      "dxy": 0.48449575901031494,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": true,
+      "familiarity": "Moderate: widely known, though not encountered everywhere.",
+      "generation_rank": 8,
+      "id": "c17-01-y-08",
+      "name": "glacier",
+      "pair_id": "c17-01-08",
+      "pos": "noun",
+      "rank": 4,
+      "token_diff": 0,
+      "x_id": "c17-01",
+      "x_tokens": 2,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.36550424098968504,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [
+        "cascade",
+        "falls"
+      ],
+      "ambiguity": "Low: a clearly recognizable natural feature.",
+      "audit": {
+        "id": "c17-01-y-09",
+        "missing_aliases": [
+          "cascade"
+        ],
+        "reason": "Familiar noun; the definition is clear and accurate, and the listed alternate name is appropriate. It is not a synonym or direct hypernym or hyponym of the reference concept.",
+        "verdict": "pass"
+      },
+      "category": "自然地形",
+      "clarity": "Very clear: the movement of water is described.",
+      "concreteness": "High: a visible feature of flowing water.",
+      "definition": "A place where a river or stream drops steeply over a ledge.",
+      "dxy": 0.4464712142944336,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "High: a common word.",
+      "generation_rank": 9,
+      "id": "c17-01-y-09",
+      "name": "waterfall",
+      "pair_id": "c17-01-09",
+      "pos": "noun",
+      "rank": 6,
+      "token_diff": 0,
+      "x_id": "c17-01",
+      "x_tokens": 2,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.4035287857055664,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Low: a familiar natural watercourse.",
+      "audit": {
+        "id": "c17-01-y-10",
+        "missing_aliases": [],
+        "reason": "Very familiar noun; the definition is clear and broadly accurate. It is not a synonym or direct hypernym or hyponym of the reference concept.",
+        "verdict": "pass"
+      },
+      "category": "自然地形",
+      "clarity": "Clear: its flow and possible destinations are given.",
+      "concreteness": "High: a visible body of moving water.",
+      "definition": "A large natural stream of water flowing across land toward a sea, lake, or another river.",
+      "dxy": 0.42138105630874634,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Very high: a common everyday word.",
+      "generation_rank": 10,
+      "id": "c17-01-y-10",
+      "name": "river",
+      "pair_id": "c17-01-10",
+      "pos": "noun",
+      "rank": 9,
+      "token_diff": 1,
+      "x_id": "c17-01",
+      "x_tokens": 2,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.42861894369125364,
+      "y_tokens": 1
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Low: a familiar geographic feature.",
+      "audit": {
+        "id": "c17-01-y-11",
+        "missing_aliases": [],
+        "reason": "Very familiar noun; the definition is clear and accurate as a general description. It is not a synonym or direct hypernym or hyponym of the reference concept.",
+        "verdict": "pass"
+      },
+      "category": "自然地形",
+      "clarity": "Very clear: its defining setting is stated.",
+      "concreteness": "High: a visible body of water.",
+      "definition": "A large body of water surrounded by land.",
+      "dxy": 0.4916665554046631,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": true,
+      "familiarity": "Very high: a common everyday word.",
+      "generation_rank": 11,
+      "id": "c17-01-y-11",
+      "name": "lake",
+      "pair_id": "c17-01-11",
+      "pos": "noun",
+      "rank": 3,
+      "token_diff": 1,
+      "x_id": "c17-01",
+      "x_tokens": 2,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.3583334445953369,
+      "y_tokens": 1
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Low: a familiar large-scale geographic feature.",
+      "audit": {
+        "id": "c17-01-y-12",
+        "missing_aliases": [],
+        "reason": "Very familiar noun; the definition is clear and accurate. It is not a synonym or direct hypernym or hyponym of the reference concept.",
+        "verdict": "pass"
+      },
+      "category": "自然地形",
+      "clarity": "Very clear: its size and composition are specified.",
+      "concreteness": "High: a physical body of water.",
+      "definition": "A vast body of salt water that covers much of Earth's surface.",
+      "dxy": 0.3585268259048462,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Very high: a common everyday word.",
+      "generation_rank": 12,
+      "id": "c17-01-y-12",
+      "name": "ocean",
+      "pair_id": "c17-01-12",
+      "pos": "noun",
+      "rank": 14,
+      "token_diff": 0,
+      "x_id": "c17-01",
+      "x_tokens": 2,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.4914731740951538,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [
+        "isle"
+      ],
+      "ambiguity": "Low: a clearly defined geographic feature.",
+      "audit": {
+        "id": "c17-01-y-13",
+        "missing_aliases": [
+          "isle"
+        ],
+        "reason": "Very familiar noun; the definition is clear and accurate. It is not a synonym or direct hypernym or hyponym of the reference concept.",
+        "verdict": "pass"
+      },
+      "category": "自然地形",
+      "clarity": "Very clear: its defining relationship to water is stated.",
+      "concreteness": "High: a visible area of land.",
+      "definition": "An area of land completely surrounded by water.",
+      "dxy": 0.4047602415084839,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Very high: a common everyday word.",
+      "generation_rank": 13,
+      "id": "c17-01-y-13",
+      "name": "island",
+      "pair_id": "c17-01-13",
+      "pos": "noun",
+      "rank": 11,
+      "token_diff": 0,
+      "x_id": "c17-01",
+      "x_tokens": 2,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.4452397584915161,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Low: a distinct geographic feature.",
+      "audit": {
+        "id": "c17-01-y-14",
+        "missing_aliases": [],
+        "reason": "Familiar noun; the definition is clear and accurate. It is not a synonym or direct hypernym or hyponym of the reference concept.",
+        "verdict": "pass"
+      },
+      "category": "自然地形",
+      "clarity": "Clear: its connection to land and water is explained.",
+      "concreteness": "High: a visible area of land.",
+      "definition": "An area of land mostly surrounded by water and connected to a larger landmass.",
+      "dxy": 0.3453338146209717,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Moderate: a common geography term.",
+      "generation_rank": 14,
+      "id": "c17-01-y-14",
+      "name": "peninsula",
+      "pair_id": "c17-01-14",
+      "pos": "noun",
+      "rank": 15,
+      "token_diff": 0,
+      "x_id": "c17-01",
+      "x_tokens": 2,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.5046661853790283,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [
+        "cavern"
+      ],
+      "ambiguity": "Low: a familiar natural feature.",
+      "audit": {
+        "id": "c17-01-y-15",
+        "missing_aliases": [],
+        "reason": "Familiar noun; the definition is clear and accurate, and the listed alternate name is appropriate. It is not a synonym or direct hypernym or hyponym of the reference concept.",
+        "verdict": "pass"
+      },
+      "category": "自然地形",
+      "clarity": "Very clear: its form and setting are described.",
+      "concreteness": "High: a physical hollow in rock or earth.",
+      "definition": "A natural hollow in the ground or in the side of a hill or cliff.",
+      "dxy": 0.43476319313049316,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "High: a common word.",
+      "generation_rank": 15,
+      "id": "c17-01-y-15",
+      "name": "cave",
+      "pair_id": "c17-01-15",
+      "pos": "noun",
+      "rank": 7,
+      "token_diff": 0,
+      "x_id": "c17-01",
+      "x_tokens": 2,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.4152368068695068,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Low: a familiar type of region.",
+      "audit": {
+        "id": "c17-01-y-16",
+        "missing_aliases": [],
+        "reason": "Very familiar noun; the definition is clear and broadly accurate. It is not a synonym or direct hypernym or hyponym of the reference concept.",
+        "verdict": "pass"
+      },
+      "category": "自然地形",
+      "clarity": "Very clear: its defining lack of rainfall is stated.",
+      "concreteness": "High: a visible landscape.",
+      "definition": "A dry region of land that receives very little rain.",
+      "dxy": 0.4213956594467163,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Very high: a common everyday word.",
+      "generation_rank": 16,
+      "id": "c17-01-y-16",
+      "name": "desert",
+      "pair_id": "c17-01-16",
+      "pos": "noun",
+      "rank": 8,
+      "token_diff": 0,
+      "x_id": "c17-01",
+      "x_tokens": 2,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.42860434055328367,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [
+        "woods"
+      ],
+      "ambiguity": "Low: a familiar landscape type.",
+      "audit": {
+        "id": "c17-01-y-17",
+        "missing_aliases": [
+          "woods"
+        ],
+        "reason": "Very familiar noun; the definition is clear and broadly accurate. It is not a synonym or direct hypernym or hyponym of the reference concept.",
+        "verdict": "pass"
+      },
+      "category": "自然地形",
+      "clarity": "Very clear: its characteristic vegetation is specified.",
+      "concreteness": "High: a visible natural environment.",
+      "definition": "A large area of land covered chiefly with trees.",
+      "dxy": 0.45527827739715576,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": true,
+      "familiarity": "Very high: a common everyday word.",
+      "generation_rank": 17,
+      "id": "c17-01-y-17",
+      "name": "forest",
+      "pair_id": "c17-01-17",
+      "pos": "noun",
+      "rank": 5,
+      "token_diff": 1,
+      "x_id": "c17-01",
+      "x_tokens": 2,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.3947217226028442,
+      "y_tokens": 1
+    },
+    {
+      "aliases": [
+        "flatland"
+      ],
+      "ambiguity": "Low: a familiar type of landform.",
+      "audit": {
+        "id": "c17-01-y-18",
+        "missing_aliases": [
+          "flatland"
+        ],
+        "reason": "Familiar noun; the definition is clear and accurate. It is not a synonym or direct hypernym or hyponym of the reference concept.",
+        "verdict": "pass"
+      },
+      "category": "自然地形",
+      "clarity": "Very clear: the flat terrain is plainly described.",
+      "concreteness": "High: a visible expanse of land.",
+      "definition": "A broad area of mostly flat land with few changes in elevation.",
+      "dxy": 0.2854353189468384,
+      "eligible": false,
+      "excluded_reasons": [
+        "duplicate_Y_name"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "High: a common everyday word.",
+      "generation_rank": 18,
+      "id": "c17-01-y-18",
+      "name": "plain",
+      "pair_id": "c17-01-18",
+      "pos": "noun",
+      "rank": null,
+      "token_diff": 1,
+      "x_id": "c17-01",
+      "x_tokens": 2,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.5645646810531616,
+      "y_tokens": 1
+    },
+    {
+      "aliases": [
+        "edifice"
+      ],
+      "ambiguity": "Low: a familiar constructed object.",
+      "audit": {
+        "id": "c17-01-y-19",
+        "missing_aliases": [
+          "edifice"
+        ],
+        "reason": "Very familiar noun; the definition is clear and broadly accurate, though general. It is not a synonym or direct hypernym or hyponym of the reference concept.",
+        "verdict": "pass"
+      },
+      "category": "自然地形",
+      "clarity": "Very clear: its basic form and purpose are stated.",
+      "concreteness": "High: a visible physical structure.",
+      "definition": "A structure with walls and a roof, made for people to use.",
+      "dxy": 0.5587170720100403,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": true,
+      "familiarity": "Very high: a common everyday word.",
+      "generation_rank": 19,
+      "id": "c17-01-y-19",
+      "name": "building",
+      "pair_id": "c17-01-19",
+      "pos": "noun",
+      "rank": 1,
+      "token_diff": 1,
+      "x_id": "c17-01",
+      "x_tokens": 2,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.2912829279899597,
+      "y_tokens": 1
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Low: a familiar atmospheric feature.",
+      "audit": {
+        "id": "c17-01-y-20",
+        "missing_aliases": [],
+        "reason": "Very familiar noun; the definition is clear and accurate. It is not a synonym or direct hypernym or hyponym of the reference concept.",
+        "verdict": "pass"
+      },
+      "category": "自然地形",
+      "clarity": "Clear: its composition and location are described.",
+      "concreteness": "High: a visible natural phenomenon.",
+      "definition": "A visible mass of tiny water droplets or ice crystals floating in the atmosphere.",
+      "dxy": 0.49211204051971436,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": true,
+      "familiarity": "Very high: a common everyday word.",
+      "generation_rank": 20,
+      "id": "c17-01-y-20",
+      "name": "cloud",
+      "pair_id": "c17-01-20",
+      "pos": "noun",
+      "rank": 2,
+      "token_diff": 1,
+      "x_id": "c17-01",
+      "x_tokens": 2,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.3578879594802856,
+      "y_tokens": 1
+    }
+  ]
+}

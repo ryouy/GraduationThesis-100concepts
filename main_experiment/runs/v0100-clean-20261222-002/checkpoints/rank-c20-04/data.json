@@ -1,0 +1,749 @@
+{
+  "models": {
+    "api": {
+      "model": "gpt-6-luna",
+      "reasoning_effort": "medium",
+      "temperature": null
+    },
+    "embedding": {
+      "id": "sentence-transformers/all-mpnet-base-v2",
+      "revision": "e8c3b32edf5434bc2275fc9bab85f82640a19130"
+    },
+    "models": {
+      "0.5B": {
+        "hidden_size": 896,
+        "id": "Qwen/Qwen2.5-0.5B-Instruct",
+        "layers": 24,
+        "revision": "7ae557604adf67be50417f59c2c2f167def9a775"
+      },
+      "1.5B": {
+        "id": "Qwen/Qwen2.5-1.5B-Instruct",
+        "revision": null
+      },
+      "3B": {
+        "id": "Qwen/Qwen2.5-3B-Instruct",
+        "revision": null
+      },
+      "7B": {
+        "id": "Qwen/Qwen2.5-7B-Instruct",
+        "revision": null
+      }
+    },
+    "primary": "0.5B"
+  },
+  "x": {
+    "aliases": [
+      "table knife"
+    ],
+    "ambiguity": "Medium; knives have many uses beyond dining.",
+    "audit": {
+      "id": "c20-04",
+      "missing_aliases": [],
+      "reason": "The definition accurately describes a table knife, a common tableware sense of “knife”; the broader word is acknowledged as more ambiguous.",
+      "verdict": "pass"
+    },
+    "category": "食器",
+    "clarity": "Clear when specified as tableware.",
+    "concreteness": "High; a tangible object.",
+    "definition": "A table knife is a utensil with a handle and a blade used for cutting food.",
+    "excluded_reasons": [
+      "duplicate_X_name_or_alias"
+    ],
+    "familiarity": "Very familiar in everyday life.",
+    "generation_rank": 4,
+    "id": "c20-04",
+    "name": "knife",
+    "pos": "noun"
+  },
+  "y_candidates": [
+    {
+      "aliases": [],
+      "ambiguity": "Low; usually refers to an eating utensil.",
+      "audit": {
+        "id": "c20-04-y-01",
+        "missing_aliases": [],
+        "reason": "Fork is a familiar noun, and the definition clearly and accurately describes the eating utensil. It is neither synonymous with nor a direct hypernym or hyponym of knife.",
+        "verdict": "pass"
+      },
+      "category": "食器",
+      "clarity": "Clear and easy to identify.",
+      "concreteness": "High; a tangible object.",
+      "definition": "A fork is an eating utensil with a handle and several prongs for lifting food.",
+      "dxy": 0.410768985748291,
+      "eligible": false,
+      "excluded_reasons": [
+        "X_ineligible"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "Very familiar in everyday life.",
+      "generation_rank": 1,
+      "id": "c20-04-y-01",
+      "name": "fork",
+      "pair_id": "c20-04-01",
+      "pos": "noun",
+      "rank": null,
+      "token_diff": 0,
+      "x_id": "c20-04",
+      "x_tokens": 1,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.43923101425170896,
+      "y_tokens": 1
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Low; usually refers to an eating utensil.",
+      "audit": {
+        "id": "c20-04-y-02",
+        "missing_aliases": [],
+        "reason": "Spoon is a familiar noun, and the definition clearly and accurately describes the utensil. It is neither synonymous with nor a direct hypernym or hyponym of knife.",
+        "verdict": "pass"
+      },
+      "category": "食器",
+      "clarity": "Clear and easy to identify.",
+      "concreteness": "High; a tangible object.",
+      "definition": "A spoon is an eating utensil with a shallow bowl and a handle.",
+      "dxy": 0.4725504517555237,
+      "eligible": false,
+      "excluded_reasons": [
+        "X_ineligible"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "Very familiar in everyday life.",
+      "generation_rank": 2,
+      "id": "c20-04-y-02",
+      "name": "spoon",
+      "pair_id": "c20-04-02",
+      "pos": "noun",
+      "rank": null,
+      "token_diff": 1,
+      "x_id": "c20-04",
+      "x_tokens": 1,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.3774495482444763,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [
+        "chopping board"
+      ],
+      "ambiguity": "Low; its kitchen use is clear.",
+      "audit": {
+        "id": "c20-04-y-03",
+        "missing_aliases": [],
+        "reason": "Cutting board is a familiar noun, and the definition accurately describes its food-preparation use. Chopping board is already listed as an alias; it is not a synonym, direct hypernym, or direct hyponym of knife.",
+        "verdict": "pass"
+      },
+      "category": "食器",
+      "clarity": "Clear when described as a kitchen surface.",
+      "concreteness": "High; a tangible object.",
+      "definition": "A cutting board is a flat surface used to protect a counter while food is cut.",
+      "dxy": 0.3671320676803589,
+      "eligible": false,
+      "excluded_reasons": [
+        "X_ineligible",
+        "token_difference"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "Very familiar in home kitchens.",
+      "generation_rank": 3,
+      "id": "c20-04-y-03",
+      "name": "cutting board",
+      "pair_id": "c20-04-03",
+      "pos": "noun",
+      "rank": null,
+      "token_diff": 2,
+      "x_id": "c20-04",
+      "x_tokens": 1,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.4828679323196411,
+      "y_tokens": 3
+    },
+    {
+      "aliases": [
+        "plate"
+      ],
+      "ambiguity": "Low; its tableware use is clear.",
+      "audit": {
+        "id": "c20-04-y-04",
+        "missing_aliases": [
+          "plate"
+        ],
+        "reason": "Dinner plate is a familiar noun, and the definition clearly describes a dish used to serve a meal. It is neither synonymous with nor a direct hypernym or hyponym of knife.",
+        "verdict": "pass"
+      },
+      "category": "食器",
+      "clarity": "Clear and easy to identify.",
+      "concreteness": "High; a tangible object.",
+      "definition": "A dinner plate is a flat dish on which a meal is served.",
+      "dxy": 0.4699942469596863,
+      "eligible": false,
+      "excluded_reasons": [
+        "X_ineligible",
+        "token_difference"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "Very familiar in everyday life.",
+      "generation_rank": 4,
+      "id": "c20-04-y-04",
+      "name": "dinner plate",
+      "pair_id": "c20-04-04",
+      "pos": "noun",
+      "rank": null,
+      "token_diff": 2,
+      "x_id": "c20-04",
+      "x_tokens": 1,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.3800057530403137,
+      "y_tokens": 3
+    },
+    {
+      "aliases": [
+        "serviette"
+      ],
+      "ambiguity": "Low; the dining sense is common.",
+      "audit": {
+        "id": "c20-04-y-05",
+        "missing_aliases": [
+          "serviette"
+        ],
+        "reason": "Napkin is a familiar noun, and the definition accurately describes its use during meals. It is neither synonymous with nor a direct hypernym or hyponym of knife.",
+        "verdict": "pass"
+      },
+      "category": "食器",
+      "clarity": "Clear in a dining context.",
+      "concreteness": "High; a tangible object.",
+      "definition": "A napkin is a piece of cloth or paper used to wipe the mouth and hands during a meal.",
+      "dxy": 0.459392786026001,
+      "eligible": false,
+      "excluded_reasons": [
+        "X_ineligible"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "Very familiar in everyday life.",
+      "generation_rank": 5,
+      "id": "c20-04-y-05",
+      "name": "napkin",
+      "pair_id": "c20-04-05",
+      "pos": "noun",
+      "rank": null,
+      "token_diff": 1,
+      "x_id": "c20-04",
+      "x_tokens": 1,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.390607213973999,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [
+        "tray"
+      ],
+      "ambiguity": "Low; its carrying purpose is clear.",
+      "audit": {
+        "id": "c20-04-y-06",
+        "missing_aliases": [],
+        "reason": "Serving tray is a familiar noun, and the definition clearly and accurately describes its carrying purpose. Tray is already listed as an alias; it is not a synonym, direct hypernym, or direct hyponym of knife.",
+        "verdict": "pass"
+      },
+      "category": "食器",
+      "clarity": "Clear and easy to identify.",
+      "concreteness": "High; a tangible object.",
+      "definition": "A serving tray is a flat container used to carry food and drinks.",
+      "dxy": 0.5480412244796753,
+      "eligible": false,
+      "excluded_reasons": [
+        "X_ineligible",
+        "token_difference"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "Common in homes and restaurants.",
+      "generation_rank": 6,
+      "id": "c20-04-y-06",
+      "name": "serving tray",
+      "pair_id": "c20-04-06",
+      "pos": "noun",
+      "rank": null,
+      "token_diff": 2,
+      "x_id": "c20-04",
+      "x_tokens": 1,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.3019587755203247,
+      "y_tokens": 3
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Low; generally refers to the cutting tool.",
+      "audit": {
+        "id": "c20-04-y-07",
+        "missing_aliases": [],
+        "reason": "Scissors is a familiar noun for a cutting tool, and the definition is clear and broadly accurate. Its plural form is appropriate; it is neither synonymous with nor a direct hypernym or hyponym of knife.",
+        "verdict": "pass"
+      },
+      "category": "食器",
+      "clarity": "Clear and easy to identify.",
+      "concreteness": "High; a tangible object.",
+      "definition": "Scissors are a tool with two pivoted blades used for cutting materials.",
+      "dxy": 0.5084457397460938,
+      "eligible": false,
+      "excluded_reasons": [
+        "X_ineligible"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "Very familiar in everyday life.",
+      "generation_rank": 7,
+      "id": "c20-04-y-07",
+      "name": "scissors",
+      "pair_id": "c20-04-07",
+      "pos": "noun",
+      "rank": null,
+      "token_diff": 1,
+      "x_id": "c20-04",
+      "x_tokens": 1,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.34155426025390623,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Low; its kitchen function is clear.",
+      "audit": {
+        "id": "c20-04-y-08",
+        "missing_aliases": [],
+        "reason": "Can opener is a familiar noun, and the definition clearly describes its function. It is neither synonymous with nor a direct hypernym or hyponym of knife.",
+        "verdict": "pass"
+      },
+      "category": "食器",
+      "clarity": "Clear and easy to identify.",
+      "concreteness": "High; a tangible object.",
+      "definition": "A can opener is a device used to remove the lid of a metal can.",
+      "dxy": 0.7101137638092041,
+      "eligible": false,
+      "excluded_reasons": [
+        "X_ineligible"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "Common in home kitchens.",
+      "generation_rank": 8,
+      "id": "c20-04-y-08",
+      "name": "can opener",
+      "pair_id": "c20-04-08",
+      "pos": "noun",
+      "rank": null,
+      "token_diff": 1,
+      "x_id": "c20-04",
+      "x_tokens": 1,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.13988623619079588,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [
+        "peeler"
+      ],
+      "ambiguity": "Low; its food-preparation purpose is clear.",
+      "audit": {
+        "id": "c20-04-y-09",
+        "missing_aliases": [],
+        "reason": "Vegetable peeler is a familiar noun, and the definition clearly and accurately describes its food-preparation use. Peeler is already listed as an alias; it is not a synonym, direct hypernym, or direct hyponym of knife.",
+        "verdict": "pass"
+      },
+      "category": "食器",
+      "clarity": "Clear when described as a kitchen tool.",
+      "concreteness": "High; a tangible object.",
+      "definition": "A vegetable peeler is a handheld tool used to remove the skin from fruits and vegetables.",
+      "dxy": 0.5916116237640381,
+      "eligible": false,
+      "excluded_reasons": [
+        "X_ineligible",
+        "token_difference"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "Common in home kitchens.",
+      "generation_rank": 9,
+      "id": "c20-04-y-09",
+      "name": "vegetable peeler",
+      "pair_id": "c20-04-09",
+      "pos": "noun",
+      "rank": null,
+      "token_diff": 3,
+      "x_id": "c20-04",
+      "x_tokens": 1,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.2583883762359619,
+      "y_tokens": 4
+    },
+    {
+      "aliases": [
+        "turner"
+      ],
+      "ambiguity": "Medium; the word can refer to different utensils.",
+      "audit": {
+        "id": "c20-04-y-10",
+        "missing_aliases": [
+          "turner"
+        ],
+        "reason": "Spatula is a familiar noun, and the definition describes common kitchen uses clearly. The word has other senses, but the context resolves the ambiguity; it is neither synonymous with nor a direct hypernym or hyponym of knife.",
+        "verdict": "pass"
+      },
+      "category": "食器",
+      "clarity": "Clear when its kitchen use is specified.",
+      "concreteness": "High; a tangible object.",
+      "definition": "A spatula is a broad, flat utensil used for lifting, spreading, or turning food.",
+      "dxy": 0.5193228721618652,
+      "eligible": false,
+      "excluded_reasons": [
+        "X_ineligible",
+        "token_difference"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "Common in home kitchens.",
+      "generation_rank": 10,
+      "id": "c20-04-y-10",
+      "name": "spatula",
+      "pair_id": "c20-04-10",
+      "pos": "noun",
+      "rank": null,
+      "token_diff": 2,
+      "x_id": "c20-04",
+      "x_tokens": 1,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.33067712783813474,
+      "y_tokens": 3
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Low; the gripping tool is the common sense.",
+      "audit": {
+        "id": "c20-04-y-11",
+        "missing_aliases": [],
+        "reason": "Tongs is a familiar noun, and the definition clearly describes the gripping tool. It is neither synonymous with nor a direct hypernym or hyponym of knife.",
+        "verdict": "pass"
+      },
+      "category": "食器",
+      "clarity": "Clear and easy to identify.",
+      "concreteness": "High; a tangible object.",
+      "definition": "Tongs are a tool with two arms used to grasp and lift objects.",
+      "dxy": 0.5887229442596436,
+      "eligible": false,
+      "excluded_reasons": [
+        "X_ineligible"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "Common in kitchens and at serving tables.",
+      "generation_rank": 11,
+      "id": "c20-04-y-11",
+      "name": "tongs",
+      "pair_id": "c20-04-11",
+      "pos": "noun",
+      "rank": null,
+      "token_diff": 1,
+      "x_id": "c20-04",
+      "x_tokens": 1,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.2612770557403564,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Medium; it can also mean the act of moving quickly.",
+      "audit": {
+        "id": "c20-04-y-12",
+        "missing_aliases": [],
+        "reason": "Whisk is a familiar noun, and the kitchen context makes the accurate definition clear despite other meanings of the word. It is neither synonymous with nor a direct hypernym or hyponym of knife.",
+        "verdict": "pass"
+      },
+      "category": "食器",
+      "clarity": "Clear when specified as a kitchen utensil.",
+      "concreteness": "High; a tangible object.",
+      "definition": "A whisk is a kitchen utensil made of looped wires and used to beat or mix ingredients.",
+      "dxy": 0.5601835250854492,
+      "eligible": false,
+      "excluded_reasons": [
+        "X_ineligible"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "Common in home kitchens.",
+      "generation_rank": 12,
+      "id": "c20-04-y-12",
+      "name": "whisk",
+      "pair_id": "c20-04-12",
+      "pos": "noun",
+      "rank": null,
+      "token_diff": 1,
+      "x_id": "c20-04",
+      "x_tokens": 1,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.28981647491455076,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Medium; the word has other meanings and uses.",
+      "audit": {
+        "id": "c20-04-y-13",
+        "missing_aliases": [],
+        "reason": "Saw is a familiar noun, and the definition accurately describes the cutting-tool sense; the word's other meanings do not make this definition unclear. It is neither synonymous with nor a direct hypernym or hyponym of knife.",
+        "verdict": "pass"
+      },
+      "category": "食器",
+      "clarity": "Clear when described as a cutting tool.",
+      "concreteness": "High; a tangible object.",
+      "definition": "A saw is a tool with a toothed edge used for cutting hard materials.",
+      "dxy": 0.5500550866127014,
+      "eligible": false,
+      "excluded_reasons": [
+        "X_ineligible"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "Very familiar as a common tool.",
+      "generation_rank": 13,
+      "id": "c20-04-y-13",
+      "name": "saw",
+      "pair_id": "c20-04-13",
+      "pos": "noun",
+      "rank": null,
+      "token_diff": 1,
+      "x_id": "c20-04",
+      "x_tokens": 1,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.29994491338729856,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Low; its grooming use is clear.",
+      "audit": {
+        "id": "c20-04-y-14",
+        "missing_aliases": [],
+        "reason": "Razor is a familiar noun, and the definition clearly and accurately describes its shaving use. It is neither synonymous with nor a direct hypernym or hyponym of knife.",
+        "verdict": "pass"
+      },
+      "category": "食器",
+      "clarity": "Clear and easy to identify.",
+      "concreteness": "High; a tangible object.",
+      "definition": "A razor is a tool with a sharp edge used for shaving hair.",
+      "dxy": 0.5147799253463745,
+      "eligible": false,
+      "excluded_reasons": [
+        "X_ineligible"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "Very familiar in personal grooming.",
+      "generation_rank": 14,
+      "id": "c20-04-y-14",
+      "name": "razor",
+      "pair_id": "c20-04-14",
+      "pos": "noun",
+      "rank": null,
+      "token_diff": 1,
+      "x_id": "c20-04",
+      "x_tokens": 1,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.33522007465362547,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Medium; the word can also name a mixed drink.",
+      "audit": {
+        "id": "c20-04-y-15",
+        "missing_aliases": [],
+        "reason": "Screwdriver is a familiar noun, and the definition clearly and accurately describes the hand tool; the alternate drink sense does not create ambiguity in this definition. It is neither synonymous with nor a direct hypernym or hyponym of knife.",
+        "verdict": "pass"
+      },
+      "category": "食器",
+      "clarity": "Clear when specified as a tool.",
+      "concreteness": "High; a tangible object.",
+      "definition": "A screwdriver is a hand tool used to turn screws.",
+      "dxy": 0.6939671039581299,
+      "eligible": false,
+      "excluded_reasons": [
+        "X_ineligible",
+        "token_difference"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "Very familiar as a household tool.",
+      "generation_rank": 15,
+      "id": "c20-04-y-15",
+      "name": "screwdriver",
+      "pair_id": "c20-04-15",
+      "pos": "noun",
+      "rank": null,
+      "token_diff": 2,
+      "x_id": "c20-04",
+      "x_tokens": 1,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.1560328960418701,
+      "y_tokens": 3
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Low; its writing use is clear.",
+      "audit": {
+        "id": "c20-04-y-16",
+        "missing_aliases": [],
+        "reason": "Pencil is a familiar noun, and the definition clearly describes its writing function. It is neither synonymous with nor a direct hypernym or hyponym of knife.",
+        "verdict": "pass"
+      },
+      "category": "食器",
+      "clarity": "Clear and easy to identify.",
+      "concreteness": "High; a tangible object.",
+      "definition": "A pencil is a writing instrument with a core that leaves marks on a surface.",
+      "dxy": 0.7243141531944275,
+      "eligible": false,
+      "excluded_reasons": [
+        "X_ineligible"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "Very familiar in school and work.",
+      "generation_rank": 16,
+      "id": "c20-04-y-16",
+      "name": "pencil",
+      "pair_id": "c20-04-16",
+      "pos": "noun",
+      "rank": null,
+      "token_diff": 1,
+      "x_id": "c20-04",
+      "x_tokens": 1,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.1256858468055725,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [],
+      "ambiguity": "High; the word has many unrelated meanings.",
+      "audit": {
+        "id": "c20-04-y-17",
+        "missing_aliases": [],
+        "reason": "Key is a familiar noun, and the definition clearly identifies the lock-opening sense despite the word's other meanings. It is neither synonymous with nor a direct hypernym or hyponym of knife.",
+        "verdict": "pass"
+      },
+      "category": "食器",
+      "clarity": "Clear when the lock-opening sense is specified.",
+      "concreteness": "High; a tangible object.",
+      "definition": "A key is a shaped piece of metal used to operate a lock.",
+      "dxy": 0.638321578502655,
+      "eligible": false,
+      "excluded_reasons": [
+        "X_ineligible"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "Very familiar in everyday life.",
+      "generation_rank": 17,
+      "id": "c20-04-y-17",
+      "name": "key",
+      "pair_id": "c20-04-17",
+      "pos": "noun",
+      "rank": null,
+      "token_diff": 0,
+      "x_id": "c20-04",
+      "x_tokens": 1,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.21167842149734495,
+      "y_tokens": 1
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Medium; the word has other specialized meanings.",
+      "audit": {
+        "id": "c20-04-y-18",
+        "missing_aliases": [],
+        "reason": "Comb is a familiar noun, and the definition clearly and accurately describes its grooming use. It is neither synonymous with nor a direct hypernym or hyponym of knife.",
+        "verdict": "pass"
+      },
+      "category": "食器",
+      "clarity": "Clear when described as a grooming tool.",
+      "concreteness": "High; a tangible object.",
+      "definition": "A comb is a toothed tool used to arrange or separate hair.",
+      "dxy": 0.6786450147628784,
+      "eligible": false,
+      "excluded_reasons": [
+        "X_ineligible"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "Very familiar in personal care.",
+      "generation_rank": 18,
+      "id": "c20-04-y-18",
+      "name": "comb",
+      "pair_id": "c20-04-18",
+      "pos": "noun",
+      "rank": null,
+      "token_diff": 0,
+      "x_id": "c20-04",
+      "x_tokens": 1,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.17135498523712156,
+      "y_tokens": 1
+    },
+    {
+      "aliases": [
+        "volume"
+      ],
+      "ambiguity": "Medium; the word has several other meanings.",
+      "audit": {
+        "id": "c20-04-y-19",
+        "missing_aliases": [
+          "volume"
+        ],
+        "reason": "Book is a familiar noun, and the definition clearly describes the printed-volume sense. It is neither synonymous with nor a direct hypernym or hyponym of knife.",
+        "verdict": "pass"
+      },
+      "category": "食器",
+      "clarity": "Clear when the printed volume is meant.",
+      "concreteness": "High; a physical book is tangible.",
+      "definition": "A book is a set of written or printed pages bound together.",
+      "dxy": 0.7710822820663452,
+      "eligible": false,
+      "excluded_reasons": [
+        "X_ineligible"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "Very familiar in everyday life.",
+      "generation_rank": 19,
+      "id": "c20-04-y-19",
+      "name": "book",
+      "pair_id": "c20-04-19",
+      "pos": "noun",
+      "rank": null,
+      "token_diff": 0,
+      "x_id": "c20-04",
+      "x_tokens": 1,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.07891771793365476,
+      "y_tokens": 1
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Low; its measuring function is clear.",
+      "audit": {
+        "id": "c20-04-y-20",
+        "missing_aliases": [],
+        "reason": "Thermometer is a familiar noun, and the definition clearly and accurately describes its measuring function. It is neither synonymous with nor a direct hypernym or hyponym of knife.",
+        "verdict": "pass"
+      },
+      "category": "食器",
+      "clarity": "Clear and easy to identify.",
+      "concreteness": "High; a tangible object.",
+      "definition": "A thermometer is an instrument used to measure temperature.",
+      "dxy": 0.7381492853164673,
+      "eligible": false,
+      "excluded_reasons": [
+        "X_ineligible",
+        "token_difference"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "Very familiar in homes and healthcare.",
+      "generation_rank": 20,
+      "id": "c20-04-y-20",
+      "name": "thermometer",
+      "pair_id": "c20-04-20",
+      "pos": "noun",
+      "rank": null,
+      "token_diff": 2,
+      "x_id": "c20-04",
+      "x_tokens": 1,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.11185071468353269,
+      "y_tokens": 3
+    }
+  ]
+}

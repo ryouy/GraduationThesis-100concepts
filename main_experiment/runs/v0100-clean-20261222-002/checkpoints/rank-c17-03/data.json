@@ -1,0 +1,729 @@
+{
+  "models": {
+    "api": {
+      "model": "gpt-6-luna",
+      "reasoning_effort": "medium",
+      "temperature": null
+    },
+    "embedding": {
+      "id": "sentence-transformers/all-mpnet-base-v2",
+      "revision": "e8c3b32edf5434bc2275fc9bab85f82640a19130"
+    },
+    "models": {
+      "0.5B": {
+        "hidden_size": 896,
+        "id": "Qwen/Qwen2.5-0.5B-Instruct",
+        "layers": 24,
+        "revision": "7ae557604adf67be50417f59c2c2f167def9a775"
+      },
+      "1.5B": {
+        "id": "Qwen/Qwen2.5-1.5B-Instruct",
+        "revision": null
+      },
+      "3B": {
+        "id": "Qwen/Qwen2.5-3B-Instruct",
+        "revision": null
+      },
+      "7B": {
+        "id": "Qwen/Qwen2.5-7B-Instruct",
+        "revision": null
+      }
+    },
+    "primary": "0.5B"
+  },
+  "x": {
+    "aliases": [
+      "isle"
+    ],
+    "ambiguity": "Low: clearly refers to land surrounded by water.",
+    "audit": {
+      "id": "c17-03",
+      "missing_aliases": [],
+      "reason": "The definition is clear and accurate for the ordinary geographical sense. The entry is a noun; with X=null, a pairwise relation check is not applicable.",
+      "verdict": "pass"
+    },
+    "category": "自然地形",
+    "clarity": "Very high: the meaning is straightforward.",
+    "concreteness": "High: a physically visible landform.",
+    "definition": "A piece of land completely surrounded by water.",
+    "excluded_reasons": [],
+    "familiarity": "Very high: a common everyday word.",
+    "generation_rank": 3,
+    "id": "c17-03",
+    "name": "island",
+    "pos": "noun"
+  },
+  "y_candidates": [
+    {
+      "aliases": [],
+      "ambiguity": "Low: a distinct, familiar landform.",
+      "audit": {
+        "id": "c17-03-y-01",
+        "missing_aliases": [],
+        "reason": "Clear and accurate for the ordinary geographic sense; it is a familiar noun. It is not a synonym, alias, or direct hypernym or hyponym of island.",
+        "verdict": "pass"
+      },
+      "category": "自然地形",
+      "clarity": "High: the definition clearly distinguishes it from an island.",
+      "concreteness": "High: a visible geographic feature.",
+      "definition": "A piece of land almost surrounded by water and connected to a larger landmass.",
+      "dxy": 0.1552850604057312,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "High: a common geographic term.",
+      "generation_rank": 1,
+      "id": "c17-03-y-01",
+      "name": "peninsula",
+      "pair_id": "c17-03-01",
+      "pos": "noun",
+      "rank": 17,
+      "token_diff": 0,
+      "x_id": "c17-03",
+      "x_tokens": 2,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.6947149395942688,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [
+        "neck of land"
+      ],
+      "ambiguity": "Low: a specific geographic feature.",
+      "audit": {
+        "id": "c17-03-y-02",
+        "missing_aliases": [
+          "neck of land"
+        ],
+        "reason": "Clear and accurate; it is a noun, though less familiar than many everyday landform terms. It is not a synonym, alias, or direct hypernym or hyponym of island.",
+        "verdict": "pass"
+      },
+      "category": "自然地形",
+      "clarity": "High: the connecting shape is clearly described.",
+      "concreteness": "High: a physical landform.",
+      "definition": "A narrow strip of land connecting two larger land areas.",
+      "dxy": 0.38988035917282104,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Medium: commonly encountered in geography.",
+      "generation_rank": 2,
+      "id": "c17-03-y-02",
+      "name": "isthmus",
+      "pair_id": "c17-03-02",
+      "pos": "noun",
+      "rank": 11,
+      "token_diff": 1,
+      "x_id": "c17-03",
+      "x_tokens": 2,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.46011964082717893,
+      "y_tokens": 3
+    },
+    {
+      "aliases": [
+        "loch"
+      ],
+      "ambiguity": "Low: a familiar inland body of water.",
+      "audit": {
+        "id": "c17-03-y-03",
+        "missing_aliases": [
+          "loch"
+        ],
+        "reason": "Clear and accurate as a general definition; it is a very familiar noun. It is not a synonym, alias, or direct hypernym or hyponym of island.",
+        "verdict": "pass"
+      },
+      "category": "自然地形",
+      "clarity": "High: the definition is straightforward.",
+      "concreteness": "High: a visible natural feature.",
+      "definition": "A large body of water surrounded by land.",
+      "dxy": 0.09156215190887451,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Very high: a common everyday word.",
+      "generation_rank": 3,
+      "id": "c17-03-y-03",
+      "name": "lake",
+      "pair_id": "c17-03-03",
+      "pos": "noun",
+      "rank": 18,
+      "token_diff": 1,
+      "x_id": "c17-03",
+      "x_tokens": 2,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.7584378480911255,
+      "y_tokens": 1
+    },
+    {
+      "aliases": [
+        "shore"
+      ],
+      "ambiguity": "Low: a familiar coastal feature.",
+      "audit": {
+        "id": "c17-03-y-04",
+        "missing_aliases": [
+          "shore"
+        ],
+        "reason": "The definition is clear, but it is too restrictive: beaches can consist of materials other than sand or pebbles. It is a familiar noun and is not a synonym, alias, or direct hypernym or hyponym of island.",
+        "verdict": "fail"
+      },
+      "category": "自然地形",
+      "clarity": "High: the defining location and material are clear.",
+      "concreteness": "High: a visible physical place.",
+      "definition": "A strip of sand or pebbles along the edge of a body of water.",
+      "dxy": 0.4277099370956421,
+      "eligible": false,
+      "excluded_reasons": [
+        "concept_audit_fail"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "Very high: a common everyday word.",
+      "generation_rank": 4,
+      "id": "c17-03-y-04",
+      "name": "beach",
+      "pair_id": "c17-03-04",
+      "pos": "noun",
+      "rank": null,
+      "token_diff": 0,
+      "x_id": "c17-03",
+      "x_tokens": 2,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.4222900629043579,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Low: a recognizable coastal feature.",
+      "audit": {
+        "id": "c17-03-y-05",
+        "missing_aliases": [],
+        "reason": "Clear and accurate for the ordinary geographic sense; it is a familiar noun. It is not a synonym, alias, or direct hypernym or hyponym of island.",
+        "verdict": "pass"
+      },
+      "category": "自然地形",
+      "clarity": "High: the relationship between land and water is clear.",
+      "concreteness": "High: a visible geographic feature.",
+      "definition": "A part of a sea or lake partly enclosed by land.",
+      "dxy": 0.19759833812713623,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "High: a common geographic term.",
+      "generation_rank": 5,
+      "id": "c17-03-y-05",
+      "name": "bay",
+      "pair_id": "c17-03-05",
+      "pos": "noun",
+      "rank": 16,
+      "token_diff": 1,
+      "x_id": "c17-03",
+      "x_tokens": 2,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.6524016618728637,
+      "y_tokens": 1
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Low: a familiar flowing watercourse.",
+      "audit": {
+        "id": "c17-03-y-06",
+        "missing_aliases": [],
+        "reason": "Clear and broadly accurate for a river; it is a very familiar noun. It is not a synonym, alias, or direct hypernym or hyponym of island.",
+        "verdict": "pass"
+      },
+      "category": "自然地形",
+      "clarity": "High: its movement and course are clearly described.",
+      "concreteness": "High: a visible natural feature.",
+      "definition": "A natural stream of water that flows across land toward a larger body of water.",
+      "dxy": 0.4488604664802551,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Very high: a common everyday word.",
+      "generation_rank": 6,
+      "id": "c17-03-y-06",
+      "name": "river",
+      "pair_id": "c17-03-06",
+      "pos": "noun",
+      "rank": 7,
+      "token_diff": 1,
+      "x_id": "c17-03",
+      "x_tokens": 2,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.40113953351974485,
+      "y_tokens": 1
+    },
+    {
+      "aliases": [
+        "sea"
+      ],
+      "ambiguity": "Low: a familiar geographic feature.",
+      "audit": {
+        "id": "c17-03-y-07",
+        "missing_aliases": [
+          "sea"
+        ],
+        "reason": "Clear and accurate as a general definition; it is a very familiar noun. It is not a synonym, alias, or direct hypernym or hyponym of island.",
+        "verdict": "pass"
+      },
+      "category": "自然地形",
+      "clarity": "High: the definition is concise and direct.",
+      "concreteness": "High: a vast physical body of water.",
+      "definition": "A vast body of salt water covering much of Earth's surface.",
+      "dxy": 0.3481084704399109,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Very high: a common everyday word.",
+      "generation_rank": 7,
+      "id": "c17-03-y-07",
+      "name": "ocean",
+      "pair_id": "c17-03-07",
+      "pos": "noun",
+      "rank": 14,
+      "token_diff": 0,
+      "x_id": "c17-03",
+      "x_tokens": 2,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.5018915295600891,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [
+        "harbour"
+      ],
+      "ambiguity": "Low: a specific coastal place.",
+      "audit": {
+        "id": "c17-03-y-08",
+        "missing_aliases": [],
+        "reason": "Clear and accurate for the ordinary maritime sense; it is a familiar noun, and the British spelling is already supplied as an alias. It is not a synonym, alias, or direct hypernym or hyponym of island.",
+        "verdict": "pass"
+      },
+      "category": "自然地形",
+      "clarity": "High: its location and purpose are clear.",
+      "concreteness": "High: a visible place used by vessels.",
+      "definition": "A sheltered area of water where ships can anchor safely.",
+      "dxy": 0.355928897857666,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "High: a common maritime term.",
+      "generation_rank": 8,
+      "id": "c17-03-y-08",
+      "name": "harbor",
+      "pair_id": "c17-03-08",
+      "pos": "noun",
+      "rank": 13,
+      "token_diff": 0,
+      "x_id": "c17-03",
+      "x_tokens": 2,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.49407110214233396,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [
+        "coast",
+        "shoreline"
+      ],
+      "ambiguity": "Low: a familiar geographic boundary.",
+      "audit": {
+        "id": "c17-03-y-09",
+        "missing_aliases": [
+          "shoreline"
+        ],
+        "reason": "Clear and accurate for the outline of land bordering a sea or ocean; it is a familiar noun. It is not a synonym, alias, or direct hypernym or hyponym of island.",
+        "verdict": "pass"
+      },
+      "category": "自然地形",
+      "clarity": "High: the land-water boundary is clearly described.",
+      "concreteness": "High: a visible feature of the landscape.",
+      "definition": "The outline of land along the edge of a sea or ocean.",
+      "dxy": 0.3235208988189697,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "High: a common geographic term.",
+      "generation_rank": 9,
+      "id": "c17-03-y-09",
+      "name": "coastline",
+      "pair_id": "c17-03-09",
+      "pos": "noun",
+      "rank": 15,
+      "token_diff": 1,
+      "x_id": "c17-03",
+      "x_tokens": 2,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.5264791011810303,
+      "y_tokens": 3
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Low: a familiar geographic contrast to islands.",
+      "audit": {
+        "id": "c17-03-y-10",
+        "missing_aliases": [],
+        "reason": "Clear and accurate in the usual regional sense; it is a familiar noun. It is not a synonym, alias, or direct hypernym or hyponym of island.",
+        "verdict": "pass"
+      },
+      "category": "自然地形",
+      "clarity": "High: the meaning is clear in relation to islands.",
+      "concreteness": "High: a large physical landmass.",
+      "definition": "The main continuous landmass of a region, excluding nearby islands.",
+      "dxy": 0.40272247791290283,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "High: a common geographic term.",
+      "generation_rank": 10,
+      "id": "c17-03-y-10",
+      "name": "mainland",
+      "pair_id": "c17-03-10",
+      "pos": "noun",
+      "rank": 10,
+      "token_diff": 0,
+      "x_id": "c17-03",
+      "x_tokens": 2,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.44727752208709715,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Low: a familiar landform.",
+      "audit": {
+        "id": "c17-03-y-11",
+        "missing_aliases": [],
+        "reason": "Clear and broadly accurate, though it gives no precise threshold for a mountain; it is a very familiar noun. It is not a synonym, alias, or direct hypernym or hyponym of island.",
+        "verdict": "pass"
+      },
+      "category": "自然地形",
+      "clarity": "High: the defining shape and scale are clear.",
+      "concreteness": "High: a prominent physical feature.",
+      "definition": "A large natural elevation of the Earth's surface rising prominently above its surroundings.",
+      "dxy": 0.4884101152420044,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Very high: a common everyday word.",
+      "generation_rank": 11,
+      "id": "c17-03-y-11",
+      "name": "mountain",
+      "pair_id": "c17-03-11",
+      "pos": "noun",
+      "rank": 6,
+      "token_diff": 0,
+      "x_id": "c17-03",
+      "x_tokens": 2,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.3615898847579956,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [
+        "dale",
+        "vale"
+      ],
+      "ambiguity": "Low: a familiar landform.",
+      "audit": {
+        "id": "c17-03-y-12",
+        "missing_aliases": [
+          "vale",
+          "dale"
+        ],
+        "reason": "Clear and broadly accurate; the river detail is appropriately qualified as common rather than essential. It is a familiar noun and is not a synonym, alias, or direct hypernym or hyponym of island.",
+        "verdict": "pass"
+      },
+      "category": "自然地形",
+      "clarity": "High: its position and shape are clearly described.",
+      "concreteness": "High: a visible feature of the landscape.",
+      "definition": "A low area of land between hills or mountains, often with a river running through it.",
+      "dxy": 0.385189414024353,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "High: a common geographic term.",
+      "generation_rank": 12,
+      "id": "c17-03-y-12",
+      "name": "valley",
+      "pair_id": "c17-03-12",
+      "pos": "noun",
+      "rank": 12,
+      "token_diff": 0,
+      "x_id": "c17-03",
+      "x_tokens": 2,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.46481058597564695,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [
+        "precipice"
+      ],
+      "ambiguity": "Low: a distinct physical feature.",
+      "audit": {
+        "id": "c17-03-y-13",
+        "missing_aliases": [
+          "precipice"
+        ],
+        "reason": "Clear and accurate for the ordinary landform sense; it is a familiar noun. It is not a synonym, alias, or direct hypernym or hyponym of island.",
+        "verdict": "pass"
+      },
+      "category": "自然地形",
+      "clarity": "High: the steep shape is clearly specified.",
+      "concreteness": "High: a visible landform.",
+      "definition": "A steep face of rock or earth, often found at a coast or hillside.",
+      "dxy": 0.5068745613098145,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": true,
+      "familiarity": "High: a common everyday word.",
+      "generation_rank": 13,
+      "id": "c17-03-y-13",
+      "name": "cliff",
+      "pair_id": "c17-03-13",
+      "pos": "noun",
+      "rank": 5,
+      "token_diff": 0,
+      "x_id": "c17-03",
+      "x_tokens": 2,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.3431254386901855,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Low: a recognizable geological feature.",
+      "audit": {
+        "id": "c17-03-y-14",
+        "missing_aliases": [],
+        "reason": "Clear and broadly accurate for a volcano; it is a very familiar noun. It is not a synonym, alias, or direct hypernym or hyponym of island.",
+        "verdict": "pass"
+      },
+      "category": "自然地形",
+      "clarity": "High: its defining activity is clearly described.",
+      "concreteness": "High: a physical feature of the landscape.",
+      "definition": "An opening in Earth's crust through which lava, ash, and gases can escape.",
+      "dxy": 0.5887670516967773,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": true,
+      "familiarity": "Very high: a common everyday word.",
+      "generation_rank": 14,
+      "id": "c17-03-y-14",
+      "name": "volcano",
+      "pair_id": "c17-03-14",
+      "pos": "noun",
+      "rank": 2,
+      "token_diff": 0,
+      "x_id": "c17-03",
+      "x_tokens": 2,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.26123294830322263,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [
+        "woodland",
+        "woods"
+      ],
+      "ambiguity": "Low: a familiar natural environment.",
+      "audit": {
+        "id": "c17-03-y-15",
+        "missing_aliases": [
+          "woods",
+          "woodland"
+        ],
+        "reason": "Clear and accurate as a general definition; it is a very familiar noun. It is not a synonym, alias, or direct hypernym or hyponym of island.",
+        "verdict": "pass"
+      },
+      "category": "自然地形",
+      "clarity": "High: the defining vegetation is clear.",
+      "concreteness": "High: a visible landscape.",
+      "definition": "A large area of land covered mainly with trees.",
+      "dxy": 0.4246269464492798,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Very high: a common everyday word.",
+      "generation_rank": 15,
+      "id": "c17-03-y-15",
+      "name": "forest",
+      "pair_id": "c17-03-15",
+      "pos": "noun",
+      "rank": 8,
+      "token_diff": 1,
+      "x_id": "c17-03",
+      "x_tokens": 2,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.4253730535507202,
+      "y_tokens": 1
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Low: a familiar type of region.",
+      "audit": {
+        "id": "c17-03-y-16",
+        "missing_aliases": [],
+        "reason": "Clear and accurate as a general definition; it is a very familiar noun. It is not a synonym, alias, or direct hypernym or hyponym of island.",
+        "verdict": "pass"
+      },
+      "category": "自然地形",
+      "clarity": "High: the defining climate feature is clear.",
+      "concreteness": "High: a physical landscape.",
+      "definition": "A region of land that receives very little precipitation.",
+      "dxy": 0.4055662155151367,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Very high: a common everyday word.",
+      "generation_rank": 16,
+      "id": "c17-03-y-16",
+      "name": "desert",
+      "pair_id": "c17-03-16",
+      "pos": "noun",
+      "rank": 9,
+      "token_diff": 0,
+      "x_id": "c17-03",
+      "x_tokens": 2,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.44443378448486326,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [
+        "cavern"
+      ],
+      "ambiguity": "Low: a recognizable natural space.",
+      "audit": {
+        "id": "c17-03-y-17",
+        "missing_aliases": [
+          "cavern"
+        ],
+        "reason": "Clear and broadly accurate for the ordinary sense; it is a very familiar noun. It is not a synonym, alias, or direct hypernym or hyponym of island.",
+        "verdict": "pass"
+      },
+      "category": "自然地形",
+      "clarity": "High: the size and location are clearly described.",
+      "concreteness": "High: a physical place that can be explored.",
+      "definition": "A hollow space in the ground or rock, large enough for a person to enter.",
+      "dxy": 0.5104024410247803,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": true,
+      "familiarity": "Very high: a common everyday word.",
+      "generation_rank": 17,
+      "id": "c17-03-y-17",
+      "name": "cave",
+      "pair_id": "c17-03-17",
+      "pos": "noun",
+      "rank": 4,
+      "token_diff": 0,
+      "x_id": "c17-03",
+      "x_tokens": 2,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.3395975589752197,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Low: a specific natural feature.",
+      "audit": {
+        "id": "c17-03-y-18",
+        "missing_aliases": [],
+        "reason": "Clear and accurate for a glacier; it is a familiar geographic noun. It is not a synonym, alias, or direct hypernym or hyponym of island.",
+        "verdict": "pass"
+      },
+      "category": "自然地形",
+      "clarity": "High: its material and movement are clear.",
+      "concreteness": "High: a visible mass of ice.",
+      "definition": "A large mass of ice that moves slowly over land.",
+      "dxy": 0.5178294777870178,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": true,
+      "familiarity": "High: a common geographic term.",
+      "generation_rank": 18,
+      "id": "c17-03-y-18",
+      "name": "glacier",
+      "pair_id": "c17-03-18",
+      "pos": "noun",
+      "rank": 3,
+      "token_diff": 0,
+      "x_id": "c17-03",
+      "x_tokens": 2,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.33217052221298216,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Low: a familiar built structure.",
+      "audit": {
+        "id": "c17-03-y-19",
+        "missing_aliases": [],
+        "reason": "The definition is clear but too narrow: bridges can carry railways and other routes, not just paths or roads. It is a very familiar noun and is not a synonym, alias, or direct hypernym or hyponym of island.",
+        "verdict": "fail"
+      },
+      "category": "自然地形",
+      "clarity": "High: its purpose is clearly stated.",
+      "concreteness": "High: a visible physical object.",
+      "definition": "A structure built to carry a path or road over an obstacle.",
+      "dxy": 0.7854996919631958,
+      "eligible": false,
+      "excluded_reasons": [
+        "concept_audit_fail"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "Very high: a common everyday word.",
+      "generation_rank": 19,
+      "id": "c17-03-y-19",
+      "name": "bridge",
+      "pair_id": "c17-03-19",
+      "pos": "noun",
+      "rank": null,
+      "token_diff": 1,
+      "x_id": "c17-03",
+      "x_tokens": 2,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.06450030803680418,
+      "y_tokens": 1
+    },
+    {
+      "aliases": [
+        "light tower"
+      ],
+      "ambiguity": "Low: a familiar coastal structure.",
+      "audit": {
+        "id": "c17-03-y-20",
+        "missing_aliases": [
+          "light tower"
+        ],
+        "reason": "Clear and accurate for the ordinary coastal sense; it is a familiar noun. It is not a synonym, alias, or direct hypernym or hyponym of island.",
+        "verdict": "pass"
+      },
+      "category": "自然地形",
+      "clarity": "High: its form and purpose are clear.",
+      "concreteness": "High: a visible structure on land.",
+      "definition": "A tower with a bright light that guides ships near a coast.",
+      "dxy": 0.6797268390655518,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": true,
+      "familiarity": "High: a common everyday word.",
+      "generation_rank": 20,
+      "id": "c17-03-y-20",
+      "name": "lighthouse",
+      "pair_id": "c17-03-20",
+      "pos": "noun",
+      "rank": 1,
+      "token_diff": 0,
+      "x_id": "c17-03",
+      "x_tokens": 2,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.17027316093444822,
+      "y_tokens": 2
+    }
+  ]
+}

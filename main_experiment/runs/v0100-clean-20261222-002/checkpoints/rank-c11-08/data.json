@@ -1,0 +1,758 @@
+{
+  "models": {
+    "api": {
+      "model": "gpt-6-luna",
+      "reasoning_effort": "medium",
+      "temperature": null
+    },
+    "embedding": {
+      "id": "sentence-transformers/all-mpnet-base-v2",
+      "revision": "e8c3b32edf5434bc2275fc9bab85f82640a19130"
+    },
+    "models": {
+      "0.5B": {
+        "hidden_size": 896,
+        "id": "Qwen/Qwen2.5-0.5B-Instruct",
+        "layers": 24,
+        "revision": "7ae557604adf67be50417f59c2c2f167def9a775"
+      },
+      "1.5B": {
+        "id": "Qwen/Qwen2.5-1.5B-Instruct",
+        "revision": null
+      },
+      "3B": {
+        "id": "Qwen/Qwen2.5-3B-Instruct",
+        "revision": null
+      },
+      "7B": {
+        "id": "Qwen/Qwen2.5-7B-Instruct",
+        "revision": null
+      }
+    },
+    "primary": "0.5B"
+  },
+  "x": {
+    "aliases": [
+      "wire whisk"
+    ],
+    "ambiguity": "Low; the wire loops distinguish it from other mixing utensils.",
+    "audit": {
+      "id": "c11-08",
+      "missing_aliases": [
+        "wire whisk"
+      ],
+      "reason": "The definition accurately describes a whisk; the name is a noun.",
+      "verdict": "pass"
+    },
+    "category": "調理器具",
+    "clarity": "High; its appearance and use are easy to understand.",
+    "concreteness": "High; a tangible handheld object.",
+    "definition": "A whisk is a utensil of looped wires used for beating or mixing ingredients.",
+    "excluded_reasons": [],
+    "familiarity": "Moderately high; common in many kitchens.",
+    "generation_rank": 8,
+    "id": "c11-08",
+    "name": "whisk",
+    "pos": "noun"
+  },
+  "y_candidates": [
+    {
+      "aliases": [
+        "flipper",
+        "turner"
+      ],
+      "ambiguity": "Low; its broad flat blade is distinctive.",
+      "audit": {
+        "id": "c11-08-y-01",
+        "missing_aliases": [
+          "turner",
+          "flipper"
+        ],
+        "reason": "A familiar kitchen utensil; the definition is clear and broadly accurate. It is a noun, not a synonym, alias, or direct hypernym or hyponym of whisk.",
+        "verdict": "pass"
+      },
+      "category": "調理器具",
+      "clarity": "High; its shape and uses are easy to understand.",
+      "concreteness": "High; a tangible kitchen utensil.",
+      "definition": "A spatula is a broad, flat utensil used for lifting, spreading, or turning food.",
+      "dxy": 0.43649208545684814,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "High; common in many kitchens.",
+      "generation_rank": 1,
+      "id": "c11-08-y-01",
+      "name": "spatula",
+      "pair_id": "c11-08-01",
+      "pos": "noun",
+      "rank": 18,
+      "token_diff": 1,
+      "x_id": "c11-08",
+      "x_tokens": 2,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.41350791454315183,
+      "y_tokens": 3
+    },
+    {
+      "aliases": [
+        "dipper"
+      ],
+      "ambiguity": "Low; its deep bowl and long handle identify it.",
+      "audit": {
+        "id": "c11-08-y-02",
+        "missing_aliases": [
+          "dipper"
+        ],
+        "reason": "A familiar serving utensil; the definition is clear and accurate. It is a noun, not a synonym, alias, or direct hypernym or hyponym of whisk.",
+        "verdict": "pass"
+      },
+      "category": "調理器具",
+      "clarity": "High; its form and purpose are straightforward.",
+      "concreteness": "High; a tangible serving utensil.",
+      "definition": "A ladle is a long-handled spoon with a deep bowl used for serving liquids.",
+      "dxy": 0.4782435894012451,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "High; commonly used for serving soup.",
+      "generation_rank": 2,
+      "id": "c11-08-y-02",
+      "name": "ladle",
+      "pair_id": "c11-08-02",
+      "pos": "noun",
+      "rank": 17,
+      "token_diff": 0,
+      "x_id": "c11-08",
+      "x_tokens": 2,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.37175641059875486,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [
+        "kitchen tongs"
+      ],
+      "ambiguity": "Low; the paired gripping arms are distinctive.",
+      "audit": {
+        "id": "c11-08-y-03",
+        "missing_aliases": [
+          "kitchen tongs"
+        ],
+        "reason": "The concept is familiar and the definition is understandable, but “Tongs are a utensil” has a subject-complement number mismatch; “tongs” is plural. It is not a synonym, alias, or direct hypernym or hyponym of whisk.",
+        "verdict": "fail"
+      },
+      "category": "調理器具",
+      "clarity": "High; its shape and function are easy to picture.",
+      "concreteness": "High; a tangible handheld utensil.",
+      "definition": "Tongs are a utensil with two arms joined at one end for gripping and lifting food.",
+      "dxy": 0.4743882417678833,
+      "eligible": false,
+      "excluded_reasons": [
+        "concept_audit_fail"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "High; widely used for cooking and serving.",
+      "generation_rank": 3,
+      "id": "c11-08-y-03",
+      "name": "tongs",
+      "pair_id": "c11-08-03",
+      "pos": "noun",
+      "rank": null,
+      "token_diff": 0,
+      "x_id": "c11-08",
+      "x_tokens": 2,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.3756117582321167,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [
+        "pastry roller"
+      ],
+      "ambiguity": "Low; its cylindrical shape and use are recognizable.",
+      "audit": {
+        "id": "c11-08-y-04",
+        "missing_aliases": [
+          "pastry roller"
+        ],
+        "reason": "A familiar kitchen tool; the definition is clear and accurate. It is a noun, not a synonym, alias, or direct hypernym or hyponym of whisk.",
+        "verdict": "pass"
+      },
+      "category": "調理器具",
+      "clarity": "High; its purpose is easy to understand.",
+      "concreteness": "High; a tangible kitchen tool.",
+      "definition": "A rolling pin is a cylinder used to flatten dough.",
+      "dxy": 0.648723304271698,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": true,
+      "familiarity": "High; familiar to many home cooks.",
+      "generation_rank": 4,
+      "id": "c11-08-y-04",
+      "name": "rolling pin",
+      "pair_id": "c11-08-04",
+      "pos": "noun",
+      "rank": 5,
+      "token_diff": 0,
+      "x_id": "c11-08",
+      "x_tokens": 2,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.20127669572830198,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [
+        "strainer"
+      ],
+      "ambiguity": "Low; its perforated surface suggests its function.",
+      "audit": {
+        "id": "c11-08-y-05",
+        "missing_aliases": [
+          "strainer"
+        ],
+        "reason": "A familiar kitchen tool; the definition clearly describes separating particles by size. It is a noun, not a synonym, alias, or direct hypernym or hyponym of whisk.",
+        "verdict": "pass"
+      },
+      "category": "調理器具",
+      "clarity": "High; its basic use is easy to explain.",
+      "concreteness": "High; a tangible kitchen utensil.",
+      "definition": "A sieve is a utensil with a mesh or perforated surface used to separate fine particles from larger ones.",
+      "dxy": 0.6090953350067139,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Moderately high; common in kitchens and baking.",
+      "generation_rank": 5,
+      "id": "c11-08-y-05",
+      "name": "sieve",
+      "pair_id": "c11-08-05",
+      "pos": "noun",
+      "rank": 7,
+      "token_diff": 0,
+      "x_id": "c11-08",
+      "x_tokens": 2,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.2409046649932861,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [
+        "cheese grater"
+      ],
+      "ambiguity": "Low; its sharp perforated surface is distinctive.",
+      "audit": {
+        "id": "c11-08-y-06",
+        "missing_aliases": [
+          "cheese grater"
+        ],
+        "reason": "A familiar food-preparation tool; the definition is clear and accurate. It is a noun, not a synonym, alias, or direct hypernym or hyponym of whisk.",
+        "verdict": "pass"
+      },
+      "category": "調理器具",
+      "clarity": "High; its function is easy to picture.",
+      "concreteness": "High; a tangible food-preparation tool.",
+      "definition": "A grater is a tool with a rough perforated surface used to shred food into small pieces.",
+      "dxy": 0.6388902068138123,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "High; commonly used to shred cheese.",
+      "generation_rank": 6,
+      "id": "c11-08-y-06",
+      "name": "grater",
+      "pair_id": "c11-08-06",
+      "pos": "noun",
+      "rank": 6,
+      "token_diff": 0,
+      "x_id": "c11-08",
+      "x_tokens": 2,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.21110979318618772,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [
+        "measuring jug"
+      ],
+      "ambiguity": "Low; its markings indicate its purpose.",
+      "audit": {
+        "id": "c11-08-y-07",
+        "missing_aliases": [
+          "measuring jug"
+        ],
+        "reason": "A familiar kitchen item; the definition is clear and accurate. It is a noun, not a synonym, alias, or direct hypernym or hyponym of whisk.",
+        "verdict": "pass"
+      },
+      "category": "調理器具",
+      "clarity": "High; its purpose is explicit.",
+      "concreteness": "High; a tangible kitchen item.",
+      "definition": "A measuring cup is a marked container used to measure ingredients by volume.",
+      "dxy": 0.6033917665481567,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "High; common in cooking and baking.",
+      "generation_rank": 7,
+      "id": "c11-08-y-07",
+      "name": "measuring cup",
+      "pair_id": "c11-08-07",
+      "pos": "noun",
+      "rank": 8,
+      "token_diff": 1,
+      "x_id": "c11-08",
+      "x_tokens": 2,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.24660823345184324,
+      "y_tokens": 3
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Low; its shape and use are clear.",
+      "audit": {
+        "id": "c11-08-y-08",
+        "missing_aliases": [],
+        "reason": "A familiar kitchen container; the definition is clear and accurate. It is a noun, not a synonym, alias, or direct hypernym or hyponym of whisk.",
+        "verdict": "pass"
+      },
+      "category": "調理器具",
+      "clarity": "High; its function is easy to understand.",
+      "concreteness": "High; a tangible kitchen container.",
+      "definition": "A mixing bowl is a deep container used to combine ingredients.",
+      "dxy": 0.49681663513183594,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "High; common in home kitchens.",
+      "generation_rank": 8,
+      "id": "c11-08-y-08",
+      "name": "mixing bowl",
+      "pair_id": "c11-08-08",
+      "pos": "noun",
+      "rank": 16,
+      "token_diff": 1,
+      "x_id": "c11-08",
+      "x_tokens": 2,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.35318336486816404,
+      "y_tokens": 3
+    },
+    {
+      "aliases": [
+        "cooking spoon"
+      ],
+      "ambiguity": "Low; its material and shape are recognizable.",
+      "audit": {
+        "id": "c11-08-y-09",
+        "missing_aliases": [
+          "cooking spoon"
+        ],
+        "reason": "A familiar kitchen utensil; the definition is clear and accurate. It is a noun, not a synonym, alias, or direct hypernym or hyponym of whisk.",
+        "verdict": "pass"
+      },
+      "category": "調理器具",
+      "clarity": "High; its form and uses are familiar.",
+      "concreteness": "High; a tangible kitchen utensil.",
+      "definition": "A wooden spoon is a spoon made of wood and used for stirring or serving food.",
+      "dxy": 0.5813406705856323,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "High; widely used for cooking.",
+      "generation_rank": 9,
+      "id": "c11-08-y-09",
+      "name": "wooden spoon",
+      "pair_id": "c11-08-09",
+      "pos": "noun",
+      "rank": 12,
+      "token_diff": 1,
+      "x_id": "c11-08",
+      "x_tokens": 2,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.26865932941436765,
+      "y_tokens": 3
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Low; its prongs make it easy to identify.",
+      "audit": {
+        "id": "c11-08-y-10",
+        "missing_aliases": [],
+        "reason": "An extremely familiar utensil; the definition is clear and accurate. It is a noun, not a synonym, alias, or direct hypernym or hyponym of whisk.",
+        "verdict": "pass"
+      },
+      "category": "調理器具",
+      "clarity": "High; its shape and purpose are familiar.",
+      "concreteness": "High; a tangible eating utensil.",
+      "definition": "A fork is a utensil with a handle and several prongs used to hold or pick up food.",
+      "dxy": 0.5094445943832397,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Very high; used in everyday meals.",
+      "generation_rank": 10,
+      "id": "c11-08-y-10",
+      "name": "fork",
+      "pair_id": "c11-08-10",
+      "pos": "noun",
+      "rank": 14,
+      "token_diff": 1,
+      "x_id": "c11-08",
+      "x_tokens": 2,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.34055540561676023,
+      "y_tokens": 1
+    },
+    {
+      "aliases": [
+        "kitchen knife"
+      ],
+      "ambiguity": "Low; its blade distinguishes it from other tools.",
+      "audit": {
+        "id": "c11-08-y-11",
+        "missing_aliases": [
+          "kitchen knife"
+        ],
+        "reason": "An extremely familiar tool; the definition is clear and accurate. It is a noun, not a synonym, alias, or direct hypernym or hyponym of whisk.",
+        "verdict": "pass"
+      },
+      "category": "調理器具",
+      "clarity": "High; its basic function is clear.",
+      "concreteness": "High; a tangible kitchen tool.",
+      "definition": "A knife is a tool with a sharp blade used for cutting.",
+      "dxy": 0.5880319476127625,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Very high; common in daily life.",
+      "generation_rank": 11,
+      "id": "c11-08-y-11",
+      "name": "knife",
+      "pair_id": "c11-08-11",
+      "pos": "noun",
+      "rank": 10,
+      "token_diff": 1,
+      "x_id": "c11-08",
+      "x_tokens": 2,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.2619680523872375,
+      "y_tokens": 1
+    },
+    {
+      "aliases": [
+        "saucepot"
+      ],
+      "ambiguity": "Low; its handle and deep shape are recognizable.",
+      "audit": {
+        "id": "c11-08-y-12",
+        "missing_aliases": [
+          "saucepot"
+        ],
+        "reason": "A familiar cooking vessel; the definition is clear and accurate. It is a noun, not a synonym, alias, or direct hypernym or hyponym of whisk.",
+        "verdict": "pass"
+      },
+      "category": "調理器具",
+      "clarity": "High; its shape and use are easy to understand.",
+      "concreteness": "High; a tangible cooking vessel.",
+      "definition": "A saucepan is a deep cooking pot with a long handle, used for heating food on a stove.",
+      "dxy": 0.49775683879852295,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "High; common in home kitchens.",
+      "generation_rank": 12,
+      "id": "c11-08-y-12",
+      "name": "saucepan",
+      "pair_id": "c11-08-12",
+      "pos": "noun",
+      "rank": 15,
+      "token_diff": 1,
+      "x_id": "c11-08",
+      "x_tokens": 2,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.35224316120147703,
+      "y_tokens": 3
+    },
+    {
+      "aliases": [
+        "liquidizer"
+      ],
+      "ambiguity": "Low; its motorized blades identify it.",
+      "audit": {
+        "id": "c11-08-y-13",
+        "missing_aliases": [
+          "liquidizer"
+        ],
+        "reason": "A familiar kitchen appliance; the definition is clear and accurate. It is a noun, not a synonym, alias, or direct hypernym or hyponym of whisk.",
+        "verdict": "pass"
+      },
+      "category": "調理器具",
+      "clarity": "High; its operation and purpose are clear.",
+      "concreteness": "High; a tangible kitchen appliance.",
+      "definition": "A blender is an electric appliance that uses rotating blades to mix or purée food.",
+      "dxy": 0.5408730506896973,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "High; common in many households.",
+      "generation_rank": 13,
+      "id": "c11-08-y-13",
+      "name": "blender",
+      "pair_id": "c11-08-13",
+      "pos": "noun",
+      "rank": 13,
+      "token_diff": 0,
+      "x_id": "c11-08",
+      "x_tokens": 2,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.3091269493103027,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [
+        "food scale",
+        "weighing scale"
+      ],
+      "ambiguity": "Low; its measuring function is clear.",
+      "audit": {
+        "id": "c11-08-y-14",
+        "missing_aliases": [
+          "food scale",
+          "weighing scale"
+        ],
+        "reason": "A familiar measuring device; the definition is clear and accurate. It is a noun, not a synonym, alias, or direct hypernym or hyponym of whisk.",
+        "verdict": "pass"
+      },
+      "category": "調理器具",
+      "clarity": "High; its purpose is straightforward.",
+      "concreteness": "High; a tangible kitchen device.",
+      "definition": "A kitchen scale is a device used to measure the weight of food ingredients.",
+      "dxy": 0.5905699729919434,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Moderately high; common among home bakers.",
+      "generation_rank": 14,
+      "id": "c11-08-y-14",
+      "name": "kitchen scale",
+      "pair_id": "c11-08-14",
+      "pos": "noun",
+      "rank": 9,
+      "token_diff": 1,
+      "x_id": "c11-08",
+      "x_tokens": 2,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.2594300270080566,
+      "y_tokens": 3
+    },
+    {
+      "aliases": [
+        "chopping board"
+      ],
+      "ambiguity": "Low; its role in food preparation is clear.",
+      "audit": {
+        "id": "c11-08-y-15",
+        "missing_aliases": [
+          "chopping board"
+        ],
+        "reason": "A familiar kitchen surface; the definition clearly describes its protective use and is accurate. It is a noun, not a synonym, alias, or direct hypernym or hyponym of whisk.",
+        "verdict": "pass"
+      },
+      "category": "調理器具",
+      "clarity": "High; its use is easy to understand.",
+      "concreteness": "High; a tangible kitchen surface.",
+      "definition": "A cutting board is a flat surface used to protect a counter while food is cut.",
+      "dxy": 0.6668182015419006,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": true,
+      "familiarity": "High; widely used in home kitchens.",
+      "generation_rank": 15,
+      "id": "c11-08-y-15",
+      "name": "cutting board",
+      "pair_id": "c11-08-15",
+      "pos": "noun",
+      "rank": 4,
+      "token_diff": 1,
+      "x_id": "c11-08",
+      "x_tokens": 2,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.18318179845809934,
+      "y_tokens": 3
+    },
+    {
+      "aliases": [
+        "pasta strainer",
+        "strainer"
+      ],
+      "ambiguity": "Low; its holes and bowl shape are distinctive.",
+      "audit": {
+        "id": "c11-08-y-16",
+        "missing_aliases": [
+          "strainer",
+          "pasta strainer"
+        ],
+        "reason": "A familiar kitchen container; the definition is clear and accurate. It is a noun, not a synonym, alias, or direct hypernym or hyponym of whisk.",
+        "verdict": "pass"
+      },
+      "category": "調理器具",
+      "clarity": "High; its function is easy to picture.",
+      "concreteness": "High; a tangible kitchen container.",
+      "definition": "A colander is a bowl-shaped container with holes used to drain liquid from food.",
+      "dxy": 0.5473774075508118,
+      "eligible": false,
+      "excluded_reasons": [
+        "duplicate_Y_alias"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "Moderately high; commonly used for draining pasta.",
+      "generation_rank": 16,
+      "id": "c11-08-y-16",
+      "name": "colander",
+      "pair_id": "c11-08-16",
+      "pos": "noun",
+      "rank": null,
+      "token_diff": 0,
+      "x_id": "c11-08",
+      "x_tokens": 2,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.3026225924491882,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [
+        "oven glove"
+      ],
+      "ambiguity": "Low; its padded hand-shaped form is distinctive.",
+      "audit": {
+        "id": "c11-08-y-17",
+        "missing_aliases": [
+          "oven glove"
+        ],
+        "reason": "A familiar kitchen accessory; the definition is clear and accurate. It is a noun, not a synonym, alias, or direct hypernym or hyponym of whisk.",
+        "verdict": "pass"
+      },
+      "category": "調理器具",
+      "clarity": "High; its purpose is obvious.",
+      "concreteness": "High; a tangible kitchen accessory.",
+      "definition": "An oven mitt is a padded covering worn on the hand to handle hot cookware.",
+      "dxy": 0.5816975831985474,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "High; common in home kitchens.",
+      "generation_rank": 17,
+      "id": "c11-08-y-17",
+      "name": "oven mitt",
+      "pair_id": "c11-08-17",
+      "pos": "noun",
+      "rank": 11,
+      "token_diff": 0,
+      "x_id": "c11-08",
+      "x_tokens": 2,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.2683024168014526,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Low; its protective role is familiar.",
+      "audit": {
+        "id": "c11-08-y-18",
+        "missing_aliases": [],
+        "reason": "A familiar garment; the definition is clear and accurate, though not limited to cooking. It is a noun, not a synonym, alias, or direct hypernym or hyponym of whisk.",
+        "verdict": "pass"
+      },
+      "category": "調理器具",
+      "clarity": "High; its purpose is easy to understand.",
+      "concreteness": "High; a tangible garment.",
+      "definition": "An apron is a garment worn over clothing to protect it from dirt or spills.",
+      "dxy": 0.6943725347518921,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": true,
+      "familiarity": "High; used in cooking and other activities.",
+      "generation_rank": 18,
+      "id": "c11-08-y-18",
+      "name": "apron",
+      "pair_id": "c11-08-18",
+      "pos": "noun",
+      "rank": 1,
+      "token_diff": 0,
+      "x_id": "c11-08",
+      "x_tokens": 2,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.1556274652481079,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [
+        "vegetable peeler"
+      ],
+      "ambiguity": "Low; its small blade and task are distinctive.",
+      "audit": {
+        "id": "c11-08-y-19",
+        "missing_aliases": [
+          "vegetable peeler"
+        ],
+        "reason": "A familiar kitchen tool; the definition is clear and accurate. It is a noun, not a synonym, alias, or direct hypernym or hyponym of whisk.",
+        "verdict": "pass"
+      },
+      "category": "調理器具",
+      "clarity": "High; its function is straightforward.",
+      "concreteness": "High; a tangible food-preparation tool.",
+      "definition": "A peeler is a handheld tool with a blade used to remove the outer skin of fruits or vegetables.",
+      "dxy": 0.6717029809951782,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": true,
+      "familiarity": "High; commonly used in kitchens.",
+      "generation_rank": 19,
+      "id": "c11-08-y-19",
+      "name": "peeler",
+      "pair_id": "c11-08-19",
+      "pos": "noun",
+      "rank": 2,
+      "token_diff": 0,
+      "x_id": "c11-08",
+      "x_tokens": 2,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.17829701900482176,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [
+        "kitchen timer"
+      ],
+      "ambiguity": "Low; its timekeeping function is clear.",
+      "audit": {
+        "id": "c11-08-y-20",
+        "missing_aliases": [
+          "kitchen timer"
+        ],
+        "reason": "A familiar device; the definition is clear and accurate, though it describes timers generally rather than only kitchen timers. It is a noun, not a synonym, alias, or direct hypernym or hyponym of whisk.",
+        "verdict": "pass"
+      },
+      "category": "調理器具",
+      "clarity": "High; its purpose is easy to understand.",
+      "concreteness": "High; a tangible device.",
+      "definition": "A timer is a device that measures a set period of time and signals when it ends.",
+      "dxy": 0.6685162782669067,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": true,
+      "familiarity": "High; widely used in cooking and daily life.",
+      "generation_rank": 20,
+      "id": "c11-08-y-20",
+      "name": "timer",
+      "pair_id": "c11-08-20",
+      "pos": "noun",
+      "rank": 3,
+      "token_diff": 1,
+      "x_id": "c11-08",
+      "x_tokens": 2,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.18148372173309324,
+      "y_tokens": 1
+    }
+  ]
+}

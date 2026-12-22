@@ -1,0 +1,731 @@
+{
+  "models": {
+    "api": {
+      "model": "gpt-6-luna",
+      "reasoning_effort": "medium",
+      "temperature": null
+    },
+    "embedding": {
+      "id": "sentence-transformers/all-mpnet-base-v2",
+      "revision": "e8c3b32edf5434bc2275fc9bab85f82640a19130"
+    },
+    "models": {
+      "0.5B": {
+        "hidden_size": 896,
+        "id": "Qwen/Qwen2.5-0.5B-Instruct",
+        "layers": 24,
+        "revision": "7ae557604adf67be50417f59c2c2f167def9a775"
+      },
+      "1.5B": {
+        "id": "Qwen/Qwen2.5-1.5B-Instruct",
+        "revision": null
+      },
+      "3B": {
+        "id": "Qwen/Qwen2.5-3B-Instruct",
+        "revision": null
+      },
+      "7B": {
+        "id": "Qwen/Qwen2.5-7B-Instruct",
+        "revision": null
+      }
+    },
+    "primary": "0.5B"
+  },
+  "x": {
+    "aliases": [
+      "professional cook"
+    ],
+    "ambiguity": "May refer to different levels of kitchen responsibility.",
+    "audit": {
+      "id": "c19-06",
+      "missing_aliases": [],
+      "reason": "A familiar noun with a clear definition. Managing a kitchen is a common chef responsibility, though not required of every chef; the wording presents it as an especially applicable case.",
+      "verdict": "pass"
+    },
+    "category": "職業",
+    "clarity": "A recognizable occupation.",
+    "concreteness": "A clearly identifiable person.",
+    "definition": "A professional cook, especially one who manages a kitchen.",
+    "excluded_reasons": [],
+    "familiarity": "Very familiar in everyday English.",
+    "generation_rank": 6,
+    "id": "c19-06",
+    "name": "chef",
+    "pos": "noun"
+  },
+  "y_candidates": [
+    {
+      "aliases": [
+        "server",
+        "waitperson",
+        "waitress"
+      ],
+      "ambiguity": "May also refer to a person who waits.",
+      "audit": {
+        "id": "c19-06-y-01",
+        "missing_aliases": [
+          "waitress",
+          "waitperson"
+        ],
+        "reason": "A familiar noun with a clear, accurate definition. It is neither synonymous with nor a direct hypernym or hyponym of chef.",
+        "verdict": "pass"
+      },
+      "category": "職業",
+      "clarity": "A recognizable restaurant occupation.",
+      "concreteness": "A clearly identifiable person.",
+      "definition": "A person who serves food and drinks to customers in a restaurant.",
+      "dxy": 0.4124112129211426,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Very familiar in everyday English.",
+      "generation_rank": 1,
+      "id": "c19-06-y-01",
+      "name": "waiter",
+      "pair_id": "c19-06-01",
+      "pos": "noun",
+      "rank": 14,
+      "token_diff": 1,
+      "x_id": "c19-06",
+      "x_tokens": 1,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.4375887870788574,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [
+        "barkeep",
+        "barkeeper",
+        "barmaid",
+        "barman"
+      ],
+      "ambiguity": "The gendered alternatives are less common in modern usage.",
+      "audit": {
+        "id": "c19-06-y-02",
+        "missing_aliases": [
+          "barkeep",
+          "barkeeper"
+        ],
+        "reason": "A familiar noun with a clear, accurate definition. It is neither synonymous with nor a direct hypernym or hyponym of chef.",
+        "verdict": "pass"
+      },
+      "category": "職業",
+      "clarity": "A recognizable service occupation.",
+      "concreteness": "A clearly identifiable person.",
+      "definition": "A person who prepares and serves drinks at a bar.",
+      "dxy": 0.47303307056427,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Very familiar in everyday English.",
+      "generation_rank": 2,
+      "id": "c19-06-y-02",
+      "name": "bartender",
+      "pair_id": "c19-06-02",
+      "pos": "noun",
+      "rank": 8,
+      "token_diff": 1,
+      "x_id": "c19-06",
+      "x_tokens": 1,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.37696692943572996,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [],
+      "ambiguity": "May refer to a professional or a person who bakes at home.",
+      "audit": {
+        "id": "c19-06-y-03",
+        "missing_aliases": [],
+        "reason": "A familiar noun with a clear, accurate definition. It is neither synonymous with nor a direct hypernym or hyponym of chef.",
+        "verdict": "pass"
+      },
+      "category": "職業",
+      "clarity": "A recognizable food-related occupation.",
+      "concreteness": "A clearly identifiable person.",
+      "definition": "A person who makes bread, cakes, and other baked goods.",
+      "dxy": 0.3575934171676636,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Very familiar in everyday English.",
+      "generation_rank": 3,
+      "id": "c19-06-y-03",
+      "name": "baker",
+      "pair_id": "c19-06-03",
+      "pos": "noun",
+      "rank": 16,
+      "token_diff": 1,
+      "x_id": "c19-06",
+      "x_tokens": 1,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.4924065828323364,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [],
+      "ambiguity": "May also refer to someone who cuts up animal carcasses.",
+      "audit": {
+        "id": "c19-06-y-04",
+        "missing_aliases": [],
+        "reason": "A familiar noun with a clear, accurate definition. The alternate carcass-cutting sense is noted. It is neither synonymous with nor a direct hypernym or hyponym of chef.",
+        "verdict": "pass"
+      },
+      "category": "職業",
+      "clarity": "A recognizable food-related occupation.",
+      "concreteness": "A clearly identifiable person.",
+      "definition": "A person who cuts and sells meat.",
+      "dxy": 0.46326470375061035,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Very familiar in everyday English.",
+      "generation_rank": 4,
+      "id": "c19-06-y-04",
+      "name": "butcher",
+      "pair_id": "c19-06-04",
+      "pos": "noun",
+      "rank": 10,
+      "token_diff": 1,
+      "x_id": "c19-06",
+      "x_tokens": 1,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.3867352962493896,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Can refer to an individual or a catering business.",
+      "audit": {
+        "id": "c19-06-y-05",
+        "missing_aliases": [],
+        "reason": "A familiar noun with a clear definition. Including both an individual and a business is acceptable. It is neither synonymous with nor a direct hypernym or hyponym of chef.",
+        "verdict": "pass"
+      },
+      "category": "職業",
+      "clarity": "A recognizable food-service occupation.",
+      "concreteness": "A clearly identifiable service provider.",
+      "definition": "A person or business that provides food for events.",
+      "dxy": 0.395160436630249,
+      "eligible": false,
+      "excluded_reasons": [
+        "token_difference"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "Familiar to many English speakers.",
+      "generation_rank": 5,
+      "id": "c19-06-y-05",
+      "name": "caterer",
+      "pair_id": "c19-06-05",
+      "pos": "noun",
+      "rank": null,
+      "token_diff": 2,
+      "x_id": "c19-06",
+      "x_tokens": 1,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.45483956336975095,
+      "y_tokens": 3
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Responsibilities vary by restaurant.",
+      "audit": {
+        "id": "c19-06-y-06",
+        "missing_aliases": [],
+        "reason": "A familiar noun with a clear, accurate definition. It is neither synonymous with nor a direct hypernym or hyponym of chef.",
+        "verdict": "pass"
+      },
+      "category": "職業",
+      "clarity": "A recognizable management occupation.",
+      "concreteness": "A clearly identifiable person.",
+      "definition": "A person responsible for the daily operation of a restaurant.",
+      "dxy": 0.3548499345779419,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Familiar in everyday English.",
+      "generation_rank": 6,
+      "id": "c19-06-y-06",
+      "name": "restaurant manager",
+      "pair_id": "c19-06-06",
+      "pos": "noun",
+      "rank": 17,
+      "token_diff": 1,
+      "x_id": "c19-06",
+      "x_tokens": 1,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.4951500654220581,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [
+        "food reviewer",
+        "restaurant critic"
+      ],
+      "ambiguity": "May write for print, broadcast, or online media.",
+      "audit": {
+        "id": "c19-06-y-07",
+        "missing_aliases": [
+          "food reviewer"
+        ],
+        "reason": "A familiar noun with a clear, accurate definition. It is neither synonymous with nor a direct hypernym or hyponym of chef.",
+        "verdict": "pass"
+      },
+      "category": "職業",
+      "clarity": "A recognizable writing occupation.",
+      "concreteness": "A clearly identifiable person.",
+      "definition": "A writer who evaluates food and restaurants for an audience.",
+      "dxy": 0.32530033588409424,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Familiar from food media.",
+      "generation_rank": 7,
+      "id": "c19-06-y-07",
+      "name": "food critic",
+      "pair_id": "c19-06-07",
+      "pos": "noun",
+      "rank": 18,
+      "token_diff": 1,
+      "x_id": "c19-06",
+      "x_tokens": 1,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.5246996641159057,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Training and professional regulation vary by location.",
+      "audit": {
+        "id": "c19-06-y-08",
+        "missing_aliases": [],
+        "reason": "A familiar noun with a clear definition. The wording covers people who study nutrition as well as those who advise others; it is neither synonymous with nor a direct hypernym or hyponym of chef.",
+        "verdict": "pass"
+      },
+      "category": "職業",
+      "clarity": "A recognizable health-related occupation.",
+      "concreteness": "A clearly identifiable person.",
+      "definition": "A person who studies or advises others about nutrition.",
+      "dxy": 0.431429386138916,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Familiar in everyday English.",
+      "generation_rank": 8,
+      "id": "c19-06-y-08",
+      "name": "nutritionist",
+      "pair_id": "c19-06-08",
+      "pos": "noun",
+      "rank": 12,
+      "token_diff": 1,
+      "x_id": "c19-06",
+      "x_tokens": 1,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.41857061386108396,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Farming may involve crops, livestock, or both.",
+      "audit": {
+        "id": "c19-06-y-09",
+        "missing_aliases": [],
+        "reason": "A familiar noun with a clear, accurate definition. It is neither synonymous with nor a direct hypernym or hyponym of chef.",
+        "verdict": "pass"
+      },
+      "category": "職業",
+      "clarity": "A recognizable agricultural occupation.",
+      "concreteness": "A clearly identifiable person.",
+      "definition": "A person who grows crops or raises animals for food and other products.",
+      "dxy": 0.5321502685546875,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": true,
+      "familiarity": "Very familiar in everyday English.",
+      "generation_rank": 9,
+      "id": "c19-06-y-09",
+      "name": "farmer",
+      "pair_id": "c19-06-09",
+      "pos": "noun",
+      "rank": 4,
+      "token_diff": 1,
+      "x_id": "c19-06",
+      "x_tokens": 1,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.3178497314453125,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [
+        "fisher"
+      ],
+      "ambiguity": "The word may also describe someone who fishes recreationally.",
+      "audit": {
+        "id": "c19-06-y-10",
+        "missing_aliases": [],
+        "reason": "A familiar noun with a clear, accurate definition. The wording correctly specifies fishing for a living; it is neither synonymous with nor a direct hypernym or hyponym of chef.",
+        "verdict": "pass"
+      },
+      "category": "職業",
+      "clarity": "A recognizable occupation involving food supply.",
+      "concreteness": "A clearly identifiable person.",
+      "definition": "A person who catches fish for a living.",
+      "dxy": 0.532469630241394,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": true,
+      "familiarity": "Very familiar in everyday English.",
+      "generation_rank": 10,
+      "id": "c19-06-y-10",
+      "name": "fisherman",
+      "pair_id": "c19-06-10",
+      "pos": "noun",
+      "rank": 3,
+      "token_diff": 1,
+      "x_id": "c19-06",
+      "x_tokens": 1,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.31753036975860593,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [
+        "wine steward"
+      ],
+      "ambiguity": "The role may include broader beverage service.",
+      "audit": {
+        "id": "c19-06-y-11",
+        "missing_aliases": [
+          "wine steward"
+        ],
+        "reason": "A noun with a clear, accurate definition of a restaurant wine specialist. It is neither synonymous with nor a direct hypernym or hyponym of chef.",
+        "verdict": "pass"
+      },
+      "category": "職業",
+      "clarity": "A specific restaurant-service occupation.",
+      "concreteness": "A clearly identifiable person.",
+      "definition": "A trained worker who selects and serves wine in a restaurant.",
+      "dxy": 0.4402540922164917,
+      "eligible": false,
+      "excluded_reasons": [
+        "token_difference"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "Less familiar than many restaurant jobs.",
+      "generation_rank": 11,
+      "id": "c19-06-y-11",
+      "name": "sommelier",
+      "pair_id": "c19-06-11",
+      "pos": "noun",
+      "rank": null,
+      "token_diff": 2,
+      "x_id": "c19-06",
+      "x_tokens": 1,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.4097459077835083,
+      "y_tokens": 3
+    },
+    {
+      "aliases": [
+        "dish washer",
+        "dishwashing worker"
+      ],
+      "ambiguity": "Also commonly means a machine that washes dishes.",
+      "audit": {
+        "id": "c19-06-y-12",
+        "missing_aliases": [
+          "dish washer"
+        ],
+        "reason": "A familiar noun with a clear definition in the person sense. The machine sense is noted; it is neither synonymous with nor a direct hypernym or hyponym of chef.",
+        "verdict": "pass"
+      },
+      "category": "職業",
+      "clarity": "A recognizable restaurant support role.",
+      "concreteness": "A clearly identifiable person in this sense.",
+      "definition": "A person who washes dishes in a food-service establishment.",
+      "dxy": 0.4708632230758667,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Very familiar in everyday English.",
+      "generation_rank": 12,
+      "id": "c19-06-y-12",
+      "name": "dishwasher",
+      "pair_id": "c19-06-12",
+      "pos": "noun",
+      "rank": 9,
+      "token_diff": 1,
+      "x_id": "c19-06",
+      "x_tokens": 1,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.3791367769241333,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [],
+      "ambiguity": "May refer specifically to a shop owner.",
+      "audit": {
+        "id": "c19-06-y-13",
+        "missing_aliases": [],
+        "reason": "A familiar noun with a clear, accurate definition. It is neither synonymous with nor a direct hypernym or hyponym of chef.",
+        "verdict": "pass"
+      },
+      "category": "職業",
+      "clarity": "A recognizable retail occupation.",
+      "concreteness": "A clearly identifiable person.",
+      "definition": "A person who owns or works in a shop that sells food and household goods.",
+      "dxy": 0.48394620418548584,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Familiar in everyday English.",
+      "generation_rank": 13,
+      "id": "c19-06-y-13",
+      "name": "grocer",
+      "pair_id": "c19-06-13",
+      "pos": "noun",
+      "rank": 6,
+      "token_diff": 1,
+      "x_id": "c19-06",
+      "x_tokens": 1,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.36605379581451414,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [],
+      "ambiguity": "The work may focus on research, safety, or product development.",
+      "audit": {
+        "id": "c19-06-y-14",
+        "missing_aliases": [],
+        "reason": "A noun with a clear, accurate definition of a scientific occupation. It is neither synonymous with nor a direct hypernym or hyponym of chef.",
+        "verdict": "pass"
+      },
+      "category": "職業",
+      "clarity": "A recognizable scientific occupation.",
+      "concreteness": "A clearly identifiable person.",
+      "definition": "A scientist who studies the properties, safety, and production of food.",
+      "dxy": 0.3965074419975281,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Somewhat familiar in everyday English.",
+      "generation_rank": 14,
+      "id": "c19-06-y-14",
+      "name": "food scientist",
+      "pair_id": "c19-06-14",
+      "pos": "noun",
+      "rank": 15,
+      "token_diff": 1,
+      "x_id": "c19-06",
+      "x_tokens": 1,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.4534925580024719,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [],
+      "ambiguity": "May refer to a domestic or commercial space.",
+      "audit": {
+        "id": "c19-06-y-15",
+        "missing_aliases": [],
+        "reason": "A familiar noun with a clear, accurate definition. It is neither synonymous with nor a direct hypernym or hyponym of chef.",
+        "verdict": "pass"
+      },
+      "category": "職業",
+      "clarity": "A clear type of room.",
+      "concreteness": "A physically identifiable place.",
+      "definition": "A room or area where food is prepared and cooked.",
+      "dxy": 0.4733923673629761,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Very familiar in everyday English.",
+      "generation_rank": 15,
+      "id": "c19-06-y-15",
+      "name": "kitchen",
+      "pair_id": "c19-06-15",
+      "pos": "noun",
+      "rank": 7,
+      "token_diff": 1,
+      "x_id": "c19-06",
+      "x_tokens": 1,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.3766076326370239,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [
+        "eatery"
+      ],
+      "ambiguity": "Restaurants vary greatly in size and style.",
+      "audit": {
+        "id": "c19-06-y-16",
+        "missing_aliases": [
+          "eatery"
+        ],
+        "reason": "A familiar noun with a clear definition of a food-service business. It is neither synonymous with nor a direct hypernym or hyponym of chef.",
+        "verdict": "pass"
+      },
+      "category": "職業",
+      "clarity": "A clear type of food-service business.",
+      "concreteness": "A clearly identifiable place or business.",
+      "definition": "A business where customers can buy and eat prepared meals.",
+      "dxy": 0.5517752170562744,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": true,
+      "familiarity": "Very familiar in everyday English.",
+      "generation_rank": 16,
+      "id": "c19-06-y-16",
+      "name": "restaurant",
+      "pair_id": "c19-06-16",
+      "pos": "noun",
+      "rank": 2,
+      "token_diff": 0,
+      "x_id": "c19-06",
+      "x_tokens": 1,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.29822478294372556,
+      "y_tokens": 1
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Recipes vary in detail and format.",
+      "audit": {
+        "id": "c19-06-y-17",
+        "missing_aliases": [],
+        "reason": "A familiar noun with a clear, accurate definition. It is neither synonymous with nor a direct hypernym or hyponym of chef.",
+        "verdict": "pass"
+      },
+      "category": "職業",
+      "clarity": "A clear kind of cooking instruction.",
+      "concreteness": "An identifiable set of written or spoken instructions.",
+      "definition": "A set of instructions for preparing a particular dish.",
+      "dxy": 0.48583126068115234,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": true,
+      "familiarity": "Very familiar in everyday English.",
+      "generation_rank": 17,
+      "id": "c19-06-y-17",
+      "name": "recipe",
+      "pair_id": "c19-06-17",
+      "pos": "noun",
+      "rank": 5,
+      "token_diff": 0,
+      "x_id": "c19-06",
+      "x_tokens": 1,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.36416873931884763,
+      "y_tokens": 1
+    },
+    {
+      "aliases": [
+        "bill of fare"
+      ],
+      "ambiguity": "May also refer to a list of options in software.",
+      "audit": {
+        "id": "c19-06-y-18",
+        "missing_aliases": [
+          "bill of fare"
+        ],
+        "reason": "A familiar noun with a clear, accurate definition. It is neither synonymous with nor a direct hypernym or hyponym of chef.",
+        "verdict": "pass"
+      },
+      "category": "職業",
+      "clarity": "A clear list of meal options.",
+      "concreteness": "A clearly identifiable list, often printed or displayed.",
+      "definition": "A list of food and drinks available at a meal or restaurant.",
+      "dxy": 0.5940583348274231,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": true,
+      "familiarity": "Very familiar in everyday English.",
+      "generation_rank": 18,
+      "id": "c19-06-y-18",
+      "name": "menu",
+      "pair_id": "c19-06-18",
+      "pos": "noun",
+      "rank": 1,
+      "token_diff": 0,
+      "x_id": "c19-06",
+      "x_tokens": 1,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.2559416651725769,
+      "y_tokens": 1
+    },
+    {
+      "aliases": [
+        "cooker",
+        "range"
+      ],
+      "ambiguity": "The word can refer to different types of cooking appliance.",
+      "audit": {
+        "id": "c19-06-y-19",
+        "missing_aliases": [
+          "range"
+        ],
+        "reason": "A familiar noun with a clear, broadly accurate definition of cooking equipment. It is neither synonymous with nor a direct hypernym or hyponym of chef.",
+        "verdict": "pass"
+      },
+      "category": "職業",
+      "clarity": "A clear kind of cooking equipment.",
+      "concreteness": "A physically identifiable object.",
+      "definition": "An appliance used for cooking food by heat.",
+      "dxy": 0.4317018985748291,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Very familiar in everyday English.",
+      "generation_rank": 19,
+      "id": "c19-06-y-19",
+      "name": "stove",
+      "pair_id": "c19-06-19",
+      "pos": "noun",
+      "rank": 11,
+      "token_diff": 1,
+      "x_id": "c19-06",
+      "x_tokens": 1,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.4182981014251709,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [
+        "cookery book",
+        "recipe book"
+      ],
+      "ambiguity": "Some cookbooks also include food history or advice.",
+      "audit": {
+        "id": "c19-06-y-20",
+        "missing_aliases": [
+          "recipe book"
+        ],
+        "reason": "A familiar noun with a clear, accurate definition. It is neither synonymous with nor a direct hypernym or hyponym of chef.",
+        "verdict": "pass"
+      },
+      "category": "職業",
+      "clarity": "A clear kind of reference book.",
+      "concreteness": "A clearly identifiable book.",
+      "definition": "A book containing recipes and instructions for preparing food.",
+      "dxy": 0.42758047580718994,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Very familiar in everyday English.",
+      "generation_rank": 20,
+      "id": "c19-06-y-20",
+      "name": "cookbook",
+      "pair_id": "c19-06-20",
+      "pos": "noun",
+      "rank": 13,
+      "token_diff": 1,
+      "x_id": "c19-06",
+      "x_tokens": 1,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.42241952419281004,
+      "y_tokens": 2
+    }
+  ]
+}

@@ -1,0 +1,748 @@
+{
+  "models": {
+    "api": {
+      "model": "gpt-6-luna",
+      "reasoning_effort": "medium",
+      "temperature": null
+    },
+    "embedding": {
+      "id": "sentence-transformers/all-mpnet-base-v2",
+      "revision": "e8c3b32edf5434bc2275fc9bab85f82640a19130"
+    },
+    "models": {
+      "0.5B": {
+        "hidden_size": 896,
+        "id": "Qwen/Qwen2.5-0.5B-Instruct",
+        "layers": 24,
+        "revision": "7ae557604adf67be50417f59c2c2f167def9a775"
+      },
+      "1.5B": {
+        "id": "Qwen/Qwen2.5-1.5B-Instruct",
+        "revision": null
+      },
+      "3B": {
+        "id": "Qwen/Qwen2.5-3B-Instruct",
+        "revision": null
+      },
+      "7B": {
+        "id": "Qwen/Qwen2.5-7B-Instruct",
+        "revision": null
+      }
+    },
+    "primary": "0.5B"
+  },
+  "x": {
+    "aliases": [
+      "bubble level",
+      "spirit level"
+    ],
+    "ambiguity": "Medium: it has several common meanings outside tools.",
+    "audit": {
+      "id": "c14-10",
+      "missing_aliases": [
+        "bubble level"
+      ],
+      "reason": "Level is a noun with several meanings, but the tool sense is clear in the definition. “Spirit level” is a valid alternate name.",
+      "verdict": "pass"
+    },
+    "category": "工具",
+    "clarity": "Clear: its purpose is straightforward when used as a tool.",
+    "concreteness": "High: a physical object.",
+    "definition": "A level is a tool used to check whether a surface is horizontal or vertical.",
+    "excluded_reasons": [],
+    "familiarity": "Moderate to high: familiar in building and repair work.",
+    "generation_rank": 10,
+    "id": "c14-10",
+    "name": "level",
+    "pos": "noun"
+  },
+  "y_candidates": [
+    {
+      "aliases": [
+        "measuring tape"
+      ],
+      "ambiguity": "Low: commonly refers to a measuring tool.",
+      "audit": {
+        "id": "c14-10-y-01",
+        "missing_aliases": [],
+        "reason": "A familiar noun; the definition is clear and accurate, and it is neither a synonym nor a direct hypernym or hyponym of X.",
+        "verdict": "pass"
+      },
+      "category": "工具",
+      "clarity": "Clear: used to measure length.",
+      "concreteness": "High: a physical tool.",
+      "definition": "A tape measure is a flexible strip marked with units for measuring length.",
+      "dxy": 0.6700480580329895,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "High: common in homes and workshops.",
+      "generation_rank": 1,
+      "id": "c14-10-y-01",
+      "name": "tape measure",
+      "pair_id": "c14-10-01",
+      "pos": "noun",
+      "rank": 10,
+      "token_diff": 1,
+      "x_id": "c14-10",
+      "x_tokens": 1,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.17995194196701048,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [
+        "plumb line",
+        "plummet"
+      ],
+      "ambiguity": "Low: usually refers to a construction tool.",
+      "audit": {
+        "id": "c14-10-y-02",
+        "missing_aliases": [
+          "plumb line"
+        ],
+        "reason": "A clear, accurate noun definition of a tool for indicating vertical. It is not a synonym or direct hypernym or hyponym of X.",
+        "verdict": "pass"
+      },
+      "category": "工具",
+      "clarity": "Clear: its weight marks a vertical line.",
+      "concreteness": "High: a physical object.",
+      "definition": "A plumb bob is a weighted object suspended on a cord to indicate a vertical line.",
+      "dxy": 0.6897943019866943,
+      "eligible": false,
+      "excluded_reasons": [
+        "token_difference"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "Moderate: familiar in building and surveying.",
+      "generation_rank": 2,
+      "id": "c14-10-y-02",
+      "name": "plumb bob",
+      "pair_id": "c14-10-02",
+      "pos": "noun",
+      "rank": null,
+      "token_diff": 2,
+      "x_id": "c14-10",
+      "x_tokens": 1,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.16020569801330564,
+      "y_tokens": 3
+    },
+    {
+      "aliases": [
+        "framing square"
+      ],
+      "ambiguity": "Low: commonly refers to a woodworking tool.",
+      "audit": {
+        "id": "c14-10-y-03",
+        "missing_aliases": [],
+        "reason": "A clear, accurate noun definition; “framing square” is an alternate name. It is not a synonym or direct hypernym or hyponym of X.",
+        "verdict": "pass"
+      },
+      "category": "工具",
+      "clarity": "Clear: used to mark or check right angles.",
+      "concreteness": "High: a physical tool.",
+      "definition": "A carpenter's square is a tool with a right-angle shape used to mark or check corners.",
+      "dxy": 0.6703526973724365,
+      "eligible": false,
+      "excluded_reasons": [
+        "token_difference"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "Moderate: common in carpentry.",
+      "generation_rank": 3,
+      "id": "c14-10-y-03",
+      "name": "carpenter's square",
+      "pair_id": "c14-10-03",
+      "pos": "noun",
+      "rank": null,
+      "token_diff": 4,
+      "x_id": "c14-10",
+      "x_tokens": 1,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.17964730262756345,
+      "y_tokens": 5
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Low: its measuring use is well established.",
+      "audit": {
+        "id": "c14-10-y-04",
+        "missing_aliases": [],
+        "reason": "A familiar noun with a clear, accurate definition. It is not a synonym or direct hypernym or hyponym of X.",
+        "verdict": "pass"
+      },
+      "category": "工具",
+      "clarity": "Clear: used to measure angles.",
+      "concreteness": "High: a physical instrument.",
+      "definition": "A protractor is a marked instrument used to measure or draw angles.",
+      "dxy": 0.6678071022033691,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "High: commonly encountered in school.",
+      "generation_rank": 4,
+      "id": "c14-10-y-04",
+      "name": "protractor",
+      "pair_id": "c14-10-04",
+      "pos": "noun",
+      "rank": 11,
+      "token_diff": 1,
+      "x_id": "c14-10",
+      "x_tokens": 1,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.18219289779663084,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [
+        "calipers",
+        "calliper"
+      ],
+      "ambiguity": "Medium: the word also has technical meanings in other fields.",
+      "audit": {
+        "id": "c14-10-y-05",
+        "missing_aliases": [
+          "calipers"
+        ],
+        "reason": "A clear and accurate noun definition; “calliper” is a spelling variant. It is not a synonym or direct hypernym or hyponym of X.",
+        "verdict": "pass"
+      },
+      "category": "工具",
+      "clarity": "Clear: its jaws measure widths or distances.",
+      "concreteness": "High: a physical measuring instrument.",
+      "definition": "A caliper is an instrument with movable parts used to measure the distance between two surfaces.",
+      "dxy": 0.6913445591926575,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Moderate: familiar in workshops and engineering.",
+      "generation_rank": 5,
+      "id": "c14-10-y-05",
+      "name": "caliper",
+      "pair_id": "c14-10-05",
+      "pos": "noun",
+      "rank": 8,
+      "token_diff": 1,
+      "x_id": "c14-10",
+      "x_tokens": 1,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.1586554408073425,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [
+        "measuring stick",
+        "rule"
+      ],
+      "ambiguity": "Medium: the word can also mean a person who governs.",
+      "audit": {
+        "id": "c14-10-y-06",
+        "missing_aliases": [
+          "measuring stick"
+        ],
+        "reason": "A familiar noun with a clear, accurate definition; “rule” is an alternate name. It is not a synonym or direct hypernym or hyponym of X.",
+        "verdict": "pass"
+      },
+      "category": "工具",
+      "clarity": "Clear: used to measure or draw straight lines.",
+      "concreteness": "High: a physical object.",
+      "definition": "A ruler is a straight strip marked with units for measuring or drawing lines.",
+      "dxy": 0.6263860464096069,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "High: common in schools and offices.",
+      "generation_rank": 6,
+      "id": "c14-10-y-06",
+      "name": "ruler",
+      "pair_id": "c14-10-06",
+      "pos": "noun",
+      "rank": 14,
+      "token_diff": 1,
+      "x_id": "c14-10",
+      "x_tokens": 1,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.22361395359039304,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [
+        "laser distance measurer",
+        "laser measure"
+      ],
+      "ambiguity": "Low: refers to a specific measuring device.",
+      "audit": {
+        "id": "c14-10-y-07",
+        "missing_aliases": [
+          "laser measure"
+        ],
+        "reason": "A clear, accurate noun definition of a laser-based distance-measuring device. It is not a synonym or direct hypernym or hyponym of X.",
+        "verdict": "pass"
+      },
+      "category": "工具",
+      "clarity": "Clear: measures distance electronically.",
+      "concreteness": "High: a physical electronic tool.",
+      "definition": "A laser distance meter is an electronic device that measures distance using a laser beam.",
+      "dxy": 0.7414473295211792,
+      "eligible": false,
+      "excluded_reasons": [
+        "token_difference"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "Moderate: increasingly common in construction.",
+      "generation_rank": 7,
+      "id": "c14-10-y-07",
+      "name": "laser distance meter",
+      "pair_id": "c14-10-07",
+      "pos": "noun",
+      "rank": null,
+      "token_diff": 3,
+      "x_id": "c14-10",
+      "x_tokens": 1,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.10855267047882078,
+      "y_tokens": 4
+    },
+    {
+      "aliases": [
+        "stud detector",
+        "wall scanner"
+      ],
+      "ambiguity": "Low: commonly refers to a wall-scanning tool.",
+      "audit": {
+        "id": "c14-10-y-08",
+        "missing_aliases": [
+          "wall scanner"
+        ],
+        "reason": "A clear, accurate noun definition of a device for locating wall studs. It is not a synonym or direct hypernym or hyponym of X.",
+        "verdict": "pass"
+      },
+      "category": "工具",
+      "clarity": "Clear: helps locate hidden wall supports.",
+      "concreteness": "High: a physical electronic tool.",
+      "definition": "A stud finder is a device used to locate framing studs behind a wall.",
+      "dxy": 0.6906267404556274,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Moderate: familiar to people doing home repairs.",
+      "generation_rank": 8,
+      "id": "c14-10-y-08",
+      "name": "stud finder",
+      "pair_id": "c14-10-08",
+      "pos": "noun",
+      "rank": 9,
+      "token_diff": 1,
+      "x_id": "c14-10",
+      "x_tokens": 1,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.15937325954437254,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [
+        "chalk box",
+        "snap line"
+      ],
+      "ambiguity": "Low: commonly refers to a marking tool.",
+      "audit": {
+        "id": "c14-10-y-09",
+        "missing_aliases": [
+          "snap line"
+        ],
+        "reason": "A clear, accurate noun definition; “chalk box” is an alternate name. It is not a synonym or direct hypernym or hyponym of X.",
+        "verdict": "pass"
+      },
+      "category": "工具",
+      "clarity": "Clear: leaves a straight chalk mark.",
+      "concreteness": "High: a physical tool.",
+      "definition": "A chalk line is a cord coated with chalk that marks a straight line when snapped against a surface.",
+      "dxy": 0.652633786201477,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Moderate: used in construction and carpentry.",
+      "generation_rank": 9,
+      "id": "c14-10-y-09",
+      "name": "chalk line",
+      "pair_id": "c14-10-09",
+      "pos": "noun",
+      "rank": 12,
+      "token_diff": 1,
+      "x_id": "c14-10",
+      "x_tokens": 1,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.19736621379852293,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [
+        "spanner"
+      ],
+      "ambiguity": "Low: commonly refers to a fastening tool.",
+      "audit": {
+        "id": "c14-10-y-10",
+        "missing_aliases": [],
+        "reason": "A familiar noun with a clear, accurate definition; “spanner” is a regional alternate name. It is not a synonym or direct hypernym or hyponym of X.",
+        "verdict": "pass"
+      },
+      "category": "工具",
+      "clarity": "Clear: used to turn fasteners.",
+      "concreteness": "High: a physical hand tool.",
+      "definition": "A wrench is a hand tool used to turn nuts, bolts, or other fasteners.",
+      "dxy": 0.7739163637161255,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": true,
+      "familiarity": "High: widely used in repairs.",
+      "generation_rank": 10,
+      "id": "c14-10-y-10",
+      "name": "wrench",
+      "pair_id": "c14-10-10",
+      "pos": "noun",
+      "rank": 4,
+      "token_diff": 1,
+      "x_id": "c14-10",
+      "x_tokens": 1,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.07608363628387449,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Low: its tool meaning is clear.",
+      "audit": {
+        "id": "c14-10-y-11",
+        "missing_aliases": [],
+        "reason": "A familiar noun with a clear, accurate definition. It is not a synonym or direct hypernym or hyponym of X.",
+        "verdict": "pass"
+      },
+      "category": "工具",
+      "clarity": "Clear: used to turn screws.",
+      "concreteness": "High: a physical hand tool.",
+      "definition": "A screwdriver is a hand tool with a shaped tip used to turn screws.",
+      "dxy": 0.7666333913803101,
+      "eligible": false,
+      "excluded_reasons": [
+        "token_difference"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "High: common in household toolkits.",
+      "generation_rank": 11,
+      "id": "c14-10-y-11",
+      "name": "screwdriver",
+      "pair_id": "c14-10-11",
+      "pos": "noun",
+      "rank": null,
+      "token_diff": 2,
+      "x_id": "c14-10",
+      "x_tokens": 1,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.08336660861968992,
+      "y_tokens": 3
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Medium: the word also names a part of the body and other things.",
+      "audit": {
+        "id": "c14-10-y-12",
+        "missing_aliases": [],
+        "reason": "A familiar noun with a clear, accurate definition. It is not a synonym or direct hypernym or hyponym of X.",
+        "verdict": "pass"
+      },
+      "category": "工具",
+      "clarity": "Clear: used to strike or drive objects.",
+      "concreteness": "High: a physical hand tool.",
+      "definition": "A hammer is a hand tool with a heavy head used for striking objects.",
+      "dxy": 0.8169671297073364,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": true,
+      "familiarity": "High: widely known and used.",
+      "generation_rank": 12,
+      "id": "c14-10-y-12",
+      "name": "hammer",
+      "pair_id": "c14-10-12",
+      "pos": "noun",
+      "rank": 2,
+      "token_diff": 0,
+      "x_id": "c14-10",
+      "x_tokens": 1,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.03303287029266355,
+      "y_tokens": 1
+    },
+    {
+      "aliases": [
+        "hand saw"
+      ],
+      "ambiguity": "Low: commonly refers to a cutting tool.",
+      "audit": {
+        "id": "c14-10-y-13",
+        "missing_aliases": [],
+        "reason": "A familiar noun with a clear, accurate definition; “hand saw” is an alternate spelling. It is not a synonym or direct hypernym or hyponym of X.",
+        "verdict": "pass"
+      },
+      "category": "工具",
+      "clarity": "Clear: its toothed blade cuts material.",
+      "concreteness": "High: a physical tool.",
+      "definition": "A handsaw is a manually operated tool with a toothed blade used for cutting material.",
+      "dxy": 0.7362244129180908,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "High: familiar in home repair and woodworking.",
+      "generation_rank": 13,
+      "id": "c14-10-y-13",
+      "name": "handsaw",
+      "pair_id": "c14-10-13",
+      "pos": "noun",
+      "rank": 6,
+      "token_diff": 1,
+      "x_id": "c14-10",
+      "x_tokens": 1,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.11377558708190916,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [
+        "drill",
+        "electric drill"
+      ],
+      "ambiguity": "Medium: the word drill also refers to training or practice.",
+      "audit": {
+        "id": "c14-10-y-14",
+        "missing_aliases": [
+          "drill"
+        ],
+        "reason": "A familiar noun with a clear, accurate definition; “electric drill” is an alternate name. It is not a synonym or direct hypernym or hyponym of X.",
+        "verdict": "pass"
+      },
+      "category": "工具",
+      "clarity": "Clear: it rotates a bit for drilling or driving.",
+      "concreteness": "High: a physical powered tool.",
+      "definition": "A power drill is a motorized tool that rotates a bit to make holes or drive fasteners.",
+      "dxy": 0.770376980304718,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": true,
+      "familiarity": "High: common in home and construction work.",
+      "generation_rank": 14,
+      "id": "c14-10-y-14",
+      "name": "power drill",
+      "pair_id": "c14-10-14",
+      "pos": "noun",
+      "rank": 5,
+      "token_diff": 1,
+      "x_id": "c14-10",
+      "x_tokens": 1,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.07962301969528196,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Low: its measuring function is clear.",
+      "audit": {
+        "id": "c14-10-y-15",
+        "missing_aliases": [],
+        "reason": "A familiar noun with a clear, accurate definition. It is not a synonym or direct hypernym or hyponym of X.",
+        "verdict": "pass"
+      },
+      "category": "工具",
+      "clarity": "Clear: measures temperature.",
+      "concreteness": "High: a physical instrument.",
+      "definition": "A thermometer is an instrument used to measure temperature.",
+      "dxy": 0.6895413398742676,
+      "eligible": false,
+      "excluded_reasons": [
+        "token_difference"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "High: common in homes and medical settings.",
+      "generation_rank": 15,
+      "id": "c14-10-y-15",
+      "name": "thermometer",
+      "pair_id": "c14-10-15",
+      "pos": "noun",
+      "rank": null,
+      "token_diff": 2,
+      "x_id": "c14-10",
+      "x_tokens": 1,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.1604586601257324,
+      "y_tokens": 3
+    },
+    {
+      "aliases": [
+        "magnetic compass",
+        "navigational compass"
+      ],
+      "ambiguity": "Medium: the word also refers to a drawing instrument and other meanings.",
+      "audit": {
+        "id": "c14-10-y-16",
+        "missing_aliases": [
+          "navigational compass"
+        ],
+        "reason": "A familiar noun with a clear, accurate definition; “magnetic compass” clarifies the intended sense. It is not a synonym or direct hypernym or hyponym of X.",
+        "verdict": "pass"
+      },
+      "category": "工具",
+      "clarity": "Clear: indicates direction.",
+      "concreteness": "High: a physical instrument.",
+      "definition": "A compass is an instrument with a magnetic needle that points toward magnetic north.",
+      "dxy": 0.7224017381668091,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "High: widely known for navigation.",
+      "generation_rank": 16,
+      "id": "c14-10-y-16",
+      "name": "compass",
+      "pair_id": "c14-10-16",
+      "pos": "noun",
+      "rank": 7,
+      "token_diff": 0,
+      "x_id": "c14-10",
+      "x_tokens": 1,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.1275982618331909,
+      "y_tokens": 1
+    },
+    {
+      "aliases": [
+        "scale",
+        "weighing machine"
+      ],
+      "ambiguity": "Medium: scale has several unrelated meanings.",
+      "audit": {
+        "id": "c14-10-y-17",
+        "missing_aliases": [],
+        "reason": "A clear, accurate noun definition; the listed aliases are common. It is not a synonym or direct hypernym or hyponym of X.",
+        "verdict": "pass"
+      },
+      "category": "工具",
+      "clarity": "Clear: measures an object's weight or mass.",
+      "concreteness": "High: a physical measuring device.",
+      "definition": "A weighing scale is a device used to determine the weight or mass of an object.",
+      "dxy": 0.6816478967666626,
+      "eligible": false,
+      "excluded_reasons": [
+        "token_difference"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "High: common in homes and shops.",
+      "generation_rank": 17,
+      "id": "c14-10-y-17",
+      "name": "weighing scale",
+      "pair_id": "c14-10-17",
+      "pos": "noun",
+      "rank": null,
+      "token_diff": 2,
+      "x_id": "c14-10",
+      "x_tokens": 1,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.16835210323333738,
+      "y_tokens": 3
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Low: commonly refers to a timing device.",
+      "audit": {
+        "id": "c14-10-y-18",
+        "missing_aliases": [],
+        "reason": "A familiar noun with a clear, accurate definition. It is not a synonym or direct hypernym or hyponym of X.",
+        "verdict": "pass"
+      },
+      "category": "工具",
+      "clarity": "Clear: measures how much time has passed.",
+      "concreteness": "High: a physical timepiece.",
+      "definition": "A stopwatch is a timepiece designed to measure elapsed time.",
+      "dxy": 0.8125393390655518,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": true,
+      "familiarity": "High: common in sports and everyday use.",
+      "generation_rank": 18,
+      "id": "c14-10-y-18",
+      "name": "stopwatch",
+      "pair_id": "c14-10-18",
+      "pos": "noun",
+      "rank": 3,
+      "token_diff": 1,
+      "x_id": "c14-10",
+      "x_tokens": 1,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.03746066093444822,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Low: its scientific measuring function is clear.",
+      "audit": {
+        "id": "c14-10-y-19",
+        "missing_aliases": [],
+        "reason": "A clear, accurate noun definition of an atmospheric-pressure instrument. It is not a synonym or direct hypernym or hyponym of X.",
+        "verdict": "pass"
+      },
+      "category": "工具",
+      "clarity": "Clear: measures air pressure.",
+      "concreteness": "High: a physical instrument.",
+      "definition": "A barometer is an instrument used to measure atmospheric pressure.",
+      "dxy": 0.6405839920043945,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Moderate: known from weather reports and science.",
+      "generation_rank": 19,
+      "id": "c14-10-y-19",
+      "name": "barometer",
+      "pair_id": "c14-10-19",
+      "pos": "noun",
+      "rank": 13,
+      "token_diff": 1,
+      "x_id": "c14-10",
+      "x_tokens": 1,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.20941600799560545,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [
+        "photographic camera"
+      ],
+      "ambiguity": "Low: commonly refers to an image-recording device.",
+      "audit": {
+        "id": "c14-10-y-20",
+        "missing_aliases": [
+          "photographic camera"
+        ],
+        "reason": "A familiar noun with a clear, accurate definition. It is not a synonym or direct hypernym or hyponym of X.",
+        "verdict": "pass"
+      },
+      "category": "工具",
+      "clarity": "Clear: captures images.",
+      "concreteness": "High: a physical device.",
+      "definition": "A camera is a device that records images of people, places, or objects.",
+      "dxy": 0.8394814133644104,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": true,
+      "familiarity": "High: widely used in phones and photography.",
+      "generation_rank": 20,
+      "id": "c14-10-y-20",
+      "name": "camera",
+      "pair_id": "c14-10-20",
+      "pos": "noun",
+      "rank": 1,
+      "token_diff": 0,
+      "x_id": "c14-10",
+      "x_tokens": 1,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.010518586635589577,
+      "y_tokens": 1
+    }
+  ]
+}

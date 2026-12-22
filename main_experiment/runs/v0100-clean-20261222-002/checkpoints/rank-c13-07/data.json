@@ -1,0 +1,736 @@
+{
+  "models": {
+    "api": {
+      "model": "gpt-6-luna",
+      "reasoning_effort": "medium",
+      "temperature": null
+    },
+    "embedding": {
+      "id": "sentence-transformers/all-mpnet-base-v2",
+      "revision": "e8c3b32edf5434bc2275fc9bab85f82640a19130"
+    },
+    "models": {
+      "0.5B": {
+        "hidden_size": 896,
+        "id": "Qwen/Qwen2.5-0.5B-Instruct",
+        "layers": 24,
+        "revision": "7ae557604adf67be50417f59c2c2f167def9a775"
+      },
+      "1.5B": {
+        "id": "Qwen/Qwen2.5-1.5B-Instruct",
+        "revision": null
+      },
+      "3B": {
+        "id": "Qwen/Qwen2.5-3B-Instruct",
+        "revision": null
+      },
+      "7B": {
+        "id": "Qwen/Qwen2.5-7B-Instruct",
+        "revision": null
+      }
+    },
+    "primary": "0.5B"
+  },
+  "x": {
+    "aliases": [
+      "office block"
+    ],
+    "ambiguity": "Low; clearly a workplace building.",
+    "audit": {
+      "id": "c13-07",
+      "missing_aliases": [],
+      "reason": "A clear, accurate noun definition for an office building. The listed alias is appropriate.",
+      "verdict": "pass"
+    },
+    "category": "建築物",
+    "clarity": "Clear.",
+    "concreteness": "High; a physical structure.",
+    "definition": "A building containing workplaces for businesses or organizations.",
+    "excluded_reasons": [],
+    "familiarity": "Familiar.",
+    "generation_rank": 7,
+    "id": "c13-07",
+    "name": "office building",
+    "pos": "noun"
+  },
+  "y_candidates": [
+    {
+      "aliases": [],
+      "ambiguity": "Low; a familiar educational institution or its building.",
+      "audit": {
+        "id": "c13-07-y-01",
+        "missing_aliases": [],
+        "reason": "A familiar, clear noun definition of a school; it accurately describes a place of instruction. It is not synonymous with or a direct subtype of an office building.",
+        "verdict": "pass"
+      },
+      "category": "建築物",
+      "clarity": "Clear.",
+      "concreteness": "High; often refers to a physical place.",
+      "definition": "A place where students receive instruction.",
+      "dxy": 0.456783652305603,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Very familiar.",
+      "generation_rank": 1,
+      "id": "c13-07-y-01",
+      "name": "school",
+      "pair_id": "c13-07-01",
+      "pos": "noun",
+      "rank": 10,
+      "token_diff": 1,
+      "x_id": "c13-07",
+      "x_tokens": 2,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.39321634769439695,
+      "y_tokens": 1
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Low; a medical care institution.",
+      "audit": {
+        "id": "c13-07-y-02",
+        "missing_aliases": [],
+        "reason": "A familiar, clear noun definition of a hospital that accurately describes an institution providing patient care. It is not synonymous with or a direct subtype of an office building.",
+        "verdict": "pass"
+      },
+      "category": "建築物",
+      "clarity": "Clear.",
+      "concreteness": "High; commonly refers to a physical facility.",
+      "definition": "An institution that provides medical care to patients.",
+      "dxy": 0.5152608752250671,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Very familiar.",
+      "generation_rank": 2,
+      "id": "c13-07-y-02",
+      "name": "hospital",
+      "pair_id": "c13-07-02",
+      "pos": "noun",
+      "rank": 6,
+      "token_diff": 1,
+      "x_id": "c13-07",
+      "x_tokens": 2,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.33473912477493284,
+      "y_tokens": 1
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Low; a place offering temporary lodging.",
+      "audit": {
+        "id": "c13-07-y-03",
+        "missing_aliases": [],
+        "reason": "A familiar, clear noun definition of a hotel that accurately describes paid lodging for travelers. It is not synonymous with or a direct subtype of an office building.",
+        "verdict": "pass"
+      },
+      "category": "建築物",
+      "clarity": "Clear.",
+      "concreteness": "High; a physical building.",
+      "definition": "A building that provides paid lodging for travelers.",
+      "dxy": 0.34093916416168213,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Very familiar.",
+      "generation_rank": 3,
+      "id": "c13-07-y-03",
+      "name": "hotel",
+      "pair_id": "c13-07-03",
+      "pos": "noun",
+      "rank": 16,
+      "token_diff": 1,
+      "x_id": "c13-07",
+      "x_tokens": 2,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.5090608358383178,
+      "y_tokens": 1
+    },
+    {
+      "aliases": [
+        "manufacturing plant",
+        "plant"
+      ],
+      "ambiguity": "Low; a site for manufacturing goods.",
+      "audit": {
+        "id": "c13-07-y-04",
+        "missing_aliases": [
+          "manufacturing plant",
+          "plant"
+        ],
+        "reason": "A clear, familiar noun definition of a factory; manufacturing may take place in a building or a larger complex. It is not synonymous with or a direct subtype of an office building.",
+        "verdict": "pass"
+      },
+      "category": "建築物",
+      "clarity": "Clear.",
+      "concreteness": "High; a physical industrial site.",
+      "definition": "A building or complex where goods are manufactured.",
+      "dxy": 0.30812591314315796,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Familiar.",
+      "generation_rank": 4,
+      "id": "c13-07-y-04",
+      "name": "factory",
+      "pair_id": "c13-07-04",
+      "pos": "noun",
+      "rank": 19,
+      "token_diff": 1,
+      "x_id": "c13-07",
+      "x_tokens": 2,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.541874086856842,
+      "y_tokens": 1
+    },
+    {
+      "aliases": [
+        "storehouse"
+      ],
+      "ambiguity": "Low; a building for storing goods.",
+      "audit": {
+        "id": "c13-07-y-05",
+        "missing_aliases": [
+          "storehouse"
+        ],
+        "reason": "A clear, familiar noun definition of a warehouse that accurately describes a building used for storage. It is not synonymous with or a direct subtype of an office building.",
+        "verdict": "pass"
+      },
+      "category": "建築物",
+      "clarity": "Clear.",
+      "concreteness": "High; a physical building.",
+      "definition": "A large building used for storing goods.",
+      "dxy": 0.310192346572876,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Familiar.",
+      "generation_rank": 5,
+      "id": "c13-07-y-05",
+      "name": "warehouse",
+      "pair_id": "c13-07-05",
+      "pos": "noun",
+      "rank": 18,
+      "token_diff": 1,
+      "x_id": "c13-07",
+      "x_tokens": 2,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.539807653427124,
+      "y_tokens": 1
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Moderate; it can mean a place or a collection of materials.",
+      "audit": {
+        "id": "c13-07-y-06",
+        "missing_aliases": [],
+        "reason": "A clear, familiar noun definition of a library. The wording accommodates both public and institutional libraries, and the noted place-versus-collection ambiguity is ordinary. It is not synonymous with or a direct subtype of an office building.",
+        "verdict": "pass"
+      },
+      "category": "建築物",
+      "clarity": "Clear.",
+      "concreteness": "High; often refers to a physical place.",
+      "definition": "A place where books and other materials are collected for public or institutional use.",
+      "dxy": 0.4715920090675354,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Very familiar.",
+      "generation_rank": 6,
+      "id": "c13-07-y-06",
+      "name": "library",
+      "pair_id": "c13-07-06",
+      "pos": "noun",
+      "rank": 9,
+      "token_diff": 1,
+      "x_id": "c13-07",
+      "x_tokens": 2,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.3784079909324646,
+      "y_tokens": 1
+    },
+    {
+      "aliases": [
+        "court building"
+      ],
+      "ambiguity": "Low; a building used by courts.",
+      "audit": {
+        "id": "c13-07-y-07",
+        "missing_aliases": [
+          "court building"
+        ],
+        "reason": "A clear, familiar noun definition of a courthouse that accurately describes a building used for court proceedings. It is not synonymous with or a direct subtype of an office building.",
+        "verdict": "pass"
+      },
+      "category": "建築物",
+      "clarity": "Clear.",
+      "concreteness": "High; a physical building.",
+      "definition": "A building where courts hold legal proceedings.",
+      "dxy": 0.34832561016082764,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Familiar.",
+      "generation_rank": 7,
+      "id": "c13-07-y-07",
+      "name": "courthouse",
+      "pair_id": "c13-07-07",
+      "pos": "noun",
+      "rank": 15,
+      "token_diff": 0,
+      "x_id": "c13-07",
+      "x_tokens": 2,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.5016743898391723,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Low; a place for exhibiting collections.",
+      "audit": {
+        "id": "c13-07-y-08",
+        "missing_aliases": [],
+        "reason": "A clear, familiar noun definition of a museum. It describes a common museum function without making it synonymous with or a direct subtype of an office building.",
+        "verdict": "pass"
+      },
+      "category": "建築物",
+      "clarity": "Clear.",
+      "concreteness": "High; commonly refers to a physical building.",
+      "definition": "A building where objects of historical, scientific, or artistic interest are displayed.",
+      "dxy": 0.39422041177749634,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Very familiar.",
+      "generation_rank": 8,
+      "id": "c13-07-y-08",
+      "name": "museum",
+      "pair_id": "c13-07-08",
+      "pos": "noun",
+      "rank": 12,
+      "token_diff": 0,
+      "x_id": "c13-07",
+      "x_tokens": 2,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.45577958822250364,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [
+        "apartment block",
+        "block of flats"
+      ],
+      "ambiguity": "Low; a residential building with multiple homes.",
+      "audit": {
+        "id": "c13-07-y-09",
+        "missing_aliases": [
+          "block of flats"
+        ],
+        "reason": "A clear, familiar noun definition of an apartment building that accurately describes multi-household housing. The listed alias is appropriate; it is not synonymous with or a direct subtype of an office building.",
+        "verdict": "pass"
+      },
+      "category": "建築物",
+      "clarity": "Clear.",
+      "concreteness": "High; a physical building.",
+      "definition": "A building divided into separate homes for multiple households.",
+      "dxy": 0.4459320902824402,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Very familiar.",
+      "generation_rank": 9,
+      "id": "c13-07-y-09",
+      "name": "apartment building",
+      "pair_id": "c13-07-09",
+      "pos": "noun",
+      "rank": 11,
+      "token_diff": 1,
+      "x_id": "c13-07",
+      "x_tokens": 2,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.4040679097175598,
+      "y_tokens": 3
+    },
+    {
+      "aliases": [
+        "mall",
+        "shopping center",
+        "shopping centre"
+      ],
+      "ambiguity": "Low; a complex of retail businesses.",
+      "audit": {
+        "id": "c13-07-y-10",
+        "missing_aliases": [
+          "mall",
+          "shopping centre"
+        ],
+        "reason": "A clear, familiar noun definition of a shopping mall. The listed alias is appropriate; it is not synonymous with or a direct subtype of an office building.",
+        "verdict": "pass"
+      },
+      "category": "建築物",
+      "clarity": "Clear.",
+      "concreteness": "High; a physical complex.",
+      "definition": "A large complex containing many shops and other businesses.",
+      "dxy": 0.32551127672195435,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Very familiar.",
+      "generation_rank": 10,
+      "id": "c13-07-y-10",
+      "name": "shopping mall",
+      "pair_id": "c13-07-10",
+      "pos": "noun",
+      "rank": 17,
+      "token_diff": 0,
+      "x_id": "c13-07",
+      "x_tokens": 2,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.5244887232780456,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [
+        "eatery"
+      ],
+      "ambiguity": "Low; a business serving prepared meals.",
+      "audit": {
+        "id": "c13-07-y-11",
+        "missing_aliases": [
+          "eatery"
+        ],
+        "reason": "A clear, familiar noun definition of a restaurant as a business that prepares and serves meals. It is not synonymous with or a direct subtype of an office building.",
+        "verdict": "pass"
+      },
+      "category": "建築物",
+      "clarity": "Clear.",
+      "concreteness": "High; commonly refers to a physical place.",
+      "definition": "A business where meals are prepared and served to customers.",
+      "dxy": 0.49839723110198975,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Very familiar.",
+      "generation_rank": 11,
+      "id": "c13-07-y-11",
+      "name": "restaurant",
+      "pair_id": "c13-07-11",
+      "pos": "noun",
+      "rank": 7,
+      "token_diff": 1,
+      "x_id": "c13-07",
+      "x_tokens": 2,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.35160276889801023,
+      "y_tokens": 1
+    },
+    {
+      "aliases": [
+        "air terminal",
+        "terminal building"
+      ],
+      "ambiguity": "Low; a passenger facility at an airport.",
+      "audit": {
+        "id": "c13-07-y-12",
+        "missing_aliases": [
+          "terminal building"
+        ],
+        "reason": "A clear, familiar noun definition of an airport terminal that accurately describes a passenger facility. The listed alias is appropriate; it is not synonymous with or a direct subtype of an office building.",
+        "verdict": "pass"
+      },
+      "category": "建築物",
+      "clarity": "Clear.",
+      "concreteness": "High; a physical building.",
+      "definition": "A building where air travelers check in, wait, and board flights.",
+      "dxy": 0.38158345222473145,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Familiar.",
+      "generation_rank": 12,
+      "id": "c13-07-y-12",
+      "name": "airport terminal",
+      "pair_id": "c13-07-12",
+      "pos": "noun",
+      "rank": 13,
+      "token_diff": 0,
+      "x_id": "c13-07",
+      "x_tokens": 2,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.46841654777526853,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [
+        "railroad station",
+        "railway station"
+      ],
+      "ambiguity": "Low; a facility for train passengers.",
+      "audit": {
+        "id": "c13-07-y-13",
+        "missing_aliases": [
+          "railroad station"
+        ],
+        "reason": "A clear, familiar noun definition of a train station. The listed alias is appropriate; it is not synonymous with or a direct subtype of an office building.",
+        "verdict": "pass"
+      },
+      "category": "建築物",
+      "clarity": "Clear.",
+      "concreteness": "High; a physical place.",
+      "definition": "A place where passengers board and leave trains.",
+      "dxy": 0.5658612847328186,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": true,
+      "familiarity": "Very familiar.",
+      "generation_rank": 13,
+      "id": "c13-07-y-13",
+      "name": "train station",
+      "pair_id": "c13-07-13",
+      "pos": "noun",
+      "rank": 4,
+      "token_diff": 0,
+      "x_id": "c13-07",
+      "x_tokens": 2,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.2841387152671814,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [
+        "meeting room"
+      ],
+      "ambiguity": "Low; a room intended for meetings.",
+      "audit": {
+        "id": "c13-07-y-14",
+        "missing_aliases": [],
+        "reason": "A clear, familiar noun definition of a conference room. The listed alias is appropriate; it is not synonymous with or a direct subtype of an office building.",
+        "verdict": "pass"
+      },
+      "category": "建築物",
+      "clarity": "Clear.",
+      "concreteness": "High; a physical room.",
+      "definition": "A room used for meetings and group discussions.",
+      "dxy": 0.3746882677078247,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Familiar.",
+      "generation_rank": 14,
+      "id": "c13-07-y-14",
+      "name": "conference room",
+      "pair_id": "c13-07-14",
+      "pos": "noun",
+      "rank": 14,
+      "token_diff": 0,
+      "x_id": "c13-07",
+      "x_tokens": 2,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.47531173229217527,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [
+        "lift"
+      ],
+      "ambiguity": "Moderate; the word has other meanings in some contexts.",
+      "audit": {
+        "id": "c13-07-y-15",
+        "missing_aliases": [],
+        "reason": "A clear, familiar noun definition of an elevator. The listed regional alias is appropriate; the word's other senses do not make this definition unclear. It is not synonymous with or a direct subtype of an office building.",
+        "verdict": "pass"
+      },
+      "category": "建築物",
+      "clarity": "Clear.",
+      "concreteness": "High; a physical machine.",
+      "definition": "A powered platform or compartment that carries people between floors.",
+      "dxy": 0.5478651523590088,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": true,
+      "familiarity": "Very familiar.",
+      "generation_rank": 15,
+      "id": "c13-07-y-15",
+      "name": "elevator",
+      "pair_id": "c13-07-15",
+      "pos": "noun",
+      "rank": 5,
+      "token_diff": 0,
+      "x_id": "c13-07",
+      "x_tokens": 2,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.3021348476409912,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Moderate; it can also refer to a service or work unit.",
+      "audit": {
+        "id": "c13-07-y-16",
+        "missing_aliases": [],
+        "reason": "A clear, familiar noun definition of a desk as furniture. The word has other senses, but the definition identifies the intended one. It is not synonymous with or a direct subtype of an office building.",
+        "verdict": "pass"
+      },
+      "category": "建築物",
+      "clarity": "Clear.",
+      "concreteness": "High; a physical object.",
+      "definition": "A piece of furniture with a flat surface used for working or writing.",
+      "dxy": 0.4914531707763672,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Very familiar.",
+      "generation_rank": 16,
+      "id": "c13-07-y-16",
+      "name": "desk",
+      "pair_id": "c13-07-16",
+      "pos": "noun",
+      "rank": 8,
+      "token_diff": 1,
+      "x_id": "c13-07",
+      "x_tokens": 2,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.3585468292236328,
+      "y_tokens": 1
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Low; an electronic information-processing device.",
+      "audit": {
+        "id": "c13-07-y-17",
+        "missing_aliases": [],
+        "reason": "A clear, familiar noun definition of a computer that accurately captures its information-processing function. It is not synonymous with or a direct subtype of an office building.",
+        "verdict": "pass"
+      },
+      "category": "建築物",
+      "clarity": "Clear.",
+      "concreteness": "High; a physical device.",
+      "definition": "An electronic device that processes and stores information.",
+      "dxy": 0.7668887972831726,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": true,
+      "familiarity": "Very familiar.",
+      "generation_rank": 17,
+      "id": "c13-07-y-17",
+      "name": "computer",
+      "pair_id": "c13-07-17",
+      "pos": "noun",
+      "rank": 1,
+      "token_diff": 1,
+      "x_id": "c13-07",
+      "x_tokens": 2,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.08311120271682737,
+      "y_tokens": 1
+    },
+    {
+      "aliases": [
+        "staff member",
+        "worker"
+      ],
+      "ambiguity": "Low; a person hired to work for an employer.",
+      "audit": {
+        "id": "c13-07-y-18",
+        "missing_aliases": [
+          "staff member"
+        ],
+        "reason": "A clear, familiar noun definition of an employee. The listed alias is appropriate; it is not synonymous with or a direct subtype of an office building.",
+        "verdict": "pass"
+      },
+      "category": "建築物",
+      "clarity": "Clear.",
+      "concreteness": "High; a person.",
+      "definition": "A person who works for an employer in return for pay.",
+      "dxy": 0.6432292461395264,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": true,
+      "familiarity": "Very familiar.",
+      "generation_rank": 18,
+      "id": "c13-07-y-18",
+      "name": "employee",
+      "pair_id": "c13-07-18",
+      "pos": "noun",
+      "rank": 2,
+      "token_diff": 1,
+      "x_id": "c13-07",
+      "x_tokens": 2,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.2067707538604736,
+      "y_tokens": 1
+    },
+    {
+      "aliases": [
+        "company"
+      ],
+      "ambiguity": "Low; a type of legally established organization.",
+      "audit": {
+        "id": "c13-07-y-19",
+        "missing_aliases": [],
+        "reason": "The noun and basic meaning are clear, but the definition is too narrow: corporations can be formed for nonprofit or other purposes, not only to conduct business. The listed alias “company” is common but not always an exact synonym. It is not synonymous with or a direct subtype of an office building.",
+        "verdict": "fail"
+      },
+      "category": "建築物",
+      "clarity": "Clear.",
+      "concreteness": "Low; an organization rather than a physical object.",
+      "definition": "A legally recognized organization formed to conduct business.",
+      "dxy": 0.43075478076934814,
+      "eligible": false,
+      "excluded_reasons": [
+        "concept_audit_fail"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "Familiar.",
+      "generation_rank": 19,
+      "id": "c13-07-y-19",
+      "name": "corporation",
+      "pair_id": "c13-07-19",
+      "pos": "noun",
+      "rank": null,
+      "token_diff": 1,
+      "x_id": "c13-07",
+      "x_tokens": 2,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.41924521923065183,
+      "y_tokens": 3
+    },
+    {
+      "aliases": [
+        "architectural drawing",
+        "construction plan"
+      ],
+      "ambiguity": "Moderate; it can mean a literal plan or a general model.",
+      "audit": {
+        "id": "c13-07-y-20",
+        "missing_aliases": [
+          "architectural drawing"
+        ],
+        "reason": "A clear, familiar noun definition of a blueprint as a detailed construction plan. The listed alias is appropriate; it is not synonymous with or a direct subtype of an office building.",
+        "verdict": "pass"
+      },
+      "category": "建築物",
+      "clarity": "Clear.",
+      "concreteness": "Medium; often a physical document representing a plan.",
+      "definition": "A detailed plan used to guide the construction of a building or object.",
+      "dxy": 0.5819929242134094,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": true,
+      "familiarity": "Familiar.",
+      "generation_rank": 20,
+      "id": "c13-07-y-20",
+      "name": "blueprint",
+      "pair_id": "c13-07-20",
+      "pos": "noun",
+      "rank": 3,
+      "token_diff": 0,
+      "x_id": "c13-07",
+      "x_tokens": 2,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.26800707578659055,
+      "y_tokens": 2
+    }
+  ]
+}

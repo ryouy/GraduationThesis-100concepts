@@ -1,0 +1,723 @@
+{
+  "models": {
+    "api": {
+      "model": "gpt-6-luna",
+      "reasoning_effort": "medium",
+      "temperature": null
+    },
+    "embedding": {
+      "id": "sentence-transformers/all-mpnet-base-v2",
+      "revision": "e8c3b32edf5434bc2275fc9bab85f82640a19130"
+    },
+    "models": {
+      "0.5B": {
+        "hidden_size": 896,
+        "id": "Qwen/Qwen2.5-0.5B-Instruct",
+        "layers": 24,
+        "revision": "7ae557604adf67be50417f59c2c2f167def9a775"
+      },
+      "1.5B": {
+        "id": "Qwen/Qwen2.5-1.5B-Instruct",
+        "revision": null
+      },
+      "3B": {
+        "id": "Qwen/Qwen2.5-3B-Instruct",
+        "revision": null
+      },
+      "7B": {
+        "id": "Qwen/Qwen2.5-7B-Instruct",
+        "revision": null
+      }
+    },
+    "primary": "0.5B"
+  },
+  "x": {
+    "aliases": [
+      "loudspeaker"
+    ],
+    "ambiguity": "Medium; the word can also refer to a person who speaks.",
+    "audit": {
+      "id": "c16-10",
+      "missing_aliases": [],
+      "reason": "A clear and broadly accurate definition of the audio-device sense of the noun. The person-who-speaks sense is a real ambiguity, but the electronics context disambiguates it.",
+      "verdict": "pass"
+    },
+    "category": "電子機器",
+    "clarity": "Clear when used in an electronics context.",
+    "concreteness": "Very high; a physical device.",
+    "definition": "A speaker is an electronic device that converts audio signals into sound.",
+    "excluded_reasons": [],
+    "familiarity": "High; commonly used with audio equipment.",
+    "generation_rank": 10,
+    "id": "c16-10",
+    "name": "Speaker",
+    "pos": "noun"
+  },
+  "y_candidates": [
+    {
+      "aliases": [
+        "mic",
+        "mike"
+      ],
+      "ambiguity": "Low; the audio-input device is the usual meaning.",
+      "audit": {
+        "id": "c16-10-y-01",
+        "missing_aliases": [
+          "mike"
+        ],
+        "reason": "Microphone is a familiar noun, and the definition is clear and accurate for the usual audio-input device. “Mic” is a common alternate name; the concept is not a synonym, alias, or direct hypernym or hyponym of X.",
+        "verdict": "pass"
+      },
+      "category": "電子機器",
+      "clarity": "Clear in an audio or electronics context.",
+      "concreteness": "Very high; a physical device.",
+      "definition": "A microphone is a device that converts sound into an electrical signal.",
+      "dxy": 0.35448944568634033,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "High; commonly used for recording and communication.",
+      "generation_rank": 1,
+      "id": "c16-10-y-01",
+      "name": "Microphone",
+      "pair_id": "c16-10-01",
+      "pos": "noun",
+      "rank": 18,
+      "token_diff": 1,
+      "x_id": "c16-10",
+      "x_tokens": 1,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.49551055431365965,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [
+        "earphones"
+      ],
+      "ambiguity": "Low; the audio-listening device is the usual meaning.",
+      "audit": {
+        "id": "c16-10-y-02",
+        "missing_aliases": [],
+        "reason": "Headphones is a familiar noun, and the definition is clear and accurate, broadly covering over-ear and in-ear listening devices. “Earphones” is a common alternate name; the concept is not a synonym, alias, or direct hypernym or hyponym of X.",
+        "verdict": "pass"
+      },
+      "category": "電子機器",
+      "clarity": "Clear in an audio context.",
+      "concreteness": "Very high; a physical device.",
+      "definition": "Headphones are a device worn over or in the ears to listen to audio.",
+      "dxy": 0.5425143241882324,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "High; widely used with phones and computers.",
+      "generation_rank": 2,
+      "id": "c16-10-y-02",
+      "name": "Headphones",
+      "pair_id": "c16-10-02",
+      "pos": "noun",
+      "rank": 9,
+      "token_diff": 1,
+      "x_id": "c16-10",
+      "x_tokens": 1,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.30748567581176756,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [
+        "amp"
+      ],
+      "ambiguity": "Medium; it can amplify audio, radio, or other signals.",
+      "audit": {
+        "id": "c16-10-y-03",
+        "missing_aliases": [],
+        "reason": "Amplifier is a familiar noun, and the definition is clear and accurate for signal amplification. The signal type can vary, as noted, but that does not make the definition misleading. It is not a synonym, alias, or direct hypernym or hyponym of X.",
+        "verdict": "pass"
+      },
+      "category": "電子機器",
+      "clarity": "Clear when the signal type is specified.",
+      "concreteness": "High; a physical electronic device.",
+      "definition": "An amplifier is an electronic device that increases the strength of a signal.",
+      "dxy": 0.4456316828727722,
+      "eligible": false,
+      "excluded_reasons": [
+        "token_difference"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "High; common in audio and electronics.",
+      "generation_rank": 3,
+      "id": "c16-10-y-03",
+      "name": "Amplifier",
+      "pair_id": "c16-10-03",
+      "pos": "noun",
+      "rank": null,
+      "token_diff": 2,
+      "x_id": "c16-10",
+      "x_tokens": 1,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.40436831712722776,
+      "y_tokens": 3
+    },
+    {
+      "aliases": [
+        "stereo receiver"
+      ],
+      "ambiguity": "Medium; receiver can refer to many kinds of devices.",
+      "audit": {
+        "id": "c16-10-y-04",
+        "missing_aliases": [],
+        "reason": "Audio receiver is a familiar noun in home-audio contexts, and the definition is clear and broadly accurate, though receiver functions vary by device. “Stereo receiver” is an appropriate alternate name in that context. It is not a synonym, alias, or direct hypernym or hyponym of X.",
+        "verdict": "pass"
+      },
+      "category": "電子機器",
+      "clarity": "Clear in a home-audio context.",
+      "concreteness": "High; a physical electronic device.",
+      "definition": "An audio receiver is a device that receives audio signals and routes them to connected equipment.",
+      "dxy": 0.3621656894683838,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Medium; familiar to users of home audio systems.",
+      "generation_rank": 4,
+      "id": "c16-10-y-04",
+      "name": "Audio receiver",
+      "pair_id": "c16-10-04",
+      "pos": "noun",
+      "rank": 17,
+      "token_diff": 1,
+      "x_id": "c16-10",
+      "x_tokens": 1,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.4878343105316162,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [
+        "radio receiver"
+      ],
+      "ambiguity": "Medium; the word can also refer to radio broadcasting.",
+      "audit": {
+        "id": "c16-10-y-05",
+        "missing_aliases": [],
+        "reason": "Radio is a highly familiar noun. The definition clearly describes a common broadcast-receiver sense, though radios can have other functions and the word has other meanings. It is not a synonym, alias, or direct hypernym or hyponym of X.",
+        "verdict": "pass"
+      },
+      "category": "電子機器",
+      "clarity": "Clear when used for the audio device.",
+      "concreteness": "High; it commonly refers to a physical device.",
+      "definition": "A radio is a device that receives broadcast signals and plays their audio.",
+      "dxy": 0.4592782258987427,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "High; a common household device.",
+      "generation_rank": 5,
+      "id": "c16-10-y-05",
+      "name": "Radio",
+      "pair_id": "c16-10-05",
+      "pos": "noun",
+      "rank": 12,
+      "token_diff": 0,
+      "x_id": "c16-10",
+      "x_tokens": 1,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.3907217741012573,
+      "y_tokens": 1
+    },
+    {
+      "aliases": [
+        "TV"
+      ],
+      "ambiguity": "Medium; it can also mean the medium or broadcast content.",
+      "audit": {
+        "id": "c16-10-y-06",
+        "missing_aliases": [],
+        "reason": "Television is a highly familiar noun, and the definition clearly and accurately describes the device sense. “TV” is a common alternate name. It is not a synonym, alias, or direct hypernym or hyponym of X.",
+        "verdict": "pass"
+      },
+      "category": "電子機器",
+      "clarity": "Clear when referring to the device.",
+      "concreteness": "Very high; a physical household device.",
+      "definition": "A television is an electronic device that displays video and plays accompanying audio.",
+      "dxy": 0.4346323013305664,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Very high; widely used in homes.",
+      "generation_rank": 6,
+      "id": "c16-10-y-06",
+      "name": "Television",
+      "pair_id": "c16-10-06",
+      "pos": "noun",
+      "rank": 14,
+      "token_diff": 1,
+      "x_id": "c16-10",
+      "x_tokens": 1,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.41536769866943357,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [
+        "audio card"
+      ],
+      "ambiguity": "Low; it usually refers to a computer audio component.",
+      "audit": {
+        "id": "c16-10-y-07",
+        "missing_aliases": [],
+        "reason": "Sound card is a familiar noun in computing, and the definition is clear and accurate for a computer audio component. “Audio card” is an appropriate alternate name. It is not a synonym, alias, or direct hypernym or hyponym of X.",
+        "verdict": "pass"
+      },
+      "category": "電子機器",
+      "clarity": "Clear in a computing context.",
+      "concreteness": "High; a physical component, often built into a computer.",
+      "definition": "A sound card is a computer component that processes audio signals for input or output.",
+      "dxy": 0.38766759634017944,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Medium; familiar to computer and audio users.",
+      "generation_rank": 7,
+      "id": "c16-10-y-07",
+      "name": "Sound card",
+      "pair_id": "c16-10-07",
+      "pos": "noun",
+      "rank": 16,
+      "token_diff": 1,
+      "x_id": "c16-10",
+      "x_tokens": 1,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.46233240365982053,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [
+        "sound cable"
+      ],
+      "ambiguity": "Low; it refers to a cable for audio connections.",
+      "audit": {
+        "id": "c16-10-y-08",
+        "missing_aliases": [],
+        "reason": "Audio cable is a familiar noun, and the definition is clear and accurate for a cable carrying audio signals. “Sound cable” is an understandable alternate name. It is not a synonym, alias, or direct hypernym or hyponym of X.",
+        "verdict": "pass"
+      },
+      "category": "電子機器",
+      "clarity": "Clear in an electronics context.",
+      "concreteness": "Very high; a tangible wire.",
+      "definition": "An audio cable is a wire used to carry audio signals between devices.",
+      "dxy": 0.4398432970046997,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "High; commonly used with audio equipment.",
+      "generation_rank": 8,
+      "id": "c16-10-y-08",
+      "name": "Audio cable",
+      "pair_id": "c16-10-08",
+      "pos": "noun",
+      "rank": 13,
+      "token_diff": 1,
+      "x_id": "c16-10",
+      "x_tokens": 1,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.41015670299530027,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [
+        "EQ"
+      ],
+      "ambiguity": "Medium; the word has meanings outside audio processing.",
+      "audit": {
+        "id": "c16-10-y-09",
+        "missing_aliases": [],
+        "reason": "Equalizer is a familiar noun in audio contexts, and the definition accurately covers hardware and software that adjust frequency levels. “EQ” is a common alternate name. It is not a synonym, alias, or direct hypernym or hyponym of X.",
+        "verdict": "pass"
+      },
+      "category": "電子機器",
+      "clarity": "Clear when used in an audio context.",
+      "concreteness": "Medium; it may be a physical device or software.",
+      "definition": "An equalizer is a device or program that adjusts the levels of different audio frequencies.",
+      "dxy": 0.5620501041412354,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Medium; common in audio applications.",
+      "generation_rank": 9,
+      "id": "c16-10-y-09",
+      "name": "Equalizer",
+      "pair_id": "c16-10-09",
+      "pos": "noun",
+      "rank": 7,
+      "token_diff": 1,
+      "x_id": "c16-10",
+      "x_tokens": 1,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.2879498958587646,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [
+        "record player"
+      ],
+      "ambiguity": "Medium; it can also mean a rotating platform for other uses.",
+      "audit": {
+        "id": "c16-10-y-10",
+        "missing_aliases": [],
+        "reason": "Turntable is a familiar noun in audio contexts, and the definition is clear and accurate for playing records. “Record player” is a common alternate name, though it can also refer to a more complete playback device. It is not a synonym, alias, or direct hypernym or hyponym of X.",
+        "verdict": "pass"
+      },
+      "category": "電子機器",
+      "clarity": "Clear in a music or audio context.",
+      "concreteness": "Very high; a physical playback device.",
+      "definition": "A turntable is a device that spins a record so a stylus can reproduce its audio.",
+      "dxy": 0.5402441024780273,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "High; commonly associated with vinyl records.",
+      "generation_rank": 10,
+      "id": "c16-10-y-10",
+      "name": "Turntable",
+      "pair_id": "c16-10-10",
+      "pos": "noun",
+      "rank": 10,
+      "token_diff": 1,
+      "x_id": "c16-10",
+      "x_tokens": 1,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.30975589752197263,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [
+        "warning siren"
+      ],
+      "ambiguity": "Medium; it can also refer to a figure in mythology.",
+      "audit": {
+        "id": "c16-10-y-11",
+        "missing_aliases": [],
+        "reason": "Siren is a familiar noun, and the definition clearly and accurately describes the warning-device sense. The mythological sense is a genuine ambiguity but does not undermine the definition in the stated context. It is not a synonym, alias, or direct hypernym or hyponym of X.",
+        "verdict": "pass"
+      },
+      "category": "電子機器",
+      "clarity": "Clear in a safety or electronics context.",
+      "concreteness": "High; it commonly refers to a physical warning device.",
+      "definition": "A siren is a device that produces a loud warning sound.",
+      "dxy": 0.5680326223373413,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": true,
+      "familiarity": "High; heard on emergency vehicles and warning systems.",
+      "generation_rank": 11,
+      "id": "c16-10-y-11",
+      "name": "Siren",
+      "pair_id": "c16-10-11",
+      "pos": "noun",
+      "rank": 5,
+      "token_diff": 1,
+      "x_id": "c16-10",
+      "x_tokens": 1,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.28196737766265867,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [
+        "door chime"
+      ],
+      "ambiguity": "Low; it refers to a household signaling device.",
+      "audit": {
+        "id": "c16-10-y-12",
+        "missing_aliases": [],
+        "reason": "Doorbell is a highly familiar noun, and the definition is clear and accurate for a common sound-producing doorbell. “Door chime” is a reasonable alternate name, though it can describe a particular kind of doorbell. It is not a synonym, alias, or direct hypernym or hyponym of X.",
+        "verdict": "pass"
+      },
+      "category": "電子機器",
+      "clarity": "Clear in a household context.",
+      "concreteness": "Very high; a physical device.",
+      "definition": "A doorbell is a device that signals a visitor by producing a sound when pressed.",
+      "dxy": 0.5399587154388428,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "High; common in homes and buildings.",
+      "generation_rank": 12,
+      "id": "c16-10-y-12",
+      "name": "Doorbell",
+      "pair_id": "c16-10-12",
+      "pos": "noun",
+      "rank": 11,
+      "token_diff": 1,
+      "x_id": "c16-10",
+      "x_tokens": 1,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.3100412845611572,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [
+        "clock radio"
+      ],
+      "ambiguity": "Low; it refers to a clock with an alarm function.",
+      "audit": {
+        "id": "c16-10-y-13",
+        "missing_aliases": [],
+        "reason": "Alarm clock is a familiar noun, and the definition is clear and accurate. However, “clock radio” is not an alternate name for an alarm clock; it is a clock with a radio, often also including an alarm. The concept is not a synonym, alias, or direct hypernym or hyponym of X.",
+        "verdict": "fail"
+      },
+      "category": "電子機器",
+      "clarity": "Clear in a household context.",
+      "concreteness": "Very high; a physical device.",
+      "definition": "An alarm clock is a timekeeping device that sounds an alert at a set time.",
+      "dxy": 0.6445300579071045,
+      "eligible": false,
+      "excluded_reasons": [
+        "concept_audit_fail"
+      ],
+      "exploration_allowed": false,
+      "familiarity": "Very high; commonly used to wake people.",
+      "generation_rank": 13,
+      "id": "c16-10-y-13",
+      "name": "Alarm clock",
+      "pair_id": "c16-10-13",
+      "pos": "noun",
+      "rank": null,
+      "token_diff": 1,
+      "x_id": "c16-10",
+      "x_tokens": 1,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.20546994209289549,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [
+        "pianoforte"
+      ],
+      "ambiguity": "Low; the musical instrument is the usual meaning.",
+      "audit": {
+        "id": "c16-10-y-14",
+        "missing_aliases": [],
+        "reason": "Piano is a highly familiar noun, and the definition is clear and accurate. “Pianoforte” is a valid alternate name. It is not a synonym, alias, or direct hypernym or hyponym of X.",
+        "verdict": "pass"
+      },
+      "category": "電子機器",
+      "clarity": "Clear in a music context.",
+      "concreteness": "Very high; a physical musical instrument.",
+      "definition": "A piano is a musical instrument that produces notes when keys cause hammers to strike strings.",
+      "dxy": 0.5577777028083801,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Very high; a widely known instrument.",
+      "generation_rank": 14,
+      "id": "c16-10-y-14",
+      "name": "Piano",
+      "pair_id": "c16-10-14",
+      "pos": "noun",
+      "rank": 8,
+      "token_diff": 1,
+      "x_id": "c16-10",
+      "x_tokens": 1,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.29222229719161985,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Low; it refers to a stringed musical instrument.",
+      "audit": {
+        "id": "c16-10-y-15",
+        "missing_aliases": [],
+        "reason": "Guitar is a highly familiar noun, and the definition is clear and accurate, though guitars vary in construction and playing style. It is not a synonym, alias, or direct hypernym or hyponym of X.",
+        "verdict": "pass"
+      },
+      "category": "電子機器",
+      "clarity": "Clear in a music context.",
+      "concreteness": "Very high; a physical musical instrument.",
+      "definition": "A guitar is a musical instrument with strings that are plucked or strummed to produce notes.",
+      "dxy": 0.6452229619026184,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": true,
+      "familiarity": "Very high; widely played and recognized.",
+      "generation_rank": 15,
+      "id": "c16-10-y-15",
+      "name": "Guitar",
+      "pair_id": "c16-10-15",
+      "pos": "noun",
+      "rank": 2,
+      "token_diff": 1,
+      "x_id": "c16-10",
+      "x_tokens": 1,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.20477703809738157,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [
+        "photo camera"
+      ],
+      "ambiguity": "Low; it usually refers to an image-recording device.",
+      "audit": {
+        "id": "c16-10-y-16",
+        "missing_aliases": [],
+        "reason": "Camera is a highly familiar noun, and the definition is clear and accurate for the usual image-recording device. “Photo camera” is an understandable alternate name. It is not a synonym, alias, or direct hypernym or hyponym of X.",
+        "verdict": "pass"
+      },
+      "category": "電子機器",
+      "clarity": "Clear in a photography or electronics context.",
+      "concreteness": "Very high; a physical device.",
+      "definition": "A camera is a device that records images or video.",
+      "dxy": 0.6406944394111633,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": true,
+      "familiarity": "Very high; common in phones and dedicated equipment.",
+      "generation_rank": 16,
+      "id": "c16-10-y-16",
+      "name": "Camera",
+      "pair_id": "c16-10-16",
+      "pos": "noun",
+      "rank": 3,
+      "token_diff": 0,
+      "x_id": "c16-10",
+      "x_tokens": 1,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.20930556058883665,
+      "y_tokens": 1
+    },
+    {
+      "aliases": [
+        "image projector"
+      ],
+      "ambiguity": "Medium; the word can also refer to a person or thing that projects.",
+      "audit": {
+        "id": "c16-10-y-17",
+        "missing_aliases": [],
+        "reason": "Projector is a familiar noun, and the definition is clear and accurate for an image-projecting device. Other meanings exist, but the context resolves the ambiguity. “Image projector” is an appropriate alternate name. It is not a synonym, alias, or direct hypernym or hyponym of X.",
+        "verdict": "pass"
+      },
+      "category": "電子機器",
+      "clarity": "Clear in an audiovisual context.",
+      "concreteness": "Very high; a physical device.",
+      "definition": "A projector is a device that casts an image onto a screen or other surface.",
+      "dxy": 0.5647280216217041,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "High; commonly used for presentations and films.",
+      "generation_rank": 17,
+      "id": "c16-10-y-17",
+      "name": "Projector",
+      "pair_id": "c16-10-17",
+      "pos": "noun",
+      "rank": 6,
+      "token_diff": 1,
+      "x_id": "c16-10",
+      "x_tokens": 1,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.2852719783782959,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [
+        "PC"
+      ],
+      "ambiguity": "Low; it usually refers to an information-processing machine.",
+      "audit": {
+        "id": "c16-10-y-18",
+        "missing_aliases": [],
+        "reason": "Computer is a highly familiar noun, and the definition is clear and broadly accurate, though computers can vary in their storage functions. “PC” is a common alternate name for a personal computer. It is not a synonym, alias, or direct hypernym or hyponym of X.",
+        "verdict": "pass"
+      },
+      "category": "電子機器",
+      "clarity": "Clear in a technology context.",
+      "concreteness": "Very high; a physical electronic device.",
+      "definition": "A computer is an electronic machine that processes and stores information.",
+      "dxy": 0.593153178691864,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": true,
+      "familiarity": "Very high; widely used at home and work.",
+      "generation_rank": 18,
+      "id": "c16-10-y-18",
+      "name": "Computer",
+      "pair_id": "c16-10-18",
+      "pos": "noun",
+      "rank": 4,
+      "token_diff": 0,
+      "x_id": "c16-10",
+      "x_tokens": 1,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.25684682130813596,
+      "y_tokens": 1
+    },
+    {
+      "aliases": [
+        "smart phone"
+      ],
+      "ambiguity": "Low; it refers to an internet-capable mobile phone.",
+      "audit": {
+        "id": "c16-10-y-19",
+        "missing_aliases": [],
+        "reason": "Smartphone is a highly familiar noun, and the definition is clear and accurate for the usual device sense. “Smart phone” is a common spelling variant. It is not a synonym, alias, or direct hypernym or hyponym of X.",
+        "verdict": "pass"
+      },
+      "category": "電子機器",
+      "clarity": "Clear in a technology context.",
+      "concreteness": "Very high; a physical handheld device.",
+      "definition": "A smartphone is a mobile phone that runs applications and connects to the internet.",
+      "dxy": 0.6680002808570862,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": true,
+      "familiarity": "Very high; used by people around the world.",
+      "generation_rank": 19,
+      "id": "c16-10-y-19",
+      "name": "Smartphone",
+      "pair_id": "c16-10-19",
+      "pos": "noun",
+      "rank": 1,
+      "token_diff": 1,
+      "x_id": "c16-10",
+      "x_tokens": 1,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.1819997191429138,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [
+        "acoustic wave"
+      ],
+      "ambiguity": "Low; it refers to a physical pattern of sound vibration.",
+      "audit": {
+        "id": "c16-10-y-20",
+        "missing_aliases": [],
+        "reason": "Sound wave is a familiar noun in science and audio contexts, and the definition is clear and broadly accurate for a traveling vibration that carries sound through a medium. “Acoustic wave” is a valid alternate name. It is not a synonym, alias, or direct hypernym or hyponym of X.",
+        "verdict": "pass"
+      },
+      "category": "電子機器",
+      "clarity": "Clear in a physics or audio context.",
+      "concreteness": "Medium; it is a physical phenomenon that is not usually visible.",
+      "definition": "A sound wave is a traveling vibration that carries sound through a medium.",
+      "dxy": 0.42944765090942383,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "High; a common concept in science and audio.",
+      "generation_rank": 20,
+      "id": "c16-10-y-20",
+      "name": "Sound wave",
+      "pair_id": "c16-10-20",
+      "pos": "noun",
+      "rank": 15,
+      "token_diff": 1,
+      "x_id": "c16-10",
+      "x_tokens": 1,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.42055234909057615,
+      "y_tokens": 2
+    }
+  ]
+}

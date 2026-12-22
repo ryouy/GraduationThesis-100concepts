@@ -1,0 +1,729 @@
+{
+  "models": {
+    "api": {
+      "model": "gpt-6-luna",
+      "reasoning_effort": "medium",
+      "temperature": null
+    },
+    "embedding": {
+      "id": "sentence-transformers/all-mpnet-base-v2",
+      "revision": "e8c3b32edf5434bc2275fc9bab85f82640a19130"
+    },
+    "models": {
+      "0.5B": {
+        "hidden_size": 896,
+        "id": "Qwen/Qwen2.5-0.5B-Instruct",
+        "layers": 24,
+        "revision": "7ae557604adf67be50417f59c2c2f167def9a775"
+      },
+      "1.5B": {
+        "id": "Qwen/Qwen2.5-1.5B-Instruct",
+        "revision": null
+      },
+      "3B": {
+        "id": "Qwen/Qwen2.5-3B-Instruct",
+        "revision": null
+      },
+      "7B": {
+        "id": "Qwen/Qwen2.5-7B-Instruct",
+        "revision": null
+      }
+    },
+    "primary": "0.5B"
+  },
+  "x": {
+    "aliases": [
+      "attorney",
+      "legal practitioner",
+      "solicitor"
+    ],
+    "ambiguity": "Professional titles vary between legal systems.",
+    "audit": {
+      "id": "c19-09",
+      "missing_aliases": [
+        "legal practitioner"
+      ],
+      "reason": "A familiar noun with a clear, broadly accurate definition. Legal titles and the scope of practice vary across jurisdictions, as noted.",
+      "verdict": "pass"
+    },
+    "category": "職業",
+    "clarity": "A widely understood occupation.",
+    "concreteness": "A clearly identifiable person.",
+    "definition": "A person qualified to advise people about the law and represent them in legal matters.",
+    "excluded_reasons": [],
+    "familiarity": "Very familiar in everyday English.",
+    "generation_rank": 9,
+    "id": "c19-09",
+    "name": "lawyer",
+    "pos": "noun"
+  },
+  "y_candidates": [
+    {
+      "aliases": [],
+      "ambiguity": "The exact powers of a judge vary by legal system.",
+      "audit": {
+        "id": "c19-09-y-01",
+        "missing_aliases": [],
+        "reason": "A familiar noun with a clear, accurate definition of a court role. Its powers vary by legal system, as noted; it is distinct from a lawyer, not a synonym or direct hypernym or hyponym.",
+        "verdict": "pass"
+      },
+      "category": "職業",
+      "clarity": "A widely understood public role.",
+      "concreteness": "A clearly identifiable person.",
+      "definition": "A public official who decides cases in a court of law.",
+      "dxy": 0.19769668579101562,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Very familiar in everyday English.",
+      "generation_rank": 1,
+      "id": "c19-09-y-01",
+      "name": "judge",
+      "pair_id": "c19-09-01",
+      "pos": "noun",
+      "rank": 19,
+      "token_diff": 1,
+      "x_id": "c19-09",
+      "x_tokens": 2,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.6523033142089844,
+      "y_tokens": 1
+    },
+    {
+      "aliases": [
+        "legal assistant"
+      ],
+      "ambiguity": "The permitted duties vary across jurisdictions.",
+      "audit": {
+        "id": "c19-09-y-02",
+        "missing_aliases": [
+          "legal assistant"
+        ],
+        "reason": "A fairly familiar noun with a clear, broadly accurate definition of a distinct legal support role. Duties vary by jurisdiction, as noted; it is not a synonym or direct hypernym or hyponym of lawyer.",
+        "verdict": "pass"
+      },
+      "category": "職業",
+      "clarity": "A distinct legal support occupation.",
+      "concreteness": "A clearly identifiable person.",
+      "definition": "A person trained to assist lawyers with legal research and case preparation.",
+      "dxy": 0.12605631351470947,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Fairly familiar in everyday English.",
+      "generation_rank": 2,
+      "id": "c19-09-y-02",
+      "name": "paralegal",
+      "pair_id": "c19-09-02",
+      "pos": "noun",
+      "rank": 20,
+      "token_diff": 1,
+      "x_id": "c19-09",
+      "x_tokens": 2,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.7239436864852905,
+      "y_tokens": 3
+    },
+    {
+      "aliases": [
+        "law office secretary"
+      ],
+      "ambiguity": "The range of duties varies between workplaces.",
+      "audit": {
+        "id": "c19-09-y-03",
+        "missing_aliases": [
+          "law office secretary"
+        ],
+        "reason": "A clear noun naming a distinct law-office support occupation. The definition is accurate, and the noted workplace variation is reasonable; it is not a synonym or direct hypernym or hyponym of lawyer.",
+        "verdict": "pass"
+      },
+      "category": "職業",
+      "clarity": "A specific office support role.",
+      "concreteness": "A clearly identifiable person.",
+      "definition": "A secretary who performs administrative work for a law office.",
+      "dxy": 0.23233211040496826,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Fairly familiar in everyday English.",
+      "generation_rank": 3,
+      "id": "c19-09-y-03",
+      "name": "legal secretary",
+      "pair_id": "c19-09-03",
+      "pos": "noun",
+      "rank": 18,
+      "token_diff": 0,
+      "x_id": "c19-09",
+      "x_tokens": 2,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.6176678895950317,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [],
+      "ambiguity": "The mediator's authority depends on the process being used.",
+      "audit": {
+        "id": "c19-09-y-04",
+        "missing_aliases": [],
+        "reason": "A familiar noun with a clear, accurate definition of a conflict-resolution role. The noted variation in authority is appropriate; it is not a synonym or direct hypernym or hyponym of lawyer.",
+        "verdict": "pass"
+      },
+      "category": "職業",
+      "clarity": "A recognizable conflict-resolution role.",
+      "concreteness": "A clearly identifiable person.",
+      "definition": "A person who helps opposing parties reach an agreement.",
+      "dxy": 0.33914756774902344,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Fairly familiar in everyday English.",
+      "generation_rank": 4,
+      "id": "c19-09-y-04",
+      "name": "mediator",
+      "pair_id": "c19-09-04",
+      "pos": "noun",
+      "rank": 17,
+      "token_diff": 0,
+      "x_id": "c19-09",
+      "x_tokens": 2,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.5108524322509765,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [
+        "court stenographer"
+      ],
+      "ambiguity": "The recording method varies by court and jurisdiction.",
+      "audit": {
+        "id": "c19-09-y-05",
+        "missing_aliases": [
+          "court stenographer"
+        ],
+        "reason": "A clear noun naming a court-related occupation. The definition is broadly accurate, and the noted variation in recording methods is reasonable; it is distinct from lawyer.",
+        "verdict": "pass"
+      },
+      "category": "職業",
+      "clarity": "A specific occupation connected with courts.",
+      "concreteness": "A clearly identifiable person.",
+      "definition": "A person who records spoken proceedings in a court.",
+      "dxy": 0.34212052822113037,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Somewhat familiar in everyday English.",
+      "generation_rank": 5,
+      "id": "c19-09-y-05",
+      "name": "court reporter",
+      "pair_id": "c19-09-05",
+      "pos": "noun",
+      "rank": 16,
+      "token_diff": 0,
+      "x_id": "c19-09",
+      "x_tokens": 2,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.5078794717788696,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Professional credentials and duties vary by place.",
+      "audit": {
+        "id": "c19-09-y-06",
+        "missing_aliases": [],
+        "reason": "A very familiar noun with a clear, accurate general definition. The noted variation in credentials and duties is appropriate; it is not a synonym or direct hypernym or hyponym of lawyer.",
+        "verdict": "pass"
+      },
+      "category": "職業",
+      "clarity": "A widely understood occupation.",
+      "concreteness": "A clearly identifiable person.",
+      "definition": "A person who prepares or examines financial records.",
+      "dxy": 0.4763205051422119,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Very familiar in everyday English.",
+      "generation_rank": 6,
+      "id": "c19-09-y-06",
+      "name": "accountant",
+      "pair_id": "c19-09-06",
+      "pos": "noun",
+      "rank": 7,
+      "token_diff": 0,
+      "x_id": "c19-09",
+      "x_tokens": 2,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.37367949485778806,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [
+        "medical doctor",
+        "physician"
+      ],
+      "ambiguity": "The word can also refer to someone with a doctoral degree.",
+      "audit": {
+        "id": "c19-09-y-07",
+        "missing_aliases": [
+          "medical doctor"
+        ],
+        "reason": "A very familiar noun with an accurate definition of the medical sense. The doctoral-degree ambiguity is correctly noted; it is not a synonym or direct hypernym or hyponym of lawyer.",
+        "verdict": "pass"
+      },
+      "category": "職業",
+      "clarity": "A common occupation with a familiar meaning.",
+      "concreteness": "A clearly identifiable person.",
+      "definition": "A person qualified to diagnose and treat illness or injury.",
+      "dxy": 0.4757719039916992,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Very familiar in everyday English.",
+      "generation_rank": 7,
+      "id": "c19-09-y-07",
+      "name": "doctor",
+      "pair_id": "c19-09-07",
+      "pos": "noun",
+      "rank": 8,
+      "token_diff": 1,
+      "x_id": "c19-09",
+      "x_tokens": 2,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.37422809600830076,
+      "y_tokens": 1
+    },
+    {
+      "aliases": [
+        "educator",
+        "instructor"
+      ],
+      "ambiguity": "The term covers many subjects and levels of education.",
+      "audit": {
+        "id": "c19-09-y-08",
+        "missing_aliases": [
+          "instructor"
+        ],
+        "reason": "A very familiar noun with a clear, broadly accurate definition. The range of subjects and educational levels is appropriately noted; it is distinct from lawyer.",
+        "verdict": "pass"
+      },
+      "category": "職業",
+      "clarity": "A widely understood occupation.",
+      "concreteness": "A clearly identifiable person.",
+      "definition": "A person whose job is to help others learn.",
+      "dxy": 0.4506068825721741,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Very familiar in everyday English.",
+      "generation_rank": 8,
+      "id": "c19-09-y-08",
+      "name": "teacher",
+      "pair_id": "c19-09-08",
+      "pos": "noun",
+      "rank": 12,
+      "token_diff": 1,
+      "x_id": "c19-09",
+      "x_tokens": 2,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.3993931174278259,
+      "y_tokens": 1
+    },
+    {
+      "aliases": [
+        "cop",
+        "police officer",
+        "policeman",
+        "policewoman"
+      ],
+      "ambiguity": "Powers and responsibilities vary across jurisdictions.",
+      "audit": {
+        "id": "c19-09-y-09",
+        "missing_aliases": [
+          "policeman",
+          "policewoman",
+          "cop"
+        ],
+        "reason": "A very familiar noun with a clear, accurate definition of a public occupation. Jurisdictional variation is appropriately noted; it is not a synonym or direct hypernym or hyponym of lawyer.",
+        "verdict": "pass"
+      },
+      "category": "職業",
+      "clarity": "A widely understood public occupation.",
+      "concreteness": "A clearly identifiable person.",
+      "definition": "A person whose job is to enforce laws and maintain public safety.",
+      "dxy": 0.4142836928367615,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Very familiar in everyday English.",
+      "generation_rank": 9,
+      "id": "c19-09-y-09",
+      "name": "police officer",
+      "pair_id": "c19-09-09",
+      "pos": "noun",
+      "rank": 15,
+      "token_diff": 1,
+      "x_id": "c19-09",
+      "x_tokens": 2,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.4357163071632385,
+      "y_tokens": 3
+    },
+    {
+      "aliases": [],
+      "ambiguity": "The title may require specific professional licensing.",
+      "audit": {
+        "id": "c19-09-y-10",
+        "missing_aliases": [],
+        "reason": "A very familiar noun with a clear, broadly accurate definition. The note about licensing is appropriate; it is not a synonym or direct hypernym or hyponym of lawyer.",
+        "verdict": "pass"
+      },
+      "category": "職業",
+      "clarity": "A distinct design profession.",
+      "concreteness": "A clearly identifiable person.",
+      "definition": "A person who plans and designs buildings.",
+      "dxy": 0.5366626977920532,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": true,
+      "familiarity": "Very familiar in everyday English.",
+      "generation_rank": 10,
+      "id": "c19-09-y-10",
+      "name": "architect",
+      "pair_id": "c19-09-10",
+      "pos": "noun",
+      "rank": 5,
+      "token_diff": 0,
+      "x_id": "c19-09",
+      "x_tokens": 2,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.31333730220794676,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [
+        "news reporter",
+        "reporter"
+      ],
+      "ambiguity": "The work may involve print, broadcast, or digital media.",
+      "audit": {
+        "id": "c19-09-y-11",
+        "missing_aliases": [
+          "news reporter"
+        ],
+        "reason": "A very familiar noun with a clear, accurate definition. The listed alternate name is appropriate, and the media-format variation is reasonably noted; it is distinct from lawyer.",
+        "verdict": "pass"
+      },
+      "category": "職業",
+      "clarity": "A widely understood occupation.",
+      "concreteness": "A clearly identifiable person.",
+      "definition": "A person who gathers and reports news.",
+      "dxy": 0.5491098165512085,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": true,
+      "familiarity": "Very familiar in everyday English.",
+      "generation_rank": 11,
+      "id": "c19-09-y-11",
+      "name": "journalist",
+      "pair_id": "c19-09-11",
+      "pos": "noun",
+      "rank": 3,
+      "token_diff": 0,
+      "x_id": "c19-09",
+      "x_tokens": 2,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.3008901834487915,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [
+        "estate agent",
+        "property agent",
+        "realtor"
+      ],
+      "ambiguity": "Licensing rules and permitted services vary by location.",
+      "audit": {
+        "id": "c19-09-y-12",
+        "missing_aliases": [
+          "realtor",
+          "estate agent"
+        ],
+        "reason": "A very familiar noun with a clear, broadly accurate definition. The noted variation in licensing and services is appropriate; it is not a synonym or direct hypernym or hyponym of lawyer.",
+        "verdict": "pass"
+      },
+      "category": "職業",
+      "clarity": "A recognizable property-related occupation.",
+      "concreteness": "A clearly identifiable person.",
+      "definition": "A person who helps clients buy, sell, or rent property.",
+      "dxy": 0.4180319309234619,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Very familiar in everyday English.",
+      "generation_rank": 12,
+      "id": "c19-09-y-12",
+      "name": "real estate agent",
+      "pair_id": "c19-09-12",
+      "pos": "noun",
+      "rank": 14,
+      "token_diff": 1,
+      "x_id": "c19-09",
+      "x_tokens": 2,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.43196806907653806,
+      "y_tokens": 3
+    },
+    {
+      "aliases": [],
+      "ambiguity": "The scope of practice depends on local regulations.",
+      "audit": {
+        "id": "c19-09-y-13",
+        "missing_aliases": [],
+        "reason": "A very familiar noun with a clear, accurate definition of a healthcare occupation. The note about local regulation is appropriate; it is distinct from lawyer.",
+        "verdict": "pass"
+      },
+      "category": "職業",
+      "clarity": "A common healthcare occupation.",
+      "concreteness": "A clearly identifiable person.",
+      "definition": "A person qualified to care for people's teeth and gums.",
+      "dxy": 0.4921022653579712,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Very familiar in everyday English.",
+      "generation_rank": 13,
+      "id": "c19-09-y-13",
+      "name": "dentist",
+      "pair_id": "c19-09-13",
+      "pos": "noun",
+      "rank": 6,
+      "token_diff": 0,
+      "x_id": "c19-09",
+      "x_tokens": 2,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.3578977346420288,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [],
+      "ambiguity": "The term covers many technical specialties.",
+      "audit": {
+        "id": "c19-09-y-14",
+        "missing_aliases": [],
+        "reason": "A very familiar noun with a broad but understandable and accurate definition across engineering fields. The stated range of specialties is appropriately noted; it is distinct from lawyer.",
+        "verdict": "pass"
+      },
+      "category": "職業",
+      "clarity": "A broad but familiar technical occupation.",
+      "concreteness": "A clearly identifiable person.",
+      "definition": "A person who designs or builds machines, structures, or systems.",
+      "dxy": 0.6260143518447876,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": true,
+      "familiarity": "Very familiar in everyday English.",
+      "generation_rank": 14,
+      "id": "c19-09-y-14",
+      "name": "engineer",
+      "pair_id": "c19-09-14",
+      "pos": "noun",
+      "rank": 1,
+      "token_diff": 0,
+      "x_id": "c19-09",
+      "x_tokens": 2,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.22398564815521238,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [],
+      "ambiguity": "Duties and qualifications vary across settings and jurisdictions.",
+      "audit": {
+        "id": "c19-09-y-15",
+        "missing_aliases": [],
+        "reason": "A fairly familiar noun with a clear, broadly accurate definition of a helping profession. The noted variation across settings is appropriate; it is not a synonym or direct hypernym or hyponym of lawyer.",
+        "verdict": "pass"
+      },
+      "category": "職業",
+      "clarity": "A recognizable helping profession.",
+      "concreteness": "A clearly identifiable person.",
+      "definition": "A person who helps individuals and families address social difficulties.",
+      "dxy": 0.448117733001709,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Fairly familiar in everyday English.",
+      "generation_rank": 15,
+      "id": "c19-09-y-15",
+      "name": "social worker",
+      "pair_id": "c19-09-15",
+      "pos": "noun",
+      "rank": 13,
+      "token_diff": 0,
+      "x_id": "c19-09",
+      "x_tokens": 2,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.401882266998291,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [],
+      "ambiguity": "The role differs between public, school, and academic libraries.",
+      "audit": {
+        "id": "c19-09-y-16",
+        "missing_aliases": [],
+        "reason": "A very familiar noun with a clear definition that covers common library roles. The variation among library settings is appropriately noted; it is distinct from lawyer.",
+        "verdict": "pass"
+      },
+      "category": "職業",
+      "clarity": "A widely understood occupation.",
+      "concreteness": "A clearly identifiable person.",
+      "definition": "A person who manages or helps people use a library.",
+      "dxy": 0.45991384983062744,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Very familiar in everyday English.",
+      "generation_rank": 16,
+      "id": "c19-09-y-16",
+      "name": "librarian",
+      "pair_id": "c19-09-16",
+      "pos": "noun",
+      "rank": 10,
+      "token_diff": 0,
+      "x_id": "c19-09",
+      "x_tokens": 2,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.39008615016937254,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [],
+      "ambiguity": "The term can describe several different jobs in finance.",
+      "audit": {
+        "id": "c19-09-y-17",
+        "missing_aliases": [],
+        "reason": "A very familiar noun with a broadly accurate definition. Its range of meanings in finance is appropriately noted; it is not a synonym or direct hypernym or hyponym of lawyer.",
+        "verdict": "pass"
+      },
+      "category": "職業",
+      "clarity": "A familiar but broad financial occupation.",
+      "concreteness": "A clearly identifiable person.",
+      "definition": "A person who works in banking or manages financial services.",
+      "dxy": 0.45892876386642456,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Very familiar in everyday English.",
+      "generation_rank": 17,
+      "id": "c19-09-y-17",
+      "name": "banker",
+      "pair_id": "c19-09-17",
+      "pos": "noun",
+      "rank": 11,
+      "token_diff": 0,
+      "x_id": "c19-09",
+      "x_tokens": 2,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.3910712361335754,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [],
+      "ambiguity": "The term may also be used informally for political actors.",
+      "audit": {
+        "id": "c19-09-y-18",
+        "missing_aliases": [],
+        "reason": "A very familiar noun with a clear, accurate definition of the elected-office sense. The informal extension is noted; it is distinct from lawyer.",
+        "verdict": "pass"
+      },
+      "category": "職業",
+      "clarity": "A familiar public role.",
+      "concreteness": "A clearly identifiable person.",
+      "definition": "A person who holds or seeks an elected public office.",
+      "dxy": 0.47455888986587524,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": false,
+      "familiarity": "Very familiar in everyday English.",
+      "generation_rank": 18,
+      "id": "c19-09-y-18",
+      "name": "politician",
+      "pair_id": "c19-09-18",
+      "pos": "noun",
+      "rank": 9,
+      "token_diff": 0,
+      "x_id": "c19-09",
+      "x_tokens": 2,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.37544111013412473,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [],
+      "ambiguity": "The term includes many fields and research methods.",
+      "audit": {
+        "id": "c19-09-y-19",
+        "missing_aliases": [],
+        "reason": "A very familiar noun with a broad but accurate definition that includes natural and social sciences. The range of fields and methods is appropriately noted; it is distinct from lawyer.",
+        "verdict": "pass"
+      },
+      "category": "職業",
+      "clarity": "A broad and widely understood occupation.",
+      "concreteness": "A clearly identifiable person.",
+      "definition": "A person who studies the natural or social world through research.",
+      "dxy": 0.5426084995269775,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": true,
+      "familiarity": "Very familiar in everyday English.",
+      "generation_rank": 19,
+      "id": "c19-09-y-19",
+      "name": "scientist",
+      "pair_id": "c19-09-19",
+      "pos": "noun",
+      "rank": 4,
+      "token_diff": 0,
+      "x_id": "c19-09",
+      "x_tokens": 2,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.30739150047302244,
+      "y_tokens": 2
+    },
+    {
+      "aliases": [
+        "professional cook"
+      ],
+      "ambiguity": "The title may indicate different levels of responsibility.",
+      "audit": {
+        "id": "c19-09-y-20",
+        "missing_aliases": [
+          "professional cook"
+        ],
+        "reason": "A very familiar noun with a clear, accurate definition of a professional cooking role. The note about differing responsibility levels is reasonable; it is distinct from lawyer.",
+        "verdict": "pass"
+      },
+      "category": "職業",
+      "clarity": "A familiar food-service occupation.",
+      "concreteness": "A clearly identifiable person.",
+      "definition": "A professional cook who prepares food in a kitchen.",
+      "dxy": 0.604590117931366,
+      "eligible": true,
+      "excluded_reasons": [],
+      "exploration_allowed": true,
+      "familiarity": "Very familiar in everyday English.",
+      "generation_rank": 20,
+      "id": "c19-09-y-20",
+      "name": "chef",
+      "pair_id": "c19-09-20",
+      "pos": "noun",
+      "rank": 2,
+      "token_diff": 1,
+      "x_id": "c19-09",
+      "x_tokens": 2,
+      "xy_distance_policy_version": "xy-definition-distance-v1",
+      "xy_distance_target_error": 0.245409882068634,
+      "y_tokens": 1
+    }
+  ]
+}
