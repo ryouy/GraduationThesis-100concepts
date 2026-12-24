@@ -574,7 +574,7 @@ def run(*, github_token, api_key=None, state_dir,
         idle_confirmed=False, max_new_requests=24, pair_limit=None,
         model=MODEL_DEFAULT, recover_response_id=None,
         input_price_per_million=None, output_price_per_million=None,
-        max_run_usd=20.0, sync_every=12, api_workers=20):
+        max_run_usd=20.0, sync_every=12, api_workers=300):
     """Local-authoritative append-only work, batched verified GitHub backups.
 
     A committed local intent is never resent automatically, even if GitHub was
@@ -583,8 +583,8 @@ def run(*, github_token, api_key=None, state_dir,
     """
     if type(max_new_requests) is not int or max_new_requests < 0:
         raise ValueError("MAX_NEW_REQUESTS must be >= 0 (0 means no request-count cap)")
-    if type(api_workers) is not int or not 1 <= api_workers <= 50:
-        raise ValueError("API_WORKERS must be 1..50")
+    if type(api_workers) is not int or not 1 <= api_workers <= 300:
+        raise ValueError("API_WORKERS must be 1..300")
     if type(sync_every) is not int or not 1 <= sync_every <= 40:
         raise ValueError("SYNC_EVERY must be 1..40")
     if not dry_run and not (allow_paid and other_writers_stopped):
