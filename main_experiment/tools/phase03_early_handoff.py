@@ -13,13 +13,12 @@ import threading
 import zlib
 from collections import Counter, defaultdict
 from concurrent.futures import ThreadPoolExecutor
-from difflib import SequenceMatcher
 from pathlib import Path
 from urllib.parse import quote
 
 import requests
 
-POLICY = "early03-stratified-v2"
+POLICY = "early03-initial-generation-v3"
 STYLES = ("structure", "action", "situation", "function")
 LIMITS = {"train": (4, 8), "explore": (2, 4)}
 # Total per label across matched styles (not per-cell minimum).
@@ -251,158 +250,95 @@ class ArtifactReader:
             return json.loads(raw)
 
 
-def _candidate_order(row, accepted, quality, human):
-    rid = row["id"]
-    q = quality.get(rid, {})
-    h = human.get(rid, {}).get("decision")
-    if rid in accepted:
-        return (0, row["attempt"], rid), "saved_round_pass"
-    if h == "pass" and q.get("status") == "pass":
-        return (1, row["attempt"], rid), "ai_and_human_pass"
-    if q.get("status") == "pass":
-        return (2, row["attempt"], rid), "ai_pass"
-    if h == "pass" and q.get("status") == "uncertain":
-        return (3, row["attempt"], rid), "human_pass_ai_uncertain"
-    # No explicit failure, but unresolved AI uncertainty is not an approval.
-    if q.get("status") == "uncertain":
-        return (4, row["attempt"], rid), "ai_uncertain"
-    return None, None
-
-
 def select_pair(pid, records):
-    """Use only original slots/splits; retain evidence and balance all cells.
+    """First generation first; only mechanical defects and exact duplicates.
 
-    Known mechanical/AI/human failures and confirmed duplicate later rows
-    are excluded. Missing quality results are not treated as passing.
-    No reassignment of labels, styles or splits. No new sentences.
+    Audit decisions are deliberately not read or used under this exploratory
+    policy. Preserve original labels, splits, styles, slots and text.
     """
     generated = {}
     origins = {}
-    quality = {}
-    human = {}
-    accepted = set()
-    rejected = set()
-    edges = {}
-    duplicates = {}
-    for key, obj in sorted(records.items()):
-        if key.endswith("-generated"):
-            for row in obj:
-                rid = row["id"]
-                if rid in generated and generated[rid] != row:
-                    raise ValueError("conflicting generation ID: " + rid)
-                generated[rid] = row
-                origins[rid] = key
-        elif key.endswith("-round"):
-            accepted.update(r["id"] for r in obj.get("accepted", []))
-            rejected.update(r["id"] for r in obj.get("history", [])
-                            if r.get("status") == "fail")
-            human.update(obj.get("human", {}))
-        elif key.endswith("-duplicate-candidates"):
-            rejected.update(obj.get("exact", {}))
-            for e in obj.get("edges", []):
-                if e["id"] in edges and edges[e["id"]] != e:
-                    raise ValueError("duplicate edge identity")
-                edges[e["id"]] = e
-        elif key.endswith("-decisions"):
-            human.update(obj)
-        elif re.search(r"-dup-\d+-quality$", key):
-            duplicates.update(obj)
-        elif re.search(r"-(train|explore)-[XY]-(structure|action|situation|function)-quality$", key):
-            quality.update(obj)
-        elif key.startswith("probe-approved-explore-"):
-            accepted.update(r["id"] for r in obj["rows"])
-    for eid, edge in edges.items():
-        if (duplicates.get(eid, {}).get("verdict") == "duplicate"
-                or human.get(eid, {}).get("decision") in ("duplicate", "uncertain", "fail")):
-            rejected.add(edge["later"])
-    # A later rejection supersedes acceptance in an earlier round.
-    rejected.update(rid for rid, h in human.items()
-                    if h.get("decision") in ("fail", "uncertain"))
     bad = Counter()
-    pool = defaultdict(list)
+    for key, obj in sorted(records.items()):
+        match = SOURCE_PATTERN.fullmatch(key)
+        if not match or match[1] != pid or not match[3].endswith("-generated"):
+            raise ValueError("unexpected generation artifact: " + key)
+        if not isinstance(obj, list):
+            raise ValueError("generation artifact is not a list")
+        for row in obj:
+            rid = row["id"]
+            if rid in generated and generated[rid] != row:
+                raise ValueError("conflicting generation ID: " + rid)
+            generated[rid] = row
+            origins[rid] = key
+    candidates = []
     for rid, row in generated.items():
-        if (row.get("pair_id") != pid or row.get("split") not in LIMITS
-                or row.get("label") not in ("X", "Y") or row.get("style") not in STYLES):
+        split, label, style = (row.get(k) for k in ("split","label","style"))
+        if (row.get("pair_id") != pid or split not in LIMITS
+                or label not in ("X","Y") or style not in STYLES):
             raise ValueError("generation identity")
-        split, label, style = row["split"], row["label"], row["style"]
         pattern = re.escape(f"{pid}-{split}-{label}-{style}-") + r"(\d{2})"
-        match = re.fullmatch(pattern, row.get("slot_id", ""))
+        match = re.fullmatch(pattern, row.get("slot_id",""))
+        attempt = row.get("attempt")
         if (not match or not 1 <= int(match[1]) <= LIMITS[split][1]
-                or type(row.get("attempt")) is not int or not 0 <= row["attempt"] <= 2
-                or rid != row["slot_id"] + f"-r{row['attempt']}"):
+                or type(attempt) is not int or not 0 <= attempt <= 2
+                or rid != row["slot_id"] + f"-r{attempt}"
+                or origins[rid] != f"pt-explore-{pid}-r{attempt}-{split}-{label}-{style}-generated"):
             raise ValueError("generation slot or attempt")
-        text = row.get("text")
-        if row.get("machine_reason") or not isinstance(text, str) or not norm(text):
+        value = row.get("text")
+        if row.get("machine_reason") or not isinstance(value,str) or not norm(value):
             bad["mechanical_or_empty"] += 1
             continue
-        if rid in rejected:
-            bad["saved_rejection_or_duplicate"] += 1
-            continue
-        q = quality.get(rid, {})
-        if q.get("status") == "fail" or any(q.get(k) == "fail" for k in
-                                            ("facts", "form", "style", "discriminative", "exposure")):
-            bad["ai_fail"] += 1
-            continue
-        order, tier = _candidate_order(row, accepted, quality, human)
-        if order is None:
-            bad["quality_not_available"] += 1
-            continue
-        pool[(split, label, style)].append((order, tier, row))
-    # Choose higher-quality candidates globally first; reserve each original
-    # slot only once. Prevent exact normalized duplicates throughout a pair.
-    candidates = sorted((item for values in pool.values() for item in values),
-                        key=lambda item: item[0])
+        candidates.append((attempt, 0 if split=="train" else 1, rid, row))
+    # Original attempts always precede supplements. Within an attempt,
+    # training takes precedence over evaluation for exact duplicate conflicts.
     cells = defaultdict(list)
     slots = set()
     text_keys = set()
-    for order, tier, row in candidates:
+    for attempt, _, rid, row in sorted(candidates, key=lambda x:x[:3]):
         sk = row["slot_id"]
         nk = norm(row["text"])
-        if sk in slots or nk in text_keys:
+        if sk in slots:
+            bad["unused_alternative_attempt"] += 1
             continue
-        # Additional conservative surface leakage check across splits.
-        if any(other["split"] != row["split"] and
-               SequenceMatcher(None, nk, norm(other["text"]), autojunk=False).ratio() >= .80
-               for items in cells.values() for other in items):
-            bad["cross_split_surface_overlap"] += 1
+        if nk in text_keys:
+            bad["exact_normalized_duplicate"] += 1
             continue
         out = dict(row)
-        out.update(quality_status="provisional",
-                   early03_policy=POLICY,
-                   source_quality_status=quality.get(row["id"], {}).get("status", "not_saved"),
-                   source_human_decision=human.get(row["id"], {}).get("decision", "not_saved"),
-                   source_saved_round_pass=row["id"] in accepted,
-                   source_selection_tier=tier,
-                   source_generation_chunk=origins[row["id"]])
-        cells[(row["split"], row["label"], row["style"])].append(out)
+        out.update(quality_status="provisional", early03_policy=POLICY,
+                   source_quality_status="not_consulted",
+                   source_human_decision="not_consulted",
+                   source_selection_tier="initial_generation" if attempt==0 else "supplement_generation",
+                   source_generation_chunk=origins[rid])
+        cells[(row["split"],row["label"],row["style"])].append(out)
         slots.add(sk)
         text_keys.add(nk)
     selected = {}
     availability = {}
-    for split, (minimum, maximum) in LIMITS.items():
-        counts = {label + "/" + style: len(cells[(split, label, style)])
-                  for label in ("X", "Y") for style in STYLES}
-        matched = {style: min(maximum, counts["X/" + style], counts["Y/" + style])
+    for split, (_, maximum) in LIMITS.items():
+        counts = {label+"/"+style:len(cells[(split,label,style)])
+                  for label in ("X","Y") for style in STYLES}
+        matched = {style:min(maximum,counts["X/"+style],counts["Y/"+style])
                    for style in STYLES}
         per_label = sum(matched.values())
-        style_count = sum(v > 0 for v in matched.values())
+        style_count = sum(v>0 for v in matched.values())
         availability[split] = dict(by_cell=counts, matched_per_style=matched,
                                    balanced_per_label=per_label, represented_styles=style_count,
                                    missing_from_full=maximum*8-2*per_label)
         if per_label >= MIN_PER_LABEL[split] and style_count >= MIN_STYLES:
             selected[split] = sorted(
-                [r for label in ("X", "Y") for style in STYLES
-                 for r in cells[(split, label, style)][:matched[style]]],
-                key=lambda r: r["slot_id"])
-    complete = set(selected) == set(LIMITS)
+                [r for label in ("X","Y") for style in STYLES
+                 for r in cells[(split,label,style)][:matched[style]]],
+                key=lambda r:r["slot_id"])
+            bad["balance_trimmed"] += sum(counts.values()) - len(selected[split])
+    complete = set(selected)==set(LIMITS)
     rows = [r for v in selected.values() for r in v] if complete else []
-    report = dict(pair_id=pid, eligible=complete, generated=len(generated),
-                  availability=availability, train=len(selected.get("train", [])),
-                  explore=len(selected.get("explore", [])),
-                  excluded_counts=dict(bad),
+    report = dict(pair_id=pid,eligible=complete,generated=len(generated),
+                  availability=availability,train=len(selected.get("train",[])),
+                  explore=len(selected.get("explore",[])),excluded_counts=dict(bad),
                   selection_tiers=dict(Counter(r["source_selection_tier"] for r in rows)),
                   reason=None if complete else "stratified_minimum_not_met")
-    return selected if complete else {}, report
+    return selected if complete else {},report
 
 
 def validate_groups(groups):
@@ -445,8 +381,9 @@ def validate_labels(rows, split):
             or sum(n > 0 for n in matched) < MIN_STYLES):
         raise ValueError("provisional stratified balance")
     if any(r.get("quality_status") != "provisional" or r.get("early03_policy") != POLICY
-           or r.get("split") != split or r.get("source_quality_status") == "fail"
-           or r.get("source_human_decision") in ("fail","uncertain")
+           or r.get("split") != split or r.get("machine_reason")
+           or r.get("source_quality_status") != "not_consulted"
+           or r.get("source_human_decision") != "not_consulted"
            or not isinstance(r.get("text"),str) or not norm(r["text"])
            for r in rows):
         raise ValueError("provisional row status")
@@ -458,17 +395,8 @@ def relevant_keys(manifest):
     grouped = defaultdict(list)
     for key in manifest["chunks"]:
         m = SOURCE_PATTERN.fullmatch(key)
-        if m:
-            tail = m[3]
-            if (tail in ("round", "duplicate-candidates", "human-decisions",
-                         "escalation-decisions", "systemic-decisions")
-                    or re.fullmatch(r"(train|explore)-[XY]-(structure|action|situation|function)-(generated|quality)", tail)
-                    or re.fullmatch(r"dup-\d+-quality", tail)):
-                grouped[m[1]].append(key)
-        elif key.startswith("probe-approved-explore-"):
-            pid = key.removeprefix("probe-approved-explore-")
-            if PAIR_PATTERN.fullmatch(pid):
-                grouped[pid].append(key)
+        if m and re.fullmatch(r"(train|explore)-[XY]-(structure|action|situation|function)-generated",m[3]):
+            grouped[m[1]].append(key)
     return grouped
 
 
@@ -498,6 +426,7 @@ def create_handoff(storage, original_run, source_ref, implementation_commit, con
     groups = []
     reports = []
     print("02固定snapshot:", source_ref, "対象ペア:", len(history), flush=True)
+    print("採用方針: 初回生成優先・機械的不備/完全重複のみ除外・AI/人手監査は選別に不使用", flush=True)
     # Parallelism is per artifact, bounded; original API quota is not used.
     # Each pair is processed separately to keep memory bounded.
     with ThreadPoolExecutor(max_workers=max(1, min(8, int(workers)))) as pool:
@@ -547,6 +476,7 @@ def create_handoff(storage, original_run, source_ref, implementation_commit, con
                    original_config_sha256=manifest.get("config_sha256"),
                    implementation_commit=implementation_commit,
                    limits=LIMITS, min_per_label=MIN_PER_LABEL, min_styles=MIN_STYLES,
+                   audit_policy="not_consulted", selection_policy="initial_first_mechanical_and_exact_only",
                    parts=parts, groups_sha256=digest(canonical(groups)),
                    candidate_pairs=len(reports), eligible_pairs=len(groups)//2,
                    eligible_by_category=dict(counts),
