@@ -11,11 +11,87 @@ from .standard_limit import StandardLimitError
 from .rate_limit import RateLimitError
 from .validation import sha256
 
-DEFAULT_WORKERS = 10
+DEFAULT_WORKERS = 300
 MIN_WORKERS = 10
 MAX_WORKERS = 300
-POLICY = "colab-standard-parallel-network-v3"
+POLICY = "colab-standard-parallel-network-v4"
 
+
+class _JournalGroup:
+    """Stage API events using the existing validators, commit one manifest per group.
+
+    Only buffered single-writer storage is eligible. No paid POST occurs until
+    the grouped transaction succeeds. All original immutable event artifacts
+    are retained; this is an operational optimization, not a schema migration.
+    """
+    def __init__(self, cp):
+        self.cp=cp
+        self.events=[]
+        self.active=bool(getattr(cp.storage,"buffered",False))
+    def __enter__(self):
+        if not self.active:
+            return self
+        from copy import deepcopy
+        self.original=self.cp.manifest
+        self.head=self.cp.head
+        self.record=self.cp.record_api_job
+        self.cp.manifest=dict(self.original)
+        self.cp.manifest["api_jobs"]=dict(self.original.get("api_jobs",{}))
+        def stage(job,artifacts,*,budget_usd):
+            from .validation import safe_id
+            jid=safe_id(job["job_id"])
+            if job["event"]!=self.cp.manifest["api_jobs"].get(jid,{}).get("event",0)+1:
+                raise RuntimeError("APIイベント順序の不一致")
+            if self.cp.manifest.get("api_budget_usd",budget_usd)!=budget_usd:
+                raise RuntimeError("API予算が不一致")
+            self.events.append((deepcopy(job),dict(artifacts),budget_usd))
+            self.cp.manifest["api_jobs"][jid]=deepcopy(job)
+            return self.cp.head
+        self.cp.record_api_job=stage
+        return self
+    def __exit__(self,kind,value,tb):
+        if not self.active:
+            return False
+        self.cp.record_api_job=self.record
+        self.cp.manifest=self.original
+        self.cp.head=self.head
+        if kind is not None:
+            return False
+        if not self.events:
+            return False
+        from .validation import json_bytes
+        from .batch_api_client import usage_summary
+        # save_batch already implements immutable artifact creation, SHA checks,
+        # single-writer transaction and manifest serialization. Use its existing
+        # API with a shallow working manifest containing the final job states.
+        jobs=dict(self.original.get("api_jobs",{}))
+        chunks=[]
+        budget=self.events[0][2]
+        for job,artifacts,b in self.events:
+            if b!=budget:
+                raise RuntimeError("grouped API budget mismatch")
+            jobs[job["job_id"]]=job
+            chunks.append({"chunk_id":f"api-{job['job_id']}-{job['event']:04d}",
+                           "step_id":job["step_id"],"units":0,
+                           "artifacts":{**artifacts,"job.json":json_bytes(job)}})
+        working=dict(self.original)
+        working["api_jobs"]=jobs
+        working["metrics"]=dict(self.original["metrics"])
+        working["api_budget_usd"]=budget
+        usage=usage_summary(jobs)
+        working["metrics"].update(api_usage_by_mode=usage,
+            api_tokens=sum(v["input_tokens"]+v["output_tokens"] for v in usage.values()),
+            api_usd=sum(v["estimated_usd"] for v in usage.values()),
+            api_reserved_usd=sum(v["reserved_usd"] for v in usage.values()),
+            api_budget_usd=budget)
+        self.cp.manifest=working
+        try:
+            self.cp.save_batch(chunks)
+        except BaseException:
+            self.cp.manifest=self.original
+            self.cp.head=self.head
+            raise
+        return False
 
 def install(phase_module, *, workers=DEFAULT_WORKERS):
     """Install operational override; no mutation of frozen research source."""
@@ -72,84 +148,105 @@ def install(phase_module, *, workers=DEFAULT_WORKERS):
         def call_provider(body):
             return _dump(self.api.client.responses.create(**body))
         def collect(done):
-            for future in done:
-                jid,cid=inflight.pop(future)
-                try:
-                    data=future.result()
-                    outcome="ok"
-                except Exception as exc:
-                    outcome=("rate_limit" if getattr(exc,"status_code",None)==429 else "unknown")
-                    data=str(type(exc).__name__)
-                if outcome=="unknown":
-                    unknown.append(jid)
-                    continue
-                job=self.api._job(jid)
-                if outcome=="rate_limit":
-                    raw=_jsonl([{"custom_id":cid,"response":None,
-                                 "error":{"code":"rate_limit_rejected"}}])
-                    job=self.api._finish(job,b"",raw)
-                else:
-                    raw=_jsonl([{"custom_id":cid,
-                                 "response":{"status_code":200,"body":data},"error":None}])
-                    job=self.api._finish(job,raw,b"")
-                if job["status"]!=COLLECTED or not job.get("successful_ids"):
-                    failures.append(jid)
-                else:
-                    actions["standard_completed"].append(jid)
+            done=list(done)
+            for start in range(0,len(done),20):
+                subset=done[start:start+20]
+                with _JournalGroup(self.cp):
+                    for future in subset:
+                        jid,cid=inflight[future]
+                        try:
+                            data=future.result()
+                            outcome="ok"
+                        except Exception as exc:
+                            outcome=("rate_limit" if getattr(exc,"status_code",None)==429 else "unknown")
+                            data=str(type(exc).__name__)
+                        if outcome=="unknown":
+                            unknown.append(jid)
+                            continue
+                        job=self.api._job(jid)
+                        if outcome=="rate_limit":
+                            raw=_jsonl([{"custom_id":cid,"response":None,
+                                         "error":{"code":"rate_limit_rejected"}}])
+                            job=self.api._finish(job,b"",raw)
+                        else:
+                            raw=_jsonl([{"custom_id":cid,
+                                         "response":{"status_code":200,"body":data},"error":None}])
+                            job=self.api._finish(job,raw,b"")
+                        if job["status"]!=COLLECTED or not job.get("successful_ids"):
+                            failures.append(jid)
+                        else:
+                            actions["standard_completed"].append(jid)
+                for future in subset:
+                    inflight.pop(future)
         report("開始")
+        group_size=20 if getattr(self.cp.storage,"buffered",False) else 1
+        actions["journal_group_size"]=group_size
+        prepare_seconds=0.0
+        persist_seconds=0.0
         with ThreadPoolExecutor(max_workers=workers) as pool:
-            for jid,tokens,req in items[:workers]:
-                # Drain completed responses before making another paid intent.
+            for offset in range(0,planned,group_size):
                 collect([f for f in inflight if f.done()])
                 if unknown or failures:
                     break
-                if sent==0 or time.monotonic()-last_report>=10:
-                    report("予約・保存中")
+                group=items[offset:min(planned,offset+group_size)]
+                # Preserve budget/duplicate checks in ManagedAPI.prepare. A staged
+                # manifest exposes earlier jobs to these checks before commit.
                 try:
-                    delay = max(self.cp.storage.limiter.wait_seconds(60),
-                                self.api.standard_limiter.wait_seconds(tokens))
-                    if delay:
-                        actions["standard_wait_seconds"] = delay
+                    t=time.monotonic()
+                    with _JournalGroup(self.cp):
+                        for jid,tokens,req in group:
+                            if req is not None:
+                                self.api.prepare(jid,self.step,[req],mode="standard")
+                    prepare_seconds+=time.monotonic()-t
+                    ready=[]
+                    t=time.monotonic()
+                    with _JournalGroup(self.cp):
+                        for jid,tokens,req in group:
+                            delay=max(self.cp.storage.limiter.wait_seconds(60),
+                                      self.api.standard_limiter.wait_seconds(tokens))
+                            if delay:
+                                actions["standard_wait_seconds"]=delay
+                                break
+                            try:
+                                self.cp.storage.limiter.require_capacity(60)
+                                self.api.standard_limiter.require_capacity(tokens)
+                            except (RateLimitError,StandardLimitError):
+                                actions["standard_wait_seconds"]=max(
+                                    1,self.cp.storage.limiter.wait_seconds(60),
+                                    self.api.standard_limiter.wait_seconds(tokens))
+                                break
+                            job=self.api._job(jid)
+                            if job["status"]!="prepared":
+                                raise RuntimeError("並列投入対象がpreparedではありません: "+jid)
+                            self.api._ensure_capacity()
+                            saved=_rows(self.api._read_artifact(job["input_path"],job["input_sha256"]))
+                            if len(saved)!=1:
+                                raise RuntimeError("Standardジョブの入力行数が不正: "+jid)
+                            row=saved[0]
+                            self.api._check_saved_schema(job,row)
+                            cid=row["custom_id"]
+                            bound=job["bounds"][cid]
+                            reserve_tokens=bound["input"]+bound["output"]
+                            job["standard_reserved_tokens"]=reserve_tokens
+                            job["standard_intent_epoch"]=self.api.standard_limiter.acquire(reserve_tokens)
+                            job["status"]="submitting"
+                            job=self.api._event(job)
+                            ready.append((jid,cid,row["body"]))
+                    persist_seconds+=time.monotonic()-t
+                    # No provider POST until every intent in this small group
+                    # is durably persisted. Earlier groups continue in flight.
+                    for jid,cid,body in ready:
+                        inflight[pool.submit(call_provider,body)]=(jid,cid)
+                        sent+=1
+                    print(f"[API 投入] +{len(ready)}件 / 累計{sent}/{planned} / "
+                          f"準備累計{prepare_seconds:.1f}秒 / 予約保存累計{persist_seconds:.1f}秒",
+                          flush=True)
+                    report("送信中")
+                    if len(ready)<len(group):
                         break
-                    try:
-                        self.cp.storage.limiter.require_capacity(60)
-                        self.api.standard_limiter.require_capacity(tokens)
-                    except (RateLimitError, StandardLimitError):
-                        actions["standard_wait_seconds"] = max(
-                            1, self.cp.storage.limiter.wait_seconds(60),
-                            self.api.standard_limiter.wait_seconds(tokens))
-                        break
-        
-                    if req is not None:
-                        self.api.prepare(jid, self.step, [req], mode="standard")
-                    job = self.api._job(jid)
-                    if job["status"] != "prepared":
-                        raise RuntimeError("並列投入対象の状態がpreparedではありません: " + jid)
-                    self.api._ensure_capacity()
-                    saved = _rows(self.api._read_artifact(
-                        job["input_path"], job["input_sha256"]))
-                    if len(saved) != 1:
-                        raise RuntimeError("Standardジョブの入力行数が不正: " + jid)
-                    row = saved[0]
-                    self.api._check_saved_schema(job, row)
-                    cid = row["custom_id"]
-                    bound = job["bounds"][cid]
-                    reserve_tokens = bound["input"] + bound["output"]
-                    job["standard_reserved_tokens"] = reserve_tokens
-                    job["standard_intent_epoch"] = self.api.standard_limiter.acquire(
-                        reserve_tokens)
-                    job["status"] = "submitting"
-                    # This call is the durable journal boundary. It must complete
-                    # before ANY network POST for this job can begin.
-                    job = self.api._event(job)
-                    inflight[pool.submit(call_provider, row["body"])]=(jid,cid)
-                    sent+=1
                 except Exception as exc:
                     preparation_error=exc
                     break
-                if sent==1 or time.monotonic()-last_report>=10:
-                    report("送信中")
-            # No new submissions after a preparation failure; preserve known replies.
             while inflight:
                 done,_=wait(tuple(inflight),timeout=10,return_when=FIRST_COMPLETED)
                 collect(done)
