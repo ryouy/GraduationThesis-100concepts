@@ -1,0 +1,91 @@
+{
+  "bounds": {
+    "num-3ae2f01e85cab0a8b3558ea8fc49210af5e39f6d-1": {
+      "input": 2623,
+      "output": 4000
+    }
+  },
+  "endpoint": "/v1/responses",
+  "estimated_usd": 0.0,
+  "event": 1,
+  "input_path": "main_experiment/runs/v0100-clean-20261222-002/checkpoints/api-std-e68e9349718ba0433ca247fc-0001/input.jsonl",
+  "input_sha256": "5c4e98aca6ce13f2e39f260c48e82d116d0196acb45f99c455e5c119e3b5afb2",
+  "input_tokens": 0,
+  "job_id": "std-e68e9349718ba0433ca247fc",
+  "mode": "standard",
+  "model": "gpt-6-luna",
+  "output_tokens": 0,
+  "parent_job": null,
+  "prices": {
+    "input": 0.1,
+    "output": 0.5
+  },
+  "pricing_as_of": "2026-12-03",
+  "reasoning_effort": "medium",
+  "request_ids": [
+    "num-3ae2f01e85cab0a8b3558ea8fc49210af5e39f6d-1"
+  ],
+  "reserved_usd": 0.0022623,
+  "retryable_ids": [],
+  "status": "prepared",
+  "step_id": "02_probe_text_generation",
+  "structured": {
+    "num-3ae2f01e85cab0a8b3558ea8fc49210af5e39f6d-1": {
+      "count": null,
+      "ids": [
+        "1",
+        "2"
+      ],
+      "kind": "duplicate_audit",
+      "name": "duplicate_audit_v1",
+      "schema": {
+        "additionalProperties": false,
+        "properties": {
+          "decisions": {
+            "items": {
+              "additionalProperties": false,
+              "properties": {
+                "id": {
+                  "enum": [
+                    "1",
+                    "2"
+                  ],
+                  "type": "string"
+                },
+                "reason": {
+                  "type": "string"
+                },
+                "verdict": {
+                  "enum": [
+                    "distinct",
+                    "duplicate",
+                    "uncertain"
+                  ],
+                  "type": "string"
+                }
+              },
+              "required": [
+                "id",
+                "reason",
+                "verdict"
+              ],
+              "type": "object"
+            },
+            "maxItems": 2,
+            "minItems": 2,
+            "type": "array"
+          }
+        },
+        "required": [
+          "decisions"
+        ],
+        "type": "object"
+      },
+      "sha256": "5a43cab2bc74139b842bc1710d907a6ea2b535015cdb6947bfa888760def8434",
+      "version": "v1"
+    }
+  },
+  "successful_ids": [],
+  "unknown_ids": [],
+  "updated_at": "2026-12-24T10:10:32.916464+00:00"
+}
