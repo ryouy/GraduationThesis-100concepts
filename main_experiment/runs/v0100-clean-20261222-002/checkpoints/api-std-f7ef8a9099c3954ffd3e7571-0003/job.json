@@ -1,0 +1,116 @@
+{
+  "bounds": {
+    "num-448676c43d912e636d6afb01ca5deab2e0212044-1": {
+      "input": 5309,
+      "output": 4000
+    }
+  },
+  "endpoint": "/v1/responses",
+  "estimated_usd": 0.0004057,
+  "event": 3,
+  "input_path": "main_experiment/runs/v0100-clean-20261222-002/checkpoints/api-std-f7ef8a9099c3954ffd3e7571-0001/input.jsonl",
+  "input_sha256": "3fd23ed84da960237ebdc2e3202230d0ea7443c7983518db316870339b9ca174",
+  "input_tokens": 922,
+  "job_id": "std-f7ef8a9099c3954ffd3e7571",
+  "mode": "standard",
+  "model": "gpt-6-luna",
+  "output_tokens": 627,
+  "parent_job": null,
+  "prices": {
+    "input": 0.1,
+    "output": 0.5
+  },
+  "pricing_as_of": "2026-12-03",
+  "provider_terminal_status": "submitting",
+  "reasoning_effort": "medium",
+  "request_ids": [
+    "num-448676c43d912e636d6afb01ca5deab2e0212044-1"
+  ],
+  "reserved_usd": 0.0,
+  "retryable_ids": [],
+  "standard_intent_epoch": 1798104409.2283711,
+  "standard_reserved_tokens": 9309,
+  "status": "collected",
+  "step_id": "02_probe_text_generation",
+  "structured": {
+    "num-448676c43d912e636d6afb01ca5deab2e0212044-1": {
+      "count": null,
+      "ids": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7",
+        "8",
+        "9",
+        "10",
+        "11",
+        "12"
+      ],
+      "kind": "duplicate_audit",
+      "name": "duplicate_audit_v1",
+      "schema": {
+        "additionalProperties": false,
+        "properties": {
+          "decisions": {
+            "items": {
+              "additionalProperties": false,
+              "properties": {
+                "id": {
+                  "enum": [
+                    "1",
+                    "2",
+                    "3",
+                    "4",
+                    "5",
+                    "6",
+                    "7",
+                    "8",
+                    "9",
+                    "10",
+                    "11",
+                    "12"
+                  ],
+                  "type": "string"
+                },
+                "reason": {
+                  "type": "string"
+                },
+                "verdict": {
+                  "enum": [
+                    "distinct",
+                    "duplicate",
+                    "uncertain"
+                  ],
+                  "type": "string"
+                }
+              },
+              "required": [
+                "id",
+                "reason",
+                "verdict"
+              ],
+              "type": "object"
+            },
+            "maxItems": 12,
+            "minItems": 12,
+            "type": "array"
+          }
+        },
+        "required": [
+          "decisions"
+        ],
+        "type": "object"
+      },
+      "sha256": "b67bca2e2b51f5781db1031bd8004a15df624ae14ce704393e463b53bc6517ed",
+      "version": "v1"
+    }
+  },
+  "successful_ids": [
+    "num-448676c43d912e636d6afb01ca5deab2e0212044-1"
+  ],
+  "unknown_ids": [],
+  "updated_at": "2026-12-24T09:27:12.331456+00:00"
+}
