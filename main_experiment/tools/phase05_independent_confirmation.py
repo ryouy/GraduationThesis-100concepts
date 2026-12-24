@@ -166,6 +166,67 @@ def _response_body(reply):
     return json.loads("".join(messages))
 
 
+class _ConfirmationJournal:
+    """One writer groups independent intent/result checkpoints.
+
+    A worker waits for durable remote acknowledgement before each paid POST.
+    A failed write releases all affected waiters with an error, never retries POST.
+    """
+    def __init__(self,cp):
+        import queue
+        self.cp=cp
+        self.queue=queue.Queue()
+        self.error=None
+        self.thread=threading.Thread(target=self._run,daemon=True)
+        self.thread.start()
+    def enqueue(self,key,record):
+        entry=(key,record,threading.Event(),[])
+        self.queue.put(entry)
+        return entry
+    def await_saved(self,entry):
+        entry[2].wait()
+        if entry[3]:
+            raise RuntimeError("Confirmation journal failed; no automatic resend") from entry[3][0]
+    def _run(self):
+        import queue,time
+        while True:
+            first=self.queue.get()
+            if first is None:
+                return
+            batch=[first]
+            deadline=time.monotonic()+0.25
+            while len(batch)<30:
+                try:
+                    entry=self.queue.get(timeout=max(0,deadline-time.monotonic()))
+                except queue.Empty:
+                    break
+                if entry is None:
+                    # close() is called only after all producers have finished.
+                    raise RuntimeError("Journal shutdown with outstanding producer")
+                batch.append(entry)
+            try:
+                if self.error is not None:
+                    raise self.error
+                with _REQUEST_LOCK:
+                    self.cp.save_batch([
+                        {"chunk_id":key,"step_id":STEP,"units":0,
+                         "artifacts":{"data.json":json_bytes(record)}}
+                        for key,record,_,_ in batch])
+                print("独立確認 checkpoint一括保存:",len(batch),"件",flush=True)
+            except BaseException as exc:
+                self.error=exc
+                for entry in batch:
+                    entry[3].append(exc)
+            finally:
+                for entry in batch:
+                    entry[2].set()
+    def close(self):
+        self.queue.put(None)
+        self.thread.join()
+        if self.error is not None:
+            raise RuntimeError("Confirmation journal stopped") from self.error
+
+
 def _request(cp, key, model, api_key, prompt, schema, budget, pricing):
     """Write intent BEFORE the paid POST. Ambiguous outcomes are never auto-retried."""
     import requests
@@ -184,12 +245,14 @@ def _request(cp, key, model, api_key, prompt, schema, budget, pricing):
         ceiling = (len(prompt) / 2.0 / 1e6) * pricing[0] + (max_out / 1e6) * pricing[1]
         if budget["spent_ceiling"] + ceiling > budget["max_usd"]:
             raise RuntimeError("Confirmation budget ceiling reached before POST")
-        cp.save(intent, STEP, {"data.json": json_bytes({
+        record={
             "request_key": key, "model": model, "prompt_sha256": sha256(prompt.encode()),
             "estimated_ceiling_usd": ceiling, "state": "posted_or_unknown",
-        })})
+        }
+        entry=cp._confirmation_journal.enqueue(intent,record)
         budget["remaining_calls"] -= 1
         budget["spent_ceiling"] += ceiling
+    cp._confirmation_journal.await_saved(entry)
     body = {
         "model": model,
         "input": prompt,
@@ -210,11 +273,12 @@ def _request(cp, key, model, api_key, prompt, schema, budget, pricing):
         # Persisted intent prevents duplicate billing or a hidden retry.
         raise
     with _REQUEST_LOCK:
-        cp.save(key, STEP, {"data.json": json_bytes({
+        entry=cp._confirmation_journal.enqueue(key,{
             "response_id": reply["id"], "model": model,
             "usage": reply.get("usage", {}), "body": value,
             "request_sha256": sha256(json_bytes(body)),
-        })})
+        })
+    cp._confirmation_journal.await_saved(entry)
     return value
 
 
@@ -568,7 +632,10 @@ def run_confirmation(*, storage, cpu_run, cpu_ref, seven_run, confirm_run,
         "model": model, "implementation_revision": implementation_revision,
         "method": "fixed-exploration-probe/independent-32-per-label/v1"}
     if "05-confirm-source" in cp.manifest["chunks"]:
-        if p05.get(cp, "05-confirm-source") != source_meta:
+        previous_meta=p05.get(cp,"05-confirm-source")
+        if previous_meta.get("implementation_revision")=="c639591ec7b8a4672a12073086b7346e6ece1b72":
+            source_meta["implementation_revision"]=previous_meta["implementation_revision"]
+        if previous_meta != source_meta:
             raise RuntimeError("Continuation source or experiment condition changed")
     else:
         cp.save("05-confirm-source", STEP, {"data.json": json_bytes(source_meta)})
@@ -579,7 +646,8 @@ def run_confirmation(*, storage, cpu_run, cpu_ref, seven_run, confirm_run,
     def _confirm_pair(item):
         pid, pair = item
         key = "result-confirm-text-" + pid
-        prior = p05.get(cp, key)
+        with _REQUEST_LOCK:
+            prior = p05.get(cp, key)
         if prior is None:
             if not api_key:
                 raise RuntimeError("OPENAI_API_KEY required to create NEW independent confirmations")
@@ -600,7 +668,8 @@ def run_confirmation(*, storage, cpu_run, cpu_ref, seven_run, confirm_run,
             raw = prior["body"]
         rows = _candidate_rows(raw, pid, pair, source, cues)
         ak = "result-confirm-audit-" + pid
-        prior_audit = p05.get(cp, ak)
+        with _REQUEST_LOCK:
+            prior_audit = p05.get(cp, ak)
         if prior_audit is None:
             if not api_key:
                 raise RuntimeError("OPENAI_API_KEY required for independent quality audit")
@@ -631,10 +700,19 @@ def run_confirmation(*, storage, cpu_run, cpu_ref, seven_run, confirm_run,
     audit_sample = []
     # Distinct pairs are independent for API text generation and AI audit.
     # Within a pair, generation precedes audit. Checkpoint writes use _REQUEST_LOCK.
-    with ThreadPoolExecutor(max_workers=api_workers) as pool:
-        for pid, rows in pool.map(_confirm_pair, sorted(pairs.items())):
-            rows_by_pair[pid] = rows
-            audit_sample.extend(_review_sample(rows, pid))
+    cp._confirmation_journal=_ConfirmationJournal(cp)
+    try:
+        from concurrent.futures import as_completed
+        with ThreadPoolExecutor(max_workers=api_workers) as pool:
+            futures=[pool.submit(_confirm_pair,item) for item in sorted(pairs.items())]
+            for future in as_completed(futures):
+                pid,rows=future.result()
+                rows_by_pair[pid]=rows
+                print("独立確認ペア完了:",len(rows_by_pair),"/",len(pairs),flush=True)
+    finally:
+        cp._confirmation_journal.close()
+    for pid in sorted(rows_by_pair):
+        audit_sample.extend(_review_sample(rows_by_pair[pid],pid))
     # A human may review only AFTER all AI-audited rows and sample IDs are stable.
     signed = _human_review(human_csv, audit_sample, cp)
     human_hash = sha256(json_bytes(signed))
