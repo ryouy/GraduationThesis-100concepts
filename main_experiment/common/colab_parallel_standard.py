@@ -14,7 +14,7 @@ from .validation import sha256
 DEFAULT_WORKERS = 300
 MIN_WORKERS = 10
 MAX_WORKERS = 300
-POLICY = "colab-standard-parallel-network-v4"
+POLICY = "colab-standard-parallel-network-v5"
 
 
 class _JournalGroup:
@@ -27,6 +27,7 @@ class _JournalGroup:
     def __init__(self, cp):
         self.cp=cp
         self.events=[]
+        self.staged_artifacts={}
         self.active=bool(getattr(cp.storage,"buffered",False))
     def __enter__(self):
         if not self.active:
@@ -45,10 +46,19 @@ class _JournalGroup:
             if self.cp.manifest.get("api_budget_usd",budget_usd)!=budget_usd:
                 raise RuntimeError("API予算が不一致")
             self.events.append((deepcopy(job),dict(artifacts),budget_usd))
+            for name,raw in artifacts.items():
+                self.staged_artifacts[self.cp.root+f"/checkpoints/api-{jid}-{job['event']:04d}/"+name]=raw
             self.cp.manifest["api_jobs"][jid]=deepcopy(job)
             return self.cp.head
         self.cp.record_api_job=stage
         return self
+    def read_artifact(self,api,path,digest):
+        if path in self.staged_artifacts:
+            raw=self.staged_artifacts[path]
+            if sha256(raw)!=digest:
+                raise RuntimeError("Staged API artifact SHA mismatch")
+            return raw
+        return api._read_artifact(path,digest)
     def __exit__(self,kind,value,tb):
         if not self.active:
             return False
@@ -179,7 +189,7 @@ def install(phase_module, *, workers=DEFAULT_WORKERS):
                 for future in subset:
                     inflight.pop(future)
         report("開始")
-        group_size=20 if getattr(self.cp.storage,"buffered",False) else 1
+        group_size=50 if getattr(self.cp.storage,"buffered",False) else 1
         actions["journal_group_size"]=group_size
         prepare_seconds=0.0
         persist_seconds=0.0
@@ -193,14 +203,8 @@ def install(phase_module, *, workers=DEFAULT_WORKERS):
                 # manifest exposes earlier jobs to these checks before commit.
                 try:
                     t=time.monotonic()
-                    with _JournalGroup(self.cp):
-                        for jid,tokens,req in group:
-                            if req is not None:
-                                self.api.prepare(jid,self.step,[req],mode="standard")
-                    prepare_seconds+=time.monotonic()-t
                     ready=[]
-                    t=time.monotonic()
-                    with _JournalGroup(self.cp):
+                    with _JournalGroup(self.cp) as journal:
                         for jid,tokens,req in group:
                             delay=max(self.cp.storage.limiter.wait_seconds(60),
                                       self.api.standard_limiter.wait_seconds(tokens))
@@ -215,11 +219,15 @@ def install(phase_module, *, workers=DEFAULT_WORKERS):
                                     1,self.cp.storage.limiter.wait_seconds(60),
                                     self.api.standard_limiter.wait_seconds(tokens))
                                 break
+                            prep_started=time.monotonic()
+                            if req is not None:
+                                self.api.prepare(jid,self.step,[req],mode="standard")
+                            prepare_seconds+=time.monotonic()-prep_started
                             job=self.api._job(jid)
                             if job["status"]!="prepared":
                                 raise RuntimeError("並列投入対象がpreparedではありません: "+jid)
                             self.api._ensure_capacity()
-                            saved=_rows(self.api._read_artifact(job["input_path"],job["input_sha256"]))
+                            saved=_rows(journal.read_artifact(self.api,job["input_path"],job["input_sha256"]))
                             if len(saved)!=1:
                                 raise RuntimeError("Standardジョブの入力行数が不正: "+jid)
                             row=saved[0]
@@ -233,13 +241,20 @@ def install(phase_module, *, workers=DEFAULT_WORKERS):
                             job=self.api._event(job)
                             ready.append((jid,cid,row["body"]))
                     persist_seconds+=time.monotonic()-t
+                    if ready and getattr(self.cp.storage,"buffered",False):
+                        # Durable across loss of the Colab runtime, not only a process crash.
+                        sync_started=time.monotonic()
+                        self.cp.storage.sync(force=True)
+                        if self.cp.storage.pending_count():
+                            raise RuntimeError("API予約のGitHub同期未完了。送信禁止")
+                        actions["journal_sync_seconds"]=actions.get("journal_sync_seconds",0)+time.monotonic()-sync_started
                     # No provider POST until every intent in this small group
                     # is durably persisted. Earlier groups continue in flight.
                     for jid,cid,body in ready:
                         inflight[pool.submit(call_provider,body)]=(jid,cid)
                         sent+=1
                     print(f"[API 投入] +{len(ready)}件 / 累計{sent}/{planned} / "
-                          f"準備累計{prepare_seconds:.1f}秒 / 予約保存累計{persist_seconds:.1f}秒",
+                          f"準備累計{prepare_seconds:.1f}秒 / 準備込み保存累計{persist_seconds:.1f}秒 / GitHub同期{actions.get('journal_sync_seconds',0):.1f}秒",
                           flush=True)
                     report("送信中")
                     if len(ready)<len(group):
@@ -252,6 +267,10 @@ def install(phase_module, *, workers=DEFAULT_WORKERS):
                 collect(done)
                 if not inflight or time.monotonic()-last_report>=10:
                     report("応答回収・保存中")
+        if sent and getattr(self.cp.storage,"buffered",False):
+            self.cp.storage.sync(force=True)
+            if self.cp.storage.pending_count():
+                raise RuntimeError("API結果のGitHub同期未完了")
         report("終了")
         if preparation_error is not None:
             raise preparation_error
