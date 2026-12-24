@@ -118,7 +118,7 @@ class ArtifactReader:
         if len(raw) != a["bytes"] or digest(raw) != a["sha256"]:
             raise ValueError("source artifact SHA: " + key)
         if a.get("git_blob_sha") and hashlib.sha1(
-                b"blob " + str(len(raw)).encode() + b"\\0" + raw).hexdigest() != a["git_blob_sha"]:
+                b"blob " + str(len(raw)).encode() + b"\0" + raw).hexdigest() != a["git_blob_sha"]:
             raise ValueError("source Git blob SHA: " + key)
         return raw
 
@@ -166,9 +166,9 @@ class ArtifactReader:
                 self.git("fetch", "--no-tags", "--depth=1", "--filter=blob:none", "origin", self.ref)
             tree = self.git("ls-tree", "-r", "-z", self.ref)
             paths = {}
-            for entry in tree.split(b"\\0"):
+            for entry in tree.split(b"\0"):
                 if entry:
-                    meta, path = entry.split(b"\\t", 1)
+                    meta, path = entry.split(b"\t", 1)
                     paths[path.decode()] = meta.split()[2].decode()
             for oid, items in missing.items():
                 for key, a in items:
@@ -178,7 +178,7 @@ class ArtifactReader:
             print("native Git一括取得: 未キャッシュblob", len(oids), flush=True)
             for start in range(0, len(oids), 256):
                 part = oids[start:start+256]
-                request = ("\\n".join(part) + "\\n").encode()
+                request = ("\n".join(part) + "\n").encode()
                 checks = self.git("cat-file", "--batch-check", input=request).splitlines()
                 wanted = [oid for oid,line in zip(part,checks) if line.endswith(b" missing")]
                 if len(checks) != len(part):
@@ -189,7 +189,7 @@ class ArtifactReader:
                             self.git("-c", "fetch.negotiationAlgorithm=noop", "fetch",
                                      "--no-tags", "--no-write-fetch-head", "--recurse-submodules=no",
                                      "--filter=blob:none", "origin", "--stdin",
-                                     input=("\\n".join(wanted)+"\\n").encode())
+                                     input=("\n".join(wanted)+"\n").encode())
                             break
                         except (subprocess.CalledProcessError, subprocess.TimeoutExpired):
                             if attempt == 2:
@@ -202,7 +202,7 @@ class ArtifactReader:
                     if len(header) != 3 or header[0].decode() != oid or header[1] != b"blob":
                         raise RuntimeError("native Git missing blob: " + oid)
                     raw = stream.read(int(header[2]))
-                    if stream.read(1) != b"\\n":
+                    if stream.read(1) != b"\n":
                         raise RuntimeError("native Git invalid blob framing")
                     for key,a in missing[oid]:
                         self.store(raw,a,key)
