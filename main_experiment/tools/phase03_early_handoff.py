@@ -95,53 +95,160 @@ def read_manifest(storage, run, ref):
 
 
 class ArtifactReader:
-    """Parallel, immutable public raw reads; no per-artifact REST fallback.
-
-    SHA-256 is checked against the pinned manifest for every file.
-    Cache keys are content hashes, allowing safe reuse across interruptions.
-    A failed raw fetch stops the migration; it never means missing data.
-    """
-    def __init__(self, manifest, ref, cache_dir):
+    """SHA-verified cache, targeted native Git blob fetch, bounded REST fallback."""
+    def __init__(self, manifest, ref, cache_dir, storage):
         self.chunks = manifest["chunks"]
         self.ref = ref
         self.cache = Path(cache_dir)
         self.cache.mkdir(parents=True, exist_ok=True)
+        self.storage = storage
         self.thread = threading.local()
+        self.rest_lock = threading.Lock()
+        self.rest_fallbacks = 0
+        self.git_dir = self.cache / "objects.git"
+
+    def artifact(self, key):
+        refs = [a for a in self.chunks[key]["artifacts"]
+                if a.get("kind") == "git" and a["path"].endswith("/data.json")]
+        if len(refs) != 1:
+            raise ValueError("data.json not unique: " + key)
+        return refs[0]
+
+    def verify(self, raw, a, key):
+        if len(raw) != a["bytes"] or digest(raw) != a["sha256"]:
+            raise ValueError("source artifact SHA: " + key)
+        if a.get("git_blob_sha") and hashlib.sha1(
+                b"blob " + str(len(raw)).encode() + b"\\0" + raw).hexdigest() != a["git_blob_sha"]:
+            raise ValueError("source Git blob SHA: " + key)
+        return raw
+
+    def store(self, raw, a, key):
+        self.verify(raw, a, key)
+        target = self.cache / a["sha256"]
+        tmp = target.with_name(target.name + f".{threading.get_ident()}.tmp")
+        tmp.write_bytes(raw)
+        tmp.replace(target)
+
+    def git(self, *args, input=None):
+        import os, subprocess
+        env = os.environ.copy()
+        env.update(GIT_TERMINAL_PROMPT="0", GIT_NO_LAZY_FETCH="1")
+        return subprocess.run(
+            ["git", "--git-dir", str(self.git_dir), "-c", "protocol.version=2", *args],
+            input=input, stdout=subprocess.PIPE, stderr=subprocess.PIPE,
+            env=env, timeout=300, check=True).stdout
+
+    def prefetch(self, keys):
+        """Download only the missing checkpoint blobs, in bounded Git batches."""
+        import subprocess
+        missing = {}
+        for key in keys:
+            a = self.artifact(key)
+            target = self.cache / a["sha256"]
+            if target.is_file():
+                self.verify(target.read_bytes(), a, key)
+                continue
+            oid = a.get("git_blob_sha")
+            if oid and SHA_PATTERN.fullmatch(oid):
+                missing.setdefault(oid, []).append((key, a))
+        if not missing:
+            print("暫定入力: 既存キャッシュを再利用", flush=True)
+            return
+        try:
+            if not (self.git_dir / "HEAD").is_file():
+                self.git_dir.mkdir(parents=True, exist_ok=True)
+                self.git("init", "--bare")
+                self.git("remote", "add", "origin", "https://github.com/" + REPOSITORY + ".git")
+            # Keep the fixed source commit accessible. Do not change repository data.
+            try:
+                self.git("cat-file", "-e", self.ref + "^{commit}")
+            except subprocess.CalledProcessError:
+                self.git("fetch", "--no-tags", "--depth=1", "--filter=blob:none", "origin", self.ref)
+            tree = self.git("ls-tree", "-r", "-z", self.ref)
+            paths = {}
+            for entry in tree.split(b"\\0"):
+                if entry:
+                    meta, path = entry.split(b"\\t", 1)
+                    paths[path.decode()] = meta.split()[2].decode()
+            for oid, items in missing.items():
+                for key, a in items:
+                    if paths.get(a["path"]) != oid:
+                        raise ValueError("fixed source tree mismatch: " + key)
+            oids = sorted(missing)
+            print("native Git一括取得: 未キャッシュblob", len(oids), flush=True)
+            for start in range(0, len(oids), 256):
+                part = oids[start:start+256]
+                request = ("\\n".join(part) + "\\n").encode()
+                checks = self.git("cat-file", "--batch-check", input=request).splitlines()
+                wanted = [oid for oid,line in zip(part,checks) if line.endswith(b" missing")]
+                if len(checks) != len(part):
+                    raise RuntimeError("native Git object check incomplete")
+                if wanted:
+                    for attempt in range(3):
+                        try:
+                            self.git("-c", "fetch.negotiationAlgorithm=noop", "fetch",
+                                     "--no-tags", "--no-write-fetch-head", "--recurse-submodules=no",
+                                     "--filter=blob:none", "origin", "--stdin",
+                                     input=("\\n".join(wanted)+"\\n").encode())
+                            break
+                        except (subprocess.CalledProcessError, subprocess.TimeoutExpired):
+                            if attempt == 2:
+                                raise
+                            time.sleep(2 ** attempt)
+                import io
+                stream = io.BytesIO(self.git("cat-file", "--batch", input=request))
+                for oid in part:
+                    header = stream.readline().split()
+                    if len(header) != 3 or header[0].decode() != oid or header[1] != b"blob":
+                        raise RuntimeError("native Git missing blob: " + oid)
+                    raw = stream.read(int(header[2]))
+                    if stream.read(1) != b"\\n":
+                        raise RuntimeError("native Git invalid blob framing")
+                    for key,a in missing[oid]:
+                        self.store(raw,a,key)
+                if start == 0 or (start//256+1)%5 == 0 or start+256 >= len(oids):
+                    print("native Git取得・SHA照合:", min(start+256,len(oids)), "/",len(oids), flush=True)
+        except (subprocess.CalledProcessError, subprocess.TimeoutExpired, OSError) as exc:
+            # Keep verified cache entries, use the alternate read path only for the remainder.
+            print("native Git取得経路が利用できないため代替取得:", type(exc).__name__, flush=True)
 
     def read(self, key):
-        record = self.chunks[key]
-        a = [a for a in record["artifacts"]
-             if a.get("kind") == "git" and a["path"].endswith("/data.json")]
-        if len(a) != 1:
-            raise ValueError("data.json not unique: " + key)
-        a = a[0]
+        a = self.artifact(key)
         target = self.cache / a["sha256"]
-        raw = target.read_bytes() if target.is_file() else None
-        if raw is not None and (len(raw) != a["bytes"] or digest(raw) != a["sha256"]):
-            raise ValueError("local cache SHA: " + key)
-        if raw is None:
-            if not hasattr(self.thread, "session"):
-                self.thread.session = requests.Session()
-            url = f"https://raw.githubusercontent.com/{REPOSITORY}/{self.ref}/" + quote(a["path"], safe="/")
-            for attempt in range(4):
-                try:
-                    response = self.thread.session.get(url, timeout=(15, 90),
-                                                       allow_redirects=False)
-                    response.raise_for_status()
-                    if response.status_code != 200:
-                        raise RuntimeError("unexpected raw status")
-                    raw = response.content
-                    if len(raw) != a["bytes"] or digest(raw) != a["sha256"]:
-                        raise ValueError("source artifact SHA: " + key)
+        if target.is_file():
+            return json.loads(self.verify(target.read_bytes(), a, key))
+        if not hasattr(self.thread, "session"):
+            self.thread.session = requests.Session()
+        url = f"https://raw.githubusercontent.com/{REPOSITORY}/{self.ref}/" + quote(a["path"], safe="/")
+        last = "unknown"
+        for attempt in range(3):
+            try:
+                response = self.thread.session.get(url, timeout=(15, 90), allow_redirects=False)
+                last = f"HTTP {response.status_code}"
+                if response.status_code == 200:
+                    raw = self.verify(response.content,a,key)
+                    self.store(raw,a,key)
+                    return json.loads(raw)
+                if response.status_code in (403,404,429):
                     break
-                except requests.RequestException:
-                    if attempt == 3:
-                        raise RuntimeError("immutable raw read failed: " + key) from None
-                    time.sleep(2 ** attempt)
-            tmp = target.with_name(target.name + f".{threading.get_ident()}.tmp")
-            tmp.write_bytes(raw)
-            tmp.replace(target)
-        return json.loads(raw)
+            except requests.RequestException as exc:
+                last = type(exc).__name__
+            time.sleep(2 ** attempt)
+        # Serialized authenticated REST fallback, using the original limiter.
+        # Never skip a file just because its transport failed.
+        with self.rest_lock:
+            if target.is_file():
+                return json.loads(self.verify(target.read_bytes(),a,key))
+            if self.rest_fallbacks >= 40:
+                raise RuntimeError("native Git/raw取得障害が継続。REST枠保護で停止: "+key+" / "+last)
+            self.rest_fallbacks += 1
+            print("raw代替取得:",key,last,"REST fallback",self.rest_fallbacks,flush=True)
+            raw = self.storage._request(
+                "GET", "/contents/"+quote(a["path"],safe="/"),
+                params={"ref":self.ref},
+                headers={"Accept":"application/vnd.github.raw+json"}).content
+            self.store(raw,a,key)
+            return json.loads(raw)
 
 
 def _candidate_order(row, accepted, quality, human):
@@ -386,13 +493,14 @@ def create_handoff(storage, original_run, source_ref, implementation_commit, con
         return run, cp.head
     pair_keys = relevant_keys(manifest)
     history = manifest["steps"]["02_probe_text_generation"]["counts"]["pair_counts"]
-    reader = ArtifactReader(manifest, source_ref, Path(cache_dir)/source_sha)
+    reader = ArtifactReader(manifest, source_ref, Path(cache_dir)/source_sha, storage)
+    reader.prefetch(sorted({k for keys in pair_keys.values() for k in keys}))
     groups = []
     reports = []
     print("02固定snapshot:", source_ref, "対象ペア:", len(history), flush=True)
     # Parallelism is per artifact, bounded; original API quota is not used.
     # Each pair is processed separately to keep memory bounded.
-    with ThreadPoolExecutor(max_workers=max(1, min(32, int(workers)))) as pool:
+    with ThreadPoolExecutor(max_workers=max(1, min(8, int(workers)))) as pool:
         for index, key in enumerate(sorted(history), 1):
             if not key.startswith("explore:"):
                 continue
