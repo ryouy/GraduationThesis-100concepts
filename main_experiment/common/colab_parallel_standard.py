@@ -14,7 +14,7 @@ from .validation import sha256
 DEFAULT_WORKERS = 10
 MIN_WORKERS = 10
 MAX_WORKERS = 300
-POLICY = "colab-standard-parallel-network-v2"
+POLICY = "colab-standard-parallel-network-v3"
 
 
 def install(phase_module, *, workers=DEFAULT_WORKERS):
@@ -50,91 +50,116 @@ def install(phase_module, *, workers=DEFAULT_WORKERS):
         items += [("std-" + sha256(r["custom_id"].encode())[:24],
                    r["input_upper"] + r["max_output_tokens"], r) for r in reqs]
 
-        intents = []
-        # SERIAL: account for cost; reserve rolling RPM/RPD/TPM; persist each
-        # submitting intent before any concurrent provider POST starts.
-        for jid, tokens, req in items[:workers]:
-            delay = max(self.cp.storage.limiter.wait_seconds(60),
-                        self.api.standard_limiter.wait_seconds(tokens))
-            if delay:
-                actions["standard_wait_seconds"] = delay
-                break
-            try:
-                self.cp.storage.limiter.require_capacity(60)
-                self.api.standard_limiter.require_capacity(tokens)
-            except (RateLimitError, StandardLimitError):
-                actions["standard_wait_seconds"] = max(
-                    1, self.cp.storage.limiter.wait_seconds(60),
-                    self.api.standard_limiter.wait_seconds(tokens))
-                break
-
-            if req is not None:
-                self.api.prepare(jid, self.step, [req], mode="standard")
-            job = self.api._job(jid)
-            if job["status"] != "prepared":
-                raise RuntimeError("並列投入対象の状態がpreparedではありません: " + jid)
-            self.api._ensure_capacity()
-            saved = _rows(self.api._read_artifact(
-                job["input_path"], job["input_sha256"]))
-            if len(saved) != 1:
-                raise RuntimeError("Standardジョブの入力行数が不正: " + jid)
-            row = saved[0]
-            self.api._check_saved_schema(job, row)
-            cid = row["custom_id"]
-            bound = job["bounds"][cid]
-            reserve_tokens = bound["input"] + bound["output"]
-            job["standard_reserved_tokens"] = reserve_tokens
-            job["standard_intent_epoch"] = self.api.standard_limiter.acquire(
-                reserve_tokens)
-            job["status"] = "submitting"
-            # This call is the durable journal boundary. It must complete
-            # before ANY network POST for this job can begin.
-            job = self.api._event(job)
-            intents.append((jid, cid, row["body"]))
-            print("通常API送信予約:", jid, flush=True)
-
-        if not intents:
-            return {**self.scheduler.tick(submit=False), **actions}
-
+        import time
+        from concurrent.futures import wait, FIRST_COMPLETED
+        started=time.monotonic()
+        inflight={}
+        sent=0
+        unknown=[]
+        failures=[]
+        preparation_error=None
+        planned=min(len(items),workers)
+        last_report=started
+        def report(stage):
+            nonlocal last_report
+            now=time.monotonic()
+            print(f"[API {stage}] 今回対象={planned} / 投入={sent} / "
+                  f"応答待ち={len(inflight)} / 保存成功={len(actions['standard_completed'])} / "
+                  f"失敗={len(failures)} / 結果不明={len(unknown)} / "
+                  f"経過={now-started:.1f}秒 / 待機制限={actions['standard_wait_seconds']}秒",
+                  flush=True)
+            last_report=now
         def call_provider(body):
             return _dump(self.api.client.responses.create(**body))
-
-        # CONCURRENT: only provider POSTs run in worker threads.
-        # SERIAL: persist each completed response immediately on the caller
-        # thread, rather than waiting for the slowest request in a large wave.
-        # This narrows the crash window: completed calls are not left as
-        # ambiguous "submitting" intents if Colab disconnects mid-wave.
-        unknown = []
-        failures = []
-        with ThreadPoolExecutor(max_workers=workers) as pool:
-            futures = {pool.submit(call_provider, body): (jid, cid)
-                       for jid, cid, body in intents}
-            for future in as_completed(futures):
-                jid, cid = futures[future]
+        def collect(done):
+            for future in done:
+                jid,cid=inflight.pop(future)
                 try:
-                    data = future.result()
-                    outcome = "ok"
+                    data=future.result()
+                    outcome="ok"
                 except Exception as exc:
-                    outcome = ("rate_limit" if getattr(exc, "status_code", None) == 429
-                               else "unknown")
-                    data = str(type(exc).__name__)
-                if outcome == "unknown":
+                    outcome=("rate_limit" if getattr(exc,"status_code",None)==429 else "unknown")
+                    data=str(type(exc).__name__)
+                if outcome=="unknown":
                     unknown.append(jid)
                     continue
-                job = self.api._job(jid)
-                if outcome == "rate_limit":
-                    raw = _jsonl([{"custom_id": cid, "response": None,
-                                  "error": {"code": "rate_limit_rejected"}}])
-                    job = self.api._finish(job, b"", raw)
+                job=self.api._job(jid)
+                if outcome=="rate_limit":
+                    raw=_jsonl([{"custom_id":cid,"response":None,
+                                 "error":{"code":"rate_limit_rejected"}}])
+                    job=self.api._finish(job,b"",raw)
                 else:
-                    raw = _jsonl([{"custom_id": cid,
-                                  "response": {"status_code": 200, "body": data},
-                                  "error": None}])
-                    job = self.api._finish(job, raw, b"")
-                if job["status"] != COLLECTED or not job.get("successful_ids"):
+                    raw=_jsonl([{"custom_id":cid,
+                                 "response":{"status_code":200,"body":data},"error":None}])
+                    job=self.api._finish(job,raw,b"")
+                if job["status"]!=COLLECTED or not job.get("successful_ids"):
                     failures.append(jid)
                 else:
                     actions["standard_completed"].append(jid)
+        report("開始")
+        with ThreadPoolExecutor(max_workers=workers) as pool:
+            for jid,tokens,req in items[:workers]:
+                # Drain completed responses before making another paid intent.
+                collect([f for f in inflight if f.done()])
+                if unknown or failures:
+                    break
+                if sent==0 or time.monotonic()-last_report>=10:
+                    report("予約・保存中")
+                try:
+                    delay = max(self.cp.storage.limiter.wait_seconds(60),
+                                self.api.standard_limiter.wait_seconds(tokens))
+                    if delay:
+                        actions["standard_wait_seconds"] = delay
+                        break
+                    try:
+                        self.cp.storage.limiter.require_capacity(60)
+                        self.api.standard_limiter.require_capacity(tokens)
+                    except (RateLimitError, StandardLimitError):
+                        actions["standard_wait_seconds"] = max(
+                            1, self.cp.storage.limiter.wait_seconds(60),
+                            self.api.standard_limiter.wait_seconds(tokens))
+                        break
+        
+                    if req is not None:
+                        self.api.prepare(jid, self.step, [req], mode="standard")
+                    job = self.api._job(jid)
+                    if job["status"] != "prepared":
+                        raise RuntimeError("並列投入対象の状態がpreparedではありません: " + jid)
+                    self.api._ensure_capacity()
+                    saved = _rows(self.api._read_artifact(
+                        job["input_path"], job["input_sha256"]))
+                    if len(saved) != 1:
+                        raise RuntimeError("Standardジョブの入力行数が不正: " + jid)
+                    row = saved[0]
+                    self.api._check_saved_schema(job, row)
+                    cid = row["custom_id"]
+                    bound = job["bounds"][cid]
+                    reserve_tokens = bound["input"] + bound["output"]
+                    job["standard_reserved_tokens"] = reserve_tokens
+                    job["standard_intent_epoch"] = self.api.standard_limiter.acquire(
+                        reserve_tokens)
+                    job["status"] = "submitting"
+                    # This call is the durable journal boundary. It must complete
+                    # before ANY network POST for this job can begin.
+                    job = self.api._event(job)
+                    inflight[pool.submit(call_provider, row["body"])]=(jid,cid)
+                    sent+=1
+                except Exception as exc:
+                    preparation_error=exc
+                    break
+                if sent==1 or time.monotonic()-last_report>=10:
+                    report("送信中")
+            # No new submissions after a preparation failure; preserve known replies.
+            while inflight:
+                done,_=wait(tuple(inflight),timeout=10,return_when=FIRST_COMPLETED)
+                collect(done)
+                if not inflight or time.monotonic()-last_report>=10:
+                    report("応答回収・保存中")
+        report("終了")
+        if preparation_error is not None:
+            raise preparation_error
+        if not sent:
+            return {**self.scheduler.tick(submit=False), **actions}
         if unknown:
             raise RuntimeError(
                 "並列Standard APIの応答不明: " + ", ".join(unknown)
