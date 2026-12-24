@@ -529,12 +529,12 @@ def render_human_review_ui(pending):
 
 def run_confirmation(*, storage, cpu_run, cpu_ref, seven_run, confirm_run,
                      model, api_key, max_calls, max_usd, input_price, output_price,
-                     human_csv, batch_size, publish, implementation_revision, api_workers=20):
+                     human_csv, batch_size, publish, implementation_revision, api_workers=300):
     """Mandatory 05後半. No mode to bypass independent confirmation or BH."""
     if not publish:
         raise RuntimeError("05後半は保存必須です。ALLOW_GITHUB_WRITE=True を指定してください")
-    if type(api_workers) is not int or not 1 <= api_workers <= 50:
-        raise RuntimeError("API workers must be 1..50")
+    if type(api_workers) is not int or not 1 <= api_workers <= 300:
+        raise RuntimeError("API workers must be 1..300")
     if not re.fullmatch(r"v0100-[a-z0-9-]{8,}", confirm_run):
         raise RuntimeError("Invalid independent-confirmation run ID")
     if not 1 <= batch_size <= 32 or not (0 < max_usd <= 100):
