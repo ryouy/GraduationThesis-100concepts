@@ -99,43 +99,42 @@ def install(phase_module, *, workers=DEFAULT_WORKERS):
         def call_provider(body):
             return _dump(self.api.client.responses.create(**body))
 
-        # CONCURRENT: no checkpoint, cost, GitHub or ledger mutations in workers.
-        results = {}
+        # CONCURRENT: only provider POSTs run in worker threads.
+        # SERIAL: persist each completed response immediately on the caller
+        # thread, rather than waiting for the slowest request in a large wave.
+        # This narrows the crash window: completed calls are not left as
+        # ambiguous "submitting" intents if Colab disconnects mid-wave.
+        unknown = []
+        failures = []
         with ThreadPoolExecutor(max_workers=workers) as pool:
             futures = {pool.submit(call_provider, body): (jid, cid)
                        for jid, cid, body in intents}
             for future in as_completed(futures):
                 jid, cid = futures[future]
                 try:
-                    results[jid] = ("ok", cid, future.result())
+                    data = future.result()
+                    outcome = "ok"
                 except Exception as exc:
-                    results[jid] = (
-                        "rate_limit" if getattr(exc, "status_code", None) == 429
-                        else "unknown", cid, str(type(exc).__name__))
-
-        # SERIAL: commit every known result even if another POST failed.
-        # Unknown result remains durably 'submitting' and blocks further sends.
-        unknown = []
-        failures = []
-        for jid, cid, _ in intents:
-            outcome, _, data = results[jid]
-            if outcome == "unknown":
-                unknown.append(jid)
-                continue
-            job = self.api._job(jid)
-            if outcome == "rate_limit":
-                raw = _jsonl([{"custom_id": cid, "response": None,
-                              "error": {"code": "rate_limit_rejected"}}])
-                job = self.api._finish(job, b"", raw)
-            else:
-                raw = _jsonl([{"custom_id": cid,
-                              "response": {"status_code": 200, "body": data},
-                              "error": None}])
-                job = self.api._finish(job, raw, b"")
-            if job["status"] != COLLECTED or not job.get("successful_ids"):
-                failures.append(jid)
-            else:
-                actions["standard_completed"].append(jid)
+                    outcome = ("rate_limit" if getattr(exc, "status_code", None) == 429
+                               else "unknown")
+                    data = str(type(exc).__name__)
+                if outcome == "unknown":
+                    unknown.append(jid)
+                    continue
+                job = self.api._job(jid)
+                if outcome == "rate_limit":
+                    raw = _jsonl([{"custom_id": cid, "response": None,
+                                  "error": {"code": "rate_limit_rejected"}}])
+                    job = self.api._finish(job, b"", raw)
+                else:
+                    raw = _jsonl([{"custom_id": cid,
+                                  "response": {"status_code": 200, "body": data},
+                                  "error": None}])
+                    job = self.api._finish(job, raw, b"")
+                if job["status"] != COLLECTED or not job.get("successful_ids"):
+                    failures.append(jid)
+                else:
+                    actions["standard_completed"].append(jid)
         if unknown:
             raise RuntimeError(
                 "並列Standard APIの応答不明: " + ", ".join(unknown)
