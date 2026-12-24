@@ -94,7 +94,7 @@ def read_manifest(storage, run, ref):
 
 
 class ArtifactReader:
-    """SHA-verified cache, targeted native Git blob fetch, bounded REST fallback."""
+    """SHA-verified cache from a complete pinned shallow Git snapshot."""
     def __init__(self, manifest, ref, cache_dir, storage):
         self.chunks = manifest["chunks"]
         self.ref = ref
@@ -135,11 +135,18 @@ class ArtifactReader:
         return subprocess.run(
             ["git", "--git-dir", str(self.git_dir), "-c", "protocol.version=2", *args],
             input=input, stdout=subprocess.PIPE, stderr=subprocess.PIPE,
-            env=env, timeout=300, check=True).stdout
+            env=env, timeout=900, check=True).stdout
 
     def prefetch(self, keys):
-        """Download only the missing checkpoint blobs, in bounded Git batches."""
+        """Fetch a fixed shallow commit with all blobs in one Git pack.
+
+        GitHub may reject direct wants for unadvertised blob IDs, and a
+        blob:none filter is not appropriate for a full-content fallback.
+        A separate non-promisor repository avoids inherited partial-clone
+        settings. No individual raw HTTP requests are needed on success.
+        """
         import subprocess
+        import io
         missing = {}
         for key in keys:
             a = self.artifact(key)
@@ -148,106 +155,77 @@ class ArtifactReader:
                 self.verify(target.read_bytes(), a, key)
                 continue
             oid = a.get("git_blob_sha")
-            if oid and SHA_PATTERN.fullmatch(oid):
-                missing.setdefault(oid, []).append((key, a))
+            if not oid or not SHA_PATTERN.fullmatch(oid):
+                raise ValueError("missing Git blob identity: " + key)
+            missing.setdefault(oid, []).append((key, a))
         if not missing:
             print("暫定入力: 既存キャッシュを再利用", flush=True)
             return
-        try:
-            if not (self.git_dir / "HEAD").is_file():
-                self.git_dir.mkdir(parents=True, exist_ok=True)
-                self.git("init", "--bare")
-                self.git("remote", "add", "origin", "https://github.com/" + REPOSITORY + ".git")
-            # Keep the fixed source commit accessible. Do not change repository data.
-            try:
-                self.git("cat-file", "-e", self.ref + "^{commit}")
-            except subprocess.CalledProcessError:
-                self.git("fetch", "--no-tags", "--depth=1", "--filter=blob:none", "origin", self.ref)
-            tree = self.git("ls-tree", "-r", "-z", self.ref)
-            paths = {}
-            for entry in tree.split(b"\0"):
-                if entry:
-                    meta, path = entry.split(b"\t", 1)
-                    paths[path.decode()] = meta.split()[2].decode()
-            for oid, items in missing.items():
-                for key, a in items:
-                    if paths.get(a["path"]) != oid:
-                        raise ValueError("fixed source tree mismatch: " + key)
-            oids = sorted(missing)
-            print("native Git一括取得: 未キャッシュblob", len(oids), flush=True)
-            for start in range(0, len(oids), 256):
-                part = oids[start:start+256]
-                request = ("\n".join(part) + "\n").encode()
-                checks = self.git("cat-file", "--batch-check", input=request).splitlines()
-                wanted = [oid for oid,line in zip(part,checks) if line.endswith(b" missing")]
-                if len(checks) != len(part):
-                    raise RuntimeError("native Git object check incomplete")
-                if wanted:
-                    for attempt in range(3):
-                        try:
-                            self.git("-c", "fetch.negotiationAlgorithm=noop", "fetch",
-                                     "--no-tags", "--no-write-fetch-head", "--recurse-submodules=no",
-                                     "--filter=blob:none", "origin", "--stdin",
-                                     input=("\n".join(wanted)+"\n").encode())
-                            break
-                        except (subprocess.CalledProcessError, subprocess.TimeoutExpired):
-                            if attempt == 2:
-                                raise
-                            time.sleep(2 ** attempt)
-                import io
-                stream = io.BytesIO(self.git("cat-file", "--batch", input=request))
-                for oid in part:
-                    header = stream.readline().split()
-                    if len(header) != 3 or header[0].decode() != oid or header[1] != b"blob":
-                        raise RuntimeError("native Git missing blob: " + oid)
-                    raw = stream.read(int(header[2]))
-                    if stream.read(1) != b"\n":
-                        raise RuntimeError("native Git invalid blob framing")
-                    for key,a in missing[oid]:
-                        self.store(raw,a,key)
-                if start == 0 or (start//256+1)%5 == 0 or start+256 >= len(oids):
-                    print("native Git取得・SHA照合:", min(start+256,len(oids)), "/",len(oids), flush=True)
-        except (subprocess.CalledProcessError, subprocess.TimeoutExpired, OSError) as exc:
-            # Keep verified cache entries, use the alternate read path only for the remainder.
-            print("native Git取得経路が利用できないため代替取得:", type(exc).__name__, flush=True)
-
+        # Do not reuse the previous partial-clone repository.
+        self.git_dir = self.cache / "full-snapshot.git"
+        self.git_dir.mkdir(parents=True, exist_ok=True)
+        if not (self.git_dir / "HEAD").is_file():
+            self.git("init", "--bare")
+        url = "https://github.com/" + REPOSITORY + ".git"
+        oids = sorted(missing)
+        request = ("\n".join(oids) + "\n").encode()
+        def complete():
+            checks = self.git("cat-file", "--batch-check", input=request).splitlines()
+            return len(checks)==len(oids) and all(
+                len(line.split())==3 and line.split()[0].decode()==oid
+                and line.split()[1]==b"blob" for oid,line in zip(oids,checks))
+        if not complete():
+            print("固定snapshot Git pack取得: 未キャッシュblob",len(oids),flush=True)
+            for attempt in range(3):
+                try:
+                    self.git("-c","http.version=HTTP/1.1","fetch",
+                             "--no-tags","--depth=1","--recurse-submodules=no",
+                             url,self.ref+":refs/heads/source")
+                    if not complete():
+                        raise RuntimeError("full snapshot has missing blobs")
+                    break
+                except (subprocess.CalledProcessError,subprocess.TimeoutExpired,OSError,RuntimeError) as exc:
+                    # stderr may contain credentials; expose only exception type.
+                    print("Git pack取得再試行:",attempt+1,type(exc).__name__,flush=True)
+                    if attempt==2:
+                        raise RuntimeError("固定snapshot Git pack取得失敗。個別Raw/RESTへの大量フォールバックは行いません") from None
+                    time.sleep(2**attempt)
+        actual=self.git("rev-parse",self.ref+"^{commit}").decode().strip()
+        if actual!=self.ref:
+            raise ValueError("fixed source commit mismatch")
+        paths={}
+        for entry in self.git("ls-tree","-r","-z",self.ref).split(b"\0"):
+            if entry:
+                meta,path=entry.split(b"\t",1)
+                paths[path.decode()]=meta.split()[2].decode()
+        for oid,items in missing.items():
+            for key,a in items:
+                if paths.get(a["path"])!=oid:
+                    raise ValueError("fixed source tree mismatch: "+key)
+        for start in range(0,len(oids),256):
+            part=oids[start:start+256]
+            stream=io.BytesIO(self.git("cat-file","--batch",
+                                      input=("\n".join(part)+"\n").encode()))
+            for oid in part:
+                header=stream.readline().split()
+                if len(header)!=3 or header[0].decode()!=oid or header[1]!=b"blob":
+                    raise RuntimeError("native Git missing blob: "+oid)
+                raw=stream.read(int(header[2]))
+                if stream.read(1)!=b"\n":
+                    raise RuntimeError("native Git invalid blob framing")
+                for key,a in missing[oid]:
+                    self.store(raw,a,key)
+            if start==0 or (start//256+1)%5==0 or start+256>=len(oids):
+                print("Git pack SHA照合:",min(start+256,len(oids)),"/",len(oids),flush=True)
+        if any(not (self.cache/self.artifact(k)["sha256"]).is_file() for k in keys):
+            raise RuntimeError("snapshot cache incomplete")
+        
     def read(self, key):
         a = self.artifact(key)
         target = self.cache / a["sha256"]
-        if target.is_file():
-            return json.loads(self.verify(target.read_bytes(), a, key))
-        if not hasattr(self.thread, "session"):
-            self.thread.session = requests.Session()
-        url = f"https://raw.githubusercontent.com/{REPOSITORY}/{self.ref}/" + quote(a["path"], safe="/")
-        last = "unknown"
-        for attempt in range(3):
-            try:
-                response = self.thread.session.get(url, timeout=(15, 90), allow_redirects=False)
-                last = f"HTTP {response.status_code}"
-                if response.status_code == 200:
-                    raw = self.verify(response.content,a,key)
-                    self.store(raw,a,key)
-                    return json.loads(raw)
-                if response.status_code in (403,404,429):
-                    break
-            except requests.RequestException as exc:
-                last = type(exc).__name__
-            time.sleep(2 ** attempt)
-        # Serialized authenticated REST fallback, using the original limiter.
-        # Never skip a file just because its transport failed.
-        with self.rest_lock:
-            if target.is_file():
-                return json.loads(self.verify(target.read_bytes(),a,key))
-            if self.rest_fallbacks >= 40:
-                raise RuntimeError("native Git/raw取得障害が継続。REST枠保護で停止: "+key+" / "+last)
-            self.rest_fallbacks += 1
-            print("raw代替取得:",key,last,"REST fallback",self.rest_fallbacks,flush=True)
-            raw = self.storage._request(
-                "GET", "/contents/"+quote(a["path"],safe="/"),
-                params={"ref":self.ref},
-                headers={"Accept":"application/vnd.github.raw+json"}).content
-            self.store(raw,a,key)
-            return json.loads(raw)
+        if not target.is_file():
+            raise RuntimeError("verified snapshot cache missing: " + key)
+        return json.loads(self.verify(target.read_bytes(),a,key))
 
 
 def select_pair(pid, records):
