@@ -1,4 +1,4 @@
-"""Colab-only operational transport: configurable 10-50 concurrent Standard API network calls.
+"""Colab-only operational transport: configurable 10-300 concurrent Standard API network calls.
 
 The pinned research code/config and request IDs remain unchanged. All checkpoint,
 rate, budget and journal operations run on the caller thread. Only responses.create
@@ -13,14 +13,14 @@ from .validation import sha256
 
 DEFAULT_WORKERS = 10
 MIN_WORKERS = 10
-MAX_WORKERS = 50
-POLICY = "colab-standard-parallel-network-v1"
+MAX_WORKERS = 300
+POLICY = "colab-standard-parallel-network-v2"
 
 
 def install(phase_module, *, workers=DEFAULT_WORKERS):
     """Install operational override; no mutation of frozen research source."""
-    if type(workers) is not int or not MIN_WORKERS <= workers <= MAX_WORKERS:
-        raise ValueError("Standard API並列数は整数10〜50にしてください")
+    if type(workers) is not int or not MIN_WORKERS <= workers <= MAX_WORKERS or workers % 10:
+        raise ValueError("Standard API並列数は10〜300の10刻みで指定してください")
     phase_type = phase_module.Phase1
     original = getattr(phase_type, "_parallel_original_dispatch", phase_type.dispatch)
 
