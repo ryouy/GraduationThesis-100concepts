@@ -432,7 +432,7 @@ def create_handoff(storage, original_run, source_ref, implementation_commit, con
                        artifacts={"data.json":canonical(summary)}, units=0))
     cp.save_batch(chunks)
     restored, _ = load_handoff(storage, run, cp.head)
-    if restored != groups:
+    if restored != [(pid, split, rows) for pid, split, rows in groups]:
         raise ValueError("published provisional dataset mismatch")
     print("暫定入力保存完了:",run,"commit:",cp.head,flush=True)
     print("学習可能ペア:",summary["eligible_pairs"],"/",summary["candidate_pairs"],
