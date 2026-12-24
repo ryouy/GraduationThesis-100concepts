@@ -311,11 +311,17 @@ class LocalJournal:
         return len(self.remote_names)
 
     def flush(self, gh, remote_root, *, batch_files=24):
-        pending = [(kind,key,raw) for kind,key,raw in self.all_entries()
-                   if (kind,key) not in self.synced]
+        pending = [(kind,p.stem,p.read_bytes())
+                   for kind in ("intents","results")
+                   for p in sorted((self.root / kind).glob("*.json"))
+                   if (kind,p.stem) not in self.synced]
         total = 0
         while pending:
-            chunk = pending[:batch_files]
+            # Bound archive size before compression; preserve original member format.
+            chunk=[];raw_size=0
+            for entry in pending[:batch_files]:
+                if chunk and raw_size+len(entry[2])>7_000_000: break
+                chunk.append(entry);raw_size+=len(entry[2])
             hashes = {kind+"/"+key+".json": sha256(raw) for kind,key,raw in chunk}
             idx = {"schema": VERSION, "run_id": self.run, "entries": hashes}
             buf = io.BytesIO()
@@ -574,7 +580,7 @@ def run(*, github_token, api_key=None, state_dir,
         idle_confirmed=False, max_new_requests=24, pair_limit=None,
         model=MODEL_DEFAULT, recover_response_id=None,
         input_price_per_million=None, output_price_per_million=None,
-        max_run_usd=20.0, sync_every=12, api_workers=300):
+        max_run_usd=20.0, sync_every=30, api_workers=300):
     """Local-authoritative append-only work, batched verified GitHub backups.
 
     A committed local intent is never resent automatically, even if GitHub was
@@ -642,7 +648,7 @@ def run(*, github_token, api_key=None, state_dir,
     blocked=[]
     cost=0.0
     synced_entries=0
-    sync_files = sync_every * 2
+    sync_files = max(sync_every * 2, min(api_workers, len(pairs)))
 
     # Different concept pairs are independent. Groups WITHIN the same pair
     # remain ordered because validate_rows compares against preceding groups.
@@ -669,8 +675,9 @@ def run(*, github_token, api_key=None, state_dir,
         return True
 
     def sync_if_needed():
-        return sum((kind, key) not in local.synced
-                   for kind, key, _ in local.all_entries()) >= sync_files
+        return sum((kind, p.stem) not in local.synced
+                   for kind in ("intents","results")
+                   for p in (local.root / kind).glob("*.json")) >= sync_files
 
     try:
         with ThreadPoolExecutor(max_workers=api_workers) as pool:
@@ -756,6 +763,10 @@ def run(*, github_token, api_key=None, state_dir,
                     # Persist each intent BEFORE launching any paid network call.
                     for state, group, want, expected, outbox, input_upper, ceiling in tasks:
                         local.save("intents", group["key"], expected)
+                    # Colab local disk can disappear: publish the immutable intent ZIPs before POST.
+                    synced_entries += local.flush(gh, root, batch_files=sync_files)
+                    print("Cue API投入:",len(tasks),"件 / 累計",sent+len(tasks),
+                          "/ 保存済み",completed,"/ 予算予約USD",round(cost+reservations,6),flush=True)
                     futures = {
                         pool.submit(send_once, api_key, want, model=model):
                             (state, group, want, outbox, input_upper)
