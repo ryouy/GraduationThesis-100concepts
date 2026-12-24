@@ -19,9 +19,12 @@ from urllib.parse import quote
 
 import requests
 
-POLICY = "early03-balanced-v1"
+POLICY = "early03-stratified-v2"
 STYLES = ("structure", "action", "situation", "function")
 LIMITS = {"train": (4, 8), "explore": (2, 4)}
+# Total per label across matched styles (not per-cell minimum).
+MIN_PER_LABEL = {"train": 12, "explore": 6}
+MIN_STYLES = 2
 STEP = "03_provisional_input"
 PAIR_PATTERN = re.compile(r"c\d{2}-\d{2}-\d{2}")
 SOURCE_PATTERN = re.compile(r"pt-explore-(c\d{2}-\d{2}-\d{2})-r([0-2])-(.+)")
@@ -272,13 +275,17 @@ def select_pair(pid, records):
     for split, (minimum, maximum) in LIMITS.items():
         counts = {label + "/" + style: len(cells[(split, label, style)])
                   for label in ("X", "Y") for style in STYLES}
-        n = min(maximum, min(counts.values()))
-        availability[split] = dict(by_cell=counts, balanced_per_cell=n,
-                                   missing_from_full=maximum*8-sum(min(maximum, v) for v in counts.values()))
-        if n >= minimum:
+        matched = {style: min(maximum, counts["X/" + style], counts["Y/" + style])
+                   for style in STYLES}
+        per_label = sum(matched.values())
+        style_count = sum(v > 0 for v in matched.values())
+        availability[split] = dict(by_cell=counts, matched_per_style=matched,
+                                   balanced_per_label=per_label, represented_styles=style_count,
+                                   missing_from_full=maximum*8-2*per_label)
+        if per_label >= MIN_PER_LABEL[split] and style_count >= MIN_STYLES:
             selected[split] = sorted(
                 [r for label in ("X", "Y") for style in STYLES
-                 for r in cells[(split, label, style)][:n]],
+                 for r in cells[(split, label, style)][:matched[style]]],
                 key=lambda r: r["slot_id"])
     complete = set(selected) == set(LIMITS)
     rows = [r for v in selected.values() for r in v] if complete else []
@@ -287,7 +294,7 @@ def select_pair(pid, records):
                   explore=len(selected.get("explore", [])),
                   excluded_counts=dict(bad),
                   selection_tiers=dict(Counter(r["source_selection_tier"] for r in rows)),
-                  reason=None if complete else "balanced_minimum_not_met")
+                  reason=None if complete else "stratified_minimum_not_met")
     return selected if complete else {}, report
 
 
@@ -323,9 +330,13 @@ def validate_labels(rows, split):
         raise ValueError("empty provisional rows")
     counts = Counter((r["label"], r["style"]) for r in rows)
     low, high = LIMITS[split]
-    n = len(rows) // 8
-    if not low <= n <= high or counts != Counter({(l,s):n for l in ("X","Y") for s in STYLES}):
-        raise ValueError("provisional balance")
+    matched = [counts[("X", s)] for s in STYLES]
+    expected = Counter({(l,s):n for s,n in zip(STYLES,matched)
+                        for l in ("X","Y") if n})
+    if (counts != expected or any(n > high for n in matched)
+            or sum(matched) < MIN_PER_LABEL[split]
+            or sum(n > 0 for n in matched) < MIN_STYLES):
+        raise ValueError("provisional stratified balance")
     if any(r.get("quality_status") != "provisional" or r.get("early03_policy") != POLICY
            or r.get("split") != split or r.get("source_quality_status") == "fail"
            or r.get("source_human_decision") in ("fail","uncertain")
@@ -397,6 +408,16 @@ def create_handoff(storage, original_run, source_ref, implementation_commit, con
             if index % 5 == 0 or index == len(history):
                 print("暫定入力構築:", index, "/", len(history),
                       "学習可能ペア:", len(groups)//2, flush=True)
+    # Always leave a local report even when the cohort is empty. It does not
+    # count as a formally approved research artifact.
+    diagnostic = Path(cache_dir) / source_sha / (POLICY + "-diagnostic.json")
+    diagnostic.write_bytes(canonical({"policy":POLICY, "original_run":original_run,
+                                     "source_commit":source_ref, "pair_reports":reports}))
+    print("暫定入力診断:", diagnostic, flush=True)
+    print("除外理由:", dict(Counter(r["reason"] for r in reports if not r["eligible"])), flush=True)
+    if not groups:
+        for report in reports[:10]:
+            print(report["pair_id"], report["availability"], report["excluded_counts"], flush=True)
     validate_groups(groups)
     # Atomic publication: one new source run, small compressed parts and
     # one provenance record. No probe-approved chunks are ever created.
@@ -417,7 +438,8 @@ def create_handoff(storage, original_run, source_ref, implementation_commit, con
                    original_manifest_sha256=source_sha,
                    original_config_sha256=manifest.get("config_sha256"),
                    implementation_commit=implementation_commit,
-                   limits=LIMITS, parts=parts, groups_sha256=digest(canonical(groups)),
+                   limits=LIMITS, min_per_label=MIN_PER_LABEL, min_styles=MIN_STYLES,
+                   parts=parts, groups_sha256=digest(canonical(groups)),
                    candidate_pairs=len(reports), eligible_pairs=len(groups)//2,
                    eligible_by_category=dict(counts),
                    full_96_pairs=sum(r["eligible"] and r["train"]==64 and r["explore"]==32 for r in reports),
@@ -479,6 +501,8 @@ def install_adapter(gpu, cpu, integration):
     original_source = gpu.load_source
     original_labels = cpu.labels
     original_run = cpu.run
+    original_evaluate = cpu.evaluate
+    original_prepare = gpu.prepare_production
     def source(storage, run, ref, mode, *, verify_csv=False):
         if not run.startswith("v0100-early03-"):
             return original_source(storage, run, ref, mode, verify_csv=verify_csv)
@@ -491,6 +515,47 @@ def install_adapter(gpu, cpu, integration):
             validate_labels(rows, split)
             return np.array([int(r["label"]=="X") for r in rows]), np.array([r["style"] for r in rows])
         return original_labels(rows,split)
+    def prepare(storage, mode, code_commit, config_sha256, **kwargs):
+        cp, groups, source_record = original_prepare(storage, mode, code_commit, config_sha256, **kwargs)
+        if source_record["source_run"].startswith("v0100-early03-"):
+            cp.manifest.update(provisional=True, formal_eligible=False, early03_policy=POLICY)
+        return cp, groups, source_record
+    def evaluate(a, rows, p, split, emit=lambda n:None):
+        if not any(r.get("early03_policy") == POLICY for r in rows):
+            return original_evaluate(a, rows, p, split, emit)
+        import numpy as np
+        from scipy.stats import rankdata
+        from sklearn.metrics import roc_auc_score
+        y, styles = labels(rows, split)
+        scores = cpu.score(a, p)
+        if scores.ndim != 1 or not np.isfinite(scores).all():
+            raise ValueError("invalid provisional scores")
+        ranks = np.rint(2 * rankdata(scores, method="average")).astype(np.int64)
+        observed = int(ranks[y == 1].sum())
+        k = int(y.sum())
+        m = len(y) - k
+        groups = [np.flatnonzero(styles == s) for s in STYLES if np.any(styles == s)]
+        if (sum(map(len, groups)) != len(y) or
+                any(len(g) % 2 or y[g].sum() != len(g)//2 for g in groups)):
+            raise ValueError("unbalanced provisional permutation")
+        rng = np.random.default_rng(42)
+        exceed = 0
+        for start in range(0, cpu.N, 512):
+            b = min(512, cpu.N-start)
+            sums = np.zeros(b, dtype=np.int64)
+            for g in groups:
+                chosen = np.argsort(rng.random((b,len(g))),axis=1)[:,:len(g)//2]
+                sums += ranks[g][chosen].sum(axis=1)
+            exceed += int(np.count_nonzero(sums >= observed))
+            emit(start+b)
+        auc = float((observed-k*(k+1))/(2*k*m))
+        if abs(auc-roc_auc_score(y,scores)) > 1e-12:
+            raise ValueError("provisional AUC mismatch")
+        pval = (1+exceed)/(cpu.N+1)
+        return dict(auc=auc,p_uncorrected=pval,permutation_exceedances=exceed,
+                    permutations=cpu.N,threshold_pass=bool(auc>=.8 and pval<=.05),
+                    provisional=True,represented_styles=[s for s in STYLES if np.any(styles==s)]), dict(
+                    ids=np.array([r["id"] for r in rows]), labels=y,scores=scores)
     def run(cp, inputs, mode, emit=lambda d:None, *, frozen=None, input_snapshot=None):
         provisional = any(r.get("early03_policy")==POLICY
                           for blocks in inputs.values() for rows,_,_ in blocks.values() for r in rows)
@@ -505,6 +570,8 @@ def install_adapter(gpu, cpu, integration):
             cp.manifest.update(provisional=True, formal_eligible=False, early03_policy=POLICY)
         return original_run(cp,inputs,mode,emit,frozen=frozen,input_snapshot=input_snapshot)
     gpu.load_source = source
+    gpu.prepare_production = prepare
     cpu.labels = labels
+    cpu.evaluate = evaluate
     cpu.run = run
     gpu._early03_policy = POLICY
