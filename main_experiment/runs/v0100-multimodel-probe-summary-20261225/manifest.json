@@ -1,0 +1,53 @@
+{
+  "status": "complete",
+  "stage": "explore",
+  "formal_eligible": false,
+  "source_snapshot": "d854810256a0c0eadf34c7656ddfe064e70ca266",
+  "models": {
+    "0.5B": [
+      "v0100-cpu04-dc939b37e3c744515ad7c79d",
+      24
+    ],
+    "1.5B": [
+      "v0100-multiprobe-q15-d966a2da21aa8cefbd22001a",
+      28
+    ],
+    "3B": [
+      "v0100-multiprobe-q30-29f651f6e6231ae01bff7d40",
+      36
+    ]
+  },
+  "n_pairs_per_model": 160,
+  "n_common_auc_pass": 160,
+  "auc_threshold": 0.8,
+  "files": {
+    "layer_metrics.csv": {
+      "sha256": "db85961b216337c1461d2eaa6efd73c02b8720b7f8d324d323de2d6d3ea3b405",
+      "bytes": 1838804
+    },
+    "handoff.json": {
+      "sha256": "69dd3808a56b8527eeca0733d0e0d87589bd9575647450c347d186d82dd90cde",
+      "bytes": 309976
+    },
+    "auc_pass_rates.csv": {
+      "sha256": "9f7eddd55ddb44dc819ccdf48e2a8e804c836809e08648df67d01467626f86a8",
+      "bytes": 3974
+    },
+    "model_auc_correlations.csv": {
+      "sha256": "9bf6cc67822b714bff3c8de7dd727e7b87b5130ba45c77ba1c1c721724daf2d5",
+      "bytes": 767
+    },
+    "pair_mean_auc.csv": {
+      "sha256": "b21042217fc3d390f93b9b1c439c6d3ec8ae280de3618abd4bd3e1fd7756170f",
+      "bytes": 10045
+    },
+    "pair_final_auc.csv": {
+      "sha256": "48cc285d5eeb736e9ffadbde5753aa70f919cf5f04e369d7a26cb87461b58d6e",
+      "bytes": 4448
+    },
+    "common_pass_pairs.json": {
+      "sha256": "cadc1ae0679ccc40116d6bc0d99618d115e68e4b4ab00965d6b670391aea7d0c",
+      "bytes": 2402
+    }
+  }
+}
