@@ -26,6 +26,10 @@
 
 [統計照合・8ページ構成メモ](submission_plan.md)：促進・抑制双方の内部指標の距離依存性が原CSVで支持された。非対称性の直接検定7/9も確認済み。本文4図・残り8図保管。ページ配分は参考文献込み8ページを暫定想定。
 
+## 統合原稿（8ページ版の通読用）
+
+**[thesis_integrated.md](thesis_integrated.md)** — 題名・Abstract・Introduction・Methods・Results（採用4図）・Discussion・Conclusion・Referencesを英語の単一論文として統合・圧縮した草稿。A4縦2段組を想定。正式テンプレートによる組版・ページ数の検証は未実施。章別の英文・日本語訳は下記資料に保持。
+
 ## 執筆時の参照資料
 
 - [実験プロトコル](../main_experiment/reports/2026-12-28/experiment_protocol.md)
