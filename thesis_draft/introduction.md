@@ -46,6 +46,8 @@ To investigate these questions, we instruct an LLM not to think about a particul
 
 関連研究では、文脈の干渉による概念抑制の困難さや、禁止対象の生成傾向と抑制指示の失敗との関係が検討されている（Mannらの白熊研究、Semantic Gravity Wells; 書誌と本文の確認後に引用を確定）。これらの研究は、概念抑制が指示そのものだけでなく、周囲の文脈やモデル内部の状態にも依存する可能性を示している。しかし、文脈と対象概念との意味的関係が概念制御に与える影響については、なお検討の余地がある。特に、対象概念と文脈との意味的距離を連続的な変数として扱い、概念の促進と抑制の双方を比較することに着目する。
 
+さらに、Ramnauth and Scassellati（2026）は、言及を禁止した概念が出力に現れなくても内部表現から依然として読み出せることを、層別Probe、注意分析および生成回答の意味的関連性から示した。間接的な抑制でも概念情報が残存したことは、語彙的な回避と内部表現の抑制を区別する必要性を示す。一方、同研究の概念不在条件（Absent）は、本研究の概念名を中立的に提示するNeutral条件とは異なる。本研究では対象概念を全3条件で明示したうえで、Cue–X間の連続的な意味的距離と指示効果との関係を検討する。
+
 そこで本研究では、対象概念と提示される手がかり（Cue）との意味的距離に着目し、LLMにおける指示による概念制御がどのような意味的制約を受けるのかを明らかにする。
 
 具体的には、対象概念に対する促進指示（Promote）、中立的な提示（Neutral）、抑制指示（Avoid）の3条件を設定する。対象概念との意味的距離が異なるCueを提示し、モデル内部の概念活性化の代理指標（Linear ProbeとLogit Lens）および生成回答の意味内容を比較する。さらに、異なるモデル規模とTransformerの各層を対象とした分析を行い、概念制御の距離依存性がモデル規模や内部処理の段階によってどのように異なるのかを検討する。
@@ -71,6 +73,8 @@ Recent work has applied psychology-inspired experiments to characterize LLM beha
 
 Related studies have investigated interference from context and failures of negative constraints. However, the relationship between semantic distance and the effects of both positive and negative concept-control instructions warrants further investigation. In particular, we examine semantic distance as a continuous variable, comparing promotion and suppression within a common experimental design.
 
+Ramnauth and Scassellati (2026) further showed that prohibited concepts can remain decodable from hidden representations despite successful lexical avoidance, including under indirect suppression instructions. Their findings distinguish behavioral avoidance from representational attenuation. Their concept-absent baseline differs from our Neutral condition, which explicitly names the target. Our design instead holds target mention constant across instructions and examines how cue–target semantic distance relates to the magnitude of instruction effects.
+
 We present cues at varying semantic distances from target concepts under three instruction conditions: Promote, Neutral, and Avoid. We measure concept-related internal signals using linear probes and a teacher-forced logit lens, and separately measure the semantic distance between generated responses and the target. We also compare three model sizes and examine layer-wise patterns.
 
 Our research questions concern (1) the association between semantic distance and instruction effects, (2) changes in distance–readout associations under promotion and suppression, (3) differences across model sizes, and (4) the layer-wise emergence of distance dependence.
@@ -84,3 +88,11 @@ These findings characterize semantic constraints on instruction-based concept co
 旧稿の人間との共通点・相違点への素朴な問い、機械心理学、内部表現を観測できるという流れは残す価値がある。新案の研究ギャップとRQ・実測成果を後半に接続する。新規性は文献精査後に確定し、世界初とは断定しない。促進の効果距離相関と条件別相関の弱化は別の推定対象。白熊実験の抑制中の侵入と抑制後の反跳を混同しない。
 
 [旧稿全文](archive/thesis_draft_legacy.md) / [教員メモ](archive/thesis_intro_teacher_memo_20261221.md) / [参考文献候補](references.md)
+
+## D. Yale関連研究との比較（2026-12-29追記・本文外）
+
+Ramnauth, R., & Scassellati, B. (2026). *The Attentional White Bear: Persistent But Attenuated Concept Recoverability in Transformer Language Models*. EMNLP 2026, pp. 36600–36614. https://aclanthology.org/2026.emnlp-main.1609/ ([PDF](https://aclanthology.org/2026.emnlp-main.1609.pdf))。
+
+原論文のTable 1・13、Appendix B/Cを確認。17概念・136文脈・680入力の5条件。Table 13のLlama-3-8BはAbsent .138、Indirect .553、Mention .772（mean pooling、全33 readout、embedding層を含む）。Mistral-7BおよびGemma-7B-ITでも同じ順序。これらは本研究の標準化Probeスコアとは尺度が異なる。直接比較不可。Figure 1の画像取得は失敗したため図の細部は未照合。
+
+研究上の差：Yale研究の中心は言及回避下の概念情報の残存。本研究の中心は対象名を全条件に含めたときの促進・抑制効果の距離依存性、非対称性、モデル規模、層別推移。AbsentとNeutral、MentionとPromote、言及禁止と考えるな指示は同一ではない。Yale研究の出力側は語彙漏洩を除いた意味的類似性も検討するが、本研究の回答距離の主分析はそのような除外に基づくものではない。本研究単独では概念不在条件に対する残存や、注意による因果的機構は証明していない。Yale論文を重要な背景・Discussionの比較対象に位置づける。
