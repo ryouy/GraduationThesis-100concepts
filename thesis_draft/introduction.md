@@ -34,58 +34,53 @@ To investigate these questions, we instruct an LLM not to think about a particul
 
 
 
-## B. 新案（2026-12-29の会話案を基に整理）
+## B. 現行推敲稿（2026-12-29）
 
-### 日本語草稿
+### English
 
-大規模言語モデル（Large Language Models; LLMs）は、自然言語による指示に従い、生成する内容を柔軟に変化させることができる。しかし、特定の概念について考える、あるいは考えないように指示されたとき、モデル内部の概念表現がどの程度制御されるのか、また、その制御がどのような制約を受けるのかについては、十分に明らかになっていない。
+Large language models (LLMs) can adapt their responses to instructions, but successful control of generated text does not necessarily imply corresponding control of internal representations. Instructions to think or not think about a concept provide a simple setting in which to examine this distinction. In particular, the semantic relationship between the instructed concept and subsequent input may constrain the effects of such instructions.
 
-人間の認知においては、特定の概念や思考を意図的に抑制することの困難さが古くから研究されてきた。代表的な研究として、Wegner et al.（1987）による白熊実験が挙げられる。この実験では、白熊について考えないように指示することが、かえって白熊についての思考を生じさせる場合があることが示された。このような現象は、思考抑制の逆説的効果として知られている。
+A related question has long been studied in cognitive psychology. Wegner et al. (1987) investigated the difficulty of suppressing thoughts about a white bear and documented paradoxical consequences of thought suppression. Psychology-inspired experiments have subsequently been used to characterize the behavior of LLMs (Binz and Schulz, 2023; Hagendorff et al., 2026). Unlike human participants, LLMs allow direct numerical access to intermediate hidden states. Linear probes and logit-lens methods provide complementary ways to examine concept-related information in these states (Alain and Bengio, 2016; nostalgebraist, 2020; Belrose et al., 2023). This perspective motivates controlled experiments without assuming that language models and humans share cognitive mechanisms or subjective experiences.
 
-近年では、LLMを心理学実験の対象として捉え、人間の認知研究で用いられてきた実験的手法を適用する研究も行われている。例えば、Binz and Schulz（2023）やHagendorffら（2026）は、心理学的実験を通じてLLMの振る舞いを体系的に理解する方向性を示している。これは人間とLLMが同一の認知機構や主観的経験を持つことを前提としない。さらに、LLMに対する概念の促進・抑制指示が、生成内容だけでなくモデル内部の表現にも影響を与える可能性が報告されている（Emergent Introspective Awareness in Large Language Models, 2025）。
+Several recent studies have examined instruction-based control of internal representations. Lindsey (2025) reported that instructions to think or not think about a concept can modulate concept-related activations even in a task with prescribed output. Gurnee et al. (2026) used a Jacobian lens to investigate verbalizable representations and found that modulation depends on instruction wording: explicitly forbidding a thought can be less effective than framing the concept as irrelevant. Their comparison with a mere-mention condition is particularly relevant to the neutral baseline used here.
 
-関連研究では、文脈の干渉による概念抑制の困難さや、禁止対象の生成傾向と抑制指示の失敗との関係が検討されている（Mannらの白熊研究、Semantic Gravity Wells; 書誌と本文の確認後に引用を確定）。これらの研究は、概念抑制が指示そのものだけでなく、周囲の文脈やモデル内部の状態にも依存する可能性を示している。しかし、文脈と対象概念との意味的関係が概念制御に与える影響については、なお検討の余地がある。特に、対象概念と文脈との意味的距離を連続的な変数として扱い、概念の促進と抑制の双方を比較することに着目する。
+Other work has investigated contextual interference and negative constraints. Mann et al. (2025) varied distractor type and length following negation instructions and reported greater rebound with semantic or longer distractors. Rana (2026) quantified the baseline probability of producing a prohibited word and related it to constraint violations, identifying a late-layer divergence between successful and failed suppression. These findings motivate a quantitative analysis of contextual constraints on concept control. Baseline token probability, distractor type and length, and cue–concept embedding distance are nevertheless distinct explanatory variables.
 
-さらに、Ramnauth and Scassellati（2026）は、言及を禁止した概念が出力に現れなくても内部表現から依然として読み出せることを、層別Probe、注意分析および生成回答の意味的関連性から示した。間接的な抑制でも概念情報が残存したことは、語彙的な回避と内部表現の抑制を区別する必要性を示す。一方、同研究の概念不在条件（Absent）は、本研究の概念名を中立的に提示するNeutral条件とは異なる。本研究では対象概念を全3条件で明示したうえで、Cue–X間の連続的な意味的距離と指示効果との関係を検討する。
+Most directly, Ramnauth and Scassellati (2026) showed that prohibited concepts remain recoverable from hidden representations and can influence the semantic content of generated text despite successful lexical avoidance. Their results demonstrate why behavioral avoidance and representational attenuation must be distinguished. This raises a complementary question: under what semantic conditions do instructions succeed in promoting or suppressing a concept, and are the two effects symmetric? Their concept-absent condition differs from our Neutral condition, in which the target is explicitly named. Our aim is not to establish whether target information survives relative to an absent baseline, but to quantify changes relative to a shared target-naming baseline.
 
-この知見を踏まえると、概念の出力上の回避と内部表現の制御を区別した上で、概念を促進・抑制する効果がどのような意味的条件によって制約されるかという問いが生じる。
+We therefore present cues at varying continuous semantic distances from a target concept under three instruction conditions: Promote, Neutral, and Avoid. The target is named in every condition, and the same cue is presented across conditions. We assess target-related internal signals using linear probes and a teacher-forced logit lens and measure the semantic distance between generated responses and the target. A comparison concept provides a control for target selectivity.
 
-そこで本研究では、対象概念と提示される手がかり（Cue）との意味的距離に着目し、LLMにおける指示による概念制御がどのような意味的制約を受けるのかを明らかにする。
+Our analysis is organized around two principal research questions:
 
-具体的には、対象概念に対する促進指示（Promote）、中立的な提示（Neutral）、抑制指示（Avoid）の3条件を設定する。対象概念との意味的距離が異なるCueを提示し、モデル内部の概念活性化の代理指標（Linear ProbeとLogit Lens）および生成回答の意味内容を比較する。さらに、異なるモデル規模とTransformerの各層を対象とした分析を行い、概念制御の距離依存性がモデル規模や内部処理の段階によってどのように異なるのかを検討する。
+1. **Semantic distance dependence:** How do promotion and suppression effects vary with cue–target semantic distance?
+2. **Promotion–suppression asymmetry:** How do the two instructions change the rank association between distance and concept-related measurements, and do these changes have equal magnitudes in opposite directions?
 
-本研究の中心的な研究課題は二つである。第一に、概念制御の効果が意味的距離によってどのように制約されるか。第二に、促進と抑制が距離依存性を対称的に変化させるのか、それとも一方の変化がより大きいのか。モデル規模と層別動態は、これらの現象の性質を明らかにする補完的な研究課題とする。以下の4問に具体化する。
+We additionally compare model sizes and Transformer layers to characterize these phenomena. Using 131 common concept pairs across three Qwen2.5-Instruct models, we find that suppression effects generally increase with cue–target distance, with consistent evidence from internal measures and clearer output-level evidence in the larger models. Promotion shows a similar tendency. Crucially, promotion generally weakens distance–measurement associations, whereas suppression strengthens them; the strengthening exceeds the weakening in seven of nine model–measure combinations. This asymmetry is most pronounced in the 3B model, and suppression-related distance dependence is particularly evident in later layers.
 
-- RQ1：対象概念とCueとの意味的距離は、概念の促進・抑制効果とどのように関連するか。
-- RQ2：促進指示と抑制指示は、意味的距離と概念活性化・生成回答との関係をどのように変化させ、その変化量は対称的か。
-- RQ3：概念制御の距離依存性は、モデル規模によってどのように異なるか。
-- RQ4：概念制御の距離依存性は、Transformerのどの層で顕著になるか。
+The contribution of this study is a matched, continuous-distance analysis of instruction-based concept control together with a direct statistical comparison of promotion and suppression. Model-size and layer-wise results characterize the two central findings rather than establish a universal scaling law or identify a causal internal mechanism. The analysis is exploratory, and its conclusions concern the models, stimuli, and measurements examined.
 
-131概念ペアと3規模のQwen2.5-Instructモデルを用いた分析の結果、対象概念から意味的に遠いCueほど、促進・抑制効果が強くなる傾向が観察された。抑制効果の距離依存性は全3モデルの内部指標と、特に1.5B・3Bの回答距離で支持された。また、促進指示は意味的距離との相関を弱め、抑制指示は逆に強める傾向を示し、特に3Bでは両者の非対称性が顕著であった。さらに、層別分析では抑制効果の距離依存性が主にモデルの後半層で現れた。
+### 日本語訳
 
-以上の結果は、LLMにおける概念制御が意味的距離によって制約され、その制約の現れ方が指示の種類、モデル規模、層の深さによって異なる可能性を示唆する。本研究は、指示追従を生成結果だけでなく内部表現の代理測定からも分析し、概念制御の性質と限界について知見を提供する。
+大規模言語モデル（LLM）は指示に応じて回答を変化させることができるが、生成内容を制御できることは、内部表現も同様に制御できることを必ずしも意味しない。特定の概念について考える、あるいは考えないように指示する課題は、この違いを検討するための単純な実験設定となる。特に、指示の対象概念とその後に提示される入力との意味的関係は、指示の効果を制約する可能性がある。
 
-### English working version
+関連する問いは、認知心理学において古くから研究されてきた。Wegnerら（1987）は白熊についての思考を抑制することの困難さを調べ、思考抑制の逆説的な結果を報告した。近年では、心理学に着想を得た実験によってLLMの振る舞いを分析する研究が行われている（Binz and Schulz, 2023; Hagendorff et al., 2026）。人間を対象とする実験とは異なり、LLMでは中間層の隠れ状態を直接数値として取得できる。Linear ProbeとLogit Lensは、これらの状態に含まれる概念関連情報を相補的に調べる手法である（Alain and Bengio, 2016; nostalgebraist, 2020; Belrose et al., 2023）。この視点は、人間とLLMが同じ認知機構や主観的経験を持つことを前提とせず、統制実験を行う動機となる。
 
-Large language models (LLMs) can flexibly adapt their generated content to natural-language instructions. Yet the extent to which instructions to think or not think about a concept alter internal representations, and the constraints on such control, remain incompletely understood.
+近年の研究では、指示による内部表現の制御が検討されている。Lindsey（2025）は、出力内容が指定された課題でも、特定概念について考える、あるいは考えないよう求める指示が概念関連の活性化を変化させ得ることを報告した。Gurneeら（2026）はJacobian Lensを用いて言語化可能な表現を調べ、その制御効果が指示の表現に依存することを示した。思考を明示的に禁止するよりも、対象を課題と無関係なものとして提示する方が抑制に有効な場合があった。概念名を単に提示する条件との比較は、本研究の中立条件と特に関連する。
 
-Research on human cognition has long examined the difficulty of intentionally suppressing thoughts. In the white-bear experiments, Wegner et al. (1987) documented paradoxical consequences of thought suppression. This psychological phenomenon provides a motivation for investigating concept control in LLMs, rather than evidence that the same cognitive mechanisms operate in humans and language models.
+また、文脈干渉や否定制約についても研究されている。Mannら（2025）は否定指示後の妨害刺激の種類と長さを操作し、意味的な妨害刺激や長い刺激で反跳が強まることを報告した。Rana（2026）は禁止単語の基準生成確率と制約違反との関連を定量化し、抑制の成否に伴う差が後半層で現れることを示した。これらの知見は、概念制御を制約する文脈の性質を定量的に調べる動機となる。ただし、基準生成確率、妨害刺激の種類・長さ、Cueと概念との埋め込み距離は異なる説明変数である。
 
-Recent work has applied psychology-inspired experiments to characterize LLM behavior. Binz and Schulz (2023) and Hagendorff et al. (2026) illustrate a machine-psychology perspective based on controlled behavioral experiments. Unlike human participants, language models also permit direct numerical access to intermediate representations. Linear probes and logit-lens methods offer complementary readouts of those representations. Recent work on introspection has examined instruction-dependent changes in concept-related signals inside LLMs.
+本研究と特に関連するRamnauth and Scassellati（2026）は、禁止概念への明示的な言及を回避できた場合でも、その概念の情報は内部表現から読み出し可能であり、生成内容にも意味的な影響が残り得ることを示した。この結果は、出力上の回避と内部表現の減弱を区別する必要性を示している。ここから、概念の促進・抑制効果はどのような意味的条件によって制約されるのか、また両者の効果は対称的なのか、という問いが生じる。同研究の概念不在条件は、対象概念を明示する本研究のNeutral条件とは異なる。本研究の目的は、概念不在条件に比べて情報が残存するかを検証することではなく、対象概念を提示する共通の基準に対する変化を定量化することである。
 
-Related studies have investigated interference from context and failures of negative constraints. However, the relationship between semantic distance and the effects of both positive and negative concept-control instructions warrants further investigation. In particular, we examine semantic distance as a continuous variable, comparing promotion and suppression within a common experimental design.
+そこで本研究では、対象概念との連続的な意味的距離が異なるCueを、促進（Promote）、中立（Neutral）、抑制（Avoid）の3条件で提示する。全条件で対象概念名を明示し、同一Cueを用いる。Linear ProbeとTeacher Forcingを用いたLogit Lensによって内部の概念関連指標を測定するとともに、生成回答と対象概念との意味的距離を測定する。比較概念を設け、対象概念への効果の選択性も調べる。
 
-Ramnauth and Scassellati (2026) further showed that prohibited concepts can remain decodable from hidden representations despite successful lexical avoidance, including under indirect suppression instructions. Their findings distinguish behavioral avoidance from representational attenuation. Their concept-absent baseline differs from our Neutral condition, which explicitly names the target. Our design instead holds target mention constant across instructions and examines how cue–target semantic distance relates to the magnitude of instruction effects.
+本研究の中心的な研究課題は以下の二つである。
 
-This raises a complementary question: what semantic conditions constrain the effects of instructions to promote or suppress a concept, and are those effects symmetric?
+1. **意味的距離依存性：** 促進・抑制効果は、Cueと対象概念との意味的距離に応じてどのように変化するか。
+2. **促進・抑制の非対称性：** 両指示は距離と概念関連指標との順位相関をどのように変化させるか。また、その変化は逆方向に等しい大きさを持つか。
 
-We present cues at varying semantic distances from target concepts under three instruction conditions: Promote, Neutral, and Avoid. We measure concept-related internal signals using linear probes and a teacher-forced logit lens, and separately measure the semantic distance between generated responses and the target. We also compare three model sizes and examine layer-wise patterns.
+さらに、モデル規模とTransformer層による違いを分析し、これらの現象の性質を明らかにする。3規模のQwen2.5-Instructに共通する131概念ペアを分析した結果、抑制効果は概してCue–対象概念間距離とともに増大し、内部指標では一貫した支持が得られ、出力では規模の大きいモデルでより明瞭な支持が得られた。促進効果にも同様の傾向が見られた。重要な点として、促進は概して距離と測定値との相関を弱め、抑制は強めた。9組中7組で抑制による相関増強が促進による弱化を上回った。この非対称性は3Bモデルで最も顕著であり、抑制効果の距離依存性は特に後半層で顕著になった。
 
-We organize our research around two principal questions: how cue–target semantic distance constrains concept-control effects, and whether promotion and suppression symmetrically modulate distance–readout associations. We directly compare the magnitudes of correlation weakening and strengthening. Comparisons across model sizes and Transformer layers characterize these central phenomena rather than serve as independent primary claims.
-
-Using a common set of 131 concept pairs across three Qwen2.5-Instruct models, we observe a tendency for instruction effects to increase with cue–target distance. Evidence for suppression-related distance dependence is consistent across the internal readouts, with clearer output-level evidence in the 1.5B and 3B models. Promotion tends to weaken the association between semantic distance and the readouts, whereas suppression strengthens it; the asymmetry is particularly pronounced in the 3B model. Layer-wise analyses suggest that suppression-related distance dependence becomes prominent primarily in later layers.
-
-These findings characterize semantic constraints on instruction-based concept control within the models and stimuli studied. They do not establish shared human cognitive mechanisms or causal mediation from internal readouts to generated responses.
+本研究の貢献は、同一Cueを対応させた連続的意味距離に基づく概念制御の分析と、促進・抑制の直接的な統計比較にある。モデル規模と層別の結果は二つの中心的発見を特徴づけるものであり、普遍的なスケーリング則や内部の因果機構を確立するものではない。本分析は探索的であり、結論は対象としたモデル、刺激、測定指標の範囲に限られる。
 
 ## C. 統合方針（本文外）
 

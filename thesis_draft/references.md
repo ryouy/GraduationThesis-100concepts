@@ -24,15 +24,19 @@
 
 
 
-## 新イントロで追加検討する文献
+## 新イントロの主要関連文献（2026-12-29 公開資料確認）
 
-- Emergent Introspective Awareness in Large Language Models (2025). https://transformer-circuits.pub/2025/introspection/index.html
-- Don't Think of the White Bear: Ironic Negation in Transformer Models Under Cognitive Load. https://arxiv.org/abs/2511.12381 （旧稿[7]との対応・著者・版を確認）
-- Semantic Gravity Wells: Why Negative Constraints Backfire. https://arxiv.org/abs/2601.08070
-- Verbalizable Representations Form a Global Workspace in Language Models. https://www.transformer-circuits.pub/2026/workspace/
+- Lindsey, J. (2025). *Emergent Introspective Awareness in Large Language Models*. Transformer Circuits Thread. https://transformer-circuits.pub/2025/introspection/index.html
+- Mann, L., Saxena, N., Tandon, S., Sun, C., Toteja, S., & Zhu, K. (2025). *Don't Think of the White Bear: Ironic Negation in Transformer Models Under Cognitive Load*. arXiv preprint. https://arxiv.org/abs/2511.12381 （arXiv版を確認。旧稿[7]のリポジトリ版との対応は未確認。）
+- Rana, S. (2026). *Semantic Gravity Wells: Why Negative Constraints Backfire*. arXiv preprint, v2 (2026-11-25). https://arxiv.org/abs/2601.08070
+- Gurnee, W., Sofroniew, N., et al. (2026). *Verbalizable Representations Form a Global Workspace in Language Models*. Transformer Circuits Thread. https://www.transformer-circuits.pub/2026/workspace/
 
 MPNet、Sentence Transformers、Spearman、Benjamini–Hochberg、bootstrap等の引用も必要に応じ追加する。新規性の確定には関連研究の本文精査が必要。未確認の文献の具体的発見を断定しない。
 
 ## Yale・概念抑制と内部表現の残存（原論文確認済み）
 
 Ramnauth, R., & Scassellati, B. (2026). The Attentional White Bear: Persistent But Attenuated Concept Recoverability in Transformer Language Models. *Proceedings of EMNLP 2026*, 36600–36614. https://aclanthology.org/2026.emnlp-main.1609/ — 2026年10月24–29日。プレプリント https://arxiv.org/abs/2605.28639 とは題名が異なるため会議版を優先。
+
+## 文献確認メモ（2026-12-29）
+
+LindseyはIntentional Control節、GurneeらはModulation prompt sensitivity節、MannらとRanaはarXiv公開概要、Ramnauth and ScassellatiはACL Anthologyの書誌・概要を今回再照合。Gurneeらの著者全員の最終書誌、旧稿文献・統計手法の引用形式、他研究の全実験条件との網羅的照合は提出前に確認する。先行研究に連続距離分析が存在しないという包括的な断定はしない。
