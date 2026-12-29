@@ -12,7 +12,7 @@
 | 資料 | 内容 |
 |---|---|
 | [abstract.md](abstract.md) | 実測結果に基づく英文要旨・日本語訳 |
-| [introduction.md](introduction.md) | 旧イントロ原文（英語・和訳）と新案（日本語・英語）を併記 |
+| [introduction.md](introduction.md) | 旧イントロ原文を保全し、現行推敲稿（英文・和訳）を併記 |
 | [methods.md](methods.md) | 実行済み実験の英文手法章・日本語訳・数式・統計分析 |
 | [results.md](results.md) | 二本柱を中心とした結果章・英文和訳・報告PDFの図12枚を仮配置 |
 | [figures/](figures/) | 報告PDFから抽出した暫定図12枚・出所一覧 |
@@ -31,6 +31,8 @@
 
 ## 次の執筆作業
 
-AbstractからConclusionまでの全章の作業稿を作成済み。原CSV・図・文献を照合し、投稿先の制限に合わせて推敲する。旧稿の計画値を引き継がない。Methodsの未確認項目と文献の書誌・本文を確認してから英語最終稿へ統合する。旧稿の相対リンクは原文保全のため変更していないので、必要時は[旧リポジトリ](https://github.com/ryouy/GraduationThesis/tree/main/docs)を参照する。
+2026-12-29：全章の推敲稿を更新。二本柱、用語、結果の解釈、英文と和訳の対応、図の参照、主要関連5文献の記述を整理した。原CSV全行・未確認の学習設定・最終図の作図条件・参考文献の完全な書誌および投稿先の字数制限は引き続き照合する。旧稿の計画値を引き継がない。Methodsの未確認項目と文献の書誌・本文を確認してから英語最終稿へ統合する。旧稿の相対リンクは原文保全のため変更していないので、必要時は[旧リポジトリ](https://github.com/ryouy/GraduationThesis/tree/main/docs)を参照する。
 
-仮題候補: *Semantic Constraints on Concept Control in Large Language Models: Distance Dependence, Asymmetry, and Layer-wise Dynamics*.
+仮題候補: *Semantic Constraints on Concept Control in Large Language Models: Distance Dependence and Promotion–Suppression Asymmetry*.
+
+和題：大規模言語モデルにおける概念制御の意味的制約 ― 意味的距離依存性と促進・抑制の非対称性

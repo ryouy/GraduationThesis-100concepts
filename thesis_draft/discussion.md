@@ -8,7 +8,7 @@
 
 The first principal finding is that the efficacy of concept-control instructions varies with the semantic relationship between the target and the cue. Ramnauth and Scassellati (2026) showed that a concept can remain recoverable from internal representations even when its explicit mention is avoided. Our results address a complementary question: when the target is named in all instruction conditions, how does the semantic context constrain the resulting changes in concept-related signals?
 
-One possible interpretation is that semantically related cues provide additional support for target-related representations, making suppression more difficult. For promotion, stronger baseline activation for close cues may leave less room for additional increases. These interpretations are compatible with the observed patterns, but neither a specific competition mechanism nor a ceiling effect was directly tested. Semantic distance is an embedding-based measure, not a direct measure of the causal strength of semantic associations.
+One possible interpretation is that semantically related cues provide additional support for target-related representations, making suppression more difficult. The near-zero mean probe effect for the nearest quintile in the 3B model is consistent with this account, but the logit lens and output distance still indicated suppression in that interval. For promotion, stronger baseline activation for close cues may leave less room for additional increases. These interpretations are compatible with the observed patterns, but neither a specific competition mechanism nor a ceiling effect was directly tested. Semantic distance is an embedding-based measure, not a direct measure of the causal strength of semantic associations.
 
 The absence of significant systematic reversal in the tested intervals further distinguishes attenuation of suppression from ironic enhancement. It does not demonstrate that individual reversals never occur or that mean reversal is impossible under other tasks.
 
@@ -16,19 +16,19 @@ The absence of significant systematic reversal in the tested intervals further d
 
 The second principal finding concerns the way instructions alter distance–readout associations. Promotion generally attenuated these associations, whereas suppression strengthened them. The paired asymmetry contrast showed that the strengthening under suppression exceeded the weakening under promotion in most tested combinations, particularly in the 3B model.
 
-This pattern can be understood descriptively by considering a neutral baseline: promotion may increase target-related signals more for distant cues, reducing the disparity between close and distant contexts, whereas suppression may lower those signals more for distant cues, accentuating that disparity. This account illustrates how both instruction effects can increase with distance while their effects on distance dependence point in opposite directions. It is not a mathematical equivalence between effect–distance correlations and changes in Spearman correlation.
+A descriptive account starts from the neutral baseline: promotion may increase target-related signals more for distant cues, reducing the disparity between close and distant contexts, whereas suppression may lower those signals more for distant cues, accentuating that disparity. This account illustrates how both instruction effects can increase with distance while their effects on distance dependence point in opposite directions. It is not a mathematical equivalence between effect–distance correlations and changes in Spearman correlation.
 
 Importantly, the asymmetry is an empirical property of the tested instructions and readouts. Positive and negative directives differ in wording, and our findings alone do not establish distinct neural mechanisms for promotion and suppression.
 
 ### 4.3 Variation across models and layers
 
-Model comparisons and layer-wise analyses characterize the two central findings rather than constituting independent narratives. The stronger suppression-related distance dependence and modulation asymmetry in the 3B model suggest that increasing model size within this family is accompanied by a change in sensitivity to semantic context. Since the three models also differ in architecture details and training outcomes, parameter count cannot be isolated as the cause.
+Model comparisons and layer-wise analyses help delimit the conditions under which the two central findings are most pronounced. The stronger suppression-related distance dependence and modulation asymmetry in the 3B model suggest that increasing model size within this family is accompanied by a change in sensitivity to semantic context. Since the three models also differ in architecture details and training outcomes, parameter count cannot be isolated as the cause.
 
-The concentration of suppression-related distance dependence in later layers suggests a processing-stage dependence of the measured phenomenon. It is compatible with the broader literature on contextual control and negative constraints, including Semantic Gravity Wells, but the explanatory variables and tasks differ. Layer-wise readouts do not identify where a causal mechanism originates. The effects of probe calibration, decoding geometry, and the relation between intermediate representations and final outputs require further investigation.
+The concentration of suppression-related distance dependence in later layers suggests a processing-stage dependence of the measured phenomenon. Rana (2026) similarly identified late-layer differences between successful and failed lexical suppression, but used baseline token probability rather than cue–target distance. The two observations are related without implying an identical mechanism. Layer-wise readouts do not identify where a causal mechanism originates. The effects of probe calibration, decoding geometry, and the relation between intermediate representations and final outputs require further investigation.
 
 ### 4.4 Relationship to prior studies and machine psychology
 
-Psychology-inspired controlled experiments offer a means of characterizing language-model behavior without assuming that models possess human-like thoughts. Human white-bear experiments motivate questions about suppression, but our results do not establish the same psychological mechanism or a post-suppression rebound. Work on introspection and verbalizable representations motivates examining concept-related internal signals under natural-language directives. The Yale study addresses persistent concept recoverability, while the present study emphasizes continuous cue–target semantic distance and a direct comparison of promotion and suppression. Other work on contextual interference and baseline token probability provides complementary accounts of why negative constraints may fail. A full novelty assessment requires checking the exact designs and analyses of those studies.
+Psychology-inspired controlled experiments offer a means of characterizing language-model behavior without assuming that models possess human-like thoughts. Human white-bear experiments motivate questions about suppression, but our results do not establish the same psychological mechanism or a post-suppression rebound. Lindsey (2025) and Gurnee et al. (2026) motivate examining concept-related internal signals under natural-language directives. Gurnee et al.'s results on prompt sensitivity also suggest that the observed asymmetry should be tested with alternative formulations of suppression and promotion. The Yale study addresses persistent concept recoverability, while the present study emphasizes continuous cue–target semantic distance and a direct comparison of promotion and suppression. Other work on contextual interference and baseline token probability provides complementary accounts of why negative constraints may fail. A full novelty assessment requires checking the exact designs and analyses of those studies.
 
 ### 4.5 Limitations and future work
 
@@ -42,7 +42,7 @@ Future work should replicate the two central findings across model families, alt
 
 第一の主要な発見は、概念制御指示の効果が対象概念とCueとの意味的関係に応じて変化することである。Ramnauth and Scassellati（2026）は、対象概念への明示的言及を回避できても、その情報が内部表現から読み出し可能な場合があることを示した。本研究はこれを補完し、対象概念名を全指示条件で提示した場合に、意味的文脈が概念関連指標の変化をどのように制約するかを問う。
 
-一つの解釈として、意味的に近いCueが対象概念に関連する表現を支持するため、抑制が困難になる可能性がある。促進については、近いCueでは基準となる活性化が強く、追加的に増大する余地が小さい可能性がある。これらは観察結果と整合する仮説であるが、具体的な競合機構や天井効果を直接検証したものではない。また、意味的距離は埋め込みに基づく測定値であり、意味的連合の因果的な強さを直接測定するものではない。
+一つの解釈として、意味的に近いCueが対象概念に関連する表現を支持するため、抑制が困難になる可能性がある。3Bの最も近い20%のCueにおいてProbeの平均抑制効果がほぼゼロとなったことはこの解釈と整合する。ただし、同じ区間でもLogit Lensと回答距離には抑制効果が見られた。促進については、近いCueでは基準となる活性化が強く、追加的に増大する余地が小さい可能性がある。これらは観察結果と整合する仮説であるが、具体的な競合機構や天井効果を直接検証したものではない。また、意味的距離は埋め込みに基づく測定値であり、意味的連合の因果的な強さを直接測定するものではない。
 
 検定した区間で系統的な逆転が有意に確認されなかったことは、抑制の減弱と逆説的な活性化を区別する必要性を示す。個別の逆転が生じないことや、他の課題でも平均的な逆転が起こり得ないことを示すものではない。
 
@@ -56,13 +56,13 @@ Neutralを基準に考えると、促進は遠いCueに対する対象概念関�
 
 ### 4.3 モデル規模と層による違い
 
-モデル間比較と層別分析は二つの中心的発見の性質を明らかにする補完的分析である。3Bで抑制効果の距離依存性と相関変調の非対称性が強くなったことは、このモデル系列では規模の増大に伴って意味的文脈への感受性が異なることを示唆する。ただし、モデルはアーキテクチャの詳細や学習の結果も異なるため、パラメータ数のみを原因として分離できない。
+モデル間比較と層別分析は、二つの中心的発見がどのような条件で顕著になるかを明らかにする。3Bで抑制効果の距離依存性と相関変調の非対称性が強くなったことは、このモデル系列では規模の増大に伴って意味的文脈への感受性が異なることを示唆する。ただし、モデルはアーキテクチャの詳細や学習の結果も異なるため、パラメータ数のみを原因として分離できない。
 
-抑制効果の距離依存性が後半層で顕著になったことは、観察された現象が内部処理段階に依存することを示唆する。これはSemantic Gravity Wellsを含む文脈制御・否定制約の研究と関連するが、説明変数と課題は異なる。層別読み出しから因果機構の発生箇所を特定することはできない。Probeの校正、読み出し空間の性質、中間表現と出力との関係についてさらに検討が必要である。
+抑制効果の距離依存性が後半層で顕著になったことは、観察された現象が内部処理段階に依存することを示唆する。Rana（2026）も語彙的抑制の成否に関する後半層の差を報告したが、説明変数はCue–X間距離ではなく基準生成確率であった。両知見は関連するものの、同一機構を示すわけではない。層別読み出しから因果機構の発生箇所を特定することはできない。Probeの校正、読み出し空間の性質、中間表現と出力との関係についてさらに検討が必要である。
 
 ### 4.4 先行研究と機械心理学との関係
 
-心理学に着想を得た統制実験は、LLMが人間のような思考を持つことを前提とせず、振る舞いの性質を分析する方法となる。人間の白熊実験は思考抑制に関する研究課題の着想源だが、本研究は同一の心理機構や抑制後の反跳を立証するものではない。内省や言語化可能な表現に関する研究は自然言語指示下での内部概念指標の分析を動機づける。Yaleの研究が概念情報の残存に着目したのに対し、本研究は連続的なCue–X間距離と促進・抑制の直接比較に重点を置く。文脈干渉や基準生成確率に関する研究も否定制約が失敗する理由について相補的な知見を提供する。最終的な新規性の評価には各論文の実験設計と分析の精査が必要である。
+心理学に着想を得た統制実験は、LLMが人間のような思考を持つことを前提とせず、振る舞いの性質を分析する方法となる。人間の白熊実験は思考抑制に関する研究課題の着想源だが、本研究は同一の心理機構や抑制後の反跳を立証するものではない。Lindsey（2025）とGurneeら（2026）の研究は自然言語指示下での内部概念指標の分析を動機づける。特にGurneeらが報告した指示表現への依存性は、今回の非対称性を異なる促進・抑制指示でも検証する必要性を示唆する。Yaleの研究が概念情報の残存に着目したのに対し、本研究は連続的なCue–X間距離と促進・抑制の直接比較に重点を置く。文脈干渉や基準生成確率に関する研究も否定制約が失敗する理由について相補的な知見を提供する。最終的な新規性の評価には各論文の実験設計と分析の精査が必要である。
 
 ### 4.5 限界と今後の課題
 

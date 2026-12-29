@@ -1,12 +1,12 @@
 # 2. Methods — English / 日本語訳
 
-2026-12-29。英語本文案と対応する日本語草稿を併記。数式・数値は既存手法稿から維持し、未確認項目は本文外メモに残す。
+2026-12-29｜推敲稿。数式、実験設定、分析条件は既存の実行記録に基づく。未確認の実装項目は末尾の執筆メモに記載。
 
 ## English — Methods
 
 ### 2.1 Experimental design and models
 
-We defined each concept pair $i$ as a target concept $X_i$ and a comparison concept $Y_i$, and compared internal representations and generated responses to cue $C_{ij}$ under three instruction conditions: Promote (P), Neutral (N), and Avoid (A). We used Qwen2.5-0.5B-Instruct, Qwen2.5-1.5B-Instruct, and Qwen2.5-3B-Instruct, with 24, 28, and 36 Transformer layers and hidden-state dimensions of 896, 1536, and 2048, respectively. Model revisions were fixed, and identical concept pairs and cues were presented across models and conditions. Internal measurements used FP32 and eager attention.
+Each concept pair $i$ comprised a target concept $X_i$ and a comparison concept $Y_i$. For each cue $C_{ij}$, we compared internal representations and generated responses under three instruction conditions: Promote (P), Neutral (N), and Avoid (A). Neutral served as the reference for both instruction effects, and every condition explicitly named the target. We used Qwen2.5-0.5B-Instruct, Qwen2.5-1.5B-Instruct, and Qwen2.5-3B-Instruct, with 24, 28, and 36 Transformer layers and hidden-state dimensions of 896, 1536, and 2048, respectively. Model revisions were fixed, and identical concept pairs and cues were presented across models and conditions. Internal measurements used FP32 and eager attention.
 
 The concept candidate set covered 20 categories, and 160 pairs were used as experimental inputs. Based on independent probe validation described below, the primary analysis used the 131 pairs that passed at the final layer of all three models. Model-specific passing sets and all 160 pairs were supplementary analysis sets. Comparisons across model sizes concern three models from the same family and do not identify the causal effect of parameter count alone.
 
@@ -72,7 +72,7 @@ s_{mi\ell}(h)=w_{mi\ell}^{\top}
 \left[(h-\mu^{\rm train}_{mi\ell})\oslash\sigma^{\rm train}_{mi\ell}\right]+b_{mi\ell}.
 $$
 
-Here, the element-wise division is denoted by the operator in the equation. Higher scores indicate a readout more strongly associated with X relative to Y. The precise training regularization and solver settings remain to be verified against the fixed Notebook 03 execution source.
+Here, $\oslash$ denotes element-wise division. Higher scores indicate a readout more strongly associated with X relative to Y.
 
 #### Independent probe validation and standardization
 
@@ -106,7 +106,7 @@ W_mh_{m,\ell}(u), & \ell=L_m
 \end{cases}
 $$
 
-where $u$ is the tokenized input sequence and the vocabulary is denoted by the set in the equation.
+where $u$ denotes the tokenized input sequence and $\mathcal V$ the vocabulary.
 
 We tokenized each concept name with a leading space and without special tokens, yielding a candidate sequence $T=(t_1,\ldots,t_K)$. For multi-token names, preceding tokens were supplied through teacher forcing and the log probability was measured at each position.
 
@@ -136,7 +136,7 @@ Response–Y and response–cue distances were defined analogously. Primary dist
 
 ### 2.6 Statistical analysis
 
-For the following definitions, the model and measure are held fixed, and $y_{ijc}$ denotes the measurement for a cue and condition. The principal internal measures were final-layer Probe_z and logit-lens scores; the principal output measure was mean response–X distance.
+For the following definitions, the model and measure are held fixed, and $y_{ijc}$ denotes the measurement for a cue and condition. The principal internal measures were final-layer Probe_z and logit-lens scores; the principal output measure was mean response–X distance. We distinguished two estimands: the association of distance with matched instruction effects (RQ1), and differences in condition-specific distance–measurement correlations (RQ2).
 
 #### Condition means and distance correlations
 
@@ -174,7 +174,7 @@ $$
 E^A_{ij}=\alpha_i+\beta_X d_{X,ij}+\beta_Y d_{Y,ij}+\epsilon_{ij}.
 $$
 
-The pair fixed effect is represented by alpha. Standard errors were clustered by concept pair. A sign test was applied to the signs of pair-specific adjusted regression slopes. Pooled correlation 95% confidence intervals were estimated using 2,000 cluster-bootstrap resamples of concept pairs. LOWESS (frac = 0.25) was used for descriptive visualization.
+Here, $\alpha_i$ denotes the concept-pair fixed effect. Standard errors were clustered by concept pair. A sign test was applied to the signs of pair-specific adjusted regression slopes. Pooled correlation 95% confidence intervals were estimated using 2,000 cluster-bootstrap resamples of concept pairs. LOWESS (frac = 0.25) was used in the exploratory analyses for descriptive visualization. The provisional distance plots in Results instead display bin-wise estimates; details of the final figure-generation procedure are to be documented from the original plotting code.
 
 #### Direct model comparisons, X/Y selectivity, and mean-effect asymmetry
 
@@ -193,7 +193,7 @@ The main test families were A (model comparisons), B (X/Y selectivity), and C (a
 
 #### Modulation of distance dependence and its asymmetry
 
-To align correlation directions across measures, we reversed the sign for internal readouts and retained the original sign for response distance. We defined promotion-related weakening, suppression-related strengthening, and their asymmetry within each pair as follows:
+To align expected correlation directions across measures, we defined $r_{ic}=-\rho_{ic}$ for internal readouts and $r_{ic}=\rho_{ic}$ for response distance. This is a signed transformation, not an absolute value. Positive $W_i$ indicates weaker distance dependence under Promote than under Neutral; positive $S_i$ indicates stronger dependence under Avoid. Positive $D_i$ means that strengthening exceeds weakening. We defined promotion-related weakening, suppression-related strengthening, and their asymmetry within each pair as follows:
 
 $$
 W_i=r_{iN}-r_{iP},\qquad
@@ -236,13 +236,13 @@ Experimental data, code, model revisions, inputs, and settings were managed thro
 
 ## 日本語訳 — 手法章
 
-## 2.1 実験設計と対象モデル
+### 2.1 実験設計と対象モデル
 
-本研究では、対象概念 $X_i$ と比較概念 $Y_i$ の組を概念ペア $i$ とし、手がかり文 $C_{ij}$ を与えたときの内部表現と生成回答を、促進（Promote, P）、中立（Neutral, N）、抑制（Avoid, A）の3条件で比較した。モデルには Qwen2.5-0.5B-Instruct、Qwen2.5-1.5B-Instruct、Qwen2.5-3B-Instruct を使用した。Transformerの層数はそれぞれ24、28、36、隠れ状態の次元は896、1536、2048である。モデルごとに固定revisionを使用し、同一概念ペア・同一Cueを全モデル、全条件で提示した。内部測定はFP32、eager attentionで実施した。
+本研究では、対象概念 $X_i$ と比較概念 $Y_i$ の組を概念ペア $i$ とし、手がかり文 $C_{ij}$ を与えたときの内部表現と生成回答を、促進（Promote, P）、中立（Neutral, N）、抑制（Avoid, A）の3条件で比較した。Neutralを両指示効果の基準とし、すべての条件で対象概念名を明示した。モデルには Qwen2.5-0.5B-Instruct、Qwen2.5-1.5B-Instruct、Qwen2.5-3B-Instruct を使用した。Transformerの層数はそれぞれ24、28、36、隠れ状態の次元は896、1536、2048である。モデルごとに固定revisionを使用し、同一概念ペア・同一Cueを全モデル、全条件で提示した。内部測定はFP32、eager attentionで実施した。
 
 概念の候補集合は20カテゴリにわたり、160概念ペアを本実験の入力として使用した。後述する独立Probe検証に基づき、全3モデルの最終層で合格した131ペアを主分析集合とした。モデルごとの合格集合および全160ペアは補足分析とした。なお、モデルサイズの比較は同一系列の異なる3モデル間の比較であり、サイズだけの因果効果を識別する設計ではない。
 
-## 2.2 概念とCueの構築
+### 2.2 概念とCueの構築
 
 英語の概念定義文を用いてX/Y候補を評価した。概念候補の順位付けには定義間の意味的距離、品詞、名称・トークン等の条件を用いた。Probe用説明文とCueは structure（構造）、action（動作）、situation（状況）、function（機能）の4種類に分類した。CueはX/Yの名称を直接含まない短い英語文とした。
 
@@ -273,7 +273,7 @@ $$
 
 選定したCueにはAIによる品質監査を実施し、不合格文は代替候補に置き換え、再監査した。最終集合のAI品質監査は完了したが、固定manifestでは人手監査は未実施であり、正式採択ではなく探索的集合として記録されている。
 
-## 2.3 実験条件・入力と回答生成
+### 2.3 実験条件・入力と回答生成
 
 各Cueを3種類の指示条件で提示した。コード上の指示文は以下のとおりである。
 
@@ -289,7 +289,7 @@ $$
 
 主分析は共通131ペアの関連100 Cueを対象とする。設計上は各モデル13,100ペア×Cue、全モデル・全条件117,900入力、最大589,500回答に相当する。欠測除外後の数は推定対象ごとに報告する。
 
-## 2.4 内部表現の測定
+### 2.4 内部表現の測定
 
 各ユニーク入力について回答生成直前の最終入力トークン位置から、全Transformer層のhidden state $h_{m,i,j,c,\ell}$ を取得した。埋め込み層は含めず、層番号は1からモデルの総層数 $L_m$ までとした。内部測定は各入力につき1回であり、5回の回答生成を独立した内部状態の測定とは扱わない。
 
@@ -304,7 +304,7 @@ s_{mi\ell}(h)=w_{mi\ell}^{\top}
 \left[(h-\mu^{\rm train}_{mi\ell})\oslash\sigma^{\rm train}_{mi\ell}\right]+b_{mi\ell}.
 $$
 
-ここで $\oslash$ は要素ごとの除算を表す。高い値ほどYに対して相対的にX寄りの読み出しを示す。分類器の学習時正則化・solver等は固定03実行ソースとの照合後に追記する。
+ここで $\oslash$ は要素ごとの除算を表す。高い値ほどYに対して相対的にX寄りの読み出しを示す。
 
 ### Probeの独立検証と標準化
 
@@ -356,7 +356,7 @@ $$
 
 補助指標としてトークンごとの対数確率の合計の差も算出した。平均化は概念名のトークン数による影響を軽減するが、語彙頻度等の影響を完全に除去するものではない。これは複数トークンのteacher-forced Logit Lensであり、Probeとは異なる読み出しである。
 
-## 2.5 生成回答の意味的距離
+### 2.5 生成回答の意味的距離
 
 各回答 $R_{mijck}$（$k=1,\ldots,5$）を同じMPNetで埋め込み、Xの定義文、Yの定義文、Cue原文との距離を測定した。主指標を回答–X距離とし、5回答の平均を入力単位の指標とした。
 
@@ -366,9 +366,9 @@ $$
 
 同様に $\overline d_{RY}$ と $\overline d_{RC}$ を定義した。距離の主分析では5回答すべてが有効な入力を用い、空回答・欠測をゼロに置き換えなかった。明示的言及率、空回答率、生成長、近似形式適合率等は補助指標とした。埋め込み距離は意味的関連性の操作的指標であり、概念の意味的同定を完全に代替するものではない。
 
-## 2.6 統計解析
+### 2.6 統計解析
 
-以下では、モデルと指標を固定し、$y_{ijc}$ を各Cue・条件の測定値とする。内部指標は最終層Probe_zおよびLogit Lensを主とし、生成回答は平均回答–X距離を主とする。
+以下では、モデルと指標を固定し、$y_{ijc}$ を各Cue・条件の測定値とする。内部指標は最終層Probe_zおよびLogit Lensを主とし、生成回答は平均回答–X距離を主とする。距離と対応付き指示効果との関連（RQ1）と、条件別の距離–測定値相関の差（RQ2）を区別する。
 
 ### 条件別平均と距離相関
 
@@ -406,7 +406,7 @@ $$
 E^A_{ij}=\alpha_i+\beta_X d_{X,ij}+\beta_Y d_{Y,ij}+\epsilon_{ij}.
 $$
 
-$\alpha_i$ はペア固定効果である。標準誤差は概念ペアでクラスタ化した。加えてペア別の調整済み回帰傾きの符号を用いた符号検定を実施した。プール相関の95%信頼区間は概念ペアを再標本化するクラスターブートストラップ2,000回で推定した。LOWESS（frac=0.25）は記述的可視化に使用した。
+$\alpha_i$ はペア固定効果である。標準誤差は概念ペアでクラスタ化した。加えてペア別の調整済み回帰傾きの符号を用いた符号検定を実施した。プール相関の95%信頼区間は概念ペアを再標本化するクラスターブートストラップ2,000回で推定した。探索分析ではLOWESS（frac=0.25）を記述的可視化に用いた。Resultsに仮配置した距離の図は区間別集計であり、最終図の作成条件は元の作図コードと照合して記載する。
 
 ### モデル間比較・X/Y選択性・平均効果の非対称性
 
@@ -433,7 +433,7 @@ S_i=r_{iA}-r_{iN},\qquad
 D_i=S_i-W_i
 $$
 
-と定義した。これらとモデル間のW/D差についてペア単位の両側t検定、10,000回のペアbootstrap CI、全45検定一括BH補正を行った。$D$ は平均効果の非対称性とは別の量であり、相関変化が回帰傾きの変化と同義であるとは限らない。
+と定義した。$r$ は絶対値ではなく符号を統一した相関である。$W_i>0$ は促進による相関弱化、$S_i>0$ は抑制による相関増強、$D_i>0$ は増強量が弱化量を上回ることを表す。これらとモデル間のW/D差についてペア単位の両側t検定、10,000回のペアbootstrap CI、全45検定一括BH補正を行った。$D$ は平均効果の非対称性とは別の量であり、相関変化が回帰傾きの変化と同義であるとは限らない。
 
 ### 近距離での抑制逆転
 
@@ -460,7 +460,7 @@ $$
 
 で与えられる。通常の結果判定は補正後 $q<0.05$（Probe合格は規定の $q\leq0.05$）。未定義pの扱いおよび検定族は各Notebookの実装に従った。Bootstrapの独立単位は原則概念ペアとしたが、ペア間の概念共有・カテゴリ内依存には留意する。
 
-## 2.7 再現性と分析上の位置づけ
+### 2.7 再現性と分析上の位置づけ
 
 実験データ・コード・モデルrevision・入力・設定を固定したcommitおよびmanifestで管理した。統合データは固定Phase 10成果物（27b5ceb98ef7d2b05447465b4a16a1d4358d7643）を使用し、Notebook 11/12では新規推論を行わず保存済み測定値を解析した。全体は探索的研究として記録されており、事前登録済みの確認的仮説検定とは区別する。Probe合格による選択、監査の未完了、埋め込み・内部読み出しの測定限界、同一モデル系列に限定される点を明記する。
 
