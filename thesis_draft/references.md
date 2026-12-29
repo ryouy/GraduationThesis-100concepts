@@ -32,3 +32,7 @@
 - Verbalizable Representations Form a Global Workspace in Language Models. https://www.transformer-circuits.pub/2026/workspace/
 
 MPNet、Sentence Transformers、Spearman、Benjamini–Hochberg、bootstrap等の引用も必要に応じ追加する。新規性の確定には関連研究の本文精査が必要。未確認の文献の具体的発見を断定しない。
+
+## Yale・概念抑制と内部表現の残存（原論文確認済み）
+
+Ramnauth, R., & Scassellati, B. (2026). The Attentional White Bear: Persistent But Attenuated Concept Recoverability in Transformer Language Models. *Proceedings of EMNLP 2026*, 36600–36614. https://aclanthology.org/2026.emnlp-main.1609/ — 2026年10月24–29日。プレプリント https://arxiv.org/abs/2605.28639 とは題名が異なるため会議版を優先。
