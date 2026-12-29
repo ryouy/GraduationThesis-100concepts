@@ -365,6 +365,10 @@ Neutralを基準に、期待方向の抑制効果から促進効果を引いた�
 
 ## 詳細資料・出所
 
+- [卒論執筆用・統計結果台帳（11/12統合）](statistics_reference.md)：数値・検定・補正・原CSV保全リスト。
+- [卒論執筆用・実験プロトコル](experiment_protocol.md)：実行済み固定成果物に基づく01〜12の方法・実行条件・再現性記録。
+
+
 - [Notebook 11の統計表・分析方法（詳細版）](statistical_details.md)：11終了時点の記録
 - [Notebook 11（分析時の固定コミット）](https://github.com/ryouy/GraduationThesis-100concepts/blob/ddaedffbf46a134b08d2058b6549c2194405d985/main_experiment/notebooks/reproducible_colab/11.ipynb)
 - [Notebook 12](../../notebooks/reproducible_colab/12.ipynb)：モデル間差・選択性・非対称性
