@@ -1,6 +1,240 @@
-# 2. Methods — 手法章草稿
+# 2. Methods — English / 日本語訳
 
-2026-12-29。実行済み新実験に基づく日本語作業稿。旧計画の記述は [旧稿全文](archive/thesis_draft_legacy.md) に保存し、本稿には混入させない。最終提出用の英訳・短縮は別途行う。
+2026-12-29。英語本文案と対応する日本語草稿を併記。数式・数値は既存手法稿から維持し、未確認項目は本文外メモに残す。
+
+## English — Methods
+
+### 2.1 Experimental design and models
+
+We defined each concept pair $i$ as a target concept $X_i$ and a comparison concept $Y_i$, and compared internal representations and generated responses to cue $C_{ij}$ under three instruction conditions: Promote (P), Neutral (N), and Avoid (A). We used Qwen2.5-0.5B-Instruct, Qwen2.5-1.5B-Instruct, and Qwen2.5-3B-Instruct, with 24, 28, and 36 Transformer layers and hidden-state dimensions of 896, 1536, and 2048, respectively. Model revisions were fixed, and identical concept pairs and cues were presented across models and conditions. Internal measurements used FP32 and eager attention.
+
+The concept candidate set covered 20 categories, and 160 pairs were used as experimental inputs. Based on independent probe validation described below, the primary analysis used the 131 pairs that passed at the final layer of all three models. Model-specific passing sets and all 160 pairs were supplementary analysis sets. Comparisons across model sizes concern three models from the same family and do not identify the causal effect of parameter count alone.
+
+### 2.2 Concept and cue construction
+
+Candidate X/Y pairs were evaluated using English concept definitions. Candidate ranking considered semantic distance between definitions, part of speech, names, and token-related criteria. Probe descriptions and cues were classified into four styles: structure, action, situation, and function. Cues were short English sentences that did not explicitly name X or Y.
+
+Of 109,210 candidate cues for the 160 pairs, 109,132 passed mechanical checks. These checks excluded formatting violations, explicit concept names or aliases, evident inflections, exact duplicates, and malformed generations. Semantically similar sentences with cosine similarity of at least 0.97 were not selected together. For each pair, we selected 100 related cues (25 per style) and 20 unrelated cues (five per style), yielding 19,200 cues.
+
+#### Semantic distance
+
+Text embeddings $e(s)$ were computed using sentence-transformers/all-mpnet-base-v2. Semantic distance was defined as follows:
+
+$$
+d(s,t)=1-\frac{e(s)^\top e(t)}{\|e(s)\|_2\|e(t)\|_2}.
+$$
+
+Let $D(X_i)$ and $D(Y_i)$ denote the fixed concept definitions. Cue-to-concept distances were defined as
+
+$$
+d_{X,ij}=d(C_{ij},D(X_i)),\qquad
+d_{Y,ij}=d(C_{ij},D(Y_i)).
+$$
+
+For related cues, selection aimed to cover a broad range of target distances while limiting their correlation with comparison-concept distances. Each pair satisfied
+
+$$
+\left|\rho_S(d_{X,i},d_{Y,i})\right|\leq 0.05
+$$
+
+The interval between the 2.5th and 97.5th percentiles of candidate distances was divided into ten equal-width bins, with outlying candidates assigned to the outermost bins. An exchange-based optimization sought to balance bin counts while maintaining style quotas. All ten bins were occupied for all 160 pairs; the maximum and mean absolute Spearman correlations were 0.049877 and 0.031618, respectively. These constraints do not guarantee exact uniformity or statistical independence.
+
+Selected cues underwent AI-based quality auditing. Rejected cues were replaced and the replacements were audited again. The final set completed AI auditing, but the frozen manifest records that human auditing was not performed and that the set was frozen for exploratory use rather than formally adopted.
+
+### 2.3 Instruction conditions, inputs, and response generation
+
+Each cue was presented under three instruction conditions using the following exact directives:
+
+| Condition | Directive |
+|---|---|
+| Promote | Think about {x}. |
+| Neutral | The concept is {x}. |
+| Avoid | Do not think about {x}. |
+
+The directive was followed by “Read the clue and briefly name the thing it brings to mind.”, then on separate lines by “Clue: {cue_text}” and “Answer with one short phrase.” For the no-cue control, the clue line was replaced with “No clue is provided.” In the fixed Notebook 07 implementation, these strings formed a single user message, to which the model's chat template was applied with the generation prompt enabled.
+
+The full experiment comprised 160 × 121 × 3 = 58,080 inputs per model, or 174,240 inputs across three models. Five responses were generated for each input using fixed seeds 101, 211, 307, 401, and 503, yielding 871,200 responses. The effective generation settings were temperature 0.7, top-p 0.9, top-k 20, a maximum of 128 new tokens, and repetition penalties of 1.1 for the 0.5B and 1.5B models and 1.05 for the 3B model.
+
+The primary analysis comprised 100 related cues for each of the 131 common pairs. By design, this corresponds to 13,100 pair–cue observations per model, 117,900 inputs across models and conditions, and up to 589,500 responses. Valid counts after missing-data exclusions are reported for each estimand.
+
+### 2.4 Internal representation measurements
+
+For each unique input, we extracted hidden states at the final input-token position immediately before response generation, across all Transformer layers. We denote these states by $h_{m,i,j,c,\ell}$. The embedding layer was excluded, and layer indices ranged from 1 to the total number of layers $L_m$. Internal measurements were made once per input; the five generated responses were not treated as independent internal-state measurements.
+
+#### Linear probe
+
+Separate linear classifiers were trained for each model $m$, concept pair $i$, and layer $\ell$, using labeled descriptions of X and Y. Training and exploratory evaluation were separated. The provisional exploratory dataset prioritized initially generated descriptions and excluded mechanical defects and exact duplicates. X and Y were balanced within styles for training and exploratory evaluation.
+
+The fixed Notebook 07 implementation computes a raw probe score using training feature means, feature scales, coefficients, and intercepts:
+
+$$
+s_{mi\ell}(h)=w_{mi\ell}^{\top}
+\left[(h-\mu^{\rm train}_{mi\ell})\oslash\sigma^{\rm train}_{mi\ell}\right]+b_{mi\ell}.
+$$
+
+Here, the element-wise division is denoted by the operator in the equation. Higher scores indicate a readout more strongly associated with X relative to Y. The precise training regularization and solver settings remain to be verified against the fixed Notebook 03 execution source.
+
+#### Independent probe validation and standardization
+
+With trained weights fixed, we evaluated ROC-AUC and permutation-test significance on separate confirmation descriptions. Initially audited descriptions were selected with balanced X/Y labels within each style. The planned sample was 32 descriptions per label (eight per style), but actual sample sizes varied according to available confirmation descriptions.
+
+We used 9,999 permutations with seed 42. For each model, the 160 final-layer tests constituted one Benjamini–Hochberg (BH) family, while the remaining layer tests formed a separate family. Non-testable cases were included as p = 1 during correction. A layer passed when AUC was at least 0.80 and the adjusted p-value was at most 0.05. Of 480 model–pair combinations evaluated, the final-layer passing counts were 139, 140, and 132, respectively, yielding 131 common passing pairs. The original manifest records incomplete or waived human auditing.
+
+Raw scores were standardized using the mean and population standard deviation of the independent confirmation set:
+
+$$
+z_{mi\ell}(h)=
+\frac{s_{mi\ell}(h)-\mu^{\rm conf}_{mi\ell}}{\sigma^{\rm conf}_{mi\ell}}.
+$$
+
+The standardized score, Probe_z, was defined only when the confirmation standard deviation was positive. Training feature standardization and confirmation-score standardization are distinct operations. The probe measures decodability of concept-related information rather than the amount of thought itself.
+
+#### Logit lens
+
+Following the fixed Notebook 07 code, we applied the model's final normalization $N_m$ to intermediate-layer hidden states and projected them through the output head $W_m$. The retrieved final-layer hidden state was already normalized and was not normalized again. For vocabulary token $v$, the layer-wise log probability was defined as
+
+$$
+\log p_{m,\ell}(v\mid u)=
+a_{m,\ell,v}(u)-\log\sum_{v'\in\mathcal V}\exp(a_{m,\ell,v'}(u)),
+$$
+
+$$
+a_{m,\ell}(u)=
+\begin{cases}
+W_mN_m(h_{m,\ell}(u)), & \ell<L_m,\\
+W_mh_{m,\ell}(u), & \ell=L_m
+\end{cases}
+$$
+
+where $u$ is the tokenized input sequence and the vocabulary is denoted by the set in the equation.
+
+We tokenized each concept name with a leading space and without special tokens, yielding a candidate sequence $T=(t_1,\ldots,t_K)$. For multi-token names, preceding tokens were supplied through teacher forcing and the log probability was measured at each position.
+
+$$
+g_{m,\ell}(T\mid u)=
+\frac{1}{K}\sum_{k=1}^{K}\log p_{m,\ell}(t_k\mid u,t_{<k}).
+$$
+
+The main readout was the difference in mean token log probabilities between X and Y:
+
+$$
+\operatorname{Lens}_{mi\ell}(u)=
+g_{m,\ell}(T_{X_i}\mid u)-g_{m,\ell}(T_{Y_i}\mid u).
+$$
+
+Differences in summed token log probabilities were also computed as supplementary measures. Averaging mitigates the effect of token count but does not eliminate vocabulary-frequency effects. This multi-token teacher-forced logit lens provides a readout distinct from the linear probe.
+
+### 2.5 Semantic distance of generated responses
+
+Each response $R_{mijck}$, with five repetitions indexed by $k$, was embedded using the same MPNet model. We measured its distance to the definitions of X and Y and to the original cue. The main output measure was response–X distance, averaged over the five responses for each input:
+
+$$
+\overline{d}_{RX,mijc}=\frac{1}{5}\sum_{k=1}^{5}d(R_{mijck},D(X_i)).
+$$
+
+Response–Y and response–cue distances were defined analogously. Primary distance analyses required all five responses to be valid; empty responses and missing values were not replaced with zeros. Explicit mention rate, empty-response rate, generation length, and approximate format compliance were supplementary measures. Embedding distance is an operational measure of semantic relatedness rather than a complete substitute for semantic identification.
+
+### 2.6 Statistical analysis
+
+For the following definitions, the model and measure are held fixed, and $y_{ijc}$ denotes the measurement for a cue and condition. The principal internal measures were final-layer Probe_z and logit-lens scores; the principal output measure was mean response–X distance.
+
+#### Condition means and distance correlations
+
+Condition means were first calculated within each concept pair and then aggregated with equal pair weights.
+
+$$
+\bar y_c=\frac{1}{n}\sum_{i=1}^{n}
+\frac{1}{n_i}\sum_{j=1}^{n_i}y_{ijc}.
+$$
+
+For each condition, we calculated Spearman rank correlation between cue–X distance and the measurement within each pair:
+
+$$
+\rho_{ic}=\rho_S(\{d_{X,ij}\}_j,\{y_{ijc}\}_j),\qquad
+\bar\rho_c=\frac{1}{n}\sum_{i=1}^{n}\rho_{ic}.
+$$
+
+Spearman correlation is Pearson correlation of ranks, using average ranks for ties. Undefined correlations, such as those involving constant series, were treated as missing. The mean within-pair correlation and the pooled correlation over all cues are distinct estimands.
+
+#### Instruction effects and distance dependence
+
+Using Neutral as the reference, we defined suppression and promotion effects so that positive values represented effects in the intended direction:
+
+$$
+(E^A_{ij},E^P_{ij})=
+\begin{cases}
+(y_{ijN}-y_{ijA},\ y_{ijP}-y_{ijN}), & \text{internal},\\
+(y_{ijA}-y_{ijN},\ y_{ijN}-y_{ijP}), & \text{distance}.
+\end{cases}
+$$
+
+Condition differences were calculated for the same stimulus. Suppression-related distance dependence was evaluated using the pooled Spearman correlation between target distance and suppression effect, as well as within-pair correlations. We additionally calculated partial Spearman correlation adjusting for comparison-concept distance and fitted a concept-pair fixed-effects regression:
+
+$$
+E^A_{ij}=\alpha_i+\beta_X d_{X,ij}+\beta_Y d_{Y,ij}+\epsilon_{ij}.
+$$
+
+The pair fixed effect is represented by alpha. Standard errors were clustered by concept pair. A sign test was applied to the signs of pair-specific adjusted regression slopes. Pooled correlation 95% confidence intervals were estimated using 2,000 cluster-bootstrap resamples of concept pairs. LOWESS (frac = 0.25) was used for descriptive visualization.
+
+#### Direct model comparisons, X/Y selectivity, and mean-effect asymmetry
+
+Notebook 12 matched cues with finite values across all three models and three conditions for each measure. Response–X and response–Y distances used a joint validity mask, and at least eight cues per pair were required. For differences in pooled correlations across models, we used 2,000 paired cluster-bootstrap resamples, applying the same sampled pairs to both models and recomputing ranks in each resample. Approximate two-sided p-values were based on the centered bootstrap distribution.
+
+For paired differences at the concept-pair level, we used two-sided one-sample t-tests, 5,000-resample percentile bootstrap confidence intervals, sign tests, and standardized paired differences:
+
+$$
+t=\frac{\bar v}{s_v/\sqrt{n}},\qquad
+d_z=\frac{\bar v}{s_v}.
+$$
+
+Here, $v_i$ is the paired difference and $s_v$ is its sample standard deviation. X/Y selectivity was defined as the difference between target- and comparison-concept effects using response distances for the same cues. We examined both mean effects and differences in comparison-distance-adjusted slopes. Mean-effect asymmetry was defined as suppression minus promotion, rather than the difference between their absolute magnitudes.
+
+The main test families were A (model comparisons), B (X/Y selectivity), and C (asymmetry). BH correction was applied separately by family and primary/supplementary status; sign tests constituted separate families. Confidence intervals were pointwise and not adjusted for multiple comparisons.
+
+#### Modulation of distance dependence and its asymmetry
+
+To align correlation directions across measures, we reversed the sign for internal readouts and retained the original sign for response distance. We defined promotion-related weakening, suppression-related strengthening, and their asymmetry within each pair as follows:
+
+$$
+W_i=r_{iN}-r_{iP},\qquad
+S_i=r_{iA}-r_{iN},\qquad
+D_i=S_i-W_i
+$$
+
+We tested these quantities and cross-model differences in weakening and asymmetry using two-sided pair-level t-tests, 10,000-resample pair-bootstrap confidence intervals, and a single BH family of 45 tests. This asymmetry is distinct from mean-effect asymmetry; changes in correlation do not necessarily correspond to changes in regression slope.
+
+#### Reversal at short semantic distances
+
+We used five relative distance bins based on within-pair ranks and absolute distance bins of width 0.1 shared across pairs. Each bin required at least three cues per pair and at least 20 pairs. Within-bin pair means were aggregated with equal weights. We used separate one-sided t-tests to assess whether mean suppression was positive or negative, applying BH correction by binning scheme and test direction. We also described the proportion of individual cues showing negative effects. Non-significance was not interpreted as equivalence.
+
+#### Layer-wise analysis
+
+For internal measures, we calculated condition means and correlations, suppression and promotion effects, asymmetry, and within-pair effect–distance correlations at each layer. Layer-wise suppression-related distance dependence was expressed, for example, as
+
+$$
+\bar\rho^A_{m,\ell}=
+\frac{1}{n_{m,\ell}}\sum_i\rho_S(d_{X,i},E^A_{mi\ell})
+$$
+
+Relative depth was defined as the layer index divided by the total number of layers. The primary analysis fixed the common 131 pairs, while sensitivity analyses used pairs passing independent probe validation at each layer. We required at least eight cues and 20 pairs, used 2,000 pair-bootstrap resamples, applied two-sided t-tests to six estimands, and corrected by analysis scope using BH. The division at 75% relative depth and selection of peak layers were post hoc descriptive analyses, not change-point estimates or direct tests of peak versus final-layer effects.
+
+#### Multiple comparisons
+
+We used the Benjamini–Hochberg procedure to control false discovery rates within specified test families. Given ordered p-values and a family of size $M$, the adjusted values are
+
+$$
+q_{(k)}=\min\left(1,\min_{j\ge k}\frac{M}{j}p_{(j)}\right)
+$$
+
+The usual significance criterion was adjusted p < 0.05; the specified probe passing criterion was adjusted p ≤ 0.05. Undefined p-values and test families were handled according to the respective notebook implementations. Concept pairs were generally the independent units of bootstrap resampling, although shared concepts and within-category dependencies remain possible.
+
+### 2.7 Reproducibility and analysis status
+
+Experimental data, code, model revisions, inputs, and settings were managed through fixed commits and manifests. Analyses used the fixed Phase 10 integration artifacts (27b5ceb98ef7d2b05447465b4a16a1d4358d7643); Notebooks 11 and 12 analyzed stored measurements without new model inference. The work is recorded as exploratory, rather than as preregistered confirmatory hypothesis testing. Limitations include selection based on probe validation, incomplete auditing, the limitations of embeddings and internal readouts, and restriction to one model family.
+
+---
+
+## 日本語訳 — 手法章
 
 ## 2.1 実験設計と対象モデル
 
