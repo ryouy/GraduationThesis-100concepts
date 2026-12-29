@@ -14,7 +14,8 @@
 | [abstract.md](abstract.md) | 実測結果に基づく英文要旨・日本語訳 |
 | [introduction.md](introduction.md) | 旧イントロ原文（英語・和訳）と新案（日本語・英語）を併記 |
 | [methods.md](methods.md) | 実行済み実験の英文手法章・日本語訳・数式・統計分析 |
-| [results.md](results.md) | 二本柱を中心とした結果章・英文和訳 |
+| [results.md](results.md) | 二本柱を中心とした結果章・英文和訳・報告PDFの図12枚を仮配置 |
+| [figures/](figures/) | 報告PDFから抽出した暫定図12枚・出所一覧 |
 | [discussion.md](discussion.md) | 先行研究との接続・解釈・限界・英文和訳 |
 | [conclusion.md](conclusion.md) | 二本柱の結論・英文和訳 |
 | [references.md](references.md) | 旧稿文献と新しい関連研究候補 |
