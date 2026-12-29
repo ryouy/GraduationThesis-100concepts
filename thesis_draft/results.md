@@ -30,9 +30,9 @@ In the 3B model, D was .114 for Probe_z (95% CI [.093, .134]), .243 for the logi
 
 A complementary contrast examined mean effect magnitudes rather than changes in correlations. Suppression exceeded promotion in eight of nine model–measure combinations, with the 0.5B probe again an exception. The two asymmetry measures address different estimands and should not be conflated.
 
-![Promotion–suppression asymmetry](figures/fig3_asymmetry.png)
+![Promotion–suppression asymmetry](figures/fig3_asymmetry_slope.svg)
 
-*Figure 3. Promotion-related weakening W versus suppression-related strengthening S. The diagonal represents W = S; points above it indicate D > 0. Statistical evidence for asymmetry comes from the paired D tests, not from visual overlap of the marginal error bars.*
+*Figure 3. Mean weakening W (Promote) and strengthening S (Avoid) of distance dependence across 131 concept pairs. Each line connects estimates for the same model and measure; upward slopes indicate D = S − W > 0. Uncertainty is reported through the direct paired D tests in the text (BH-adjusted; seven of nine contrasts significant and positive).*
 
 ### 3.3 Model size as a modifier of semantic constraints
 
@@ -74,9 +74,9 @@ The condition-specific rank correlations were relatively similar in early and in
 
 別の補完的分析では、相関変化ではなく平均効果の大きさを直接比較した。9組中8組で抑制効果が促進効果を有意に上回り、0.5BのProbeが例外であった。平均効果の非対称性と相関変調の非対称性は異なる推定対象である。
 
-![促進・抑制の非対称性](figures/fig3_asymmetry.png)
+![促進・抑制の非対称性](figures/fig3_asymmetry_slope.svg)
 
-*図3. 促進による相関弱化量Wと抑制による相関増強量S。対角線はW = S、上側はD > 0。非対称性の統計的根拠はエラーバーの重なりではなくDの対応差検定に基づく。*
+*図3. 131概念ペアにおける促進の相関弱化量Wと抑制の相関増強量Sの平均。同一モデル・指標の推定値を線で結び、右上がりはD = S − W > 0を示す。非対称性の統計的根拠は本文のDの対応差検定（BH補正後9組中7組で有意に正）による。*
 
 ### 3.3 意味的制約のモデル規模による違い
 
@@ -92,6 +92,6 @@ The condition-specific rank correlations were relatively similar in early and in
 
 ## 執筆メモ（本文外）
 
-- 8ページ版は図1・2（3Bの例示）、図3（全3モデルの非対称性）、図4（全3モデルの層別距離依存性）の4枚。残り8枚は[図の保管場所](figures/)に保持し、本文中の図番号とは区別する。
-- 3Bは最大規模のモデルとして例示する。他モデルの結果も本文に明記する。図3の対角線は等値であり、直接検定Dが非対称性の根拠。
+- 8ページ版は図1・2（3Bの例示）、図3（全3モデルの非対称性）、図4（全3モデルの層別距離依存性）の4枚。旧版を含む補助図は[図の保管場所](figures/)に保持し、本文中の図番号とは区別する。
+- 3Bは最大規模のモデルとして例示する。他モデルの結果も本文に明記する。図3は案Aの傾き図。直接検定Dが非対称性の根拠。
 - [統計照合・8ページ構成メモ](submission_plan.md)。P19原CSVと回答距離の促進効果の推定値は未照合。
