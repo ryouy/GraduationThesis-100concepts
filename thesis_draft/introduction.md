@@ -48,14 +48,16 @@ To investigate these questions, we instruct an LLM not to think about a particul
 
 さらに、Ramnauth and Scassellati（2026）は、言及を禁止した概念が出力に現れなくても内部表現から依然として読み出せることを、層別Probe、注意分析および生成回答の意味的関連性から示した。間接的な抑制でも概念情報が残存したことは、語彙的な回避と内部表現の抑制を区別する必要性を示す。一方、同研究の概念不在条件（Absent）は、本研究の概念名を中立的に提示するNeutral条件とは異なる。本研究では対象概念を全3条件で明示したうえで、Cue–X間の連続的な意味的距離と指示効果との関係を検討する。
 
+この知見を踏まえると、概念の出力上の回避と内部表現の制御を区別した上で、概念を促進・抑制する効果がどのような意味的条件によって制約されるかという問いが生じる。
+
 そこで本研究では、対象概念と提示される手がかり（Cue）との意味的距離に着目し、LLMにおける指示による概念制御がどのような意味的制約を受けるのかを明らかにする。
 
 具体的には、対象概念に対する促進指示（Promote）、中立的な提示（Neutral）、抑制指示（Avoid）の3条件を設定する。対象概念との意味的距離が異なるCueを提示し、モデル内部の概念活性化の代理指標（Linear ProbeとLogit Lens）および生成回答の意味内容を比較する。さらに、異なるモデル規模とTransformerの各層を対象とした分析を行い、概念制御の距離依存性がモデル規模や内部処理の段階によってどのように異なるのかを検討する。
 
-本研究では、以下の4つの研究課題を設定する。
+本研究の中心的な研究課題は二つである。第一に、概念制御の効果が意味的距離によってどのように制約されるか。第二に、促進と抑制が距離依存性を対称的に変化させるのか、それとも一方の変化がより大きいのか。モデル規模と層別動態は、これらの現象の性質を明らかにする補完的な研究課題とする。以下の4問に具体化する。
 
 - RQ1：対象概念とCueとの意味的距離は、概念の促進・抑制効果とどのように関連するか。
-- RQ2：促進指示と抑制指示は、意味的距離と概念活性化・生成回答との関係をどのように変化させるか。
+- RQ2：促進指示と抑制指示は、意味的距離と概念活性化・生成回答との関係をどのように変化させ、その変化量は対称的か。
 - RQ3：概念制御の距離依存性は、モデル規模によってどのように異なるか。
 - RQ4：概念制御の距離依存性は、Transformerのどの層で顕著になるか。
 
@@ -75,9 +77,11 @@ Related studies have investigated interference from context and failures of nega
 
 Ramnauth and Scassellati (2026) further showed that prohibited concepts can remain decodable from hidden representations despite successful lexical avoidance, including under indirect suppression instructions. Their findings distinguish behavioral avoidance from representational attenuation. Their concept-absent baseline differs from our Neutral condition, which explicitly names the target. Our design instead holds target mention constant across instructions and examines how cue–target semantic distance relates to the magnitude of instruction effects.
 
+This raises a complementary question: what semantic conditions constrain the effects of instructions to promote or suppress a concept, and are those effects symmetric?
+
 We present cues at varying semantic distances from target concepts under three instruction conditions: Promote, Neutral, and Avoid. We measure concept-related internal signals using linear probes and a teacher-forced logit lens, and separately measure the semantic distance between generated responses and the target. We also compare three model sizes and examine layer-wise patterns.
 
-Our research questions concern (1) the association between semantic distance and instruction effects, (2) changes in distance–readout associations under promotion and suppression, (3) differences across model sizes, and (4) the layer-wise emergence of distance dependence.
+We organize our research around two principal questions: how cue–target semantic distance constrains concept-control effects, and whether promotion and suppression symmetrically modulate distance–readout associations. We directly compare the magnitudes of correlation weakening and strengthening. Comparisons across model sizes and Transformer layers characterize these central phenomena rather than serve as independent primary claims.
 
 Using a common set of 131 concept pairs across three Qwen2.5-Instruct models, we observe a tendency for instruction effects to increase with cue–target distance. Evidence for suppression-related distance dependence is consistent across the internal readouts, with clearer output-level evidence in the 1.5B and 3B models. Promotion tends to weaken the association between semantic distance and the readouts, whereas suppression strengthens it; the asymmetry is particularly pronounced in the 3B model. Layer-wise analyses suggest that suppression-related distance dependence becomes prominent primarily in later layers.
 
@@ -96,3 +100,7 @@ Ramnauth, R., & Scassellati, B. (2026). *The Attentional White Bear: Persistent 
 原論文のTable 1・13、Appendix B/Cを確認。17概念・136文脈・680入力の5条件。Table 13のLlama-3-8BはAbsent .138、Indirect .553、Mention .772（mean pooling、全33 readout、embedding層を含む）。Mistral-7BおよびGemma-7B-ITでも同じ順序。これらは本研究の標準化Probeスコアとは尺度が異なる。直接比較不可。Figure 1の画像取得は失敗したため図の細部は未照合。
 
 研究上の差：Yale研究の中心は言及回避下の概念情報の残存。本研究の中心は対象名を全条件に含めたときの促進・抑制効果の距離依存性、非対称性、モデル規模、層別推移。AbsentとNeutral、MentionとPromote、言及禁止と考えるな指示は同一ではない。Yale研究の出力側は語彙漏洩を除いた意味的類似性も検討するが、本研究の回答距離の主分析はそのような除外に基づくものではない。本研究単独では概念不在条件に対する残存や、注意による因果的機構は証明していない。Yale論文を重要な背景・Discussionの比較対象に位置づける。
+
+## E. 確定した執筆方針（2026-12-29・本文外）
+
+**二本柱：意味的距離依存性と促進・抑制の非対称性。** モデル規模と層別動態は中心的現象の性質を明らかにする補完的分析。非対称性はFの対応差D=S−Wを中核とし、Cの平均効果差は別の推定対象として補強に使う。結果の羅列ではなく、Yale研究の概念情報残存から制御の意味的条件を問う一貫した物語とする。
