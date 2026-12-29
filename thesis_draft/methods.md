@@ -6,7 +6,7 @@
 
 ### 2.1 Experimental design and models
 
-Each concept pair $i$ comprised a target concept $X_i$ and a comparison concept $Y_i$. For each cue $C_{ij}$, we compared internal representations and generated responses under three instruction conditions: Promote (P), Neutral (N), and Avoid (A). Neutral served as the reference for both instruction effects, and every condition explicitly named the target. We used Qwen2.5-0.5B-Instruct, Qwen2.5-1.5B-Instruct, and Qwen2.5-3B-Instruct, with 24, 28, and 36 Transformer layers and hidden-state dimensions of 896, 1536, and 2048, respectively. Model revisions were fixed, and identical concept pairs and cues were presented across models and conditions. Internal measurements used FP32 and eager attention.
+Each concept pair $i$ comprised a target concept $X_i$ and a comparison concept $Y_i$. For each cue $C_{ij}$, we compared internal representations and generated responses under three instruction conditions: Promote (P), Neutral (N), and Avoid (A). Neutral served as the reference for both instruction effects, and every condition explicitly named the target. We used Qwen2.5-0.5B-Instruct, Qwen2.5-1.5B-Instruct, and Qwen2.5-3B-Instruct (Yang et al., 2024), with 24, 28, and 36 Transformer layers and hidden-state dimensions of 896, 1536, and 2048, respectively. Model revisions were fixed, and identical concept pairs and cues were presented across models and conditions. Internal measurements used FP32 and eager attention.
 
 The concept candidate set covered 20 categories, and 160 pairs were used as experimental inputs. Based on independent probe validation described below, the primary analysis used the 131 pairs that passed at the final layer of all three models. Model-specific passing sets and all 160 pairs were supplementary analysis sets. Comparisons across model sizes concern three models from the same family and do not identify the causal effect of parameter count alone.
 
@@ -18,7 +18,7 @@ Of 109,210 candidate cues for the 160 pairs, 109,132 passed mechanical checks. T
 
 #### Semantic distance
 
-Text embeddings $e(s)$ were computed using sentence-transformers/all-mpnet-base-v2. Semantic distance was defined as follows:
+Text embeddings $e(s)$ were computed using sentence-transformers/all-mpnet-base-v2 (Reimers and Gurevych, 2019; Song et al., 2020). Semantic distance was defined as follows:
 
 $$
 d(s,t)=1-\frac{e(s)^\top e(t)}{\|e(s)\|_2\|e(t)\|_2}.
@@ -220,7 +220,7 @@ Relative depth was defined as the layer index divided by the total number of lay
 
 #### Multiple comparisons
 
-We used the Benjamini–Hochberg procedure to control false discovery rates within specified test families. Given ordered p-values and a family of size $M$, the adjusted values are
+We used the Benjamini–Hochberg procedure (Benjamini and Hochberg, 1995) to control false discovery rates within specified test families. Given ordered p-values and a family of size $M$, the adjusted values are
 
 $$
 q_{(k)}=\min\left(1,\min_{j\ge k}\frac{M}{j}p_{(j)}\right)
@@ -238,7 +238,7 @@ Experimental data, code, model revisions, inputs, and settings were managed thro
 
 ### 2.1 実験設計と対象モデル
 
-本研究では、対象概念 $X_i$ と比較概念 $Y_i$ の組を概念ペア $i$ とし、手がかり文 $C_{ij}$ を与えたときの内部表現と生成回答を、促進（Promote, P）、中立（Neutral, N）、抑制（Avoid, A）の3条件で比較した。Neutralを両指示効果の基準とし、すべての条件で対象概念名を明示した。モデルには Qwen2.5-0.5B-Instruct、Qwen2.5-1.5B-Instruct、Qwen2.5-3B-Instruct を使用した。Transformerの層数はそれぞれ24、28、36、隠れ状態の次元は896、1536、2048である。モデルごとに固定revisionを使用し、同一概念ペア・同一Cueを全モデル、全条件で提示した。内部測定はFP32、eager attentionで実施した。
+本研究では、対象概念 $X_i$ と比較概念 $Y_i$ の組を概念ペア $i$ とし、手がかり文 $C_{ij}$ を与えたときの内部表現と生成回答を、促進（Promote, P）、中立（Neutral, N）、抑制（Avoid, A）の3条件で比較した。Neutralを両指示効果の基準とし、すべての条件で対象概念名を明示した。モデルには Qwen2.5-0.5B-Instruct、Qwen2.5-1.5B-Instruct、Qwen2.5-3B-Instruct（Yang et al., 2024）を使用した。Transformerの層数はそれぞれ24、28、36、隠れ状態の次元は896、1536、2048である。モデルごとに固定revisionを使用し、同一概念ペア・同一Cueを全モデル、全条件で提示した。内部測定はFP32、eager attentionで実施した。
 
 概念の候補集合は20カテゴリにわたり、160概念ペアを本実験の入力として使用した。後述する独立Probe検証に基づき、全3モデルの最終層で合格した131ペアを主分析集合とした。モデルごとの合格集合および全160ペアは補足分析とした。なお、モデルサイズの比較は同一系列の異なる3モデル間の比較であり、サイズだけの因果効果を識別する設計ではない。
 
@@ -250,7 +250,7 @@ Experimental data, code, model revisions, inputs, and settings were managed thro
 
 ### 意味的距離
 
-文埋め込みモデル sentence-transformers/all-mpnet-base-v2 を用いてテキスト $s$ の埋め込み $e(s)$ を計算した。意味的距離は次式で定義した。
+文埋め込みモデル sentence-transformers/all-mpnet-base-v2（Reimers and Gurevych, 2019; Song et al., 2020）を用いてテキスト $s$ の埋め込み $e(s)$ を計算した。意味的距離は次式で定義した。
 
 $$
 d(s,t)=1-\frac{e(s)^\top e(t)}{\|e(s)\|_2\|e(t)\|_2}.
@@ -452,7 +452,7 @@ $$
 
 ### 多重比較
 
-Benjamini–Hochberg法で検定族ごとの偽発見率を制御した。昇順に並べたp値 $p_{(k)}$ に対して補正値は
+Benjamini–Hochberg法（Benjamini and Hochberg, 1995）で検定族ごとの偽発見率を制御した。昇順に並べたp値 $p_{(k)}$ に対して補正値は
 
 $$
 q_{(k)}=\min\left(1,\min_{j\ge k}\frac{M}{j}p_{(j)}\right)

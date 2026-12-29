@@ -14,13 +14,17 @@
 | [abstract.md](abstract.md) | 実測結果に基づく英文要旨・日本語訳 |
 | [introduction.md](introduction.md) | 旧イントロ原文を保全し、現行推敲稿（英文・和訳）を併記 |
 | [methods.md](methods.md) | 実行済み実験の英文手法章・日本語訳・数式・統計分析 |
-| [results.md](results.md) | 二本柱を中心とした結果章・英文和訳・報告PDFの図12枚を仮配置 |
+| [results.md](results.md) | 二本柱を中心とした結果章・英文和訳・8ページ向けに主要図4枚を配置 |
 | [figures/](figures/) | 報告PDFから抽出した暫定図12枚・出所一覧 |
 | [discussion.md](discussion.md) | 先行研究との接続・解釈・限界・英文和訳 |
 | [conclusion.md](conclusion.md) | 二本柱の結論・英文和訳 |
-| [references.md](references.md) | 旧稿文献と新しい関連研究候補 |
+| [references.md](references.md) | 正式書誌・引用候補（旧稿番号対応を保全） |
 | [旧稿全文](archive/thesis_draft_legacy.md) | 旧repo docs/thesis_draft.md の原文コピー |
 | [指導教員メモ](archive/thesis_intro_teacher_memo_20261221.md) | 機械心理学についての原文・執筆メモ |
+
+## 8ページ版の編集方針
+
+[統計照合・8ページ構成メモ](submission_plan.md)：促進・抑制双方の内部指標の距離依存性が原CSVで支持された。非対称性の直接検定7/9も確認済み。本文4図・残り8図保管。ページ配分は参考文献込み8ページを暫定想定。
 
 ## 執筆時の参照資料
 

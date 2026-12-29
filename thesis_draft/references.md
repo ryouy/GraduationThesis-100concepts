@@ -1,6 +1,36 @@
-# 参考文献候補
+# References — 確認済み書誌（2026-12-29）
 
-旧稿の文献番号は旧稿に対応する。新稿の番号付けは最終統合時に行う。以下は候補であり、書誌・本文をすべて今回再検証したものではない。
+現行稿は著者年方式。投稿先の様式確定後に番号・体裁を調整する。arXivとオンライン研究記事を査読済み論文として扱わない。旧稿の番号は下部に保全。
+
+## 本文引用・手法の主要文献
+
+- Alain, G., & Bengio, Y. (2016). Understanding intermediate layers using linear classifier probes. arXiv:1610.01644. https://arxiv.org/abs/1610.01644 （2017 ICLR workshop版もあるが、本文の年に合わせarXiv版を引用。）
+- Belrose, N., Furman, Z., Smith, L., Halawi, D., Ostrovsky, I., McKinney, L., Biderman, S., & Steinhardt, J. (2023). Eliciting Latent Predictions from Transformers with the Tuned Lens. arXiv:2303.08112. https://arxiv.org/abs/2303.08112 （背景文献。今回の手法はTuned Lensではない。）
+- Benjamini, Y., & Hochberg, Y. (1995). Controlling the False Discovery Rate: A Practical and Powerful Approach to Multiple Testing. *Journal of the Royal Statistical Society: Series B (Methodological)*, 57(1), 289–300. https://doi.org/10.1111/j.2517-6161.1995.tb02031.x
+- Binz, M., & Schulz, E. (2023). Using cognitive psychology to understand GPT-3. *Proceedings of the National Academy of Sciences*, 120(6), e2218523120. https://doi.org/10.1073/pnas.2218523120
+- Gurnee, W., Sofroniew, N., Pearce, A., Piotrowski, M., Kauvar, I., Chen, R., Soligo, A., Bogdan, P., Ong, E., Wang, R., Thompson, B., Abrahams, D., Kantamneni, S., Ameisen, E., Batson, J., & Lindsey, J. (2026). Verbalizable Representations Form a Global Workspace in Language Models. *Transformer Circuits Thread*. https://transformer-circuits.pub/2026/workspace/index.html （公式推奨引用。arXiv:2607.15495も存在。）
+- Hagendorff, T. (2026). Machine psychology for language models. *Science Advances*, 12(44), eaec1912. https://doi.org/10.1126/sciadv.aec1912 （単著。旧稿の共著者列挙は誤り。現行稿は修正。）
+- Lindsey, J. (2025). Emergent Introspective Awareness in Large Language Models. *Transformer Circuits Thread*. https://transformer-circuits.pub/2025/introspection/index.html （公式推奨引用。2026年のarXiv:2601.01828と重複計上しない。）
+- Mann, L., Saxena, N., Tandon, S., Sun, C., Toteja, S., & Zhu, K. (2025). Don't Think of the White Bear: Ironic Negation in Transformer Models Under Cognitive Load. arXiv:2511.12381v1. https://arxiv.org/abs/2511.12381v1 （2025-11-15公開プレプリント。）
+- nostalgebraist. (2020, August 31). interpreting GPT: the logit lens. *LessWrong*. https://www.lesswrong.com/posts/AcKRB8wDpdaN6v6ru/interpreting-gpt-the-logit-lens
+- Ramnauth, R., & Scassellati, B. (2026). The Attentional White Bear: Persistent But Attenuated Concept Recoverability in Transformer Language Models. In *Proceedings of the 2026 Conference on Empirical Methods in Natural Language Processing*, pp. 36600–36614. Association for Computational Linguistics, Budapest, Hungary. https://doi.org/10.18653/2026.emnlp-main.1609 （会議正式版。プレプリントと重複計上しない。）
+- Rana, S. (2026). Semantic Gravity Wells: Why Negative Constraints Backfire. arXiv:2601.08070v2. https://arxiv.org/abs/2601.08070v2 （2026-11-25改訂プレプリント。）
+- Reimers, N., & Gurevych, I. (2019). Sentence-BERT: Sentence Embeddings using Siamese BERT-Networks. In *Proceedings of EMNLP-IJCNLP 2019*, pp. 3982–3992. Association for Computational Linguistics. https://aclanthology.org/D19-1410/
+- Song, K., Tan, X., Qin, T., Lu, J., & Liu, T.-Y. (2020). MPNet: Masked and Permuted Pre-training for Language Understanding. *Advances in Neural Information Processing Systems*, 33. https://proceedings.neurips.cc/paper/2020/hash/c3a690be93aa602ee2dc0ccab5b7b67e-Abstract.html
+- Wegner, D. M., Schneider, D. J., Carter, S. R., III, & White, T. L. (1987). Paradoxical effects of thought suppression. *Journal of Personality and Social Psychology*, 53(1), 5–13. https://doi.org/10.1037/0022-3514.53.1.5
+- Yang, A., Yang, B., Zhang, B., Hui, B., Zheng, B., Yu, B., Li, C., Liu, D., Huang, F., Wei, H., Lin, H., Yang, J., Tu, J., Zhang, J., Yang, J., Yang, J., Zhou, J., Lin, J., Dang, K., Lu, K., Bao, K., Yang, K., Yu, L., Li, M., Xue, M., Zhang, P., Zhu, Q., Men, R., Lin, R., Li, T., Tang, T., Xia, T., Ren, X., Ren, X., Fan, Y., Su, Y., Zhang, Y., Wan, Y., Liu, Y., Cui, Z., Zhang, Z., & Qiu, Z. (2024). Qwen2.5 Technical Report. arXiv:2412.15115. https://arxiv.org/abs/2412.15115 （紙幅に応じYang et al.表記。）
+
+## 補助候補・実装資料
+
+- Zhou, Z., Zhou, T., Jia, R., & May, J. (2026). How Language Models Process Negation. *Proceedings of the 43rd International Conference on Machine Learning*, PMLR 306, 166474–166494. https://proceedings.mlr.press/v306/zhou26bq.html
+- Sentence Transformers. all-mpnet-base-v2 model card. https://huggingface.co/sentence-transformers/all-mpnet-base-v2 （固定revision e8c3b32edf5434bc2275fc9bab85f82640a19130。）
+- Pedregosa, F., et al. (2011). Scikit-learn: Machine Learning in Python. *Journal of Machine Learning Research*, 12, 2825–2830. https://www.jmlr.org/papers/v12/pedregosa11a.html
+
+## 編集上の注意
+
+8ページ版では本文で実際に引用する文献を優先する。旧稿のMannリポジトリ版との対応は未確定のため、確認済みarXiv版を採用。最終引用スタイルは大学指定に従う。書誌確認と研究内容の網羅的な新規性評価は別作業である。
+
+## 旧稿の番号対応（原文保全）
 
 ## References — working list
 
@@ -24,19 +54,3 @@
 
 
 
-## 新イントロの主要関連文献（2026-12-29 公開資料確認）
-
-- Lindsey, J. (2025). *Emergent Introspective Awareness in Large Language Models*. Transformer Circuits Thread. https://transformer-circuits.pub/2025/introspection/index.html
-- Mann, L., Saxena, N., Tandon, S., Sun, C., Toteja, S., & Zhu, K. (2025). *Don't Think of the White Bear: Ironic Negation in Transformer Models Under Cognitive Load*. arXiv preprint. https://arxiv.org/abs/2511.12381 （arXiv版を確認。旧稿[7]のリポジトリ版との対応は未確認。）
-- Rana, S. (2026). *Semantic Gravity Wells: Why Negative Constraints Backfire*. arXiv preprint, v2 (2026-11-25). https://arxiv.org/abs/2601.08070
-- Gurnee, W., Sofroniew, N., et al. (2026). *Verbalizable Representations Form a Global Workspace in Language Models*. Transformer Circuits Thread. https://www.transformer-circuits.pub/2026/workspace/
-
-MPNet、Sentence Transformers、Spearman、Benjamini–Hochberg、bootstrap等の引用も必要に応じ追加する。新規性の確定には関連研究の本文精査が必要。未確認の文献の具体的発見を断定しない。
-
-## Yale・概念抑制と内部表現の残存（原論文確認済み）
-
-Ramnauth, R., & Scassellati, B. (2026). The Attentional White Bear: Persistent But Attenuated Concept Recoverability in Transformer Language Models. *Proceedings of EMNLP 2026*, 36600–36614. https://aclanthology.org/2026.emnlp-main.1609/ — 2026年10月24–29日。プレプリント https://arxiv.org/abs/2605.28639 とは題名が異なるため会議版を優先。
-
-## 文献確認メモ（2026-12-29）
-
-LindseyはIntentional Control節、GurneeらはModulation prompt sensitivity節、MannらとRanaはarXiv公開概要、Ramnauth and ScassellatiはACL Anthologyの書誌・概要を今回再照合。Gurneeらの著者全員の最終書誌、旧稿文献・統計手法の引用形式、他研究の全実験条件との網羅的照合は提出前に確認する。先行研究に連続距離分析が存在しないという包括的な断定はしない。

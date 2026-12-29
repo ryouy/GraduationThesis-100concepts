@@ -6,35 +6,19 @@
 
 ### 3.1 Semantic distance constrains concept-control effects
 
-Figures 1 and 2 show the three condition-specific measurements (left panels) and their signed differences from Neutral (right panels). Higher internal scores indicate greater target-related signals relative to the comparison concept, whereas larger response–target distances indicate weaker semantic proximity to the target. Thus, suppression corresponds to a decrease in internal scores but an increase in response distance. The sign-aligned suppression effects generally increased with cue–target distance. Across the 0.5B, 1.5B, and 3B models, pooled Spearman correlations between distance and suppression were .161, .238, and .245 for Probe_z; .136, .245, and .357 for the logit lens; and .018, .102, and .202 for response–target distance. The corresponding 95% confidence intervals excluded zero except for the 0.5B output correlation. Adjustment for cue–comparison-concept distance yielded similar patterns, and pair-fixed-effects estimates were positive in all nine model–measure combinations. The promotion curves in Figures 1 and 2 also suggest larger effects at greater distances, although the pattern is not uniformly monotonic. We treat this result as descriptive pending verification of the full promotion effect–distance statistics.
+Figures 1 and 2 show the three condition-specific measurements (left panels) and their signed differences from Neutral (right panels). Higher internal scores indicate greater target-related signals relative to the comparison concept, whereas larger response–target distances indicate weaker semantic proximity to the target. Thus, suppression corresponds to a decrease in internal scores but an increase in response distance. The sign-aligned suppression effects generally increased with cue–target distance. Across the 0.5B, 1.5B, and 3B models, pooled Spearman correlations between distance and suppression were .161, .238, and .245 for Probe_z; .136, .245, and .357 for the logit lens; and .018, .102, and .202 for response–target distance. The corresponding 95% confidence intervals excluded zero except for the 0.5B output correlation. Adjustment for cue–comparison-concept distance yielded similar patterns, and pair-fixed-effects estimates were positive in all nine model–measure combinations. Promotion likewise showed positive mean within-pair effect–distance correlations at the final layer: .255, .224, and .082 for Probe_z and .150, .165, and .073 for the logit lens (0.5B, 1.5B, and 3B, respectively; all six BH-adjusted p < .001, n = 131 pairs each). These estimates are means of within-pair correlations, not pooled correlations. The response-distance promotion curve remains descriptive.
 
 The effects were preferentially directed toward the target concept: for generated-response distances, target-minus-comparison mean effects and adjusted slope differences were positive and significant for both instructions in all three models. This does not imply the comparison concept was unaffected.
 
 Close cues particularly limited suppression in the 3B model. For the nearest within-pair quintile, mean Probe_z suppression was .0013 (95% CI [−.0318, .0336], adjusted p = .468), whereas the farthest quintile had a mean of .2739. The near–far contrast itself was not directly tested. Suppression remained detectable in the logit lens and response distance even in the nearest quintile. None of the 99 testable distance intervals showed significant mean reversal. Thus, reduced suppression should not be equated with systematic ironic activation.
 
-![Internal concept readouts (0.5B)](figures/fig1_internal_0.5B.png)
-
-*Figure 1(a). Internal concept readouts (0.5B). Left: three instruction conditions. Right: differences from Neutral.*
-
-![Internal concept readouts (1.5B)](figures/fig1_internal_1.5B.png)
-
-*Figure 1(b). Internal concept readouts (1.5B). Left: three instruction conditions. Right: differences from Neutral.*
-
 ![Internal concept readouts (3B)](figures/fig1_internal_3B.png)
 
-*Figure 1(c). Internal concept readouts (3B). Left: three instruction conditions. Right: differences from Neutral.*
-
-![Response–target semantic distance (0.5B)](figures/fig2_response_0.5B.png)
-
-*Figure 2(a). Response–target semantic distance (0.5B). Left: response–target distance. Right: differences from Neutral.*
-
-![Response–target semantic distance (1.5B)](figures/fig2_response_1.5B.png)
-
-*Figure 2(b). Response–target semantic distance (1.5B). Left: response–target distance. Right: differences from Neutral.*
+*Figure 1. Internal concept readouts (3B). Left: three instruction conditions. Right: differences from Neutral.*
 
 ![Response–target semantic distance (3B)](figures/fig2_response_3B.png)
 
-*Figure 2(c). Response–target semantic distance (3B). Left: response–target distance. Right: differences from Neutral.*
+*Figure 2. Response–target semantic distance (3B). Left: response–target distance. Right: differences from Neutral.*
 
 ### 3.2 Promotion and suppression asymmetrically modulate distance dependence
 
@@ -52,65 +36,33 @@ A complementary contrast examined mean effect magnitudes rather than changes in 
 
 ### 3.3 Model size as a modifier of semantic constraints
 
-Figure 4 shows that larger models did not exhibit uniformly stronger suppression across the distance range. Instead, suppression increased more strongly with distance. Paired comparisons of the original measures supported this pattern. Eight of nine direct comparisons of pooled suppression–distance correlations were significant; the exception was the 3B versus 1.5B probe comparison (adjusted p = .725). The 3B model also exhibited greater correlation-modulation asymmetry than both smaller models for all three measures. Promotion-related weakening itself was not monotonic in model size. These results concern variation in distance dependence and asymmetry, not a universal increase in suppression ability.
-
-![Model-size comparison](figures/fig4_model_comparison.png)
-
-*Figure 4. Suppression effects by cue–target distance and model size. Internal effects are standardized by within-pair Neutral standard deviation; response-distance effects are in the original distance units.*
+Paired comparisons showed stronger suppression-related distance dependence in the larger models, rather than uniformly stronger suppression across the distance range. Eight of nine direct comparisons of pooled suppression–distance correlations were significant; the exception was the 3B versus 1.5B probe comparison (adjusted p = .725). The 3B model also exhibited greater correlation-modulation asymmetry than both smaller models for all three measures. Promotion-related weakening itself was not monotonic in model size. These results concern variation in distance dependence and asymmetry, not a universal increase in suppression ability.
 
 ### 3.4 Layer-wise emergence of suppression-related distance dependence
 
-The condition-specific rank correlations were relatively similar in early and intermediate layers, with larger differences appearing later, particularly under Avoid (Figure 5-A). The mean within-pair correlation between cue–target distance and suppression effects was generally small in earlier layers and became more positive later (Figure 5-B). For the 3B model, the mean across layers below 75% relative depth versus layers at or above 75% was .032 versus .302 for the probe and .021 versus .317 for the logit lens. Similar patterns appeared in the smaller models and in probe-validation sensitivity analyses. The depth division was descriptive and post hoc. No direct early–late contrast or causal intervention was performed. Mean suppression sometimes peaked before the final layer, which further cautions against treating final-layer measurements as a complete account of layer-wise dynamics.
-
-![Layer-wise condition correlations (0.5B)](figures/fig5a_layer_0.5B.png)
-
-*Figure 5-A(a). Layer-wise condition correlations (0.5B). Layer-wise mean of within-pair condition-specific Spearman correlations.*
-
-![Layer-wise condition correlations (1.5B)](figures/fig5a_layer_1.5B.png)
-
-*Figure 5-A(b). Layer-wise condition correlations (1.5B). Layer-wise mean of within-pair condition-specific Spearman correlations.*
-
-![Layer-wise condition correlations (3B)](figures/fig5a_layer_3B.png)
-
-*Figure 5-A(c). Layer-wise condition correlations (3B). Layer-wise mean of within-pair condition-specific Spearman correlations.*
+The condition-specific rank correlations were relatively similar in early and intermediate layers, with larger differences appearing later, particularly under Avoid. The mean within-pair correlation between cue–target distance and suppression effects was generally small in earlier layers and became more positive later (Figure 4). For the 3B model, the mean across layers below 75% relative depth versus layers at or above 75% was .032 versus .302 for the probe and .021 versus .317 for the logit lens. Similar patterns appeared in the smaller models and in probe-validation sensitivity analyses. The depth division was descriptive and post hoc. No direct early–late contrast or causal intervention was performed. Mean suppression sometimes peaked before the final layer, which further cautions against treating final-layer measurements as a complete account of layer-wise dynamics.
 
 ![Layer-wise suppression distance dependence](figures/fig5b_layer_dynamics.png)
 
-*Figure 5-B. Mean within-pair Spearman correlation between suppression effects and cue–target distance across normalized layer depth.*
+*Figure 4. Mean within-pair Spearman correlation between suppression effects and cue–target distance across normalized layer depth.*
 
 ## 日本語訳
 
 ### 3.1 意味的距離は概念制御効果を制約する
 
-図1・2は3条件の測定値（左）とNeutralからの符号付き変化量（右）を示す。内部指標では値が大きいほど比較概念に対して対象概念の関連信号が強く、回答–X距離では値が大きいほど回答が対象概念から意味的に遠い。したがって抑制は、内部指標の低下と回答距離の増大に対応する。方向を統一した抑制効果は概してCue–X間距離とともに増大した。0.5B、1.5B、3Bの順に、距離と抑制効果とのプールSpearman相関はProbe_zで.161、.238、.245、Logit Lensで.136、.245、.357、回答–X距離で.018、.102、.202であった。95%信頼区間は0.5Bの回答距離を除きゼロを含まなかった。Cue–Y間距離を調整しても同様の傾向が見られ、概念ペア固定効果回帰の係数は全9組で正であった。図1・2では促進効果にも距離に伴う増大傾向が見られたが、必ずしも単調ではない。促進効果と距離との相関の全数値を原出力と照合するまでは、記述的な結果として扱う。
+図1・2は3条件の測定値（左）とNeutralからの符号付き変化量（右）を示す。内部指標では値が大きいほど比較概念に対して対象概念の関連信号が強く、回答–X距離では値が大きいほど回答が対象概念から意味的に遠い。したがって抑制は、内部指標の低下と回答距離の増大に対応する。方向を統一した抑制効果は概してCue–X間距離とともに増大した。0.5B、1.5B、3Bの順に、距離と抑制効果とのプールSpearman相関はProbe_zで.161、.238、.245、Logit Lensで.136、.245、.357、回答–X距離で.018、.102、.202であった。95%信頼区間は0.5Bの回答距離を除きゼロを含まなかった。Cue–Y間距離を調整しても同様の傾向が見られ、概念ペア固定効果回帰の係数は全9組で正であった。促進効果についても最終層で効果と距離のペア内Spearman相関の平均は正であった。0.5B、1.5B、3Bの順にProbe_zで.255、.224、.082、Logit Lensで.150、.165、.073であり、全6組でBH補正後p < .001（各131ペア）であった。これらはペア内相関の平均であり、プール相関とは異なる。回答距離における促進効果は記述的傾向として扱う。
 
 回答距離に基づく対象概念Xと比較概念Yの効果差については、平均効果と調整済み傾きの双方で、全3モデル・両指示においてX方向の効果が有意に大きかった。ただし、Yに影響がないことを意味しない。
 
 意味的に近いCueでは、特に3Bモデルで抑制効果の制約が顕著であった。各ペア内で最も近い20%のCueにおけるProbe_zの平均抑制効果は.0013（95% CI [−.0318, .0336]、補正後p=.468）であり、最も遠い20%では.2739であった。ただし近遠差の直接検定は行っていない。近距離でもLogit Lensと回答距離では抑制効果が検出された。検定可能な99距離区間のいずれでも有意な平均抑制の逆転は確認されなかった。したがって、抑制効果の減弱と系統的な逆説的活性化は区別すべきである。
 
-![内部概念指標 (0.5B)](figures/fig1_internal_0.5B.png)
-
-*図1(a). 内部概念指標 (0.5B). 左：3条件の内部指標。右：Neutralとの差。*
-
-![内部概念指標 (1.5B)](figures/fig1_internal_1.5B.png)
-
-*図1(b). 内部概念指標 (1.5B). 左：3条件の内部指標。右：Neutralとの差。*
-
 ![内部概念指標 (3B)](figures/fig1_internal_3B.png)
 
-*図1(c). 内部概念指標 (3B). 左：3条件の内部指標。右：Neutralとの差。*
-
-![生成回答の意味的距離 (0.5B)](figures/fig2_response_0.5B.png)
-
-*図2(a). 生成回答の意味的距離 (0.5B). 左：回答–X距離。右：Neutralとの差。*
-
-![生成回答の意味的距離 (1.5B)](figures/fig2_response_1.5B.png)
-
-*図2(b). 生成回答の意味的距離 (1.5B). 左：回答–X距離。右：Neutralとの差。*
+*図1. 内部概念指標 (3B). 左：3条件の内部指標。右：Neutralとの差。*
 
 ![生成回答の意味的距離 (3B)](figures/fig2_response_3B.png)
 
-*図2(c). 生成回答の意味的距離 (3B). 左：回答–X距離。右：Neutralとの差。*
+*図2. 生成回答の意味的距離 (3B). 左：回答–X距離。右：Neutralとの差。*
 
 ### 3.2 促進と抑制は距離依存性を非対称に変調する
 
@@ -128,35 +80,18 @@ The condition-specific rank correlations were relatively similar in early and in
 
 ### 3.3 意味的制約のモデル規模による違い
 
-図4では、大きなモデルで抑制効果がすべての距離において一律に強いわけではなく、距離に伴う増大がより顕著であった。元の尺度に基づく対応付きモデル間比較もこの傾向を支持した。プール相関の直接比較9件中8件が有意であり、例外は3Bと1.5BのProbeの差（補正後p=.725）であった。相関変調の非対称性Dも、全3指標で3Bが両小規模モデルを上回った。一方、促進による相関弱化量自体はモデル規模に対して単調ではなかった。これは距離依存性・非対称性のモデル間差であり、抑制能力が一律に高まることを示すものではない。
-
-![モデル規模による違い](figures/fig4_model_comparison.png)
-
-*図4. Cue–X間距離に応じた抑制効果のモデル間比較。内部指標は概念ペア内のNeutral標準偏差で標準化し、回答距離は元の尺度を使用。*
+対応付きモデル間比較では、大きなモデルほど抑制効果の距離依存性が強い傾向が示された。すべての距離で一律に抑制効果が強いことを意味しない。プール相関の直接比較9件中8件が有意であり、例外は3Bと1.5BのProbeの差（補正後p=.725）であった。相関変調の非対称性Dも、全3指標で3Bが両小規模モデルを上回った。一方、促進による相関弱化量自体はモデル規模に対して単調ではなかった。これは距離依存性・非対称性のモデル間差であり、抑制能力が一律に高まることを示すものではない。
 
 ### 3.4 抑制効果の距離依存性の層別動態
 
-条件別の順位相関は初期・中間層では比較的近い値を示し、後半層では特にAvoid条件で他条件との差が顕著になった（図5-A）。Cue–X間距離と抑制効果のペア内相関の平均は、前半層では概して小さく、後半層で正の値が顕著になった（図5-B）。3Bモデルでは相対深度75%未満と75%以上の層間平均は、Probeで.032と.302、Logit Lensで.021と.317であった。小規模モデルおよび層別Probe合格集合による感度分析でも同様の傾向が見られた。75%区分は事後的な記述分析であり、前後区間差の直接検定や因果介入は行っていない。平均抑制効果が最終層より前で最大になる場合もあり、最終層だけでは層別動態を十分に記述できない。
-
-![条件別層相関 (0.5B)](figures/fig5a_layer_0.5B.png)
-
-*図5-A(a). 条件別層相関 (0.5B). 各概念ペア内の条件別Spearman相関を平均した層別推移。*
-
-![条件別層相関 (1.5B)](figures/fig5a_layer_1.5B.png)
-
-*図5-A(b). 条件別層相関 (1.5B). 各概念ペア内の条件別Spearman相関を平均した層別推移。*
-
-![条件別層相関 (3B)](figures/fig5a_layer_3B.png)
-
-*図5-A(c). 条件別層相関 (3B). 各概念ペア内の条件別Spearman相関を平均した層別推移。*
+条件別の順位相関は初期・中間層では比較的近い値を示し、後半層では特にAvoid条件で他条件との差が顕著になった。Cue–X間距離と抑制効果のペア内相関の平均は、前半層では概して小さく、後半層で正の値が顕著になった（図4）。3Bモデルでは相対深度75%未満と75%以上の層間平均は、Probeで.032と.302、Logit Lensで.021と.317であった。小規模モデルおよび層別Probe合格集合による感度分析でも同様の傾向が見られた。75%区分は事後的な記述分析であり、前後区間差の直接検定や因果介入は行っていない。平均抑制効果が最終層より前で最大になる場合もあり、最終層だけでは層別動態を十分に記述できない。
 
 ![抑制効果の距離依存性の層別推移](figures/fig5b_layer_dynamics.png)
 
-*図5-B. 正規化層深度に対する、Cue–X間距離と抑制効果のペア内Spearman相関の平均。*
+*図4. 正規化層深度に対する、Cue–X間距離と抑制効果のペア内Spearman相関の平均。*
 
-## 図の配置・原稿管理メモ（本文外）
+## 執筆メモ（本文外）
 
-- 図1：内部指標の3条件とNeutral差分、図2：回答距離の3条件とNeutral差分。第一の柱。
-- 図3：WとSの対応比較（等値線）。第二の柱。Dの直接検定を併記する。
-- 図4：モデル間差、図5：層別動態。中心的現象の特徴づけとして配置する。
-- 元の[結果報告](../main_experiment/reports/2026-12-28/README.md)と[詳細統計](../main_experiment/reports/2026-12-28/statistical_details.md)を参照。最終版では図ファイル、数値、欠測数、CIと補正pを原CSVで照合する。
+- 8ページ版は図1・2（3Bの例示）、図3（全3モデルの非対称性）、図4（全3モデルの層別距離依存性）の4枚。残り8枚は[図の保管場所](figures/)に保持し、本文中の図番号とは区別する。
+- 3Bは最大規模のモデルとして例示する。他モデルの結果も本文に明記する。図3の対角線は等値であり、直接検定Dが非対称性の根拠。
+- [統計照合・8ページ構成メモ](submission_plan.md)。P19原CSVと回答距離の促進効果の推定値は未照合。
