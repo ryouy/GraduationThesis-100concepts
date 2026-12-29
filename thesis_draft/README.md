@@ -41,6 +41,10 @@
 
 2026-12-29：全章の推敲稿を更新。二本柱、用語、結果の解釈、英文と和訳の対応、図の参照、主要関連5文献の記述を整理した。原CSV全行・未確認の学習設定・最終図の作図条件・参考文献の完全な書誌および投稿先の字数制限は引き続き照合する。旧稿の計画値を引き継がない。Methodsの未確認項目と文献の書誌・本文を確認してから英語最終稿へ統合する。旧稿の相対リンクは原文保全のため変更していないので、必要時は[旧リポジトリ](https://github.com/ryouy/GraduationThesis/tree/main/docs)を参照する。
 
-仮題候補: *Semantic Constraints on Concept Control in Large Language Models: Distance Dependence and Promotion–Suppression Asymmetry*.
+採用題目: *Semantic Distance and Promotion–Suppression Asymmetry in Large Language Models*.
 
-和題：大規模言語モデルにおける概念制御の意味的制約 ― 意味的距離依存性と促進・抑制の非対称性
+和題：大規模言語モデルにおける意味的距離と促進・抑制の非対称性
+
+## 採用タイトル・候補の記録
+
+[title_candidates.md](title_candidates.md) — 案1を採用。案4・6は今後の学会投稿等の候補として保管。

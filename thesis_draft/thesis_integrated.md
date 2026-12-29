@@ -1,6 +1,6 @@
 <!-- Integrated working manuscript; A4 portrait, two columns, 8 pages including references assumed. Markdown is a reading draft, not a verified typeset template. Source chapters remain authoritative for detailed settings. -->
 
-# Semantic Constraints on Concept Control in Large Language Models: Distance Dependence and Promotion–Suppression Asymmetry
+# Semantic Distance and Promotion–Suppression Asymmetry in Large Language Models
 
 **Ryo Matsushita**  
 *Graduation Thesis — 2026 Academic Year*  
