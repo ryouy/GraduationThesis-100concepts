@@ -28,6 +28,8 @@
 
 ## 統合原稿（8ページ版の通読用）
 
+**[thesis_integrated_ja.md（日本語訳）](thesis_integrated_ja.md)** — 最新の英文統合稿に対応する全文和訳。章・節番号、数式、統計値、採用5図、参考文献15件を維持。英文原稿を正本とする。
+
 **[thesis_integrated.md](thesis_integrated.md)** — 題名・Abstract・Introduction・Methods・Results（採用5図）・Discussion・Conclusion・Referencesを英語の単一論文として統合・拡充した最新版。A4縦2段組を想定。2026-12-30の最新版は会津大学の書式を再現した仮組版（20.74ptの2行タイトル、全8ページ）で確認済み。正式テンプレートへの最終移行は未実施。章別の英文・日本語訳は下記資料に保持。
 
 ## 執筆時の参照資料
