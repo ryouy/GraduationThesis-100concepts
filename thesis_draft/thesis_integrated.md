@@ -147,25 +147,25 @@ Table 1 summarizes the model-size differences. Suppression–distance correlatio
 
 Asymmetry was greatest in 3B for all three measures, although not every measure increased monotonically. These results concern sensitivity to distance, not uniformly stronger suppression.
 
-Figure 4 illustrates the model-size differences using Logit Lens. Suppression is relatively strong in 0.5B for nearby cues, but 3B exceeds it for distant cues. This is a descriptive pattern; the crossover was not directly tested.
-
-![Figure 4](figures/model_suppression_logit.svg)
-
-*Figure 4: Semantic distance and standardized suppression effects (Logit Lens). Shading: pointwise 95% confidence intervals.*
+For Logit Lens, the standardized suppression effect was relatively large in 0.5B for nearby cues, whereas 3B exceeded it for distant cues. This descriptive crossover was not directly tested.
 
 ### 3.4 Changes across layers
 
-Figure 5 shows the correlations between cue–target distance and Logit Lens scores at each layer of the 3B model. The three conditions follow similar patterns in early layers, but separate toward the end. Avoid shows a stronger negative correlation than Neutral, while Promote generally shows a weaker one. Probe showed a similar late-layer divergence.
+#### 3.4.1 Distance dependence of suppression
+
+We first examined where the distance dependence of suppression becomes apparent. Figure 4 shows the correlation between cue–target distance and the suppression effect (Neutral minus Avoid) at each layer using Logit Lens. The correlation is weak in earlier layers and becomes more positive in later layers, particularly in 1.5B and 3B. Probe showed a similar trend. In 3B, the mean correlations below and at or above 75% depth were .021 and .317 for Logit Lens and .032 and .302 for Probe. This depth division is descriptive; no direct early–late contrast was tested.
+
+![Figure 4](figures/layer_effect_logit.svg)
+
+*Figure 4: Mean within-pair suppression–distance correlations across relative layer depth (Logit Lens). Shading: pointwise 95% confidence intervals.*
+
+#### 3.4.2 Differences across instruction conditions
+
+Next, we examined the correlation between cue–target distance and the Logit Lens score under each instruction in 3B. Figure 5 shows similar patterns in earlier layers, followed by divergence in later layers. Avoid shows a stronger negative correlation than Neutral, while Promote generally shows a weaker one. Probe showed a similar pattern. These changes are consistent with the asymmetry observed at the final layer in Figure 3.
 
 ![Figure 5](figures/layer_condition_logit.svg)
 
 *Figure 5: Mean within-pair distance–Logit Lens score correlations in 3B. Shading: pointwise 95% confidence intervals.*
-
-Figure 6 examines the Logit Lens correlation between distance and the suppression effect itself, calculated as Neutral minus Avoid. This relationship is weak in earlier layers but becomes more positive in later layers, particularly in 1.5B and 3B. Probe showed a similar trend. In 3B, the mean correlations below and at or above 75% depth were .021 and .317 for Logit Lens and .032 and .302 for Probe. This depth division is descriptive; no direct early–late contrast was tested.
-
-![Figure 6](figures/layer_effect_logit.svg)
-
-*Figure 6: Mean within-pair suppression–distance correlations across relative layer depth (Logit Lens). Shading: pointwise 95% confidence intervals.*
 
 ## 4. Discussion
 

@@ -1,15 +1,14 @@
-# 最新統合稿の採用図（6ページ版）
+# 最新統合稿の採用図（6ページ・5図）
 
 | 図 | ファイル | 内容 |
 |---|---|---|
 | 1 | [fig1_probe_conditions.svg](fig1_probe_conditions.svg) | 3B Probe 条件別曲線のみ |
 | 2 | [fig2_response_conditions.svg](fig2_response_conditions.svg) | 3B 回答距離 条件別曲線のみ |
 | 3 | [fig3_asymmetry_slope.svg](fig3_asymmetry_slope.svg) | 非対称性 W/S |
-| 4 | [model_suppression_logit.svg](model_suppression_logit.svg) | 元のモデル比較PNGのLogit Lens部分 |
+| 4 | [layer_effect_logit.svg](layer_effect_logit.svg) | 全3モデル Logit Lens 抑制効果・距離相関 |
 | 5 | [layer_condition_logit.svg](layer_condition_logit.svg) | 3B Logit Lens 条件別層相関 |
-| 6 | [layer_effect_logit.svg](layer_effect_logit.svg) | 全3モデル Logit Lens 抑制効果・距離相関 |
 
-図1・2・4は既存実測画像の切り出し、図5・6は既存原CSV由来SVGのLogit Lens部分を使用。曲線の数値・CIは変更していない。Web用SVGはローカルPDFの図と同じデータだが、描画・切り出しは異なる。旧図は保持。
+図1・2は既存実測画像の切り出し、図4・5は既存原CSV由来SVGのLogit Lens部分を使用。旧モデル規模比較図 [model_suppression_logit.svg](model_suppression_logit.svg) は補助資料として保管。曲線の数値・CIは変更していない。Web用SVGはローカルPDFの図と同じデータだが、描画・切り出しは異なる。旧図は保持。
 
 ## 旧版の記録
 
