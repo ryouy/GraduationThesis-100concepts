@@ -1,6 +1,14 @@
-# タイトル候補（2026-12-29）
+# タイトル候補（2026-12-30更新）
 
-## 【卒論採用】案1
+## 【卒論採用】2026-12-30確定
+
+**Effects of Semantic Distance on Concept Control and Asymmetric Sensitivity to Instructions in LLMs**
+
+大規模言語モデルの概念制御における意味的距離の影響と指示に対する感受性の非対称性。
+
+元の Effects of Semantic Distance を残し、Effects の重複と副題を避けた。20.74pt・2行・A4縦2段組・全8ページの仮組版に採用。
+
+## 【保管】旧案1
 
 **Semantic Distance and Promotion–Suppression Asymmetry in Large Language Models**
 
@@ -20,4 +28,4 @@ LLMにおける意味的距離に応じた概念促進・抑制の非対称な�
 
 意味的距離は大規模言語モデルの概念促進・抑制をどのように形づくるか。
 
-案4・6はユーザー指定により候補として保存。現在の卒論の題目は案1。PDFの更新では題名以外の本文を変更しない。
+案4・6はユーザー指定により候補として保存。旧案1は2026-12-30の確定題目に置き換えた。

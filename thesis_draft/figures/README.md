@@ -1,6 +1,6 @@
 # 暫定図 — Report1228.pdf (2026-12-28)
 
-> **【卒論採用】の4枚を本文に使用する（現時点の採用案）。** 旧版を含む残り12枚は補助資料として保管。
+> **最新版（2026-12-30）の統合原稿は採用5図。** 旧図は保管する。
 
 報告PDFに埋め込まれたグラフ12枚をPNGとして抽出。再作図・数値変更なし。英語版・日本語版の[Results](../results.md)で同じ画像を参照する。Figure 3は原CSVから英語ベクター図へ差し替え済み。Figure 1・2は元画像の実測グラフ部分を抽出して英語軸ラベル付きの上下2パネルに再配置した。Figure 4は層別原CSVからベクター再作図した。全図は幅85mmの1段幅想定。
 
@@ -21,8 +21,20 @@
 | [fig5a_layer_1.5B.png](fig5a_layer_1.5B.png) | 10 | `546de72f065e4b5a3ea543f3ce6a4209a7f1d22e` | 保管・補助資料 |
 | [fig5a_layer_3B.png](fig5a_layer_3B.png) | 7 | `cb2fc2aa4f9ae1c61aec304b5e891f9c6539d5a2` | 保管・補助資料 |
 | [fig5b_layer_dynamics.png](fig5b_layer_dynamics.png) | 8 | `aa2f600cc82deb260e309f066f338f17c96b7595` | 保管・補助資料（旧Figure 4） |
-| [fig4_layer_stacked.svg](fig4_layer_stacked.svg) | 原CSVから再作図 | — | **【卒論採用】 Figure 4** |
+| [fig4_layer_stacked.svg](fig4_layer_stacked.svg) | 原CSVから再作図 | — | 保管（旧Figure 4） |
 
-図1・2は第一の柱、図3は第二の柱、図4は補完的分析。新Figure 3は案Aの傾き図（幅85mm、高さ53mm、3パネル共通縦軸）。[作図元CSV](fig3_source.csv)のF1/F2（各131ペア）を使用し、F3の直接検定を本文に記載。見やすさのため図中のCIは省略。旧PNGの数値・画像は変更していない。
+図1・2は第一の柱、図3は第二の柱、図4・5は補完的分析。新Figure 3は案Aの傾き図（幅85mm、高さ53mm、3パネル共通縦軸）。[作図元CSV](fig3_source.csv)のF1/F2（各131ペア）を使用し、F3の直接検定を本文に記載。見やすさのため図中のCIは省略。旧PNGの数値・画像は変更していない。
 
 Figure 1・2：幅85mm、高さ97.5mm。元PNGの曲線・信頼区間・凡例を保持し、Probeのみ（Fig.1）および回答距離（Fig.2）を上下に配置。ビン別CSV未取得のためプロット部分はラスター画像を内包するSVGであり、数値を画像から推定して再描画していない。Figure 4：幅85mm、高さ71mm。common131、suppression_rho、全176層×指標・モデルの原CSV値（[作図元CSV](fig4_source.csv)）を用い、上下パネルの軸範囲・凡例を共有。帯は原CSVの95% CI。
+
+## 2026-12-30：統合稿の採用図
+
+| 図 | ファイル | 作図元 |
+|---|---|---|
+| 1 | [fig1_probe_stacked.svg](fig1_probe_stacked.svg) | 既存採用図 |
+| 2 | [fig2_response_stacked.svg](fig2_response_stacked.svg) | 既存採用図 |
+| 3 | [fig3_asymmetry_slope.svg](fig3_asymmetry_slope.svg) | 既存採用図 |
+| 4 | [layer_condition.svg](layer_condition.svg) | [原CSV抽出216行](layer_condition_source.csv)、common131、3B、3条件 |
+| 5 | [layer_effect.svg](layer_effect.svg) | [原CSV抽出176行](layer_effect_source.csv)、common131、3モデル |
+
+図4・5は最新版PDFと同一の原CSV行・平均・点ごとの95% CIを使用したWeb閲覧用SVG。PDFの組版用図そのものではなく、同じデータを同じ2パネル構成・配色で再描画したもの。数値の変更はしていない。

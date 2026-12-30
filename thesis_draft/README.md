@@ -14,8 +14,8 @@
 | [abstract.md](abstract.md) | 実測結果に基づく英文要旨・日本語訳 |
 | [introduction.md](introduction.md) | 旧イントロ原文を保全し、現行推敲稿（英文・和訳）を併記 |
 | [methods.md](methods.md) | 実行済み実験の英文手法章・日本語訳・数式・統計分析 |
-| [results.md](results.md) | 二本柱を中心とした結果章・英文和訳・8ページ向けに主要図4枚を配置 |
-| [figures/](figures/) | 報告PDFから抽出した暫定図12枚・出所一覧 |
+| [results.md](results.md) | 二本柱を中心とした章別旧稿の結果章・英文和訳（主要図4枚） |
+| [figures/](figures/) | 採用図5枚・原図・出所一覧 |
 | [discussion.md](discussion.md) | 先行研究との接続・解釈・限界・英文和訳 |
 | [conclusion.md](conclusion.md) | 二本柱の結論・英文和訳 |
 | [references.md](references.md) | 正式書誌・引用候補（旧稿番号対応を保全） |
@@ -24,11 +24,11 @@
 
 ## 8ページ版の編集方針
 
-[統計照合・8ページ構成メモ](submission_plan.md)：促進・抑制双方の内部指標の距離依存性が原CSVで支持された。非対称性の直接検定7/9も確認済み。本文4図・残り8図保管。ページ配分は参考文献込み8ページを暫定想定。
+[統計照合・8ページ構成メモ](submission_plan.md)：促進・抑制双方の内部指標の距離依存性が原CSVで支持された。非対称性の直接検定7/9も確認済み。最新版の統合稿では本文5図。旧版の図は保管。ページ配分は参考文献込み8ページを暫定想定。
 
 ## 統合原稿（8ページ版の通読用）
 
-**[thesis_integrated.md](thesis_integrated.md)** — 題名・Abstract・Introduction・Methods・Results（採用4図）・Discussion・Conclusion・Referencesを英語の単一論文として統合・圧縮した草稿。A4縦2段組を想定。正式テンプレートによる組版・ページ数の検証は未実施。章別の英文・日本語訳は下記資料に保持。
+**[thesis_integrated.md](thesis_integrated.md)** — 題名・Abstract・Introduction・Methods・Results（採用5図）・Discussion・Conclusion・Referencesを英語の単一論文として統合・拡充した最新版。A4縦2段組を想定。2026-12-30の最新版は会津大学の書式を再現した仮組版（20.74ptの2行タイトル、全8ページ）で確認済み。正式テンプレートへの最終移行は未実施。章別の英文・日本語訳は下記資料に保持。
 
 ## 執筆時の参照資料
 
@@ -41,10 +41,13 @@
 
 2026-12-29：全章の推敲稿を更新。二本柱、用語、結果の解釈、英文と和訳の対応、図の参照、主要関連5文献の記述を整理した。原CSV全行・未確認の学習設定・最終図の作図条件・参考文献の完全な書誌および投稿先の字数制限は引き続き照合する。旧稿の計画値を引き継がない。Methodsの未確認項目と文献の書誌・本文を確認してから英語最終稿へ統合する。旧稿の相対リンクは原文保全のため変更していないので、必要時は[旧リポジトリ](https://github.com/ryouy/GraduationThesis/tree/main/docs)を参照する。
 
-採用題目: *Semantic Distance and Promotion–Suppression Asymmetry in Large Language Models*.
+採用題目: *Effects of Semantic Distance on Concept Control and Asymmetric Sensitivity to Instructions in LLMs*.
 
-和題：大規模言語モデルにおける意味的距離と促進・抑制の非対称性
+和題：大規模言語モデルの概念制御における意味的距離の影響と指示に対する感受性の非対称性
 
 ## 採用タイトル・候補の記録
 
 [title_candidates.md](title_candidates.md) — 案1を採用。案4・6は今後の学会投稿等の候補として保管。
+
+
+2026-12-30：最新版のPDFに対応する統合Markdownを反映。章別の英文・和訳は旧版の参照資料として保持。PDFファイルそのものは未収録。
