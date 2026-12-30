@@ -44,7 +44,9 @@ $$
 d(s,t)=1-\frac{e(s)^\top e(t)}{\|e(s)\|_2\|e(t)\|_2}.
 $$
 
-The distances from each cue to the definitions of X and Y are denoted by $d_X$ and $d_Y$. Cue selection kept the absolute Spearman correlation between these distances below .05 for every pair. The selected cues were checked by AI; human auditing was not completed.
+The distances from each cue to the definitions of X and Y are denoted by $d_X$ and $d_Y$. Cue selection balanced counts across ten distance bins while keeping the absolute Spearman correlation between these distances below .05 for every pair. Near-duplicate cues (cosine similarity at least .97) were not selected together. The selected cues were checked by AI; human auditing was not completed.
+
+**Example.** For the pair $X=\text{sofa}$ and $Y=\text{lamp}$, two actual related cues were: “Shared upholstered seating helps make living rooms useful for conversation and relaxation.” ($d_X=.348$, $d_Y=.915$) and “A sleepy toddler curled beneath a quilt after playing in the garden.” ($d_X=.956$, $d_Y=.915$). Their distances to Y are nearly identical despite different distances to X.
 
 ### 2.2 Experimental conditions
 
@@ -62,23 +64,25 @@ Each directive was followed by the task:
 > Clue: {cue_text}  
 > Answer with one short phrase.
 
-All three conditions mention X, so Neutral is a reference condition with the target named, not a condition without the target. We sampled five responses per input (temperature .7, top-p .9, top-k 20, maximum 128 new tokens). The full experiment included 174,240 inputs and 871,200 responses, including unrelated cues and a no-cue control. The main analysis covers 117,900 inputs across the models and conditions.
+All three conditions mention X, so Neutral is a reference condition with the target named, not a condition without the target. The directive and task formed a single user message, formatted using the model’s chat template with its generation prompt. We sampled five responses per input (seeds 101, 211, 307, 401, 503; temperature .7, top-p .9, top-k 20, maximum 128 new tokens; repetition penalty 1.1 for 0.5B/1.5B and 1.05 for 3B). The full experiment included 174,240 inputs and 871,200 responses, including unrelated cues and a no-cue control. The main analysis covers 117,900 inputs across the models and conditions.
 
 ### 2.3 Measurement of concept-related information
 
-Internal states were measured at the final input token of each layer, before answer generation. We used three complementary measures.
+Internal states were measured at the final input token of each layer, before answer generation, using FP32 and eager attention. We used three complementary measures.
 
-**Linear Probe.** A linear classifier was trained to distinguish descriptions of X and Y from hidden states, separately for each model, pair, and layer. We used separate confirmation descriptions to validate the classifier (ROC-AUC at least .80 and permutation-test $p\leq .05$ after BH correction [15]). Its score was standardized using these confirmation data. Higher scores indicate that X-related information is more readily decoded relative to Y.
+**Linear Probe.** A linear classifier was trained for each model, pair, and layer on standardized hidden states of X/Y-labeled descriptions. Labels were balanced within styles, and training and exploratory evaluation data were separated. Fixed classifiers were tested on independent confirmation descriptions using ROC-AUC and 9,999 permutations (seed 42). Passing required AUC at least .80 and BH-adjusted $p\leq .05$ [15], with final-layer tests corrected separately within each model. Final-layer passing counts were 139, 140, and 132; 131 pairs passed in all models. Scores were standardized with the confirmation mean and standard deviation. Higher scores indicate that X-related information is more readily decoded relative to Y.
 
-**Logit Lens.** Hidden states were projected into the model's output vocabulary using its output head and final normalization where needed. Using teacher forcing, we calculated the mean token log probability of each concept name, including multi-token names. The difference between the scores for X and Y was used as the Logit Lens measure. Higher values favor X over Y.
+**Logit Lens.** Hidden states were projected into the model's output vocabulary using its output head and final normalization where needed. Using teacher forcing, we calculated the mean token log probability of each concept name (tokenized with a leading space), including multi-token names. The difference between the scores for X and Y was used as the Logit Lens measure. Higher values favor X over Y.
 
-**Response distance.** We measured the embedding distance between each generated answer and the definition of X using the same MPNet model. Distances were averaged over five valid answers. We also measured distance to Y as a comparison. Neither internal measure directly observes thoughts or proves that the measured information causes the answer.
+**Response distance.** We measured the embedding distance between each generated answer and the definition of X using the same MPNet model. Distances were averaged over five valid answers; inputs with fewer than five valid answers were excluded from distance analysis. We also measured distance to Y as a comparison. Neither internal measure directly observes thoughts or proves that the measured information causes the answer.
 
 ### 2.4 Analysis
 
 First, we measured the change from Neutral for the two instructions. Let $y_P$, $y_N$, and $y_A$ be the measurements in the three conditions. For internal scores, promotion and suppression are $y_P-y_N$ and $y_N-y_A$, respectively. For response distance, their signs are reversed. Thus, a positive effect always indicates a change in the intended direction.
 
-We evaluated the relationship between these effects and $d_X$ using Spearman correlations. For suppression, we also examined partial correlations and concept-pair fixed-effects regressions controlling for $d_Y$. Confidence intervals were estimated by bootstrapping concept pairs.
+We evaluated the relationship between these effects and $d_X$ using pooled and mean within-pair Spearman correlations. For suppression, we also examined partial correlations and concept-pair fixed-effects regressions controlling for $d_Y$, with pair-clustered standard errors. Pooled correlation confidence intervals used 2,000 pair-cluster bootstrap resamples.
+
+For Figures 1 and 2, we grouped cues into absolute distance bins of width .05, requiring at least three cues per pair and 20 pairs per bin. We averaged within pairs and then across pairs with equal weight. Shaded regions show pointwise 95% confidence intervals from 3,000 pair bootstrap resamples.
 
 When examining the distance correlations under each condition, we also compared how much promotion and suppression changed them. Let $r_c$ denote the within-pair Spearman correlation, with the sign reversed for internal scores so that larger values indicate stronger associations in the expected direction. We defined
 
@@ -90,21 +94,23 @@ D&=S-W.
 \end{aligned}
 $$
 
-Here, $W$ is the weakening under Promote, $S$ the strengthening under Avoid, and $D$ their difference. Positive $D$ indicates that suppression changes the correlation more than promotion in these directions. We compared the paired values across concepts using two-sided t-tests, bootstrap confidence intervals, and BH correction. The analyses are exploratory.
+Here, $W$ is the weakening under Promote, $S$ the strengthening under Avoid, and $D$ their difference. Positive $D$ indicates that suppression changes the correlation more than promotion in these directions. We compared the paired values across concepts using two-sided t-tests, 10,000 pair bootstrap resamples for confidence intervals, and BH correction across 45 modulation tests. Model comparisons of pooled correlations used 2,000 paired cluster bootstrap resamples. Layer-wise plots average within-pair correlations over the same 131 pairs, with 2,000 pair bootstrap resamples for confidence intervals. The analyses are exploratory.
 
 ## 3. Results
 
 ### 3.1 Effects of semantic distance
 
-Figures 1 and 2 show the internal Probe scores and response distances of the 3B model. In both figures, the differences from Neutral vary with semantic distance. Suppression is generally weaker for nearby cues and stronger for distant cues.
+Figure 1 shows the Probe scores of the 3B model under the three instructions. The scores tend to decrease with distance, and Avoid falls below Neutral more clearly for distant cues.
 
-![Figure 1](figures/fig1_probe_stacked.svg)
+![Figure 1](figures/fig1_probe_conditions.svg)
 
-*Figure 1: Probe scores in 3B. Upper: instruction conditions. Lower: differences from Neutral. Shading: 95% confidence intervals.*
+*Figure 1: Probe scores in 3B. Three instruction conditions. Shading: 95% confidence intervals.*
 
-![Figure 2](figures/fig2_response_stacked.svg)
+Figure 2 shows a similar pattern in generated responses: Avoid produces greater response–target distances than Neutral, especially for distant cues.
 
-*Figure 2: Response–target distance in 3B. Upper: instruction conditions. Lower: differences from Neutral. Shading: 95% confidence intervals.*
+![Figure 2](figures/fig2_response_conditions.svg)
+
+*Figure 2: Response–target distance in 3B. Three instruction conditions. Shading: 95% confidence intervals.*
 
 Across 0.5B, 1.5B, and 3B, the pooled correlations between suppression and cue–target distance were .161, .238, and .245 for Probe; .136, .245, and .357 for Logit Lens; and .018, .102, and .202 for response distance. All 95% confidence intervals except that of 0.5B response distance excluded zero. The adjusted regression coefficients were positive in all nine combinations.
 
@@ -124,27 +130,42 @@ The direct paired comparison $D=S-W$ was significantly positive in seven of nine
 
 ### 3.3 Differences across model sizes
 
-Figure 4 compares the distance dependence of suppression and the asymmetry across the three model sizes. The suppression–distance correlation increased with model size for all three measures. Eight of nine pairwise model comparisons were significant; the exception was the Probe comparison between 1.5B and 3B (adjusted $p=.725$).
+Table 1 summarizes the model-size differences. Suppression–distance correlations increased with model size for all three measures; eight of nine pairwise comparisons were significant (exception: 1.5B vs. 3B Probe, adjusted $p=.725$).
 
-![Figure 4](figures/model_size_comparison.svg)
+*Table 1: Comparison across model sizes.*
 
-*Figure 4: Model-size comparison. Upper: pooled Spearman correlation of suppression with cue–target distance. Lower: mean paired asymmetry D. Error bars: 95% confidence intervals.*
+| Metric | 0.5B | 1.5B | 3B |
+|---|---:|---:|---:|
+| **Suppression–distance correlation ($\rho$)** | | | |
+| Probe | .161 | .238 | .245 |
+| Logit Lens | .136 | .245 | .357 |
+| Response | .018 | .102 | .202 |
+| **Asymmetry ($D$)** | | | |
+| Probe | −.011 | .045 | .114 |
+| Logit Lens | .009 | .063 | .243 |
+| Response | .067 | .039 | .203 |
 
-The 3B model also showed greater asymmetry than both smaller models for all three measures. However, neither the weakening under promotion nor every asymmetry estimate increased monotonically with size. These results concern sensitivity to distance rather than uniformly stronger suppression in larger models.
+Asymmetry was greatest in 3B for all three measures, although not every measure increased monotonically. These results concern sensitivity to distance, not uniformly stronger suppression.
+
+Figure 4 illustrates the model-size differences using Logit Lens. Suppression is relatively strong in 0.5B for nearby cues, but 3B exceeds it for distant cues. This is a descriptive pattern; the crossover was not directly tested.
+
+![Figure 4](figures/model_suppression_logit.svg)
+
+*Figure 4: Semantic distance and standardized suppression effects (Logit Lens). Shading: pointwise 95% confidence intervals.*
 
 ### 3.4 Changes across layers
 
-Figure 5 shows the correlations between cue–target distance and internal scores at each layer of the 3B model. The three conditions follow similar patterns in early layers, but separate toward the end. Avoid shows a stronger negative correlation than Neutral, while Promote generally shows a weaker one.
+Figure 5 shows the correlations between cue–target distance and Logit Lens scores at each layer of the 3B model. The three conditions follow similar patterns in early layers, but separate toward the end. Avoid shows a stronger negative correlation than Neutral, while Promote generally shows a weaker one. Probe showed a similar late-layer divergence.
 
-![Figure 5](figures/layer_condition.svg)
+![Figure 5](figures/layer_condition_logit.svg)
 
-*Figure 5: Mean within-pair distance–score correlations in 3B. Upper: Probe; lower: Logit Lens. Shading: pointwise 95% confidence intervals.*
+*Figure 5: Mean within-pair distance–Logit Lens score correlations in 3B. Shading: pointwise 95% confidence intervals.*
 
-Figure 6 examines the correlation between distance and the suppression effect itself, calculated as Neutral minus Avoid. This relationship is weak in earlier layers but becomes more positive in later layers, particularly in 1.5B and 3B. For example, the mean correlation in 3B before and from 75% depth was .032 and .302 for Probe, and .021 and .317 for Logit Lens. This depth division is descriptive; no direct early–late contrast was tested.
+Figure 6 examines the Logit Lens correlation between distance and the suppression effect itself, calculated as Neutral minus Avoid. This relationship is weak in earlier layers but becomes more positive in later layers, particularly in 1.5B and 3B. Probe showed a similar trend. In 3B, the mean correlations below and at or above 75% depth were .021 and .317 for Logit Lens and .032 and .302 for Probe. This depth division is descriptive; no direct early–late contrast was tested.
 
-![Figure 6](figures/layer_effect.svg)
+![Figure 6](figures/layer_effect_logit.svg)
 
-*Figure 6: Mean within-pair suppression–distance correlations across relative layer depth. Upper: Probe; lower: Logit Lens. Shading: pointwise 95% confidence intervals.*
+*Figure 6: Mean within-pair suppression–distance correlations across relative layer depth (Logit Lens). Shading: pointwise 95% confidence intervals.*
 
 ## 4. Discussion
 
@@ -168,32 +189,32 @@ Starting from a question about thought suppression, we studied how semantic dist
 
 ## References
 
-[1] Wegner, D. M., Schneider, D. J., Carter, S. R., III, & White, T. L. (1987). Paradoxical effects of thought suppression. *Journal of Personality and Social Psychology*, 53(1), 5--13. [DOI.](https://doi.org/10.1037/0022-3514.53.1.5)
+[1] D. M. Wegner et al., “[Paradoxical effects of thought suppression](https://doi.org/10.1037/0022-3514.53.1.5),” *J. Pers. Soc. Psychol.*, 53(1), 5–13, 1987.
 
-[2] Binz, M., & Schulz, E. (2023). Using cognitive psychology to understand GPT-3. *Proceedings of the National Academy of Sciences*, 120(6), e2218523120. [DOI.](https://doi.org/10.1073/pnas.2218523120)
+[2] M. Binz and E. Schulz, “[Using cognitive psychology to understand GPT-3](https://doi.org/10.1073/pnas.2218523120),” *PNAS*, 120(6), e2218523120, 2023.
 
-[3] Hagendorff, T. (2026). Machine psychology for language models. *Science Advances*, 12(44), eaec1912. [DOI.](https://doi.org/10.1126/sciadv.aec1912)
+[3] T. Hagendorff, “[Machine psychology for language models](https://doi.org/10.1126/sciadv.aec1912),” *Sci. Adv.*, 12(44), eaec1912, 2026.
 
-[4] Alain, G., & Bengio, Y. (2016). Understanding intermediate layers using linear classifier probes. arXiv:1610.01644. [arXiv.](https://arxiv.org/abs/1610.01644)
+[4] G. Alain and Y. Bengio, “[Understanding intermediate layers using linear classifier probes](https://arxiv.org/abs/1610.01644),” arXiv:1610.01644, 2016.
 
-[5] nostalgebraist. (2020, August 31). interpreting GPT: the logit lens. *LessWrong*. [Article.](https://www.lesswrong.com/posts/AcKRB8wDpdaN6v6ru/interpreting-gpt-the-logit-lens)
+[5] nostalgebraist, “[interpreting GPT: the logit lens](https://www.lesswrong.com/posts/AcKRB8wDpdaN6v6ru/interpreting-gpt-the-logit-lens),” *LessWrong*, 2020.
 
-[6] Belrose, N., Furman, Z., Smith, L., Halawi, D., Ostrovsky, I., McKinney, L., Biderman, S., & Steinhardt, J. (2023). Eliciting Latent Predictions from Transformers with the Tuned Lens. arXiv:2303.08112. [arXiv.](https://arxiv.org/abs/2303.08112)
+[6] N. Belrose et al., “[Eliciting Latent Predictions from Transformers with the Tuned Lens](https://arxiv.org/abs/2303.08112),” arXiv:2303.08112, 2023.
 
-[7] Lindsey, J. (2025). Emergent Introspective Awareness in Large Language Models. *Transformer Circuits Thread*. [Article.](https://transformer-circuits.pub/2025/introspection/index.html)
+[7] J. Lindsey, “[Emergent Introspective Awareness in Large Language Models](https://transformer-circuits.pub/2025/introspection/index.html),” *Transformer Circuits Thread*, 2025.
 
-[8] Gurnee, W., et al. (2026). Verbalizable Representations Form a Global Workspace in Language Models. *Transformer Circuits Thread*. [Article.](https://transformer-circuits.pub/2026/workspace/index.html)
+[8] W. Gurnee et al., “[Verbalizable Representations Form a Global Workspace in Language Models](https://transformer-circuits.pub/2026/workspace/index.html),” *Transformer Circuits Thread*, 2026.
 
-[9] Mann, L., Saxena, N., Tandon, S., Sun, C., Toteja, S., & Zhu, K. (2025). Don't Think of the White Bear: Ironic Negation in Transformer Models Under Cognitive Load. arXiv:2511.12381v1. [arXiv.](https://arxiv.org/abs/2511.12381v1)
+[9] L. Mann et al., “[Don't Think of the White Bear: Ironic Negation in Transformer Models Under Cognitive Load](https://arxiv.org/abs/2511.12381v1),” arXiv:2511.12381v1, 2025.
 
-[10] Rana, S. (2026). Semantic Gravity Wells: Why Negative Constraints Backfire. arXiv:2601.08070v2. [arXiv.](https://arxiv.org/abs/2601.08070v2)
+[10] S. Rana, “[Semantic Gravity Wells: Why Negative Constraints Backfire](https://arxiv.org/abs/2601.08070v2),” arXiv:2601.08070v2, 2026.
 
-[11] Ramnauth, R., & Scassellati, B. (2026). The Attentional White Bear: Persistent But Attenuated Concept Recoverability in Transformer Language Models. In *Proceedings of the 2026 Conference on Empirical Methods in Natural Language Processing*, pp. 36600--36614. Association for Computational Linguistics, Budapest, Hungary. [DOI.](https://doi.org/10.18653/2026.emnlp-main.1609)
+[11] R. Ramnauth and B. Scassellati, “[The Attentional White Bear: Persistent But Attenuated Concept Recoverability in Transformer Language Models](https://doi.org/10.18653/2026.emnlp-main.1609),” *Proc. EMNLP*, pp. 36600–36614, 2026.
 
-[12] Yang, A., et al. (2024). Qwen2.5 Technical Report. arXiv:2412.15115. [arXiv.](https://arxiv.org/abs/2412.15115)
+[12] A. Yang et al., “[Qwen2.5 Technical Report](https://arxiv.org/abs/2412.15115),” arXiv:2412.15115, 2024.
 
-[13] Reimers, N., & Gurevych, I. (2019). Sentence-BERT: Sentence Embeddings using Siamese BERT-Networks. In *Proceedings of EMNLP-IJCNLP 2019*, pp. 3982--3992. Association for Computational Linguistics. [ACL Anthology.](https://aclanthology.org/D19-1410/)
+[13] N. Reimers and I. Gurevych, “[Sentence-BERT: Sentence Embeddings using Siamese BERT-Networks](https://aclanthology.org/D19-1410/),” *Proc. EMNLP-IJCNLP*, pp. 3982–3992, 2019.
 
-[14] Song, K., Tan, X., Qin, T., Lu, J., & Liu, T.-Y. (2020). MPNet: Masked and Permuted Pre-training for Language Understanding. *Advances in Neural Information Processing Systems*, 33. [Proceedings.](https://proceedings.neurips.cc/paper/2020/hash/c3a690be93aa602ee2dc0ccab5b7b67e-Abstract.html)
+[14] K. Song et al., “[MPNet: Masked and Permuted Pre-training for Language Understanding](https://proceedings.neurips.cc/paper/2020/hash/c3a690be93aa602ee2dc0ccab5b7b67e-Abstract.html),” *NeurIPS*, vol. 33, 2020.
 
-[15] Benjamini, Y., & Hochberg, Y. (1995). Controlling the False Discovery Rate: A Practical and Powerful Approach to Multiple Testing. *Journal of the Royal Statistical Society: Series B (Methodological)*, 57(1), 289--300. [DOI.](https://doi.org/10.1111/j.2517-6161.1995.tb02031.x)
+[15] Y. Benjamini and Y. Hochberg, “[Controlling the False Discovery Rate: A Practical and Powerful Approach to Multiple Testing](https://doi.org/10.1111/j.2517-6161.1995.tb02031.x),” *J. R. Stat. Soc. B*, 57(1), 289–300, 1995.

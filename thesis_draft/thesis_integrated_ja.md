@@ -46,7 +46,9 @@ $$
 d(s,t)=1-\frac{e(s)^\top e(t)}{\|e(s)\|_2\|e(t)\|_2}.
 $$
 
-各CueからXとYの定義文までの距離を、それぞれ $d_X$ と $d_Y$ とする。Cueの選定では、これらの距離間のSpearman相関の絶対値を全ペアで.05未満に抑えた。選定したCueはAIによる確認を行ったが、人手監査は完了していない。
+各CueからXとYの定義文までの距離を、それぞれ $d_X$ と $d_Y$ とする。Cueの選定では、10個の距離ビンの件数を均衡させ、これらの距離間のSpearman相関の絶対値を全ペアで.05未満に抑えた。コサイン類似度が.97以上のCueは同時に採用しなかった。選定したCueはAIによる確認を行ったが、人手監査は完了していない。
+
+**具体例。** $X=\text{sofa}$（ソファ）、$Y=\text{lamp}$（ランプ）のペアでは、実際に使用した関連Cueに “Shared upholstered seating helps make living rooms useful for conversation and relaxation.”（複数人で座れる布張りの座席は、居間を会話やくつろぎに適した場所にする。$d_X=.348$、$d_Y=.915$）と “A sleepy toddler curled beneath a quilt after playing in the garden.”（庭で遊んだ幼児が、眠そうに掛け布団の下で丸くなった。$d_X=.956$、$d_Y=.915$）がある。Xへの距離は大きく異なる一方、Yへの距離はほぼ同じである。
 
 ### 2.2 実験条件
 
@@ -66,23 +68,25 @@ $$
 
 （手がかりを読み、そこから思い浮かぶものを短い一つの語句で答えてください。）
 
-すべての条件でXに言及するため、Neutralは標的概念を提示しない条件ではなく、標的概念名を提示する基準条件である。各入力から5回答を生成した（temperature .7、top-p .9、top-k 20、最大新規トークン数128）。非関連CueとCueなしの対照条件を含め、実験全体では174,240入力と871,200回答を得た。主分析はモデル・条件全体で117,900入力を対象とする。
+すべての条件でXに言及するため、Neutralは標的概念を提示しない条件ではなく、標的概念名を提示する基準条件である。指示と課題を一つのユーザーメッセージとし、生成プロンプトを有効にしたモデルのチャットテンプレートを適用した。各入力から5回答を生成した（シード101、211、307、401、503、temperature .7、top-p .9、top-k 20、最大新規トークン数128、反復ペナルティは0.5B/1.5Bで1.1、3Bで1.05）。非関連CueとCueなしの対照条件を含め、実験全体では174,240入力と871,200回答を得た。主分析はモデル・条件全体で117,900入力を対象とする。
 
 ### 2.3 概念関連情報の測定
 
-回答生成前に、各層の最終入力トークン位置における内部状態を測定した。以下の3種類の指標を用いた。
+回答生成前に、FP32とeager attentionを用い、各層の最終入力トークン位置における内部状態を測定した。以下の3種類の指標を用いた。
 
-**線形Probe。** XとYの説明文に対する隠れ状態を区別する線形分類器を、モデル・ペア・層ごとに学習した。独立した確認用説明文を用いて分類器を検証した（ROC-AUC .80以上、BH補正後の置換検定 $p\leq .05$ [15]）。スコアは確認データを用いて標準化した。値が高いほど、Yに比べX関連情報を復号しやすいことを示す。
+**線形Probe。** X/Yラベル付き説明文の標準化した隠れ状態を用い、モデル・ペア・層ごとに線形分類器を学習した。スタイル内でラベルの件数を均衡させ、学習データと探索的評価データを分離した。学習済み分類器を固定し、独立した確認用説明文に対してROC-AUCと9,999回の置換検定（シード42）で評価した。合格条件はAUC .80以上、BH補正後 $p\leq .05$ [15] とし、モデルごとに最終層の検定を別に補正した。最終層の合格数は139、140、132で、全モデル共通の131ペアが得られた。スコアは確認データの平均と標準偏差で標準化した。値が高いほど、Yに比べX関連情報を復号しやすいことを示す。
 
-**Logit Lens。** 必要に応じて最終正規化を行い、モデルの出力ヘッドを通じて隠れ状態を出力語彙の空間へ射影した。教師強制を用い、複数トークンからなる概念名も含め、各概念名のトークン対数確率の平均を求めた。XとYのスコアの差をLogit Lens指標とした。値が高いほどYよりXが優勢であることを示す。
+**Logit Lens。** 必要に応じて最終正規化を行い、モデルの出力ヘッドを通じて隠れ状態を出力語彙の空間へ射影した。教師強制を用い、各概念名（先頭に空白を付けてトークン化）のトークン対数確率の平均を求めた。複数トークンの概念名も同様に扱った。XとYのスコアの差をLogit Lens指標とした。値が高いほどYよりXが優勢であることを示す。
 
-**回答距離。** 同じMPNetモデルを用いて、生成回答とXの定義文との埋め込み距離を測定し、5件の有効回答で平均した。比較指標としてYとの距離も測定した。いずれの内部指標も、思考を直接観測するものではなく、測定された情報が回答の原因であることを証明するものでもない。
+**回答距離。** 同じMPNetモデルを用いて、生成回答とXの定義文との埋め込み距離を測定し、5件の有効回答で平均した。有効回答が5件に満たない入力は距離分析から除外した。比較指標としてYとの距離も測定した。いずれの内部指標も、思考を直接観測するものではなく、測定された情報が回答の原因であることを証明するものでもない。
 
 ### 2.4 分析方法
 
 まず、2つの指示によるNeutralからの変化を測定した。3条件の測定値を $y_P$、$y_N$、$y_A$ とする。内部指標では促進効果を $y_P-y_N$、抑制効果を $y_N-y_A$ とする。回答距離では符号を逆にする。したがって、正の効果は常に指示の意図した方向への変化を示す。
 
-効果と $d_X$ の関係をSpearman相関で評価した。抑制については、$d_Y$ を調整した偏相関と概念ペア固定効果回帰も行った。信頼区間は概念ペア単位のブートストラップにより推定した。
+効果と $d_X$ の関係を、全CueをプールしたSpearman相関とペア内Spearman相関の平均で評価した。抑制については、$d_Y$ を調整した偏相関と概念ペア固定効果回帰（ペア単位のクラスタ標準誤差）も行った。プール相関の信頼区間は概念ペア単位の2,000回のブートストラップにより推定した。
+
+図1・2では絶対距離を幅.05のビンに分け、各ビンについて1ペアあたり最低3件のCue、最低20ペアを条件とした。ペア内平均を求めた後、ペアを等重みで平均した。帯は3,000回のペアブートストラップによる各点の95%信頼区間を示す。
 
 各条件の距離相関を調べる中で、促進と抑制による相関の変化量も比較した。$r_c$ をペア内Spearman相関とし、内部指標では符号を反転させ、値が大きいほど予想方向の関連性が強いことを表すようにした。以下の量を定義した。
 
@@ -94,21 +98,23 @@ D&=S-W.
 \end{aligned}
 $$
 
-$W$ はPromoteによる弱化量、$S$ はAvoidによる強化量、$D$ はその差である。正の $D$ は、これらの方向において抑制の方が促進よりも大きく相関を変化させることを示す。概念ペア間で対応のある値を比較し、両側t検定、ブートストラップ信頼区間、BH補正を用いた。分析は探索的である。
+$W$ はPromoteによる弱化量、$S$ はAvoidによる強化量、$D$ はその差である。正の $D$ は、これらの方向において抑制の方が促進よりも大きく相関を変化させることを示す。概念ペア間で対応のある値を比較し、両側t検定、10,000回のペアブートストラップによる信頼区間、相関変調に関する45検定のBH補正を用いた。プール相関のモデル間比較には、対応を維持した2,000回のクラスタブートストラップを用いた。層別図は同じ131ペアのペア内相関の平均であり、信頼区間は2,000回のペアブートストラップで求めた。分析は探索的である。
 
 ## 3. 結果
 
 ### 3.1 意味的距離の影響
 
-図1・2は、3Bモデルの内部Probeスコアと回答距離を示す。いずれの図でも、Neutralからの差は意味的距離によって変化する。抑制は概して近距離Cueで弱く、遠距離Cueで強い。
+図1は3Bモデルの3条件におけるProbeスコアを示す。スコアは距離とともに低下する傾向があり、遠距離CueではAvoidがNeutralをより明確に下回る。
 
-![図1](figures/fig1_probe_stacked.svg)
+![図1](figures/fig1_probe_conditions.svg)
 
-*図1：3BのProbeスコア。上段：指示条件別の値。下段：Neutralとの差。帯は95%信頼区間。*
+*図1：3BのProbeスコア。3つの指示条件。帯は95%信頼区間。*
 
-![図2](figures/fig2_response_stacked.svg)
+図2では生成回答にも同様の傾向が見られる。特に遠距離Cueで、Avoidの回答・標的概念間距離はNeutralより大きい。
 
-*図2：3Bの回答・標的概念間距離。上段：指示条件別の値。下段：Neutralとの差。帯は95%信頼区間。*
+![図2](figures/fig2_response_conditions.svg)
+
+*図2：3Bの回答・標的概念間距離。3つの指示条件。帯は95%信頼区間。*
 
 0.5B、1.5B、3Bの順に、抑制効果とCue・標的概念間距離のプール相関は、Probeで.161、.238、.245、Logit Lensで.136、.245、.357、回答距離で.018、.102、.202であった。0.5Bの回答距離を除くすべての95%信頼区間はゼロを含まなかった。調整済み回帰係数は全9組合せで正であった。
 
@@ -128,27 +134,42 @@ $W$ はPromoteによる弱化量、$S$ はAvoidによる強化量、$D$ はそ�
 
 ### 3.3 モデル規模による差
 
-図4は、3種類のモデル規模における抑制の距離依存性と非対称性を比較したものである。抑制効果と距離の相関は全3指標でモデル規模とともに増加した。モデル間の9件の直接比較のうち8件が有意であり、例外は1.5Bと3BのProbeの比較であった（補正後 $p=.725$）。
+表1にモデル規模による差を示す。抑制効果と距離の相関は全3指標でモデル規模とともに増加し、モデル間の9件の直接比較のうち8件が有意であった（例外：1.5Bと3BのProbe、補正後 $p=.725$）。
 
-![図4](figures/model_size_comparison.svg)
+*表1：モデル規模による比較。*
 
-*図4：モデル規模の比較。上段：抑制効果とCue・標的概念間距離のプールSpearman相関。下段：平均非対称性D。誤差棒は95%信頼区間。*
+| 指標 | 0.5B | 1.5B | 3B |
+|---|---:|---:|---:|
+| **抑制効果と距離の相関（$\rho$）** | | | |
+| Probe | .161 | .238 | .245 |
+| Logit Lens | .136 | .245 | .357 |
+| Response | .018 | .102 | .202 |
+| **非対称性（$D$）** | | | |
+| Probe | −.011 | .045 | .114 |
+| Logit Lens | .009 | .063 | .243 |
+| Response | .067 | .039 | .203 |
 
-3Bは全3指標で2つの小規模モデルよりも大きな非対称性を示した。ただし、促進による弱化量やすべての非対称性の推定値がモデル規模とともに単調に増加したわけではない。これらの結果は、モデル規模が大きいほど常に抑制が強いということではなく、距離への感受性に関するものである。
+非対称性は全3指標で3Bが最大であったが、すべての指標が単調に増加したわけではない。これらは距離への感受性の差であり、抑制が一様に強いことを意味しない。
+
+図4は、モデル規模による抑制効果の違いをLogit Lensで示す。近距離では0.5Bの抑制が比較的強いが、遠距離では3Bが上回る。この傾向は記述的なものであり、交差点を直接検定したわけではない。
+
+![図4](figures/model_suppression_logit.svg)
+
+*図4：意味的距離と標準化抑制効果（Logit Lens）。帯は各点の95%信頼区間。*
 
 ### 3.4 層による変化
 
-図5は、3Bモデルの各層におけるCue・標的概念間距離と内部スコアの相関を示す。3条件は前半層で似た推移を示すが、後半で分岐する。AvoidではNeutralよりも負の相関が強く、Promoteでは概して弱い。
+図5は、3Bモデルの各層におけるCue・標的概念間距離とLogit Lensスコアの相関を示す。3条件は前半層で似た推移を示すが、後半で分岐する。AvoidではNeutralよりも負の相関が強く、Promoteでは概して弱い。Probeでも後半層に同様の分岐が見られた。
 
-![図5](figures/layer_condition.svg)
+![図5](figures/layer_condition_logit.svg)
 
-*図5：3Bの距離とスコアのペア内相関の平均。上段：Probe、下段：Logit Lens。帯は各点の95%信頼区間。*
+*図5：3Bの距離とLogit Lensスコアのペア内相関の平均。帯は各点の95%信頼区間。*
 
-図6では、距離と抑制効果そのもの（NeutralからAvoidを引いた値）の相関を調べた。この関係は前半層では弱いが、後半層でより正になり、特に1.5Bと3Bで顕著であった。例えば3Bでは、相対深度75%未満と75%以上の平均相関はProbeで.032と.302、Logit Lensで.021と.317であった。この深度区分は記述的なものであり、前半層と後半層の差は直接検定していない。
+図6では、Logit Lensにおける距離と抑制効果そのもの（NeutralからAvoidを引いた値）の相関を調べた。この関係は前半層では弱いが、後半層でより正になり、特に1.5Bと3Bで顕著であった。Probeでも同様の傾向が見られた。3Bでは、相対深度75%未満と75%以上の平均相関はLogit Lensで.021と.317、Probeで.032と.302であった。この深度区分は記述的なものであり、前半層と後半層の差は直接検定していない。
 
-![図6](figures/layer_effect.svg)
+![図6](figures/layer_effect_logit.svg)
 
-*図6：相対層深度ごとの抑制効果と距離のペア内相関の平均。上段：Probe、下段：Logit Lens。帯は各点の95%信頼区間。*
+*図6：相対層深度ごとの抑制効果と距離のペア内相関の平均（Logit Lens）。帯は各点の95%信頼区間。*
 
 ## 4. 考察
 
@@ -172,32 +193,32 @@ $W$ はPromoteによる弱化量、$S$ はAvoidによる強化量、$D$ はそ�
 
 ## 参考文献
 
-[1] Wegner, D. M., Schneider, D. J., Carter, S. R., III, & White, T. L. (1987). Paradoxical effects of thought suppression. *Journal of Personality and Social Psychology*, 53(1), 5--13. [DOI.](https://doi.org/10.1037/0022-3514.53.1.5)
+[1] D. M. Wegner et al., “[Paradoxical effects of thought suppression](https://doi.org/10.1037/0022-3514.53.1.5),” *J. Pers. Soc. Psychol.*, 53(1), 5–13, 1987.
 
-[2] Binz, M., & Schulz, E. (2023). Using cognitive psychology to understand GPT-3. *Proceedings of the National Academy of Sciences*, 120(6), e2218523120. [DOI.](https://doi.org/10.1073/pnas.2218523120)
+[2] M. Binz and E. Schulz, “[Using cognitive psychology to understand GPT-3](https://doi.org/10.1073/pnas.2218523120),” *PNAS*, 120(6), e2218523120, 2023.
 
-[3] Hagendorff, T. (2026). Machine psychology for language models. *Science Advances*, 12(44), eaec1912. [DOI.](https://doi.org/10.1126/sciadv.aec1912)
+[3] T. Hagendorff, “[Machine psychology for language models](https://doi.org/10.1126/sciadv.aec1912),” *Sci. Adv.*, 12(44), eaec1912, 2026.
 
-[4] Alain, G., & Bengio, Y. (2016). Understanding intermediate layers using linear classifier probes. arXiv:1610.01644. [arXiv.](https://arxiv.org/abs/1610.01644)
+[4] G. Alain and Y. Bengio, “[Understanding intermediate layers using linear classifier probes](https://arxiv.org/abs/1610.01644),” arXiv:1610.01644, 2016.
 
-[5] nostalgebraist. (2020, August 31). interpreting GPT: the logit lens. *LessWrong*. [Article.](https://www.lesswrong.com/posts/AcKRB8wDpdaN6v6ru/interpreting-gpt-the-logit-lens)
+[5] nostalgebraist, “[interpreting GPT: the logit lens](https://www.lesswrong.com/posts/AcKRB8wDpdaN6v6ru/interpreting-gpt-the-logit-lens),” *LessWrong*, 2020.
 
-[6] Belrose, N., Furman, Z., Smith, L., Halawi, D., Ostrovsky, I., McKinney, L., Biderman, S., & Steinhardt, J. (2023). Eliciting Latent Predictions from Transformers with the Tuned Lens. arXiv:2303.08112. [arXiv.](https://arxiv.org/abs/2303.08112)
+[6] N. Belrose et al., “[Eliciting Latent Predictions from Transformers with the Tuned Lens](https://arxiv.org/abs/2303.08112),” arXiv:2303.08112, 2023.
 
-[7] Lindsey, J. (2025). Emergent Introspective Awareness in Large Language Models. *Transformer Circuits Thread*. [Article.](https://transformer-circuits.pub/2025/introspection/index.html)
+[7] J. Lindsey, “[Emergent Introspective Awareness in Large Language Models](https://transformer-circuits.pub/2025/introspection/index.html),” *Transformer Circuits Thread*, 2025.
 
-[8] Gurnee, W., et al. (2026). Verbalizable Representations Form a Global Workspace in Language Models. *Transformer Circuits Thread*. [Article.](https://transformer-circuits.pub/2026/workspace/index.html)
+[8] W. Gurnee et al., “[Verbalizable Representations Form a Global Workspace in Language Models](https://transformer-circuits.pub/2026/workspace/index.html),” *Transformer Circuits Thread*, 2026.
 
-[9] Mann, L., Saxena, N., Tandon, S., Sun, C., Toteja, S., & Zhu, K. (2025). Don't Think of the White Bear: Ironic Negation in Transformer Models Under Cognitive Load. arXiv:2511.12381v1. [arXiv.](https://arxiv.org/abs/2511.12381v1)
+[9] L. Mann et al., “[Don't Think of the White Bear: Ironic Negation in Transformer Models Under Cognitive Load](https://arxiv.org/abs/2511.12381v1),” arXiv:2511.12381v1, 2025.
 
-[10] Rana, S. (2026). Semantic Gravity Wells: Why Negative Constraints Backfire. arXiv:2601.08070v2. [arXiv.](https://arxiv.org/abs/2601.08070v2)
+[10] S. Rana, “[Semantic Gravity Wells: Why Negative Constraints Backfire](https://arxiv.org/abs/2601.08070v2),” arXiv:2601.08070v2, 2026.
 
-[11] Ramnauth, R., & Scassellati, B. (2026). The Attentional White Bear: Persistent But Attenuated Concept Recoverability in Transformer Language Models. In *Proceedings of the 2026 Conference on Empirical Methods in Natural Language Processing*, pp. 36600--36614. Association for Computational Linguistics, Budapest, Hungary. [DOI.](https://doi.org/10.18653/2026.emnlp-main.1609)
+[11] R. Ramnauth and B. Scassellati, “[The Attentional White Bear: Persistent But Attenuated Concept Recoverability in Transformer Language Models](https://doi.org/10.18653/2026.emnlp-main.1609),” *Proc. EMNLP*, pp. 36600–36614, 2026.
 
-[12] Yang, A., et al. (2024). Qwen2.5 Technical Report. arXiv:2412.15115. [arXiv.](https://arxiv.org/abs/2412.15115)
+[12] A. Yang et al., “[Qwen2.5 Technical Report](https://arxiv.org/abs/2412.15115),” arXiv:2412.15115, 2024.
 
-[13] Reimers, N., & Gurevych, I. (2019). Sentence-BERT: Sentence Embeddings using Siamese BERT-Networks. In *Proceedings of EMNLP-IJCNLP 2019*, pp. 3982--3992. Association for Computational Linguistics. [ACL Anthology.](https://aclanthology.org/D19-1410/)
+[13] N. Reimers and I. Gurevych, “[Sentence-BERT: Sentence Embeddings using Siamese BERT-Networks](https://aclanthology.org/D19-1410/),” *Proc. EMNLP-IJCNLP*, pp. 3982–3992, 2019.
 
-[14] Song, K., Tan, X., Qin, T., Lu, J., & Liu, T.-Y. (2020). MPNet: Masked and Permuted Pre-training for Language Understanding. *Advances in Neural Information Processing Systems*, 33. [Proceedings.](https://proceedings.neurips.cc/paper/2020/hash/c3a690be93aa602ee2dc0ccab5b7b67e-Abstract.html)
+[14] K. Song et al., “[MPNet: Masked and Permuted Pre-training for Language Understanding](https://proceedings.neurips.cc/paper/2020/hash/c3a690be93aa602ee2dc0ccab5b7b67e-Abstract.html),” *NeurIPS*, vol. 33, 2020.
 
-[15] Benjamini, Y., & Hochberg, Y. (1995). Controlling the False Discovery Rate: A Practical and Powerful Approach to Multiple Testing. *Journal of the Royal Statistical Society: Series B (Methodological)*, 57(1), 289--300. [DOI.](https://doi.org/10.1111/j.2517-6161.1995.tb02031.x)
+[15] Y. Benjamini and Y. Hochberg, “[Controlling the False Discovery Rate: A Practical and Powerful Approach to Multiple Testing](https://doi.org/10.1111/j.2517-6161.1995.tb02031.x),” *J. R. Stat. Soc. B*, 57(1), 289–300, 1995.
