@@ -1,6 +1,6 @@
 # 暫定図 — Report1228.pdf (2026-12-28)
 
-> **最新版（2026-12-30）の統合原稿は採用5図。** 旧図は保管する。
+> **最新版（2026-12-30）の統合原稿は採用6図。** 旧図は保管する。
 
 報告PDFに埋め込まれたグラフ12枚をPNGとして抽出。再作図・数値変更なし。英語版・日本語版の[Results](../results.md)で同じ画像を参照する。Figure 3は原CSVから英語ベクター図へ差し替え済み。Figure 1・2は元画像の実測グラフ部分を抽出して英語軸ラベル付きの上下2パネルに再配置した。Figure 4は層別原CSVからベクター再作図した。全図は幅85mmの1段幅想定。
 
@@ -23,18 +23,22 @@
 | [fig5b_layer_dynamics.png](fig5b_layer_dynamics.png) | 8 | `aa2f600cc82deb260e309f066f338f17c96b7595` | 保管・補助資料（旧Figure 4） |
 | [fig4_layer_stacked.svg](fig4_layer_stacked.svg) | 原CSVから再作図 | — | 保管（旧Figure 4） |
 
-図1・2は第一の柱、図3は第二の柱、図4・5は補完的分析。新Figure 3は案Aの傾き図（幅85mm、高さ53mm、3パネル共通縦軸）。[作図元CSV](fig3_source.csv)のF1/F2（各131ペア）を使用し、F3の直接検定を本文に記載。見やすさのため図中のCIは省略。旧PNGの数値・画像は変更していない。
+図1・2は第一の柱、図3は第二の柱、図4・5・6は補完的分析。新Figure 3は案Aの傾き図（幅85mm、高さ53mm、3パネル共通縦軸）。[作図元CSV](fig3_source.csv)のF1/F2（各131ペア）を使用し、F3の直接検定を本文に記載。見やすさのため図中のCIは省略。旧PNGの数値・画像は変更していない。
 
 Figure 1・2：幅85mm、高さ97.5mm。元PNGの曲線・信頼区間・凡例を保持し、Probeのみ（Fig.1）および回答距離（Fig.2）を上下に配置。ビン別CSV未取得のためプロット部分はラスター画像を内包するSVGであり、数値を画像から推定して再描画していない。Figure 4：幅85mm、高さ71mm。common131、suppression_rho、全176層×指標・モデルの原CSV値（[作図元CSV](fig4_source.csv)）を用い、上下パネルの軸範囲・凡例を共有。帯は原CSVの95% CI。
 
-## 2026-12-30：統合稿の採用図
+## 2026-12-30：6ページ統合稿の採用図
 
 | 図 | ファイル | 作図元 |
 |---|---|---|
 | 1 | [fig1_probe_stacked.svg](fig1_probe_stacked.svg) | 既存採用図 |
 | 2 | [fig2_response_stacked.svg](fig2_response_stacked.svg) | 既存採用図 |
 | 3 | [fig3_asymmetry_slope.svg](fig3_asymmetry_slope.svg) | 既存採用図 |
-| 4 | [layer_condition.svg](layer_condition.svg) | [原CSV抽出216行](layer_condition_source.csv)、common131、3B、3条件 |
-| 5 | [layer_effect.svg](layer_effect.svg) | [原CSV抽出176行](layer_effect_source.csv)、common131、3モデル |
+| 4 | [model_size_comparison.svg](model_size_comparison.svg) | [数値・95% CI 18行](model_size_source.csv)：P19報告表・F3原CSV |
+| 5 | [layer_condition.svg](layer_condition.svg) | [原CSV抽出216行](layer_condition_source.csv)、common131、3B、3条件 |
+| 6 | [layer_effect.svg](layer_effect.svg) | [原CSV抽出176行](layer_effect_source.csv)、common131、3モデル |
 
-図4・5は最新版PDFと同一の原CSV行・平均・点ごとの95% CIを使用したWeb閲覧用SVG。PDFの組版用図そのものではなく、同じデータを同じ2パネル構成・配色で再描画したもの。数値の変更はしていない。
+図5・6は最新版PDFと同一の原CSV行・平均・点ごとの95% CIを使用したWeb閲覧用SVG。PDFの組版用図そのものではなく、同じデータを同じ2パネル構成・配色で再描画したもの。数値の変更はしていない。
+
+
+Figure 4：モデル規模比較の専用図。上段は抑制効果とCue–X距離のプールSpearman相関（P19の報告表を使用。原出力CSVではなく報告値）、下段はF3の平均非対称性 D=S−W（12_F_modulation_tests.csvの9行）。どちらも点別95% CIを誤差棒で表示する。PDFとWeb用SVGは同じ18点・信頼区間・配色・2パネル構成を使用するが、描画実装が異なる。モデル間の有意差は本文の対応比較に基づく。

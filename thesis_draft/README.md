@@ -15,22 +15,22 @@
 | [introduction.md](introduction.md) | 旧イントロ原文を保全し、現行推敲稿（英文・和訳）を併記 |
 | [methods.md](methods.md) | 実行済み実験の英文手法章・日本語訳・数式・統計分析 |
 | [results.md](results.md) | 二本柱を中心とした章別旧稿の結果章・英文和訳（主要図4枚） |
-| [figures/](figures/) | 採用図5枚・原図・出所一覧 |
+| [figures/](figures/) | 採用図6枚・原図・出所一覧 |
 | [discussion.md](discussion.md) | 先行研究との接続・解釈・限界・英文和訳 |
 | [conclusion.md](conclusion.md) | 二本柱の結論・英文和訳 |
 | [references.md](references.md) | 正式書誌・引用候補（旧稿番号対応を保全） |
 | [旧稿全文](archive/thesis_draft_legacy.md) | 旧repo docs/thesis_draft.md の原文コピー |
 | [指導教員メモ](archive/thesis_intro_teacher_memo_20261221.md) | 機械心理学についての原文・執筆メモ |
 
-## 8ページ版の編集方針
+## 旧8ページ版の編集方針（参考）
 
-[統計照合・8ページ構成メモ](submission_plan.md)：促進・抑制双方の内部指標の距離依存性が原CSVで支持された。非対称性の直接検定7/9も確認済み。最新版の統合稿では本文5図。旧版の図は保管。ページ配分は参考文献込み8ページを暫定想定。
+[統計照合・8ページ構成メモ](submission_plan.md)：促進・抑制双方の内部指標の距離依存性が原CSVで支持された。非対称性の直接検定7/9も確認済み。旧8ページ版では本文5図。旧版の図は保管。ページ配分は参考文献込み8ページを暫定想定。
 
-## 統合原稿（8ページ版の通読用）
+## 最新版の統合原稿（6ページ版）
 
-**[thesis_integrated_ja.md（日本語訳）](thesis_integrated_ja.md)** — 最新の英文統合稿に対応する全文和訳。章・節番号、数式、統計値、採用5図、参考文献15件を維持。英文原稿を正本とする。
+**[thesis_integrated_ja.md（日本語訳）](thesis_integrated_ja.md)** — 最新の英文統合稿に対応する全文和訳。章・節番号、数式、主要統計値、採用6図、参考文献15件を維持。英文原稿を正本とする。
 
-**[thesis_integrated.md](thesis_integrated.md)** — 題名・Abstract・Introduction・Methods・Results（採用5図）・Discussion・Conclusion・Referencesを英語の単一論文として統合・拡充した最新版。A4縦2段組を想定。2026-12-30の最新版は会津大学の書式を再現した仮組版（20.74ptの2行タイトル、全8ページ）で確認済み。正式テンプレートへの最終移行は未実施。章別の英文・日本語訳は下記資料に保持。
+**[thesis_integrated.md](thesis_integrated.md)** — 題名・Abstract・Introduction・Methods・Results（採用6図）・Discussion・Conclusion・Referencesを英語の単一論文として統合・簡潔化した最新版。A4縦2段組を想定。2026-12-30の最新版は会津大学の書式を再現した仮組版（20.74ptの2行タイトル、全6ページ）で確認済み。正式テンプレートへの最終移行は未実施。章別の英文・日本語訳は下記資料に保持。
 
 ## 執筆時の参照資料
 
@@ -52,4 +52,4 @@
 [title_candidates.md](title_candidates.md) — 案1を採用。案4・6は今後の学会投稿等の候補として保管。
 
 
-2026-12-30：最新版のPDFに対応する統合Markdownを反映。章別の英文・和訳は旧版の参照資料として保持。PDFファイルそのものは未収録。
+2026-12-30：6ページ版の英文・日本語統合稿に更新。序論は旧稿の身近な動機を中心にし、非対称性は事前仮説ではなく追加探索分析の知見として位置づける。モデル規模比較専用図をFigure 4に追加し、層別図をFigure 5・6に繰り下げた。以前の8ページ版は[更新前のコミット](https://github.com/ryouy/GraduationThesis-100concepts/tree/4e7b94e0415cb5192044c9dc4c1fbcde68da5bce/thesis_draft)に保存。章別草稿も変更していない。PDFファイルはチャットの添付版を参照。

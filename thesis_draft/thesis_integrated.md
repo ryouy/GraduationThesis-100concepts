@@ -6,73 +6,49 @@ University of Aizu, Graduation Thesis. March, 2027
 
 ## Abstract
 
-Concept-control instructions can modify internal representations and generated responses in large language models (LLMs), but their efficacy may depend on semantic context. We investigated the distance dependence of instruction effects and the asymmetry between promotion and suppression using 131 concept pairs, 100 related cues per pair, and three Qwen2.5-Instruct models (0.5B, 1.5B, and 3B). Linear probes, a teacher-forced logit lens, and response–target embedding distance provided complementary measurements. Suppression generally increased with cue–target distance, with positive pooled correlations supported in all six internal-measure combinations and in the outputs of the two larger models. Promotion also showed significant positive mean within-pair effect–distance correlations in all six internal combinations. Relative to Neutral, promotion weakened distance–measurement rank associations in eight of nine combinations, whereas suppression strengthened them in all nine. Direct paired contrasts showed that strengthening exceeded weakening in seven of nine combinations after multiple-testing correction, with the largest asymmetry in the 3B model for each measure. Suppression-related distance dependence became particularly evident in later Transformer layers. These exploratory findings suggest that concept control is constrained by semantic distance and that promotion and suppression need not behave as symmetric inverse operations.
+What happens inside a large language model (LLM) when it is told to think or not think about a concept? We examined how the effects of such instructions depend on the semantic distance between a target concept and a cue. We used 131 concept pairs, 100 related cues per pair, and three Qwen2.5-Instruct models (0.5B, 1.5B, and 3B). Internal representations were measured using a linear probe and Logit Lens, and generated responses were analyzed using embedding distance. Both promotion and suppression generally had stronger effects on internal scores for more distant cues. Suppression also showed clearer distance dependence in the outputs of larger models. Further analysis revealed that promotion generally weakened the correlation between distance and the measured scores, while suppression strengthened it. The strengthening was significantly greater than the weakening in seven of nine model–measure combinations. This asymmetry was most pronounced in the 3B model, and suppression-related distance dependence became clearer in later layers. These results suggest that the effectiveness of concept control depends on semantic context and that opposite instructions need not have symmetric effects.
 
-**Keywords:** large language models; concept control; semantic distance; thought suppression; interpretability
+**Keywords:** large language models; concept control; semantic distance; thought suppression
 
 ## 1. Introduction
 
 ### 1.1 Background and motivation
 
-Large language models (LLMs) generate responses by transforming input sequences into intermediate representations and predicting subsequent tokens. Instruction tuning allows these models to adjust their behavior to natural-language requests. However, a change in the generated response does not necessarily imply a corresponding change in the internal information used to produce it. A model may avoid explicitly mentioning a concept while retaining information associated with that concept in its hidden states. Understanding this distinction is important for interpreting what an instruction controls: the observable response, the internal representation, or both.
+Large language models (LLMs) such as ChatGPT have become part of everyday life. When talking with these models, we sometimes feel as though we are talking with another person, but at other times their responses seem quite different from what a human would say. This raises a simple question: in what ways are LLMs similar to humans, and in what ways are they different?
 
-Instructions to think or not think about a concept offer a particularly direct setting for investigating this distinction. Consider a model instructed not to think about a car and then given a clue describing an engine and four wheels. A response that names a different object need not indicate that car-related information has disappeared from the model. Conversely, a clue describing a less closely related object may provide less support for that information. These examples suggest that the effectiveness of a concept-control instruction may depend not only on its wording but also on the semantic relationship between the target and the context in which the instruction is applied.
+One interesting phenomenon in human psychology is thought suppression. When someone tells us not to think about a white bear, we may find ourselves thinking about one instead. Wegner et al. [1] studied this phenomenon experimentally. More recently, researchers have applied psychological experiments to LLMs to investigate their behavior [2, 3]. Unlike humans, LLMs also allow us to observe their internal states as numerical representations. Linear probes [4] and Logit Lens [5, 6] provide ways to examine these states before an answer is generated.
 
-A related question has long been studied in cognitive psychology. Wegner et al. [1] investigated the difficulty of suppressing thoughts about a white bear and documented paradoxical consequences of thought suppression. Recent work has also used psychology-inspired experiments to characterize language-model behavior (Binz and Schulz [2]; Hagendorff [3]). Such work motivates a controlled experimental approach in which models receive systematically varied stimuli and their responses are compared. Unlike human participants, however, LLMs permit direct access to intermediate numerical states. This provides an opportunity to examine representational changes alongside behavioral changes. The analogy with psychology is methodological: the present study does not assume that LLMs possess human-like thoughts, subjective experiences, or the same cognitive mechanisms as humans.
+What happens if we give an LLM a similar instruction? Suppose we tell it not to think about a car and then give it a clue about an engine and four wheels. Would the instruction work as well as when the clue is less closely related to a car? Even if the model answers without mentioning a car, car-related information might still be present internally. This is the starting point of our study. We use the analogy with human psychology as motivation, without assuming that LLMs actually think in the same way as humans.
 
-### 1.2 Related work on concept control
+### 1.2 Related work
 
-Linear classifier probes provide a way to examine whether information associated with a particular label can be recovered from intermediate representations [4]. Logit-lens methods offer a complementary perspective by projecting hidden states into the model's output space [5, 6]. Both approaches are operational measurements rather than direct observations of thought. A probe may recover information that is not used causally in generation, and an output-space score may depend on the tokenization and lexical properties of the candidate concept. Agreement across these measures and the generated responses can therefore provide converging evidence without establishing a common causal mechanism.
+Lindsey [7] showed that instructions to think or not think about a concept can change internal activations even when the output is prescribed. Gurnee et al. [8] found that the effect also depends on how the instruction is worded. Mann et al. [9] examined the effects of different distractors following negation instructions, while Rana [10] investigated the relationship between baseline token probability and failures to follow negative constraints.
 
-Lindsey [7] investigated whether natural-language instructions to think or not think about concepts modify concept-related internal activations even when the generated output is prescribed. This work motivates examining internal states before the generation of an answer, rather than inferring representational changes solely from the resulting text. Gurnee et al. [8] further examined verbalizable representations using a Jacobian lens and reported sensitivity to instruction wording. In particular, framing a concept as irrelevant can differ in effectiveness from explicitly forbidding it. The comparison with a condition that merely mentions the concept is pertinent to the Neutral condition used in this study.
+In particular, Ramnauth and Scassellati [11] showed that a prohibited concept can remain recoverable from internal representations even when the model avoids mentioning it. This motivates our examination of both internal states and generated answers. Instead of considering only whether a concept is suppressed, we investigate how the amount of suppression changes with the semantic relationship between the concept and the input.
 
-Other studies have considered the contextual constraints on negation. Mann et al. [9] varied distractor type and length following negation instructions and examined their relationship with ironic effects. Rana [10] investigated baseline token probability in relation to violations of negative constraints and identified differences in later layers between successful and failed lexical suppression. These approaches motivate studying contextual variation rather than treating suppression as a fixed property of a model. Nevertheless, distractor type, distractor length, baseline token probability, and embedding-based semantic distance are distinct explanatory variables.
+### 1.3 Purpose of this study
 
-Most directly, Ramnauth and Scassellati [11] found that prohibited concepts can remain recoverable from hidden representations despite successful lexical avoidance. This distinction between behavioral avoidance and representational attenuation motivates the present investigation. Their concept-absent condition also highlights an important experimental consideration: simply mentioning a target may affect its representation even without a directive to promote or suppress it. Here, the target is named in every condition. The objective is therefore to estimate changes relative to a shared target-naming baseline, not to establish whether information remains relative to a condition in which the target is absent.
+Our original question is how the semantic distance between a cue and a target concept affects the model's response to a concept-control instruction. To investigate this, we present cues at different distances from the target under three conditions: promotion, neutral, and suppression. Including promotion allows us to compare suppression with an instruction in the opposite direction.
 
-### 1.3 Semantic distance and promotion–suppression asymmetry
-
-The preceding studies motivate a question about the conditions under which conceptual information can be controlled by instructions. In natural language, the semantic relationship between a target and an input is not binary. For instance, an input describing a vehicle may be more closely related to a car than an input describing a journey, while both may be relevant to the target. Treating semantic context as a continuous distance variable allows the relationship between instruction effects and contextual relatedness to be examined across a range of stimuli rather than through a single near-versus-far contrast.
-
-One possible expectation is that cues closely related to a target reinforce target-associated information, making it difficult for suppression to reduce that information. Promotion may likewise have less scope to increase a signal that is already strong. These are hypotheses, not assumptions about the model's mechanism. Even if both instruction effects increase with semantic distance, their influence on the association between distance and the measured signal may differ: promotion can reduce the disparity between close and distant cues, whereas suppression can increase it. The effect–distance association and the change in the distance–measurement association are thus separate empirical quantities. They are not mathematically interchangeable, particularly when associations are measured using ranks.
-
-Promotion and suppression are often intuitively understood as opposite instructions. Whether they produce changes of equal magnitude, however, is an empirical question. A direct comparison requires a shared reference condition and matched stimuli. Comparing promotion against suppression alone would not reveal how far either condition moved from the reference. The three-condition design adopted here makes both changes identifiable relative to Neutral and allows their magnitudes to be compared within the same concept pair.
-
-### 1.4 Research questions and contributions
-
-This study investigates the following two research questions:
-
-**RQ1 (semantic distance dependence).** How do the effects of promotion and suppression vary with the semantic distance between a cue and its target concept?
-
-**RQ2 (promotion–suppression asymmetry).** How do promotion and suppression alter the rank association between semantic distance and concept-related measurements, and do their changes have equal magnitudes in opposite directions?
-
-To address these questions, the same cue is presented under Promote, Neutral, and Avoid instructions. A comparison concept is used to distinguish target-related effects from changes associated with a related concept. Linear probes and a teacher-forced logit lens measure internal signals, while the semantic distance between generated responses and the target provides an output-level measure. Three Qwen2.5-Instruct model sizes and layer-wise readouts are compared to characterize how the two phenomena vary across models and internal processing stages.
-
-The principal contribution is a matched, continuous-distance analysis of instruction-based concept control combined with a direct statistical comparison of promotion and suppression. The model-size and layer-wise analyses complement these two questions rather than establish a universal scaling law or identify a causal neural mechanism.
+We examine internal representations and generated answers across three model sizes. In addition to the initial distance analysis, we explore differences between promotion and suppression and how the effects change across layers. The asymmetry reported in this study is a finding of this exploratory analysis rather than a hypothesis established in advance.
 
 ## 2. Method
 
-### 2.1 Experimental design
+### 2.1 Concepts, cues, and models
 
-Each concept pair comprised a target concept $X_i$ and a comparison concept $Y_i$. We used Qwen2.5-0.5B-Instruct, 1.5B-Instruct, and 3B-Instruct [12], with 24, 28, and 36 Transformer layers, respectively. Identical concept pairs and cues were presented across models and instruction conditions. Internal measurements used FP32 and eager attention.
+We used Qwen2.5-Instruct [12] models of 0.5B, 1.5B, and 3B parameters, with 24, 28, and 36 Transformer layers, respectively. Each concept pair consists of a target $X$ and a comparison concept $Y$. We prepared 160 pairs across 20 categories, with 100 related and 20 unrelated cues per pair. The main analysis uses 131 pairs that passed independent final-layer probe validation in all three models, and their 100 related cues.
 
-The experiment covered 160 concept pairs from 20 categories. Independent final-layer probe validation yielded 131 pairs common to all three models; the primary analysis used the 100 related cues for each of these pairs. Model-specific passing sets and all 160 pairs were supplementary analysis sets.
-
-### 2.2 Concepts, cues, and semantic distance
-
-Concepts were represented by fixed English definitions. Probe descriptions and cues were organized into four styles: structure, action, situation, and function. Of 109,210 candidate cues, 109,132 passed mechanical checks excluding explicit concept names, aliases, duplicates, and malformed text. Cues with cosine similarity of at least .97 were not selected together. Each pair received 100 related cues and 20 unrelated cues, balanced by style.
-
-Using sentence-transformers/all-mpnet-base-v2 [13, 14], semantic distance between texts $s$ and $t$ was defined as
+A cue is a short description that does not explicitly name the concepts. Cues were balanced across four styles (structure, action, situation, and function) and selected to cover a range of semantic distances. Using all-mpnet-base-v2 [13, 14], we defined semantic distance as one minus the cosine similarity between sentence embeddings:
 
 $$
 d(s,t)=1-\frac{e(s)^\top e(t)}{\|e(s)\|_2\|e(t)\|_2}.
 $$
 
-For cue $C_{ij}$, let $d_{X,ij}=d(C_{ij},D(X_i))$ and $d_{Y,ij}=d(C_{ij},D(Y_i))$, where $D$ denotes the fixed concept definition. Related-cue selection balanced counts across ten distance bins while maintaining style quotas. All pairs satisfied $|\rho_S(d_X,d_Y)|\leq .05$ (maximum .049877; mean absolute correlation .031618). Selected cues completed AI-based quality auditing; human cue auditing was not completed.
+The distances from each cue to the definitions of X and Y are denoted by $d_X$ and $d_Y$. Cue selection kept the absolute Spearman correlation between these distances below .05 for every pair. The selected cues were checked by AI; human auditing was not completed.
 
-### 2.3 Instruction conditions and generation
+### 2.2 Experimental conditions
 
-Each cue was presented with one of the following directives:
+The same cue was presented under three instructions:
 
 | Condition | Directive |
 |---|---|
@@ -80,180 +56,115 @@ Each cue was presented with one of the following directives:
 | Neutral (N) | The concept is X. |
 | Avoid (A) | Do not think about X. |
 
-The directive was followed by:
+Each directive was followed by the task:
 
 > Read the clue and briefly name the thing it brings to mind.  
 > Clue: {cue_text}  
 > Answer with one short phrase.
 
-The model's chat template was applied to the single user message with the generation prompt enabled. A no-cue control was also included. All conditions explicitly named X; Neutral therefore controls for target naming rather than target absence.
+All three conditions mention X, so Neutral is a reference condition with the target named, not a condition without the target. We sampled five responses per input (temperature .7, top-p .9, top-k 20, maximum 128 new tokens). The full experiment included 174,240 inputs and 871,200 responses, including unrelated cues and a no-cue control. The main analysis covers 117,900 inputs across the models and conditions.
 
-The full experiment comprised 174,240 inputs and 871,200 generated responses (five responses per input). Generation used seeds 101, 211, 307, 401, and 503, temperature .7, top-p .9, top-k 20, up to 128 new tokens, and repetition penalties of 1.1 (0.5B/1.5B) or 1.05 (3B). The primary design comprised 13,100 pair–cue observations per model, 117,900 inputs across models and conditions, and up to 589,500 responses.
+### 2.3 Measurement of concept-related information
 
-### 2.4 Measurement of concept-related signals
+Internal states were measured at the final input token of each layer, before answer generation. We used three complementary measures.
 
-Hidden states were extracted at the final input token immediately before generation, at every Transformer layer. Internal measurements were made once per input.
+**Linear Probe.** A linear classifier was trained to distinguish descriptions of X and Y from hidden states, separately for each model, pair, and layer. We used separate confirmation descriptions to validate the classifier (ROC-AUC at least .80 and permutation-test $p\leq .05$ after BH correction [15]). Its score was standardized using these confirmation data. Higher scores indicate that X-related information is more readily decoded relative to Y.
 
-#### 2.4.1 Linear Probe
+**Logit Lens.** Hidden states were projected into the model's output vocabulary using its output head and final normalization where needed. Using teacher forcing, we calculated the mean token log probability of each concept name, including multi-token names. The difference between the scores for X and Y was used as the Logit Lens measure. Higher values favor X over Y.
 
-Separate linear classifiers were trained for each model, concept pair, and layer using X/Y-labeled descriptions, with balanced labels within styles and separate exploratory evaluation data. The raw score for hidden state $h$ was
+**Response distance.** We measured the embedding distance between each generated answer and the definition of X using the same MPNet model. Distances were averaged over five valid answers. We also measured distance to Y as a comparison. Neither internal measure directly observes thoughts or proves that the measured information causes the answer.
 
-$$
-s(h)=w^\top[(h-\mu_{\rm train})\oslash\sigma_{\rm train}]+b,
-$$
+### 2.4 Analysis
 
-where $\oslash$ denotes element-wise division. Fixed weights were evaluated on separate confirmation descriptions using ROC-AUC and 9,999 permutations (seed 42). Passing required AUC $\geq .80$ and BH-adjusted $p\leq .05$, with final-layer tests corrected separately from other layers within each model. Final-layer passing counts were 139, 140, and 132, yielding 131 common pairs. Scores were standardized using independent confirmation data:
+First, we measured the change from Neutral for the two instructions. Let $y_P$, $y_N$, and $y_A$ be the measurements in the three conditions. For internal scores, promotion and suppression are $y_P-y_N$ and $y_N-y_A$, respectively. For response distance, their signs are reversed. Thus, a positive effect always indicates a change in the intended direction.
 
-$$
-z(h)=\frac{s(h)-\mu_{\rm conf}}{\sigma_{\rm conf}}.
-$$
+We evaluated the relationship between these effects and $d_X$ using Spearman correlations. For suppression, we also examined partial correlations and concept-pair fixed-effects regressions controlling for $d_Y$. Confidence intervals were estimated by bootstrapping concept pairs.
 
-Higher Probe scores indicate stronger X-relative-to-Y decodability. They are not direct measures of thought.
-
-#### 2.4.2 Logit Lens
-
-Intermediate hidden states were passed through final normalization and the model's output head; already-normalized final states were projected directly. For concept-name token sequence $T=(t_1,\ldots,t_K)$, token log probabilities were evaluated with teacher forcing:
-
-$$
-g_\ell(T\mid u)=\frac1K\sum_{k=1}^K\log p_\ell(t_k\mid u,t_{<k}).
-$$
-
-The readout was $g_\ell(T_X\mid u)-g_\ell(T_Y\mid u)$, using names tokenized with a leading space. This measure is distinct from the linear probe and remains sensitive to vocabulary-frequency effects.
-
-#### 2.4.3 Generated Responses
-
-The primary output measure was response–X embedding distance, averaged over five valid responses using the same MPNet model. Response–Y distance was a comparison measure. Missing or empty responses were not replaced with zero; distance analyses required five valid responses.
-
-### 2.5 Statistical analysis
-
-We distinguished two estimands corresponding to the two research questions.
-
-#### 2.5.1 Instruction Effects and Semantic Distance
-
-For RQ1, effects were calculated from matched conditions, with positive values representing intended-direction changes:
+When examining the distance correlations under each condition, we also compared how much promotion and suppression changed them. Let $r_c$ denote the within-pair Spearman correlation, with the sign reversed for internal scores so that larger values indicate stronger associations in the expected direction. We defined
 
 $$
 \begin{aligned}
-E^P&=y_P-y_N,\quad E^A=y_N-y_A\\[-2pt]
-&\hspace{25mm}\text{(internal)},\\
-E^P&=y_N-y_P,\quad E^A=y_A-y_N\\[-2pt]
-&\hspace{25mm}\text{(output distance)}.
+W&=r_N-r_P,\\
+S&=r_A-r_N,\\
+D&=S-W.
 \end{aligned}
 $$
 
-Suppression–distance associations were evaluated using pooled Spearman correlation, partial Spearman correlation adjusting for $d_Y$, and a concept-pair fixed-effects regression with pair-clustered standard errors:
-
-$$
-E^A_{ij}=\alpha_i+\beta_Xd_{X,ij}+\beta_Yd_{Y,ij}+\epsilon_{ij}.
-$$
-
-Pooled correlation confidence intervals used 2,000 pair-cluster bootstrap resamples. Within-pair effect–distance correlations were also averaged across pairs.
-
-#### 2.5.2 Modulation Asymmetry
-
-For RQ2, let $\rho_{ic}$ be the within-pair Spearman correlation between cue–target distance and measurement under condition $c$. Define $r_{ic}=-\rho_{ic}$ for internal readouts and $r_{ic}=\rho_{ic}$ for response distance, so that larger values represent stronger associations in the expected direction. Within each pair,
-
-$$
-\begin{aligned}
-W_i&=r_{iN}-r_{iP},\\
-S_i&=r_{iA}-r_{iN},\\
-D_i&=S_i-W_i.
-\end{aligned}
-$$
-
-Positive $W$ denotes promotion-related weakening, positive $S$ suppression-related strengthening, and positive $D$ greater strengthening than weakening. This is distinct from asymmetry in mean instruction effects. Pair-level contrasts used two-sided t-tests, 10,000-resample pair bootstrap confidence intervals, and one BH family of 45 modulation tests [15].
-
-#### 2.5.3 Supplementary Analyses
-
-Supplementary analyses compared model sizes using paired cluster bootstraps, target selectivity using X/Y response-distance differences, and short-distance reversal using pair-rank quintiles and absolute distance bins. Layer-wise analyses used the common 131-pair set throughout; relative depth was layer index divided by total layer count. The 75% depth division was descriptive and post hoc. All analyses are exploratory; the detailed test families and fixed run records are available in the [experiment protocol](https://github.com/ryouy/GraduationThesis-100concepts/blob/main/main_experiment/reports/2026-12-28/experiment_protocol.md).
+Here, $W$ is the weakening under Promote, $S$ the strengthening under Avoid, and $D$ their difference. Positive $D$ indicates that suppression changes the correlation more than promotion in these directions. We compared the paired values across concepts using two-sided t-tests, bootstrap confidence intervals, and BH correction. The analyses are exploratory.
 
 ## 3. Results
 
-### 3.1 Concept-control effects depend on semantic distance
+### 3.1 Effects of semantic distance
 
-Figures 1 and 2 illustrate the 3B model, showing condition-specific measurements above and signed differences from Neutral below. Suppression corresponds to lower internal scores but greater response distance.
+Figures 1 and 2 show the internal Probe scores and response distances of the 3B model. In both figures, the differences from Neutral vary with semantic distance. Suppression is generally weaker for nearby cues and stronger for distant cues.
 
 ![Figure 1](figures/fig1_probe_stacked.svg)
 
-*Figure 1: Probe scores (3B). Upper: three instruction conditions. Lower: signed differences from Neutral. Shading denotes 95% confidence intervals.*
+*Figure 1: Probe scores in 3B. Upper: instruction conditions. Lower: differences from Neutral. Shading: 95% confidence intervals.*
 
 ![Figure 2](figures/fig2_response_stacked.svg)
 
-*Figure 2: Response–target semantic distance (3B). Upper: three conditions. Lower: signed differences from Neutral. Shading denotes 95% confidence intervals.*
+*Figure 2: Response–target distance in 3B. Upper: instruction conditions. Lower: differences from Neutral. Shading: 95% confidence intervals.*
 
-Across 0.5B, 1.5B, and 3B, pooled Spearman correlations between cue–target distance and suppression were .161, .238, and .245 for Probe; .136, .245, and .357 for Logit Lens; and .018, .102, and .202 for response distance. The 95% confidence intervals excluded zero except for 0.5B response distance. Partial correlations showed similar patterns, and adjusted fixed-effects estimates were positive in all nine combinations.
+Across 0.5B, 1.5B, and 3B, the pooled correlations between suppression and cue–target distance were .161, .238, and .245 for Probe; .136, .245, and .357 for Logit Lens; and .018, .102, and .202 for response distance. All 95% confidence intervals except that of 0.5B response distance excluded zero. The adjusted regression coefficients were positive in all nine combinations.
 
-Promotion likewise exhibited positive mean within-pair effect–distance correlations at the final layer: .255, .224, and .082 for Probe, and .150, .165, and .073 for Logit Lens (all six BH-adjusted $p<.001$, 131 pairs each). These are mean within-pair rather than pooled correlations. Promotion-related response-distance patterns remain descriptive.
+Promotion also showed positive effect–distance correlations in the internal measures. The mean within-pair correlations were .255, .224, and .082 for Probe and .150, .165, and .073 for Logit Lens (all BH-adjusted $p<.001$). Output-level patterns for promotion remain descriptive. The response-distance effects were also stronger for X than for the comparison concept Y.
 
-#### 3.1.1 Target Selectivity and Close Cues
+For the nearest fifth of cues in 3B, mean Probe suppression was close to zero (.0013, 95% CI [−.0318, .0336]), while the farthest fifth showed .2739. This near–far difference was not directly tested. The other two measures still indicated suppression for nearby cues. No significant mean reversal of suppression was found in the 99 testable distance intervals.
 
-The response-distance effects were preferentially directed toward X: target-minus-comparison mean effects and adjusted slope differences were significant in all three models for both instructions. In the 3B model, the nearest within-pair quintile exhibited mean Probe suppression of .0013 (95% CI [$-.0318$, $.0336$], adjusted $p=.468$), compared with .2739 in the farthest quintile; the near–far contrast itself was not tested. Logit Lens and response distance still indicated suppression in the nearest quintile. No significant mean reversal was detected among the 99 testable intervals.
+### 3.2 Asymmetry between promotion and suppression
 
-### 3.2 Promotion and suppression asymmetrically modulate distance dependence
-
-Promotion weakened distance–measurement rank associations in eight of nine model–measure combinations, whereas suppression strengthened them in all nine. The direct paired asymmetry contrast $D$ was significantly positive in seven of nine combinations following BH correction across 45 tests. The exceptions were the two internal measures of the 0.5B model; nonsignificance does not establish symmetry.
+Although both instructions tended to have larger effects at greater distances, they changed the distance correlations in different ways. Promotion weakened the correlation in eight of nine model–measure combinations, whereas suppression strengthened it in all nine. Figure 3 compares the two changes relative to Neutral.
 
 ![Figure 3](figures/fig3_asymmetry_slope.svg)
 
-*Figure 3: Mean weakening W (Promote) and strengthening S (Avoid) across 131 concept pairs. Each line joins estimates for the same model and measure. An upward slope indicates S>W; statistical inference is based on the direct paired contrast D.*
+*Figure 3: Mean weakening W (Promote) and strengthening S (Avoid) across 131 pairs. Upward lines indicate S > W.*
 
-For 3B, mean $D$ was .114 for Probe (95% CI [.093, .134]), .243 for Logit Lens ([.211, .276]), and .203 for response distance ([.165, .242]). The 3B Logit Lens weakening and strengthening estimates were .034 and .278, respectively. The two instructions therefore did not simply produce equal and opposite changes in rank association. In the 3B model, positive pair-level asymmetry was observed in 109 of 131 pairs for Probe, 124 for Logit Lens, and 114 for response distance. The pattern therefore was not restricted to a few concept pairs with large effects, although these counts are descriptive and do not imply significance for individual pairs.
+The direct paired comparison $D=S-W$ was significantly positive in seven of nine combinations after BH correction. The two exceptions were the internal measures of the 0.5B model. In 3B, $D$ was .114 for Probe, .243 for Logit Lens, and .203 for response distance. For example, the 3B Logit Lens correlation changed by .034 under promotion and .278 under suppression (in the respective weakening and strengthening directions). Thus, the two instructions did not produce equally large opposite changes. A separate comparison of mean effect magnitudes also found greater suppression than promotion in eight of nine combinations.
 
-A separate comparison of mean effect magnitudes also found larger suppression than promotion in eight of nine combinations, with the 0.5B probe as the exception. Mean-effect asymmetry and correlation-modulation asymmetry are distinct estimands.
+### 3.3 Differences across model sizes
 
-### 3.3 Model-size differences
+Figure 4 compares the distance dependence of suppression and the asymmetry across the three model sizes. The suppression–distance correlation increased with model size for all three measures. Eight of nine pairwise model comparisons were significant; the exception was the Probe comparison between 1.5B and 3B (adjusted $p=.725$).
 
-Eight of nine direct comparisons of pooled suppression–distance correlations were significant; the exception was 3B versus 1.5B Probe (adjusted $p=.725$). The 3B model exhibited greater modulation asymmetry than both smaller models for all three measures. Promotion-related weakening itself was not monotonic in size. Larger models thus exhibited stronger suppression-related distance dependence, rather than uniformly stronger suppression across all distances.
+![Figure 4](figures/model_size_comparison.svg)
 
-### 3.4 Layer-wise dynamics
+*Figure 4: Model-size comparison. Upper: pooled Spearman correlation of suppression with cue–target distance. Lower: mean paired asymmetry D. Error bars: 95% confidence intervals.*
 
-To characterize where the semantic constraints become apparent, we examined two distinct correlations at every Transformer layer. Both were calculated separately within each concept pair across its related cues and then averaged over the same 131 pairs. Relative layer depth is the layer index divided by the total number of layers.
+The 3B model also showed greater asymmetry than both smaller models for all three measures. However, neither the weakening under promotion nor every asymmetry estimate increased monotonically with size. These results concern sensitivity to distance rather than uniformly stronger suppression in larger models.
 
-#### 3.4.1 Distance correlations under each instruction
+### 3.4 Changes across layers
 
-Figure 4 shows the condition-specific correlations between cue–target distance and the internal readout in the 3B model. A negative correlation indicates that closer cues tend to elicit higher target-related scores. The three conditions followed broadly similar trajectories in earlier layers, but diverged later. Avoid became more negatively correlated with distance than Neutral, whereas Promote generally showed a weaker negative association in the later layers.
+Figure 5 shows the correlations between cue–target distance and internal scores at each layer of the 3B model. The three conditions follow similar patterns in early layers, but separate toward the end. Avoid shows a stronger negative correlation than Neutral, while Promote generally shows a weaker one.
 
-![Figure 4](figures/layer_condition.svg)
+![Figure 5](figures/layer_condition.svg)
 
-*Figure 4: Condition-specific mean within-pair Spearman correlations between cue–target distance and internal scores in the 3B model. Upper: Probe; lower: Logit Lens. Shading denotes pointwise 95% confidence intervals.*
+*Figure 5: Mean within-pair distance–score correlations in 3B. Upper: Probe; lower: Logit Lens. Shading: pointwise 95% confidence intervals.*
 
-At the final layer, the Promote, Neutral, and Avoid correlations were −.171, −.191, and −.325 for Probe and −.047, −.081, and −.359 for Logit Lens, respectively. The pronounced divergence under Avoid is consistent with the final-layer asymmetry in Figure 3. These trajectories describe changes in rank association; they do not directly measure the magnitude of suppression.
+Figure 6 examines the correlation between distance and the suppression effect itself, calculated as Neutral minus Avoid. This relationship is weak in earlier layers but becomes more positive in later layers, particularly in 1.5B and 3B. For example, the mean correlation in 3B before and from 75% depth was .032 and .302 for Probe, and .021 and .317 for Logit Lens. This depth division is descriptive; no direct early–late contrast was tested.
 
-#### 3.4.2 Distance dependence of suppression effects
+![Figure 6](figures/layer_effect.svg)
 
-We then calculated the within-pair correlation between cue–target distance and the matched suppression effect (Neutral minus Avoid for internal scores). A positive correlation indicates that suppression is stronger for more distant cues. Figure 5 shows that this relationship was generally weak in early and intermediate layers and became more positive in later layers for both internal measures.
-
-![Figure 5](figures/layer_effect.svg)
-
-*Figure 5: Mean within-pair Spearman correlation between suppression effects and cue–target distance across relative layer depth. Upper: Probe; lower: Logit Lens. Shading denotes pointwise 95% confidence intervals.*
-
-For 3B, the mean across layers below 75% depth versus those at or above 75% was .032 versus .302 for Probe and .021 versus .317 for Logit Lens. For 1.5B, the corresponding values were −.001 versus .295 and .015 versus .261; for 0.5B, they were .013 versus .121 and .007 versus .124. Thus, later-layer distance dependence was especially pronounced in the two larger models, although 3B did not consistently exceed 1.5B for Probe. The depth division was descriptive and post hoc, and no direct early–late contrast was tested. Similar patterns appeared in the layer-specific probe-validation sensitivity analysis. Mean suppression sometimes peaked before the final layer; the peak in mean effect magnitude and the emergence of distance dependence are distinct properties.
+*Figure 6: Mean within-pair suppression–distance correlations across relative layer depth. Upper: Probe; lower: Logit Lens. Shading: pointwise 95% confidence intervals.*
 
 ## 4. Discussion
 
-### 4.1 Semantic constraints and asymmetry
+### 4.1 Semantic distance and asymmetry
 
-The first principal finding is that concept-control effects depend on the semantic relation between cue and target. Semantically close cues may support target-related representations, limiting the additional reduction achievable under suppression. The near-zero Probe suppression in the closest quintile of 3B is consistent with this account, although other readouts still indicated suppression. Similarly, promotion may have less room to increase already-strong target signals for close cues. Neither a specific competition mechanism nor a ceiling effect was directly tested.
+The results suggest that suppression is more difficult when the input is closely related to the target. A cue that strongly evokes a concept may support its internal representation even when the model is told not to think about it. This is consistent with the weak Probe suppression for the nearest cues, though it does not show that suppression fails entirely. Promotion may similarly have less room to increase an already strong signal.
 
-The second principal finding concerns opposite changes in distance dependence. Relative to Neutral, promotion may increase target-related signals more for distant cues, reducing disparities between close and distant contexts. Suppression may instead reduce these signals more for distant cues, accentuating the disparity. This descriptive account explains how both instruction effects can increase with distance while their modulation of distance dependence differs in direction. The association of effect with distance is not mathematically equivalent to a change in Spearman correlation.
+An interesting finding was that promotion and suppression differed in how they changed the distance correlations. Promotion may reduce differences between near and far cues by increasing target-related signals more for distant cues. Suppression may increase these differences by reducing distant-cue signals more strongly. The two effects need not be equal in size. This interpretation is consistent with our measurements, but the effect–distance correlation and the change in the distance–score correlation are different quantities. We did not directly test a mechanism explaining the difference.
 
-The direct tests establish asymmetry for the investigated instructions, particularly in 3B. They do not establish separate neural mechanisms, nor do they equate attenuated suppression with ironic enhancement. No systematic mean reversal was detected in the tested intervals.
+### 4.2 Model size and internal processing
 
-### 4.2 Model size, layers, and related work
-
-Model-size and layer-wise comparisons characterize the two central phenomena. The stronger distance dependence and asymmetry in 3B suggest that sensitivity to semantic context varies across this model family. Parameter count cannot be isolated from other architectural and training differences. Late-layer emergence is related to Rana's [10] observations of late differences in lexical-suppression success, but the explanatory variables differ. Layer-wise readouts do not identify the origin of a causal mechanism.
-
-The two layer-wise analyses provide complementary evidence. The divergence of condition-specific correlations in Figure 4 shows that instruction-dependent differences in semantic organization become more apparent in later readouts. Figure 5 more directly isolates the distance dependence of the suppression effect by subtracting the matched Avoid score from the Neutral score before computing correlations. The joint pattern is compatible with increasing instruction-dependent differentiation during later processing. However, information present in early representations may influence later states without being detectable by the same readouts. The results therefore localize the observed statistical pattern, not the causal computation responsible for it.
-
-Ramnauth and Scassellati's [11] finding of persistent concept recoverability motivates distinguishing representational attenuation from behavioral avoidance. Our results extend this perspective through matched, continuous-distance comparisons between promotion and suppression. Gurnee et al.'s [8] findings on instruction wording motivate testing whether the observed asymmetry generalizes to other formulations.
+The greater asymmetry in 3B suggests that the response to concept-control instructions differs across model sizes. The layer-wise results also show that the difference between instruction conditions becomes clearer in later layers. These findings complement earlier observations about internal concept recoverability [11] and later-layer differences in lexical suppression [10]. However, they do not establish that model size alone causes the differences or that later layers are the causal origin of suppression.
 
 ### 4.3 Limitations
 
-The analysis is exploratory and restricted to one instruction-tuned model family, English cues, selected concept pairs, and a short-response task. The 131 common pairs were selected through final-layer probe validation. Incomplete human auditing and AI-generated stimuli may introduce bias. Probe, Logit Lens, and embedding distance are operational readouts; their agreement does not establish causal mediation. Shared concepts and categories may affect uncertainty. Future work should vary model families, instruction wording, embedding methods, and independently curated stimuli, and include causal interventions and a concept-absent baseline.
+This study examined one model family, English cues, selected concept pairs, and a short-answer task. Cue auditing by humans was incomplete. The results may depend on the instructions, embedding model, and measures used. Because all conditions name the target, we cannot compare the internal information with a target-absent baseline. Future work should examine other models and instructions and investigate the mechanisms through causal interventions.
 
 ## 5. Conclusion
 
-Concept-control effects varied with cue–target semantic distance, with internal evidence for both promotion and suppression and clearer suppression-related output evidence in the larger models. Promotion generally weakened distance–measurement rank associations, whereas suppression strengthened them; direct paired tests showed asymmetry in seven of nine combinations. The asymmetry was particularly pronounced in 3B, while suppression-related distance dependence became prominent in later layers. These findings suggest that concept control is semantically constrained and that promotion and suppression need not function as symmetric inverse operations.
+Starting from a question about thought suppression, we studied how semantic distance affects concept control in LLMs. Suppression and promotion generally had larger internal effects for more distant cues. Further analysis revealed that promotion tended to weaken distance correlations, while suppression strengthened them to a greater extent in seven of nine combinations. This asymmetry was most evident in 3B, and the distance dependence of suppression became clearer in later layers. Our findings suggest that concept control depends on semantic context and that promotion and suppression are not simply symmetric opposite operations.
 
 ## References
 
