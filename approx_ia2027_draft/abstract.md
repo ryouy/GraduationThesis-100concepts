@@ -1,0 +1,3 @@
+## Abstract
+
+We investigate whether large language models exhibit graded and asymmetric responses to opposing concept-control instructions as the semantic distance of contextual cues changes. Across 131 concept pairs and three Qwen2.5-Instruct models, suppression effects generally increased with distance; suppression strengthened distance–score correlations more than promotion weakened them in seven of nine model–measure combinations. We propose this controlled paradigm as a complementary methodological case for studying context-sensitive response profiles. It does not test approximative expressions or human judgments directly.

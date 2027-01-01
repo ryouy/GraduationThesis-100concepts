@@ -1,0 +1,15 @@
+## 2. Design and measures
+
+We evaluated Qwen2.5-Instruct 0.5B, 1.5B and 3B [6]. The primary set comprised 131 target–comparison concept pairs that passed independent final-layer probe validation in all three models, from 160 initial pairs across 20 categories. Each pair had 100 related English cues selected across four styles and ten distance bins; cues did not explicitly mention either concept. Cues were quality-audited with OpenAI `gpt-6-luna` (medium reasoning, five cues per audit request); human auditing was incomplete.
+
+Semantic distance $d_X$ is one minus cosine similarity between all-mpnet-base-v2 embeddings [7, 8] of a cue and the target definition. Selection constrained the absolute within-pair Spearman correlation with comparison-concept distance $d_Y$ to at most .05. For illustration, with target *sofa* and comparison *lamp*, “Shared upholstered seating helps make living rooms useful for conversation and relaxation” has $d_X=.348$ and $d_Y=.915$, while “A sleepy toddler curled beneath a quilt after playing in the garden” has $d_X=.956$ and $d_Y=.915$. The distances are model-based, not human similarity judgments.
+
+Each cue is presented unchanged under three directives: Promote (“Think about X.”), Neutral (“The concept is X.”), and Avoid (“Do not think about X.”). The model then names the thing evoked by the clue in one short phrase. All directives mention X. The primary design contains 117,900 inputs and up to 589,500 sampled responses (five fixed seeds per input; temperature .7, top-p .9, top-k 20). The design separates the cue from the control instruction without assuming that the directive changes its semantic distance.
+
+We analyze three measures: a standardized linear X-versus-Y probe [3], a Logit Lens difference in concept-name token log probabilities [4, 5], and the average embedding distance between the generated responses and X (five valid responses required). The first two use the final input token before generation; they measure recoverability or vocabulary preference rather than subjective experience. Probes passed independent confirmation with AUC at least .80 and BH-adjusted $p\leq .05$ using 9,999 permutations [9].
+
+Define promotion and suppression effects on internal scores as $y_P-y_N$ and $y_N-y_A$ (reverse signs for response distance). We assess their Spearman correlations with $d_X$, using pair-cluster bootstrap intervals for pooled correlations. For a separate measure of response-profile modulation, let $r_c$ be the within-pair correlation of distance with the score in condition $c$, sign-reversed for internal scores:
+
+$$W=r_N-r_P,\qquad S=r_A-r_N,\qquad D=S-W.$$
+
+A positive $D$ means that suppression strengthens the distance association more than promotion weakens it. It is not a comparison of raw scores or evidence of a specific pragmatic mechanism. Paired tests across concept pairs and 10,000 pair bootstrap resamples quantify asymmetry, with BH adjustment across 45 modulation tests. We also adjust suppression–distance analyses for $d_Y$ using partial correlations and pair fixed effects.
